@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>경품 레이더 · 오늘 마감 경품·공짜 혜택</title>
+<meta name="description" content="매일 갱신되는 경품·공짜 혜택 레이더. 로그인 없이 응모할 수 있는 설문·퀴즈 이벤트를 마감 임박순으로 모았습니다. 오늘 마감인 것부터 확인하세요." />
+<meta name="theme-color" content="#17130f" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="./icon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="./icon.svg" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="경품 레이더" />
+<meta property="og:title" content="경품 레이더 · 오늘 마감 경품·공짜 혜택" />
+<meta property="og:description" content="로그인 없이 응모하는 경품 이벤트를 마감 임박순으로. 오늘 마감인 것부터 확인하세요." />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+<a class="skip" href="#list">목록으로 바로가기</a>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="./" aria-label="경품 레이더 홈">
+      <span class="radar" aria-hidden="true"><i></i></span>
+      <span class="brand-txt">
+        <b>경품 레이더</b>
+        <em>GIVEAWAY RADAR</em>
+      </span>
+    </a>
+    <a class="hub" href="https://yougyeom0-blip.github.io/jangbaguni/" target="_blank" rel="noopener">
+      <span class="hub-ico" aria-hidden="true">🛒</span>
+      <span>핫딜 허브</span>
+    </a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <p class="hero-kicker"><span class="dot" aria-hidden="true"></span>오늘 <b id="heroDate">—</b> 기준</p>
+    <h1 id="heroTitle">오늘 놓치면<br /><span class="accent">사라지는 경품</span>만 모았습니다</h1>
+    <p class="hero-sub">회원가입·본인인증 없이 응모할 수 있는 설문·퀴즈 이벤트를 매일 훑어 정리합니다. 마감이 가까운 순서로 확인하고, 마음에 드는 건 버튼 한 번으로 바로 응모하세요.</p>
+
+    <dl class="stats">
+      <div class="stat stat-hot">
+        <dt>오늘 마감</dt>
+        <dd><b id="statToday">—</b><span>건</span></dd>
+      </div>
+      <div class="stat">
+        <dt>이번 주 마감</dt>
+        <dd><b id="statWeek">—</b><span>건</span></dd>
+      </div>
+      <div class="stat">
+        <dt>진행 중 전체</dt>
+        <dd><b id="statAll">—</b><span>건</span></dd>
+      </div>
+      <div class="stat stat-free">
+        <dt>로그인 불필요</dt>
+        <dd><b id="statFree">—</b><span>건</span></dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="board" aria-labelledby="boardTitle">
+    <div class="board-head">
+      <h2 id="boardTitle">진행 중인 이벤트</h2>
+      <p class="updated" id="updated">불러오는 중…</p>
+    </div>
+
+    <div class="controls">
+      <div class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="6.5" /><path d="m16.1 16.1 4.2 4.2" />
+        </svg>
+        <input id="q" type="search" inputmode="search" autocomplete="off"
+               placeholder="이벤트명·경품·기관으로 찾기" aria-label="이벤트 검색" />
+        <button class="clear" id="qClear" type="button" aria-label="검색어 지우기" hidden>✕</button>
+      </div>
+
+      <div class="row2">
+        <div class="chips" id="filters" role="group" aria-label="필터">
+          <button class="chip is-on" type="button" data-f="all">전체 <b data-c="all">0</b></button>
+          <button class="chip" type="button" data-f="today">오늘 마감 <b data-c="today">0</b></button>
+          <button class="chip" type="button" data-f="week">이번 주 <b data-c="week">0</b></button>
+          <button class="chip" type="button" data-f="free">로그인 불필요 <b data-c="free">0</b></button>
+          <button class="chip" type="button" data-f="survey">설문 <b data-c="survey">0</b></button>
+          <button class="chip" type="button" data-f="quiz">퀴즈 <b data-c="quiz">0</b></button>
+          <button class="chip" type="button" data-f="etc">투표·참여 <b data-c="etc">0</b></button>
+        </div>
+
+        <label class="sort">
+          <span class="sr">정렬</span>
+          <select id="sort" aria-label="정렬 기준">
+            <option value="dday">마감 임박순</option>
+            <option value="winners">당첨 인원 많은 순</option>
+            <option value="new">최근 등록순</option>
+          </select>
+        </label>
+      </div>
+    </div>
+
+    <p class="result" id="result" aria-live="polite"></p>
+    <ul class="cards" id="list"></ul>
+
+    <div class="empty" id="empty" hidden>
+      <p class="empty-ico" aria-hidden="true">📡</p>
+      <p class="empty-t">조건에 맞는 이벤트가 없습니다</p>
+      <p class="empty-s">검색어를 바꾸거나 필터를 ‘전체’로 돌려보세요.</p>
+      <button class="empty-btn" type="button" id="reset">필터 초기화</button>
+    </div>
+
+    <p class="load-error" id="loadError" hidden>
+      목록을 불러오지 못했습니다. 잠시 후 새로고침해 주세요.
+    </p>
+  </section>
+
+  <section class="hubcard" aria-label="장바구니털이범 핫딜 허브">
+    <div>
+      <p class="hubcard-k">함께 보면 좋은</p>
+      <p class="hubcard-t">장바구니털이범 · 오늘의 핫딜</p>
+      <p class="hubcard-s">쇼츠에서 본 그 상품, 번호만 누르면 쿠팡·토스로 바로 이동합니다.</p>
+    </div>
+    <a class="hubcard-btn" href="https://yougyeom0-blip.github.io/jangbaguni/" target="_blank" rel="noopener">핫딜 보러가기 →</a>
+  </section>
+
+  <footer class="foot">
+    <p class="foot-brand"><span class="radar small" aria-hidden="true"><i></i></span> 경품 레이더</p>
+    <p>각 이벤트는 주최 기관이 공개한 정보를 정리한 것입니다. 응모 전 <b>주최 측의 마감일·경품·개인정보 수집 동의</b>를 꼭 확인하세요. 사정에 따라 조기 마감될 수 있습니다.</p>
+    <p class="foot-meta"><span id="footCount">—</span> · <span id="footDate">—</span> 갱신</p>
+  </footer>
+</main>
+
+<script src="./app.js" defer></script>
+</body>
+</html>

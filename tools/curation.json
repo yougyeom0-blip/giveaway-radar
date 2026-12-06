@@ -1,0 +1,5 @@
+{
+  "_note": "build_events.py 수동 보정. 키는 응모 URL(전체 또는 일부 문자열)이며, 규칙 자동 분류보다 우선합니다. hidden 에 넣으면 공개 목록에서 빠집니다.",
+  "hidden": [],
+  "overrides": {}
+}
