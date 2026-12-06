@@ -119,6 +119,29 @@ def url_key(url: str) -> str:
     return "url:" + re.sub(r"[?#].*$", "", u).rstrip("/")
 
 
+def resolve_gle(url: str) -> str | None:
+    """forms.gle 단축 링크를 실제 구글폼 ID로 풀어 본다(중복 판별용)."""
+    import urllib.error
+    import urllib.request
+
+    class NoRedirect(urllib.request.HTTPRedirectHandler):
+        def redirect_request(self, *a, **k):
+            return None
+
+    opener = urllib.request.build_opener(NoRedirect)
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    try:
+        opener.open(req, timeout=12)
+        return None
+    except urllib.error.HTTPError as e:
+        loc = e.headers.get("Location")
+    except Exception:
+        return None
+    if not loc:
+        return None
+    return url_key(loc) if "docs.google.com/forms" in loc else None
+
+
 def platform_bucket(platform: str) -> str:
     p = clean(platform)
     if "네이버" in p:
@@ -200,6 +223,10 @@ def main() -> None:
             continue
 
         key = url_key(url)
+        if key.startswith("gle:") and resolve_gle:
+            resolved = resolve_gle(url)
+            if resolved:
+                key = resolved
         if any(h in url for h in hidden):
             skipped["hidden"] += 1
             continue

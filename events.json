@@ -1,8 +1,8 @@
 {
  "site": "경품 레이더",
- "generatedAt": "2026-12-06T10:49:55+09:00",
+ "generatedAt": "2026-12-06T10:54:48+09:00",
  "today": "2026-12-06",
- "count": 144,
+ "count": 142,
  "events": [
   {
    "id": 93,
@@ -432,19 +432,6 @@
    "winners": 15,
    "needsLogin": false,
    "url": "https://docs.google.com/forms/d/1BxmpDXwsSrOq4WCfYMgn-6R1e6c7kE7f7T9TMTLTxt4/viewform"
-  },
-  {
-   "id": 166,
-   "title": "경북나드리 경북 웰니스 관광지 투표 이벤트",
-   "prize": "에어팟 프로 3세대 1명·올리브영 5만원 4명·신세계 1만원 10명·네이버페이 1만원 10명",
-   "platform": "구글폼",
-   "category": "vote",
-   "categoryLabel": "투표",
-   "deadline": "2026-12-07",
-   "deadlineTime": "",
-   "winners": 10,
-   "needsLogin": false,
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfEzlZFCkiqzl-9BRS-QgPaFkbbHxMcVbRbDKQxnnoXvSMxkA/viewform"
   },
   {
    "id": 145,
@@ -1615,19 +1602,6 @@
    "winners": 300,
    "needsLogin": false,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ/viewform"
-  },
-  {
-   "id": 94,
-   "title": "2026년도 성평등가족부 대표 누리집 이용만족도 조사",
-   "prize": "커피·제과상품권 1만원권 300명",
-   "platform": "구글폼",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "winners": 300,
-   "needsLogin": false,
-   "url": "https://forms.gle/qBqAYrDdLrEm7ANK9"
   },
   {
    "id": 177,
