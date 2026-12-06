@@ -45,6 +45,7 @@ body {
   font-size: 15px;
   line-height: 1.5;
   letter-spacing: -0.01em;
+  word-break: keep-all;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -306,8 +307,12 @@ body {
 .badge.dday.hot { background: var(--hot); color: #fff; box-shadow: 0 4px 12px -6px rgba(194, 53, 32, .8); }
 .badge.dday.soon { background: var(--soon-soft); color: #8d5a10; }
 .badge.plat {
-  background: transparent; color: var(--ink-3); font-weight: 600;
+  background: transparent; color: var(--ink-2); font-weight: 600;
   border: 1px solid var(--line); padding: 3px 8px;
+}
+.badge.plat .cat {
+  font-style: normal; font-weight: 500; color: var(--ink-3);
+  margin-left: 5px; padding-left: 6px; border-left: 1px solid var(--line);
 }
 .badge.login {
   background: var(--calm-soft); color: #38624c; font-weight: 700;
@@ -425,6 +430,8 @@ body {
   .card { padding: 14px 14px 12px; border-radius: 16px; }
   .cards { grid-template-columns: 1fr; gap: 10px; }
   .row2 { flex-direction: column; align-items: stretch; gap: 9px; }
+  .chips { flex-wrap: wrap; overflow: visible; }
+  .chip { font-size: 12.5px; padding: 7px 11px; }
   .sort select { width: 100%; }
   .card:hover { transform: none; }
 }

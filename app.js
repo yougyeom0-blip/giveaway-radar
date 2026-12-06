@@ -97,7 +97,7 @@
 
     const badges = [
       `<span class="badge dday${hot ? " hot" : soon ? " soon" : ""}">${ddayLabel(n)}</span>`,
-      `<span class="badge plat">${esc(ev.platform)}</span>`,
+      `<span class="badge plat">${esc(ev.platform)}<i class="cat">${esc(ev.categoryLabel)}</i></span>`,
     ];
     if (!ev.needsLogin) badges.push(`<span class="badge login">로그인 없이</span>`);
     if (isNew) badges.push(`<span class="badge new">NEW</span>`);
