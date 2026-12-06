@@ -5,8 +5,8 @@ set -euo pipefail
 
 cd "$(dirname "$0")/.."
 LEDGER="${1:-../경품응모_장부.csv}"
-NAME="yougyeom0-blip"
-EMAIL="yougyeom0@gmail.com"
+NAME="장바구니털이범"
+EMAIL="yougyeom0-blip@users.noreply.github.com"
 
 python3 tools/build_events.py --ledger "$LEDGER" --out events.json
 
