@@ -28,12 +28,15 @@
 ## 갱신 방법
 
 ```bash
-# 1) 워크스페이스의 장부에서 공개용 데이터 생성
-python3 tools/build_events.py \
-  --ledger ../경품응모_장부.csv \
-  --out events.json
+# 워크스페이스 장부에서 공개용 데이터를 만들고 바로 배포까지
+./tools/refresh.sh                      # 기본: ../경품응모_장부.csv
+tools/refresh.sh /경로/장부.csv          # 다른 장부를 쓸 때
+```
 
-# 2) 확인 후 배포
+수동으로 하려면:
+
+```bash
+python3 tools/build_events.py --ledger ../경품응모_장부.csv --out events.json
 git add -A && git commit -m "data: refresh events" && git push
 ```
 
