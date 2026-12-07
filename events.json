@@ -1,8 +1,8 @@
 {
  "site": "경품 레이더",
- "generatedAt": "2026-12-08T03:28:34+09:00",
+ "generatedAt": "2026-12-08T08:04:27+09:00",
  "today": "2026-12-08",
- "count": 1459,
+ "count": 1444,
  "mode": "external",
  "sources": [
   {
@@ -12,7 +12,7 @@
    "count": 148,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-08T03:28:30+09:00",
+   "fetchedAt": "2026-12-08T08:04:24+09:00",
    "mergedCount": 123
   },
   {
@@ -22,7 +22,7 @@
    "count": 50,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-08T03:28:30+09:00",
+   "fetchedAt": "2026-12-08T08:04:24+09:00",
    "mergedCount": 43
   },
   {
@@ -32,18 +32,18 @@
    "count": 106,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-08T03:28:30+09:00",
+   "fetchedAt": "2026-12-08T08:04:24+09:00",
    "mergedCount": 81
   },
   {
    "id": "moapick",
    "name": "모아픽",
    "home": "https://moapick24.com/",
-   "count": 331,
+   "count": 335,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-08T03:28:30+09:00",
-   "mergedCount": 300
+   "fetchedAt": "2026-12-08T08:04:24+09:00",
+   "mergedCount": 301
   },
   {
    "id": "rewardrank",
@@ -52,7 +52,7 @@
    "count": 134,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-08T03:28:30+09:00",
+   "fetchedAt": "2026-12-08T08:04:24+09:00",
    "mergedCount": 122
   },
   {
@@ -62,18 +62,18 @@
    "count": 60,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-08T03:28:30+09:00",
-   "mergedCount": 16
+   "fetchedAt": "2026-12-08T08:04:24+09:00",
+   "mergedCount": 23
   },
   {
    "id": "zzalzzal",
    "name": "짤짤보드",
    "home": "https://zzalzzalboard.xyz/",
-   "count": 922,
+   "count": 932,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-08T03:28:30+09:00",
-   "mergedCount": 740
+   "fetchedAt": "2026-12-08T08:04:24+09:00",
+   "mergedCount": 748
   },
   {
    "id": "ssalmeok",
@@ -82,7 +82,7 @@
    "count": 85,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-08T03:28:30+09:00",
+   "fetchedAt": "2026-12-08T08:04:24+09:00",
    "mergedCount": 74
   },
   {
@@ -92,7 +92,7 @@
    "count": 19,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-08T03:28:30+09:00",
+   "fetchedAt": "2026-12-08T08:04:24+09:00",
    "mergedCount": 17
   },
   {
@@ -102,61 +102,61 @@
    "count": 170,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-08T03:28:30+09:00",
+   "fetchedAt": "2026-12-08T08:04:24+09:00",
    "mergedCount": 155
   },
   {
    "id": "freeticket",
    "name": "프리티켓",
    "home": "https://freeticket.co.kr/",
-   "count": 183,
+   "count": 153,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-08T03:28:30+09:00",
-   "mergedCount": 165
+   "fetchedAt": "2026-12-08T08:04:24+09:00",
+   "mergedCount": 140
   }
  ],
  "counts": {
   "conditions": {
-   "direct": 466,
+   "direct": 471,
    "login": 101,
-   "sns": 839,
+   "sns": 820,
    "identity": 11,
-   "app": 12,
+   "app": 11,
    "purchase": 30
   },
   "platforms": {
    "X(트위터)": 57,
    "네이버폼": 92,
-   "인스타그램": 502,
-   "자체사이트": 523,
-   "구글폼": 89,
+   "인스타그램": 504,
+   "자체사이트": 526,
+   "구글폼": 90,
    "유튜브": 41,
    "네이버블로그": 9,
    "모아폼": 2,
-   "응모처 미확인": 137,
+   "응모처 미확인": 116,
    "페이스북": 1,
    "스모어폼": 3,
    "카카오톡": 3
   },
   "sources": {
-   "zzalzzal": 740,
+   "zzalzzal": 748,
    "ssalmeok": 74,
    "ddalkak": 123,
    "rewardrank": 122,
    "yeokdaega": 81,
-   "hanpun": 43,
    "lalatap": 17,
    "eventro": 155,
-   "moapick": 300,
-   "eventhouse": 16,
-   "freeticket": 165
+   "moapick": 301,
+   "eventhouse": 23,
+   "hanpun": 43,
+   "freeticket": 140
   }
  },
  "dropped": {
-  "noEntry": 14,
-  "notice": 10,
-  "dupMerged": 563
+  "noEntry": 26,
+  "notice": 12,
+  "dupMerged": 547
  },
  "events": [
   {
@@ -258,7 +258,6 @@
     "ddalkak",
     "rewardrank",
     "yeokdaega",
-    "hanpun",
     "zzalzzal",
     "ssalmeok",
     "lalatap",
@@ -270,7 +269,6 @@
     "딸깍",
     "리워드랭크",
     "오늘역대가",
-    "한푼줍줍",
     "짤짤보드",
     "쌀먹냥",
     "줍줍노트",
@@ -12055,13 +12053,15 @@
     "ddalkak",
     "zzalzzal",
     "eventro",
-    "moapick"
+    "moapick",
+    "eventhouse"
    ],
    "sourceNames": [
     "딸깍",
     "짤짤보드",
     "이벤트로",
-    "모아픽"
+    "모아픽",
+    "이벤트하우스"
    ],
    "sourceUrl": "https://ddalkak.work/events/koica-sns-survey-2612",
    "estMinutes": 5,
@@ -13720,52 +13720,6 @@
    "agentForbidden": false
   },
   {
-   "id": "600545e12f",
-   "key": "title:k핸드메이드페어초대권및유리공예선물",
-   "title": "K-핸드메이드페어 초대권 및 유리공예 선물",
-   "host": "스텔스튜디오신규",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "총 10명 — 초대권과 유리공예 선물",
-   "prizes": [
-    {
-     "name": "총 10명 — 초대권과 유리공예 선물",
-     "winners": 10
-    }
-   ],
-   "winners": 10,
-   "deadline": "2026-12-10",
-   "deadlineTime": "18:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "스텔스튜디오 부스 방문이 가능한 사람만 선물 수령 가능",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%EC%8A%A4%ED%85%94%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4-k-%ED%95%B8%EB%93%9C%EB%A9%94%EC%9D%B4%EB%93%9C%ED%8E%98%EC%96%B4-%EC%B4%88%EB%8C%80%EA%B6%8C-%EB%B0%8F-%EC%9C%A0%EB%A6%AC%EA%B3%B5%EC%98%88-%EC%84%A0%EB%AC%BC-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%EC%8A%A4%ED%85%94%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4-k-%ED%95%B8%EB%93%9C%EB%A9%94%EC%9D%B4%EB%93%9C%ED%8E%98%EC%96%B4-%EC%B4%88%EB%8C%80%EA%B6%8C-%EB%B0%8F-%EC%9C%A0%EB%A6%AC%EA%B3%B5%EC%98%88-%EC%84%A0%EB%AC%BC-202612/",
-   "estMinutes": 5,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
    "id": "9749d1ba2a",
    "key": "insta:DgewdYWEd96",
    "title": "광동 V라인 숨은 브이 찾기 댓글 이벤트",
@@ -14093,6 +14047,56 @@
     "짤짤보드"
    ],
    "sourceUrl": "https://www.instagram.com/reel/DghOfnqBXad/",
+   "estMinutes": null,
+   "addedAt": null,
+   "agentForbidden": false
+  },
+  {
+   "id": "4ba1edde2f",
+   "key": "insta:DgpDvmHowIp",
+   "title": "샤오미 클립 이어폰 댓글 이벤트",
+   "host": "샤오미 코리아",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "Xiaomi 클립 이어폰(색상 랜덤) (2명) / 스타벅스 아메리카노 기프티콘 (5명)",
+   "prizes": [
+    {
+     "name": "Xiaomi 클립 이어폰(색상 랜덤)",
+     "winners": 2
+    },
+    {
+     "name": "스타벅스 아메리카노 기프티콘",
+     "winners": 5
+    }
+   ],
+   "winners": 5,
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "entryUrl": "https://www.instagram.com/p/DgpDvmHowIp/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "zzalzzal"
+   ],
+   "sourceNames": [
+    "짤짤보드"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DgpDvmHowIp/",
    "estMinutes": null,
    "addedAt": null,
    "agentForbidden": false
@@ -16724,52 +16728,6 @@
    "agentForbidden": false
   },
   {
-   "id": "9ab9c8dc0b",
-   "key": "title:네이버페이1만원권",
-   "title": "네이버페이 1만원권",
-   "host": "용산구청신규",
-   "category": "coupon",
-   "categoryLabel": "쿠폰",
-   "prize": "총 91명 — 네이버페이 10만원권 1명, 네이버페이 1만원권 90명",
-   "prizes": [
-    {
-     "name": "총 91명 — 네이버페이 10만원권 1명, 네이버페이 1만원권 90명",
-     "winners": 91
-    }
-   ],
-   "winners": 240,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "기존 구독자도 참여 가능, 허위 인증 시 당첨 취소",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%EC%9A%A9%EC%82%B0%EA%B5%AC%EC%B2%AD-%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4-1%EB%A7%8C%EC%9B%90%EA%B6%8C-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%EC%9A%A9%EC%82%B0%EA%B5%AC%EC%B2%AD-%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4-1%EB%A7%8C%EC%9B%90%EA%B6%8C-202612/",
-   "estMinutes": 10,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
    "id": "69bd4b86ba",
    "key": "url:naver.me/GCJZzJsN",
    "title": "2027년 지역사회 통합건강증진사업 주민 건강요구도 설문조사",
@@ -17006,52 +16964,6 @@
    ],
    "sourceUrl": "https://rewardrank.co.kr/events/event-a40af695fc8edf29cbabb5fb",
    "estMinutes": null,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "699d15e5a5",
-   "key": "title:5천원상당커피기프티콘",
-   "title": "5천 원 상당 커피 기프티콘",
-   "host": "한국잡월드신규",
-   "category": "coupon",
-   "categoryLabel": "쿠폰",
-   "prize": "총 160명 — 5천 원 상당 커피 기프티콘 160명 (추첨)",
-   "prizes": [
-    {
-     "name": "총 160명 — 5천 원 상당 커피 기프티콘 160명 (추첨)",
-     "winners": 160
-    }
-   ],
-   "winners": 160,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "한국잡월드 이용객 및 일반 국민 누구나",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%ED%95%9C%EA%B5%AD%EC%9E%A1%EC%9B%94%EB%93%9C-5%EC%B2%9C-%EC%9B%90-%EC%83%81%EB%8B%B9-%EC%BB%A4%ED%94%BC-%EA%B8%B0%ED%94%84%ED%8B%B0%EC%BD%98-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%ED%95%9C%EA%B5%AD%EC%9E%A1%EC%9B%94%EB%93%9C-5%EC%B2%9C-%EC%9B%90-%EC%83%81%EB%8B%B9-%EC%BB%A4%ED%94%BC-%EA%B8%B0%ED%94%84%ED%8B%B0%EC%BD%98-202612/",
-   "estMinutes": 2,
    "addedAt": null,
    "agentForbidden": false
   },
@@ -17525,98 +17437,6 @@
    "agentForbidden": false
   },
   {
-   "id": "7fb07eec49",
-   "key": "title:커피기프티콘등100명증정",
-   "title": "커피 기프티콘 등 100명 증정",
-   "host": "주택도시보증공사(HUG)신규",
-   "category": "coupon",
-   "categoryLabel": "쿠폰",
-   "prize": "총 100명 — 추첨 커피 기프티콘(5,000원 상당) 100명",
-   "prizes": [
-    {
-     "name": "총 100명 — 추첨 커피 기프티콘(5,000원 상당) 100명",
-     "winners": 100
-    }
-   ],
-   "winners": 100,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "대한민국 국민 누구나",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%EC%A3%BC%ED%83%9D%EB%8F%84%EC%8B%9C%EB%B3%B4%EC%A6%9D%EA%B3%B5%EC%82%AChug-%EC%BB%A4%ED%94%BC-%EA%B8%B0%ED%94%84%ED%8B%B0%EC%BD%98-%EB%93%B1-100%EB%AA%85-%EC%A6%9D%EC%A0%95-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%EC%A3%BC%ED%83%9D%EB%8F%84%EC%8B%9C%EB%B3%B4%EC%A6%9D%EA%B3%B5%EC%82%AChug-%EC%BB%A4%ED%94%BC-%EA%B8%B0%ED%94%84%ED%8B%B0%EC%BD%98-%EB%93%B1-100%EB%AA%85-%EC%A6%9D%EC%A0%95-202612/",
-   "estMinutes": 5,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "687e9724c2",
-   "key": "title:투썸플레이스아메리카노",
-   "title": "투썸플레이스 아메리카노",
-   "host": "경기도주거복지센터신규",
-   "category": "coupon",
-   "categoryLabel": "쿠폰",
-   "prize": "총 20명 — 투썸플레이스 HOT 아메리카노R 20명",
-   "prizes": [
-    {
-     "name": "총 20명 — 투썸플레이스 HOT 아메리카노R 20명",
-     "winners": 20
-    }
-   ],
-   "winners": 100,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "공식 페이지에서 확인해 주세요",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%EA%B2%BD%EA%B8%B0%EB%8F%84%EC%A3%BC%EA%B1%B0%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0-%ED%88%AC%EC%8D%B8%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4-%EC%95%84%EB%A9%94%EB%A6%AC%EC%B9%B4%EB%85%B8-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%EA%B2%BD%EA%B8%B0%EB%8F%84%EC%A3%BC%EA%B1%B0%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0-%ED%88%AC%EC%8D%B8%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4-%EC%95%84%EB%A9%94%EB%A6%AC%EC%B9%B4%EB%85%B8-202612/",
-   "estMinutes": 5,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
    "id": "e4b6ac9054",
    "key": "insta:Df4gzlytIrC",
    "title": "한국장애인개발원 공식 챌린지 뮤직비디오 리포스트 이벤트",
@@ -17941,52 +17761,6 @@
    "sourceUrl": "https://ssalmeok.net/e/20261211-3f6ba95bea/",
    "estMinutes": null,
    "addedAt": "2026-11-26",
-   "agentForbidden": false
-  },
-  {
-   "id": "9a03f2251b",
-   "key": "title:배달의민족상품권30000원",
-   "title": "배달의 민족 상품권 30,000원",
-   "host": "현대자동차 (현대 제네시스 셀렉션)신규",
-   "category": "coupon",
-   "categoryLabel": "쿠폰",
-   "prize": "총 5명 — 배달의 민족 상품권 30,000원 5명 추첨, 친구 가입 시 양측 구독 5,000원 할인쿠폰 자동 발급, 첫 구독 시 양측 50,000원 할인쿠폰 자동 발급",
-   "prizes": [
-    {
-     "name": "총 5명 — 배달의 민족 상품권 30,000원 5명 추첨, 친구 가입 시 양측 구독 5,000원 할인쿠폰 자동 발급, 첫 구독 시 양측 50,000원 할인쿠폰 자동 발급",
-     "winners": 5
-    }
-   ],
-   "winners": 50,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "app",
-   "conditionLabel": "앱 설치 필요",
-   "platform": "youtube",
-   "platformLabel": "유튜브",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": true,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "현대 제네시스 셀렉션 친구초대 이벤트 참여 회원",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8-%ED%98%84%EB%8C%80-%EC%A0%9C%EB%84%A4%EC%8B%9C%EC%8A%A4-%EC%85%80%EB%A0%89%EC%85%98-%EB%B0%B0%EB%8B%AC%EC%9D%98-%EB%AF%BC%EC%A1%B1-%EC%83%81%ED%92%88%EA%B6%8C-30000%EC%9B%90-202611/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8-%ED%98%84%EB%8C%80-%EC%A0%9C%EB%84%A4%EC%8B%9C%EC%8A%A4-%EC%85%80%EB%A0%89%EC%85%98-%EB%B0%B0%EB%8B%AC%EC%9D%98-%EB%AF%BC%EC%A1%B1-%EC%83%81%ED%92%88%EA%B6%8C-30000%EC%9B%90-202611/",
-   "estMinutes": 15,
-   "addedAt": null,
    "agentForbidden": false
   },
   {
@@ -18412,6 +18186,52 @@
    "agentForbidden": false
   },
   {
+   "id": "62382949ae",
+   "key": "url:ko.research.net/r/artmore",
+   "title": "예술경영지원센터 아트모아 만족도 조사 EVENT",
+   "host": "예술경영지원센터",
+   "category": "other",
+   "categoryLabel": "기타",
+   "prize": "투썸플레이스 떠먹는 아박+아메리카노 R (40명)",
+   "prizes": [
+    {
+     "name": "투썸플레이스 떠먹는 아박+아메리카노 R",
+     "winners": 40
+    }
+   ],
+   "winners": 40,
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "own_site",
+   "platformLabel": "자체사이트",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "entryUrl": "https://ko.research.net/r/artmore",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "zzalzzal"
+   ],
+   "sourceNames": [
+    "짤짤보드"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DgoqG6BMTpI/",
+   "estMinutes": null,
+   "addedAt": null,
+   "agentForbidden": false
+  },
+  {
    "id": "5aa29cbb7d",
    "key": "url:youtube.com/watch?v=hmUxmksVwUc",
    "title": "청렴 응원 메시지 댓글",
@@ -18548,144 +18368,6 @@
    ],
    "sourceUrl": "https://www.instagram.com/p/DgW01r6GKxs/",
    "estMinutes": null,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "0b8817c348",
-   "key": "title:음료기프티콘",
-   "title": "음료 기프티콘",
-   "host": "GKL사회공헌재단신규",
-   "category": "coupon",
-   "categoryLabel": "쿠폰",
-   "prize": "총 30명 — 인스타그램 10명, 페이스북 10명, 유튜브 10명 음료 기프티콘",
-   "prizes": [
-    {
-     "name": "총 30명 — 인스타그램 10명, 페이스북 10명, 유튜브 10명 음료 기프티콘",
-     "winners": 30
-    }
-   ],
-   "winners": 30,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "공식 페이지에서 확인해 주세요",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/gkl%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C%EC%9E%AC%EB%8B%A8-%EC%9D%8C%EB%A3%8C-%EA%B8%B0%ED%94%84%ED%8B%B0%EC%BD%98-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/gkl%EC%82%AC%ED%9A%8C%EA%B3%B5%ED%97%8C%EC%9E%AC%EB%8B%A8-%EC%9D%8C%EB%A3%8C-%EA%B8%B0%ED%94%84%ED%8B%B0%EC%BD%98-202612/",
-   "estMinutes": 5,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "61311ac36d",
-   "key": "title:만년다이어리",
-   "title": "만년 다이어리",
-   "host": "매경출판신규",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "총 27명 — 만년 다이어리 27명",
-   "prizes": [
-    {
-     "name": "총 27명 — 만년 다이어리 27명",
-     "winners": 27
-    }
-   ],
-   "winners": 27,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "공식 페이지에서 확인해 주세요",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%EB%A7%A4%EA%B2%BD%EC%B6%9C%ED%8C%90-%EB%A7%8C%EB%85%84-%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%EB%A7%A4%EA%B2%BD%EC%B6%9C%ED%8C%90-%EB%A7%8C%EB%85%84-%EB%8B%A4%EC%9D%B4%EC%96%B4%EB%A6%AC-202612/",
-   "estMinutes": 3,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "e816c8580e",
-   "key": "title:배달의민족모바일상품권5천원",
-   "title": "배달의 민족 모바일 상품권 5천원",
-   "host": "온비드신규",
-   "category": "coupon",
-   "categoryLabel": "쿠폰",
-   "prize": "총 20명 — 배달의 민족 모바일 상품권 5천원 20명",
-   "prizes": [
-    {
-     "name": "총 20명 — 배달의 민족 모바일 상품권 5천원 20명",
-     "winners": 20
-    }
-   ],
-   "winners": 20,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "공식 페이지에서 확인해 주세요",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%EC%98%A8%EB%B9%84%EB%93%9C-%EB%B0%B0%EB%8B%AC%EC%9D%98-%EB%AF%BC%EC%A1%B1-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%83%81%ED%92%88%EA%B6%8C-5%EC%B2%9C%EC%9B%90-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%EC%98%A8%EB%B9%84%EB%93%9C-%EB%B0%B0%EB%8B%AC%EC%9D%98-%EB%AF%BC%EC%A1%B1-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%83%81%ED%92%88%EA%B6%8C-5%EC%B2%9C%EC%9B%90-202612/",
-   "estMinutes": 5,
    "addedAt": null,
    "agentForbidden": false
   },
@@ -18961,26 +18643,30 @@
    "agentForbidden": false
   },
   {
-   "id": "36d11da903",
-   "key": "title:오드퍼퓸디스커버리3종세트",
-   "title": "오 드 퍼퓸 디스커버리 3종 세트",
-   "host": "usul.official (RO 우슬)신규",
+   "id": "2eeb4326a5",
+   "key": "insta:DgooNibhy5F",
+   "title": "학교안전 소원트리 EVENT",
+   "host": "학교안전공제중앙회",
    "category": "other",
    "categoryLabel": "기타",
-   "prize": "총 15명 — 오 드 퍼퓸 디스커버리 3종 세트 15명",
+   "prize": "투썸플레이스 떠먹는 티라미수+아메리카노 기프티콘 (15명) / 굽네치킨 고추바사삭+콜라 기프티콘(베스트 소원) (5명)",
    "prizes": [
     {
-     "name": "총 15명 — 오 드 퍼퓸 디스커버리 3종 세트 15명",
+     "name": "투썸플레이스 떠먹는 티라미수+아메리카노 기프티콘",
      "winners": 15
+    },
+    {
+     "name": "굽네치킨 고추바사삭+콜라 기프티콘(베스트 소원)",
+     "winners": 5
     }
    ],
    "winners": 15,
    "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
+   "deadlineTime": "",
    "condition": "sns",
    "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
    "requires": {
     "login": false,
     "sns": true,
@@ -18989,112 +18675,20 @@
     "captcha": false,
     "purchase": false
    },
-   "eligibility": "비공개 계정은 참여 제한 가능",
+   "eligibility": "",
    "region": "",
    "subregion": "",
    "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/usulofficial-ro-%EC%9A%B0%EC%8A%AC-%EC%98%A4-%EB%93%9C-%ED%8D%BC%ED%93%B8-%EB%94%94%EC%8A%A4%EC%BB%A4%EB%B2%84%EB%A6%AC-3%EC%A2%85-%EC%84%B8%ED%8A%B8-202612/",
-   "entryLabel": "프리티켓에서 보기",
+   "entryUrl": "https://www.instagram.com/p/DgooNibhy5F/",
+   "entryLabel": "바로 응모",
    "sources": [
-    "freeticket"
+    "zzalzzal"
    ],
    "sourceNames": [
-    "프리티켓"
+    "짤짤보드"
    ],
-   "sourceUrl": "https://freeticket.co.kr/deal/usulofficial-ro-%EC%9A%B0%EC%8A%AC-%EC%98%A4-%EB%93%9C-%ED%8D%BC%ED%93%B8-%EB%94%94%EC%8A%A4%EC%BB%A4%EB%B2%84%EB%A6%AC-3%EC%A2%85-%EC%84%B8%ED%8A%B8-202612/",
-   "estMinutes": 2,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "a20413737e",
-   "key": "title:es500e3박4일시승권",
-   "title": "ES 500e 3박 4일 시승권",
-   "host": "렉서스코리아신규",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "총 11명 — 1등 ES 500e 3박 4일 시승권 1명, 2등 블루보틀 머그컵 10명",
-   "prizes": [
-    {
-     "name": "총 11명 — 1등 ES 500e 3박 4일 시승권 1명, 2등 블루보틀 머그컵 10명",
-     "winners": 11
-    }
-   ],
-   "winners": 11,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "만 26세 이상, 운전 경력 3년 이상 운전면허 소지자, 공개 계정만 응모 가능, 1등 당첨 시 미션 콘텐츠 활용 동의 필요",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%EB%A0%89%EC%84%9C%EC%8A%A4%EC%BD%94%EB%A6%AC%EC%95%84-es-500e-3%EB%B0%95-4%EC%9D%BC-%EC%8B%9C%EC%8A%B9%EA%B6%8C-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%EB%A0%89%EC%84%9C%EC%8A%A4%EC%BD%94%EB%A6%AC%EC%95%84-es-500e-3%EB%B0%95-4%EC%9D%BC-%EC%8B%9C%EC%8A%B9%EA%B6%8C-202612/",
-   "estMinutes": 3,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "86d53e355c",
-   "key": "title:bbq자메이카통다리콜라125l",
-   "title": "BBQ 자메이카통다리+콜라 1.25L",
-   "host": "FAO 한국협회신규",
-   "category": "coupon",
-   "categoryLabel": "쿠폰",
-   "prize": "총 10명 — BBQ 자메이카통다리+콜라 1.25L 10명 (정답자 중 추첨)",
-   "prizes": [
-    {
-     "name": "총 10명 — BBQ 자메이카통다리+콜라 1.25L 10명 (정답자 중 추첨)",
-     "winners": 10
-    }
-   ],
-   "winners": 10,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "공식 페이지에서 확인해 주세요",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/fao-%ED%95%9C%EA%B5%AD%ED%98%91%ED%9A%8C-bbq-%EC%9E%90%EB%A9%94%EC%9D%B4%EC%B9%B4%ED%86%B5%EB%8B%A4%EB%A6%AC%EC%BD%9C%EB%9D%BC-125l-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/fao-%ED%95%9C%EA%B5%AD%ED%98%91%ED%9A%8C-bbq-%EC%9E%90%EB%A9%94%EC%9D%B4%EC%B9%B4%ED%86%B5%EB%8B%A4%EB%A6%AC%EC%BD%9C%EB%9D%BC-125l-202612/",
-   "estMinutes": 5,
+   "sourceUrl": "https://www.instagram.com/p/DgooNibhy5F/",
+   "estMinutes": null,
    "addedAt": null,
    "agentForbidden": false
   },
@@ -19191,144 +18785,6 @@
    "agentForbidden": false
   },
   {
-   "id": "5effbcd861",
-   "key": "title:메가mgc커피아메리카노1잔",
-   "title": "메가MGC커피 아메리카노(HOT) 1잔",
-   "host": "아노르신규",
-   "category": "coupon",
-   "categoryLabel": "쿠폰",
-   "prize": "총 10명 — 아메리카노(HOT) 1잔",
-   "prizes": [
-    {
-     "name": "총 10명 — 아메리카노(HOT) 1잔",
-     "winners": 10
-    }
-   ],
-   "winners": 10,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "공식 페이지에서 확인해 주세요",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%EC%95%84%EB%85%B8%EB%A5%B4-%EB%A9%94%EA%B0%80mgc%EC%BB%A4%ED%94%BC-%EC%95%84%EB%A9%94%EB%A6%AC%EC%B9%B4%EB%85%B8hot-1%EC%9E%94-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%EC%95%84%EB%85%B8%EB%A5%B4-%EB%A9%94%EA%B0%80mgc%EC%BB%A4%ED%94%BC-%EC%95%84%EB%A9%94%EB%A6%AC%EC%B9%B4%EB%85%B8hot-1%EC%9E%94-202612/",
-   "estMinutes": 5,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "70e11e6ccd",
-   "key": "title:산타피규어",
-   "title": "산타 피규어",
-   "host": "so________ok신규",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "총 10명 — 산타 피규어 10개",
-   "prizes": [
-    {
-     "name": "총 10명 — 산타 피규어 10개",
-     "winners": 10
-    }
-   ],
-   "winners": 10,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "공개 계정만 응모 가능, 이벤트 전용 계정 제외, 국내 배송만 가능",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/so________ok-%EC%82%B0%ED%83%80-%ED%94%BC%EA%B7%9C%EC%96%B4-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/so________ok-%EC%82%B0%ED%83%80-%ED%94%BC%EA%B7%9C%EC%96%B4-202612/",
-   "estMinutes": 3,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "521721614a",
-   "key": "title:스타벅스커피쿠폰",
-   "title": "스타벅스 커피 쿠폰",
-   "host": "아로튜드신규",
-   "category": "coupon",
-   "categoryLabel": "쿠폰",
-   "prize": "총 10명 — 스타벅스 커피 쿠폰 10명",
-   "prizes": [
-    {
-     "name": "총 10명 — 스타벅스 커피 쿠폰 10명",
-     "winners": 10
-    }
-   ],
-   "winners": 10,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "공개 계정만 참여 가능",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%EC%95%84%EB%A1%9C%ED%8A%9C%EB%93%9C-%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4-%EC%BB%A4%ED%94%BC-%EC%BF%A0%ED%8F%B0-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%EC%95%84%EB%A1%9C%ED%8A%9C%EB%93%9C-%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4-%EC%BB%A4%ED%94%BC-%EC%BF%A0%ED%8F%B0-202612/",
-   "estMinutes": 3,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
    "id": "daafd3c62e",
    "key": "url:youtube.com/watch?v=Vp8AM8TC8bw",
    "title": "시청 소감 작성하고 네이버페이 받자 이벤트!!",
@@ -19375,98 +18831,6 @@
    "agentForbidden": false
   },
   {
-   "id": "20a8386d22",
-   "key": "title:옥수수수염차라이트500ml1box",
-   "title": "옥수수수염차 라이트 500ml 1BOX",
-   "host": "광동제약 (V라인 옥수수수염차)신규",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "총 10명 — 옥수수수염차 라이트 500ml 1BOX 10명",
-   "prizes": [
-    {
-     "name": "총 10명 — 옥수수수염차 라이트 500ml 1BOX 10명",
-     "winners": 10
-    }
-   ],
-   "winners": 10,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "v_line_official 팔로우 필수",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%EA%B4%91%EB%8F%99%EC%A0%9C%EC%95%BD-v%EB%9D%BC%EC%9D%B8-%EC%98%A5%EC%88%98%EC%88%98%EC%88%98%EC%97%BC%EC%B0%A8-%EC%98%A5%EC%88%98%EC%88%98%EC%88%98%EC%97%BC%EC%B0%A8-%EB%9D%BC%EC%9D%B4%ED%8A%B8-500ml-1box-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%EA%B4%91%EB%8F%99%EC%A0%9C%EC%95%BD-v%EB%9D%BC%EC%9D%B8-%EC%98%A5%EC%88%98%EC%88%98%EC%88%98%EC%97%BC%EC%B0%A8-%EC%98%A5%EC%88%98%EC%88%98%EC%88%98%EC%97%BC%EC%B0%A8-%EB%9D%BC%EC%9D%B4%ED%8A%B8-500ml-1box-202612/",
-   "estMinutes": 2,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "1d25617a8d",
-   "key": "title:위드잇선물꾸러미",
-   "title": "위드잇 선물 꾸러미 (7만 원 상당)",
-   "host": "위드잇신규",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "총 10,010명 — 1만 원 할인쿠폰 1만 명, 선물 꾸러미 10명",
-   "prizes": [
-    {
-     "name": "총 10,010명 — 1만 원 할인쿠폰 1만 명, 선물 꾸러미 10명",
-     "winners": 10010
-    }
-   ],
-   "winners": 10,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "계정당 1회 참여, 중복 참여 제외",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%EC%9C%84%EB%93%9C%EC%9E%87-%EC%9C%84%EB%93%9C%EC%9E%87-%EC%84%A0%EB%AC%BC-%EA%BE%B8%EB%9F%AC%EB%AF%B8-7%EB%A7%8C-%EC%9B%90-%EC%83%81%EB%8B%B9-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%EC%9C%84%EB%93%9C%EC%9E%87-%EC%9C%84%EB%93%9C%EC%9E%87-%EC%84%A0%EB%AC%BC-%EA%BE%B8%EB%9F%AC%EB%AF%B8-7%EB%A7%8C-%EC%9B%90-%EC%83%81%EB%8B%B9-202612/",
-   "estMinutes": 3,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
    "id": "bb1015515c",
    "key": "url:v1365.or.kr/news/events/read/201",
    "title": "전광판에서 만난 자원봉사, 찰칵! 인증 이벤트",
@@ -19509,52 +18873,6 @@
    ],
    "sourceUrl": "https://rewardrank.co.kr/events/event-e323a5475ecd0231b3c29e20",
    "estMinutes": null,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "f35e3dd34e",
-   "key": "title:홀리데이갈라초청권",
-   "title": "홀리데이 갈라 초청권 (2인 10팀)",
-   "host": "웨스틴 서울 파르나스신규",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "총 10팀(20명) — 갈라 디너 초청 10팀",
-   "prizes": [
-    {
-     "name": "총 10팀(20명) — 갈라 디너 초청 10팀",
-     "winners": 20
-    }
-   ],
-   "winners": 10,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "성인만 참석 가능, 1팀 2인 기준",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%EC%9B%A8%EC%8A%A4%ED%8B%B4-%EC%84%9C%EC%9A%B8-%ED%8C%8C%EB%A5%B4%EB%82%98%EC%8A%A4-%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4-%EA%B0%88%EB%9D%BC-%EC%B4%88%EC%B2%AD%EA%B6%8C-2%EC%9D%B8-10%ED%8C%80-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%EC%9B%A8%EC%8A%A4%ED%8B%B4-%EC%84%9C%EC%9A%B8-%ED%8C%8C%EB%A5%B4%EB%82%98%EC%8A%A4-%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4-%EA%B0%88%EB%9D%BC-%EC%B4%88%EC%B2%AD%EA%B6%8C-2%EC%9D%B8-10%ED%8C%80-202612/",
-   "estMinutes": 5,
    "addedAt": null,
    "agentForbidden": false
   },
@@ -19705,52 +19023,6 @@
    "agentForbidden": false
   },
   {
-   "id": "a1e86e4fd2",
-   "key": "title:고른시크릿선물",
-   "title": "고른 시크릿 선물",
-   "host": "gorne.official신규",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "추첨 5명 — 고른 시크릿 선물",
-   "prizes": [
-    {
-     "name": "추첨 5명 — 고른 시크릿 선물",
-     "winners": 5
-    }
-   ],
-   "winners": 5,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "공식 페이지에서 확인해 주세요",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/gorneofficial-%EA%B3%A0%EB%A5%B8-%EC%8B%9C%ED%81%AC%EB%A6%BF-%EC%84%A0%EB%AC%BC-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/gorneofficial-%EA%B3%A0%EB%A5%B8-%EC%8B%9C%ED%81%AC%EB%A6%BF-%EC%84%A0%EB%AC%BC-202612/",
-   "estMinutes": 3,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
    "id": "3affdf5070",
    "key": "insta:DgfTRvtPj7j",
    "title": "그랩비 미니부츠 카드지갑 겨울 이벤트 2차",
@@ -19851,190 +19123,6 @@
    "agentForbidden": false
   },
   {
-   "id": "bdb5b4d61a",
-   "key": "title:백초밥프리미엄세트등경품",
-   "title": "백초밥 프리미엄세트 등 경품",
-   "host": "백초밥대연점신규",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "총 5명 경품 세트 및 참여자 전원 초밥 4PC 증정",
-   "prizes": [
-    {
-     "name": "총 5명 경품 세트 및 참여자 전원 초밥 4PC 증정",
-     "winners": 5
-    }
-   ],
-   "winners": 5,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "참여자 1인당 1회 증정, 백초밥대연점 매장에서만 이용 가능",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%EB%B0%B1%EC%B4%88%EB%B0%A5%EB%8C%80%EC%97%B0%EC%A0%90-%EB%B0%B1%EC%B4%88%EB%B0%A5-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84%EC%84%B8%ED%8A%B8-%EB%93%B1-%EA%B2%BD%ED%92%88-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%EB%B0%B1%EC%B4%88%EB%B0%A5%EB%8C%80%EC%97%B0%EC%A0%90-%EB%B0%B1%EC%B4%88%EB%B0%A5-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84%EC%84%B8%ED%8A%B8-%EB%93%B1-%EA%B2%BD%ED%92%88-202612/",
-   "estMinutes": 10,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "d3ab8e7486",
-   "key": "title:신세계상품권최대30000원",
-   "title": "신세계상품권 최대 30,000원",
-   "host": "현대농산신규",
-   "category": "coupon",
-   "categoryLabel": "쿠폰",
-   "prize": "총 5명 — 1등 1명 3만원권, 2등 1명 2만원권, 3등 3명 각 5천원권 (모두에게 곡물리에 볶은 서리태 제공)",
-   "prizes": [
-    {
-     "name": "총 5명 — 1등 1명 3만원권, 2등 1명 2만원권, 3등 3명 각 5천원권 (모두에게 곡물리에 볶은 서리태 제공)",
-     "winners": 5
-    }
-   ],
-   "winners": 5,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "공식 페이지에서 확인해 주세요",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%ED%98%84%EB%8C%80%EB%86%8D%EC%82%B0-%EC%8B%A0%EC%84%B8%EA%B3%84%EC%83%81%ED%92%88%EA%B6%8C-%EC%B5%9C%EB%8C%80-30000%EC%9B%90-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%ED%98%84%EB%8C%80%EB%86%8D%EC%82%B0-%EC%8B%A0%EC%84%B8%EA%B3%84%EC%83%81%ED%92%88%EA%B6%8C-%EC%B5%9C%EB%8C%80-30000%EC%9B%90-202612/",
-   "estMinutes": 5,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "3fdd4ca78e",
-   "key": "title:온아르헤어핀3종세트",
-   "title": "온아르 헤어핀 3종 세트",
-   "host": "온아르(onar_hairpin)신규",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "총 5명 — 헤어핀 3종 세트 5명",
-   "prizes": [
-    {
-     "name": "총 5명 — 헤어핀 3종 세트 5명",
-     "winners": 5
-    }
-   ],
-   "winners": 5,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "기존·신규 팔로워 모두 참여 가능, 비공개·유령·이벤트 목적 계정 제외, 중복 댓글은 미인정",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%EC%98%A8%EC%95%84%EB%A5%B4onar_hairpin-%EC%98%A8%EC%95%84%EB%A5%B4-%ED%97%A4%EC%96%B4%ED%95%80-3%EC%A2%85-%EC%84%B8%ED%8A%B8-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%EC%98%A8%EC%95%84%EB%A5%B4onar_hairpin-%EC%98%A8%EC%95%84%EB%A5%B4-%ED%97%A4%EC%96%B4%ED%95%80-3%EC%A2%85-%EC%84%B8%ED%8A%B8-202612/",
-   "estMinutes": 5,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "3746e0fcd0",
-   "key": "title:인투유아쿠아버스트립글레이즈",
-   "title": "인투유 아쿠아 버스트 립 글레이즈",
-   "host": "인투유 (intoyou_kr)신규",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "총 5명 — 원하는 컬러 택 1",
-   "prizes": [
-    {
-     "name": "총 5명 — 원하는 컬러 택 1",
-     "winners": 5
-    }
-   ],
-   "winners": 5,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "공식 페이지에서 확인해 주세요",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%EC%9D%B8%ED%88%AC%EC%9C%A0-intoyou_kr-%EC%9D%B8%ED%88%AC%EC%9C%A0-%EC%95%84%EC%BF%A0%EC%95%84-%EB%B2%84%EC%8A%A4%ED%8A%B8-%EB%A6%BD-%EA%B8%80%EB%A0%88%EC%9D%B4%EC%A6%88-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%EC%9D%B8%ED%88%AC%EC%9C%A0-intoyou_kr-%EC%9D%B8%ED%88%AC%EC%9C%A0-%EC%95%84%EC%BF%A0%EC%95%84-%EB%B2%84%EC%8A%A4%ED%8A%B8-%EB%A6%BD-%EA%B8%80%EB%A0%88%EC%9D%B4%EC%A6%88-202612/",
-   "estMinutes": 3,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
    "id": "2ba3ae8285",
    "key": "insta:DgbguRIIBm-",
    "title": "현대큐밍 12월 갓생 챌린지 댓글 이벤트",
@@ -20077,236 +19165,6 @@
    ],
    "sourceUrl": "https://www.instagram.com/p/DgbguRIIBm-/",
    "estMinutes": null,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "e74ca56b38",
-   "key": "title:어린이달력",
-   "title": "2027 어린이 달력 (랜덤 1종)",
-   "host": "인디고어린이신규",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "총 3명 — 2027 어린이 달력 랜덤 1종",
-   "prizes": [
-    {
-     "name": "총 3명 — 2027 어린이 달력 랜덤 1종",
-     "winners": 3
-    }
-   ],
-   "winners": 3,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "정답을 맞힌 참여자 중 추첨, 인디고어린이 팔로우 필수",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%EC%9D%B8%EB%94%94%EA%B3%A0%EC%96%B4%EB%A6%B0%EC%9D%B4-2027-%EC%96%B4%EB%A6%B0%EC%9D%B4-%EB%8B%AC%EB%A0%A5-%EB%9E%9C%EB%8D%A4-1%EC%A2%85-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%EC%9D%B8%EB%94%94%EA%B3%A0%EC%96%B4%EB%A6%B0%EC%9D%B4-2027-%EC%96%B4%EB%A6%B0%EC%9D%B4-%EB%8B%AC%EB%A0%A5-%EB%9E%9C%EB%8D%A4-1%EC%A2%85-202612/",
-   "estMinutes": 3,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "07a9176744",
-   "key": "title:리포좀유리알글루타치온본품1박스",
-   "title": "리포좀 유리알 글루타치온 본품 1박스",
-   "host": "바른웰빙(barunwellbeing)신규",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "총 3명 — 리포좀 유리알 글루타치온 본품 1박스",
-   "prizes": [
-    {
-     "name": "총 3명 — 리포좀 유리알 글루타치온 본품 1박스",
-     "winners": 3
-    }
-   ],
-   "winners": 3,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "팔로우 필수, 이전 이벤트 당첨자 제외",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%EB%B0%94%EB%A5%B8%EC%9B%B0%EB%B9%99barunwellbeing-%EB%A6%AC%ED%8F%AC%EC%A2%80-%EC%9C%A0%EB%A6%AC%EC%95%8C-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-%EB%B3%B8%ED%92%88-1%EB%B0%95%EC%8A%A4-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%EB%B0%94%EB%A5%B8%EC%9B%B0%EB%B9%99barunwellbeing-%EB%A6%AC%ED%8F%AC%EC%A2%80-%EC%9C%A0%EB%A6%AC%EC%95%8C-%EA%B8%80%EB%A3%A8%ED%83%80%EC%B9%98%EC%98%A8-%EB%B3%B8%ED%92%88-1%EB%B0%95%EC%8A%A4-202612/",
-   "estMinutes": 2,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "7ac94dcc12",
-   "key": "title:밈즈마이테이스트키트",
-   "title": "밈즈 마이 테이스트 키트",
-   "host": "mimz.official신규",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "총 3명 — 밈즈 마이 테이스트 키트(쿠션 전 색상 + 증정품 시딩 키트)",
-   "prizes": [
-    {
-     "name": "총 3명 — 밈즈 마이 테이스트 키트(쿠션 전 색상 + 증정품 시딩 키트)",
-     "winners": 3
-    }
-   ],
-   "winners": 3,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "공식 페이지에서 확인해 주세요",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/mimzofficial-%EB%B0%88%EC%A6%88-%EB%A7%88%EC%9D%B4-%ED%85%8C%EC%9D%B4%EC%8A%A4%ED%8A%B8-%ED%82%A4%ED%8A%B8-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/mimzofficial-%EB%B0%88%EC%A6%88-%EB%A7%88%EC%9D%B4-%ED%85%8C%EC%9D%B4%EC%8A%A4%ED%8A%B8-%ED%82%A4%ED%8A%B8-202612/",
-   "estMinutes": 3,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "9f91f441b2",
-   "key": "title:시그니처은신처또는백업제품",
-   "title": "시그니처 은신처 또는 백업 제품",
-   "host": "시그니처 (signature_goods)신규",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "당첨자 3명 — 원하는 제품 선물",
-   "prizes": [
-    {
-     "name": "당첨자 3명 — 원하는 제품 선물",
-     "winners": 3
-    }
-   ],
-   "winners": 3,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "공식 페이지에서 확인해 주세요",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98-signature_goods-%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98-%EC%9D%80%EC%8B%A0%EC%B2%98-%EB%98%90%EB%8A%94-%EB%B0%B1%EC%97%85-%EC%A0%9C%ED%92%88-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98-signature_goods-%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98-%EC%9D%80%EC%8B%A0%EC%B2%98-%EB%98%90%EB%8A%94-%EB%B0%B1%EC%97%85-%EC%A0%9C%ED%92%88-202612/",
-   "estMinutes": 3,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "959a114c0f",
-   "key": "title:자석젤1세트",
-   "title": "자석젤 1세트 (6종 중 택1)",
-   "host": "nailpartszzang (네일파츠대장)신규",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "총 3명 — 각자 선택한 자석젤 1세트",
-   "prizes": [
-    {
-     "name": "총 3명 — 각자 선택한 자석젤 1세트",
-     "winners": 3
-    }
-   ],
-   "winners": 3,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "당첨자는 제품 수령 후 14일 이내 제품 제공 사실을 표시한 후기 작성 필수",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/nailpartszzang-%EB%84%A4%EC%9D%BC%ED%8C%8C%EC%B8%A0%EB%8C%80%EC%9E%A5-%EC%9E%90%EC%84%9D%EC%A0%A4-1%EC%84%B8%ED%8A%B8-6%EC%A2%85-%EC%A4%91-%ED%83%9D1-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/nailpartszzang-%EB%84%A4%EC%9D%BC%ED%8C%8C%EC%B8%A0%EB%8C%80%EC%9E%A5-%EC%9E%90%EC%84%9D%EC%A0%A4-1%EC%84%B8%ED%8A%B8-6%EC%A2%85-%EC%A4%91-%ED%83%9D1-202612/",
-   "estMinutes": 5,
    "addedAt": null,
    "agentForbidden": false
   },
@@ -20357,52 +19215,6 @@
    "agentForbidden": false
   },
   {
-   "id": "88a25d7150",
-   "key": "title:큐리페어멜라크림올영기획세트",
-   "title": "큐리페어 멜라크림 올영 기획세트",
-   "host": "잇걸 (itgirlclub_mag) / 코페르신규",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "총 3명 — 멜라크림 올영 기획세트 3명",
-   "prizes": [
-    {
-     "name": "총 3명 — 멜라크림 올영 기획세트 3명",
-     "winners": 3
-    }
-   ],
-   "winners": 3,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "공식 페이지에서 확인해 주세요",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%EC%9E%87%EA%B1%B8-itgirlclub_mag-%EC%BD%94%ED%8E%98%EB%A5%B4-%ED%81%90%EB%A6%AC%ED%8E%98%EC%96%B4-%EB%A9%9C%EB%9D%BC%ED%81%AC%EB%A6%BC-%EC%98%AC%EC%98%81-%EA%B8%B0%ED%9A%8D%EC%84%B8%ED%8A%B8-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%EC%9E%87%EA%B1%B8-itgirlclub_mag-%EC%BD%94%ED%8E%98%EB%A5%B4-%ED%81%90%EB%A6%AC%ED%8E%98%EC%96%B4-%EB%A9%9C%EB%9D%BC%ED%81%AC%EB%A6%BC-%EC%98%AC%EC%98%81-%EA%B8%B0%ED%9A%8D%EC%84%B8%ED%8A%B8-202612/",
-   "estMinutes": 3,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
    "id": "ad5d361613",
    "key": "insta:Dgg5u1sxPw7",
    "title": "크리니크 홀리데이 댓글 이벤트",
@@ -20445,236 +19257,6 @@
    ],
    "sourceUrl": "https://www.instagram.com/p/Dgg5u1sxPw7/",
    "estMinutes": null,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "9a96ee9f36",
-   "key": "title:도자기공방무료체험권",
-   "title": "도자기공방 무료체험권",
-   "host": "스튜디오 지묘신규",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "총 2팀 — 2팀 추첨 (2명)",
-   "prizes": [
-    {
-     "name": "총 2팀 — 2팀 추첨",
-     "winners": 2
-    }
-   ],
-   "winners": 2,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "구라파덕 팔로워 한정",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4-%EC%A7%80%EB%AC%98-%EB%8F%84%EC%9E%90%EA%B8%B0%EA%B3%B5%EB%B0%A9-%EB%AC%B4%EB%A3%8C%EC%B2%B4%ED%97%98%EA%B6%8C-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4-%EC%A7%80%EB%AC%98-%EB%8F%84%EC%9E%90%EA%B8%B0%EA%B3%B5%EB%B0%A9-%EB%AC%B4%EB%A3%8C%EC%B2%B4%ED%97%98%EA%B6%8C-202612/",
-   "estMinutes": 2,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "2324fdf3f8",
-   "key": "title:포레디허브젤1box",
-   "title": "포레디 허브젤 1box",
-   "host": "포레디신규",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "총 2명 — 허브젤 1box씩",
-   "prizes": [
-    {
-     "name": "총 2명 — 허브젤 1box씩",
-     "winners": 2
-    }
-   ],
-   "winners": 2,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "공식 페이지에서 확인해 주세요",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%ED%8F%AC%EB%A0%88%EB%94%94-%ED%8F%AC%EB%A0%88%EB%94%94-%ED%97%88%EB%B8%8C%EC%A0%A4-1box-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%ED%8F%AC%EB%A0%88%EB%94%94-%ED%8F%AC%EB%A0%88%EB%94%94-%ED%97%88%EB%B8%8C%EC%A0%A4-1box-202612/",
-   "estMinutes": 2,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "988a72941c",
-   "key": "title:diptyque스몰캔들",
-   "title": "Diptyque 스몰 캔들",
-   "host": "thedrawer (서랍)신규",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "Diptyque 스몰 캔들 1명",
-   "prizes": [
-    {
-     "name": "Diptyque 스몰 캔들 1명",
-     "winners": 1
-    }
-   ],
-   "winners": 1,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "공개 계정만 참여 가능, 국내 배송만 가능, 이벤트 전용 계정 제외",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/thedrawer-%EC%84%9C%EB%9E%8D-diptyque-%EC%8A%A4%EB%AA%B0-%EC%BA%94%EB%93%A4-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/thedrawer-%EC%84%9C%EB%9E%8D-diptyque-%EC%8A%A4%EB%AA%B0-%EC%BA%94%EB%93%A4-202612/",
-   "estMinutes": 3,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "da6c440dab",
-   "key": "title:커큐플로본품1통",
-   "title": "커큐플로 본품 1통",
-   "host": "리제넬(regenel_korea)신규",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "총 1명 — 커큐플로 본품 1통",
-   "prizes": [
-    {
-     "name": "총 1명 — 커큐플로 본품 1통",
-     "winners": 1
-    }
-   ],
-   "winners": 1,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "이전 이벤트 당첨자 제외",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%EB%A6%AC%EC%A0%9C%EB%84%ACregenel_korea-%EC%BB%A4%ED%81%90%ED%94%8C%EB%A1%9C-%EB%B3%B8%ED%92%88-1%ED%86%B5-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%EB%A6%AC%EC%A0%9C%EB%84%ACregenel_korea-%EC%BB%A4%ED%81%90%ED%94%8C%EB%A1%9C-%EB%B3%B8%ED%92%88-1%ED%86%B5-202612/",
-   "estMinutes": 2,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "135c714b87",
-   "key": "title:티니롤리밸런스바이크티니주니어",
-   "title": "티니롤리 밸런스 바이크 티니 주니어",
-   "host": "티니롤리신규",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "티니 주니어 밸런스 바이크 1대 (3-6세 / 컬러 랜덤) (1명)",
-   "prizes": [
-    {
-     "name": "티니 주니어 밸런스 바이크 1대 (3-6세 / 컬러 랜덤)",
-     "winners": 1
-    }
-   ],
-   "winners": 1,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "공식 페이지에서 확인해 주세요",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%ED%8B%B0%EB%8B%88%EB%A1%A4%EB%A6%AC-%ED%8B%B0%EB%8B%88%EB%A1%A4%EB%A6%AC-%EB%B0%B8%EB%9F%B0%EC%8A%A4-%EB%B0%94%EC%9D%B4%ED%81%AC-%ED%8B%B0%EB%8B%88-%EC%A3%BC%EB%8B%88%EC%96%B4-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%ED%8B%B0%EB%8B%88%EB%A1%A4%EB%A6%AC-%ED%8B%B0%EB%8B%88%EB%A1%A4%EB%A6%AC-%EB%B0%B8%EB%9F%B0%EC%8A%A4-%EB%B0%94%EC%9D%B4%ED%81%AC-%ED%8B%B0%EB%8B%88-%EC%A3%BC%EB%8B%88%EC%96%B4-202612/",
-   "estMinutes": 3,
    "addedAt": null,
    "agentForbidden": false
   },
@@ -22173,6 +20755,52 @@
    "agentForbidden": false
   },
   {
+   "id": "01a03d8aea",
+   "key": "insta:DgoYIVbEvbm",
+   "title": "지혜학교 이벤트",
+   "host": "한국도서관협회(지혜학교)",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "투썸플레이스 아메리카노+케이크 쿠폰",
+   "prizes": [
+    {
+     "name": "투썸플레이스 아메리카노+케이크 쿠폰",
+     "winners": null
+    }
+   ],
+   "winners": null,
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "entryUrl": "https://www.instagram.com/p/DgoYIVbEvbm/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "zzalzzal"
+   ],
+   "sourceNames": [
+    "짤짤보드"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DgoYIVbEvbm/",
+   "estMinutes": null,
+   "addedAt": null,
+   "agentForbidden": false
+  },
+  {
    "id": "f43c0c0e0f",
    "key": "url:sayview.co.kr/campaigns/f4aa7cc5-8aca-4678-a053-3837068dbc1b",
    "title": "천안·아산 에어컨 분해 청소 무료 체험 (스탠드·벽걸이·시스템 1way 중 1대)",
@@ -22263,52 +20891,6 @@
    ],
    "sourceUrl": "https://yeokdaega.pages.dev/events/",
    "estMinutes": null,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "b791a62ff7",
-   "key": "title:커피기프티콘",
-   "title": "커피 기프티콘",
-   "host": "주니어 생글생글신규",
-   "category": "coupon",
-   "categoryLabel": "쿠폰",
-   "prize": "커피 기프티콘 추첨 지급, 인원 명시 없음",
-   "prizes": [
-    {
-     "name": "커피 기프티콘 추첨 지급, 인원 명시 없음",
-     "winners": null
-    }
-   ],
-   "winners": null,
-   "deadline": "2026-12-11",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "unknown",
-   "platformLabel": "응모처 미확인",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "주니어 생글생글 계정을 팔로우해야 당첨 대상에 포함됨",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://freeticket.co.kr/deal/%EC%A3%BC%EB%8B%88%EC%96%B4-%EC%83%9D%EA%B8%80%EC%83%9D%EA%B8%80-%EC%BB%A4%ED%94%BC-%EA%B8%B0%ED%94%84%ED%8B%B0%EC%BD%98-202612/",
-   "entryLabel": "프리티켓에서 보기",
-   "sources": [
-    "freeticket"
-   ],
-   "sourceNames": [
-    "프리티켓"
-   ],
-   "sourceUrl": "https://freeticket.co.kr/deal/%EC%A3%BC%EB%8B%88%EC%96%B4-%EC%83%9D%EA%B8%80%EC%83%9D%EA%B8%80-%EC%BB%A4%ED%94%BC-%EA%B8%B0%ED%94%84%ED%8B%B0%EC%BD%98-202612/",
-   "estMinutes": 3,
    "addedAt": null,
    "agentForbidden": false
   },
@@ -22451,6 +21033,52 @@
    ],
    "sourceUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202612010021",
    "estMinutes": null,
+   "addedAt": null,
+   "agentForbidden": false
+  },
+  {
+   "id": "9ab9c8dc0b",
+   "key": "title:네이버페이1만원권",
+   "title": "네이버페이 1만원권",
+   "host": "용산구청신규",
+   "category": "coupon",
+   "categoryLabel": "쿠폰",
+   "prize": "총 91명 — 네이버페이 10만원권 1명, 네이버페이 1만원권 90명",
+   "prizes": [
+    {
+     "name": "총 91명 — 네이버페이 10만원권 1명, 네이버페이 1만원권 90명",
+     "winners": 91
+    }
+   ],
+   "winners": 240,
+   "deadline": "2026-12-12",
+   "deadlineTime": "00:00",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "기존 구독자도 참여 가능, 허위 인증 시 당첨 취소",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "entryUrl": "https://freeticket.co.kr/deal/%EC%9A%A9%EC%82%B0%EA%B5%AC%EC%B2%AD-%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4-1%EB%A7%8C%EC%9B%90%EA%B6%8C-202612/",
+   "entryLabel": "프리티켓에서 보기",
+   "sources": [
+    "freeticket"
+   ],
+   "sourceNames": [
+    "프리티켓"
+   ],
+   "sourceUrl": "https://freeticket.co.kr/deal/%EC%9A%A9%EC%82%B0%EA%B5%AC%EC%B2%AD-%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4-1%EB%A7%8C%EC%9B%90%EA%B6%8C-202612/",
+   "estMinutes": 10,
    "addedAt": null,
    "agentForbidden": false
   },
@@ -22685,6 +21313,52 @@
     "프리티켓"
    ],
    "sourceUrl": "https://freeticket.co.kr/deal/lx%ED%95%9C%EA%B5%AD%EA%B5%AD%ED%86%A0%EC%A0%95%EB%B3%B4%EA%B3%B5%EC%82%AC-%EB%8B%A4%EC%9D%B4%EC%86%8C-%EC%83%81%ED%92%88%EA%B6%8C-5%EC%B2%9C%EC%9B%90%EA%B6%8C-202612/",
+   "estMinutes": 5,
+   "addedAt": null,
+   "agentForbidden": false
+  },
+  {
+   "id": "687e9724c2",
+   "key": "title:투썸플레이스아메리카노",
+   "title": "투썸플레이스 아메리카노",
+   "host": "경기도주거복지센터신규",
+   "category": "coupon",
+   "categoryLabel": "쿠폰",
+   "prize": "총 100명 — 투썸플레이스 아메리카노 100명",
+   "prizes": [
+    {
+     "name": "총 100명 — 투썸플레이스 아메리카노 100명",
+     "winners": 100
+    }
+   ],
+   "winners": 100,
+   "deadline": "2026-12-12",
+   "deadlineTime": "00:00",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "unknown",
+   "platformLabel": "응모처 미확인",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "공식 페이지에서 확인해 주세요",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "entryUrl": "https://freeticket.co.kr/deal/%EA%B2%BD%EA%B8%B0%EB%8F%84%EC%A3%BC%EA%B1%B0%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0-%ED%88%AC%EC%8D%B8%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4-%EC%95%84%EB%A9%94%EB%A6%AC%EC%B9%B4%EB%85%B8-202612/",
+   "entryLabel": "프리티켓에서 보기",
+   "sources": [
+    "freeticket"
+   ],
+   "sourceNames": [
+    "프리티켓"
+   ],
+   "sourceUrl": "https://freeticket.co.kr/deal/%EA%B2%BD%EA%B8%B0%EB%8F%84%EC%A3%BC%EA%B1%B0%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0-%ED%88%AC%EC%8D%B8%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4-%EC%95%84%EB%A9%94%EB%A6%AC%EC%B9%B4%EB%85%B8-202612/",
    "estMinutes": 5,
    "addedAt": null,
    "agentForbidden": false
@@ -25612,7 +24286,7 @@
    "platform": "instagram",
    "platformLabel": "인스타그램",
    "requires": {
-    "login": false,
+    "login": true,
     "sns": true,
     "identity": false,
     "app": false,
@@ -25626,10 +24300,12 @@
    "entryUrl": "https://www.instagram.com/p/DgoMuLKz0XK",
    "entryLabel": "바로 응모",
    "sources": [
-    "hanpun"
+    "hanpun",
+    "eventhouse"
    ],
    "sourceNames": [
-    "한푼줍줍"
+    "한푼줍줍",
+    "이벤트하우스"
    ],
    "sourceUrl": "https://www.instagram.com/p/DgoMuLKz0XK",
    "estMinutes": null,
@@ -27563,6 +26239,52 @@
    "agentForbidden": false
   },
   {
+   "id": "28124c12e0",
+   "key": "title:모바일상품권추첨",
+   "title": "모바일 상품권 추첨",
+   "host": "국가유산청 궁능유적본부 궁능서비스기획과신규",
+   "category": "coupon",
+   "categoryLabel": "쿠폰",
+   "prize": "총 40명 추첨 — 모바일 상품권",
+   "prizes": [
+    {
+     "name": "총 40명 추첨 — 모바일 상품권",
+     "winners": 40
+    }
+   ],
+   "winners": 40,
+   "deadline": "2026-12-13",
+   "deadlineTime": "00:00",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "unknown",
+   "platformLabel": "응모처 미확인",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "공식 페이지에서 확인해 주세요",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "entryUrl": "https://freeticket.co.kr/deal/%EA%B5%AD%EA%B0%80%EC%9C%A0%EC%82%B0%EC%B2%AD-%EA%B6%81%EB%8A%A5%EC%9C%A0%EC%A0%81%EB%B3%B8%EB%B6%80-%EA%B6%81%EB%8A%A5%EC%84%9C%EB%B9%84%EC%8A%A4%EA%B8%B0%ED%9A%8D%EA%B3%BC-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%83%81%ED%92%88%EA%B6%8C-%EC%B6%94%EC%B2%A8-202612/",
+   "entryLabel": "프리티켓에서 보기",
+   "sources": [
+    "freeticket"
+   ],
+   "sourceNames": [
+    "프리티켓"
+   ],
+   "sourceUrl": "https://freeticket.co.kr/deal/%EA%B5%AD%EA%B0%80%EC%9C%A0%EC%82%B0%EC%B2%AD-%EA%B6%81%EB%8A%A5%EC%9C%A0%EC%A0%81%EB%B3%B8%EB%B6%80-%EA%B6%81%EB%8A%A5%EC%84%9C%EB%B9%84%EC%8A%A4%EA%B8%B0%ED%9A%8D%EA%B3%BC-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%83%81%ED%92%88%EA%B6%8C-%EC%B6%94%EC%B2%A8-202612/",
+   "estMinutes": 5,
+   "addedAt": null,
+   "agentForbidden": false
+  },
+  {
    "id": "93cfaeb532",
    "key": "naverform:Gz1nd1KOxPE",
    "title": "울주군의회 영상 댓글 인증하고 교촌치킨 받자 이벤트!!",
@@ -29192,6 +27914,52 @@
     "짤짤보드"
    ],
    "sourceUrl": "https://www.instagram.com/p/DgeAaRsBFQp/",
+   "estMinutes": null,
+   "addedAt": null,
+   "agentForbidden": false
+  },
+  {
+   "id": "56b3d94713",
+   "key": "insta:Dgo8zGehwaV",
+   "title": "삼화페인트 아이럭스 신규 컬러 이모지 댓글 이벤트",
+   "host": "삼화페인트",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "맥도날드 맥스파이시 상하이 버거 세트 (10명)",
+   "prizes": [
+    {
+     "name": "맥도날드 맥스파이시 상하이 버거 세트",
+     "winners": 10
+    }
+   ],
+   "winners": 10,
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "entryUrl": "https://www.instagram.com/p/Dgo8zGehwaV/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "zzalzzal"
+   ],
+   "sourceNames": [
+    "짤짤보드"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/Dgo8zGehwaV/",
    "estMinutes": null,
    "addedAt": null,
    "agentForbidden": false
@@ -32027,6 +30795,47 @@
    "agentForbidden": false
   },
   {
+   "id": "d0432c3427",
+   "key": "gform:1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA",
+   "title": "국회방송 연말 감사 구독+댓글 이벤트",
+   "host": "",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "경품 공지 참고",
+   "prizes": [],
+   "winners": null,
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "google_form",
+   "platformLabel": "구글폼",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun"
+   ],
+   "sourceNames": [
+    "한푼줍줍"
+   ],
+   "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform",
+   "estMinutes": null,
+   "addedAt": null,
+   "agentForbidden": false
+  },
+  {
    "id": "13688fc961",
    "key": "x:2127658473584472393",
    "title": "김해 문화누리카드 12월 이벤트",
@@ -33398,6 +32207,52 @@
    "agentForbidden": false
   },
   {
+   "id": "20d0902057",
+   "key": "title:보스qc헤드폰등경품",
+   "title": "보스 QC 헤드폰 등 경품",
+   "host": "현대자동차신규",
+   "category": "other",
+   "categoryLabel": "기타",
+   "prize": "총 168명 — 보스 헤드폰 8명, 도경수 싸인 CD 10명, 투썸플레이스 케이크 50명, 투썸플레이스 아메리카노 100명",
+   "prizes": [
+    {
+     "name": "총 168명 — 보스 헤드폰 8명, 도경수 싸인 CD 10명, 투썸플레이스 케이크 50명, 투썸플레이스 아메리카노 100명",
+     "winners": 168
+    }
+   ],
+   "winners": 168,
+   "deadline": "2026-12-14",
+   "deadlineTime": "00:00",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "공식 페이지에서 확인해 주세요",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "entryUrl": "https://freeticket.co.kr/deal/%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8-%EB%B3%B4%EC%8A%A4-qc-%ED%97%A4%EB%93%9C%ED%8F%B0-%EB%93%B1-%EA%B2%BD%ED%92%88-202612/",
+   "entryLabel": "프리티켓에서 보기",
+   "sources": [
+    "freeticket"
+   ],
+   "sourceNames": [
+    "프리티켓"
+   ],
+   "sourceUrl": "https://freeticket.co.kr/deal/%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8-%EB%B3%B4%EC%8A%A4-qc-%ED%97%A4%EB%93%9C%ED%8F%B0-%EB%93%B1-%EA%B2%BD%ED%92%88-202612/",
+   "estMinutes": 3,
+   "addedAt": null,
+   "agentForbidden": false
+  },
+  {
    "id": "69a7c84a73",
    "key": "title:투썸플레이스케이크등커피경품",
    "title": "투썸플레이스 케이크 등 커피 경품",
@@ -34450,6 +33305,52 @@
    "agentForbidden": false
   },
   {
+   "id": "259891f516",
+   "key": "title:바로크음악부터현대음악까지iii초청권",
+   "title": "바로크음악부터 현대음악까지 III 초청권",
+   "host": "인천교통공사신규",
+   "category": "other",
+   "categoryLabel": "기타",
+   "prize": "총 50명 — 1인 2매 관람 초청",
+   "prizes": [
+    {
+     "name": "총 50명 — 1인 2매 관람 초청",
+     "winners": 50
+    }
+   ],
+   "winners": 50,
+   "deadline": "2026-12-14",
+   "deadlineTime": "00:00",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "unknown",
+   "platformLabel": "응모처 미확인",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "1인 2매 관람",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "entryUrl": "https://freeticket.co.kr/deal/%EC%9D%B8%EC%B2%9C%EA%B5%90%ED%86%B5%EA%B3%B5%EC%82%AC-%EB%B0%94%EB%A1%9C%ED%81%AC%EC%9D%8C%EC%95%85%EB%B6%80%ED%84%B0-%ED%98%84%EB%8C%80%EC%9D%8C%EC%95%85%EA%B9%8C%EC%A7%80-iii-%EC%B4%88%EC%B2%AD%EA%B6%8C-202612/",
+   "entryLabel": "프리티켓에서 보기",
+   "sources": [
+    "freeticket"
+   ],
+   "sourceNames": [
+    "프리티켓"
+   ],
+   "sourceUrl": "https://freeticket.co.kr/deal/%EC%9D%B8%EC%B2%9C%EA%B5%90%ED%86%B5%EA%B3%B5%EC%82%AC-%EB%B0%94%EB%A1%9C%ED%81%AC%EC%9D%8C%EC%95%85%EB%B6%80%ED%84%B0-%ED%98%84%EB%8C%80%EC%9D%8C%EC%95%85%EA%B9%8C%EC%A7%80-iii-%EC%B4%88%EC%B2%AD%EA%B6%8C-202612/",
+   "estMinutes": 3,
+   "addedAt": null,
+   "agentForbidden": false
+  },
+  {
    "id": "6bc373da1c",
    "key": "title:부서행사20262sutory폭싹적었수다",
    "title": "부서행사 (혁신) 2026-2 SUtory 이벤트(2) – 폭싹 적었수다",
@@ -35024,6 +33925,52 @@
    "agentForbidden": false
   },
   {
+   "id": "8c36238687",
+   "key": "title:위드어스합창단공연초청권",
+   "title": "위드어스합창단 공연 초청권",
+   "host": "인천교통공사신규",
+   "category": "other",
+   "categoryLabel": "기타",
+   "prize": "총 30명 초청, 1인 2매 (12월 19일 19시 인천문화예술회관 소공연장)",
+   "prizes": [
+    {
+     "name": "총 30명 초청, 1인 2매 (12월 19일 19시 인천문화예술회관 소공연장)",
+     "winners": 30
+    }
+   ],
+   "winners": 30,
+   "deadline": "2026-12-14",
+   "deadlineTime": "00:00",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "unknown",
+   "platformLabel": "응모처 미확인",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "공식 페이지에서 확인해 주세요",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "entryUrl": "https://freeticket.co.kr/deal/%EC%9D%B8%EC%B2%9C%EA%B5%90%ED%86%B5%EA%B3%B5%EC%82%AC-%EC%9C%84%EB%93%9C%EC%96%B4%EC%8A%A4%ED%95%A9%EC%B0%BD%EB%8B%A8-%EA%B3%B5%EC%97%B0-%EC%B4%88%EC%B2%AD%EA%B6%8C-202612/",
+   "entryLabel": "프리티켓에서 보기",
+   "sources": [
+    "freeticket"
+   ],
+   "sourceNames": [
+    "프리티켓"
+   ],
+   "sourceUrl": "https://freeticket.co.kr/deal/%EC%9D%B8%EC%B2%9C%EA%B5%90%ED%86%B5%EA%B3%B5%EC%82%AC-%EC%9C%84%EB%93%9C%EC%96%B4%EC%8A%A4%ED%95%A9%EC%B0%BD%EB%8B%A8-%EA%B3%B5%EC%97%B0-%EC%B4%88%EC%B2%AD%EA%B6%8C-202612/",
+   "estMinutes": 3,
+   "addedAt": null,
+   "agentForbidden": false
+  },
+  {
    "id": "16d0edf005",
    "key": "insta:Dgg4u0BhVdd",
    "title": "인천광역치매센터 치매인식개선 설문조사",
@@ -35116,6 +34063,52 @@
    "agentForbidden": false
   },
   {
+   "id": "ada615405f",
+   "key": "url:emeng.anu.ac.kr/module/bbs/view.php?mid=%2Fcommunity%2Fnotice&rdno=175305",
+   "title": "대학 공식 SNS 이벤트 홍보",
+   "host": "기계공학부",
+   "category": "other",
+   "categoryLabel": "기타",
+   "prize": "아이패드 (1명), 닌텐도 (1명), 피자 기프티콘 (25명), 치킨 기프티콘…",
+   "prizes": [
+    {
+     "name": "아이패드 (1 명 ), 닌텐도 (1 명 ), 피자 기프티콘 (25 명 ), 치킨 기프티콘…",
+     "winners": 25
+    }
+   ],
+   "winners": 25,
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "own_site",
+   "platformLabel": "자체사이트",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "entryUrl": "https://emeng.anu.ac.kr/module/bbs/view.php?mid=%2Fcommunity%2Fnotice&rdno=175305",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun"
+   ],
+   "sourceNames": [
+    "한푼줍줍"
+   ],
+   "sourceUrl": "https://emeng.anu.ac.kr/module/bbs/view.php?mid=%2Fcommunity%2Fnotice&rdno=175305",
+   "estMinutes": null,
+   "addedAt": null,
+   "agentForbidden": false
+  },
+  {
    "id": "07901ec419",
    "key": "title:gs25모바일상품권5천원권",
    "title": "GS25 모바일상품권 5천 원권",
@@ -35158,52 +34151,6 @@
    ],
    "sourceUrl": "https://freeticket.co.kr/deal/%EB%B2%95%EC%A0%9C%EC%B2%98-gs25-%EB%AA%A8%EB%B0%94%EC%9D%BC%EC%83%81%ED%92%88%EA%B6%8C-5%EC%B2%9C-%EC%9B%90%EA%B6%8C-202612/",
    "estMinutes": 15,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
-   "id": "5c37598caf",
-   "key": "insta:DgYv9GiISWn",
-   "title": "[큐미르] 올해 고마웠던 친구 태그하고 투썸 세트 받자",
-   "host": "큐미르",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "투썸플레이스 떠먹는 스트로베리 초콜릿 생크림+아메리카노 R 2잔 (20명)",
-   "prizes": [
-    {
-     "name": "투썸플레이스 떠먹는 스트로베리 초콜릿 생크림+아메리카노 R 2잔 (20명)",
-     "winners": 20
-    }
-   ],
-   "winners": 20,
-   "deadline": "2026-12-14",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://www.instagram.com/p/DgYv9GiISWn",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/DgYv9GiISWn",
-   "estMinutes": null,
    "addedAt": null,
    "agentForbidden": false
   },
@@ -35296,6 +34243,52 @@
    ],
    "sourceUrl": "https://www.instagram.com/p/DgZSTUBCiNn/",
    "estMinutes": null,
+   "addedAt": null,
+   "agentForbidden": false
+  },
+  {
+   "id": "98418e0b84",
+   "key": "title:모바일쿠폰20명추첨",
+   "title": "모바일 쿠폰 20명 추첨",
+   "host": "한국도로공사신규",
+   "category": "coupon",
+   "categoryLabel": "쿠폰",
+   "prize": "총 20명 — 모바일 쿠폰 20명",
+   "prizes": [
+    {
+     "name": "총 20명 — 모바일 쿠폰 20명",
+     "winners": 20
+    }
+   ],
+   "winners": 20,
+   "deadline": "2026-12-14",
+   "deadlineTime": "00:00",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "unknown",
+   "platformLabel": "응모처 미확인",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "국민 누구나",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "entryUrl": "https://freeticket.co.kr/deal/%ED%95%9C%EA%B5%AD%EB%8F%84%EB%A1%9C%EA%B3%B5%EC%82%AC-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%BF%A0%ED%8F%B0-20%EB%AA%85-%EC%B6%94%EC%B2%A8-202612/",
+   "entryLabel": "프리티켓에서 보기",
+   "sources": [
+    "freeticket"
+   ],
+   "sourceNames": [
+    "프리티켓"
+   ],
+   "sourceUrl": "https://freeticket.co.kr/deal/%ED%95%9C%EA%B5%AD%EB%8F%84%EB%A1%9C%EA%B3%B5%EC%82%AC-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%BF%A0%ED%8F%B0-20%EB%AA%85-%EC%B6%94%EC%B2%A8-202612/",
+   "estMinutes": 5,
    "addedAt": null,
    "agentForbidden": false
   },
@@ -37310,13 +36303,8 @@
    "host": "필터나라",
    "category": "comment",
    "categoryLabel": "댓글",
-   "prize": "FILON F3 프리미엄 샤워기+리필 필터 4세트-00명",
-   "prizes": [
-    {
-     "name": "FILON F3 프리미엄 샤워기+리필 필터 4세트-00명",
-     "winners": null
-    }
-   ],
+   "prize": "경품 공지 참고",
+   "prizes": [],
    "winners": null,
    "deadline": "2026-12-14",
    "deadlineTime": "",
@@ -37325,7 +36313,7 @@
    "platform": "instagram",
    "platformLabel": "인스타그램",
    "requires": {
-    "login": true,
+    "login": false,
     "sns": true,
     "identity": false,
     "app": false,
@@ -37339,12 +36327,10 @@
    "entryUrl": "https://www.instagram.com/p/DgY1zojCNfk",
    "entryLabel": "바로 응모",
    "sources": [
-    "hanpun",
-    "eventhouse"
+    "hanpun"
    ],
    "sourceNames": [
-    "한푼줍줍",
-    "이벤트하우스"
+    "한푼줍줍"
    ],
    "sourceUrl": "https://www.instagram.com/p/DgY1zojCNfk",
    "estMinutes": null,
@@ -38595,54 +37581,6 @@
    "agentForbidden": false
   },
   {
-   "id": "8741e00312",
-   "key": "url:job.gg.go.kr/event/dtl.do?seq=152",
-   "title": "[경기도일자리재단] 잡아바 기업서비스 가입하고 커피 받자",
-   "host": "경기도일자리재단",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "아메리카노 기프티콘-전원 (100명)",
-   "prizes": [
-    {
-     "name": "아메리카노 기프티콘-전원",
-     "winners": 100
-    }
-   ],
-   "winners": 100,
-   "deadline": "2026-12-15",
-   "deadlineTime": "",
-   "condition": "login",
-   "conditionLabel": "로그인 필요",
-   "platform": "own_site",
-   "platformLabel": "자체사이트",
-   "requires": {
-    "login": true,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://job.gg.go.kr/event/dtl.do?seq=152",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun",
-    "eventhouse"
-   ],
-   "sourceNames": [
-    "한푼줍줍",
-    "이벤트하우스"
-   ],
-   "sourceUrl": "https://job.gg.go.kr/event/dtl.do?seq=152",
-   "estMinutes": null,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
    "id": "b7cd94c3d5",
    "key": "title:산불예방유튜브구독",
    "title": "산불예방 유튜브 구독 이벤트",
@@ -38920,6 +37858,52 @@
    "sourceUrl": "https://ddalkak.work/events/yiyf-customer-survey-2612",
    "estMinutes": 7,
    "addedAt": "2026-12-06",
+   "agentForbidden": false
+  },
+  {
+   "id": "3f5a9a1740",
+   "key": "title:배달의민족상품권5000원권",
+   "title": "배달의민족 상품권 5,000원권",
+   "host": "근로복지공단병원신규",
+   "category": "coupon",
+   "categoryLabel": "쿠폰",
+   "prize": "총 50명 — 배달의민족 상품권 5,000원권 50명",
+   "prizes": [
+    {
+     "name": "총 50명 — 배달의민족 상품권 5,000원권 50명",
+     "winners": 50
+    }
+   ],
+   "winners": 50,
+   "deadline": "2026-12-15",
+   "deadlineTime": "00:00",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "1인 1회 참여 인정",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "entryUrl": "https://freeticket.co.kr/deal/%EA%B7%BC%EB%A1%9C%EB%B3%B5%EC%A7%80%EA%B3%B5%EB%8B%A8%EB%B3%91%EC%9B%90-%EB%B0%B0%EB%8B%AC%EC%9D%98%EB%AF%BC%EC%A1%B1-%EC%83%81%ED%92%88%EA%B6%8C-5000%EC%9B%90%EA%B6%8C-202612/",
+   "entryLabel": "프리티켓에서 보기",
+   "sources": [
+    "freeticket"
+   ],
+   "sourceNames": [
+    "프리티켓"
+   ],
+   "sourceUrl": "https://freeticket.co.kr/deal/%EA%B7%BC%EB%A1%9C%EB%B3%B5%EC%A7%80%EA%B3%B5%EB%8B%A8%EB%B3%91%EC%9B%90-%EB%B0%B0%EB%8B%AC%EC%9D%98%EB%AF%BC%EC%A1%B1-%EC%83%81%ED%92%88%EA%B6%8C-5000%EC%9B%90%EA%B6%8C-202612/",
+   "estMinutes": 10,
+   "addedAt": null,
    "agentForbidden": false
   },
   {
@@ -39250,6 +38234,52 @@
     "짤짤보드"
    ],
    "sourceUrl": "https://www.instagram.com/p/DgYjgTpk2Te/",
+   "estMinutes": null,
+   "addedAt": null,
+   "agentForbidden": false
+  },
+  {
+   "id": "9a812c731f",
+   "key": "insta:DgpEA5JHTkW",
+   "title": "에이블리 편지 이벤트",
+   "host": "에이블리",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "에이블리 쇼핑지원금 1만원권 (10명)",
+   "prizes": [
+    {
+     "name": "에이블리 쇼핑지원금 1만원권",
+     "winners": 10
+    }
+   ],
+   "winners": 10,
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "entryUrl": "https://www.instagram.com/p/DgpEA5JHTkW/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "zzalzzal"
+   ],
+   "sourceNames": [
+    "짤짤보드"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DgpEA5JHTkW/",
    "estMinutes": null,
    "addedAt": null,
    "agentForbidden": false
@@ -40901,6 +39931,54 @@
    "agentForbidden": false
   },
   {
+   "id": "d6e0a02637",
+   "key": "insta:DgoiEk6E_It",
+   "title": "[서울특별시 노원구] 새해 소망 댓글로 커피 교환권 받아가자",
+   "host": "서울특별시 노원구",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "5천원 상당 커피 교환권-250명",
+   "prizes": [
+    {
+     "name": "5천원 상당 커피 교환권-250명",
+     "winners": 250
+    }
+   ],
+   "winners": 250,
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": true,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "서울",
+   "subregion": "노원",
+   "trialType": "",
+   "entryUrl": "https://www.instagram.com/p/DgoiEk6E_It",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eventhouse"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "이벤트하우스"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DgoiEk6E_It",
+   "estMinutes": null,
+   "addedAt": null,
+   "agentForbidden": false
+  },
+  {
    "id": "2c8f5b271e",
    "key": "naverform:6f6gFOGSHuS",
    "title": "2026년 하반기 서대문마당 구독자 만족도 조사",
@@ -41562,12 +40640,14 @@
    "sources": [
     "yeokdaega",
     "hanpun",
-    "moapick"
+    "moapick",
+    "eventhouse"
    ],
    "sourceNames": [
     "오늘역대가",
     "한푼줍줍",
-    "모아픽"
+    "모아픽",
+    "이벤트하우스"
    ],
    "sourceUrl": "https://yeokdaega.pages.dev/events/",
    "estMinutes": null,
@@ -42621,52 +41701,6 @@
    "agentForbidden": false
   },
   {
-   "id": "d817d84bfc",
-   "key": "url:youtube.com/post/Ugkx3zqkTkfJUvbQN7OioqFxwktvciwZx89R",
-   "title": "[국가유산진흥원] 유튜브 감상평 남기고 투썸플레이스 받자",
-   "host": "국가유산진흥원",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "투썸플레이스 아메리카노 (20명)",
-   "prizes": [
-    {
-     "name": "투썸플레이스 아메리카노 (20명)",
-     "winners": 20
-    }
-   ],
-   "winners": 20,
-   "deadline": "2026-12-16",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "youtube",
-   "platformLabel": "유튜브",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "entryUrl": "https://www.youtube.com/post/Ugkx3zqkTkfJUvbQN7OioqFxwktvciwZx89R",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.youtube.com/post/Ugkx3zqkTkfJUvbQN7OioqFxwktvciwZx89R",
-   "estMinutes": null,
-   "addedAt": null,
-   "agentForbidden": false
-  },
-  {
    "id": "738328870d",
    "key": "url:amoremall.com/kr/ko/display/beautyTester?displayMenuId=beautyTester",
    "title": "아모레몰 뷰티체험단",
@@ -42734,7 +41768,7 @@
    "platform": "instagram",
    "platformLabel": "인스타그램",
    "requires": {
-    "login": false,
+    "login": true,
     "sns": true,
     "identity": false,
     "app": false,
@@ -42748,10 +41782,12 @@
    "entryUrl": "https://www.instagram.com/p/DgbbqWXn4wC",
    "entryLabel": "바로 응모",
    "sources": [
-    "hanpun"
+    "hanpun",
+    "eventhouse"
    ],
    "sourceNames": [
-    "한푼줍줍"
+    "한푼줍줍",
+    "이벤트하우스"
    ],
    "sourceUrl": "https://www.instagram.com/p/DgbbqWXn4wC",
    "estMinutes": null,
@@ -43442,34 +42478,34 @@
    "agentForbidden": false
   },
   {
-   "id": "d6e0a02637",
-   "key": "insta:DgoiEk6E_It",
-   "title": "[서울특별시 노원구] 새해 소망 댓글로 커피 교환권 받아가자",
-   "host": "서울특별시 노원구",
-   "category": "comment",
-   "categoryLabel": "댓글",
+   "id": "aef7f9dc4d",
+   "key": "url:yeonsu.go.kr/main/community/notify/notice.asp?page=v&seq=120589",
+   "title": "[인천광역시 안전상황실]안심 in 홍보 안내 및 안심 in 만족도 설문조사 안내",
+   "host": "인천광역시 안전상황실",
+   "category": "survey",
+   "categoryLabel": "설문",
    "prize": "경품 공지 참고",
    "prizes": [],
    "winners": null,
    "deadline": "2026-12-16",
    "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "own_site",
+   "platformLabel": "자체사이트",
    "requires": {
     "login": false,
-    "sns": true,
+    "sns": false,
     "identity": false,
     "app": false,
     "captcha": false,
     "purchase": false
    },
    "eligibility": "",
-   "region": "서울",
-   "subregion": "노원",
+   "region": "",
+   "subregion": "",
    "trialType": "",
-   "entryUrl": "https://www.instagram.com/p/DgoiEk6E_It",
+   "entryUrl": "https://www.yeonsu.go.kr/main/community/notify/notice.asp?page=v&seq=120589",
    "entryLabel": "바로 응모",
    "sources": [
     "hanpun"
@@ -43477,7 +42513,7 @@
    "sourceNames": [
     "한푼줍줍"
    ],
-   "sourceUrl": "https://www.instagram.com/p/DgoiEk6E_It",
+   "sourceUrl": "https://www.yeonsu.go.kr/main/community/notify/notice.asp?page=v&seq=120589",
    "estMinutes": null,
    "addedAt": null,
    "agentForbidden": false
@@ -44687,12 +43723,12 @@
    "winners": 5,
    "deadline": "2026-12-17",
    "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
+   "condition": "login",
+   "conditionLabel": "로그인 필요",
    "platform": "own_site",
    "platformLabel": "자체사이트",
    "requires": {
-    "login": false,
+    "login": true,
     "sns": false,
     "identity": false,
     "app": false,
@@ -44706,10 +43742,12 @@
    "entryUrl": "https://www.ywcf.or.kr/cultural-events/242",
    "entryLabel": "바로 응모",
    "sources": [
-    "hanpun"
+    "hanpun",
+    "eventhouse"
    ],
    "sourceNames": [
-    "한푼줍줍"
+    "한푼줍줍",
+    "이벤트하우스"
    ],
    "sourceUrl": "https://www.ywcf.or.kr/cultural-events/242",
    "estMinutes": null,
@@ -45457,6 +44495,52 @@
    ],
    "sourceUrl": "https://linkareer.com/activity/365510",
    "estMinutes": null,
+   "addedAt": null,
+   "agentForbidden": false
+  },
+  {
+   "id": "b791a62ff7",
+   "key": "title:커피기프티콘",
+   "title": "커피 기프티콘",
+   "host": "북촌무궁화신규",
+   "category": "coupon",
+   "categoryLabel": "쿠폰",
+   "prize": "커피 기프티콘 (당첨 인원 원문 미기재)",
+   "prizes": [
+    {
+     "name": "커피 기프티콘 (당첨 인원 원문 미기재)",
+     "winners": null
+    }
+   ],
+   "winners": null,
+   "deadline": "2026-12-17",
+   "deadlineTime": "00:00",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "unknown",
+   "platformLabel": "응모처 미확인",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "공식 페이지에서 확인해 주세요",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "entryUrl": "https://freeticket.co.kr/deal/%EB%B6%81%EC%B4%8C%EB%AC%B4%EA%B6%81%ED%99%94-%EC%BB%A4%ED%94%BC-%EA%B8%B0%ED%94%84%ED%8B%B0%EC%BD%98-202612/",
+   "entryLabel": "프리티켓에서 보기",
+   "sources": [
+    "freeticket"
+   ],
+   "sourceNames": [
+    "프리티켓"
+   ],
+   "sourceUrl": "https://freeticket.co.kr/deal/%EB%B6%81%EC%B4%8C%EB%AC%B4%EA%B6%81%ED%99%94-%EC%BB%A4%ED%94%BC-%EA%B8%B0%ED%94%84%ED%8B%B0%EC%BD%98-202612/",
+   "estMinutes": 2,
    "addedAt": null,
    "agentForbidden": false
   },
@@ -46631,8 +45715,8 @@
    "key": "insta:Dgea0B7n8kE",
    "title": "[크라스탄 오르조&비타돌체..] 오르조 함께 마실 친구 태그하고 랜덤박스 받자",
    "host": "크라스탄 오르조&비타돌체",
-   "category": "other",
-   "categoryLabel": "기타",
+   "category": "comment",
+   "categoryLabel": "댓글",
    "prize": "오르조 스페셜 랜덤박스 외 2종 (15명)",
    "prizes": [
     {
@@ -46648,7 +45732,7 @@
    "platform": "instagram",
    "platformLabel": "인스타그램",
    "requires": {
-    "login": false,
+    "login": true,
     "sns": true,
     "identity": false,
     "app": false,
@@ -46662,10 +45746,12 @@
    "entryUrl": "https://www.instagram.com/p/Dgea0B7n8kE",
    "entryLabel": "바로 응모",
    "sources": [
-    "hanpun"
+    "hanpun",
+    "eventhouse"
    ],
    "sourceNames": [
-    "한푼줍줍"
+    "한푼줍줍",
+    "이벤트하우스"
    ],
    "sourceUrl": "https://www.instagram.com/p/Dgea0B7n8kE",
    "estMinutes": null,
@@ -49562,8 +48648,8 @@
    "key": "insta:Dggh5vxElhX",
    "title": "[2027 논산세계딸기산업엑스..] 다른 그림 찾고 딸기엑스포 입장권 받자",
    "host": "2027 논산세계딸기산업엑스포",
-   "category": "other",
-   "categoryLabel": "기타",
+   "category": "quiz",
+   "categoryLabel": "퀴즈",
    "prize": "2027 논산세계딸기산업엑스포 성인 입장권 2매 외 1종 (60명)",
    "prizes": [
     {
@@ -49579,7 +48665,7 @@
    "platform": "instagram",
    "platformLabel": "인스타그램",
    "requires": {
-    "login": false,
+    "login": true,
     "sns": true,
     "identity": false,
     "app": false,
@@ -49593,10 +48679,12 @@
    "entryUrl": "https://www.instagram.com/p/Dggh5vxElhX",
    "entryLabel": "바로 응모",
    "sources": [
-    "hanpun"
+    "hanpun",
+    "eventhouse"
    ],
    "sourceNames": [
-    "한푼줍줍"
+    "한푼줍줍",
+    "이벤트하우스"
    ],
    "sourceUrl": "https://www.instagram.com/p/Dggh5vxElhX",
    "estMinutes": null,
@@ -51130,6 +50218,60 @@
     "리워드랭크"
    ],
    "sourceUrl": "https://rewardrank.co.kr/events/event-6f23ca1d2a5aeaeb3266557b",
+   "estMinutes": null,
+   "addedAt": null,
+   "agentForbidden": false
+  },
+  {
+   "id": "67b27e3316",
+   "key": "insta:Dgo0Hadk3Xb",
+   "title": "YNM 글리터 아트 공모전",
+   "host": "YNM",
+   "category": "other",
+   "categoryLabel": "기타",
+   "prize": "신세계 상품권 30만원권 + 허니 립밤 11종 시딩키트 (1명) / 허니 립밤 11종 시딩키트 (3명) / 올리브영 상품권 1만원권 (5명)",
+   "prizes": [
+    {
+     "name": "신세계 상품권 30만원권 + 허니 립밤 11종 시딩키트",
+     "winners": 1
+    },
+    {
+     "name": "허니 립밤 11종 시딩키트",
+     "winners": 3
+    },
+    {
+     "name": "올리브영 상품권 1만원권",
+     "winners": 5
+    }
+   ],
+   "winners": 5,
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "entryUrl": "https://www.instagram.com/p/Dgo0Hadk3Xb/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "zzalzzal"
+   ],
+   "sourceNames": [
+    "짤짤보드"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/Dgo0Hadk3Xb/",
    "estMinutes": null,
    "addedAt": null,
    "agentForbidden": false
@@ -53830,6 +52972,52 @@
    "agentForbidden": false
   },
   {
+   "id": "ff3ec3355a",
+   "key": "title:답례온라인상품권3천원권",
+   "title": "답례 온라인상품권 3천 원권",
+   "host": "한국우편사업진흥원 (우체국쇼핑)신규",
+   "category": "coupon",
+   "categoryLabel": "쿠폰",
+   "prize": "총 40명 — 답례 온라인상품권 3천 원권 40명",
+   "prizes": [
+    {
+     "name": "총 40명 — 답례 온라인상품권 3천 원권 40명",
+     "winners": 40
+    }
+   ],
+   "winners": 40,
+   "deadline": "2026-12-21",
+   "deadlineTime": "00:00",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "unknown",
+   "platformLabel": "응모처 미확인",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "정답을 모두 맞힌 참여자 중 추첨",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "entryUrl": "https://freeticket.co.kr/deal/%ED%95%9C%EA%B5%AD%EC%9A%B0%ED%8E%B8%EC%82%AC%EC%97%85%EC%A7%84%ED%9D%A5%EC%9B%90-%EC%9A%B0%EC%B2%B4%EA%B5%AD%EC%87%BC%ED%95%91-%EB%8B%B5%EB%A1%80-%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%83%81%ED%92%88%EA%B6%8C-3%EC%B2%9C-%EC%9B%90%EA%B6%8C-202612/",
+   "entryLabel": "프리티켓에서 보기",
+   "sources": [
+    "freeticket"
+   ],
+   "sourceNames": [
+    "프리티켓"
+   ],
+   "sourceUrl": "https://freeticket.co.kr/deal/%ED%95%9C%EA%B5%AD%EC%9A%B0%ED%8E%B8%EC%82%AC%EC%97%85%EC%A7%84%ED%9D%A5%EC%9B%90-%EC%9A%B0%EC%B2%B4%EA%B5%AD%EC%87%BC%ED%95%91-%EB%8B%B5%EB%A1%80-%EC%98%A8%EB%9D%BC%EC%9D%B8%EC%83%81%ED%92%88%EA%B6%8C-3%EC%B2%9C-%EC%9B%90%EA%B6%8C-202612/",
+   "estMinutes": 3,
+   "addedAt": null,
+   "agentForbidden": false
+  },
+  {
    "id": "82deea9796",
    "key": "insta:DgcCwIIESLl",
    "title": "범계 청소년이그짓 만족도 조사 이벤트",
@@ -54348,6 +53536,52 @@
    ],
    "sourceUrl": "https://freeticket.co.kr/deal/%EC%B9%B4%EB%B8%8C%EC%A0%9C-%EC%A3%BC%EC%B0%A8%EB%B2%88%ED%98%B8%ED%8C%90%EB%B0%A9%ED%96%A5%EC%A0%9C%EB%A7%A5%EC%84%B8%EC%9D%B4%ED%94%84-%EA%B1%B0%EC%B9%98%EB%8C%80-%ED%92%80%EC%84%B8%ED%8A%B8-202612/",
    "estMinutes": 3,
+   "addedAt": null,
+   "agentForbidden": false
+  },
+  {
+   "id": "35fe655f92",
+   "key": "insta:DgpLUjbkyhV",
+   "title": "프링글스마스 기부 댓글 이벤트",
+   "host": "프링글스 코리아",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "프링글스 크리스마스 클리커 키링(매일 3명)",
+   "prizes": [
+    {
+     "name": "프링글스 크리스마스 클리커 키링(매일 3명)",
+     "winners": 3
+    }
+   ],
+   "winners": 3,
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "entryUrl": "https://www.instagram.com/p/DgpLUjbkyhV/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "zzalzzal"
+   ],
+   "sourceNames": [
+    "짤짤보드"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DgpLUjbkyhV/",
+   "estMinutes": null,
    "addedAt": null,
    "agentForbidden": false
   },
@@ -59774,6 +59008,47 @@
    "agentForbidden": false
   },
   {
+   "id": "19992d1d10",
+   "key": "url:fire.pknu.ac.kr/fire/867?action=view&no=9998012",
+   "title": "2026학년도 교육수요자 만족도 조사 (학부생, 대학원생) 실시 안내",
+   "host": "국립부경대학교",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "경품 공지 참고",
+   "prizes": [],
+   "winners": null,
+   "deadline": "2026-12-30",
+   "deadlineTime": "",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "own_site",
+   "platformLabel": "자체사이트",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "entryUrl": "https://fire.pknu.ac.kr/fire/867?action=view&no=9998012",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun"
+   ],
+   "sourceNames": [
+    "한푼줍줍"
+   ],
+   "sourceUrl": "https://fire.pknu.ac.kr/fire/867?action=view&no=9998012",
+   "estMinutes": null,
+   "addedAt": null,
+   "agentForbidden": false
+  },
+  {
    "id": "3d08e038af",
    "key": "insta:DgWnYYWj0Pc",
    "title": "2027 디카시 신춘문예 작품 공모",
@@ -61092,7 +60367,7 @@
    "platform": "instagram",
    "platformLabel": "인스타그램",
    "requires": {
-    "login": false,
+    "login": true,
     "sns": true,
     "identity": false,
     "app": false,
@@ -61107,11 +60382,13 @@
    "entryLabel": "바로 응모",
    "sources": [
     "hanpun",
-    "zzalzzal"
+    "zzalzzal",
+    "eventhouse"
    ],
    "sourceNames": [
     "한푼줍줍",
-    "짤짤보드"
+    "짤짤보드",
+    "이벤트하우스"
    ],
    "sourceUrl": "https://www.instagram.com/p/DgghxmOH7Rg",
    "estMinutes": null,
@@ -61323,7 +60600,7 @@
    "platform": "instagram",
    "platformLabel": "인스타그램",
    "requires": {
-    "login": false,
+    "login": true,
     "sns": true,
     "identity": false,
     "app": false,
@@ -61337,10 +60614,12 @@
    "entryUrl": "https://www.instagram.com/p/DgfPnGyPi32",
    "entryLabel": "바로 응모",
    "sources": [
-    "hanpun"
+    "hanpun",
+    "eventhouse"
    ],
    "sourceNames": [
-    "한푼줍줍"
+    "한푼줍줍",
+    "이벤트하우스"
    ],
    "sourceUrl": "https://www.instagram.com/p/DgfPnGyPi32",
    "estMinutes": null,
@@ -65899,7 +65178,7 @@
    "platform": "instagram",
    "platformLabel": "인스타그램",
    "requires": {
-    "login": true,
+    "login": false,
     "sns": true,
     "identity": false,
     "app": false,
@@ -65913,12 +65192,10 @@
    "entryUrl": "https://www.instagram.com/p/Dgd2bS2IxKT",
    "entryLabel": "바로 응모",
    "sources": [
-    "hanpun",
-    "eventhouse"
+    "hanpun"
    ],
    "sourceNames": [
-    "한푼줍줍",
-    "이벤트하우스"
+    "한푼줍줍"
    ],
    "sourceUrl": "https://www.instagram.com/p/Dgd2bS2IxKT",
    "estMinutes": null,
@@ -67685,6 +66962,47 @@
    "agentForbidden": false
   },
   {
+   "id": "d15556d39a",
+   "key": "title:고용패널조사학술대회논문공모",
+   "title": "[고용노동부] 2027 고용패널조사 학술대회 논문 공모",
+   "host": "문화체육관광부",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "경품 공지 참고",
+   "prizes": [],
+   "winners": null,
+   "deadline": "2027-01-29",
+   "deadlineTime": "",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "own_site",
+   "platformLabel": "자체사이트",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "누구나",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "entryUrl": "https://moapick24.com/e/ev520/?utm_source=ai_agent&utm_medium=llm_guide",
+   "entryLabel": "모아픽에서 응모",
+   "sources": [
+    "moapick"
+   ],
+   "sourceNames": [
+    "모아픽"
+   ],
+   "sourceUrl": "https://moapick24.com/e/ev520/?utm_source=ai_agent&utm_medium=llm_guide",
+   "estMinutes": null,
+   "addedAt": null,
+   "agentForbidden": false
+  },
+  {
    "id": "76275f97cf",
    "key": "url:icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80",
    "title": "인천의정소식 166호 독자 이벤트",
@@ -67751,8 +67069,8 @@
    "deadlineTime": "",
    "condition": "direct",
    "conditionLabel": "바로 참여",
-   "platform": "own_site",
-   "platformLabel": "자체사이트",
+   "platform": "unknown",
+   "platformLabel": "응모처 미확인",
    "requires": {
     "login": false,
     "sns": false,
