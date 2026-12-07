@@ -440,3 +440,114 @@ body {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   html { scroll-behavior: auto; }
 }
+
+/* ── 자동 수집 개편: 출처·조건·내 기록 ─────────────── */
+
+/* 필터 그룹 (유형 / 응모처 / 조건 / 내 기록) */
+.fgroup {
+  margin-top: 10px;
+  display: flex; align-items: center; gap: 10px;
+}
+.fgroup .flabel {
+  flex: 0 0 auto; width: 44px;
+  font-size: 11px; font-weight: 800; letter-spacing: .02em; color: var(--ink-3);
+}
+.fgroup .sort { margin-left: auto; }
+@media (max-width: 620px) {
+  .fgroup { flex-wrap: wrap; }
+  .fgroup .flabel { width: auto; }
+  .fgroup .sort { width: 100%; }
+  .fgroup .sort select { width: 100%; }
+}
+
+/* 출처 안내줄 */
+.srcline {
+  margin: 10px 2px 0; font-size: 11.5px; color: var(--ink-3);
+  line-height: 1.6;
+}
+.srcline b { color: var(--ink-2); font-weight: 700; }
+
+/* 내 응모 요약 */
+.mysum {
+  margin-top: 14px; display: flex; align-items: center; gap: 10px;
+  padding: 10px 14px; border-radius: 14px;
+  background: rgba(190, 226, 200, .12);
+  border: 1px solid rgba(160, 205, 175, .3);
+}
+.mysum-ico {
+  flex: 0 0 auto; width: 22px; height: 22px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: #3f6b52; color: #eaf6ee; font-size: 12px; font-weight: 800;
+}
+.mysum p { margin: 0; font-size: 12.5px; color: #cfe6d7; }
+.mysum b { color: #fff; font-variant-numeric: tabular-nums; }
+.linkbtn {
+  background: none; border: 0; padding: 0 0 0 2px; cursor: pointer;
+  font: inherit; font-weight: 700; color: #f6e7d4; text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.linkbtn:hover { color: #fff; }
+
+/* 배지 추가분 */
+.badge.cond.ok { background: var(--calm-soft); color: #35624a; padding: 3px 8px; font-size: 11px; }
+.badge.cond.login { background: #eef0f6; color: #4a5677; padding: 3px 8px; font-size: 11px; }
+.badge.cond.sns { background: var(--brand-soft); color: var(--brand-deep); padding: 3px 8px; font-size: 11px; }
+.badge.cond.etc { background: #f0ece4; color: #6b6054; padding: 3px 8px; font-size: 11px; }
+.badge.bot {
+  background: #e7eef7; color: #33507a; font-size: 10.5px;
+  padding: 3px 8px; border: 1px dashed #b9cbe4;
+}
+.badge.mine {
+  background: #dfeee3; color: #2f5c42; font-size: 10.5px;
+  padding: 3px 8px; font-weight: 700;
+}
+.badge.warn {
+  background: #fbe6e6; color: #a02828; font-size: 10.5px; padding: 3px 8px;
+}
+
+/* 카드: 주최·응모처·기록 */
+.card-host {
+  margin: 6px 0 0; font-size: 11.5px; color: var(--ink-3); font-weight: 600;
+  display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden;
+}
+.card-srcs {
+  margin: 9px 0 0; display: flex; flex-wrap: wrap; gap: 4px;
+}
+.card-srcs .src {
+  font-size: 10px; font-weight: 700; letter-spacing: -0.01em;
+  color: var(--ink-3); background: #f4ede2;
+  border-radius: 6px; padding: 3px 6px;
+}
+
+/* 카드 액션: 응모 완료 토글 + CTA */
+.card-foot .acts { display: flex; align-items: center; gap: 7px; flex: 0 0 auto; }
+.mark {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 8px 10px; border-radius: 10px; cursor: pointer;
+  background: var(--paper); border: 1px solid var(--line); color: var(--ink-2);
+  font: inherit; font-size: 12px; font-weight: 700; white-space: nowrap;
+  transition: background .15s, border-color .15s, color .15s, transform .15s;
+}
+.mark .tick { font-size: 11px; opacity: .5; }
+.mark:hover { border-color: #7da98c; color: #2f5c42; }
+.mark:hover .tick { opacity: 1; }
+.mark.on { background: #3f6b52; border-color: #3f6b52; color: #f2faf4; }
+.mark.on .tick { opacity: 1; }
+@media (max-width: 420px) {
+  .mark .mk-txt { display: none; }
+  .card-foot { flex-wrap: wrap; }
+}
+
+/* 응모 완료 카드 시각 구분 */
+.card.is-applied {
+  background: linear-gradient(180deg, #f6faf7 0%, var(--paper) 55%);
+  border-color: #cfe3d5;
+}
+.card.is-applied .card-title { color: var(--ink-2); }
+.card.is-applied .cta { background: #5c6b60; }
+.card.is-applied::after {
+  content: ""; position: absolute; left: 0; top: 14px; bottom: 14px; width: 3px;
+  border-radius: 0 4px 4px 0; background: #7fae8f;
+}
+
+.foot-note { font-size: 11.5px; color: var(--ink-3); }

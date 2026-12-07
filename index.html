@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>경품 레이더 · 오늘 마감 경품·공짜 혜택</title>
-<meta name="description" content="매일 갱신되는 경품·공짜 혜택 레이더. 로그인 없이 응모할 수 있는 설문·퀴즈 이벤트를 마감 임박순으로 모았습니다. 오늘 마감인 것부터 확인하세요." />
+<title>경품 레이더 · 오늘 응모할 수 있는 경품</title>
+<meta name="description" content="모아픽·딸깍·한푼줍줍·오늘역대가·리워드랭크에서 진행 중인 경품 이벤트를 하루 여러 번 자동으로 모아, 중복은 하나로 합치고 마감 임박순으로 보여 줍니다. 응모처(네이버폼·구글폼·인스타·유튜브)와 참여 조건까지 한눈에." />
 <meta name="theme-color" content="#17130f" />
 <meta name="color-scheme" content="light" />
 <link rel="icon" href="./icon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="./icon.svg" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="경품 레이더" />
-<meta property="og:title" content="경품 레이더 · 오늘 마감 경품·공짜 혜택" />
-<meta property="og:description" content="로그인 없이 응모하는 경품 이벤트를 마감 임박순으로. 오늘 마감인 것부터 확인하세요." />
+<meta property="og:title" content="경품 레이더 · 오늘 응모할 수 있는 경품" />
+<meta property="og:description" content="여러 경품 사이트를 자동으로 훑어 중복 없이 정리한 오늘의 경품 목록. 마감 임박순, 응모처·조건 필터." />
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 <link rel="stylesheet" href="./styles.css" />
@@ -40,8 +40,8 @@
   <section class="hero" aria-labelledby="heroTitle">
     <div class="hero-glow" aria-hidden="true"></div>
     <p class="hero-kicker"><span class="dot" aria-hidden="true"></span>오늘 <b id="heroDate">—</b> 기준</p>
-    <h1 id="heroTitle">오늘 놓치면<br /><span class="accent">사라지는 경품</span>만 모았습니다</h1>
-    <p class="hero-sub">커피·상품권 받는 설문·퀴즈 이벤트를 매일 훑어 정리합니다. 마감이 가까운 순서로 보고, 마음에 드는 건 버튼 한 번으로 바로 응모하세요. 로그인 없이 되는 것만 골라 볼 수도 있어요.</p>
+    <h1 id="heroTitle">여러 사이트를 뒤지지 않아도<br /><span class="accent">응모할 경품</span>은 여기 다 있습니다</h1>
+    <p class="hero-sub">모아픽·딸깍·한푼줍줍·오늘역대가·리워드랭크를 하루 다섯 번 자동으로 훑어, 같은 이벤트는 하나로 합쳐 정리합니다. 마감이 가까운 순서로 보고, 응모처와 조건을 확인한 뒤 버튼 한 번으로 바로 응모하세요.</p>
 
     <dl class="stats">
       <div class="stat stat-hot">
@@ -57,10 +57,15 @@
         <dd><b id="statAll">—</b><span>건</span></dd>
       </div>
       <div class="stat stat-free">
-        <dt>로그인 불필요</dt>
+        <dt>바로 참여</dt>
         <dd><b id="statFree">—</b><span>건</span></dd>
       </div>
     </dl>
+
+    <div class="mysum" id="mySum" hidden>
+      <span class="mysum-ico" aria-hidden="true">✓</span>
+      <p><b id="myCount">0</b>건 응모 완료로 표시했어요. <button type="button" id="myOnly" class="linkbtn">내 응모만 보기</button></p>
+    </div>
   </section>
 
   <section class="board" aria-labelledby="boardTitle">
@@ -69,35 +74,73 @@
       <p class="updated" id="updated">불러오는 중…</p>
     </div>
 
+    <p class="srcline" id="srcLine" aria-live="polite"></p>
+
     <div class="controls">
       <div class="search">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
           <circle cx="11" cy="11" r="6.5" /><path d="m16.1 16.1 4.2 4.2" />
         </svg>
         <input id="q" type="search" inputmode="search" autocomplete="off"
-               placeholder="이벤트명·경품·기관으로 찾기" aria-label="이벤트 검색" />
+               placeholder="이벤트명·경품·주최로 찾기" aria-label="이벤트 검색" />
         <button class="clear" id="qClear" type="button" aria-label="검색어 지우기" hidden>✕</button>
       </div>
 
-      <div class="row2">
-        <div class="chips" id="filters" role="group" aria-label="필터">
+      <div class="fgroup">
+        <span class="flabel">유형</span>
+        <div class="chips" id="f-type" role="group" aria-label="유형 필터">
           <button class="chip is-on" type="button" data-f="all">전체 <b data-c="all">0</b></button>
           <button class="chip" type="button" data-f="today">오늘 마감 <b data-c="today">0</b></button>
           <button class="chip" type="button" data-f="week">이번 주 <b data-c="week">0</b></button>
-          <button class="chip" type="button" data-f="free">로그인 불필요 <b data-c="free">0</b></button>
           <button class="chip" type="button" data-f="survey">설문 <b data-c="survey">0</b></button>
           <button class="chip" type="button" data-f="quiz">퀴즈 <b data-c="quiz">0</b></button>
-          <button class="chip" type="button" data-f="etc">투표·참여 <b data-c="etc">0</b></button>
+          <button class="chip" type="button" data-f="chat">투표·댓글 <b data-c="chat">0</b></button>
+          <button class="chip" type="button" data-f="trial">체험단 <b data-c="trial">0</b></button>
+          <button class="chip" type="button" data-f="apptech">앱테크·쿠폰 <b data-c="apptech">0</b></button>
         </div>
-
         <label class="sort">
           <span class="sr">정렬</span>
           <select id="sort" aria-label="정렬 기준">
             <option value="dday">마감 임박순</option>
             <option value="winners">당첨 인원 많은 순</option>
-            <option value="new">최근 등록순</option>
+            <option value="new">최근 추가순</option>
           </select>
         </label>
+      </div>
+
+      <div class="fgroup">
+        <span class="flabel">응모처</span>
+        <div class="chips" id="f-plat" role="group" aria-label="응모처 필터">
+          <button class="chip is-on" type="button" data-f="all">전체 <b data-cp="all">0</b></button>
+          <button class="chip" type="button" data-f="naver_form">네이버폼 <b data-cp="naver_form">0</b></button>
+          <button class="chip" type="button" data-f="google_form">구글폼 <b data-cp="google_form">0</b></button>
+          <button class="chip" type="button" data-f="instagram">인스타 <b data-cp="instagram">0</b></button>
+          <button class="chip" type="button" data-f="x">X <b data-cp="x">0</b></button>
+          <button class="chip" type="button" data-f="youtube">유튜브 <b data-cp="youtube">0</b></button>
+          <button class="chip" type="button" data-f="kakao">카카오 <b data-cp="kakao">0</b></button>
+          <button class="chip" type="button" data-f="own_site">자체사이트 <b data-cp="own_site">0</b></button>
+          <button class="chip" type="button" data-f="other">기타 <b data-cp="other">0</b></button>
+        </div>
+      </div>
+
+      <div class="fgroup">
+        <span class="flabel">조건</span>
+        <div class="chips" id="f-cond" role="group" aria-label="조건 필터">
+          <button class="chip is-on" type="button" data-f="all">전체 <b data-cc="all">0</b></button>
+          <button class="chip" type="button" data-f="direct">바로 참여 <b data-cc="direct">0</b></button>
+          <button class="chip" type="button" data-f="login">로그인 필요 <b data-cc="login">0</b></button>
+          <button class="chip" type="button" data-f="sns">SNS 필요 <b data-cc="sns">0</b></button>
+          <button class="chip" type="button" data-f="etc">본인인증·앱 <b data-cc="etc">0</b></button>
+        </div>
+      </div>
+
+      <div class="fgroup">
+        <span class="flabel">내 기록</span>
+        <div class="chips" id="f-done" role="group" aria-label="응모 기록 필터">
+          <button class="chip is-on" type="button" data-f="all">전체 <b data-cd="all">0</b></button>
+          <button class="chip" type="button" data-f="todo">미응모만 <b data-cd="todo">0</b></button>
+          <button class="chip" type="button" data-f="done">응모 완료 <b data-cd="done">0</b></button>
+        </div>
       </div>
     </div>
 
@@ -127,8 +170,9 @@
 
   <footer class="foot">
     <p class="foot-brand"><span class="radar small" aria-hidden="true"><i></i></span> 경품 레이더</p>
-    <p>각 이벤트는 주최 기관이 공개한 정보를 정리한 것입니다. 응모 전 <b>주최 측의 마감일·경품·개인정보 수집 동의</b>를 꼭 확인하세요. 사정에 따라 조기 마감될 수 있습니다.</p>
-    <p class="foot-meta"><span id="footCount">—</span> · <span id="footDate">—</span> 갱신</p>
+    <p>각 이벤트는 주최 기관이 공개한 정보를 여러 경품 정보 사이트에서 모아 정리한 것입니다. 응모 전 <b>주최 측의 마감일·경품·개인정보 수집 동의</b>를 꼭 확인하세요. 사정에 따라 조기 마감될 수 있습니다.</p>
+    <p class="foot-note">‘응모 완료’ 표시와 응모 기록은 <b>지금 쓰는 브라우저에만</b> 저장되고 어디에도 전송되지 않습니다. 기기를 바꾸거나 브라우저 기록을 지우면 사라집니다.</p>
+    <p class="foot-meta"><span id="footCount">—</span> · <span id="footDate">—</span> 자동 수집</p>
   </footer>
 </main>
 

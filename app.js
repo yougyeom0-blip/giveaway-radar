@@ -1,7 +1,7 @@
-/* 경품 레이더 — 목록 렌더링/필터/정렬
-   데이터: events.json (tools/build_events.py 가 생성)
-   - D-day 는 방문 시점 날짜로 매번 다시 계산하므로, 데이터를 다시 올리지 않아도
-     마감이 지난 카드는 자동으로 목록에서 빠진다. */
+/* 경품 레이더 — 목록 렌더링 · 필터 · 개별 응모 기록
+   데이터: events.json (tools/fetch_external.py 가 생성), applied.json (장부 대조, 선택)
+   - D-day 는 방문 시점 날짜로 다시 계산하므로 마감 지난 카드는 자동으로 빠진다.
+   - '응모 완료' 표시는 localStorage 에만 저장된다(서버로 보내지 않는다). */
 (() => {
   "use strict";
 
@@ -12,156 +12,243 @@
   const resultEl = $("#result");
   const qEl = $("#q");
   const qClear = $("#qClear");
-  const filtersEl = $("#filters");
   const sortEl = $("#sort");
 
-  const state = { filter: "all", sort: "dday", q: "" };
-  let ALL = [];        // 마감 살아있는 이벤트
-  let MAXID = 0;
-
+  const STORE = "radar.applied.v1";      // { [eventId]: ISO 시각 }
   const DAY = 86400000;
   const WEEKDAYS = ["일", "월", "화", "수", "목", "금", "토"];
-
   const pad = (n) => String(n).padStart(2, "0");
 
-  /** 기기 로컬 기준 오늘 00:00 */
+  const state = { type: "all", plat: "all", cond: "all", done: "all", sort: "dday", q: "" };
+  let ALL = [];
+  let BOT = new Set();          // 장부로 이미 응모한 건의 key
+  let MARKS = loadMarks();
+  let MAXID = 0;
+
+  /* ── 저장 ─────────────────────────────── */
+  function loadMarks() {
+    try {
+      const raw = localStorage.getItem(STORE);
+      const obj = raw ? JSON.parse(raw) : {};
+      return obj && typeof obj === "object" ? obj : {};
+    } catch (e) {
+      return {};
+    }
+  }
+  function saveMarks() {
+    try {
+      localStorage.setItem(STORE, JSON.stringify(MARKS));
+    } catch (e) {
+      /* 저장 공간이 막혀도 화면은 그대로 동작한다 */
+    }
+  }
+  const isMine = (ev) => Boolean(MARKS[ev.id]);
+  const isBot = (ev) => BOT.has(ev.key) || (ev.botApplied === true);
+  const isDone = (ev) => isMine(ev) || isBot(ev);
+
+  /* ── 날짜 ─────────────────────────────── */
   function startOfToday() {
     const d = new Date();
     d.setHours(0, 0, 0, 0);
     return d;
   }
-
   function parseDay(str) {
-    const [y, m, d] = str.split("-").map(Number);
-    return new Date(y, m - 1, d);
+    const [y, m, d] = String(str || "").split("-").map(Number);
+    return new Date(y, (m || 1) - 1, d || 1);
   }
-
-  function ddayOf(ev) {
-    return Math.round((parseDay(ev.deadline) - startOfToday()) / DAY);
-  }
+  const ddayOf = (ev) => Math.round((parseDay(ev.deadline) - startOfToday()) / DAY);
 
   function fmtDate(ev) {
     const d = parseDay(ev.deadline);
     const base = `${d.getMonth() + 1}.${pad(d.getDate())}(${WEEKDAYS[d.getDay()]})`;
     return ev.deadlineTime ? `${base} ${ev.deadlineTime}` : base;
   }
-
+  function fmtStamp(iso) {
+    const d = new Date(iso);
+    if (isNaN(d)) return "";
+    return `${d.getMonth() + 1}/${d.getDate()} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
+  }
   function ddayLabel(n) {
     if (n === 0) return "오늘 마감";
     if (n > 0) return `D-${n}`;
     return "마감";
   }
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => (
+    { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]
+  ));
+  const winnersText = (n) => (n ? `당첨 ${Number(n).toLocaleString("ko-KR")}명` : "당첨 인원 미표기");
 
-  function esc(s) {
-    return String(s).replace(/[&<>"']/g, (c) => (
-      { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]
-    ));
-  }
-
-  function winnersText(n) {
-    if (!n) return "당첨 인원 미표기";
-    return `당첨 ${n.toLocaleString("ko-KR")}명`;
-  }
-
-  /** 필터 정의 */
-  const FILTERS = {
+  /* ── 필터 정의 ────────────────────────── */
+  const TYPES = {
     all: () => true,
     today: (e) => e._dday === 0,
     week: (e) => e._dday >= 0 && e._dday <= 6,
-    free: (e) => !e.needsLogin,
     survey: (e) => e.category === "survey",
     quiz: (e) => e.category === "quiz",
-    etc: (e) => ["vote", "event", "sign"].includes(e.category),
+    chat: (e) => ["vote", "comment", "follow"].includes(e.category),
+    trial: (e) => e.category === "trial",
+    apptech: (e) => ["apptech", "coupon"].includes(e.category),
+  };
+  const PLATS = {
+    all: () => true,
+    naver_form: (e) => e.platform === "naver_form",
+    google_form: (e) => e.platform === "google_form",
+    instagram: (e) => e.platform === "instagram",
+    x: (e) => e.platform === "x",
+    youtube: (e) => e.platform === "youtube",
+    kakao: (e) => e.platform === "kakao",
+    own_site: (e) => e.platform === "own_site",
+    other: (e) => ["moaform", "smore", "naver_blog", "facebook", "threads", "unknown"].includes(e.platform),
+  };
+  const CONDS = {
+    all: () => true,
+    direct: (e) => e.condition === "direct",
+    login: (e) => e.condition === "login",
+    sns: (e) => e.condition === "sns",
+    etc: (e) => ["identity", "app", "purchase"].includes(e.condition),
+  };
+  const DONE = {
+    all: () => true,
+    todo: (e) => !isDone(e),
+    done: (e) => isDone(e),
   };
 
   const SORTERS = {
     dday: (a, b) => a._dday - b._dday || (b.winners || 0) - (a.winners || 0) || a.title.localeCompare(b.title, "ko"),
     winners: (a, b) => (b.winners || -1) - (a.winners || -1) || a._dday - b._dday,
-    new: (a, b) => b.id - a.id,
+    new: (a, b) => String(b.addedAt || "").localeCompare(String(a.addedAt || "")) || a._dday - b._dday,
   };
 
+  const haystack = (ev) => `${ev.title} ${ev.prize} ${ev.host} ${ev.platformLabel} ${ev.categoryLabel} ${(ev.sourceNames || []).join(" ")}`.toLowerCase();
   function matchesQuery(ev, q) {
     if (!q) return true;
-    const hay = `${ev.title} ${ev.prize} ${ev.platform} ${ev.categoryLabel}`.toLowerCase();
+    const hay = haystack(ev);
     return q.split(/\s+/).filter(Boolean).every((w) => hay.includes(w));
   }
+
+  /* ── 카드 ─────────────────────────────── */
+  const COND_CLASS = { direct: "ok", login: "login", sns: "sns", identity: "etc", app: "etc", purchase: "etc" };
 
   function cardHTML(ev, idx) {
     const n = ev._dday;
     const hot = n === 0;
     const soon = n > 0 && n <= 3;
-    const isNew = MAXID - ev.id < 5 && n > 0;
+    const mine = isMine(ev);
+    const bot = isBot(ev);
+    const isNew = MAXID - (ev._order || 0) < 4 && n > 1;
 
     const cls = ["card"];
     if (hot) cls.push("is-today");
+    if (isDone(ev)) cls.push("is-applied");
 
     const badges = [
       `<span class="badge dday${hot ? " hot" : soon ? " soon" : ""}">${ddayLabel(n)}</span>`,
-      `<span class="badge plat">${esc(ev.platform)}<i class="cat">${esc(ev.categoryLabel)}</i></span>`,
+      `<span class="badge plat">${esc(ev.platformLabel)}</span>`,
+      `<span class="badge cond ${COND_CLASS[ev.condition] || "etc"}">${esc(ev.conditionLabel)}</span>`,
     ];
-    if (!ev.needsLogin) badges.push(`<span class="badge login">로그인 없이</span>`);
+    if (bot) badges.push(`<span class="badge bot" title="경품응모 장부와 일치하는 건">봇 응모됨</span>`);
+    if (mine) badges.push(`<span class="badge mine">내가 응모 · ${fmtStamp(MARKS[ev.id])}</span>`);
     if (isNew) badges.push(`<span class="badge new">NEW</span>`);
+    if (ev.agentForbidden) badges.push(`<span class="badge warn" title="주최 측이 자동 응모를 금지한 이벤트">자동응모 금지</span>`);
 
-    return `<li class="${cls.join(" ")}" style="animation-delay:${Math.min(idx, 9) * 22}ms">
+    const srcs = (ev.sourceNames || []).map((s) => `<span class="src">${esc(s)}</span>`).join("");
+
+    return `<li class="${cls.join(" ")}" style="animation-delay:${Math.min(idx, 9) * 22}ms" data-id="${esc(ev.id)}">
       <div class="card-top">${badges.join("")}</div>
       <h3 class="card-title">${esc(ev.title)}</h3>
+      <p class="card-host">${esc(ev.host || "주최 미표기")}${ev.eligibility ? ` · ${esc(ev.eligibility)}` : ""}</p>
       <p class="card-prize"><span class="gift" aria-hidden="true">🎁</span>${esc(ev.prize)}</p>
       <div class="card-foot">
         <div class="meta">
           <span class="when">${hot ? '<span class="late">오늘</span> ' : ""}${fmtDate(ev)} 마감</span>
           <span class="who">${winnersText(ev.winners)}</span>
         </div>
-        <a class="cta" href="${esc(ev.url)}" target="_blank" rel="noopener noreferrer"
-           aria-label="${esc(ev.title)} 응모 페이지 새 창으로 열기">
-          바로 응모 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"
-             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-        </a>
+        <div class="acts">
+          <button class="mark${mine ? " on" : ""}" type="button" data-mark="${esc(ev.id)}"
+                  aria-pressed="${mine ? "true" : "false"}"
+                  title="${mine ? "응모 완료 표시 해제" : "응모 완료로 표시"}">
+            <span class="tick" aria-hidden="true">✓</span><span class="mk-txt">${mine ? "응모 완료" : "응모 완료?"}</span>
+          </button>
+          <a class="cta" href="${esc(ev.entryUrl)}" target="_blank" rel="noopener noreferrer"
+             data-entry="${esc(ev.id)}"
+             aria-label="${esc(ev.title)} 응모 페이지 새 창으로 열기">
+            ${esc(ev.entryLabel || "바로 응모")} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"
+               stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
       </div>
+      <p class="card-srcs">${srcs}</p>
     </li>`;
   }
 
-  function render() {
-    const f = FILTERS[state.filter] || FILTERS.all;
+  /* ── 렌더 ─────────────────────────────── */
+  function currentItems() {
     const q = state.q.trim().toLowerCase();
-    const items = ALL.filter((e) => f(e) && matchesQuery(e, q)).sort(SORTERS[state.sort]);
+    return ALL
+      .filter((e) => TYPES[state.type](e) && PLATS[state.plat](e) && CONDS[state.cond](e) && DONE[state.done](e) && matchesQuery(e, q))
+      .sort(SORTERS[state.sort]);
+  }
 
+  function render() {
+    const items = currentItems();
     listEl.innerHTML = items.map(cardHTML).join("");
     emptyEl.hidden = items.length > 0;
     listEl.hidden = items.length === 0;
 
     const sortLabel = sortEl.options[sortEl.selectedIndex].textContent;
-    resultEl.innerHTML = q
+    const bits = [`<b>${items.length}</b>건`, sortLabel];
+    if (state.done === "todo") bits.push("미응모만");
+    if (state.done === "done") bits.push("응모 완료만");
+    resultEl.innerHTML = state.q.trim()
       ? `‘${esc(state.q.trim())}’ 검색 결과 <b>${items.length}</b>건 · ${sortLabel}`
-      : `<b>${items.length}</b>건 · ${sortLabel}`;
-  }
-
-  function countFor(key) {
-    const f = FILTERS[key];
-    return ALL.filter(f).length;
+      : bits.join(" · ");
   }
 
   function updateCounts() {
     document.querySelectorAll("[data-c]").forEach((b) => {
-      b.textContent = countFor(b.dataset.c).toLocaleString("ko-KR");
+      b.textContent = ALL.filter(TYPES[b.dataset.c]).length.toLocaleString("ko-KR");
     });
-    $("#statToday").textContent = countFor("today");
-    $("#statWeek").textContent = countFor("week");
+    document.querySelectorAll("[data-cp]").forEach((b) => {
+      b.textContent = ALL.filter(PLATS[b.dataset.cp]).length.toLocaleString("ko-KR");
+    });
+    document.querySelectorAll("[data-cc]").forEach((b) => {
+      b.textContent = ALL.filter(CONDS[b.dataset.cc]).length.toLocaleString("ko-KR");
+    });
+    document.querySelectorAll("[data-cd]").forEach((b) => {
+      b.textContent = ALL.filter(DONE[b.dataset.cd]).length.toLocaleString("ko-KR");
+    });
+    $("#statToday").textContent = ALL.filter(TYPES.today).length;
+    $("#statWeek").textContent = ALL.filter(TYPES.week).length;
     $("#statAll").textContent = ALL.length;
-    $("#statFree").textContent = countFor("free");
+    $("#statFree").textContent = ALL.filter(CONDS.direct).length;
+
+    const mineCount = ALL.filter((e) => isMine(e)).length;
+    $("#myCount").textContent = mineCount.toLocaleString("ko-KR");
+    $("#mySum").hidden = mineCount === 0;
   }
 
-  function setFilter(key) {
-    state.filter = key;
-    filtersEl.querySelectorAll(".chip").forEach((c) => {
-      c.classList.toggle("is-on", c.dataset.f === key);
+  function setFilter(group, key) {
+    state[group] = key;
+    const box = { type: "#f-type", plat: "#f-plat", cond: "#f-cond", done: "#f-done" }[group];
+    $(box).querySelectorAll(".chip").forEach((c) => {
+      const on = c.dataset.f === key;
+      c.classList.toggle("is-on", on);
+      c.setAttribute("aria-pressed", on ? "true" : "false");
     });
     render();
   }
 
-  // ── 이벤트 연결 ─────────────────────────────
-  filtersEl.addEventListener("click", (e) => {
-    const btn = e.target.closest(".chip");
-    if (btn) setFilter(btn.dataset.f);
+  /* ── 이벤트 연결 ──────────────────────── */
+  const groupOf = (el) => ({ "#f-type": "type", "#f-plat": "plat", "#f-cond": "cond", "#f-done": "done" }[
+    `#${el.closest(".chips").id}`
+  ]);
+
+  document.querySelectorAll(".chips").forEach((box) => {
+    box.addEventListener("click", (ev) => {
+      const btn = ev.target.closest(".chip");
+      if (!btn) return;
+      setFilter(groupOf(btn), btn.dataset.f);
+    });
   });
 
   sortEl.addEventListener("change", () => {
@@ -190,10 +277,37 @@
     qEl.value = "";
     qClear.hidden = true;
     state.q = "";
-    setFilter("all");
+    setFilter("type", "all");
+    setFilter("plat", "all");
+    setFilter("cond", "all");
+    setFilter("done", "all");
   });
 
-  // "/" 로 검색창 포커스
+  $("#myOnly").addEventListener("click", () => {
+    setFilter("done", "done");
+    document.querySelector(".board").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+
+  /* 카드 안: 응모 완료 토글 */
+  listEl.addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-mark]");
+    if (!btn) return;
+    const id = btn.dataset.mark;
+    if (MARKS[id]) delete MARKS[id];
+    else MARKS[id] = new Date().toISOString();
+    saveMarks();
+    const ev = ALL.find((x) => x.id === id);
+    if (ev) btn.closest(".card").classList.toggle("is-applied", isDone(ev));
+    updateCounts();
+    if (state.done !== "all") render();
+    else if (ev) {
+      // 카드만 다시 그려 시각적 상태를 맞춘다
+      const li = btn.closest(".card");
+      if (li) li.outerHTML = cardHTML(ev, 0);
+    }
+  });
+
+  /* "/" 로 검색창 포커스 */
   document.addEventListener("keydown", (e) => {
     if (e.key === "/" && document.activeElement !== qEl && !/input|textarea|select/i.test(document.activeElement.tagName)) {
       e.preventDefault();
@@ -201,31 +315,46 @@
     }
   });
 
-  // ── 데이터 로드 ─────────────────────────────
+  /* ── 데이터 로드 ──────────────────────── */
+  async function loadBot(keys) {
+    BOT = new Set(keys || []);
+  }
+
   async function boot() {
     try {
-      const res = await fetch("./events.json", { cache: "no-cache" });
+      const [res, bot] = await Promise.all([
+        fetch("./events.json", { cache: "no-cache" }),
+        fetch("./applied.json", { cache: "no-cache" }).catch(() => null),
+      ]);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
-      const events = Array.isArray(data.events) ? data.events : [];
+      if (bot && bot.ok) {
+        try {
+          const bd = await bot.json();
+          await loadBot(bd.keys);
+        } catch (e) { /* 장부 대조 파일이 없거나 깨져도 목록은 보여 준다 */ }
+      }
 
+      const events = Array.isArray(data.events) ? data.events : [];
       ALL = events
         .map((e) => ({ ...e, _dday: ddayOf(e) }))
         .filter((e) => e._dday >= 0)
-        .filter((e) => e.url && /^https?:\/\//.test(e.url));
-      MAXID = ALL.reduce((m, e) => Math.max(m, e.id || 0), 0);
+        .filter((e) => e.entryUrl && /^https?:\/\//.test(e.entryUrl))
+        .sort((a, b) => (a.addedAt || "").localeCompare(b.addedAt || ""))
+        .map((e, i) => ({ ...e, _order: i }));
+      MAXID = ALL.length;
 
       const now = new Date();
-      $("#heroDate").textContent =
-        `${now.getMonth() + 1}월 ${now.getDate()}일 (${WEEKDAYS[now.getDay()]})`;
+      $("#heroDate").textContent = `${now.getMonth() + 1}월 ${now.getDate()}일 (${WEEKDAYS[now.getDay()]})`;
       $("#footCount").textContent = `진행 중 ${ALL.length}건`;
       const gen = data.generatedAt ? new Date(data.generatedAt) : null;
       const genTxt = gen && !isNaN(gen)
         ? `${gen.getMonth() + 1}월 ${gen.getDate()}일 ${pad(gen.getHours())}:${pad(gen.getMinutes())}`
         : "—";
       $("#footDate").textContent = genTxt;
-      $("#updated").textContent = `${genTxt} 갱신`;
+      $("#updated").textContent = `${genTxt} 자동 수집`;
 
+      renderSrcLine(data);
       updateCounts();
       render();
     } catch (err) {
@@ -234,6 +363,17 @@
       $("#updated").textContent = "갱신 정보 없음";
       $("#result").textContent = "";
     }
+  }
+
+  function renderSrcLine(data) {
+    const srcs = (data.sources || []).filter((s) => s.ok && s.count > 0);
+    if (!srcs.length) return;
+    const names = srcs.map((s) => `<b>${esc(s.name)}</b> ${s.count}`).join(" · ");
+    const dup = data.dropped && data.dropped.dupMerged;
+    $("#srcLine").innerHTML =
+      `출처 ${names}` +
+      (dup ? ` · 같은 이벤트 <b>${dup}</b>건은 하나로 합쳤습니다` : "") +
+      ` · 하루 다섯 번 자동 갱신`;
   }
 
   boot();
