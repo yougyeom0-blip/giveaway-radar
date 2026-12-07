@@ -1,6 +1,6 @@
 {
  "site": "경품 레이더",
- "generatedAt": "2026-12-07T23:21:10+09:00",
+ "generatedAt": "2026-12-07T23:22:53+09:00",
  "today": "2026-12-07",
  "count": 545,
  "mode": "external",
@@ -12,7 +12,7 @@
    "count": 166,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-07T23:20:07+09:00",
+   "fetchedAt": "2026-12-07T23:21:50+09:00",
    "mergedCount": 143
   },
   {
@@ -22,7 +22,7 @@
    "count": 50,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-07T23:20:07+09:00",
+   "fetchedAt": "2026-12-07T23:21:50+09:00",
    "mergedCount": 43
   },
   {
@@ -32,7 +32,7 @@
    "count": 115,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-07T23:20:07+09:00",
+   "fetchedAt": "2026-12-07T23:21:50+09:00",
    "mergedCount": 89
   },
   {
@@ -42,7 +42,7 @@
    "count": 360,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-07T23:20:07+09:00",
+   "fetchedAt": "2026-12-07T23:21:50+09:00",
    "mergedCount": 335
   },
   {
@@ -52,7 +52,7 @@
    "count": 142,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-07T23:21:04+09:00",
+   "fetchedAt": "2026-12-07T23:22:47+09:00",
    "mergedCount": 138
   },
   {
@@ -62,7 +62,7 @@
    "count": 60,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-07T23:21:07+09:00",
+   "fetchedAt": "2026-12-07T23:22:50+09:00",
    "mergedCount": 16
   }
  ],
