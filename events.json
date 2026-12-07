@@ -1,334 +1,9 @@
 {
  "site": "경품 레이더",
- "generatedAt": "2026-12-06T11:05:01+09:00",
- "today": "2026-12-06",
- "count": 142,
+ "generatedAt": "2026-12-07T22:57:25+09:00",
+ "today": "2026-12-07",
+ "count": 145,
  "events": [
-  {
-   "id": 93,
-   "title": "2026 서울 인플루언서 어워즈 온라인 투표",
-   "prize": "투썸플레이스 아메리카노 500명",
-   "platform": "공익캠페인",
-   "category": "vote",
-   "categoryLabel": "투표",
-   "deadline": "2026-12-06",
-   "deadlineTime": "",
-   "winners": 500,
-   "needsLogin": false,
-   "url": "https://campaign.daum-kg.net/seoulconawards/m/"
-  },
-  {
-   "id": 32,
-   "title": "경기관광 플랫폼 이용 만족도 조사",
-   "prize": "여기어때 5만원권 50명·컴포즈커피 돌체라떼 500명",
-   "platform": "구글폼",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "deadline": "2026-12-06",
-   "deadlineTime": "",
-   "winners": 500,
-   "needsLogin": false,
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSchyNmm3unFSa-UKpqI-FUVRIRX0MtBX9K7m7SU8JcWxctVFw/viewform"
-  },
-  {
-   "id": 34,
-   "title": "2026년 행정안전부 대표 홈페이지 이용자 만족도 조사",
-   "prize": "커피교환권 1만원 상당 200명",
-   "platform": "구글폼",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "deadline": "2026-12-06",
-   "deadlineTime": "",
-   "winners": 200,
-   "needsLogin": false,
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd4LMJm1UhaoGEOT1J1NcxtWZKHQwBj0FHIHZljujNxkJgoVQ/viewform"
-  },
-  {
-   "id": 184,
-   "title": "미미월드 2027 미미 달력 증정 이벤트",
-   "prize": "2027 미미 달력 200명",
-   "platform": "구글폼",
-   "category": "event",
-   "categoryLabel": "참여",
-   "deadline": "2026-12-06",
-   "deadlineTime": "",
-   "winners": 200,
-   "needsLogin": false,
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeGBZGkCRytK_76udn4L0m5HGAqDyJiBosX7MOfMxz59hvTGQ/viewform"
-  },
-  {
-   "id": 185,
-   "title": "정책브리핑 뉴스레터 만족도 조사(문화체육관광부)",
-   "prize": "문화상품권 5만원 10명·2만원 80명·커피 200명",
-   "platform": "기관 홈페이지",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "deadline": "2026-12-06",
-   "deadlineTime": "",
-   "winners": 200,
-   "needsLogin": false,
-   "url": "https://www.korea.kr/etc/byulbyulList.do?issue=JFKcPFHcDGJ000"
-  },
-  {
-   "id": 27,
-   "title": "「어르신 지원 정책」 설문조사 이벤트 (대한민국 정부)",
-   "prize": "백화점 상품권 1만원 10명·베이커리 5천원 20명·편의점 2천원 150명",
-   "platform": "네이버폼",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "deadline": "2026-12-06",
-   "deadlineTime": "",
-   "winners": 150,
-   "needsLogin": true,
-   "url": "https://form.naver.com/response/3BkHKBlbUGe"
-  },
-  {
-   "id": 147,
-   "title": "한국석유공사 2026 하반기 소셜미디어(SNS) 만족도 조사",
-   "prize": "편의점 상품권 5,000원권 120명",
-   "platform": "네이버폼",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "deadline": "2026-12-06",
-   "deadlineTime": "",
-   "winners": 120,
-   "needsLogin": true,
-   "url": "https://form.naver.com/response/A29CK5tnD46"
-  },
-  {
-   "id": 162,
-   "title": "2026 원자력안전정보공유포털 홍보·콘텐츠 접촉 경험 설문 이벤트",
-   "prize": "올리브영 모바일 상품권 1만원권 100명",
-   "platform": "구글폼",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "deadline": "2026-12-06",
-   "deadlineTime": "",
-   "winners": 100,
-   "needsLogin": false,
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeM8DDa4i2cHnB2QhA3wVifKKDNmqvDYbYu-khyR07gHUhJkg/viewform"
-  },
-  {
-   "id": 188,
-   "title": "2026 청년상인 홍보 설문조사(전통시장육성재단)",
-   "prize": "온누리상품권 10만원 5명·메가커피 5천원 100명",
-   "platform": "구글폼",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "deadline": "2026-12-06",
-   "deadlineTime": "",
-   "winners": 100,
-   "needsLogin": false,
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSf1jmtKj1Wc9oQEaH7D9hZSQggSFbSbJL8XJ3bNtSJpQ7jFpA/viewform"
-  },
-  {
-   "id": 86,
-   "title": "2026년 국가유산진흥원 홈페이지 만족도 조사",
-   "prize": "모바일 편의점 상품권 1만원 (100명)",
-   "platform": "설문플랫폼",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "deadline": "2026-12-06",
-   "deadlineTime": "",
-   "winners": 100,
-   "needsLogin": false,
-   "url": "https://survey.metrix.co.kr/?2026kha"
-  },
-  {
-   "id": 16,
-   "title": "2026년 서산시 SNS 채널 만족도 설문조사",
-   "prize": "네이버페이 포인트 1만원권 100명",
-   "platform": "네이버폼",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "deadline": "2026-12-06",
-   "deadlineTime": "",
-   "winners": 100,
-   "needsLogin": true,
-   "url": "https://form.naver.com/response/IcUVM1aRcvf"
-  },
-  {
-   "id": 59,
-   "title": "2026년 세계 에이즈의 날 기념 HIV/AIDS 바로알기 OX 퀴즈 (계룡시)",
-   "prize": "투썸플레이스 아메리카노 100명",
-   "platform": "네이버폼",
-   "category": "quiz",
-   "categoryLabel": "퀴즈",
-   "deadline": "2026-12-06",
-   "deadlineTime": "",
-   "winners": 100,
-   "needsLogin": true,
-   "url": "https://form.naver.com/response/BuCvGfxfsuU"
-  },
-  {
-   "id": 104,
-   "title": "2026년 온라인행정심판시스템 이용자 만족도 조사 [국민]",
-   "prize": "모바일 기프티콘 1만원 상당 100명",
-   "platform": "기관 홈페이지",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "deadline": "2026-12-06",
-   "deadlineTime": "",
-   "winners": 100,
-   "needsLogin": false,
-   "url": "https://simpan.go.kr/eas/aa/ai/700/srvyDetail.do?cmnMenuCd=E11010000"
-  },
-  {
-   "id": 33,
-   "title": "인천문화재단 뉴스레터 파도파도 만족도 조사",
-   "prize": "신세계상품권 10만원 1명·CGV 3만원 2명·스타벅스 100명",
-   "platform": "구글폼",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "deadline": "2026-12-06",
-   "deadlineTime": "",
-   "winners": 100,
-   "needsLogin": false,
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSel7roBtESLIoULmKIqtI5iM0g_ksk2Wxjdwi1lLxu4xZg79A/viewform"
-  },
-  {
-   "id": 186,
-   "title": "2026년 광주광역정신건강복지센터 홈페이지 만족도 조사",
-   "prize": "올리브영 상품권 60명",
-   "platform": "구글폼",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "deadline": "2026-12-06",
-   "deadlineTime": "",
-   "winners": 60,
-   "needsLogin": false,
-   "url": "https://forms.gle/i7d7yaxJtBTdpyTJ7"
-  },
-  {
-   "id": 146,
-   "title": "과천도시공사 「과천돋보기」 제61호 독자 설문",
-   "prize": "기프티콘 60명",
-   "platform": "노션폼",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "deadline": "2026-12-06",
-   "deadlineTime": "",
-   "winners": 60,
-   "needsLogin": false,
-   "url": "https://tame-learning-b2c.notion.site/2b662a870dc5827ea83f81901eca953d"
-  },
-  {
-   "id": 144,
-   "title": "2026 경기도박물관 온라인 홍보 만족도 조사",
-   "prize": "컴포즈커피 라떼 50명",
-   "platform": "네이버폼",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "deadline": "2026-12-06",
-   "deadlineTime": "",
-   "winners": 50,
-   "needsLogin": true,
-   "url": "https://form.naver.com/response/EcOrGRIOgUB"
-  },
-  {
-   "id": 175,
-   "title": "2026년 하반기 「N콘텐츠」 구독자 만족도 조사(한국콘텐츠진흥원)",
-   "prize": "올리브영 모바일 상품권 1만원 30명",
-   "platform": "네이버폼",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "deadline": "2026-12-06",
-   "deadlineTime": "",
-   "winners": 30,
-   "needsLogin": true,
-   "url": "https://form.naver.com/response/2EqopXiE4Hg"
-  },
-  {
-   "id": 6,
-   "title": "부천시 2026년 시정홍보 인지도 설문 조사",
-   "prize": "메가MGC커피 세트 (30명)",
-   "platform": "네이버폼",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "deadline": "2026-12-06",
-   "deadlineTime": "",
-   "winners": 30,
-   "needsLogin": true,
-   "url": "https://form.naver.com/response/5FBR9fHJY0E"
-  },
-  {
-   "id": 120,
-   "title": "월급방위대 직장인 생계비 경감 대국민 의견수렴 이벤트(재정경제부)",
-   "prize": "1만원 커피쿠폰 30명",
-   "platform": "네이버폼",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "deadline": "2026-12-06",
-   "deadlineTime": "",
-   "winners": 30,
-   "needsLogin": true,
-   "url": "https://form.naver.com/response/2mRgatOeG76"
-  },
-  {
-   "id": 7,
-   "title": "한국출판문화산업진흥원 2026 「출판N」 독자 만족도 조사",
-   "prize": "투썸 기프티콘 (30명)",
-   "platform": "네이버폼",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "deadline": "2026-12-06",
-   "deadlineTime": "",
-   "winners": 30,
-   "needsLogin": true,
-   "url": "https://form.naver.com/response/A8BaJ0ZZlk4"
-  },
-  {
-   "id": 148,
-   "title": "2026 부산경제진흥원 SNS 만족도 조사",
-   "prize": "네이버페이 1만원권 20명",
-   "platform": "구글폼",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "deadline": "2026-12-06",
-   "deadlineTime": "",
-   "winners": 20,
-   "needsLogin": false,
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLScybR0BC5lEz3HercTjxOp2A3drq7p2Rz-41JSafvozcJkpEQ/viewform"
-  },
-  {
-   "id": 83,
-   "title": "2026년 대구교통공사 경영성과 설명회 시민 설문조사",
-   "prize": "추첨 경품 (모바일 상품권 1만원 20명)",
-   "platform": "네이버폼",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "deadline": "2026-12-06",
-   "deadlineTime": "",
-   "winners": 20,
-   "needsLogin": true,
-   "url": "https://form.naver.com/response/8KRJmKtk7Gs"
-  },
-  {
-   "id": 119,
-   "title": "2026년 인천교통공사 경영성과 BEST10 선호도 조사",
-   "prize": "스타벅스 1만원권 카드 10명",
-   "platform": "네이버폼",
-   "category": "vote",
-   "categoryLabel": "투표",
-   "deadline": "2026-12-06",
-   "deadlineTime": "23:30",
-   "winners": 10,
-   "needsLogin": true,
-   "url": "https://form.naver.com/response/Ah2ud8Bb8C3"
-  },
-  {
-   "id": 187,
-   "title": "2026년 국립농업박물관 누리집 콘텐츠 만족도 조사",
-   "prize": "경품 미표기(추첨)",
-   "platform": "네이버폼",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "deadline": "2026-12-06",
-   "deadlineTime": "",
-   "winners": null,
-   "needsLogin": true,
-   "url": "https://form.naver.com/response/HTDnxyJHDKg"
-  },
   {
    "id": 88,
    "title": "경기도 뉴스레터 나의 경기도 핫 연말 퀴즈 미션 2주차",
@@ -341,6 +16,19 @@
    "winners": 200,
    "needsLogin": true,
    "url": "https://form.naver.com/response/5MMH1FvzOGV"
+  },
+  {
+   "id": 206,
+   "title": "2026년 사이언스타임즈 하반기 만족도 조사(한국과학창의재단)",
+   "prize": "모바일 기프티콘 100명",
+   "platform": "기타",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "deadline": "2026-12-07",
+   "deadlineTime": "",
+   "winners": 100,
+   "needsLogin": false,
+   "url": "https://form.kosac.re.kr/survey/8dCb3n7CVqqABjyCmIMI"
   },
   {
    "id": 164,
@@ -499,6 +187,19 @@
    "url": "https://form.naver.com/response/KhJCd9vinJP"
   },
   {
+   "id": 205,
+   "title": "KSPO 핵심가치 유형테스트 참여 인증 이벤트(국민체육진흥공단)",
+   "prize": "메가커피 아메리카노 5천원 200명",
+   "platform": "구글폼",
+   "category": "event",
+   "categoryLabel": "참여",
+   "deadline": "2026-12-08",
+   "deadlineTime": "",
+   "winners": 200,
+   "needsLogin": false,
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSelgkKeE4tgUemZhrG3aRu1jTIUzNJEiPspacwK266hLOOhlA/viewform"
+  },
+  {
    "id": 22,
    "title": "2026년 강서구 SNS 만족도 조사 EVENT",
    "prize": "커피 기프티콘 5천원 150명",
@@ -577,6 +278,19 @@
    "url": "https://form.naver.com/response/5vKIywg3bm3"
   },
   {
+   "id": 202,
+   "title": "2027 울산교육 홍보계획 수립 설문조사(울산광역시교육청)",
+   "prize": "아메리카노 교환권 55명·편의점 상품권 20명",
+   "platform": "기타",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "deadline": "2026-12-08",
+   "deadlineTime": "",
+   "winners": 55,
+   "needsLogin": false,
+   "url": "https://ksurv.kr/akM3PT09Nj4"
+  },
+  {
    "id": 31,
    "title": "2026년 원주시 누리집 만족도 설문조사",
    "prize": "모바일 커피쿠폰 5,000원 50명",
@@ -603,6 +317,19 @@
    "url": "https://form.naver.com/response/GCp2zo64P7F"
   },
   {
+   "id": 207,
+   "title": "2026년 DDP 재난·안전 의식 설문조사(서울디자인재단)",
+   "prize": "커피 쿠폰 추첨(인원 미공지)",
+   "platform": "구글폼",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "deadline": "2026-12-08",
+   "deadlineTime": "",
+   "winners": null,
+   "needsLogin": false,
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSezSrkWX05lXBRENU0jhDHtH0EI2_Fd6VKkWL2CXh8b8IoJNw/viewform"
+  },
+  {
    "id": 142,
    "title": "한국관광공사 한국관광 콘텐츠랩 만족도 조사",
    "prize": "네이버페이 1만원권 30명·커피 기프티콘 1,270명(총 1,300명)",
@@ -614,6 +341,19 @@
    "winners": 1300,
    "needsLogin": false,
    "url": "https://ms.esurvey.kr/?ACCESS_KEY=c27664990a1843868383"
+  },
+  {
+   "id": 219,
+   "title": "인천국제공항공사 사회공헌 전략 설문조사",
+   "prize": "기프티콘 1만원 상당 300명",
+   "platform": "네이버폼",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "deadline": "2026-12-09",
+   "deadlineTime": "",
+   "winners": 300,
+   "needsLogin": true,
+   "url": "https://form.naver.com/response/4eB7DF26rdL"
   },
   {
    "id": 106,
@@ -733,6 +473,19 @@
    "url": "https://www.kbedu.or.kr/event/2026/juvenile-support/index.html"
   },
   {
+   "id": 208,
+   "title": "2026년 한국환경산업기술원 홈페이지 사용자 만족도 조사",
+   "prize": "샴푸+클렌징바 세트 160명",
+   "platform": "구글폼",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "winners": 160,
+   "needsLogin": false,
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScBc-RLUVVxFAZGqHG4j0mhwkf5S2mqt_Rfpha9KyCdDxMiCA/viewform"
+  },
+  {
    "id": 131,
    "title": "2026년 광주교통공사 혁신ESG 우수사례 시민투표",
    "prize": "음료 교환권 5,000원 120명",
@@ -744,6 +497,32 @@
    "winners": 120,
    "needsLogin": false,
    "url": "https://www.grtc.co.kr/subway/poll/poll123"
+  },
+  {
+   "id": 191,
+   "title": "2026 종로문화재단 홍보채널 만족도 조사",
+   "prize": "모바일 쿠폰 100명",
+   "platform": "네이버폼",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "winners": 100,
+   "needsLogin": true,
+   "url": "https://form.naver.com/response/9fhzYxV8Bel"
+  },
+  {
+   "id": 190,
+   "title": "2026년 포천시 10대 뉴스 선정 및 시민 의견 수렴 설문조사",
+   "prize": "CU 모바일상품권 1만원 100명·포천시 캐릭터 키링 20명",
+   "platform": "네이버폼",
+   "category": "vote",
+   "categoryLabel": "투표",
+   "deadline": "2026-12-10",
+   "deadlineTime": "23:30",
+   "winners": 100,
+   "needsLogin": true,
+   "url": "https://form.naver.com/response/JeNoRB6NWod"
   },
   {
    "id": 121,
@@ -759,8 +538,8 @@
    "url": "https://form.naver.com/response/JNGZ0eABOxH"
   },
   {
-   "id": 17,
-   "title": "국립현대미술관 뮤클리 2026 설문조사",
+   "id": 210,
+   "title": "국립현대미술관 뉴스레터 뮤클리 2026 설문조사",
    "prize": "아티제 모바일금액권 1만원 63명",
    "platform": "네이버폼",
    "category": "survey",
@@ -798,9 +577,9 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA/viewform"
   },
   {
-   "id": 90,
-   "title": "한류 조사연구 아카이브 만족도 조사 (한국국제문화교류진흥원)",
-   "prize": "투썸플레이스 아메리카노 30명",
+   "id": 209,
+   "title": "한국국제문화교류진흥원(KOFICE) 한류 조사연구 아카이브 만족도 조사",
+   "prize": "투썸플레이스 아메리카노 기프티콘 30명",
    "platform": "구글폼",
    "category": "event",
    "categoryLabel": "참여",
@@ -809,6 +588,19 @@
    "winners": 30,
    "needsLogin": false,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeIkD3V5T-uprDkvXF4M7tv5VPWASAT0B4fRRKrvSNQu6Vg5A/viewform"
+  },
+  {
+   "id": 193,
+   "title": "(대국민) 건설현장 워크웨어(작업복) 이미지 및 선호도 설문조사(한국건설기술인협회)",
+   "prize": "커피 기프티콘(당첨 인원 미공지)",
+   "platform": "구글폼",
+   "category": "vote",
+   "categoryLabel": "투표",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "winners": null,
+   "needsLogin": false,
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSflLZvX-zXHQs82d3N-oK6VuMgBxwcaDO9LFK77fenVpWHbWA/viewform"
   },
   {
    "id": 36,
@@ -861,6 +653,19 @@
    "winners": 100,
    "needsLogin": true,
    "url": "https://form.naver.com/response/9rzNXA8oObD"
+  },
+  {
+   "id": 220,
+   "title": "2026년 재정경제부 정책 MVP 국민투표",
+   "prize": "2만원 상당 기프티콘 100명",
+   "platform": "기타",
+   "category": "vote",
+   "categoryLabel": "투표",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "winners": 100,
+   "needsLogin": false,
+   "url": "https://finance.opentest.kr/"
   },
   {
    "id": 189,
@@ -978,6 +783,19 @@
    "winners": 450,
    "needsLogin": false,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q/viewform"
+  },
+  {
+   "id": 223,
+   "title": "부동산테크 리뉴얼 오픈 이벤트 - 시세 퀴즈(한국부동산원)",
+   "prize": "GS25 모바일 상품권 1만원 350명",
+   "platform": "기관 홈페이지",
+   "category": "quiz",
+   "categoryLabel": "퀴즈",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "winners": 350,
+   "needsLogin": false,
+   "url": "https://www.reb.or.kr/r-one/portal/etc/event01/insertBulletinPage.do"
   },
   {
    "id": 182,
@@ -1136,6 +954,19 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfJ_7k5ts7-hKTH0ez1r80A7jqwLo3A17dk6-BA_B57Gh-CWQ/viewform"
   },
   {
+   "id": 192,
+   "title": "2026년 국립환경과학원 대표홈페이지 서비스 만족도 조사",
+   "prize": "기프티콘 50명",
+   "platform": "네이버폼",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "winners": 50,
+   "needsLogin": true,
+   "url": "https://form.naver.com/response/AzVRgpv7cus"
+  },
+  {
    "id": 123,
    "title": "[질병관리청] 2026년 SNS 채널 만족도 조사",
    "prize": "네이버페이 포인트 1만원권 50명",
@@ -1147,6 +978,19 @@
    "winners": 50,
    "needsLogin": false,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSccD3pQpPl3l1LI9dmz2PqVYJAx2V4KRJvZaRqbdhv3u4c85A/viewform"
+  },
+  {
+   "id": 224,
+   "title": "부동산테크 리뉴얼 오픈 이벤트 - 옥에 티 찾기(한국부동산원)",
+   "prize": "배달의민족 상품권 3만원 50명",
+   "platform": "기관 홈페이지",
+   "category": "event",
+   "categoryLabel": "참여",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "winners": 50,
+   "needsLogin": false,
+   "url": "https://www.reb.or.kr/r-one/portal/etc/event/insertBulletinPage.do"
   },
   {
    "id": 39,
@@ -1331,6 +1175,19 @@
    "url": "https://form.naver.com/response/8T65R1qZePQ"
   },
   {
+   "id": 196,
+   "title": "2026 서울역사박물관 SNS 만족도 조사 이벤트",
+   "prize": "기프티콘 추첨(당첨 인원 미공지)",
+   "platform": "네이버폼",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "winners": null,
+   "needsLogin": true,
+   "url": "https://form.naver.com/response/IfCtMkjYoPs"
+  },
+  {
    "id": 180,
    "title": "2026년 학교폭력예방교육지원센터 홈페이지 이용자 만족도 조사",
    "prize": "1만원권 상품권(인원 미표기)",
@@ -1409,6 +1266,19 @@
    "url": "https://forms.gle/jsUQuu1idkzYGz3A8"
   },
   {
+   "id": 218,
+   "title": "대국민 장애인복지서비스제도 인지조사 및 챗코디 이용만족도 조사(보건복지부·한국장애인개발원)",
+   "prize": "CU 모바일 상품권 200명",
+   "platform": "네이버폼",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "winners": 200,
+   "needsLogin": true,
+   "url": "https://form.naver.com/response/BSVsqyqZKSG"
+  },
+  {
    "id": 116,
    "title": "구독자와 함께하는 계양 퀴즈(계양산메아리 2026년 12월호)",
    "prize": "커피 기프티콘(아메리카노 1잔) 100명",
@@ -1461,6 +1331,19 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA/viewform"
   },
   {
+   "id": 225,
+   "title": "국립중앙도서관 《오늘의 도서관》 12월호 읽으면 보이는 퀴즈",
+   "prize": "커피 기프티콘 1만원 상당 2명",
+   "platform": "네이버폼",
+   "category": "quiz",
+   "categoryLabel": "퀴즈",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "winners": 2,
+   "needsLogin": true,
+   "url": "https://form.naver.com/response/Cdtyap5QwEM"
+  },
+  {
    "id": 118,
    "title": "함께 만드는 계양 관광, 계양구 관광 활성화 설문 이벤트",
    "prize": "네이버페이 1만원 상품권 100명·투썸 아메리카노 200명",
@@ -1472,6 +1355,19 @@
    "winners": 200,
    "needsLogin": true,
    "url": "https://form.naver.com/response/1zoq55zrvGV"
+  },
+  {
+   "id": 222,
+   "title": "제4회 광산뮤직ON페스티벌 시민의견수렴 이벤트",
+   "prize": "모바일 커피 쿠폰 1만원 150명",
+   "platform": "네이버폼",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "winners": 150,
+   "needsLogin": true,
+   "url": "https://form.naver.com/response/EP3khT2pyL2"
   },
   {
    "id": 112,
@@ -1539,6 +1435,19 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLScLztr4URwK2rsCo-l7n1FreX-KGXjp5kkZ9JuEHxq1Vy3gUg/viewform"
   },
   {
+   "id": 227,
+   "title": "광업인의 날 기념 도전! 광업 골든벨 퀴즈(한국광해광업공단)",
+   "prize": "1만원 상당 쿠폰 25명 추첨",
+   "platform": "구글폼",
+   "category": "quiz",
+   "categoryLabel": "퀴즈",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "winners": 25,
+   "needsLogin": false,
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSebkfHZ0LBfUFfdbgPGJCgOKxMQyjkelrEjsurqVpAWXiHe9Q/viewform"
+  },
+  {
    "id": 92,
    "title": "2026년 12월호 서초구 통계 퀴즈",
    "prize": "커피 기프티콘 (당첨 인원 미공지)",
@@ -1602,6 +1511,19 @@
    "winners": 300,
    "needsLogin": false,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ/viewform"
+  },
+  {
+   "id": 198,
+   "title": "(행정안전부×다음) 쉽게 배우는 사회연대경제 공익캠페인 - 퍼즐",
+   "prize": "BHC 골드킹+콜라 20명·메가MGC커피 5,000원권 100명",
+   "platform": "기관 홈페이지",
+   "category": "event",
+   "categoryLabel": "참여",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "winners": 100,
+   "needsLogin": false,
+   "url": "https://campaign.daum-kg.net/2026sse/#puzzle"
   },
   {
    "id": 177,
@@ -1669,6 +1591,19 @@
    "url": "https://form.naver.com/response/ATYFIGQHErI"
   },
   {
+   "id": 199,
+   "title": "교통약자 배려문화 및 임산부 배려석 설문조사(서울교통공사)",
+   "prize": "올리브영 모바일 상품권 5,000원권 50명",
+   "platform": "네이버폼",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "winners": 50,
+   "needsLogin": true,
+   "url": "https://form.naver.com/response/ILvbAn4zlZu"
+  },
+  {
    "id": 95,
    "title": "한국어촌어항공단 2026년 2차 국가어항 인식도 설문조사",
    "prize": "모바일 커피쿠폰 35명",
@@ -1695,6 +1630,19 @@
    "url": "https://www.seocho.go.kr/site/seocho/ex/poll/PollUserFForm.do?plIdx=PL00000250"
   },
   {
+   "id": 228,
+   "title": "강남라이프 12월 가로세로 퀴즈(강남구)",
+   "prize": "상품권 20명 추첨(경품 상세 미표기)",
+   "platform": "기관 홈페이지",
+   "category": "quiz",
+   "categoryLabel": "퀴즈",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "winners": 20,
+   "needsLogin": false,
+   "url": "https://gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_06.html"
+  },
+  {
    "id": 122,
    "title": "2026년도 국립박물관문화재단 뉴스레터 만족도 조사",
    "prize": "기프티콘 추첨(품목·당첨인원 미표기)",
@@ -1719,6 +1667,32 @@
    "winners": null,
    "needsLogin": true,
    "url": "https://form.naver.com/response/6bPFs7yGQOI"
+  },
+  {
+   "id": 204,
+   "title": "방송통계포털 12월 OX 퀴즈 이벤트(통계청)",
+   "prize": "온라인 상품권 3만원 1명·치킨 세트 3명·커피 200명",
+   "platform": "기관 홈페이지",
+   "category": "quiz",
+   "categoryLabel": "퀴즈",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "winners": 200,
+   "needsLogin": false,
+   "url": "https://www.mediastat.or.kr/kor/event/EventPage.html"
+  },
+  {
+   "id": 226,
+   "title": "장애인과 일터 2026년 12월 초성퀴즈(한국장애인고용공단)",
+   "prize": "음료 기프티콘 10명",
+   "platform": "네이버폼",
+   "category": "quiz",
+   "categoryLabel": "퀴즈",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "winners": 10,
+   "needsLogin": true,
+   "url": "https://form.naver.com/response/5ICuoJLc9MS"
   },
   {
    "id": 107,
@@ -1760,6 +1734,45 @@
    "url": "https://form.naver.com/response/85CTF0wqK8r"
   },
   {
+   "id": 229,
+   "title": "2026년 행복원주 12월 제564호 퀴즈 응모(원주시)",
+   "prize": "온누리상품권",
+   "platform": "기관 홈페이지",
+   "category": "quiz",
+   "categoryLabel": "퀴즈",
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "winners": null,
+   "needsLogin": false,
+   "url": "https://www.wonju.go.kr/media/insertQuizJoin.do?key=771&quizNo=130"
+  },
+  {
+   "id": 211,
+   "title": "교육부 공익캠페인 「청년의 오늘이 더 빛날 수 있도록」 이벤트",
+   "prize": "커피 아메리카노 기프티콘 100명",
+   "platform": "기타",
+   "category": "event",
+   "categoryLabel": "참여",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "winners": 100,
+   "needsLogin": false,
+   "url": "https://campaign.daum-kg.net/shineyouth/"
+  },
+  {
+   "id": 221,
+   "title": "「국가해양환경 온라인 교육센터(플랫폼)」 이용만족도 및 교육과정 설문조사 이벤트",
+   "prize": "커피 쿠폰 90명·케이크 쿠폰 10명",
+   "platform": "네이버폼",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "deadline": "2026-12-29",
+   "deadlineTime": "",
+   "winners": 90,
+   "needsLogin": true,
+   "url": "https://form.naver.com/response/AfJ4VwFUBhq"
+  },
+  {
    "id": 52,
    "title": "파주출판문화정보산업단지 기본계획 수립 및 타당성조사 설문조사",
    "prize": "커피쿠폰(650명, 선착순 소진)",
@@ -1771,6 +1784,19 @@
    "winners": 650,
    "needsLogin": false,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeEYrrZ_2rwYu4po2arQzzebjNNelo8KTmN0jok4DdItQEhtg/viewform"
+  },
+  {
+   "id": 212,
+   "title": "서울시교육청 공익캠페인 「서울, 모두를 위한 기본교육」 - 이벤트1 서울교육비전 집중탐사",
+   "prize": "치킨·케이크·피자·커피 기프티콘(3종 합산 495명)",
+   "platform": "기타",
+   "category": "event",
+   "categoryLabel": "참여",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "winners": 495,
+   "needsLogin": false,
+   "url": "https://campaign.daum-kg.net/edu4all/"
   },
   {
    "id": 115,
@@ -1786,8 +1812,21 @@
    "url": "https://campaign.daum-kg.net/2028g20incheon/m/index.html"
   },
   {
-   "id": 151,
-   "title": "2026년 「TS 매거진」 겨울호 '오늘도 무사고' 안전수칙 퀴즈 이벤트",
+   "id": 215,
+   "title": "인사혁신처 국민추천제 홍보문구 만들기 이벤트",
+   "prize": "우수작 10만원·참가상 커피 1만원(165명)",
+   "platform": "네이버폼",
+   "category": "event",
+   "categoryLabel": "참여",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "winners": 165,
+   "needsLogin": true,
+   "url": "https://form.naver.com/response/8KdmBcTRjYg"
+  },
+  {
+   "id": 201,
+   "title": "2026년 「TS 매거진」 겨울호 '오늘도 무사고' 안전수칙 퀴즈 이벤트(한국교통안전공단)",
    "prize": "TS 여행용 파우치 50명",
    "platform": "구글폼",
    "category": "quiz",
@@ -1796,7 +1835,7 @@
    "deadlineTime": "",
    "winners": 50,
    "needsLogin": false,
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg/viewform"
+   "url": "https://forms.gle/yDAiMHbCshFxU3416"
   },
   {
    "id": 128,
