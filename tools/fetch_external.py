@@ -1147,7 +1147,7 @@ def src_ssalmeok(today: date, fetch_pages: bool) -> list[Rec]:
             if re.search(r"댓글", title):
                 cat = "comment"
             amt = attr("data-amt")
-            prize = f"{int(amt):,}원 상당" if amt.isdigit() else ""
+            prize = f"{int(amt):,}원 상당" if amt.isdigit() and int(amt) > 0 else ""
             prize_m = re.search(r'<b class="long">(.*?)</b>', row, re.S)
             if prize_m:
                 prize = clean_text(prize_m.group(1), 40)
