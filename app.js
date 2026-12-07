@@ -160,7 +160,7 @@
       <p class="card-prize"><span class="gift" aria-hidden="true">🎁</span>${esc(ev.prize)}</p>
       <div class="card-foot">
         <div class="meta">
-          <span class="when">${hot ? '<span class="late">오늘</span> ' : ""}${fmtDate(ev)} 마감</span>
+          <span class="when">${fmtDate(ev)} 마감</span>
           <span class="who">${winnersText(ev.winners)}</span>
         </div>
         <div class="acts">
