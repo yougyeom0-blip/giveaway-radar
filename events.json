@@ -1,6 +1,6 @@
 {
  "site": "경품 레이더",
- "generatedAt": "2026-12-08T03:25:17+09:00",
+ "generatedAt": "2026-12-08T03:28:34+09:00",
  "today": "2026-12-08",
  "count": 1459,
  "mode": "external",
@@ -12,7 +12,7 @@
    "count": 148,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-08T03:25:14+09:00",
+   "fetchedAt": "2026-12-08T03:28:30+09:00",
    "mergedCount": 123
   },
   {
@@ -22,7 +22,7 @@
    "count": 50,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-08T03:25:14+09:00",
+   "fetchedAt": "2026-12-08T03:28:30+09:00",
    "mergedCount": 43
   },
   {
@@ -32,7 +32,7 @@
    "count": 106,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-08T03:25:14+09:00",
+   "fetchedAt": "2026-12-08T03:28:30+09:00",
    "mergedCount": 81
   },
   {
@@ -42,7 +42,7 @@
    "count": 331,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-08T03:25:14+09:00",
+   "fetchedAt": "2026-12-08T03:28:30+09:00",
    "mergedCount": 300
   },
   {
@@ -52,7 +52,7 @@
    "count": 134,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-08T03:25:14+09:00",
+   "fetchedAt": "2026-12-08T03:28:30+09:00",
    "mergedCount": 122
   },
   {
@@ -62,7 +62,7 @@
    "count": 60,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-08T03:25:14+09:00",
+   "fetchedAt": "2026-12-08T03:28:30+09:00",
    "mergedCount": 16
   },
   {
@@ -72,7 +72,7 @@
    "count": 922,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-08T03:25:14+09:00",
+   "fetchedAt": "2026-12-08T03:28:30+09:00",
    "mergedCount": 740
   },
   {
@@ -82,7 +82,7 @@
    "count": 85,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-08T03:25:14+09:00",
+   "fetchedAt": "2026-12-08T03:28:30+09:00",
    "mergedCount": 74
   },
   {
@@ -92,7 +92,7 @@
    "count": 19,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-08T03:25:14+09:00",
+   "fetchedAt": "2026-12-08T03:28:30+09:00",
    "mergedCount": 17
   },
   {
@@ -102,7 +102,7 @@
    "count": 170,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-08T03:25:14+09:00",
+   "fetchedAt": "2026-12-08T03:28:30+09:00",
    "mergedCount": 155
   },
   {
@@ -112,7 +112,7 @@
    "count": 183,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-08T03:25:14+09:00",
+   "fetchedAt": "2026-12-08T03:28:30+09:00",
    "mergedCount": 165
   }
  ],
@@ -1884,13 +1884,8 @@
    "host": "전통시장육성재단",
    "category": "quiz",
    "categoryLabel": "퀴즈",
-   "prize": "0원 상당 (60명)",
-   "prizes": [
-    {
-     "name": "0원 상당",
-     "winners": 60
-    }
-   ],
+   "prize": "경품 공지 참고",
+   "prizes": [],
    "winners": 60,
    "deadline": "2026-12-08",
    "deadlineTime": "",
@@ -7077,13 +7072,8 @@
    "host": "한국산업기술시험원(KTL)",
    "category": "vote",
    "categoryLabel": "투표",
-   "prize": "0원 상당 (80명)",
-   "prizes": [
-    {
-     "name": "0원 상당",
-     "winners": 80
-    }
-   ],
+   "prize": "경품 공지 참고",
+   "prizes": [],
    "winners": 80,
    "deadline": "2026-12-09",
    "deadlineTime": "",
@@ -7605,13 +7595,8 @@
    "host": "한국로봇산업진흥원",
    "category": "survey",
    "categoryLabel": "설문",
-   "prize": "0원 상당 (30명)",
-   "prizes": [
-    {
-     "name": "0원 상당",
-     "winners": 30
-    }
-   ],
+   "prize": "경품 공지 참고",
+   "prizes": [],
    "winners": 30,
    "deadline": "2026-12-09",
    "deadlineTime": "",
@@ -8169,13 +8154,8 @@
    "host": "교육부 국립국제교육원",
    "category": "vote",
    "categoryLabel": "투표",
-   "prize": "0원 상당 (10명)",
-   "prizes": [
-    {
-     "name": "0원 상당",
-     "winners": 10
-    }
-   ],
+   "prize": "경품 공지 참고",
+   "prizes": [],
    "winners": 10,
    "deadline": "2026-12-09",
    "deadlineTime": "",
@@ -13183,13 +13163,8 @@
    "host": "한화TV",
    "category": "comment",
    "categoryLabel": "댓글",
-   "prize": "0원 상당 (30명)",
-   "prizes": [
-    {
-     "name": "0원 상당",
-     "winners": 30
-    }
-   ],
+   "prize": "경품 공지 참고",
+   "prizes": [],
    "winners": 30,
    "deadline": "2026-12-10",
    "deadlineTime": "",
@@ -15129,13 +15104,8 @@
    "host": "한국건강증진개발원",
    "category": "comment",
    "categoryLabel": "댓글",
-   "prize": "0원 상당",
-   "prizes": [
-    {
-     "name": "0원 상당",
-     "winners": null
-    }
-   ],
+   "prize": "경품 공지 참고",
+   "prizes": [],
    "winners": null,
    "deadline": "2026-12-10",
    "deadlineTime": "",
@@ -15826,13 +15796,8 @@
    "host": "의령군",
    "category": "comment",
    "categoryLabel": "댓글",
-   "prize": "0원 상당",
-   "prizes": [
-    {
-     "name": "0원 상당",
-     "winners": null
-    }
-   ],
+   "prize": "경품 공지 참고",
+   "prizes": [],
    "winners": null,
    "deadline": "2026-12-10",
    "deadlineTime": "",
@@ -17944,13 +17909,8 @@
    "host": "한국도로교통공단",
    "category": "vote",
    "categoryLabel": "투표",
-   "prize": "0원 상당 (50명)",
-   "prizes": [
-    {
-     "name": "0원 상당",
-     "winners": 50
-    }
-   ],
+   "prize": "경품 공지 참고",
+   "prizes": [],
    "winners": 50,
    "deadline": "2026-12-11",
    "deadlineTime": "",
@@ -18782,13 +18742,8 @@
    "host": "서울시",
    "category": "vote",
    "categoryLabel": "투표",
-   "prize": "0원 상당 (20명)",
-   "prizes": [
-    {
-     "name": "0원 상당",
-     "winners": 20
-    }
-   ],
+   "prize": "경품 공지 참고",
+   "prizes": [],
    "winners": 20,
    "deadline": "2026-12-11",
    "deadlineTime": "",
@@ -25499,13 +25454,8 @@
    "host": "GS건설 자이 매거진 BEYOND A.",
    "category": "survey",
    "categoryLabel": "설문",
-   "prize": "0원 상당 (104명)",
-   "prizes": [
-    {
-     "name": "0원 상당",
-     "winners": 104
-    }
-   ],
+   "prize": "경품 공지 참고",
+   "prizes": [],
    "winners": 104,
    "deadline": "2026-12-13",
    "deadlineTime": "",
@@ -32363,13 +32313,8 @@
    "host": "대한민국 정부",
    "category": "comment",
    "categoryLabel": "댓글",
-   "prize": "0원 상당",
-   "prizes": [
-    {
-     "name": "0원 상당",
-     "winners": null
-    }
-   ],
+   "prize": "경품 공지 참고",
+   "prizes": [],
    "winners": null,
    "deadline": "2026-12-13",
    "deadlineTime": "",
@@ -33285,13 +33230,8 @@
    "host": "한국과학기술단체총연합회",
    "category": "vote",
    "categoryLabel": "투표",
-   "prize": "0원 상당 (259명)",
-   "prizes": [
-    {
-     "name": "0원 상당",
-     "winners": 259
-    }
-   ],
+   "prize": "경품 공지 참고",
+   "prizes": [],
    "winners": 259,
    "deadline": "2026-12-14",
    "deadlineTime": "",
@@ -33331,13 +33271,8 @@
    "host": "국립경국대학교",
    "category": "quiz",
    "categoryLabel": "퀴즈",
-   "prize": "0원 상당 (240명)",
-   "prizes": [
-    {
-     "name": "0원 상당",
-     "winners": 240
-    }
-   ],
+   "prize": "경품 공지 참고",
+   "prizes": [],
    "winners": 240,
    "deadline": "2026-12-14",
    "deadlineTime": "",
@@ -34162,6 +34097,60 @@
     "딸깍"
    ],
    "sourceUrl": "https://ddalkak.work/events/jeju-blog-survey-2612",
+   "estMinutes": 8,
+   "addedAt": "2026-12-01",
+   "agentForbidden": false
+  },
+  {
+   "id": "5070da5f14",
+   "key": "naverform:5GPfYHdIVjY",
+   "title": "2026 제주도청 유튜브 만족도 조사 이벤트",
+   "host": "제주특별자치도",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "배달의민족 3만원권 (5명) / 올리브영 2만원권 (10명) / 네이버페이 1만원권 (45명)",
+   "prizes": [
+    {
+     "name": "배달의민족 3만원권",
+     "winners": 5
+    },
+    {
+     "name": "올리브영 2만원권",
+     "winners": 10
+    },
+    {
+     "name": "네이버페이 1만원권",
+     "winners": 45
+    }
+   ],
+   "winners": 60,
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "naver_form",
+   "platformLabel": "네이버폼",
+   "requires": {
+    "login": true,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "제주",
+   "subregion": "제주",
+   "trialType": "",
+   "entryUrl": "https://form.naver.com/response/5GPfYHdIVjY",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "ddalkak"
+   ],
+   "sourceNames": [
+    "딸깍"
+   ],
+   "sourceUrl": "https://ddalkak.work/events/jeju-youtube-survey-2612",
    "estMinutes": 8,
    "addedAt": "2026-12-01",
    "agentForbidden": false
@@ -41501,13 +41490,8 @@
    "host": "12/16(수)",
    "category": "vote",
    "categoryLabel": "투표",
-   "prize": "0원 상당 (100명)",
-   "prizes": [
-    {
-     "name": "0원 상당",
-     "winners": 100
-    }
-   ],
+   "prize": "경품 공지 참고",
+   "prizes": [],
    "winners": 100,
    "deadline": "2026-12-16",
    "deadlineTime": "",
@@ -44263,52 +44247,6 @@
    "agentForbidden": false
   },
   {
-   "id": "3dea2e0926",
-   "key": "naverform:1VCSGtcymOf",
-   "title": "하남시 연말 이벤트 2026년 올해 가장 반짝였던 순간은?",
-   "host": "하남시",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "메가커피 기프티콘 2,000원권 (80명)",
-   "prizes": [
-    {
-     "name": "메가커피 기프티콘 2,000원권",
-     "winners": 80
-    }
-   ],
-   "winners": 80,
-   "deadline": "2026-12-17",
-   "deadlineTime": "12:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": true,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "경기",
-   "subregion": "하남",
-   "trialType": "",
-   "entryUrl": "https://form.naver.com/response/1VCSGtcymOf",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/hanam-year-end-comment-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-04",
-   "agentForbidden": false
-  },
-  {
    "id": "7fab0e6e50",
    "key": "title:메가커피카페라떼",
    "title": "메가커피 카페라떼",
@@ -45698,13 +45636,8 @@
    "host": "12/18(금)",
    "category": "quiz",
    "categoryLabel": "퀴즈",
-   "prize": "0원 상당 (200명)",
-   "prizes": [
-    {
-     "name": "0원 상당",
-     "winners": 200
-    }
-   ],
+   "prize": "경품 공지 참고",
+   "prizes": [],
    "winners": 200,
    "deadline": "2026-12-18",
    "deadlineTime": "",
@@ -52262,13 +52195,8 @@
    "host": "12/20(일)",
    "category": "quiz",
    "categoryLabel": "퀴즈",
-   "prize": "0원 상당",
-   "prizes": [
-    {
-     "name": "0원 상당",
-     "winners": null
-    }
-   ],
+   "prize": "경품 공지 참고",
+   "prizes": [],
    "winners": null,
    "deadline": "2026-12-20",
    "deadlineTime": "",
@@ -56926,13 +56854,8 @@
    "host": "12/25(금)",
    "category": "quiz",
    "categoryLabel": "퀴즈",
-   "prize": "0원 상당 (500명)",
-   "prizes": [
-    {
-     "name": "0원 상당",
-     "winners": 500
-    }
-   ],
+   "prize": "경품 공지 참고",
+   "prizes": [],
    "winners": 500,
    "deadline": "2026-12-25",
    "deadlineTime": "",
@@ -61047,13 +60970,8 @@
    "host": "12/31(목)",
    "category": "quiz",
    "categoryLabel": "퀴즈",
-   "prize": "0원 상당 (30명)",
-   "prizes": [
-    {
-     "name": "0원 상당",
-     "winners": 30
-    }
-   ],
+   "prize": "경품 공지 참고",
+   "prizes": [],
    "winners": 30,
    "deadline": "2026-12-31",
    "deadlineTime": "",
@@ -63691,13 +63609,8 @@
    "host": "12/31(목)",
    "category": "survey",
    "categoryLabel": "설문",
-   "prize": "0원 상당",
-   "prizes": [
-    {
-     "name": "0원 상당",
-     "winners": null
-    }
-   ],
+   "prize": "경품 공지 참고",
+   "prizes": [],
    "winners": null,
    "deadline": "2026-12-31",
    "deadlineTime": "",
