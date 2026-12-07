@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>경품 레이더 · 오늘 응모할 수 있는 경품</title>
-<meta name="description" content="모아픽·딸깍·한푼줍줍·오늘역대가·리워드랭크에서 진행 중인 경품 이벤트를 하루 여러 번 자동으로 모아, 중복은 하나로 합치고 마감 임박순으로 보여 줍니다. 응모처(네이버폼·구글폼·인스타·유튜브)와 참여 조건까지 한눈에." />
+<meta name="description" content="짤짤보드·이벤트로·프리티켓·쌀먹냥·줍줍노트·모아픽·딸깍·한푼줍줍·오늘역대가·리워드랭크에서 진행 중인 경품·체험단을 하루 여러 번 자동으로 모아, 중복은 하나로 합치고 마감 임박순으로 보여 줍니다. 응모처·조건에 더해 체험단 지역(경남·진주 등) 필터까지." />
 <meta name="theme-color" content="#17130f" />
 <meta name="color-scheme" content="light" />
 <link rel="icon" href="./icon.svg" type="image/svg+xml" />
@@ -21,7 +21,7 @@
 <meta property="og:description" content="여러 경품 사이트를 자동으로 훑어 중복 없이 정리한 오늘의 경품 목록. 마감 임박순, 응모처·조건 필터." />
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-<link rel="stylesheet" href="./styles.css?v=20261208a" />
+<link rel="stylesheet" href="./styles.css?v=20261208b" />
 </head>
 <body>
 <a class="skip" href="#list">목록으로 바로가기</a>
@@ -53,7 +53,7 @@
     <div class="hero-glow" aria-hidden="true"></div>
     <p class="hero-kicker"><span class="dot" aria-hidden="true"></span>오늘 <b id="heroDate">—</b> 기준</p>
     <h1 id="heroTitle">여러 사이트를 뒤지지 않아도<br /><span class="accent">응모할 경품</span>은 여기 다 있습니다</h1>
-    <p class="hero-sub">모아픽·딸깍·한푼줍줍·오늘역대가·리워드랭크를 하루 다섯 번 자동으로 훑어, 같은 이벤트는 하나로 합쳐 정리합니다. 마감이 가까운 순서로 보고, 응모처와 조건을 확인한 뒤 버튼 한 번으로 바로 응모하세요.</p>
+    <p class="hero-sub">짤짤보드·이벤트로·프리티켓·쌀먹냥·줍줍노트·모아픽·딸깍·한푼줍줍·오늘역대가·리워드랭크를 하루 다섯 번 자동으로 훑어, 같은 이벤트는 하나로 합쳐 정리합니다. 마감이 가까운 순서로 보고, 응모처와 조건을 확인한 뒤 버튼 한 번으로 바로 응모하세요.</p>
 
     <dl class="stats">
       <div class="stat stat-hot">
@@ -117,6 +117,36 @@
             <option value="winners">당첨 인원 많은 순</option>
             <option value="new">최근 추가순</option>
           </select>
+        </label>
+      </div>
+
+      <div class="fgroup">
+        <span class="flabel">지역</span>
+        <div class="chips" id="f-region" role="group" aria-label="지역 필터">
+          <button class="chip is-on" type="button" data-f="all">전체 <b data-cg="all">0</b></button>
+          <button class="chip" type="button" data-f="전국">배송형·전국 <b data-cg="전국">0</b></button>
+          <button class="chip chip-my" type="button" data-f="경남">경남·진주 <b data-cg="경남">0</b></button>
+          <button class="chip" type="button" data-f="서울">서울 <b data-cg="서울">0</b></button>
+          <button class="chip" type="button" data-f="경기">경기 <b data-cg="경기">0</b></button>
+          <button class="chip" type="button" data-f="인천">인천 <b data-cg="인천">0</b></button>
+          <button class="chip" type="button" data-f="부산">부산 <b data-cg="부산">0</b></button>
+          <button class="chip" type="button" data-f="대구">대구 <b data-cg="대구">0</b></button>
+          <button class="chip" type="button" data-f="대전">대전 <b data-cg="대전">0</b></button>
+          <button class="chip" type="button" data-f="광주">광주 <b data-cg="광주">0</b></button>
+          <button class="chip" type="button" data-f="울산">울산 <b data-cg="울산">0</b></button>
+          <button class="chip" type="button" data-f="세종">세종 <b data-cg="세종">0</b></button>
+          <button class="chip" type="button" data-f="강원">강원 <b data-cg="강원">0</b></button>
+          <button class="chip" type="button" data-f="충북">충북 <b data-cg="충북">0</b></button>
+          <button class="chip" type="button" data-f="충남">충남 <b data-cg="충남">0</b></button>
+          <button class="chip" type="button" data-f="전북">전북 <b data-cg="전북">0</b></button>
+          <button class="chip" type="button" data-f="전남">전남 <b data-cg="전남">0</b></button>
+          <button class="chip" type="button" data-f="경북">경북 <b data-cg="경북">0</b></button>
+          <button class="chip" type="button" data-f="제주">제주 <b data-cg="제주">0</b></button>
+        </div>
+        <label class="subq">
+          <span class="sr">세부 지역</span>
+          <input id="subq" type="search" inputmode="search" autocomplete="off"
+                 placeholder="시·군·구 (예: 진주)" aria-label="세부 지역 검색" />
         </label>
       </div>
 
@@ -188,6 +218,6 @@
   </footer>
 </main>
 
-<script src="./app.js?v=20261208a" defer></script>
+<script src="./app.js?v=20261208b" defer></script>
 </body>
 </html>

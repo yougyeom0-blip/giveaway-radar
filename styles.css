@@ -273,6 +273,18 @@ body {
 .chip:hover { border-color: var(--brand); color: var(--ink); }
 .chip.is-on { background: var(--ink); border-color: var(--ink); color: #fdf7ee; }
 .chip.is-on b { color: #d8c9b6; }
+.chip.chip-my { border-color: #b3cbb9; color: #2f6b4c; background: #f2f7f3; }
+.chip.chip-my b { color: #4c7a5c; }
+.chip.chip-my.is-on { background: #2f6b4c; border-color: #2f6b4c; color: #f4fbf6; }
+.chip.chip-my.is-on b { color: #cfe3d6; }
+.subq { flex: 0 0 auto; }
+.subq input {
+  font: inherit; font-size: 12.5px; font-weight: 600; color: var(--ink);
+  background: var(--paper); border: 1px solid var(--line); border-radius: 999px;
+  padding: 8px 13px; width: 152px;
+}
+.subq input::placeholder { color: var(--ink-3); font-weight: 500; }
+.subq input:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
 
 .sort { flex: 0 0 auto; }
 .sort select {
@@ -337,6 +349,12 @@ body {
   background: var(--brand-soft); color: var(--brand-deep); font-size: 10px;
   letter-spacing: .04em; padding: 3px 7px;
 }
+/* 체험단·지역 배지 — '배송형' / '방문 · 경남 진주' / '경남 진주' */
+.badge.region {
+  background: #eef3ec; color: #3b5c45; padding: 3px 8px; font-size: 11px; font-weight: 700;
+}
+.badge.region.ship { background: #edf0f7; color: #45527a; }
+.badge.region.visit { background: #e9f4ed; color: #276445; }
 .card-title {
   margin: 10px 0 0; font-size: 15.5px; font-weight: 700; line-height: 1.38;
   letter-spacing: -0.025em;

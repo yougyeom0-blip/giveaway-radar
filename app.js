@@ -19,7 +19,7 @@
   const WEEKDAYS = ["일", "월", "화", "수", "목", "금", "토"];
   const pad = (n) => String(n).padStart(2, "0");
 
-  const state = { type: "all", plat: "all", cond: "all", done: "all", sort: "dday", q: "" };
+  const state = { type: "all", region: "all", plat: "all", cond: "all", done: "all", sort: "dday", q: "", sub: "" };
   let ALL = [];
   let BOT = new Set();          // 장부로 이미 응모한 건의 key
   let MARKS = loadMarks();
@@ -89,6 +89,11 @@
     trial: (e) => e.category === "trial",
     apptech: (e) => ["apptech", "coupon"].includes(e.category),
   };
+  const SIDO = ["서울", "경기", "인천", "부산", "대구", "대전", "광주", "울산", "세종",
+                "강원", "충북", "충남", "전북", "전남", "경북", "경남", "제주"];
+  const REGIONS = { all: () => true };
+  REGIONS["전국"] = (e) => e.region === "전국" || e.trialType === "배송형";
+  SIDO.forEach((r) => { REGIONS[r] = (e) => e.region === r; });
   const PLATS = {
     all: () => true,
     naver_form: (e) => e.platform === "naver_form",
@@ -119,11 +124,27 @@
     new: (a, b) => String(b.addedAt || "").localeCompare(String(a.addedAt || "")) || a._dday - b._dday,
   };
 
-  const haystack = (ev) => `${ev.title} ${ev.prize} ${ev.host} ${ev.platformLabel} ${ev.categoryLabel} ${(ev.sourceNames || []).join(" ")}`.toLowerCase();
+  const haystack = (ev) => `${ev.title} ${ev.prize} ${ev.host} ${ev.platformLabel} ${ev.categoryLabel} ${ev.region || ""} ${ev.subregion || ""} ${ev.trialType || ""} ${(ev.sourceNames || []).join(" ")}`.toLowerCase();
   function matchesQuery(ev, q) {
     if (!q) return true;
     const hay = haystack(ev);
     return q.split(/\s+/).filter(Boolean).every((w) => hay.includes(w));
+  }
+  /* 세부 지역 검색: '진주' 처럼 시·군·구 이름으로 바로 걸러 낸다 */
+  function matchesSub(ev, s) {
+    if (!s) return true;
+    return `${ev.region || ""} ${ev.subregion || ""}`.toLowerCase().includes(s);
+  }
+
+  /* 카드 지역 배지 — '배송형' / '방문 · 경남 진주' / '경남 진주' */
+  function regionBadge(ev) {
+    const t = ev.trialType, r = ev.region, s = ev.subregion;
+    const place = [r, s].filter(Boolean).join(" ");
+    if (t === "배송형") return { text: place && place !== "전국" ? `배송형 · ${place}` : "배송형", kind: "ship" };
+    if (t === "방문형") return { text: place ? `방문 · ${place}` : "방문형", kind: "visit" };
+    if (t === "기자단") return { text: place ? `기자단 · ${place}` : "기자단", kind: "visit" };
+    if (place) return { text: place, kind: "area" };
+    return null;
   }
 
   /* ── 카드 ─────────────────────────────── */
@@ -147,6 +168,8 @@
       `<span class="badge cond ${COND_CLASS[ev.condition] || "etc"}">${esc(ev.conditionLabel)}</span>`,
     ];
     if (bot) badges.push(`<span class="badge bot" title="경품응모 장부와 일치하는 건">봇 응모됨</span>`);
+    const rb = regionBadge(ev);
+    if (rb) badges.push(`<span class="badge region ${rb.kind}" title="체험·지역 정보">${esc(rb.text)}</span>`);
     if (mine) badges.push(`<span class="badge mine">내가 응모 · ${fmtStamp(MARKS[ev.id])}</span>`);
     if (isNew) badges.push(`<span class="badge new">NEW</span>`);
     if (ev.agentForbidden) badges.push(`<span class="badge warn" title="주최 측이 자동 응모를 금지한 이벤트">자동응모 금지</span>`);
@@ -184,8 +207,10 @@
   /* ── 렌더 ─────────────────────────────── */
   function currentItems() {
     const q = state.q.trim().toLowerCase();
+    const sub = state.sub.trim().toLowerCase();
     return ALL
-      .filter((e) => TYPES[state.type](e) && PLATS[state.plat](e) && CONDS[state.cond](e) && DONE[state.done](e) && matchesQuery(e, q))
+      .filter((e) => TYPES[state.type](e) && REGIONS[state.region](e) && PLATS[state.plat](e)
+        && CONDS[state.cond](e) && DONE[state.done](e) && matchesQuery(e, q) && matchesSub(e, sub))
       .sort(SORTERS[state.sort]);
   }
 
@@ -197,6 +222,8 @@
 
     const sortLabel = sortEl.options[sortEl.selectedIndex].textContent;
     const bits = [`<b>${items.length}</b>건`, sortLabel];
+    if (state.region !== "all") bits.push(state.region === "전국" ? "배송형·전국" : state.region + " 지역");
+    if (state.sub.trim()) bits.push(`‘${esc(state.sub.trim())}’`);
     if (state.done === "todo") bits.push("미응모만");
     if (state.done === "done") bits.push("응모 완료만");
     resultEl.innerHTML = state.q.trim()
@@ -217,6 +244,9 @@
     document.querySelectorAll("[data-cd]").forEach((b) => {
       b.textContent = ALL.filter(DONE[b.dataset.cd]).length.toLocaleString("ko-KR");
     });
+    document.querySelectorAll("[data-cg]").forEach((b) => {
+      b.textContent = ALL.filter(REGIONS[b.dataset.cg]).length.toLocaleString("ko-KR");
+    });
     $("#statToday").textContent = ALL.filter(TYPES.today).length;
     $("#statWeek").textContent = ALL.filter(TYPES.week).length;
     $("#statAll").textContent = ALL.length;
@@ -229,7 +259,7 @@
 
   function setFilter(group, key) {
     state[group] = key;
-    const box = { type: "#f-type", plat: "#f-plat", cond: "#f-cond", done: "#f-done" }[group];
+    const box = { type: "#f-type", region: "#f-region", plat: "#f-plat", cond: "#f-cond", done: "#f-done" }[group];
     $(box).querySelectorAll(".chip").forEach((c) => {
       const on = c.dataset.f === key;
       c.classList.toggle("is-on", on);
@@ -239,7 +269,7 @@
   }
 
   /* ── 이벤트 연결 ──────────────────────── */
-  const groupOf = (el) => ({ "#f-type": "type", "#f-plat": "plat", "#f-cond": "cond", "#f-done": "done" }[
+  const groupOf = (el) => ({ "#f-type": "type", "#f-region": "region", "#f-plat": "plat", "#f-cond": "cond", "#f-done": "done" }[
     `#${el.closest(".chips").id}`
   ]);
 
@@ -273,11 +303,24 @@
     render();
   });
 
+  const subEl = $("#subq");
+  let subId;
+  subEl.addEventListener("input", () => {
+    clearTimeout(subId);
+    subId = setTimeout(() => {
+      state.sub = subEl.value;
+      render();
+    }, 110);
+  });
+
   $("#reset").addEventListener("click", () => {
     qEl.value = "";
     qClear.hidden = true;
     state.q = "";
+    subEl.value = "";
+    state.sub = "";
     setFilter("type", "all");
+    setFilter("region", "all");
     setFilter("plat", "all");
     setFilter("cond", "all");
     setFilter("done", "all");

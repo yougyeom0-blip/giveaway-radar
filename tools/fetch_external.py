@@ -12,6 +12,11 @@
   rewardrank  https://rewardrank.co.kr/events       (상세 페이지의 '공식 페이지에서 참여하기')
   yeokdaega   https://yeokdaega.pages.dev/events/    (카드의 신청하러 가기 = 주최 공식 페이지)
   hanpun      https://hanpun.xyz/rss.xml            (RSS link = 실제 응모 링크)
+  zzalzzal    https://zzalzzalboard.xyz/api/events   (robots 가 /api/events 만 허용, applyUrl 이 실제 응모 링크)
+  ssalmeok    https://ssalmeok.net/ · /today/        (목록 줄의 응모 링크가 실제 폼 URL)
+  lalatap     https://event.lalatap.kr/ai.json      (AI 용으로 공개한 JSON, url 이 실제 응모 링크)
+  eventro     https://eventro.kr/                   (페이지에 심긴 EVENTS 배열, out[] 이 실제 응모 폼)
+  freeticket  https://freeticket.co.kr/              (목록 카드의 경품·자격·마감, 응모는 프리티켓 상세 경유)
   moapick     https://moapick24.com/llms-full.txt   (전체 목록 표, 응모는 모아픽 상세 페이지 경유)
   eventhouse  https://www.eventhouse.kr/site/       (정보 보강 전용 — 응모 링크는 로그인 필요)
 
@@ -29,6 +34,9 @@
 * 응모 URL 은 '사이트가 공개한 실제 응모 링크'만 넣는다. 만들어내지 않는다.
 * 슈퍼투데이(suto.co.kr)는 푸터에서 크롤러·수집 프로그램에 의한 수집을 명시적으로
   금지하고 있어 소스에서 제외한다(코드에 이유를 남겨 둔다).
+* 트라이레픽(tryrepick.com)은 이용약관 제4조가 '회사의 사전 동의 없이 … 크롤링,
+  자동화 수집'을 금지하고, 리뷰에브리띵(revieweverything.kr)은 약관 제8조·운영정책
+  제2조가 사전 동의 없는 자동화 수집을 금지하므로 둘 다 소스에서 제외한다.
 """
 from __future__ import annotations
 
@@ -60,15 +68,23 @@ SOURCES = {
     "rewardrank": {"name": "리워드랭크",  "home": "https://rewardrank.co.kr/events"},
     "yeokdaega":  {"name": "오늘역대가",  "home": "https://yeokdaega.pages.dev/events/"},
     "hanpun":     {"name": "한푼줍줍",    "home": "https://hanpun.xyz/"},
+    "zzalzzal":   {"name": "짤짤보드",    "home": "https://zzalzzalboard.xyz/"},
+    "ssalmeok":   {"name": "쌀먹냥",      "home": "https://ssalmeok.net/"},
+    "lalatap":    {"name": "줍줍노트",    "home": "https://event.lalatap.kr/"},
+    "eventro":    {"name": "이벤트로",    "home": "https://eventro.kr/"},
+    "freeticket": {"name": "프리티켓",    "home": "https://freeticket.co.kr/"},
     "moapick":    {"name": "모아픽",      "home": "https://moapick24.com/"},
     "eventhouse": {"name": "이벤트하우스", "home": "https://www.eventhouse.kr/site/"},
 }
 # 응모 URL 을 그대로 쓸 수 있는 순서(원본 → 집계 사이트)
-ENTRY_RANK = ["ddalkak", "rewardrank", "yeokdaega", "hanpun", "moapick", "eventhouse"]
+ENTRY_RANK = ["ddalkak", "rewardrank", "yeokdaega", "hanpun", "zzalzzal", "ssalmeok",
+              "lalatap", "eventro", "freeticket", "moapick", "eventhouse"]
 # 집계 사이트 도메인 — 이 URL 은 '응모 폼'이 아니므로 중복 판정 키로 쓰지 않는다
 AGGREGATOR_HOSTS = {
     "ddalkak.work", "rewardrank.co.kr", "yeokdaega.pages.dev", "hanpun.xyz",
     "moapick24.com", "eventhouse.kr", "suto.co.kr",
+    "zzalzzalboard.xyz", "ssalmeok.net", "event.lalatap.kr", "lalatap.kr",
+    "eventro.kr", "freeticket.co.kr",
 }
 
 CATEGORY_LABEL = {
@@ -122,9 +138,13 @@ def http_get(url: str, timeout: float = 25, retries: int = 2, encoding: str | No
                 "User-Agent": UA,
                 "Accept": "text/html,application/xhtml+xml,application/xml,application/json;q=0.9,*/*;q=0.8",
                 "Accept-Language": "ko-KR,ko;q=0.9",
+                "Accept-Encoding": "gzip, deflate",
             })
             with urllib.request.urlopen(req, timeout=timeout) as res:
                 raw = res.read()
+                if (res.headers.get("Content-Encoding") or "").lower() == "gzip":
+                    import gzip
+                    raw = gzip.decompress(raw)
                 charset = encoding or res.headers.get_content_charset() or "utf-8"
                 for enc in ([charset, "cp949", "utf-8"] if charset.lower().replace("_", "-") != "utf-8"
                             else ["utf-8", "cp949"]):
@@ -241,12 +261,185 @@ def url_key(url: str) -> str | None:
         m = re.search(r"/(?:p|reel)/([A-Za-z0-9_-]+)", path)
         if m:
             return "insta:" + m.group(1)
+    if host in {"youtube.com", "m.youtube.com"}:
+        m = (re.search(r"[?&]v=([A-Za-z0-9_-]{6,})", p.query)
+             or re.search(r"/(?:shorts|live|embed)/([A-Za-z0-9_-]{6,})", path))
+        if m:
+            return "yt:" + m.group(1)
+    if host == "youtu.be":
+        m = re.match(r"/([A-Za-z0-9_-]{6,})", path)
+        if m:
+            return "yt:" + m.group(1)
+    if host in {"x.com", "twitter.com"}:
+        m = re.search(r"/status/(\d+)", path)
+        if m:
+            return "x:" + m.group(1)
+    if host == "blog.naver.com":
+        m = re.match(r"/([A-Za-z0-9_-]+)/(\d{6,})", path)
+        if m:
+            return "nblog:" + m.group(1) + "/" + m.group(2)
+    if host.endswith("tistory.com"):
+        m = re.match(r"/(\d+)", path)
+        if m:
+            return f"tistory:{host}/{m.group(1)}"
     # 일반 페이지: 추적 파라미터만 떼고 경로·식별 파라미터는 유지
     q = [(k, v) for k, vs in urllib.parse.parse_qs(p.query, keep_blank_values=True).items()
          for k in [k] if k.lower() not in TRACK_PARAMS for v in vs]
     q.sort()
     qs = urllib.parse.urlencode(q, doseq=True) if q else ""
     return f"url:{host}{path}" + (f"?{qs}" if qs else "")
+
+
+# ──────────────────────────────────────────────────────────────
+# 지역(시·도 / 시·군·구) 판별 — 체험단·지역 제한 이벤트용
+# ──────────────────────────────────────────────────────────────
+SIDO_ALIASES: dict[str, tuple[str, ...]] = {
+    "서울": ("서울특별시", "서울"),
+    "부산": ("부산광역시", "부산"),
+    "대구": ("대구광역시", "대구"),
+    "인천": ("인천광역시", "인천"),
+    "광주": ("광주광역시", "광주"),
+    "대전": ("대전광역시", "대전"),
+    "울산": ("울산광역시", "울산"),
+    "세종": ("세종특별자치시", "세종"),
+    "경기": ("경기도", "경기"),
+    "강원": ("강원특별자치도", "강원도", "강원"),
+    "충북": ("충청북도", "충북"),
+    "충남": ("충청남도", "충남"),
+    "전북": ("전북특별자치도", "전라북도", "전북"),
+    "전남": ("전라남도", "전남"),
+    "경북": ("경상북도", "경북"),
+    "경남": ("경상남도", "경남"),
+    "제주": ("제주특별자치도", "제주도", "제주"),
+}
+
+# 시·도별 시·군·구(많이 올라오는 곳 위주). 괄호 안은 표시용 기본 이름.
+SUBREGIONS: dict[str, tuple[str, ...]] = {
+    "서울": ("종로", "중", "용산", "성동", "광진", "동대문", "중랑", "성북", "강북", "도봉",
+             "노원", "은평", "서대문", "마포", "양천", "강서", "구로", "금천", "영등포",
+             "동작", "관악", "서초", "강남", "송파", "강동"),
+    "부산": ("중", "서", "동", "영도", "부산진", "동래", "남", "북", "해운대", "사하", "금정",
+             "강서", "연제", "수영", "사상", "기장"),
+    "대구": ("중", "동", "서", "남", "북", "수성", "달서", "달성", "군위"),
+    "인천": ("중", "동", "미추홀", "연수", "남동", "부평", "계양", "서", "강화", "옹진"),
+    "광주": ("동", "서", "남", "북", "광산"),
+    "대전": ("동", "중", "서", "유성", "대덕"),
+    "울산": ("중", "남", "동", "북", "울주"),
+    "경기": ("수원", "성남", "고양", "용인", "부천", "안산", "안양", "남양주", "화성", "평택",
+             "의정부", "시흥", "파주", "김포", "광명", "군포", "하남", "오산", "이천", "안성",
+             "구리", "포천", "양주", "동두천", "과천", "여주", "광주", "가평", "양평", "연천"),
+    "강원": ("춘천", "원주", "강릉", "동해", "태백", "속초", "삼척", "홍천", "횡성", "영월", "평창",
+             "정선", "철원", "화천", "양구", "인제", "고성", "양양"),
+    "충북": ("청주", "충주", "제천", "보은", "옥천", "영동", "증평", "진천", "괴산", "음성", "단양"),
+    "충남": ("천안", "공주", "보령", "아산", "서산", "논산", "계룡", "당진", "금산", "부여", "서천",
+             "청양", "홍성", "예산", "태안"),
+    "전북": ("전주", "군산", "익산", "정읍", "남원", "김제", "완주", "진안", "무주", "장수", "임실",
+             "순창", "고창", "부안"),
+    "전남": ("목포", "여수", "순천", "나주", "광양", "담양", "곡성", "구례", "고흥", "보성", "화순",
+             "장흥", "강진", "해남", "영암", "무안", "함평", "영광", "장성", "완도", "진도", "신안"),
+    "경북": ("포항", "경주", "김천", "안동", "구미", "영주", "영천", "상주", "문경", "경산", "의성",
+             "청송", "영양", "영덕", "청도", "고령", "성주", "칠곡", "예천", "봉화", "울진", "울릉"),
+    "경남": ("창원", "진주", "통영", "사천", "김해", "밀양", "거제", "양산", "의령", "함안", "창녕",
+             "고성", "남해", "하동", "산청", "함양", "거창", "합천", "진해"),
+    "제주": ("제주", "서귀포"),
+}
+
+# 시·도 이름과 시·군·구 형식이 같은 곳(중·동·서·남·북·고성·광주 등)은 껍데기 제외
+_SUB_AMBIGUOUS = {"중", "동", "서", "남", "북", "고성", "광주", "제주"}
+TRIAL_SHIP_RE = re.compile(r"배송형|택배형|온라인\s*체험|배송\s*체험|비대면|집에서\s*체험|포장형")
+TRIAL_VISIT_RE = re.compile(r"방문형|방문\s*체험|매장\s*방문|지점\s*방문|오프라인\s*체험")
+TRIAL_PRESS_RE = re.compile(r"기자단")
+REGION_LIMIT_RE = re.compile(
+    r"거주|거주자|주민|시민|도민|지역\s*한정|지역민|재학|소재|지역\s*(?:및|과|외)?\s*제외|지역만")
+# 지자체·공공기관이 주최하는 건은 그 지역 이벤트로 본다(대상은 전국이어도 지역을 붙여 준다)
+LOCAL_HOST_RE = re.compile(
+    r"(?:특별시|광역시|특별자치시|특별자치도|도|시|군|구|시청|군청|구청|시의회|도의회|교육청|공단|재단|"
+    r"문화원|복지관|수자원|농협|수협|지역본부|지사)$")
+TOKEN_TAIL = (r"(?:특별시|광역시|특별자치시|특별자치도|도청|시청|군청|구청|도의회|시의회|군의회|"
+              r"교육청|재단|공단|문화원|복지관)?")
+
+
+def _tok_re(name: str) -> re.Pattern:
+    return re.compile(rf"(?<![가-힣]){re.escape(name)}{TOKEN_TAIL}(?![가-힣])")
+
+
+def _compile_region_patterns():
+    sido: dict[str, list[re.Pattern]] = {
+        canon: [re.compile(rf"(?<![가-힣]){re.escape(a)}{TOKEN_TAIL}(?![가-힣])") for a in aliases]
+        for canon, aliases in SIDO_ALIASES.items()
+    }
+    sub: dict[str, list[tuple[str, list[tuple[int, re.Pattern]]]]] = {}
+    for canon, names in SUBREGIONS.items():
+        sub[canon] = []
+        for n in names:
+            pats = []
+            for rank, suf in ((3, "시"), (3, "군"), (2, "구"), (1, "")):
+                pats.append((rank, re.compile(rf"(?<![가-힣]){re.escape(n + suf)}{TOKEN_TAIL}(?![가-힣])")))
+            sub[canon].append((n, pats))
+    return sido, sub
+
+
+_SIDO_PAT, _SUB_PAT = _compile_region_patterns()
+
+
+def detect_region(*texts: str) -> tuple[str, str, str]:
+    """문구에서 (시·도, 시·군·구, 체험 유형) 을 뽑는다. 없으면 빈 문자열."""
+    blob = " ".join(t for t in texts if t)
+    if not blob:
+        return "", "", ""
+    blob = re.sub(r"\s+", " ", blob)
+
+    ttype = ""
+    if TRIAL_SHIP_RE.search(blob):
+        ttype = "배송형"
+    elif TRIAL_VISIT_RE.search(blob):
+        ttype = "방문형"
+    elif TRIAL_PRESS_RE.search(blob):
+        ttype = "기자단"
+
+    region = ""
+    for canon, pats in _SIDO_PAT.items():
+        if any(p.search(blob) for p in pats):
+            region = canon
+            break
+
+    # 시·군·구: 시·도가 먼저 잡혔으면 그 안에서, 아니면 전체에서. 접미사 있는 표기를 우선.
+    found: list[tuple[int, int, str, str]] = []
+    order = [region] if region else list(_SUB_PAT)
+    for canon in order:
+        for name, pats in _SUB_PAT.get(canon, ()):
+            for rank, pat in pats:
+                if pat.search(blob):
+                    found.append((rank, len(name), canon, name))
+                    break
+    if found:
+        found.sort(key=lambda x: (-x[0], -x[1]))
+        _, _, parent, sub = found[0]
+        region = region or parent
+        return region, sub, ttype
+    return region, "", ttype
+
+
+def apply_region(rec: "Rec") -> None:
+    """체험단·지역 제한·지자체 주최 이벤트에만 지역을 붙인다(전국 일반 이벤트 오탐 방지)."""
+    blob = " ".join([rec.eligibility or "", rec.title or "", rec.note or "",
+                     " ".join(p.get("name", "") for p in rec.prizes)])
+    if not blob.strip():
+        return
+    is_trial = rec.category == "trial"
+    local = bool((rec.host or "") and LOCAL_HOST_RE.search(rec.host.strip()))
+    if not (is_trial or local or REGION_LIMIT_RE.search(blob)):
+        return
+    region, sub, ttype = detect_region(blob)
+    if (not region) and local:
+        region, sub, ttype2 = detect_region(rec.host or "")
+        ttype = ttype or ttype2
+    if is_trial:
+        rec.trial_type = ttype or rec.trial_type
+    if not region and is_trial and rec.trial_type == "배송형":
+        region = "전국"
+    rec.region = region
+    rec.subregion = sub
 
 
 def form_url_in(page_html: str) -> str | None:
@@ -433,6 +626,9 @@ class Rec:
     agent_forbidden: bool = False
     note: str = ""
     platform_hint: str = ""
+    region: str = ""
+    subregion: str = ""
+    trial_type: str = ""
 
     def prize_text(self) -> str:
         parts = []
@@ -810,6 +1006,328 @@ def src_eventhouse(today: date, fetch_pages: bool) -> list[Rec]:
 # 명시하고 있고, Cloudflare 가 비브라우저 요청을 403 으로 막는다. 그래서 수집하지 않는다.
 # (사용자가 화면으로 직접 보는 것은 막지 않으며, 나중에 개별 제공을 받으면 그때 다룬다.)
 
+def src_zzalzzal(today: date, fetch_pages: bool) -> list[Rec]:
+    """짤짤보드(zzalzzalboard.xyz) — robots.txt 가 `/api/events` 만 허용한 공개 목록 API.
+
+    각 이벤트의 applyUrl 이 주최 측 실제 응모 주소(인스타·유튜브 게시물 등)라
+    그대로 쓸 수 있다. 카테고리는 한국어(댓글·설문·퀴즈…)로 온다.
+    """
+    data = json.loads(http_get("https://zzalzzalboard.xyz/api/events", timeout=45))
+    cat_map = {"댓글": "comment", "설문": "survey", "퀴즈": "quiz", "블루": "vote",
+               "투표": "vote", "팔로우": "follow", "체험단": "trial", "앱테크": "apptech",
+               "공유": "follow", "방문": "event", "구매": "event"}
+    out: list[Rec] = []
+    for e in data.get("events", []):
+        if e.get("status") not in (None, "published"):
+            continue
+        deadline, dtime = parse_date((e.get("applicationPeriod") or {}).get("endDate", ""), today)
+        entry = (e.get("applyUrl") or "").strip()
+        if not re.match(r"^https?://", entry):
+            entry = (e.get("sourceUrl") or "").strip()
+        prizes = []
+        for p in (e.get("prizes") or []):
+            q = str(p.get("quantity") or "")
+            prizes.append({"name": clean_text(p.get("item", ""), 90),
+                           "winners": int(q) if q.isdigit() else None})
+        title = clean_text(e.get("title", ""), 160)
+        if not title:
+            continue
+        how = " ".join([e.get("entryMethod") or "", " ".join(e.get("entrySteps") or [])])
+        platform = detect_platform(entry, title, how)
+        rec = Rec(
+            source="zzalzzal",
+            title=title,
+            entry_url=entry or None,
+            host=clean_text(e.get("organizer", ""), 60),
+            category=cat_map.get((e.get("category") or "").strip(), "other"),
+            deadline=deadline,
+            deadline_time=dtime,
+            prizes=prizes,
+            winners=max([p["winners"] for p in prizes if p.get("winners")], default=None),
+            requires=infer_requires(how, platform),
+            source_url=e.get("sourceUrl", "") or entry,
+            source_id=e.get("id", ""),
+            note=clean_text(e.get("summary", ""), 120),
+            platform_hint=platform,
+        )
+        apply_region(rec)
+        out.append(rec)
+    return out
+
+
+def src_lalatap(today: date, fetch_pages: bool) -> list[Rec]:
+    """줍줍노트(event.lalatap.kr) — 사이트가 AI 용으로 공개한 ai.json.
+
+    url 은 주최 기관의 실제 응모 페이지다. 목록 갱신이 뜸해 마감 지난 건이 섞여 오므로
+    마감일 필터를 거친다.
+    """
+    d = json.loads(http_get("https://event.lalatap.kr/ai.json", timeout=25))
+    out: list[Rec] = []
+    for e in d.get("events", []):
+        title = clean_text(e.get("title", ""), 160)
+        entry = (e.get("url") or "").strip()
+        deadline, dtime = parse_date(e.get("deadline", ""), today)
+        if not title or not re.match(r"^https?://", entry) or not deadline:
+            continue
+        prize = clean_text(e.get("prize", ""), 90)
+        who = clean_text(e.get("winners", ""), 40)
+        blob = f"{title} {prize} {e.get('needs', '')}"
+        if re.search(r"퀴즈", blob):
+            cat = "quiz"
+        elif re.search(r"투표|뽑", blob):
+            cat = "vote"
+        else:
+            cat = "survey"
+        how = " ".join([e.get("how") or "", e.get("needs") or "", e.get("tip") or ""])
+        platform = detect_platform(entry, title, how)
+        rec = Rec(
+            source="lalatap",
+            title=title,
+            entry_url=entry,
+            host=clean_text(e.get("org", ""), 60),
+            category=cat,
+            deadline=deadline,
+            deadline_time=dtime,
+            prizes=[{"name": prize, "winners": winners_of(who)}] if prize else [],
+            winners=winners_of(who),
+            requires=infer_requires(how, platform),
+            source_url=entry,
+            source_id=e.get("id", ""),
+            note=clean_text(how, 120),
+            platform_hint=platform,
+        )
+        apply_region(rec)
+        out.append(rec)
+    return out
+
+
+def src_ssalmeok(today: date, fetch_pages: bool) -> list[Rec]:
+    """쌀먹냥(ssalmeok.net) — 공공기관 설문·퀴즈·투표 경품 모음.
+
+    목록 줄(`li[data-key]`)의 `a.row-go.apply-link` 가 곧 실제 응모 폼 주소다.
+    메인과 /today/ 두 목록을 합치고 data-key 로 중복을 지운다.
+    """
+    seen: dict[str, Rec] = {}
+    for path in ("", "today/"):
+        try:
+            page = http_get("https://ssalmeok.net/" + path, timeout=25)
+        except Exception:
+            continue
+        for row in re.findall(r"<li [^>]*data-key=\"[^\"]*\"[^>]*>.*?</li>", page, re.S):
+            def attr(name: str) -> str:
+                m = re.search(rf'{name}="([^"]*)"', row)
+                return html.unescape(m.group(1)) if m else ""
+            key = attr("data-key")
+            if not key or key in seen:
+                continue
+            h3 = re.search(r"<h3>(.*?)</h3>", row, re.S)
+            title = clean_text(h3.group(1), 160) if h3 else ""
+            if not title:
+                continue
+            deadline, dtime = parse_date(attr("data-deadline"), today)
+            meta_m = re.search(r'<p class="meta">(.*?)</p>', row, re.S)
+            meta = [clean_text(x, 40) for x in meta_m.group(1).split("·")] if meta_m else []
+            host = ""
+            winners = None
+            login = "로그인 필요" in (meta_m.group(1) if meta_m else "")
+            for part in meta:
+                if re.fullmatch(r"[\d,]+\s*명", part):
+                    winners = winners_of(part)
+                elif part in {"오늘", "내일", "모레"} or re.match(r"\d+월\s*\d+일", part):
+                    continue
+                elif re.search(r"로그인", part):
+                    continue
+                elif part and not host:
+                    host = part
+            apply_m = re.search(r'class="[^"]*apply-link" href="([^"]+)"', row)
+            entry = html.unescape(apply_m.group(1)) if apply_m else ""
+            detail_m = re.search(r'<a class="row" href="([^"]+)"', row)
+            kind = attr("data-kind")
+            cat = {"quiz": "quiz", "vote": "vote", "survey": "survey"}.get(kind, "survey")
+            if re.search(r"댓글", title):
+                cat = "comment"
+            amt = attr("data-amt")
+            prize = f"{int(amt):,}원 상당" if amt.isdigit() else ""
+            prize_m = re.search(r'<b class="long">(.*?)</b>', row, re.S)
+            if prize_m:
+                prize = clean_text(prize_m.group(1), 40)
+                sub_m = re.search(r'<b class="long">.*?</b><span>(.*?)</span>', row, re.S)
+                if sub_m:
+                    prize = (prize + " " + clean_text(sub_m.group(1), 20)).strip()
+            platform = detect_platform(entry, title)
+            req = infer_requires("", platform)
+            req["login"] = login or platform == "naver_form"
+            rec = Rec(
+                source="ssalmeok",
+                title=title,
+                entry_url=entry or None,
+                host=host,
+                category=cat,
+                deadline=deadline,
+                deadline_time=dtime,
+                prizes=[{"name": prize, "winners": winners}] if prize else [],
+                winners=winners,
+                requires=req,
+                source_url="https://ssalmeok.net" + (html.unescape(detail_m.group(1)) if detail_m else "/"),
+                source_id=key,
+                added_at=attr("data-added") or None,
+                platform_hint=platform,
+            )
+            apply_region(rec)
+            seen[key] = rec
+    return list(seen.values())
+
+
+def js_array_after(page: str, marker: str) -> list | None:
+    """페이지에 심긴 `const X = [...]` JS 배열을 문자열 규칙 지키며 떼어 낸다."""
+    i = page.find(marker)
+    if i < 0:
+        return None
+    j = page.find("[", i)
+    if j < 0:
+        return None
+    depth, in_str, esc = 0, False, False
+    for k in range(j, len(page)):
+        ch = page[k]
+        if in_str:
+            if esc:
+                esc = False
+            elif ch == "\\":
+                esc = True
+            elif ch == '"':
+                in_str = False
+            continue
+        if ch == '"':
+            in_str = True
+        elif ch == "[":
+            depth += 1
+        elif ch == "]":
+            depth -= 1
+            if depth == 0:
+                try:
+                    return json.loads(page[j:k + 1])
+                except Exception:
+                    return None
+    return None
+
+
+def src_eventro(today: date, fetch_pages: bool) -> list[Rec]:
+    """이벤트로(eventro.kr) — 인스타그램·유튜브 경품만 모은 사이트.
+
+    첫 화면에 `const EVENTS = [...]` 전체 목록이 들어 있다. 이벤트의 `out[]` 은
+    프로필·게시물에서 확인한 실제 응모 폼 주소라 있으면 그쪽을 응모 링크로 쓴다.
+    """
+    page = http_get("https://eventro.kr/", timeout=35)
+    events = js_array_after(page, "const EVENTS") or []
+    cat_map = {"댓글": "comment", "설문": "survey", "투표": "vote", "설문·투표": "survey",
+               "퀴즈": "quiz", "공유": "follow", "서포터즈": "follow", "인증": "event",
+               "간단 응모": "event", "간편공모": "other"}
+    out: list[Rec] = []
+    for e in events:
+        title = clean_text(e.get("title", ""), 160)
+        if not title:
+            continue
+        deadline, dtime = parse_date(e.get("end", ""), today)
+        forms = [o.get("u") for o in (e.get("out") or []) if fmt_is_form(o.get("u") or "")]
+        entry = forms[0] if forms else (e.get("link") or "").strip()
+        if not re.match(r"^https?://", entry):
+            continue
+        steps = e.get("steps") or []
+        how = " ".join(steps)
+        platform = detect_platform(entry, title, how)
+        prize = clean_text(e.get("prize", ""), 90)
+        w = e.get("winners")
+        rec = Rec(
+            source="eventro",
+            title=title,
+            entry_url=entry,
+            host=clean_text(e.get("host", ""), 60),
+            category=cat_map.get((e.get("type") or "").strip(), "other"),
+            deadline=deadline,
+            deadline_time=dtime,
+            prizes=[{"name": prize, "winners": w if isinstance(w, int) else winners_of(str(w or ""))}]
+            if prize else [],
+            winners=w if isinstance(w, int) else winners_of(str(w or "")),
+            requires=infer_requires(how, platform),
+            source_url=(e.get("link") or entry),
+            source_id=str(e.get("id", "")),
+            note=clean_text(how, 120),
+            platform_hint=platform,
+        )
+        apply_region(rec)
+        out.append(rec)
+    return out
+
+
+def fmt_is_form(url: str) -> bool:
+    k = url_key(url) or ""
+    return k.split(":")[0] in {"naverform", "gshort", "gform", "smore", "moaform"}
+
+
+def src_freeticket(today: date, fetch_pages: bool) -> list[Rec]:
+    """프리티켓(freeticket.co.kr) — 구매 조건 없는 무료응모만 모은 사이트.
+
+    목록 카드에 주최·경품·참여 자격·난이도·당첨 인원·마감이 모두 있어 상세를 따로
+    받지 않는다. '공식 페이지에서 참여'(data-go)는 로그인 없는 리다이렉트(/go/)지만
+    robots 가 /go/ 를 막아 두었으므로 카드는 프리티켓 상세 페이지로 보낸다.
+    """
+    page = http_get("https://freeticket.co.kr/", timeout=35)
+    rows = re.findall(r'<article class="deal deal-row"(.*?)</article>', page, re.S)
+    out: list[Rec] = []
+    cat_map = {"coffee": "coupon", "giftcard": "coupon", "beauty": "other", "living": "other",
+               "goods": "other", "travel": "other", "etc": "other", "electronics": "other",
+               "game": "other", "culture": "other", "food": "other"}
+    for r in rows:
+        def attr(name: str) -> str:
+            m = re.search(rf'{name}="([^"]*)"', r)
+            return html.unescape(m.group(1)) if m else ""
+        link_m = re.search(r'<h3 class="benefit"><a href="([^"]+)"', r)
+        if not link_m:
+            continue
+        entry = urllib.parse.urljoin("https://freeticket.co.kr/", html.unescape(link_m.group(1)))
+        title = clean_text(re.search(r'<h3 class="benefit"><a[^>]*>(.*?)</a>', r, re.S).group(1), 160)
+        if not title:
+            continue
+        org_m = re.search(r'<p class="organizer">(.*?)</p>', r, re.S)
+        host = re.sub(r"<[^>]*>", "", org_m.group(1)) if org_m else ""
+        host = clean_text(host, 60)
+        deadline, dtime = parse_date(attr("data-ends"), today)
+        winners = int(attr("data-winners")) if attr("data-winners").isdigit() else None
+        facts = {}
+        for dt, dd in re.findall(r"<dt>(.*?)</dt>\s*<dd>(.*?)</dd>", r, re.S):
+            facts[clean_text(dt, 12)] = clean_text(dd, 160)
+        prize = facts.get("경품", "")
+        eligibility = facts.get("참여 자격", "")
+        steps_m = re.search(r'<p class="row-steps">(.*?)</p>', r, re.S)
+        how = clean_text(steps_m.group(1), 160) if steps_m else ""
+        est = None
+        em = re.search(r"약\s*(\d+)\s*분", facts.get("난이도", ""))
+        if em:
+            est = int(em.group(1))
+        platform = detect_platform(entry, title, how)
+        rec = Rec(
+            source="freeticket",
+            title=title,
+            entry_url=entry,
+            host=host,
+            category=cat_map.get(attr("data-category"), "other"),
+            deadline=deadline,
+            deadline_time=dtime,
+            prizes=[{"name": prize, "winners": winners_of(prize) or winners}] if prize else [],
+            winners=winners or winners_of(prize),
+            requires=infer_requires(" ".join([eligibility, how]), platform),
+            eligibility=eligibility,
+            est_minutes=est,
+            source_url=entry,
+            source_id=attr("data-deal"),
+            note=clean_text(how, 120),
+            platform_hint=platform,
+        )
+        apply_region(rec)
+        out.append(rec)
+    return out
+
+
 SOURCE_FUNCS = {
     "ddalkak": src_ddalkak,
     "hanpun": src_hanpun,
@@ -817,6 +1335,11 @@ SOURCE_FUNCS = {
     "moapick": src_moapick,
     "rewardrank": src_rewardrank,
     "eventhouse": src_eventhouse,
+    "zzalzzal": src_zzalzzal,
+    "ssalmeok": src_ssalmeok,
+    "lalatap": src_lalatap,
+    "eventro": src_eventro,
+    "freeticket": src_freeticket,
 }
 
 
@@ -885,6 +1408,8 @@ def merge_group(recs: list[Rec]) -> dict:
     prize_rec = max(recs, key=lambda r: (len([p for p in r.prizes if p.get("name")]),
                                          len(r.prize_text())))
     prize_text = prize_rec.prize_text()
+    if len(prize_text) > 158:
+        prize_text = prize_text[:155].rstrip(" ,·/") + "…"
     prizes = [p for p in prize_rec.prizes if p.get("name")][:6]
     winners = max([r.winners for r in recs if r.winners], default=None)
 
@@ -904,6 +1429,13 @@ def merge_group(recs: list[Rec]) -> dict:
     host = next((r.host for r in recs if r.host), "")
     category = next((r.category for r in recs if r.category not in ("other", "")), "other")
     eligibility = next((r.eligibility for r in recs if r.eligibility), "")
+    # 지역: 시·군·구까지 나온 건을 우선, 그다음 '전국'이 아닌 시·도, 마지막으로 전국
+    reg_cands = [(r.region, r.subregion) for r in recs if r.region]
+    reg_cands.sort(key=lambda x: (bool(x[1]), x[0] != "전국"), reverse=True)
+    region, subregion = reg_cands[0] if reg_cands else ("", "")
+    trial_type = next((r.trial_type for r in recs if r.trial_type), "")
+    if category == "trial" and not trial_type:
+        trial_type = "방문형" if subregion else ""
     est = next((r.est_minutes for r in recs if r.est_minutes), None)
     added = max([r.added_at for r in recs if r.added_at], default=None)
     agent_forbidden = any(r.agent_forbidden for r in recs)
@@ -934,6 +1466,9 @@ def merge_group(recs: list[Rec]) -> dict:
         "platformLabel": PLATFORM_LABEL.get(platform, "기타"),
         "requires": req,
         "eligibility": eligibility,
+        "region": region,
+        "subregion": subregion,
+        "trialType": trial_type,
         "entryUrl": entry_url or "",
         "entryLabel": entry_button_label(entry_rec.source if entry_rec else "", platform),
         "sources": sources,
@@ -948,6 +1483,8 @@ def merge_group(recs: list[Rec]) -> dict:
 def entry_button_label(source: str, platform: str) -> str:
     if source == "moapick":
         return "모아픽에서 응모"
+    if source == "freeticket":
+        return "프리티켓에서 보기"
     if source == "rewardrank":
         return "공식 페이지에서 응모"
     if source == "yeokdaega":
@@ -1064,25 +1601,42 @@ def validate(events: list[dict], today: date) -> list[str]:
     return problems
 
 
+def candidate_pairs(prepared: list, max_bucket: int = 600) -> set[tuple[int, int]]:
+    """비교할 만한 쌍만 골라 낸다 — 공유 3-gram 색인(titles 가 겹치지 않면 같은 이벤트일 수 없다)."""
+    inv: dict[str, list[int]] = {}
+    for i, (_r, _ka, ga) in enumerate(prepared):
+        for g in ga:
+            inv.setdefault(g, []).append(i)
+    pairs: set[tuple[int, int]] = set()
+    for lst in inv.values():
+        if len(lst) > max_bucket:
+            continue
+        n = len(lst)
+        for x in range(n):
+            ix = lst[x]
+            for y in range(x + 1, n):
+                pairs.add((ix, lst[y]) if ix < lst[y] else (lst[y], ix))
+    return pairs
+
+
 def duplicate_pairs(events: list[dict]) -> list[tuple[str, str, float]]:
     """병합 후에도 남은 '사실상 같은' 이벤트 쌍을 찾아 보고한다."""
     out = []
     keys = [(e, title_key(e["title"]), trigrams(title_key(e["title"]))) for e in events]
-    for i in range(len(keys)):
-        for j in range(i + 1, len(keys)):
-            a, ka, ga = keys[i]
-            b, kb, gb = keys[j]
-            if not ka or not kb or abs(len(ka) - len(kb)) > max(10, int(0.4 * max(len(ka), len(kb)))):
-                continue
-            inter = len(ga & gb)
-            if not inter:
-                continue
-            jac = inter / len(ga | gb)
-            if jac < 0.40:
-                continue
-            ratio = SequenceMatcher(None, ka, kb).ratio()
-            if ratio >= 0.90:
-                out.append((a["title"][:40], b["title"][:40], ratio))
+    for i, j in candidate_pairs(keys):
+        a, ka, ga = keys[i]
+        b, kb, gb = keys[j]
+        if not ka or not kb or abs(len(ka) - len(kb)) > max(10, int(0.4 * max(len(ka), len(kb)))):
+            continue
+        inter = len(ga & gb)
+        if not inter:
+            continue
+        jac = inter / len(ga | gb)
+        if jac < 0.40:
+            continue
+        ratio = SequenceMatcher(None, ka, kb).ratio()
+        if ratio >= 0.90:
+            out.append((a["title"][:40], b["title"][:40], ratio))
     return out
 
 
@@ -1160,26 +1714,31 @@ def main() -> None:
 
     all_recs: list[Rec] = []
     status: list[dict] = []
-    for name in targets:
+
+    def run_source(name: str) -> tuple[str, list[Rec], str, float]:
         fn = SOURCE_FUNCS.get(name)
         if not fn:
-            print(f"알 수 없는 소스: {name}", file=sys.stderr)
-            continue
+            return name, [], "알 수 없는 소스", 0.0
         t0 = time.time()
         try:
-            recs = fn(today, fetch_pages)
-            err = ""
+            recs, err = fn(today, fetch_pages), ""
         except Exception as exc:  # noqa: BLE001
             recs, err = [], str(exc)[:200]
         recs = [r for r in recs if r.title]
         if not args.all:
             recs = [r for r in recs if not r.deadline or date.fromisoformat(r.deadline) >= today]
-        print(f"[{name}] {len(recs)}건 · {time.time() - t0:.1f}s" + (f" · 실패: {err}" if err else ""))
+        return name, recs, err, time.time() - t0
+
+    # 소스끼리는 서로 다른 사이트라 병렬로 받는다(한 곳이 느려도 전체가 늘어지지 않게)
+    with ThreadPoolExecutor(max_workers=5) as ex:
+        results = list(ex.map(run_source, targets))
+    for name, recs, err, secs in results:
+        print(f"[{name}] {len(recs)}건 · {secs:.1f}s" + (f" · 실패: {err}" if err else ""))
         all_recs.extend(recs)
         status.append({
             "id": name,
-            "name": SOURCES[name]["name"],
-            "home": SOURCES[name]["home"],
+            "name": SOURCES.get(name, {}).get("name", name),
+            "home": SOURCES.get(name, {}).get("home", ""),
             "count": len(recs),
             "ok": not err,
             "error": err,
@@ -1187,6 +1746,8 @@ def main() -> None:
         })
 
     # ── 병합 (같은 폼/URL 또는 비슷한 제목 → 한 건) ──
+    for r in all_recs:
+        apply_region(r)  # 모든 소스 공통으로 체험단·지역 제한·지자체 건에 지역을 붙인다
     prepared = []
     for r in all_recs:
         ka = title_key(r.title)
@@ -1204,17 +1765,24 @@ def main() -> None:
         if ri != rj:
             parent[rj] = ri
 
-    for i in range(len(prepared)):
+    akey_map: dict[str, int] = {}
+    for i, (r, ka, ga) in enumerate(prepared):
+        k = r.key()
+        if k:
+            if k in akey_map:
+                union(akey_map[k], i)
+            else:
+                akey_map[k] = i
+    for i, j in candidate_pairs(prepared):
         a, ka, ga = prepared[i]
+        b, kb, gb = prepared[j]
+        bkey = b.key()
         akey = a.key()
-        for j in range(i + 1, len(prepared)):
-            b, kb, gb = prepared[j]
-            bkey = b.key()
-            if akey and bkey and akey == bkey:
-                union(i, j)
-                continue
-            if similar(a, b, ka, kb, ga, gb):
-                union(i, j)
+        if akey and bkey and akey == bkey:
+            union(i, j)
+            continue
+        if similar(a, b, ka, kb, ga, gb):
+            union(i, j)
 
     groups: dict[int, list[Rec]] = {}
     for i, (r, _, _) in enumerate(prepared):
