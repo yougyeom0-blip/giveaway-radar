@@ -160,7 +160,7 @@ def clean_text(s: str, limit: int = 300) -> str:
     s = re.sub(r"<[^>]{0,200}>", " ", s)
     s = s.replace("\u200b", "").replace("\xa0", " ")
     s = re.sub(r"\s+", " ", s).strip()
-    s = re.sub(r"^(경품|참여|마감|주최|대상)\s*[:：]\s*", "", s)
+    s = re.sub(r"^(경품|참여|마감|주최|대상|당첨\s*선물|당첨|상품|경품내역)\s*[:：]\s*", "", s)
     if len(s) > limit:
         s = s[:limit].rstrip() + "…"
     return s
@@ -265,12 +265,21 @@ PRIZE_TAIL_RE = re.compile(
     r"\s*[—–\-·|:：]\s*(?=[^—–\-·|:：]{0,40}?(?:\d[\d,]*\s*명|\d[\d,]*\s*원|추첨|경품|상품권|쿠폰|기프티콘|기프트카드))")
 
 
-PRIZE_WORDS_RE = re.compile(r"\d[\d,]*\s*명|\d[\d,]*\s*원|추첨|당첨|경품|상품권|쿠폰|기프티콘|기프트카드")
+PRIZE_WORDS_RE = re.compile(
+    r"\d[\d,]*\s*명|\d[\d,]*\s*원|추첨|당첨|경품|상품권|상품|금액권|교환권|이용권|입장권|쿠폰|기프티콘|기프트카드|증정")
+
+
+META_TAIL_RE = re.compile(
+    r"(?:\s+(?:관리자|작성자|담당부서|조회\s*수?|작성일|등록일|댓글\s*\d+)\b.*$)"
+    r"|(?:\s*NEW\s*새?\s*글?.*$)|(?:\s{2,}.*$)")
+DATE_META_RE = re.compile(r"\s*\d{4}[-.]\d{2}[-.]\d{2}\s+\d{1,2}:\d{2}.*$|\s*\d{4}\.\d{2}\.\d{2}\s*$")
 
 
 def core_title(title: str) -> str:
     """제목 뒤에 붙은 경품 홍보 꼬리('— 커피 쿠폰 1,500명')를 떼어낸 본문."""
     t = html.unescape(title or "").strip()
+    t = DATE_META_RE.sub("", t)
+    t = META_TAIL_RE.sub("", t)
     parts = re.split(r"\s+[—–]\s+", t)
     if len(parts) > 1 and PRIZE_WORDS_RE.search(parts[-1]) and len(parts[0]) >= 6:
         t = " — ".join(parts[:-1]) if len(parts) > 2 else parts[0]
@@ -287,6 +296,8 @@ def title_key(title: str) -> str:
     t = re.sub(r"\[[^\]]{1,40}\]", " ", t)
     t = re.sub(r"[（(][^)）]{0,40}[)）]", " ", t)
     t = re.sub(r"[^0-9a-z가-힣]+", "", t)
+    t = re.sub(r"^(20)?2[0-9]년?", "", t)
+    t = re.sub(r"(20)?2[0-9]년", "", t)
     for w in ("이벤트", "응모", "참여", "공지", "안내", "event"):
         t = t.replace(w, "")
     return t
@@ -817,13 +828,25 @@ def similar(a: Rec, b: Rec, ka: str, kb: str, ga: set[str], gb: set[str]) -> boo
         return True
     if not ka or not kb:
         return False
-    if abs(len(ka) - len(kb)) > max(10, int(0.4 * max(len(ka), len(kb)))):
-        return False
     # 한쪽 제목이 다른 쪽을 그대로 품고 있으면 같은 이벤트로 본다
     # ('서울온 만족도 조사' ⊂ '서울온 만족도 조사 — 커피 쿠폰 1,500명')
     short, long_ = (ka, kb) if len(ka) <= len(kb) else (kb, ka)
-    if len(short) >= 8 and short in long_ and len(short) / len(long_) >= 0.45:
-        return True
+    if len(short) < 8 or short not in long_:
+        if abs(len(ka) - len(kb)) > max(10, int(0.4 * max(len(ka), len(kb)))):
+            return False
+    if len(short) >= 8 and short in long_:
+        ratio_c = len(short) / len(long_)
+        if ratio_c >= 0.45:
+            return True
+    # 같은 주최가 올린 같은 사업의 변형 제목('... 정책홍보 만족도 조사' ⊂ '방송미디어통신위원회 대국민 정책홍보 만족도 조사')
+    if len(short) >= 8 and short in long_ and len(short) / len(long_) >= 0.34:
+        same_host = a.host and b.host and (
+            a.host[:4] == b.host[:4] or a.host in b.host or b.host in a.host)
+        if same_host:
+            return True
+        # 한쪽 주최가 비어 있어도 마감일이 같으면 같은 이벤트로 본다
+        if (not a.host or not b.host) and a.deadline and a.deadline == b.deadline:
+            return True
     inter = len(ga & gb)
     if inter == 0:
         return False
