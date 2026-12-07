@@ -119,6 +119,21 @@ body {
 .hub:hover { transform: translateY(-1px); border-color: var(--brand); box-shadow: var(--shadow); }
 .hub-ico { font-size: 13px; }
 
+/* 상단 오른쪽 묶음 + 앱 설치 버튼(지원 브라우저에서 설치 안내가 뜰 때만 JS가 보여 준다) */
+.top-right { display: flex; align-items: center; gap: 8px; }
+.inst {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 8px 12px; border-radius: 999px; cursor: pointer;
+  background: var(--brand-soft); border: 1px solid color-mix(in srgb, var(--brand) 38%, transparent);
+  color: var(--brand-deep);
+  font-family: inherit; font-size: 12.5px; font-weight: 800; white-space: nowrap;
+  transition: transform .16s, border-color .16s, box-shadow .16s, background-color .16s;
+}
+.inst svg { width: 14px; height: 14px; }
+.inst:hover { transform: translateY(-1px); border-color: var(--brand); box-shadow: var(--shadow); }
+.inst:active { transform: translateY(0) scale(.98); }
+.inst[hidden] { display: none; }
+
 /* ── 레이아웃 ────────────────────────────────── */
 .wrap {
   max-width: 1080px; margin: 0 auto;
@@ -417,6 +432,8 @@ body {
   body { font-size: 14.5px; }
   .wrap { padding: 14px 14px calc(34px + env(safe-area-inset-bottom)); }
   .topbar-in { padding: 9px 14px; }
+  .inst span { display: none; }
+  .inst { padding: 7px 9px; }
   .brand-txt b { font-size: 15.5px; }
   .hero { padding: 22px 18px 18px; border-radius: 20px; }
   .hero::after { width: 190px; height: 190px; right: -70px; top: -70px; }

@@ -8,14 +8,20 @@
 <meta name="theme-color" content="#17130f" />
 <meta name="color-scheme" content="light" />
 <link rel="icon" href="./icon.svg" type="image/svg+xml" />
-<link rel="apple-touch-icon" href="./icon.svg" />
+<link rel="icon" href="./icon-192.png" type="image/png" sizes="192x192" />
+<link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+<link rel="manifest" href="./manifest.webmanifest" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-title" content="경품 레이더" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="경품 레이더" />
 <meta property="og:title" content="경품 레이더 · 오늘 응모할 수 있는 경품" />
 <meta property="og:description" content="여러 경품 사이트를 자동으로 훑어 중복 없이 정리한 오늘의 경품 목록. 마감 임박순, 응모처·조건 필터." />
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-<link rel="stylesheet" href="./styles.css?v=20261207e" />
+<link rel="stylesheet" href="./styles.css?v=20261208a" />
 </head>
 <body>
 <a class="skip" href="#list">목록으로 바로가기</a>
@@ -29,10 +35,16 @@
         <em>GIVEAWAY RADAR</em>
       </span>
     </a>
-    <a class="hub" href="https://yougyeom0-blip.github.io/jangbaguni/" target="_blank" rel="noopener">
-      <span class="hub-ico" aria-hidden="true">🛒</span>
-      <span>핫딜 허브</span>
-    </a>
+    <div class="top-right">
+      <button class="inst" id="installBtn" type="button" hidden title="홈 화면에 앱처럼 추가">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v10.5M7.8 9.8 12 14l4.2-4.2" /><path d="M4.8 16.4v2.3a1.4 1.4 0 0 0 1.4 1.4h11.6a1.4 1.4 0 0 0 1.4-1.4v-2.3" /></svg>
+        <span>앱 설치</span>
+      </button>
+      <a class="hub" href="https://yougyeom0-blip.github.io/jangbaguni/" target="_blank" rel="noopener">
+        <span class="hub-ico" aria-hidden="true">🛒</span>
+        <span>핫딜 허브</span>
+      </a>
+    </div>
   </div>
 </header>
 
@@ -176,6 +188,6 @@
   </footer>
 </main>
 
-<script src="./app.js?v=20261207e" defer></script>
+<script src="./app.js?v=20261208a" defer></script>
 </body>
 </html>

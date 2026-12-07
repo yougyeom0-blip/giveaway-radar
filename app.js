@@ -378,3 +378,47 @@
 
   boot();
 })();
+
+/* ── 홈 화면에 추가(PWA) ────────────────────────────────────────────────
+   · 서비스 워커 등록: 첫 방문에서 셸을 받아 두고, 이후엔 오프라인에서도 열린다.
+     (목록 events.json 은 네트워크 우선 — 최신을 먼저, 연결이 없을 때만 캐시)
+   · beforeinstallprompt: 설치를 허용하는 브라우저에서만 '앱 설치' 버튼을 노출. */
+(() => {
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js").catch((err) => {
+        console.warn("서비스 워커 등록에 실패했습니다:", err);
+      });
+    });
+  }
+
+  const btn = document.getElementById("installBtn");
+  let deferred = null;
+  const standalone =
+    (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
+    window.navigator.standalone === true;
+
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    deferred = e;
+    if (btn && !standalone) btn.hidden = false;
+  });
+
+  if (btn) {
+    btn.addEventListener("click", () => {
+      if (!deferred) return;
+      deferred.prompt();
+      deferred.userChoice
+        .then((choice) => {
+          if (choice && choice.outcome === "accepted") btn.hidden = true;
+          deferred = null;
+        })
+        .catch(() => {});
+    });
+  }
+
+  window.addEventListener("appinstalled", () => {
+    if (btn) btn.hidden = true;
+    deferred = null;
+  });
+})();

@@ -1,0 +1,29 @@
+{
+  "name": "경품 레이더 · 오늘 응모할 수 있는 경품",
+  "short_name": "경품 레이더",
+  "description": "여러 경품 사이트를 하루 다섯 번 자동으로 훑어 중복은 하나로 합치고, 마감 임박순으로 정리한 오늘의 경품 목록.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "orientation": "any",
+  "background_color": "#17130F",
+  "theme_color": "#17130F",
+  "categories": ["shopping", "lifestyle", "utilities"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
