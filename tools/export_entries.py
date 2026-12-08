@@ -74,6 +74,21 @@ NICK_RE = re.compile(r"(?:닉네임|별명)\s*[:=：]?\s*\S+")
 DONG_RE = re.compile(r"(?:주소|거주동|거주지|사는\s*동)([^\n]{0,6}?)([가-힣]{2,3}동)")
 
 
+def tidy_parens(s: str) -> str:
+    """홀로 남은 ')' 를 지운다(가린 주소 때문에 괄호가 깨진 경우 정리)."""
+    out: list[str] = []
+    depth = 0
+    for ch in s:
+        if ch == "(":
+            depth += 1
+        elif ch == ")":
+            if depth == 0:
+                continue
+            depth -= 1
+        out.append(ch)
+    return "".join(out)
+
+
 def scrub(text: str) -> str:
     """문자열에서 개인정보(이름·연락처·주소·계정)를 지운다."""
     s = str(text or "")
@@ -88,8 +103,8 @@ def scrub(text: str) -> str:
     s = NICK_RE.sub("닉네임 [비공개]", s)
     s = ACCOUNT_RE.sub(lambda m: re.sub(r"[A-Za-z0-9_.-]{4,}$", "[계정 비공개]", m.group(0)), s)
     s = DONG_RE.sub(lambda m: m.group(0).replace(m.group(2), "[동 비공개]"), s)
-    # 가린 자리에 남는 괄호·중복 표기 정리
-    s = re.sub(r"(?<!\()\[주소 비공개\][)]", "[주소 비공개]", s)
+    # 가린 자리에 남는 괄호 정리 — 짝이 맞는 괄호는 두고, 홀로 남은 ')' 만 지운다
+    s = tidy_parens(s)
     s = re.sub(r"\[주소 비공개\]\]", "[주소 비공개]", s)
     s = re.sub(r"(\[[^\]]{1,12}\](?:\s*[,·/]?\s*))+\s*\1", r"\1", s)
     return re.sub(r"\s{2,}", " ", s).strip()

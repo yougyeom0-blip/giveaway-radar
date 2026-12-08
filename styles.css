@@ -743,8 +743,11 @@ body {
 .pb-links a:hover { background: #fff; border-color: var(--brand); transform: translateY(-1px); }
 .pb-arw { font-weight: 700; transition: transform .15s; }
 .pb-links a:hover .pb-arw { transform: translateX(2px); }
+.pb-short { display: none; }
 @media (max-width: 560px) {
   .promobar { padding: 7px 11px; gap: 7px; border-radius: 10px; }
   .pb-t { font-size: 11.5px; }
+  .pb-long { display: none; }
+  .pb-short { display: inline; }
   .pb-links a { padding: 4px 7px; font-size: 11px; }
 }

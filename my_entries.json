@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T15:47:39+09:00",
+ "generatedAt": "2026-12-08T15:49:49+09:00",
  "today": "2026-12-08",
  "source": "경품응모_장부.csv",
  "private": false,
@@ -1441,7 +1441,7 @@
    "url": "https://form.naver.com/response/9ltwdyDFt3U",
    "result": "대기",
    "announcedAt": "",
-   "note": "성함/연락처/주소(진주 [주소 비공개]/응원 한마디·개인정보 동의, 제출 완료 확인(17:04)",
+   "note": "성함/연락처/주소(진주 [주소 비공개])/응원 한마디·개인정보 동의, 제출 완료 확인(17:04)",
    "keys": [
     "naverform:9ltwdyDFt3U",
     "title:백호돌이캘린더나눔"
