@@ -1,19 +1,35 @@
 {
- "generatedAt": "2026-12-09T08:03:00+09:00",
+ "generatedAt": "2026-12-09T08:35:29+09:00",
  "today": "2026-12-09",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 223,
+ "count": 225,
  "summary": {
-  "total": 223,
+  "total": 225,
   "won": 1,
   "lost": 1,
-  "wait": 221,
-  "withAnnounce": 45,
+  "wait": 223,
+  "withAnnounce": 47,
   "announcePassed": 5
  },
  "byKey": {
+  "naverform:C12N5pv94qW": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:안전보건웹페이지두번째숨은안전보건낱말찾기": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "naverform:JHhdZ41OxC8": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:k공감누리집만족도조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
   "url:aceetf.co.kr/cs/notice/7544": {
    "result": "대기",
    "announcedAt": "2027-01-07"
@@ -384,6 +400,40 @@
   }
  },
  "entries": [
+  {
+   "no": 225,
+   "appliedAt": "2026-12-09",
+   "platform": "네이버폼",
+   "title": "2026 안전보건웹페이지 두번째 이벤트 - 숨은 안전보건 낱말찾기(인천노동권익센터)",
+   "prize": "배달의민족 1만원권 125명 추첨",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/C12N5pv94qW",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "공지 icsafety.or.kr(uid=300)→네이버폼 C12N5pv94qW, 로그인 없이 1페이지. 낱말 4개 정답: 근로자(산업안전보건법 제6조)·안전보건교육(제29조)·위험성평가(제36조)·보호구. 응모자·***-****-****·개인정보 동의 → \"답변이 제출되었습니다\" 확인(09:10). 발표 12/18 홈페이지 게시",
+   "keys": [
+    "naverform:C12N5pv94qW",
+    "title:안전보건웹페이지두번째숨은안전보건낱말찾기"
+   ]
+  },
+  {
+   "no": 224,
+   "appliedAt": "2026-12-09",
+   "platform": "네이버폼",
+   "title": "2026 K-공감 누리집 만족도 조사(문화체육관광부 정책주간지 K-공감)",
+   "prize": "배달의민족 3만원권 10명·배달의민족 1만원권 170명 (총 180명 추첨)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/JHhdZ41OxC8",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "gonggam.korea.kr 팝업 배너(naver.me/xHEhpfVX)→네이버폼 JHhdZ41OxC8, 로그인 없이 4페이지. 개인정보 동의 2건·응모자·***-****-****, 30대·남자·방문횟수 불특정·알게 된 경로 '기타(인터넷 경품 이벤트 정보 사이트)'·모바일, 만족도 전반 '보통', 자유의견은 관심 분야별 목록 필터 제안 → \"답변이 제출되었습니다\" 확인(08:25). 발표 12/16",
+   "keys": [
+    "naverform:JHhdZ41OxC8",
+    "title:k공감누리집만족도조사"
+   ]
+  },
   {
    "no": 223,
    "appliedAt": "2026-12-08",
