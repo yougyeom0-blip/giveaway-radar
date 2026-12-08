@@ -1827,8 +1827,10 @@ def main() -> None:
     events.sort(key=lambda e: (e["deadline"] or "9999-12-31", -(e["winners"] or 0), e["title"]))
 
     # ── 이미 응모한 건(장부) ──
+    # --out 으로 다른 파일에 쓰는 점검 실행은 applied.json·my_entries.json 을 건드리지 않는다
     applied_path = Path(args.applied_out)
-    if not args.no_ledger:
+    is_site_run = Path(args.out).resolve() == (SITE / "events.json").resolve()
+    if not args.no_ledger and is_site_run:
         keys = ledger_keys(Path(args.ledger))
         if keys:
             hit = [e["key"] for e in events if e["key"] in keys]

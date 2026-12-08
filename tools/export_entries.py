@@ -54,7 +54,8 @@ NAME_WORDS = ("이진호",)
 # 주소·계정처럼 정규식으로 잡히는 것들
 PLACE_RULES: list[tuple[re.Pattern, str]] = [
     # 도로명 주소와 뒤따르는 건물·호수 (진주 상대로143번길 6 대명원룸 301호)
-    (re.compile(r"[가-힣]{1,6}(?:로|길)\s*\d+(?:-\d+)?(?:번길)?(?:[^\n,)。)]{0,40})"), "[주소 비공개]"),
+    # '프로 3세대' 같은 경품 표기를 주소로 오인하지 않도록, 번길·호·동이 뒤따를 때만 잡는다.
+    (re.compile(r"[가-힣]{2,6}(?:로|길)\s*\d+(?:-\d+)?(?:번길)?(?=[^\n,)。)]{0,24}(?:번길|호|동))(?:[^\n,)。)]{0,40})"), "[주소 비공개]"),
     # 우편번호 + 시·도로 시작하는 주소
     (re.compile(r"\b5\d{4}\s+(?:서울|경기|인천|부산|대구|광주|대전|울산|세종|강원|충북|충남|전북|전남|경북|경남|제주)[^\n,)]{0,60}"), "[주소 비공개]"),
     # '우편번호 52779' 처럼 번호만 적힌 경우
@@ -69,6 +70,7 @@ PLACE_RULES: list[tuple[re.Pattern, str]] = [
 # 계정 아이디 — 이 사용자의 공개 핸들
 HANDLE_WORDS = ("yougyeom0-blip", "yougyeom0", "yougyeom526", "homin1069")
 ACCOUNT_RE = re.compile(r"(?:아이디|계정|ID|id)\s*[:=：]?\s*[A-Za-z0-9_.-]{4,}")
+NICK_RE = re.compile(r"(?:닉네임|별명)\s*[:=：]?\s*\S+")
 DONG_RE = re.compile(r"(?:주소|거주동|거주지|사는\s*동)([^\n]{0,6}?)([가-힣]{2,3}동)")
 
 
@@ -83,10 +85,12 @@ def scrub(text: str) -> str:
         s = pat.sub(repl, s)
     for pat, repl in PLACE_RULES:
         s = pat.sub(repl, s)
+    s = NICK_RE.sub("닉네임 [비공개]", s)
     s = ACCOUNT_RE.sub(lambda m: re.sub(r"[A-Za-z0-9_.-]{4,}$", "[계정 비공개]", m.group(0)), s)
     s = DONG_RE.sub(lambda m: m.group(0).replace(m.group(2), "[동 비공개]"), s)
     # 가린 자리에 남는 괄호·중복 표기 정리
-    s = re.sub(r"\[주소 비공개\][)\]]", "[주소 비공개]", s)
+    s = re.sub(r"(?<!\()\[주소 비공개\][)]", "[주소 비공개]", s)
+    s = re.sub(r"\[주소 비공개\]\]", "[주소 비공개]", s)
     s = re.sub(r"(\[[^\]]{1,12}\](?:\s*[,·/]?\s*))+\s*\1", r"\1", s)
     return re.sub(r"\s{2,}", " ", s).strip()
 

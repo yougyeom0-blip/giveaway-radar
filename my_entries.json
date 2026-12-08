@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T15:44:45+09:00",
+ "generatedAt": "2026-12-08T15:47:39+09:00",
  "today": "2026-12-08",
  "source": "경품응모_장부.csv",
  "private": false,
@@ -1084,7 +1084,7 @@
    "url": "https://form.naver.com/response/AzVRgpv7cus",
    "result": "대기",
    "announcedAt": "",
-   "note": "6페이지 17문항 7점척도 4점, 이용자 분류 일반인·30대, 닉네임 진호5260, 제출 완료 화면 확인",
+   "note": "6페이지 17문항 7점척도 4점, 이용자 분류 일반인·30대, 닉네임 [비공개] 제출 완료 화면 확인",
    "keys": [
     "naverform:AzVRgpv7cus",
     "title:국립환경과학원대표홈페이지서비스만족도조사"
@@ -1118,7 +1118,7 @@
    "url": "https://form.naver.com/response/JeNoRB6NWod",
    "result": "대기",
    "announcedAt": "",
-   "note": "남·30대·기타 지역, [주소 비공개], 10대 뉴스 3개 선택, 정보충분 '대체로 그렇다', 의견 246자, ***-****-****, 제출 완료 화면 확인",
+   "note": "남·30대·기타 지역, 경로 3개(sns·홈페이지·지인), 10대 뉴스 3개 선택, 정보충분 '대체로 그렇다', 의견 246자, ***-****-****, 제출 완료 화면 확인",
    "keys": [
     "naverform:JeNoRB6NWod",
     "title:포천시10대뉴스선정및시민의견수렴설문조사"
@@ -1220,7 +1220,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeGBZGkCRytK_76udn4L0m5HGAqDyJiBosX7MOfMxz59hvTGQ/viewform",
    "result": "대기",
    "announcedAt": "2026-12-07",
-   "note": "제품 미인지·구매경험 없음·신제품 몰라서 구매 안 함, 배송지([주소 비공개] 입력, 제출 처리됨(formResponse 응답 페이지로 이동) · 추첨 12/7 · 당첨자 개별 발송(미당첨 추정·확인필요)",
+   "note": "제품 미인지·구매경험 없음·신제품 몰라서 구매 안 함, 배송지([주소 비공개]) 입력, 제출 처리됨(formResponse 응답 페이지로 이동) · 추첨 12/7 · 당첨자 개별 발송(미당첨 추정·확인필요)",
    "keys": [
     "gform:1FAIpQLSeGBZGkCRytK_76udn4L0m5HGAqDyJiBosX7MOfMxz59hvTGQ",
     "title:미미월드2027미미달력증정"
@@ -1520,7 +1520,7 @@
    "appliedAt": "2026-12-05",
    "platform": "구글폼",
    "title": "경북나드리 경북 웰니스 관광지 투표 이벤트",
-   "prize": "에어팟 [주소 비공개]10명",
+   "prize": "에어팟 프로 3세대 1명·올리브영 5만원 4명·신세계 1만원 10명·네이버페이 1만원 10명",
    "deadline": "2026-12-07",
    "deadlineTime": "",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfEzlZFCkiqzl-9BRS-QgPaFkbbHxMcVbRbDKQxnnoXvSMxkA/viewform",
@@ -1724,7 +1724,7 @@
    "appliedAt": "2026-12-05",
    "platform": "구글폼",
    "title": "경북나드리 2026 경북 웰니스 힐링 관광지 투표 이벤트",
-   "prize": "에어팟 [주소 비공개]10명(총 25명)",
+   "prize": "에어팟 프로 3세대 1명·올리브영 5만원 4명·신세계 1만원 10명·네이버페이 1만원 10명(총 25명)",
    "deadline": "2026-12-07",
    "deadlineTime": "11:59",
    "url": "https://forms.gle/DXn8HGnxmszRt1hH6",
@@ -2274,7 +2274,7 @@
    "url": "https://www.techfocus.kr/quiz.php",
    "result": "대기",
    "announcedAt": "",
-   "note": "정답 AI 미래차·직업 연구수행자·연속게시 [주소 비공개], 퀴즈 게시판 등록 확인",
+   "note": "정답 AI 미래차·직업 연구수행자·연속게시 제한으로 1차 반려 후 22:12 재제출, 퀴즈 게시판 등록 확인",
    "keys": [
     "url:techfocus.kr/quiz.php",
     "title:kiat테크포커스독자퀴즈"
@@ -2342,7 +2342,7 @@
    "url": "https://form.naver.com/response/6bPFs7yGQOI",
    "result": "대기",
    "announcedAt": "",
-   "note": "[주소 비공개], 답변 제출 확인",
+   "note": "가로1 눈꽃·2 연말정산·3 붕어빵·4 들말두레소리·5 곶감, 세로1 눈사람·2 지정석·3 어린이·4 보건소·5 감탄사, 답변 제출 확인",
    "keys": [
     "naverform:6bPFs7yGQOI",
     "title:대덕라이프12월호십자말풀이정답입력"
@@ -2631,7 +2631,7 @@
    "url": "https://survey.metrix.co.kr/?2026kha",
    "result": "대기",
    "announcedAt": "",
-   "note": "metrix 설문(분기 적용, 첫 방문·서비스 경험 [주소 비공개]·성명·휴대폰 제출, 감사 완료 화면 확인 · 발표일 미공지 · 개별 발송 추정",
+   "note": "metrix 설문(분기 적용, 첫 방문·서비스 경험 없음으로 17문항 진행)·성명·휴대폰 제출, 감사 완료 화면 확인 · 발표일 미공지 · 개별 발송 추정",
    "keys": [
     "url:survey.metrix.co.kr/?2026kha=",
     "title:국가유산진흥원홈페이지만족도조사"
@@ -3254,7 +3254,7 @@
    "appliedAt": "2026-12-02",
    "platform": "구글폼",
    "title": "2026 남원시 유튜브 콘텐츠 대전 투표",
-   "prize": "갤럭시 버즈3 [주소 비공개]",
+   "prize": "갤럭시 버즈3 프로 1명·캠핑텐트 1명·S-Oil 주유권 5만원 5명·올리브영 1만원 30명",
    "deadline": "2026-12-07",
    "deadlineTime": "",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLScy__RdBkofOvQXu7dWYijsGpsb2RsAlIbEXMWH6C7rQj3kjw/viewform",
@@ -3271,7 +3271,7 @@
    "appliedAt": "2026-12-02",
    "platform": "구글폼",
    "title": "2026년 한국에너지정보문화재단 웹사이트 및 에너지뉴스클리핑(E2U) 홍보캠페인 이벤트",
-   "prize": "맥북 네오 256GB 1명·에어팟 [주소 비공개]",
+   "prize": "맥북 네오 256GB 1명·에어팟 프로 3세대 2명·올리브영 3만원 10명·메가커피 300명",
    "deadline": "2026-12-17",
    "deadlineTime": "",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLScLztr4URwK2rsCo-l7n1FreX-KGXjp5kkZ9JuEHxq1Vy3gUg/viewform",

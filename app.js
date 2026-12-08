@@ -552,6 +552,14 @@
     if (isNaN(d)) return "";
     return `${d.getFullYear()}.${pad(d.getMonth() + 1)}.${pad(d.getDate())}(${WEEKDAYS[d.getDay()]})`;
   }
+  /* 카드 안에서는 짧게: 올해면 '12.18(금)', 해가 바뀌면 '2027.1.30(토)' */
+  function fmtShort(day) {
+    if (!day) return "";
+    const d = parseDay(day);
+    if (isNaN(d)) return "";
+    const yr = d.getFullYear() === new Date().getFullYear() ? "" : `${d.getFullYear()}.`;
+    return `${yr}${d.getMonth() + 1}.${pad(d.getDate())}(${WEEKDAYS[d.getDay()]})`;
+  }
   function ddayText(s) {
     const n = daysFromToday(s);
     if (n === null) return "";
@@ -611,9 +619,9 @@
       <h3 class="card-title">${esc(e.title)}</h3>
       <p class="card-prize"><span class="gift" aria-hidden="true">🎁</span>${esc(e.prize || "경품 미기재")}</p>
       <dl class="mtimes">
-        <div><dt>응모</dt><dd>${e.appliedAt ? fmtDay(e.appliedAt) : "—"}</dd></div>
-        <div><dt>마감</dt><dd${deadlineIn !== null && deadlineIn < 0 ? ' class="late"' : ""}>${e.deadline ? fmtDay(e.deadline) : "—"}${deadlineIn !== null ? ` <em>${ddayText(e.deadline)}</em>` : ""}</dd></div>
-        <div><dt>발표</dt><dd${annPassed ? ' class="late"' : ""}>${e.announcedAt ? fmtDay(e.announcedAt) : "미정"}${e.announcedAt ? ` <em>${ddayText(e.announcedAt)}</em>` : ""}</dd></div>
+        <div><dt>응모</dt><dd>${e.appliedAt ? fmtShort(e.appliedAt) : "—"}</dd></div>
+        <div><dt>마감</dt><dd${deadlineIn !== null && deadlineIn < 0 ? ' class="late"' : ""}>${e.deadline ? fmtShort(e.deadline) : "—"}${deadlineIn !== null ? ` <em>${ddayText(e.deadline)}</em>` : ""}</dd></div>
+        <div><dt>발표</dt><dd${annPassed ? ' class="late"' : ""}>${e.announcedAt ? fmtShort(e.announcedAt) : "미정"}${e.announcedAt ? ` <em>${ddayText(e.announcedAt)}</em>` : ""}</dd></div>
       </dl>
       ${e.note ? `<p class="mnote">${esc(e.note)}</p>` : ""}
       <div class="card-foot">
