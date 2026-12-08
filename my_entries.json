@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-08T16:05:00+09:00",
+ "generatedAt": "2026-12-08T20:04:49+09:00",
  "today": "2026-12-08",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 218,
+ "count": 220,
  "summary": {
-  "total": 218,
+  "total": 220,
   "won": 1,
   "lost": 1,
-  "wait": 216,
+  "wait": 218,
   "withAnnounce": 44,
   "announcePassed": 5
  },
@@ -376,6 +376,40 @@
   }
  },
  "entries": [
+  {
+   "no": 220,
+   "appliedAt": "2026-12-08",
+   "platform": "자체사이트",
+   "title": "KIWOOM 미국반도체TOP10커버드콜 ETF 신규 상장 기념 이벤트",
+   "prize": "투썸플레이스 아이스 아메리카노R 200명 추첨",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://play.dpromotion.io/play/CACGBCACAJDJCCFJDFEF",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "초성/숫자 퀴즈 정답 30(비중 상위 5종목 보유분의 약 30% 콜옵션 매도; 한국경제TV·뉴스핌 2026-12-07 보도), 응모자·***-****-****·만14세 이상 동의, \"참여완료\" 화면·Verification ID [계정 비공개] 확인(17:10)",
+   "keys": [
+    "url:play.dpromotion.io/play/CACGBCACAJDJCCFJDFEF",
+    "title:kiwoom미국반도체top10커버드콜etf신규상장기념"
+   ]
+  },
+  {
+   "no": 219,
+   "appliedAt": "2026-12-08",
+   "platform": "네이버폼",
+   "title": "2026년 2차 한국원자력환경공단(KORAD) 누리집(홈페이지) 만족도 조사",
+   "prize": "투썸플레이스 아메리카노 기프티콘 100명 추첨",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/F4WAPuqiNFq",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "공지 QR(naver.me/58qKhGaL) · 설문대상 누리집 이용자 · 로그인 없이 열림. 10페이지 중 9문항(30대·월1회 이상·모바일·알림마당 공지사항 등)+자유의견, 응모자·***-****-****·동의 2건, \"답변이 제출되었습니다\" 확인(17:05)",
+   "keys": [
+    "naverform:F4WAPuqiNFq",
+    "title:2차한국원자력환경공단누리집만족도조사"
+   ]
+  },
   {
    "no": 218,
    "appliedAt": "2026-12-08",
