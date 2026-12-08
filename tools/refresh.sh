@@ -9,13 +9,13 @@ NAME="장바구니털이범"
 EMAIL="yougyeom0-blip@users.noreply.github.com"
 
 if [[ "${1:-}" == "--ledger" ]]; then
-  python3 tools/fetch_external.py
+  python3 tools/fetch_external.py      # events.json · applied.json · my_entries.json
 else
   python3 tools/fetch_external.py --no-ledger
 fi
 
 CHANGED=0
-for f in events.json applied.json tools/cache/moapick_platform.json; do
+for f in events.json applied.json my_entries.json tools/cache/moapick_platform.json; do
   [[ -f "$f" ]] && ! git diff --quiet -- "$f" && CHANGED=1
 done
 
@@ -26,6 +26,7 @@ fi
 
 git add events.json tools/cache 2>/dev/null || true
 [[ -f applied.json ]] && git add applied.json
+[[ -f my_entries.json ]] && git add my_entries.json
 
 git -c user.name="$NAME" -c user.email="$EMAIL" commit -q -m "data: $(date '+%Y-%m-%d %H:%M') 자동 수집"
 git push -q origin main

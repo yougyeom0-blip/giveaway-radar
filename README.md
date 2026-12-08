@@ -54,10 +54,12 @@
 |---|---|
 | `index.html` | 화면 골격 (히어로 요약 · 필터 4종 · 카드 목록) |
 | `styles.css` | 디자인 (모바일 퍼스트, 종이색 바탕 + 야간 레이더 히어로) |
-| `app.js` | 데이터 로드 · D-day · 필터/정렬/검색 · 개별 응모 기록(localStorage) |
+| `app.js` | 데이터 로드 · D-day · 필터/정렬/검색 · 전체/내 응모 내역 탭 · 개별 응모 기록(localStorage) |
 | `events.json` | 공개용 이벤트 데이터 (빌드 산출물) |
 | `applied.json` | 장부와 일치하는 건의 키 목록 (‘봇 응모됨’ 배지용, 선택 산출물) |
+| `my_entries.json` | 장부에서 만든 공개용 ‘내 응모 내역’ (결과·발표일, 개인정보 없음) |
 | `tools/fetch_external.py` | 외부 사이트 수집 → 중복 병합 → `events.json` |
+| `tools/export_entries.py` | `경품응모_장부.csv` → `my_entries.json` (개인정보 제거) |
 | `tools/refresh.sh` | 수집 + 커밋/푸시 한 번에 |
 | `tools/curation.json` | `hidden` 에 넣은 문자열(제목·URL)은 목록에서 빠짐 |
 | `.github/workflows/refresh.yml` | 매일 08·12·16·20·00시(KST) 자동 수집·커밋·푸시 |
@@ -80,7 +82,7 @@
   "region": "경남", "subregion": "진주", "trialType": "방문형",   // 체험단·지역 제한 건만
   "entryUrl": "https://form.naver.com/response/…", "entryLabel": "바로 응모",
   "sources": ["ddalkak", "moapick"], "sourceNames": ["딸깍", "모아픽"],
-  "estMinutes": 3, "addedAt": "2026-12-06", "agentForbidden": false
+  "estMinutes": 3, "addedAt": "2026-12-06", "announcedAt": "2026-12-18", "agentForbidden": false
 }
 ```
 
@@ -112,10 +114,42 @@ GitHub Actions 가 매일 5회 같은 일을 합니다. 로컬 워크스페이�
 
 - 카드의 **응모 완료** 버튼을 누르면 브라우저 `localStorage`(`radar.applied.v1`)에
   이벤트 ID 와 시각이 저장되고, 새로고침해도 유지됩니다.
-- 상단 **내 기록** 필터에서 `미응모만` / `응모 완료` 로 걸러 볼 수 있고,
-  히어로의 ‘N건 응모 완료’ 요약으로 전체 개수를 확인할 수 있습니다.
-- `경품응모_장부.csv` 와 폼 ID/URL·제목이 일치하는 건은 **봇 응모됨** 배지로 따로 표시됩니다
-  (내가 누른 표시와 별개).
+- 상단 **내 기록** 필터에서 `미응모만` / `응모 완료` 로 걸러 볼 수 있습니다.
+- `경품응모_장부.csv` 와 폼 ID/URL·제목이 일치하는 건은 **봇 응모됨** 배지로 따로 표시되고,
+  장부에 당첨 결과가 적혀 있으면 **당첨/미당첨** 배지가 함께 붙습니다.
+
+## 내 응모 내역 (`my_entries.json`)
+
+상단 탭의 **내 응모 내역**은 구글 시트 장부를 열지 않아도 되도록, `경품응모_장부.csv` 에서
+공개해도 되는 값만 골라 만든 파일입니다. 마감이 지난 응모도 지워지지 않고 모두 남습니다.
+
+```json
+{
+  "generatedAt": "2026-12-08T15:40:00+09:00", "today": "2026-12-08",
+  "count": 218,
+  "summary": {"total": 218, "won": 1, "lost": 1, "wait": 216, "withAnnounce": 44, "announcePassed": 5},
+  "byKey": {"naverform:ABC123": {"result": "당첨", "announcedAt": "2026-12-18"}},
+  "entries": [{
+    "no": 218, "appliedAt": "2026-12-08", "platform": "네이버폼",
+    "title": "…", "prize": "…", "deadline": "2026-12-13", "deadlineTime": "",
+    "url": "https://form.naver.com/response/…",
+    "result": "대기", "announcedAt": "2026-12-18",
+    "note": "비고(개인정보 가림)",
+    "keys": ["naverform:ABC123", "title:…"]
+  }]
+}
+```
+
+- `result` 는 `당첨` / `미당첨` / `대기` 세 가지입니다(장부 `당첨여부` 가 비어 있으면 `대기`).
+- `announcedAt` 은 비고에 적힌 **발표일 표기만** 읽어 채웁니다(`12/18 발표`, `발표예정 12/9` 등).
+  없으면 빈 문자열이고, 화면에는 ‘미정’ 으로 나옵니다.
+- `byKey` 는 `events.json` 의 `key` 와 이어 주는 지도로, 전체 이벤트 카드에 당첨 결과와
+  발표일을 붙이는 데 씁니다.
+
+```bash
+python3 tools/export_entries.py            # 장부 → my_entries.json
+python3 tools/export_entries.py --dry-run  # 파일 없이 요약만
+```
 
 ## 개인정보 원칙
 
@@ -123,6 +157,9 @@ GitHub Actions 가 매일 5회 같은 일을 합니다. 로컬 워크스페이�
 수집 스크립트는 공개된 이벤트 정보(제목·경품·마감·조건·공개 응모 URL·출처)만 내보내며,
 이름·연락처·이메일·주소는 넣지 않습니다.
 `applied.json` 은 장부와 일치하는 이벤트의 **키 목록**만 담습니다(응모일·당첨 여부 등은 없음).
+`my_entries.json` 은 응모일·경품·마감·결과·발표일만 담고, 이름·전화번호·이메일·주소·계정 아이디는
+내보내기 단계에서 지웁니다(`tools/export_entries.py` 의 `scrub`). 그래도 개인정보가 남아 있으면
+파일을 쓰지 않고 실패합니다.
 공개를 원치 않으면 `--no-ledger` 로 실행하거나 파일을 지우면 배지가 사라집니다.
 
 ## 안내 문구

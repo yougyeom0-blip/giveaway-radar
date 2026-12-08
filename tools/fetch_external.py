@@ -629,6 +629,7 @@ class Rec:
     region: str = ""
     subregion: str = ""
     trial_type: str = ""
+    announced_at: str = ""  # 당첨자 발표일(원본이 알려 준 경우만)
 
     def prize_text(self) -> str:
         parts = []
@@ -1253,10 +1254,17 @@ def src_eventro(today: date, fetch_pages: bool) -> list[Rec]:
             source_id=str(e.get("id", "")),
             note=clean_text(how, 120),
             platform_hint=platform,
+            announced_at=announce_date(e.get("announce", ""), today),
         )
         apply_region(rec)
         out.append(rec)
     return out
+
+
+def announce_date(raw, today: date) -> str:
+    """원본이 알려 준 당첨자 발표일을 YYYY-MM-DD 로. 못 읽으면 빈 문자열."""
+    d, _ = parse_date(str(raw or ""), today)
+    return d or ""
 
 
 def fmt_is_form(url: str) -> bool:
@@ -1439,6 +1447,7 @@ def merge_group(recs: list[Rec]) -> dict:
     est = next((r.est_minutes for r in recs if r.est_minutes), None)
     added = max([r.added_at for r in recs if r.added_at], default=None)
     agent_forbidden = any(r.agent_forbidden for r in recs)
+    announced_at = next((r.announced_at for r in recs if r.announced_at), "")
 
     cond_key, cond_label = condition_of(req)
     sources = [r.source for r in recs]
@@ -1476,6 +1485,7 @@ def merge_group(recs: list[Rec]) -> dict:
         "sourceUrl": (entry_rec.source_url if entry_rec else (recs[0].source_url if recs else "")),
         "estMinutes": est,
         "addedAt": added,
+        "announcedAt": announced_at,
         "agentForbidden": agent_forbidden,
     }
 
@@ -1830,6 +1840,14 @@ def main() -> None:
             print(f"장부 대조: {len(hit)}건 표시 → {applied_path.name}")
         elif applied_path.exists():
             print("장부 대조: 일치 없음(기존 applied.json 유지)")
+        # 내 응모 내역(공개용, 개인정보 제거) → my_entries.json
+        try:
+            import export_entries  # 같은 tools/ 폴더
+            export_entries.build(Path(args.ledger), SITE / "my_entries.json", today)
+        except SystemExit as exc:
+            print(f"! 내 응모 내역 생성 실패: {exc}", file=sys.stderr)
+        except Exception as exc:  # noqa: BLE001
+            print(f"! 내 응모 내역 생성 실패: {exc}", file=sys.stderr)
 
     counts = {c: sum(1 for e in events if e["condition"] == c) for c in
               ("direct", "login", "sns", "identity", "app", "purchase")}

@@ -24,6 +24,8 @@
   let BOT = new Set();          // 장부로 이미 응모한 건의 key
   let MARKS = loadMarks();
   let MAXID = 0;
+  let MY = null;                // my_entries.json (장부 기준 내 응모 내역)
+  let RESULTS = {};             // key → { result, announcedAt }
 
   /* ── 저장 ─────────────────────────────── */
   function loadMarks() {
@@ -67,6 +69,14 @@
     const d = new Date(iso);
     if (isNaN(d)) return "";
     return `${d.getMonth() + 1}/${d.getDate()} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
+  }
+  /* '2026-12-18' → '12.18(금)' */
+  function fmtDay(day, withYear) {
+    if (!day) return "";
+    const d = parseDay(day);
+    if (isNaN(d)) return "";
+    const base = `${withYear ? d.getFullYear() + "." : ""}${d.getMonth() + 1}.${pad(d.getDate())}`;
+    return `${base}(${WEEKDAYS[d.getDay()]})`;
   }
   function ddayLabel(n) {
     if (n === 0) return "오늘 마감";
@@ -156,6 +166,8 @@
     const soon = n > 0 && n <= 3;
     const mine = isMine(ev);
     const bot = isBot(ev);
+    const res = RESULTS[ev.key];
+    const announced = ev.announcedAt || (res && res.announcedAt) || "";
     const isNew = MAXID - (ev._order || 0) < 4 && n > 1;
 
     const cls = ["card"];
@@ -168,6 +180,9 @@
       `<span class="badge cond ${COND_CLASS[ev.condition] || "etc"}">${esc(ev.conditionLabel)}</span>`,
     ];
     if (bot) badges.push(`<span class="badge bot" title="경품응모 장부와 일치하는 건">봇 응모됨</span>`);
+    if (res && res.result && res.result !== "대기") {
+      badges.push(`<span class="badge res ${res.result === "당첨" ? "won" : "lost"}" title="장부에 기록된 당첨 결과">${esc(res.result)}</span>`);
+    }
     const rb = regionBadge(ev);
     if (rb) badges.push(`<span class="badge region ${rb.kind}" title="체험·지역 정보">${esc(rb.text)}</span>`);
     if (mine) badges.push(`<span class="badge mine">내가 응모 · ${fmtStamp(MARKS[ev.id])}</span>`);
@@ -184,6 +199,7 @@
       <div class="card-foot">
         <div class="meta">
           <span class="when">${fmtDate(ev)} 마감</span>
+          ${announced ? `<span class="when ann">${fmtDay(announced)} 발표</span>` : ""}
           <span class="who">${winnersText(ev.winners)}</span>
         </div>
         <div class="acts">
@@ -251,10 +267,26 @@
     $("#statWeek").textContent = ALL.filter(TYPES.week).length;
     $("#statAll").textContent = ALL.length;
     $("#statFree").textContent = ALL.filter(CONDS.direct).length;
+    $("#tabAllCount").textContent = ALL.length.toLocaleString("ko-KR");
 
     const mineCount = ALL.filter((e) => isMine(e)).length;
-    $("#myCount").textContent = mineCount.toLocaleString("ko-KR");
-    $("#mySum").hidden = mineCount === 0;
+    if (MY) paintMySummary();
+    else {
+      $("#myCount").textContent = mineCount.toLocaleString("ko-KR");
+      $("#mySum").hidden = mineCount === 0;
+    }
+  }
+
+  /* 장부 기반 요약(히어로) — my_entries.json 이 오면 그 수치로 바꾼다 */
+  function paintMySummary() {
+    if (!MY) return;
+    const s = MY.summary || {};
+    $("#myCount").textContent = Number(s.total || 0).toLocaleString("ko-KR");
+    $("#myWon").textContent = Number(s.won || 0).toLocaleString("ko-KR");
+    $("#myLost").textContent = Number(s.lost || 0).toLocaleString("ko-KR");
+    $("#myWait").textContent = Number(s.wait || 0).toLocaleString("ko-KR");
+    $("#mySum").hidden = false;
+    $("#tabMyCount").textContent = Number(s.total || 0).toLocaleString("ko-KR");
   }
 
   function setFilter(group, key) {
@@ -327,8 +359,8 @@
   });
 
   $("#myOnly").addEventListener("click", () => {
-    setFilter("done", "done");
-    document.querySelector(".board").scrollIntoView({ behavior: "smooth", block: "start" });
+    if (window.RadarTabs) window.RadarTabs.show("mine");
+    else document.querySelector(".board").scrollIntoView({ behavior: "smooth", block: "start" });
   });
 
   /* 카드 안: 응모 완료 토글 */
@@ -365,9 +397,10 @@
 
   async function boot() {
     try {
-      const [res, bot] = await Promise.all([
+      const [res, bot, mine] = await Promise.all([
         fetch("./events.json", { cache: "no-cache" }),
         fetch("./applied.json", { cache: "no-cache" }).catch(() => null),
+        fetch("./my_entries.json", { cache: "no-cache" }).catch(() => null),
       ]);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
@@ -376,6 +409,12 @@
           const bd = await bot.json();
           await loadBot(bd.keys);
         } catch (e) { /* 장부 대조 파일이 없거나 깨져도 목록은 보여 준다 */ }
+      }
+      if (mine && mine.ok) {
+        try {
+          MY = await mine.json();
+          RESULTS = (MY && MY.byKey) || {};
+        } catch (e) { MY = null; RESULTS = {}; }
       }
 
       const events = Array.isArray(data.events) ? data.events : [];
@@ -399,7 +438,9 @@
 
       renderSrcLine(data);
       updateCounts();
+      paintMySummary();
       render();
+      if (window.RadarMine) window.RadarMine.setData(MY);
     } catch (err) {
       console.error("이벤트 목록을 불러오지 못했습니다:", err);
       errorEl.hidden = false;
@@ -464,4 +505,229 @@
     if (btn) btn.hidden = true;
     deferred = null;
   });
+})();
+
+/* ── 탭 + '내 응모 내역' (my_entries.json) ────────────────────────────────
+   · 전체 이벤트: 오늘 기준 진행 중인 경품(마감 지난 건은 빠진다)
+   · 내 응모 내역: 경품응모_장부.csv 에서 만든 공개용 기록 — 마감이 지나도 그대로 남는다.
+   · 개인정보는 파일에 없다(이름·전화·주소는 tools/export_entries.py 가 지운다). */
+(() => {
+  "use strict";
+
+  const $ = (sel) => document.querySelector(sel);
+  const paneAll = $("#paneAll");
+  const paneMine = $("#paneMine");
+  const listEl = $("#myList");
+  const emptyEl = $("#myEmpty");
+  const resultEl = $("#myResult");
+  const errEl = $("#myError");
+  const qEl = $("#mq");
+  const qClear = $("#mqClear");
+  const sortEl = $("#msort");
+  const DAY = 86400000;
+  const WEEKDAYS = ["일", "월", "화", "수", "목", "금", "토"];
+  const pad = (n) => String(n).padStart(2, "0");
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => (
+    { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]
+  ));
+
+  const state = { result: "all", q: "", sort: "applied" };
+  let ALL = [];
+  let tab = "all";
+
+  function startOfToday() {
+    const d = new Date();
+    d.setHours(0, 0, 0, 0);
+    return d;
+  }
+  function parseDay(s) {
+    const [y, m, d] = String(s || "").split("-").map(Number);
+    return new Date(y, (m || 1) - 1, d || 1);
+  }
+  const daysFromToday = (s) => (s ? Math.round((parseDay(s) - startOfToday()) / DAY) : null);
+
+  function fmtDay(day) {
+    if (!day) return "";
+    const d = parseDay(day);
+    if (isNaN(d)) return "";
+    return `${d.getFullYear()}.${pad(d.getMonth() + 1)}.${pad(d.getDate())}(${WEEKDAYS[d.getDay()]})`;
+  }
+  function ddayText(s) {
+    const n = daysFromToday(s);
+    if (n === null) return "";
+    if (n === 0) return "오늘";
+    return n > 0 ? `D-${n}` : `${-n}일 지남`;
+  }
+  const RES_CLASS = { "당첨": "won", "미당첨": "lost", "대기": "wait" };
+
+  /* ── 탭 ─────────────────────────────── */
+  function show(name) {
+    tab = name === "mine" ? "mine" : "all";
+    const mine = tab === "mine";
+    paneAll.hidden = mine;
+    paneMine.hidden = !mine;
+    document.querySelectorAll(".tabs .tab").forEach((b) => {
+      const on = b.dataset.tab === tab;
+      b.classList.toggle("is-on", on);
+      b.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    try {
+      const url = new URL(location.href);
+      if (mine) url.hash = "mine";
+      else url.hash = "";
+      history.replaceState(null, "", url);
+    } catch (e) { /* 해시가 막혀도 화면은 바뀐다 */ }
+    if (mine) {
+      const board = document.querySelector(".board");
+      if (board) board.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+  window.RadarTabs = { show, current: () => tab };
+
+  document.querySelectorAll(".tabs .tab").forEach((b) => {
+    b.addEventListener("click", () => show(b.dataset.tab));
+  });
+
+  /* ── 카드 ─────────────────────────────── */
+  function cardHTML(e, idx) {
+    const cls = RES_CLASS[e.result] || "wait";
+    const annIn = daysFromToday(e.announcedAt);
+    const annPassed = annIn !== null && annIn < 0 && e.result === "대기";
+    const deadlineIn = daysFromToday(e.deadline);
+    const urlOk = /^https?:\/\//.test(e.url || "");
+    const bits = [
+      `<span class="badge res ${cls}">${esc(e.result)}</span>`,
+    ];
+    if (e.announcedAt) {
+      const d = parseDay(e.announcedAt);
+      const short = `${d.getMonth() + 1}.${pad(d.getDate())}`;
+      bits.push(`<span class="badge ann${annIn === 0 ? " today" : annPassed ? " passed" : ""}">발표 ${short}${annIn === 0 ? " · 오늘" : annPassed ? " · 지남" : ""}</span>`);
+    }
+    if (e.platform) bits.push(`<span class="badge plat">${esc(e.platform)}</span>`);
+    if (e.no) bits.push(`<span class="badge no">#${e.no}</span>`);
+
+    return `<li class="card mcard res-${cls}${annPassed ? " is-annpass" : ""}" style="animation-delay:${Math.min(idx, 9) * 20}ms">
+      <div class="card-top">${bits.join("")}</div>
+      <h3 class="card-title">${esc(e.title)}</h3>
+      <p class="card-prize"><span class="gift" aria-hidden="true">🎁</span>${esc(e.prize || "경품 미기재")}</p>
+      <dl class="mtimes">
+        <div><dt>응모</dt><dd>${e.appliedAt ? fmtDay(e.appliedAt) : "—"}</dd></div>
+        <div><dt>마감</dt><dd${deadlineIn !== null && deadlineIn < 0 ? ' class="late"' : ""}>${e.deadline ? fmtDay(e.deadline) : "—"}${deadlineIn !== null ? ` <em>${ddayText(e.deadline)}</em>` : ""}</dd></div>
+        <div><dt>발표</dt><dd${annPassed ? ' class="late"' : ""}>${e.announcedAt ? fmtDay(e.announcedAt) : "미정"}${e.announcedAt ? ` <em>${ddayText(e.announcedAt)}</em>` : ""}</dd></div>
+      </dl>
+      ${e.note ? `<p class="mnote">${esc(e.note)}</p>` : ""}
+      <div class="card-foot">
+        <span class="who">${e.result === "당첨" ? "당첨 — 안내 확인" : e.result === "미당첨" ? "다음 기회에" : annPassed ? "발표일 지남 · 확인 필요" : "결과 기다리는 중"}</span>
+        ${urlOk
+          ? `<a class="cta" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">응모 페이지 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>`
+          : ""}
+      </div>
+    </li>`;
+  }
+
+  /* ── 필터·정렬·렌더 ─────────────────────── */
+  const MATCH = {
+    all: () => true,
+    "당첨": (e) => e.result === "당첨",
+    "미당첨": (e) => e.result === "미당첨",
+    "대기": (e) => e.result === "대기",
+  };
+  const SORTS = {
+    applied: (a, b) => String(b.appliedAt || "").localeCompare(String(a.appliedAt || "")) || (b.no || 0) - (a.no || 0),
+    announce: (a, b) => {
+      const av = a.announcedAt || "9999-12-31";
+      const bv = b.announcedAt || "9999-12-31";
+      return av.localeCompare(bv) || String(b.appliedAt || "").localeCompare(String(a.appliedAt || ""));
+    },
+    deadline: (a, b) => String(b.deadline || "").localeCompare(String(a.deadline || "")) || (b.no || 0) - (a.no || 0),
+  };
+
+  function currentItems() {
+    const q = state.q.trim().toLowerCase();
+    return ALL
+      .filter((e) => MATCH[state.result](e))
+      .filter((e) => !q || `${e.title} ${e.prize} ${e.platform} ${e.note}`.toLowerCase().includes(q))
+      .sort(SORTS[state.sort] || SORTS.applied);
+  }
+
+  function render() {
+    const items = currentItems();
+    listEl.innerHTML = items.map(cardHTML).join("");
+    emptyEl.hidden = items.length > 0 || !ALL.length;
+    listEl.hidden = items.length === 0;
+    const sortLabel = sortEl.options[sortEl.selectedIndex].textContent;
+    const bits = [`<b>${items.length}</b>건`];
+    if (state.result !== "all") bits.push(`‘${state.result}’만`);
+    if (state.q.trim()) bits.push(`‘${esc(state.q.trim())}’ 검색`);
+    bits.push(sortLabel);
+    resultEl.innerHTML = bits.join(" · ");
+  }
+
+  function updateCounts() {
+    document.querySelectorAll("[data-mc]").forEach((b) => {
+      const k = b.dataset.mc;
+      b.textContent = (k === "all" ? ALL.length : ALL.filter(MATCH[k]).length).toLocaleString("ko-KR");
+    });
+    const box = $("#f-result");
+    if (box) box.querySelectorAll(".chip").forEach((c) => {
+      const on = c.dataset.r === state.result;
+      c.classList.toggle("is-on", on);
+      c.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+  }
+
+  function setData(payload) {
+    if (!payload || !Array.isArray(payload.entries)) {
+      errEl.hidden = false;
+      $("myUpdated").textContent = "내 응모 내역 없음 — 장부 연동 전입니다.";
+      return;
+    }
+    ALL = payload.entries;
+    const s = payload.summary || {};
+    $("#msTotal").textContent = Number(s.total || ALL.length).toLocaleString("ko-KR");
+    $("#msWon").textContent = Number(s.won || 0).toLocaleString("ko-KR");
+    $("#msLost").textContent = Number(s.lost || 0).toLocaleString("ko-KR");
+    $("#msWait").textContent = Number(s.wait || 0).toLocaleString("ko-KR");
+    const gen = payload.generatedAt ? new Date(payload.generatedAt) : null;
+    const genTxt = gen && !isNaN(gen)
+      ? `${gen.getMonth() + 1}월 ${gen.getDate()}일 ${pad(gen.getHours())}:${pad(gen.getMinutes())}`
+      : "—";
+    $("#myUpdated").innerHTML = `장부 ${esc(payload.source || "경품응모_장부.csv")} 기준 <b>${ALL.length.toLocaleString("ko-KR")}</b>건 · ${genTxt} 갱신 · 발표일 지난 대기 <b>${Number(s.announcePassed || 0)}</b>건`;
+    errEl.hidden = true;
+    updateCounts();
+    render();
+  }
+  window.RadarMine = { setData };
+
+  /* ── 이벤트 ─────────────────────────────── */
+  $("#f-result").addEventListener("click", (ev) => {
+    const btn = ev.target.closest(".chip");
+    if (!btn) return;
+    state.result = btn.dataset.r;
+    updateCounts();
+    render();
+  });
+  sortEl.addEventListener("change", () => {
+    state.sort = sortEl.value;
+    render();
+  });
+  let tId;
+  qEl.addEventListener("input", () => {
+    qClear.hidden = !qEl.value;
+    clearTimeout(tId);
+    tId = setTimeout(() => {
+      state.q = qEl.value;
+      render();
+    }, 110);
+  });
+  qClear.addEventListener("click", () => {
+    qEl.value = "";
+    qClear.hidden = true;
+    state.q = "";
+    qEl.focus();
+    render();
+  });
+
+  /* 주소에 #mine 이 붙어 있으면 그 탭으로 시작 */
+  if (/^#(mine|my)$/i.test(location.hash)) show("mine");
 })();

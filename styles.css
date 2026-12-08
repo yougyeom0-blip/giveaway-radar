@@ -586,3 +586,165 @@ body {
 }
 
 .foot-note { font-size: 11.5px; color: var(--ink-3); }
+
+/* ── 탭: 전체 이벤트 / 내 응모 내역 ─────────────────── */
+.tabs {
+  margin-top: 14px; display: flex; gap: 6px;
+  padding: 5px; border-radius: 14px;
+  background: var(--bg-2); border: 1px solid var(--line);
+  width: fit-content; max-width: 100%;
+}
+.tab {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 9px 16px; border-radius: 10px; border: 0; cursor: pointer;
+  background: transparent; color: var(--ink-2);
+  font: inherit; font-size: 13.5px; font-weight: 800; letter-spacing: -0.02em;
+  white-space: nowrap;
+  transition: background .16s, color .16s, box-shadow .16s;
+}
+.tab b {
+  font-size: 11px; font-weight: 800; color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+  background: rgba(255, 255, 255, .7); border-radius: 6px; padding: 1px 6px;
+}
+.tab:hover { color: var(--ink); }
+.tab.is-on { background: var(--paper); color: var(--ink); box-shadow: var(--shadow); }
+.tab.is-on b { background: var(--brand-soft); color: var(--brand-deep); }
+@media (max-width: 480px) {
+  .tabs { width: 100%; }
+  .tab { flex: 1 1 0; justify-content: center; padding: 9px 10px; font-size: 13px; }
+}
+
+/* ── 내 응모 내역: 요약 ─────────────────────────── */
+.msum {
+  margin: 14px 0 0; display: grid; gap: 8px;
+  grid-template-columns: repeat(4, 1fr);
+}
+.msum-item {
+  padding: 12px 14px; border-radius: 14px;
+  background: var(--paper); border: 1px solid var(--line);
+}
+.msum-item dt { font-size: 11.5px; font-weight: 700; color: var(--ink-3); }
+.msum-item dd {
+  margin: 5px 0 0; display: flex; align-items: baseline; gap: 2px;
+}
+.msum-item dd b {
+  font-size: 23px; font-weight: 800; letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums; color: var(--ink);
+}
+.msum-item dd span { font-size: 11.5px; color: var(--ink-3); }
+.msum-item.won { background: linear-gradient(160deg, #eaf7ee 0%, #f7fdf9 100%); border-color: #bfe3ca; }
+.msum-item.won dd b { color: #1f7a45; }
+.msum-item.won dt { color: #3d7d58; }
+.msum-item.lost dd b { color: #8a7f78; }
+.msum-item.wait { background: linear-gradient(160deg, #eef2fb 0%, #f9fbff 100%); border-color: #cdd8ee; }
+.msum-item.wait dd b { color: #34518f; }
+.msum-item.wait dt { color: #4a628f; }
+@media (max-width: 620px) {
+  .msum { grid-template-columns: repeat(2, 1fr); }
+  .msum-item dd b { font-size: 20px; }
+}
+
+/* 배지 안내 */
+.legend {
+  margin: 12px 2px 0; display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  font-size: 11.5px; color: var(--ink-3);
+}
+.legend-t { font-weight: 800; letter-spacing: .02em; }
+.legend-s { margin-left: 4px; }
+
+/* ── 결과 배지 ─────────────────────────────── */
+.badge.res { font-size: 11px; font-weight: 800; padding: 3px 9px; }
+.badge.res.won {
+  background: #1f7a45; color: #f2fdf6;
+  box-shadow: 0 4px 12px -6px rgba(31, 122, 69, .75);
+}
+.badge.res.lost { background: #f1ece6; color: #7b6f66; }
+.badge.res.wait { background: #e8eefb; color: #34518f; }
+.badge.ann {
+  background: #fdf3dd; color: #8b5c0c; font-size: 10.5px; font-weight: 700;
+  padding: 3px 8px; font-variant-numeric: tabular-nums;
+}
+.badge.ann.today { background: #ffe6c7; color: #96520a; }
+.badge.ann.passed { background: #fbe6e6; color: #a02828; }
+.badge.no {
+  margin-left: auto; background: transparent; border: 0;
+  color: var(--ink-3); font-size: 10.5px; font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.chip.chip-won { border-color: #b6ddc4; color: #1f7a45; background: #f2fbf5; }
+.chip.chip-won b { color: #3d8a5c; }
+.chip.chip-won.is-on { background: #1f7a45; border-color: #1f7a45; color: #f3fdf7; }
+.chip.chip-won.is-on b { color: #c8e9d4; }
+
+/* ── 내 응모 내역 카드 ─────────────────────────── */
+.mcards { margin-top: 10px; }
+.card.mcard { padding-bottom: 12px; }
+.card.mcard::before {
+  content: ""; position: absolute; left: 0; top: 14px; bottom: 14px; width: 3px;
+  border-radius: 0 4px 4px 0; background: var(--line);
+}
+.card.mcard.res-won { border-color: #bfe3ca; background: linear-gradient(180deg, #f6fdf8 0%, var(--paper) 52%); }
+.card.mcard.res-won::before { background: #1f7a45; }
+.card.mcard.res-lost::before { background: #d8cec3; }
+.card.mcard.res-wait::before { background: #9db0d6; }
+.card.mcard.is-annpass { border-color: #f0d6b8; }
+.mtimes {
+  margin: 10px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px; padding: 9px 10px; border-radius: 11px;
+  background: #faf5ec; border: 1px solid var(--line-2);
+}
+.mtimes div { min-width: 0; }
+.mtimes dt { font-size: 10px; font-weight: 800; letter-spacing: .02em; color: var(--ink-3); }
+.mtimes dd {
+  margin: 3px 0 0; font-size: 11.5px; font-weight: 700; color: var(--ink-2);
+  font-variant-numeric: tabular-nums; white-space: nowrap;
+  overflow: hidden; text-overflow: ellipsis;
+}
+.mtimes dd em { font-style: normal; font-weight: 700; color: var(--ink-3); font-size: 10.5px; }
+.mtimes dd.late { color: var(--hot); }
+.mtimes dd.late em { color: #c9705f; }
+.mnote {
+  margin: 9px 0 0; font-size: 11.5px; line-height: 1.55; color: var(--ink-3);
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+}
+.card.mcard .card-foot { margin-top: 12px; }
+.card.mcard .card-foot .who { font-size: 11px; color: var(--ink-3); }
+.mynote { margin: 16px 2px 0; font-size: 11px; line-height: 1.6; color: var(--ink-3); }
+@media (max-width: 400px) {
+  .mtimes { grid-template-columns: 1fr 1fr; }
+}
+
+/* ── 헤더 아래 한 줄 안내 띠 (장바구니털이범 핫딜·쇼츠) ──────── */
+.promobar {
+  display: flex; align-items: center; gap: 9px;
+  padding: 8px 14px; margin-bottom: 12px;
+  border-radius: 12px;
+  background: linear-gradient(90deg, rgba(255, 253, 249, .92), rgba(246, 233, 218, .72));
+  border: 1px solid #ecdfcd;
+  box-shadow: 0 1px 2px rgba(60, 40, 20, .03);
+}
+.pb-ico { font-size: 13px; line-height: 1; opacity: .9; }
+.pb-t {
+  margin: 0; min-width: 0; font-size: 12px; color: var(--ink-2);
+  letter-spacing: -0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.pb-t b { font-weight: 800; color: var(--ink); }
+.pb-t .pb-and { margin: 0 2px; color: var(--brand); font-weight: 700; }
+.pb-links { margin-left: auto; display: flex; align-items: center; gap: 4px; flex: 0 0 auto; }
+.pb-links a {
+  display: inline-flex; align-items: center; gap: 3px;
+  padding: 4px 9px; border-radius: 8px;
+  font-size: 11.5px; font-weight: 800; letter-spacing: -0.01em;
+  color: var(--brand-deep); text-decoration: none;
+  background: rgba(255, 255, 255, .66); border: 1px solid #e8d7c3;
+  transition: background .15s, border-color .15s, transform .15s;
+}
+.pb-links a:hover { background: #fff; border-color: var(--brand); transform: translateY(-1px); }
+.pb-arw { font-weight: 700; transition: transform .15s; }
+.pb-links a:hover .pb-arw { transform: translateX(2px); }
+@media (max-width: 560px) {
+  .promobar { padding: 7px 11px; gap: 7px; border-radius: 10px; }
+  .pb-t { font-size: 11.5px; }
+  .pb-links a { padding: 4px 7px; font-size: 11px; }
+}

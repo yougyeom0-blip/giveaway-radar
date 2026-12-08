@@ -21,7 +21,7 @@
 <meta property="og:description" content="여러 경품 사이트를 자동으로 훑어 중복 없이 정리한 오늘의 경품 목록. 마감 임박순, 응모처·조건 필터." />
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-<link rel="stylesheet" href="./styles.css?v=20261208b" />
+<link rel="stylesheet" href="./styles.css?v=20261208c" />
 </head>
 <body>
 <a class="skip" href="#list">목록으로 바로가기</a>
@@ -49,6 +49,15 @@
 </header>
 
 <main class="wrap">
+  <div class="promobar" aria-label="장바구니털이범 채널 안내">
+    <span class="pb-ico" aria-hidden="true">🛒</span>
+    <p class="pb-t">장바구니털이범 <b>오늘의 핫딜</b> <span class="pb-and">&</span> <b>유튜브 쇼츠</b></p>
+    <span class="pb-links">
+      <a href="https://yougyeom0-blip.github.io/jangbaguni/" target="_blank" rel="noopener">핫딜 보기<span class="pb-arw" aria-hidden="true">→</span></a>
+      <a href="https://www.youtube.com/@jangbagunirob" target="_blank" rel="noopener">쇼츠 보기<span class="pb-arw" aria-hidden="true">→</span></a>
+    </span>
+  </div>
+
   <section class="hero" aria-labelledby="heroTitle">
     <div class="hero-glow" aria-hidden="true"></div>
     <p class="hero-kicker"><span class="dot" aria-hidden="true"></span>오늘 <b id="heroDate">—</b> 기준</p>
@@ -75,8 +84,9 @@
     </dl>
 
     <div class="mysum" id="mySum" hidden>
-      <span class="mysum-ico" aria-hidden="true">✓</span>
-      <p><b id="myCount">0</b>건 응모 완료로 표시했어요. <button type="button" id="myOnly" class="linkbtn">내 응모만 보기</button></p>
+      <span class="mysum-ico" aria-hidden="true">📋</span>
+      <p>장부 기준 <b id="myCount">0</b>건 응모 · <span class="mw">당첨 <b id="myWon">0</b></span> · <span class="ml">미당첨 <b id="myLost">0</b></span> · 대기 <b id="myWait">0</b>
+        <button type="button" id="myOnly" class="linkbtn">내 응모 내역 보기</button></p>
     </div>
   </section>
 
@@ -86,6 +96,16 @@
       <p class="updated" id="updated">불러오는 중…</p>
     </div>
 
+    <nav class="tabs" role="tablist" aria-label="보기 전환">
+      <button class="tab is-on" type="button" role="tab" id="tabAll" aria-selected="true" aria-controls="paneAll" data-tab="all">
+        전체 이벤트 <b id="tabAllCount">—</b>
+      </button>
+      <button class="tab" type="button" role="tab" id="tabMine" aria-selected="false" aria-controls="paneMine" data-tab="mine">
+        내 응모 내역 <b id="tabMyCount">—</b>
+      </button>
+    </nav>
+
+    <div id="paneAll" role="tabpanel" aria-labelledby="tabAll">
     <p class="srcline" id="srcLine" aria-live="polite"></p>
 
     <div class="controls">
@@ -199,6 +219,71 @@
     <p class="load-error" id="loadError" hidden>
       목록을 불러오지 못했습니다. 잠시 후 새로고침해 주세요.
     </p>
+    </div><!-- /paneAll -->
+
+    <div id="paneMine" role="tabpanel" aria-labelledby="tabMine" hidden>
+      <p class="srcline" id="myUpdated">내 응모 내역을 불러오는 중…</p>
+
+      <dl class="msum" id="mySummary">
+        <div class="msum-item total"><dt>전체 응모</dt><dd><b id="msTotal">—</b><span>건</span></dd></div>
+        <div class="msum-item won"><dt>당첨</dt><dd><b id="msWon">—</b><span>건</span></dd></div>
+        <div class="msum-item lost"><dt>미당첨</dt><dd><b id="msLost">—</b><span>건</span></dd></div>
+        <div class="msum-item wait"><dt>발표 대기</dt><dd><b id="msWait">—</b><span>건</span></dd></div>
+      </dl>
+
+      <p class="legend">
+        <span class="legend-t">배지</span>
+        <span class="badge res won">당첨</span>
+        <span class="badge res lost">미당첨</span>
+        <span class="badge res wait">대기</span>
+        <span class="badge ann">발표 12.18</span>
+        <span class="legend-s">발표일이 지났는데 결과가 ‘대기’면 사이트 공지를 한 번 확인해 보세요.</span>
+      </p>
+
+      <div class="controls">
+        <div class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="6.5" /><path d="m16.1 16.1 4.2 4.2" />
+          </svg>
+          <input id="mq" type="search" inputmode="search" autocomplete="off"
+                 placeholder="이벤트명·경품·응모처로 찾기" aria-label="내 응모 내역 검색" />
+          <button class="clear" id="mqClear" type="button" aria-label="검색어 지우기" hidden>✕</button>
+        </div>
+
+        <div class="fgroup">
+          <span class="flabel">결과</span>
+          <div class="chips" id="f-result" role="group" aria-label="당첨 결과 필터">
+            <button class="chip is-on" type="button" data-r="all">전체 <b data-mc="all">0</b></button>
+            <button class="chip chip-won" type="button" data-r="당첨">당첨 <b data-mc="당첨">0</b></button>
+            <button class="chip" type="button" data-r="미당첨">미당첨 <b data-mc="미당첨">0</b></button>
+            <button class="chip" type="button" data-r="대기">대기 <b data-mc="대기">0</b></button>
+          </div>
+          <label class="sort">
+            <span class="sr">정렬</span>
+            <select id="msort" aria-label="내 응모 내역 정렬">
+              <option value="applied">응모 최신순</option>
+              <option value="announce">발표 임박순</option>
+              <option value="deadline">마감 최신순</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <p class="result" id="myResult" aria-live="polite"></p>
+      <ul class="cards mcards" id="myList"></ul>
+
+      <div class="empty" id="myEmpty" hidden>
+        <p class="empty-ico" aria-hidden="true">🗂️</p>
+        <p class="empty-t">조건에 맞는 응모 내역이 없습니다</p>
+        <p class="empty-s">결과 필터를 ‘전체’로 돌리거나 검색어를 바꿔 보세요.</p>
+      </div>
+
+      <p class="load-error" id="myError" hidden>
+        내 응모 내역을 불러오지 못했습니다. 장부(my_entries.json)가 아직 올라오지 않았을 수 있습니다.
+      </p>
+
+      <p class="mynote">마감이 지난 응모도 지워지지 않고 모두 남습니다. 이름·전화번호·주소 같은 개인정보는 싣지 않고, 결과와 발표일만 공개합니다.</p>
+    </div><!-- /paneMine -->
   </section>
 
   <section class="hubcard" aria-label="장바구니털이범 핫딜 허브">
@@ -213,11 +298,11 @@
   <footer class="foot">
     <p class="foot-brand"><span class="radar small" aria-hidden="true"><i></i></span> 경품 레이더</p>
     <p>각 이벤트는 주최 기관이 공개한 정보를 여러 경품 정보 사이트에서 모아 정리한 것입니다. 응모 전 <b>주최 측의 마감일·경품·개인정보 수집 동의</b>를 꼭 확인하세요. 사정에 따라 조기 마감될 수 있습니다.</p>
-    <p class="foot-note">‘응모 완료’ 표시와 응모 기록은 <b>지금 쓰는 브라우저에만</b> 저장되고 어디에도 전송되지 않습니다. 기기를 바꾸거나 브라우저 기록을 지우면 사라집니다.</p>
+    <p class="foot-note">‘내 응모 내역’은 응모 장부에서 결과·발표일만 골라 싣고, 이름·전화번호·주소 같은 개인정보는 넣지 않습니다. 카드의 ‘응모 완료’ 표시는 <b>지금 쓰는 브라우저에만</b> 저장되고 어디에도 전송되지 않습니다.</p>
     <p class="foot-meta"><span id="footCount">—</span> · <span id="footDate">—</span> 자동 수집</p>
   </footer>
 </main>
 
-<script src="./app.js?v=20261208b" defer></script>
+<script src="./app.js?v=20261208c" defer></script>
 </body>
 </html>
