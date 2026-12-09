@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-09T15:08:50+09:00",
+  "generatedAt": "2026-12-09T15:10:13+09:00",
   "today": "2026-12-09",
   "source": "서브폰 3 장부",
-  "count": 5,
+  "count": 6,
   "summary": {
-    "total": 5,
+    "total": 6,
     "won": 0,
     "lost": 0,
-    "wait": 5,
-    "withAnnounce": 4,
+    "wait": 6,
+    "withAnnounce": 5,
     "announcePassed": 0
   },
   "byKey": {
@@ -35,6 +35,14 @@
     "insta:DgZiF9GH6Jv": {
       "result": "대기",
       "announcedAt": "2026-12-18"
+    },
+    "insta:DgPN-05vQ5t": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "gform:1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
     }
   },
   "entries": [
@@ -117,6 +125,23 @@
       "note": "정답 ①개인정보 보호 ②저작권 ③디지털 에티켓 댓글 게시 확인(댓글 1795→1796), digital7942_ 팔로우·좋아요, 태그 @juho_jang91",
       "keys": [
         "insta:DgZiF9GH6Jv"
+      ]
+    },
+    {
+      "no": 6,
+      "appliedAt": "2026-12-09",
+      "platform": "구글폼",
+      "title": "[질병관리청] 이달의 건강소식 퀴즈 이벤트(11월) 항생제 내성 예방",
+      "prize": "카페 기프티콘 (30명)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://forms.gle/ZqzUNYd1hJogpU8M7",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "정답 ④ 타인 항생제 복용하기, 인스타 댓글 게시 확인(1075→1076)·좋아요, 구글폼 '응답이 기록되었습니다' 확인(16:15)",
+      "keys": [
+        "insta:DgPN-05vQ5t",
+        "gform:1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg"
       ]
     }
   ]
