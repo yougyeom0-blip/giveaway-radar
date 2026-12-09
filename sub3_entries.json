@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-10T08:31:40+09:00",
+ "generatedAt": "2026-12-10T08:33:31+09:00",
  "today": "2026-12-10",
  "source": "서브폰 3 장부",
- "count": 34,
+ "count": 36,
  "summary": {
-  "total": 34,
+  "total": 36,
   "won": 0,
   "lost": 0,
-  "wait": 34,
-  "withAnnounce": 18,
+  "wait": 36,
+  "withAnnounce": 19,
   "announcePassed": 1
  },
  "byKey": {
@@ -143,6 +143,14 @@
   "url:d1xj9jnsghsoar.cloudfront.net/": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "gform:1FAIpQLSe4YsZx4wVsySdKvSNSplz4WDAitpbYPmt8EKlzOns1dnO_PQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSccDGBOyE_NB8Q4V3oL9c6XjnbDOzvliuI6ATa-hlvgTyZcYA": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
   }
  },
  "entries": [
@@ -694,6 +702,38 @@
    "note": "19문항 만족도(경험없음·보통 응답), '설문에 응해 주셔서 감사합니다' 제출 확인",
    "keys": [
     "url:d1xj9jnsghsoar.cloudfront.net/"
+   ]
+  },
+  {
+   "no": 35,
+   "appliedAt": "2026-12-10",
+   "platform": "구글폼",
+   "title": "[서울시설공단] 2026 서시공 어워드 시민투표",
+   "prize": "스타벅스 아메리카노(120명)",
+   "deadline": "2026-12-11",
+   "deadlineTime": "16:00",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSe4YsZx4wVsySdKvSNSplz4WDAitpbYPmt8EKlzOns1dnO_PQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "우수과제 2건 투표·인스타 아이디 기재, 폼 제출 확인, @seoulmoment 팔로우 완료",
+   "keys": [
+    "gform:1FAIpQLSe4YsZx4wVsySdKvSNSplz4WDAitpbYPmt8EKlzOns1dnO_PQ"
+   ]
+  },
+  {
+   "no": 36,
+   "appliedAt": "2026-12-10",
+   "platform": "구글폼",
+   "title": "2026년 민주평통 SNS 채널 만족도 조사",
+   "prize": "모바일 문화상품권 1만원(30명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSccDGBOyE_NB8Q4V3oL9c6XjnbDOzvliuI6ATa-hlvgTyZcYA/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "블로그·페이스북·인스타 채널 만족도(보통 응답), 아이디 기재, 폼 제출 확인",
+   "keys": [
+    "gform:1FAIpQLSccDGBOyE_NB8Q4V3oL9c6XjnbDOzvliuI6ATa-hlvgTyZcYA"
    ]
   }
  ]
