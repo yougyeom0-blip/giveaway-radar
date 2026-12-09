@@ -760,8 +760,10 @@
     const genTxt = gen && !isNaN(gen)
       ? `${gen.getMonth() + 1}월 ${gen.getDate()}일 ${pad(gen.getHours())}:${pad(gen.getMinutes())}`
       : "—";
-    const srcLabel = name === "mine" ? `장부 ${esc(payload.source || "경품응모_장부.csv")}` : esc(payload.source || view.file);
-    $("#myUpdated").innerHTML = `${esc(view.label)} · ${srcLabel} 기준 <b>${ALL.length.toLocaleString("ko-KR")}</b>건 · ${genTxt} 갱신 · 발표일 지난 대기 <b>${Number(s.announcePassed || 0)}</b>건`;
+    const srcLabel = name === "mine"
+      ? `장부 ${esc(payload.source || "경품응모_장부.csv")} 기준`
+      : `${esc(view.label)} · ${esc(payload.source || view.file)} 기준`;
+    $("#myUpdated").innerHTML = `${srcLabel} <b>${ALL.length.toLocaleString("ko-KR")}</b>건 · ${genTxt} 갱신 · 발표일 지난 대기 <b>${Number(s.announcePassed || 0)}</b>건`;
     errEl.hidden = true;
     updateCounts();
     render();
@@ -840,8 +842,8 @@
   window.addEventListener("hashchange", () => {
     const h = hashView();
     if (h === "mine") show("mine");
-    else if (h && DATA[h]) show(h);
-    else if (!h && tab !== "all") show("all");
+    else if (h) { if (DATA[h]) show(h); else show("all"); }   // 파일 없는 서브폰 해시는 전체 이벤트로
+    else if (tab !== "all") show("all");
   });
   loadSubs();
 })();
