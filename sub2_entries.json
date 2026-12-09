@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-09T14:59:43+09:00",
+ "generatedAt": "2026-12-09T15:19:07+09:00",
  "today": "2026-12-09",
  "source": "서브폰 2 장부",
- "count": 9,
+ "count": 17,
  "summary": {
-  "total": 9,
+  "total": 17,
   "won": 0,
   "lost": 0,
-  "wait": 9,
-  "withAnnounce": 3,
+  "wait": 17,
+  "withAnnounce": 11,
   "announcePassed": 0
  },
  "byKey": {
@@ -16,7 +16,15 @@
    "result": "대기",
    "announcedAt": ""
   },
+  "title:김해시민 민생회복지원금 시민 만족도 설문": {
+   "result": "대기",
+   "announcedAt": ""
+  },
   "url:koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/7": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:장애통계데이터포털 이용자 만족도 및 의견 조사": {
    "result": "대기",
    "announcedAt": "2026-12-16"
   },
@@ -24,7 +32,15 @@
    "result": "대기",
    "announcedAt": ""
   },
+  "title:K-SIGHT 수출 공급망 지도 오픈 이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
   "naverform:I3sSDaSrDyj": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:2026년 용인시청소년미래재단 이용(외부) 고객 만족도 조사": {
    "result": "대기",
    "announcedAt": "2026-12-16"
   },
@@ -32,7 +48,15 @@
    "result": "대기",
    "announcedAt": ""
   },
+  "title:대국민 장애인복지서비스제도 인지조사 및 챗코디 이용만족도 조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
   "naverform:32V4aoW4jX8": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026년 한국장애인개발원 인지도 설문조사 이벤트": {
    "result": "대기",
    "announcedAt": ""
   },
@@ -40,13 +64,89 @@
    "result": "대기",
    "announcedAt": ""
   },
+  "title:2026년 2차 한국원자력환경공단 누리집 만족도 조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
   "gform:1FAIpQLSf59nsrwS3zM0jsOS3yC0nv_NlesOIm7UyyBeDVFW0MRqehCQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:2026 위원회 SNS 활동 만족도 조사": {
    "result": "대기",
    "announcedAt": "2026-12-17"
   },
   "url:beyondapartment.kr/events/xi-292": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "title:미래의 나의 일상을 부탁해": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=p46VH0qbnJs": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:고립 은둔 청년 응원 영상 댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "url:youtube.com/watch?v=UHJ1UxEl6o4": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "title:전북 삼천리길 영상 댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "url:youtube.com/watch?v=HiCV9bDG4KU": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "title:제철대첩 영상 시청하고 이달의 과일 받자 이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "url:youtube.com/watch?v=EAv0LQ7GBv8": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:환경상식 OX퀴즈 3문제 풀고 커피쿠폰 받자 이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "url:youtube.com/watch?v=zbUQPIL-bEM": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:보스 QC 헤드폰 등 경품": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "url:youtube.com/watch?v=lYzKUSZGiaQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:투썸플레이스 케이크 등 커피 경품": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "gform:1FAIpQLSe38oDK7oz1JODI-a8KXmVd7fZ0yyaRRgCpFHdQV5ejly2TDg": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:교보문고 기프트카드 등 경품": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "url:youtube.com/watch?v=zjDCpLwfqQA": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "title:득 보는 경제이야기 감상평 네이버페이 받자 이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
   }
  },
  "entries": [
@@ -202,6 +302,142 @@
     "url:beyondapartment.kr/events/xi-292",
     "title:미래의 나의 일상을 부탁해"
    ]
+  },
+  {
+   "no": 10,
+   "appliedAt": "2026-12-09",
+   "title": "고립·은둔청년 인식개선 교육영상 댓글 (안산시정신건강복지센터)",
+   "prize": "소정의 선물 (100명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=p46VH0qbnJs",
+   "announcedAt": "2026-12-17",
+   "note": "구독+좋아요+영상 댓글, 네이버폼 제출 완료(2026-12-09)",
+   "keys": [
+    "url:youtube.com/watch?v=p46VH0qbnJs",
+    "title:고립 은둔 청년 응원 영상 댓글"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 11,
+   "appliedAt": "2026-12-09",
+   "title": "전북 삼천리길 대표 홍보영상 댓글 (전북생태관광)",
+   "prize": "메가커피 아메리카노 (50명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=UHJ1UxEl6o4",
+   "announcedAt": "2026-12-14",
+   "note": "구독+좋아요+댓글(걷고 싶은 길 남김, 영상에 별도 폼 없음)",
+   "keys": [
+    "url:youtube.com/watch?v=UHJ1UxEl6o4",
+    "title:전북 삼천리길 영상 댓글"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 12,
+   "appliedAt": "2026-12-09",
+   "title": "제철대첩 파이널 EP.12 강화 순무 대첩 (농협중앙회)",
+   "prize": "이달의 과일 미니 (50명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=HiCV9bDG4KU",
+   "announcedAt": "2026-12-15",
+   "note": "구독+좋아요+댓글(정답 '순무청'과 시청소감)",
+   "keys": [
+    "url:youtube.com/watch?v=HiCV9bDG4KU",
+    "title:제철대첩 영상 시청하고 이달의 과일 받자 이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 13,
+   "appliedAt": "2026-12-09",
+   "title": "환경상식 OX퀴즈 3문제 (한국환경산업기술원)",
+   "prize": "커피 쿠폰 (50명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=EAv0LQ7GBv8",
+   "announcedAt": "2026-12-18",
+   "note": "구독+좋아요+댓글(3문제 모두 O), 네이버폼 제출 완료(2026-12-09)",
+   "keys": [
+    "url:youtube.com/watch?v=EAv0LQ7GBv8",
+    "title:환경상식 OX퀴즈 3문제 풀고 커피쿠폰 받자 이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 14,
+   "appliedAt": "2026-12-09",
+   "title": "현대자동차 WISHING STAR : 별똥별의 귀환 (보스 QC 헤드폰 등)",
+   "prize": "총 168명 — 보스 QC 헤드폰 등",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=zbUQPIL-bEM",
+   "announcedAt": "2026-12-18",
+   "note": "구독+좋아요+영상 고정댓글 방식대로 소원 댓글",
+   "keys": [
+    "url:youtube.com/watch?v=zbUQPIL-bEM",
+    "title:보스 QC 헤드폰 등 경품"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 15,
+   "appliedAt": "2026-12-09",
+   "title": "고용노동부 고객상담센터 1350 사업주 지원금 이벤트",
+   "prize": "총 150명 — 투썸 스초생 50명·컴포즈 아메리카노 100명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=lYzKUSZGiaQ",
+   "announcedAt": "2026-12-17",
+   "note": "구독+좋아요+댓글(직장에 필요한 제도·다뤄줬으면 하는 주제)",
+   "keys": [
+    "url:youtube.com/watch?v=lYzKUSZGiaQ",
+    "title:투썸플레이스 케이크 등 커피 경품"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 16,
+   "appliedAt": "2026-12-09",
+   "title": "AI디지털배움터 웹드라마 퀴즈 (NIA, 교보문고 기프트카드 등)",
+   "prize": "총 53명 — 교보문고 2만원 등",
+   "deadline": "2026-12-16",
+   "deadlineTime": "18:00",
+   "platform": "유튜브",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSe38oDK7oz1JODI-a8KXmVd7fZ0yyaRRgCpFHdQV5ejly2TDg/viewform",
+   "announcedAt": "2026-12-21",
+   "note": "채널 구독+웹드라마 2편 시청, 구글폼 퀴즈 10/10·구독 캡처 제출 완료(2026-12-09)",
+   "keys": [
+    "gform:1FAIpQLSe38oDK7oz1JODI-a8KXmVd7fZ0yyaRRgCpFHdQV5ejly2TDg",
+    "title:교보문고 기프트카드 등 경품"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 17,
+   "appliedAt": "2026-12-09",
+   "title": "득 보는 경제이야기 — 연말정산·문화비 소득공제 (문화비 소득공제)",
+   "prize": "네이버페이 5천원권 (100명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=zjDCpLwfqQA",
+   "announcedAt": "2026-12-22",
+   "note": "구독+좋아요+댓글(올해 문화생활·감상평)",
+   "keys": [
+    "url:youtube.com/watch?v=zjDCpLwfqQA",
+    "title:득 보는 경제이야기 감상평 네이버페이 받자 이벤트"
+   ],
+   "result": "대기"
   }
  ]
 }
