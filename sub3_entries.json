@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-09T15:06:41+09:00",
+  "generatedAt": "2026-12-09T15:07:49+09:00",
   "today": "2026-12-09",
   "source": "서브폰 3 장부",
-  "count": 3,
+  "count": 4,
   "summary": {
-    "total": 3,
+    "total": 4,
     "won": 0,
     "lost": 0,
-    "wait": 3,
-    "withAnnounce": 2,
+    "wait": 4,
+    "withAnnounce": 3,
     "announcePassed": 0
   },
   "byKey": {
@@ -27,6 +27,10 @@
     "insta:DggUCfBJXA5": {
       "result": "대기",
       "announcedAt": "2026-12-31"
+    },
+    "insta:DggtU9IjWR5": {
+      "result": "대기",
+      "announcedAt": "2026-12-19"
     }
   },
   "entries": [
@@ -77,6 +81,22 @@
       "keys": [
         "naverform:4lfOlQOSymb",
         "insta:DggUCfBJXA5"
+      ]
+    },
+    {
+      "no": 4,
+      "appliedAt": "2026-12-09",
+      "platform": "인스타그램",
+      "title": "진짜 희망길벗 로고 찾기 퀴즈 이벤트",
+      "prize": "메가커피 카페라떼 (30명)",
+      "deadline": "2026-12-16",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DggtU9IjWR5/",
+      "result": "대기",
+      "announcedAt": "2026-12-19",
+      "note": "정답 4번 댓글 게시 확인(댓글 837→838), kspokrace 팔로우·좋아요 완료, 태그 @jubi0514",
+      "keys": [
+        "insta:DggtU9IjWR5"
       ]
     }
   ]
