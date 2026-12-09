@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-09T12:02:35+09:00",
+ "generatedAt": "2026-12-09T14:12:41+09:00",
  "today": "2026-12-09",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 226,
+ "count": 228,
  "summary": {
-  "total": 226,
+  "total": 228,
   "won": 1,
   "lost": 1,
-  "wait": 224,
+  "wait": 226,
   "withAnnounce": 48,
   "announcePassed": 5
  },
@@ -408,6 +408,40 @@
   }
  },
  "entries": [
+  {
+   "no": 228,
+   "appliedAt": "2026-12-09",
+   "platform": "구글폼",
+   "title": "2026 사이언스올 새해 인사말 어드벤트 EVENT",
+   "prize": "투썸플레이스 떠먹는 아박+아메리카노R 기프티콘 (100명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSemSDzY1GFbo3J_rYDMMdRBLZ3jE5WOVeQMsaG8Js6JY516Cw/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "퀴즈 2문항 정답 ①별 ②무지개(태양 같은 자체 발광 천체·비 갠 뒤 물방울 통과 현상), 응모자·***-****-****·개인정보 동의, \"응답이 기록되었습니다\" 확인(14:11). 특집 페이지는 빈 화면이어서 폼 안 퀴즈 페이지로 진행",
+   "keys": [
+    "gform:1FAIpQLSemSDzY1GFbo3J_rYDMMdRBLZ3jE5WOVeQMsaG8Js6JY516Cw",
+    "title:사이언스올새해인사말어드벤트"
+   ]
+  },
+  {
+   "no": 227,
+   "appliedAt": "2026-12-09",
+   "platform": "네이버폼",
+   "title": "2026 괴산군 SNS를 빛낸 최고의 콘텐츠를 뽑아라!",
+   "prize": "5,000원 상당 모바일 기프티콘 (100명 추첨)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/LHr6TKmacam",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "콘텐츠 1개 선택(체리(국내산) 봉인해제!)·성함·휴대폰·SNS채널(인스타그램 [계정 비공개])·개인정보 동의 → \"제출되었습니다\" 확인(14:02)",
+   "keys": [
+    "naverform:LHr6TKmacam",
+    "title:괴산군sns를빛낸최고의콘텐츠를뽑아라"
+   ]
+  },
   {
    "no": 226,
    "appliedAt": "2026-12-09",
