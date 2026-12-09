@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-09T15:11:23+09:00",
+  "generatedAt": "2026-12-09T15:12:14+09:00",
   "today": "2026-12-09",
   "source": "서브폰 3 장부",
-  "count": 7,
+  "count": 8,
   "summary": {
-    "total": 7,
+    "total": 8,
     "won": 0,
     "lost": 0,
-    "wait": 7,
-    "withAnnounce": 6,
+    "wait": 8,
+    "withAnnounce": 7,
     "announcePassed": 0
   },
   "byKey": {
@@ -45,6 +45,10 @@
       "announcedAt": "2026-12-23"
     },
     "insta:Dgoq13CP3C4": {
+      "result": "대기",
+      "announcedAt": "2026-12-16"
+    },
+    "insta:DggoUvbI6Xc": {
       "result": "대기",
       "announcedAt": "2026-12-16"
     }
@@ -162,6 +166,22 @@
       "note": "정답 '국유재산 안전관리' 댓글 게시 확인(댓글 1200→1201), mofekorea 팔로우·좋아요 완료",
       "keys": [
         "insta:Dgoq13CP3C4"
+      ]
+    },
+    {
+      "no": 8,
+      "appliedAt": "2026-12-09",
+      "platform": "인스타그램",
+      "title": "[법제처] 주요 업무 십자말풀이 댓글 이벤트",
+      "prize": "GS25 모바일상품권 5천원권 (20명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DggoUvbI6Xc/",
+      "result": "대기",
+      "announcedAt": "2026-12-16",
+      "note": "정답 세로1 AI법령검색·가로1 세계법제정보·가로2 형벌합리화, 댓글 게시 확인(1537→1538), moleg.go.kr 팔로우·좋아요",
+      "keys": [
+        "insta:DggoUvbI6Xc"
       ]
     }
   ]
