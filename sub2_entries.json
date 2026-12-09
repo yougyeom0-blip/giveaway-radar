@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-09T16:30:00+09:00",
+ "generatedAt": "2026-12-09T17:10:00+09:00",
  "today": "2026-12-09",
  "source": "서브폰 2 장부",
- "count": 51,
+ "count": 66,
  "summary": {
-  "total": 51,
+  "total": 66,
   "won": 0,
   "lost": 0,
-  "wait": 51,
-  "withAnnounce": 38,
+  "wait": 66,
+  "withAnnounce": 52,
   "announcePassed": 0
  },
  "byKey": {
@@ -419,6 +419,126 @@
   "title:세컨드솔트 콜라보 원픽 댓글": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "insta:Dgd6QwkufdK": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:2026 국산 포도 어워즈 댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "insta:DgocrbvkvtJ": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:연속 1위 기록 맞히고 투썸커피 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "insta:DgYqaWhE-cX": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:방청오일 퀴즈 맞히고 윤활방청제 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "insta:Dgevlq8ExNo": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:2026 셀프시상식 댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "insta:DgbRGLEE4Rp": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "title:올겨울 피부 선물 선택 댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "insta:Dgg2YERjw8a": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:2027년 새해 건강 목표 댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:Dgopanhzvfo": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:12월 14일 기념일 맞히고 CU상품권 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "insta:DgcGgODn8lG": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:우리 동네 덕분에 연말 감사 댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "insta:DgcL38YE88a": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "title:달쑤 산타의 연말 주접 댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "insta:DgZg5DAkrpZ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:경상남도 연말 감사 12월 댓글 이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgbhVRPj8Oa": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "title:여행 다섯글자평 쓰고 다이소상품권 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "insta:DgromY4kUTk": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "title:[한국어촌어항공단] 수산부산물 영상퀴즈 풀고 커피 5천원 받자": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "insta:DggXeTECd9g": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:자전거 안전점검 퀴즈 풀고 파리바게뜨 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "insta:DgejdmCD7k9": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:고추장숯불구이 기대평 남기고 상품권 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:DgWFfbHhfmT": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "title:일그램 1만 팔로워 달성 축하 댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
   }
  },
  "entries": [
@@ -1287,6 +1407,261 @@
    "keys": [
     "insta:DfjFPgUGv8k",
     "title:세컨드솔트 콜라보 원픽 댓글"
+   ]
+  },
+  {
+   "no": 52,
+   "appliedAt": "2026-12-09",
+   "title": "2026 국산 포도 어워즈 댓글",
+   "prize": "요아정 그레이프베리 (20명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgd6QwkufdK/",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "@po.do.grape 팔로우·좋아요·댓글 완료(2026-12-09)",
+   "keys": [
+    "insta:Dgd6QwkufdK",
+    "title:2026 국산 포도 어워즈 댓글"
+   ]
+  },
+  {
+   "no": 53,
+   "appliedAt": "2026-12-09",
+   "title": "연속 1위 기록 맞히고 투썸커피 받자 이벤트!!",
+   "prize": "투썸플레이스 아메리카노 (20명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgocrbvkvtJ/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "@homcc_official 팔로우·좋아요·정답 댓글(17년/10년) 완료(2026-12-09)",
+   "keys": [
+    "insta:DgocrbvkvtJ",
+    "title:연속 1위 기록 맞히고 투썸커피 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 54,
+   "appliedAt": "2026-12-09",
+   "title": "방청오일 퀴즈 맞히고 윤활방청제 받자 이벤트!!",
+   "prize": "프리미엄 윤활방청제 그린솔 미니 (10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgYqaWhE-cX/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "@greensol_kr 팔로우·좋아요·정답 댓글(약 2배) 완료(2026-12-09)",
+   "keys": [
+    "insta:DgYqaWhE-cX",
+    "title:방청오일 퀴즈 맞히고 윤활방청제 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 55,
+   "appliedAt": "2026-12-09",
+   "title": "2026 셀프시상식 댓글",
+   "prize": "커피 모바일쿠폰 2만원권 (10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgevlq8ExNo/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "@weareyouth_kr 팔로우·좋아요·상 이름 댓글 완료(2026-12-09)",
+   "keys": [
+    "insta:Dgevlq8ExNo",
+    "title:2026 셀프시상식 댓글"
+   ]
+  },
+  {
+   "no": 56,
+   "appliedAt": "2026-12-09",
+   "title": "올겨울 피부 선물 선택 댓글",
+   "prize": "시카 크림 50ml (30명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgbRGLEE4Rp/",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "@medijewelry 팔로우·좋아요·저장·댓글(2번 시카 토너) 완료(2026-12-09)",
+   "keys": [
+    "insta:DgbRGLEE4Rp",
+    "title:올겨울 피부 선물 선택 댓글"
+   ]
+  },
+  {
+   "no": 57,
+   "appliedAt": "2026-12-09",
+   "title": "2027년 새해 건강 목표 댓글",
+   "prize": "올리브영 모바일상품권 1만원 (10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgg2YERjw8a/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@nationalfitness100 팔로우·좋아요·목표 댓글 완료(2026-12-09)",
+   "keys": [
+    "insta:Dgg2YERjw8a",
+    "title:2027년 새해 건강 목표 댓글"
+   ]
+  },
+  {
+   "no": 58,
+   "appliedAt": "2026-12-09",
+   "title": "12월 14일 기념일 맞히고 CU상품권 받자 이벤트!!",
+   "prize": "CU 모바일 상품권 5천원권 (10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgopanhzvfo/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "@happyalliance_official 팔로우·정답 댓글(1번 허그데이) 완료(2026-12-09)",
+   "keys": [
+    "insta:Dgopanhzvfo",
+    "title:12월 14일 기념일 맞히고 CU상품권 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 59,
+   "appliedAt": "2026-12-09",
+   "title": "우리 동네 덕분에 연말 감사 댓글",
+   "prize": "투썸플레이스 케이크 교환권 (40명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgcGgODn8lG/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "@navis_official 팔로우·동네 감사 댓글 완료(2026-12-09)",
+   "keys": [
+    "insta:DgcGgODn8lG",
+    "title:우리 동네 덕분에 연말 감사 댓글"
+   ]
+  },
+  {
+   "no": 60,
+   "appliedAt": "2026-12-09",
+   "title": "달쑤 산타의 연말 주접 댓글",
+   "prize": "커피 한 잔 (15명)",
+   "deadline": "2026-12-29",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgcL38YE88a/",
+   "result": "대기",
+   "announcedAt": "2026-12-30",
+   "note": "@dalssoo_official 팔로우·좋아요·주접 댓글 완료(2026-12-09)",
+   "keys": [
+    "insta:DgcL38YE88a",
+    "title:달쑤 산타의 연말 주접 댓글"
+   ]
+  },
+  {
+   "no": 61,
+   "appliedAt": "2026-12-09",
+   "title": "경상남도 연말 감사 12월 댓글 이벤트",
+   "prize": "도미노피자 세트 (1명), 메가MGC커피 고구마라떼 (10명) 추첨",
+   "deadline": "2026-12-28",
+   "deadlineTime": "23:59",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgZg5DAkrpZ/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@gsnd_korea 좋아요·12월 게시물(성림목장 릴스) 댓글+친구 태그 완료(2026-12-09). 발표일 미표기",
+   "keys": [
+    "insta:DgZg5DAkrpZ",
+    "title:경상남도 연말 감사 12월 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 62,
+   "appliedAt": "2026-12-09",
+   "title": "여행 다섯글자평 쓰고 다이소상품권 받자 이벤트!!",
+   "prize": "다이소 모바일 금액권 5천원권 (30명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgbhVRPj8Oa/",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "@hotelpass_official 팔로우·좋아요·다섯 글자 댓글 완료(2026-12-09)",
+   "keys": [
+    "insta:DgbhVRPj8Oa",
+    "title:여행 다섯글자평 쓰고 다이소상품권 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 63,
+   "appliedAt": "2026-12-09",
+   "title": "[한국어촌어항공단] 수산부산물 영상퀴즈 풀고 커피 5천원 받자",
+   "prize": "커피상품권 1만원 외 1종 (68명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgromY4kUTk/",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "@kfpa_official 팔로우·좋아요·퀴즈 정답 댓글(빨대/수산부산물) 완료(2026-12-09)",
+   "keys": [
+    "insta:DgromY4kUTk",
+    "title:[한국어촌어항공단] 수산부산물 영상퀴즈 풀고 커피 5천원 받자"
+   ]
+  },
+  {
+   "no": 64,
+   "appliedAt": "2026-12-09",
+   "title": "자전거 안전점검 퀴즈 풀고 파리바게뜨 받자 이벤트!!",
+   "prize": "파리바게뜨 1만원권 (20명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DggXeTECd9g/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "@seoulbike_ 팔로우·좋아요·정답 댓글(3번 브레이크) 완료(2026-12-09)",
+   "keys": [
+    "insta:DggXeTECd9g",
+    "title:자전거 안전점검 퀴즈 풀고 파리바게뜨 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 65,
+   "appliedAt": "2026-12-09",
+   "title": "고추장숯불구이 기대평 남기고 상품권 받자 이벤트!!",
+   "prize": "SFG 디지털 상품권 5만원권 (5명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgejdmCD7k9/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@sfg.chunjiyeon.official 팔로우·기대평 댓글 완료(2026-12-09)",
+   "keys": [
+    "insta:DgejdmCD7k9",
+    "title:고추장숯불구이 기대평 남기고 상품권 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 66,
+   "appliedAt": "2026-12-09",
+   "title": "일그램 1만 팔로워 달성 축하 댓글",
+   "prize": "커피 쿠폰 (10명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgWFfbHhfmT/",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "@seoullabor_center 팔로우·좋아요·축하 댓글 완료(2026-12-09)",
+   "keys": [
+    "insta:DgWFfbHhfmT",
+    "title:일그램 1만 팔로워 달성 축하 댓글"
    ]
   }
  ]
