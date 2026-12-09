@@ -1,6 +1,6 @@
 {
  "site": "경품 레이더",
- "generatedAt": "2026-12-09T08:35:29+09:00",
+ "generatedAt": "2026-12-09T11:03:03+09:00",
  "today": "2026-12-09",
  "count": 704,
  "mode": "external",
@@ -12,7 +12,7 @@
    "count": 148,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T08:35:27+09:00",
+   "fetchedAt": "2026-12-09T11:03:01+09:00",
    "mergedCount": 111
   },
   {
@@ -22,7 +22,7 @@
    "count": 48,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T08:35:27+09:00",
+   "fetchedAt": "2026-12-09T11:03:01+09:00",
    "mergedCount": 36
   },
   {
@@ -32,7 +32,7 @@
    "count": 101,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T08:35:27+09:00",
+   "fetchedAt": "2026-12-09T11:03:01+09:00",
    "mergedCount": 75
   },
   {
@@ -42,7 +42,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://moapick24.com/llms-full.txt: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-09T08:35:27+09:00",
+   "fetchedAt": "2026-12-09T11:03:01+09:00",
    "mergedCount": 0
   },
   {
@@ -52,17 +52,17 @@
    "count": 159,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T08:35:27+09:00",
+   "fetchedAt": "2026-12-09T11:03:01+09:00",
    "mergedCount": 148
   },
   {
    "id": "eventhouse",
    "name": "이벤트하우스",
    "home": "https://www.eventhouse.kr/site/",
-   "count": 0,
+   "count": 60,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T08:35:27+09:00",
+   "fetchedAt": "2026-12-09T11:03:01+09:00",
    "mergedCount": 0
   },
   {
@@ -72,7 +72,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://zzalzzalboard.xyz/api/events: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-09T08:35:27+09:00",
+   "fetchedAt": "2026-12-09T11:03:01+09:00",
    "mergedCount": 0
   },
   {
@@ -82,7 +82,7 @@
    "count": 75,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T08:35:27+09:00",
+   "fetchedAt": "2026-12-09T11:03:01+09:00",
    "mergedCount": 65
   },
   {
@@ -92,7 +92,7 @@
    "count": 18,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T08:35:27+09:00",
+   "fetchedAt": "2026-12-09T11:03:01+09:00",
    "mergedCount": 16
   },
   {
@@ -102,7 +102,7 @@
    "count": 157,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T08:35:27+09:00",
+   "fetchedAt": "2026-12-09T11:03:01+09:00",
    "mergedCount": 147
   },
   {
@@ -112,7 +112,7 @@
    "count": 234,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T08:35:27+09:00",
+   "fetchedAt": "2026-12-09T11:03:01+09:00",
    "mergedCount": 210
   }
  ],
@@ -151,9 +151,9 @@
   }
  },
  "dropped": {
-  "noEntry": 24,
+  "noEntry": 43,
   "notice": 0,
-  "dupMerged": 177
+  "dupMerged": 218
  },
  "events": [
   {
@@ -16793,8 +16793,8 @@
    "key": "title:로렌첨단점2만원이용권",
    "title": "로렌 첨단점 2만원 이용권",
    "host": "첨단골목대장 (로렌 첨단점)신규",
-   "category": "other",
-   "categoryLabel": "기타",
+   "category": "coupon",
+   "categoryLabel": "쿠폰",
    "prize": "총 3명 — 이용권 2만원 3장 (구체적 선정: 1명 인상 깊은 댓글 선정, 2명 무작위 추첨)",
    "prizes": [
     {
@@ -18096,8 +18096,8 @@
    "key": "title:5000원상당모바일기프티콘",
    "title": "5,000원 상당 모바일 기프티콘",
    "host": "괴산군신규",
-   "category": "other",
-   "categoryLabel": "기타",
+   "category": "coupon",
+   "categoryLabel": "쿠폰",
    "prize": "총 100명 — 5,000원 상당 모바일 기프티콘 100명",
    "prizes": [
     {
