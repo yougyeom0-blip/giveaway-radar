@@ -1,19 +1,59 @@
 {
- "generatedAt": "2026-12-09T16:35:44+09:00",
+ "generatedAt": "2026-12-09T17:14:50+09:00",
  "today": "2026-12-09",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 233,
+ "count": 239,
  "summary": {
-  "total": 233,
+  "total": 239,
   "won": 1,
   "lost": 1,
-  "wait": 231,
-  "withAnnounce": 51,
+  "wait": 237,
+  "withAnnounce": 56,
   "announcePassed": 5
  },
  "byKey": {
+  "insta:DgfZuVAE_Zv": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "title:부산교육마스코트션이인스타오픈기념팔로우": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "insta:DgoF26aIYe7": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:국립평화통일민주교육원peacetrip1편고향의봄응원댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "insta:DgoXKjnE-TC": {
+   "result": "대기",
+   "announcedAt": "2027-01-04"
+  },
+  "title:전통시장육성재단청년상인응원댓글": {
+   "result": "대기",
+   "announcedAt": "2027-01-04"
+  },
+  "insta:DgtLqv9z4v5": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:청년안심주택팔로워8만대장정": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "insta:DgeVAljCQwp": {
+   "result": "대기",
+   "announcedAt": "2026-12-11"
+  },
+  "title:그레이트북스마음대청소댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-11"
+  },
   "insta:DgY7eg1mkmk": {
    "result": "대기",
    "announcedAt": "2026-12-16"
@@ -432,6 +472,108 @@
   }
  },
  "entries": [
+  {
+   "no": 239,
+   "appliedAt": "2026-12-09",
+   "platform": "인스타그램+자체폼",
+   "title": "부산교육 마스코트 션이 인스타 오픈 기념 팔로우 이벤트",
+   "prize": "모바일 문화상품권 5천원권 100명 추첨",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgfZuVAE_Zv/",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "@with_sean2 팔로우 + 게시물 응원 댓글([계정 비공개], 17:19) + eventworld.co.kr/busan_edu_sean2 참여폼(아이디 [계정 비공개]·팔로잉 캡처 첨부·응모자·***-****-****·동의) → 알림 \"성공적으로 등록 완료되었습니다\"(17:24). 발표 12/24 개별 안내",
+   "keys": [
+    "insta:DgfZuVAE_Zv",
+    "title:부산교육마스코트션이인스타오픈기념팔로우"
+   ]
+  },
+  {
+   "no": 238,
+   "appliedAt": "2026-12-09",
+   "platform": "인스타그램",
+   "title": "국립평화통일민주교육원 PEACE TRIP 1편 고향의 봄 응원 댓글",
+   "prize": "편의점 모바일 상품권 1만원권 50명 추첨",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgoF26aIYe7/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "@uniedusns 팔로우+좋아요+응원 댓글([계정 비공개] 명의, 17:26). SNS 구독·시청 인증은 가산 항목이라 미이행. 별도 폼 없음 → 댓글 185→186 확인. 발표 12/21",
+   "keys": [
+    "insta:DgoF26aIYe7",
+    "title:국립평화통일민주교육원peacetrip1편고향의봄응원댓글"
+   ]
+  },
+  {
+   "no": 237,
+   "appliedAt": "2026-12-09",
+   "platform": "인스타그램",
+   "title": "전통시장육성재단 청년상인 응원 댓글 이벤트",
+   "prize": "투썸 오벌 티라미수 쁘띠 50명 추첨",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgoXKjnE-TC/",
+   "result": "대기",
+   "announcedAt": "2027-01-04",
+   "note": "@tmdf_story 팔로우+좋아요+청년상인 응원 댓글([계정 비공개] 명의, 17:22). 별도 폼 없음 → 댓글 805→806 확인. 발표 1/4",
+   "keys": [
+    "insta:DgoXKjnE-TC",
+    "title:전통시장육성재단청년상인응원댓글"
+   ]
+  },
+  {
+   "no": 236,
+   "appliedAt": "2026-12-09",
+   "platform": "인스타그램",
+   "title": "청년안심주택 팔로워 8만 대장정 EVENT",
+   "prize": "네이버페이 3만원 1명·2만원 4명·1만원 8명·아메리카노 67명 (총 80명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgtLqv9z4v5/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "@seoul_youth_house 팔로우+좋아요+보고 싶은 콘텐츠 댓글([계정 비공개] 명의, 17:14). 별도 폼 없음. 공유하기 단계는 생략(내 스토리 공개 게시라 계정 노출) → 댓글 게시 확인. 발표 12/18",
+   "keys": [
+    "insta:DgtLqv9z4v5",
+    "title:청년안심주택팔로워8만대장정"
+   ]
+  },
+  {
+   "no": 235,
+   "appliedAt": "2026-12-09",
+   "platform": "인스타그램",
+   "title": "중앙육아종합지원센터 빈틈을 잇는 한마디 댓글 이벤트",
+   "prize": "치킨 모바일 상품권 100명 추첨",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgg7tKkI4ik/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@central_scc 팔로우+좋아요+육아 지원 바람 댓글([계정 비공개] 명의, 17:10). 별도 폼 없음 → 댓글 게시 확인",
+   "keys": [
+    "insta:Dgg7tKkI4ik",
+    "title:중앙육아종합지원센터빈틈을잇는한마디댓글"
+   ]
+  },
+  {
+   "no": 234,
+   "appliedAt": "2026-12-09",
+   "platform": "인스타그램",
+   "title": "그레이트북스 마음대청소 댓글 이벤트",
+   "prize": "베베숲 시그니처 위드블루 1박스 50명 추첨",
+   "deadline": "2026-12-09",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgeVAljCQwp/",
+   "result": "대기",
+   "announcedAt": "2026-12-11",
+   "note": "@greatbooks_kr 팔로우+좋아요+2026 아쉬움·2027 다짐 댓글([계정 비공개] 명의, 17:05). 별도 폼 없음(친구 태그는 선택) → 댓글 게시 확인. 발표 12/11",
+   "keys": [
+    "insta:DgeVAljCQwp",
+    "title:그레이트북스마음대청소댓글"
+   ]
+  },
   {
    "no": 233,
    "appliedAt": "2026-12-09",
