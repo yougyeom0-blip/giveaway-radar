@@ -97,6 +97,7 @@
     quiz: (e) => e.category === "quiz",
     chat: (e) => ["vote", "comment", "follow"].includes(e.category),
     trial: (e) => e.category === "trial",
+    contest: (e) => e.category === "contest",
     apptech: (e) => ["apptech", "coupon"].includes(e.category),
   };
   const SIDO = ["서울", "경기", "인천", "부산", "대구", "대전", "광주", "울산", "세종",
@@ -134,7 +135,7 @@
     new: (a, b) => String(b.addedAt || "").localeCompare(String(a.addedAt || "")) || a._dday - b._dday,
   };
 
-  const haystack = (ev) => `${ev.title} ${ev.prize} ${ev.host} ${ev.platformLabel} ${ev.categoryLabel} ${ev.region || ""} ${ev.subregion || ""} ${ev.trialType || ""} ${(ev.sourceNames || []).join(" ")}`.toLowerCase();
+  const haystack = (ev) => `${ev.title} ${ev.prize} ${ev.host} ${ev.platformLabel} ${ev.categoryLabel} ${ev.region || ""} ${ev.subregion || ""} ${ev.trialType || ""} ${(ev.tags || []).join(" ")} ${(ev.sourceNames || []).join(" ")}`.toLowerCase();
   function matchesQuery(ev, q) {
     if (!q) return true;
     const hay = haystack(ev);
@@ -185,6 +186,7 @@
     }
     const rb = regionBadge(ev);
     if (rb) badges.push(`<span class="badge region ${rb.kind}" title="체험·지역 정보">${esc(rb.text)}</span>`);
+    if (ev.tags && ev.tags.length) badges.push(`<span class="badge tag" title="글(문구·아이디어)로 응모하는 공모전">${ev.tags.map(esc).join(" · ")}</span>`);
     if (mine) badges.push(`<span class="badge mine">내가 응모 · ${fmtStamp(MARKS[ev.id])}</span>`);
     if (isNew) badges.push(`<span class="badge new">NEW</span>`);
     if (ev.agentForbidden) badges.push(`<span class="badge warn" title="주최 측이 자동 응모를 금지한 이벤트">자동응모 금지</span>`);

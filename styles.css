@@ -355,6 +355,10 @@ body {
 }
 .badge.region.ship { background: #edf0f7; color: #45527a; }
 .badge.region.visit { background: #e9f4ed; color: #276445; }
+/* 공모전 태그 — 문구·아이디어·글쓰기로 응모하는 건 */
+.badge.tag {
+  background: #f1ecfa; color: #4d3a72; padding: 3px 8px; font-size: 11px; font-weight: 700;
+}
 .card-title {
   margin: 10px 0 0; font-size: 15.5px; font-weight: 700; line-height: 1.38;
   letter-spacing: -0.025em;

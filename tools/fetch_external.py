@@ -20,6 +20,16 @@
   moapick     https://moapick24.com/llms-full.txt   (전체 목록 표, 응모는 모아픽 상세 페이지 경유)
   eventhouse  https://www.eventhouse.kr/site/       (정보 보강 전용 — 응모 링크는 로그인 필요)
 
+체험단(공개 목록)
+  sayview      https://sayview.co.kr/campaigns       (robots: /campaigns 공개, /api/ 금지 — 목록+상세만)
+  dinnerqueen  https://dinnerqueen.net/taste         (맛집·릴스·배송 체험단 목록+상세)
+
+공모전(공개 목록)
+  wevity       https://www.wevity.com/?c=find&s=1&gub=1  (목록 + 상세의 접수기간·상금)
+  thinkcontest https://www.thinkcontest.com/thinkgood/user/contest/  (공개 목록 JSON)
+  contestkorea https://www.contestkorea.com/sub/list.php?int_gbn=1   (목록 + 상세의 시상내역)
+  allcon       https://www.all-con.co.kr/list/contest/1  (공개 목록 JSON)
+
 사용
 ----
   python3 tools/fetch_external.py                       # 오늘 기준, 사이트 폴더에 events.json
@@ -75,10 +85,17 @@ SOURCES = {
     "freeticket": {"name": "프리티켓",    "home": "https://freeticket.co.kr/"},
     "moapick":    {"name": "모아픽",      "home": "https://moapick24.com/"},
     "eventhouse": {"name": "이벤트하우스", "home": "https://www.eventhouse.kr/site/"},
+    "sayview":    {"name": "세이뷰",      "home": "https://sayview.co.kr/campaigns"},
+    "dinnerqueen": {"name": "디너의여왕", "home": "https://dinnerqueen.net/taste"},
+    "wevity":     {"name": "위비티",      "home": "https://www.wevity.com/"},
+    "thinkcontest": {"name": "씽굿",     "home": "https://www.thinkcontest.com/"},
+    "contestkorea": {"name": "콘테스트코리아", "home": "https://www.contestkorea.com/"},
+    "allcon":     {"name": "올콘",       "home": "https://www.all-con.co.kr/"},
 }
 # 응모 URL 을 그대로 쓸 수 있는 순서(원본 → 집계 사이트)
 ENTRY_RANK = ["ddalkak", "rewardrank", "yeokdaega", "hanpun", "zzalzzal", "ssalmeok",
-              "lalatap", "eventro", "freeticket", "moapick", "eventhouse"]
+              "lalatap", "eventro", "freeticket", "moapick", "eventhouse",
+              "sayview", "dinnerqueen", "wevity", "thinkcontest", "contestkorea", "allcon"]
 # 집계 사이트 도메인 — 이 URL 은 '응모 폼'이 아니므로 중복 판정 키로 쓰지 않는다
 AGGREGATOR_HOSTS = {
     "ddalkak.work", "rewardrank.co.kr", "yeokdaega.pages.dev", "hanpun.xyz",
@@ -90,8 +107,15 @@ AGGREGATOR_HOSTS = {
 CATEGORY_LABEL = {
     "survey": "설문", "quiz": "퀴즈", "vote": "투표", "comment": "댓글",
     "follow": "팔로우", "trial": "체험단", "apptech": "앱테크",
-    "coupon": "쿠폰", "event": "참여", "other": "기타",
+    "coupon": "쿠폰", "event": "참여", "contest": "공모전", "other": "기타",
 }
+
+# 문구·아이디어로 바로 응모할 수 있는 공모전 표시(제목·설명에서 찾는다)
+CONTEST_TAG_RULES: tuple[tuple[str, re.Pattern], ...] = (
+    ("문구", re.compile(r"네이밍|슬로건|표어|문구|카피|캐치프레이즈|브랜드명|명칭|이름\s*공모|제명|교명|애칭")),
+    ("아이디어", re.compile(r"아이디어|제안\s*공모|정책\s*제안|기획\s*공모|네이밍\s*아이디어")),
+    ("글쓰기", re.compile(r"4행시|사행시|삼행시|행시|시\s*공모|시나리오|수기|에세이|감상문|독후감|편지|소설|문학|글쓰기|스토리\s*공모")),
+)
 
 PLATFORM_LABEL = {
     "naver_form": "네이버폼",
@@ -464,7 +488,7 @@ PRIZE_WORDS_RE = re.compile(
 
 META_TAIL_RE = re.compile(
     r"(?:\s+(?:관리자|작성자|담당부서|조회\s*수?|작성일|등록일|댓글\s*\d+)\b.*$)"
-    r"|(?:\s*NEW\s*새?\s*글?.*$)|(?:\s{2,}.*$)")
+    r"|(?:\s+NEW\s*새글.*$)|(?:\s+NEW\s*$)|(?:\s{2,}.*$)")
 DATE_META_RE = re.compile(r"\s*\d{4}[-.]\d{2}[-.]\d{2}\s+\d{1,2}:\d{2}.*$|\s*\d{4}\.\d{2}\.\d{2}\s*$")
 
 
@@ -487,6 +511,7 @@ def title_key(title: str) -> str:
     t = html.unescape(core_title(title)).lower()
     t = re.sub(r"<[^>]{0,100}>", " ", t)
     t = re.sub(r"\[[^\]]{1,40}\]", " ", t)
+    t = re.sub(r"[「『][^」』]{1,40}[」』]", " ", t)
     t = re.sub(r"[（(][^)）]{0,40}[)）]", " ", t)
     t = re.sub(r"[^0-9a-z가-힣]+", "", t)
     t = re.sub(r"^(20)?2[0-9]년?", "", t)
@@ -630,6 +655,7 @@ class Rec:
     subregion: str = ""
     trial_type: str = ""
     announced_at: str = ""  # 당첨자 발표일(원본이 알려 준 경우만)
+    tags: list[str] = field(default_factory=list)  # 공모전 성격 태그(문구·아이디어·글쓰기 등)
 
     def prize_text(self) -> str:
         parts = []
@@ -1336,6 +1362,783 @@ def src_freeticket(today: date, fetch_pages: bool) -> list[Rec]:
     return out
 
 
+# ──────────────────────────────────────────────────────────────
+# 체험단·공모전 공통 도구 — 상세 캐시, 기간 표기, 태그
+# ──────────────────────────────────────────────────────────────
+CACHE_DIR = TOOLS / "cache"
+
+
+def detail_cache(name: str) -> dict:
+    """상세 페이지에서 뽑은 값을 id 별로 기억한다(같은 페이지를 반복해 받지 않도록)."""
+    p = CACHE_DIR / f"{name}_detail.json"
+    try:
+        return json.loads(p.read_text("utf-8")) if p.exists() else {}
+    except Exception:
+        return {}
+
+
+def save_detail_cache(name: str, cache: dict) -> None:
+    p = CACHE_DIR / f"{name}_detail.json"
+    try:
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(json.dumps(cache, ensure_ascii=False, indent=0, sort_keys=True), "utf-8")
+    except Exception:
+        pass
+
+
+def cached_details(ids: list[str], cache: dict, fetch_one, ttl_days: int = 7,
+                   workers: int = 4) -> int:
+    """캐시에 없는 id 만 상세 페이지를 받아 cache 를 채운다. 실패한 건은 건너뛴다."""
+    now = datetime.now(KST)
+    todo = []
+    for i in ids:
+        hit = cache.get(i)
+        if not hit or not hit.get("at"):
+            todo.append(i)
+            continue
+        try:
+            if (now - datetime.fromisoformat(hit["at"])).days >= ttl_days:
+                todo.append(i)
+        except Exception:
+            todo.append(i)
+    todo = list(dict.fromkeys(todo))
+    if not todo:
+        return 0
+
+    def one(i: str):
+        try:
+            got = fetch_one(i)
+        except Exception as exc:  # noqa: BLE001
+            print(f"  · 상세 실패 {i}: {str(exc)[:80]}", file=sys.stderr)
+            return i, None
+        time.sleep(0.15)
+        return i, got
+
+    done = 0
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        for i, got in ex.map(one, todo):
+            if not isinstance(got, dict):
+                continue
+            got["at"] = now.isoformat(timespec="seconds")
+            cache[i] = got
+            done += 1
+    return done
+
+
+def plain_text(page: str, limit: int | None = None) -> str:
+    """HTML 에서 스크립트·스타일·태그를 걷어 낸 한 줄 텍스트."""
+    s = re.sub(r"<script.*?</script>", " ", page or "", flags=re.S)
+    s = re.sub(r"<style.*?</style>", " ", s, flags=re.S)
+    s = re.sub(r"<[^>]{0,300}>", " ", s)
+    s = html.unescape(s).replace("\u200b", "")
+    s = re.sub(r"\s+", " ", s).strip()
+    return s[:limit] if limit else s
+
+
+def short_date(year: int, month: int, day: int) -> date | None:
+    try:
+        return date(year, month, day)
+    except ValueError:
+        return None
+
+
+def range_end(period: str, today: date) -> tuple[str | None, str]:
+    """'12.07~12.13' / '26.11.30~26.12.14' / '2026.12.01 ~ 2026.12.14' 의 끝 날짜."""
+    s = clean_text(period, 60)
+    m = re.search(r"(\d{2,4})[.\-/](\d{1,2})[.\-/](\d{1,2})\s*[~–—-]\s*(\d{2,4})[.\-/](\d{1,2})[.\-/](\d{1,2})", s)
+    if m:
+        y1, m1, d1 = int(m.group(1)), int(m.group(2)), int(m.group(3))
+        y2, m2, d2 = int(m.group(4)), int(m.group(5)), int(m.group(6))
+    else:
+        # 연도 없이 '12.07~12.13' 으로 적힌 경우
+        m = re.search(r"(?<!\d)(\d{1,2})\.(\d{1,2})\s*[~–—-]\s*(\d{1,2})\.(\d{1,2})(?!\d)", s)
+        if not m:
+            return None, ""
+        y1 = y2 = today.year
+        m1, d1, m2, d2 = (int(m.group(i)) for i in (1, 2, 3, 4))
+    if y1 < 100:
+        y1 += 2000
+    if y2 < 100:
+        y2 += 2000
+    start = short_date(y1, m1, d1)
+    end = short_date(y2, m2, d2)
+    if not end:
+        return None, ""
+    # 연도 없이 적힌 '12.20~01.05' 처럼 끝이 앞으로 돌아가면 해를 넘긴 것
+    if end < today - timedelta(days=200) and not (start and end.year > start.year):
+        end = short_date(end.year + 1, m2, d2) or end
+    return end.isoformat(), ""
+
+
+def contest_tags(*texts: str) -> list[str]:
+    blob = " ".join(clean_text(t or "", 400) for t in texts)
+    return [name for name, pat in CONTEST_TAG_RULES if pat.search(blob)][:3]
+
+
+def prize_from_award(text: str, limit: int = 120) -> str:
+    """'총 1천만원이하 · 1등 20만원' 같은 상금 요약."""
+    s = clean_text(text, limit)
+    return s.strip(" ·,-")
+
+
+def normalize_contest_prize(text: str) -> str:
+    """콘테스트코리아의 '상금(총상금 : 2,800만원 / 1위 : 1,000만원)' 표기를 짧게."""
+    s = clean_text(text, 150)
+    s = re.sub(r"^기타\s*[:：]\s*", "", s)
+    s = re.sub(
+        r"^상금(?:\+상품)?\s*\(\s*총상금\s*:\s*([^/)]+?)\s*/\s*1위\s*:\s*([^/)\s]+)[^)]*\)",
+        r"총 \1 · 1위 \2", s)
+    if s.strip() in {"없음", "-", "N/A", "없슴"}:
+        return ""
+    return s.strip(" ·,-")
+
+
+# ──────────────────────────────────────────────────────────────
+# 체험단 — 세이뷰
+# ──────────────────────────────────────────────────────────────
+SAYVIEW_RE = {
+    "href": re.compile(r'\{"href":"/campaigns/([0-9a-f-]{36})"'),
+    "alt": re.compile(r'"alt":"([^"]*)"'),
+    "type": re.compile(r'badge shrink-0 bg-emerald-50 text-emerald-700","children":"([^"]*)"'),
+    "title": re.compile(r'line-clamp-2 min-h-\[2\.6em\][^"]*","children":"([^"]*)"'),
+    "desc": re.compile(r'line-clamp-1 text-sm text-gray-500","children":"([^"]*)"'),
+    "cap": re.compile(r'"children":\[" / ",(\d+),"명"\]'),
+    "days": re.compile(r'"children":"([^"]*?일 남음|[^"]*?마감)"'),
+    "value": re.compile(r'"children":\["([\d,]+원)",false\]'),
+    "category": re.compile(r'truncate text-xs text-gray-400","children":"([^"]*)"'),
+}
+
+
+def src_sayview(today: date, fetch_pages: bool) -> list[Rec]:
+    """세이뷰(sayview.co.kr) — 방문형·배송형 체험단 공개 목록.
+
+    robots.txt 가 /campaigns 공개 페이지는 허용하고 /api/ 는 금지하므로,
+    목록(/campaigns)과 상세(/campaigns/{id}) HTML 만 읽는다. 정확한 마감일과
+    방문 주소는 상세에만 있어서, 처음 보는 캠페인만 상세를 받아 캐시에 남긴다.
+    """
+    page = http_get("https://sayview.co.kr/campaigns", timeout=35).replace('\\"', '"')
+    blocks = re.split(r'\{"href":"/campaigns/', page)[1:]
+    cache = detail_cache("sayview") if fetch_pages else {}
+    basic: list[tuple[str, Rec]] = []
+
+    for b in blocks:
+        uid = b.split('"', 1)[0]
+        if not re.fullmatch(r"[0-9a-f-]{36}", uid):
+            continue
+
+        def grab(key: str) -> str:
+            m = SAYVIEW_RE[key].search(b)
+            return html.unescape(m.group(1)) if m else ""
+
+        title = clean_text(grab("title") or grab("alt"), 160)
+        if not title:
+            continue
+        days = grab("days")
+        if "모집 마감" in days or "마감됨" in days:
+            continue
+        deadline, dtime = None, ""
+        m = re.search(r"(\d+)\s*일\s*남음", days)
+        if m:
+            deadline = (today + timedelta(days=int(m.group(1)))).isoformat()
+        elif "오늘" in days:
+            deadline = today.isoformat()
+        elif "내일" in days:
+            deadline = (today + timedelta(days=1)).isoformat()
+
+        ttype = grab("type")
+        if not ttype and re.match(r"^\[재택\]", title):
+            ttype = "배송형"
+        value = grab("value")
+        desc = clean_text(grab("desc"), 90)
+        cap = grab("cap")
+        prize = value or desc
+        prize = re.sub(r"^체험\s*제공\s*", "", prize).strip()
+        rec = Rec(
+            source="sayview",
+            title=title,
+            entry_url=f"https://sayview.co.kr/campaigns/{uid}",
+            category="trial",
+            deadline=deadline,
+            deadline_time=dtime,
+            prizes=[{"name": prize, "winners": int(cap) if cap.isdigit() else None}] if prize else [],
+            winners=int(cap) if cap.isdigit() else None,
+            requires={"login": True, "sns": True, "identity": False, "app": False,
+                      "captcha": False, "purchase": False},
+            source_url=f"https://sayview.co.kr/campaigns/{uid}",
+            source_id=uid,
+            note=desc,
+            platform_hint="own_site",
+            trial_type=ttype,
+        )
+        basic.append((uid, rec))
+
+    if fetch_pages and basic:
+        def one(uid: str) -> dict:
+            text = plain_text(http_get(f"https://sayview.co.kr/campaigns/{uid}", timeout=25), 20000)
+            got: dict = {}
+            m = re.search(r"신청 기간\s*(\d{4}\.\d{2}\.\d{2})\s*~\s*(\d{4}\.\d{2}\.\d{2})", text)
+            if m:
+                got["deadline"] = m.group(2).replace(".", "-")
+            m = re.search(r"신청\s*\d+\s*/\s*모집\s*(\d+)", text)
+            if m:
+                got["cap"] = m.group(1)
+            m = re.search(r"방문 장소\s*(.+?)\s*지도보기", text)
+            if m:
+                got["addr"] = clean_text(m.group(1), 100)
+            m = re.search(r"등록 업체\s*(.+?)\s*제공 내역", text)
+            if m:
+                got["host"] = clean_text(m.group(1), 60)
+            m = re.search(r"제공 내역\s*(.+?)\s*제공 가치", text)
+            if m:
+                got["prize"] = clean_text(m.group(1), 90)
+            return got
+
+        cached_details([u for u, _ in basic], cache, one)
+        save_detail_cache("sayview", cache)
+
+    out: list[Rec] = []
+    for uid, rec in basic:
+        d = cache.get(uid) or {}
+        if d.get("deadline"):
+            rec.deadline = d["deadline"]
+        if d.get("cap", "").isdigit():
+            rec.winners = int(d["cap"])
+            if rec.prizes:
+                rec.prizes[0]["winners"] = int(d["cap"])
+        if d.get("host"):
+            rec.host = d["host"]
+        if d.get("prize"):
+            prize = re.sub(r"^체험\s*제공\s*", "", d["prize"]).strip()
+            if rec.prizes:
+                rec.prizes[0]["name"] = prize
+            if not rec.note:
+                rec.note = prize
+        if d.get("addr"):
+            rec.note = (rec.note + " · " + d["addr"]).strip(" ·")
+        out.append(rec)
+    return out
+
+
+# ──────────────────────────────────────────────────────────────
+# 체험단 — 디너의여왕
+# ──────────────────────────────────────────────────────────────
+DQ_CARD_RE = re.compile(r'<div class="qz-dq-card campaign(.*?)(?=<div class="qz-dq-card campaign|$)', re.S)
+
+
+def src_dinnerqueen(today: date, fetch_pages: bool) -> list[Rec]:
+    """디너의여왕(dinnerqueen.net) — 맛집·릴스·배송 체험단 공개 목록.
+
+    robots.txt 의 'User-agent: * Allow: /' 규칙을 따르고, 목록(/taste)과
+    상세(/taste/{id})만 읽는다(검색·마이페이지는 건드리지 않는다).
+    """
+    page = http_get("https://dinnerqueen.net/taste", timeout=35)
+    cache = detail_cache("dinnerqueen") if fetch_pages else {}
+    basic: list[tuple[str, Rec]] = []
+    seen: set[str] = set()
+
+    for card in DQ_CARD_RE.findall(page):
+        m = re.search(r'<a class="qz-dq-card__link[^"]*" href="([^"]+)" title="([^"]*)"', card)
+        if not m:
+            continue
+        link = html.unescape(m.group(1))
+        sid = re.search(r"/taste/(\d+)", link)
+        if not sid or sid.group(1) in seen:
+            continue
+        seen.add(sid.group(1))
+        title = clean_text(html.unescape(m.group(2)), 160)
+        title = re.sub(r"\s*신청하기$", "", title).strip()
+        if not title:
+            continue
+        # [프리미엄]·[릴스] 같은 형식 표시는 떼고 지역 표시는 남긴다
+        title = re.sub(r"\[(프리미엄|릴스|클립|랜덤픽|배송|기자단|신규)\]", "", title)
+        title = clean_text(title, 160)
+
+        dday = re.search(r'<strong class="w-800">(?:<span[^>]*>(\d+)</span>일 남음|오늘까지|내일까지)', card)
+        deadline = None
+        raw_day = re.search(r'<strong class="w-800">(.*?)</strong>', card, re.S)
+        day_txt = clean_text(raw_day.group(1), 20) if raw_day else ""
+        if dday and dday.group(1):
+            deadline = (today + timedelta(days=int(dday.group(1)))).isoformat()
+        elif "오늘" in day_txt:
+            deadline = today.isoformat()
+        elif "내일" in day_txt:
+            deadline = (today + timedelta(days=1)).isoformat()
+
+        sub = re.search(r'<p class="qz-caption-kr color-placeholder ellipsis w-500">(.*?)</p>', card, re.S)
+        prize = clean_text(sub.group(1), 90) if sub else ""
+        cnt = re.search(r'<strong class="color-title">신청 \d+</strong>.*?<span class="color-subtitle">(\d+)</span>', card, re.S)
+        cap = int(cnt.group(1)) if cnt and cnt.group(1).isdigit() else None
+        badges = " ".join(re.findall(r"<strong[^>]*>([^<]{1,6})</strong>", card))
+        if "배송" in badges:
+            ttype = "배송형"
+        elif "기자단" in badges:
+            ttype = "기자단"
+        else:
+            ttype = "방문형"
+        rec = Rec(
+            source="dinnerqueen",
+            title=title,
+            entry_url="https://dinnerqueen.net" + link,
+            category="trial",
+            deadline=deadline,
+            prizes=[{"name": prize, "winners": cap}] if prize else [],
+            winners=cap,
+            requires={"login": True, "sns": True, "identity": False, "app": False,
+                      "captcha": False, "purchase": False},
+            source_url="https://dinnerqueen.net" + link,
+            source_id=sid.group(1),
+            note=prize,
+            platform_hint="own_site",
+            trial_type=ttype,
+        )
+        basic.append((sid.group(1), rec))
+
+    if fetch_pages and basic:
+        def one(ev_id: str) -> dict:
+            text = plain_text(http_get(f"https://dinnerqueen.net/taste/{ev_id}", timeout=25), 20000)
+            got: dict = {}
+            m = re.search(r"신청 기간.{0,40}?(\d{2})\.(\d{2})\.(\d{2})\s*[–~\-]\s*(\d{2})\.(\d{2})\.(\d{2})", text)
+            if m:
+                y, mo, d = 2000 + int(m.group(4)), int(m.group(5)), int(m.group(6))
+                got["deadline"] = f"{y:04d}-{mo:02d}-{d:02d}"
+            m = re.search(r"(\d+)\s*/\s*(\d+)명", text)
+            if m:
+                got["cap"] = m.group(2)
+            m = re.search(r"방문 위치\s*:\s*(.+?)\s*(?:-->|인스타 해시태그)", text)
+            if m:
+                got["addr"] = clean_text(m.group(1), 100)
+            m = re.search(r"제공 내역\s*(.+?)\s*참여 전 필수", text)
+            if m:
+                got["prize"] = clean_text(m.group(1), 90)
+            return got
+
+        cached_details([i for i, _ in basic], cache, one)
+        save_detail_cache("dinnerqueen", cache)
+
+    out: list[Rec] = []
+    for ev_id, rec in basic:
+        d = cache.get(ev_id) or {}
+        if d.get("deadline"):
+            rec.deadline = d["deadline"]
+        if d.get("cap", "").isdigit():
+            rec.winners = int(d["cap"])
+            if rec.prizes:
+                rec.prizes[0]["winners"] = int(d["cap"])
+        if d.get("prize"):
+            rec.note = d["prize"]
+            if rec.prizes:
+                rec.prizes[0]["name"] = d["prize"]
+        if d.get("addr"):
+            rec.note = (rec.note + " · " + d["addr"]).strip(" ·")
+        out.append(rec)
+    return out
+
+
+# ──────────────────────────────────────────────────────────────
+# 공모전 — 위비티
+# ──────────────────────────────────────────────────────────────
+WV_ROW_RE = re.compile(
+    r'<li[^>]*>\s*<!--class="bg" -->\s*<div class="tit">(.*?)</li>', re.S)
+
+
+def src_wevity(today: date, fetch_pages: bool) -> list[Rec]:
+    """위비티(wevity.com) — 공모전 공개 목록 3쪽 + 상세의 접수기간·상금.
+
+    robots.txt 는 Allow:/ 만 둔다. 목록의 D-day 는 일 단위라 정확하고,
+    상세에서 접수 마감일과 시상내역을 한 번만 받아 캐시에 남긴다.
+    """
+    cache = detail_cache("wevity") if fetch_pages else {}
+    basic: list[tuple[str, Rec]] = []
+    seen: set[str] = set()
+    for gp in (1, 2, 3):
+        try:
+            page = http_get(f"https://www.wevity.com/?c=find&s=1&gub=1&gp={gp}", timeout=30)
+        except Exception:
+            if gp == 1:
+                raise
+            break
+        i = page.find('<div class="ms-list">')
+        if i < 0:
+            continue
+        seg = page[i:page.find("<!-- section6 end -->", i) if page.find("<!-- section6 end -->", i) > 0 else len(page)]
+        for row in WV_ROW_RE.findall(seg):
+            a = re.search(r'<a href="([^"]*)">(.*?)</a>', row, re.S)
+            if not a:
+                continue
+            url = html.unescape(a.group(1))
+            if "gbn=view" not in url:
+                continue
+            ix = re.search(r"ix=(\d+)", url)
+            if not ix or ix.group(1) in seen:
+                continue
+            seen.add(ix.group(1))
+            raw_title = re.sub(r"<span[^>]*stat[^>]*>.*?</span>", " ", a.group(2), flags=re.S)
+            title = clean_text(raw_title, 160)
+            if not title:
+                continue
+            status_m = re.search(r'<span class="dday[^"]*">([^<]*)</span>', row)
+            status = clean_text(status_m.group(1), 10) if status_m else ""
+            if status in {"마감", "접수예정"}:
+                continue
+            field_m = re.search(r"분야\s*:\s*([^<]*)", row)
+            fields = clean_text(field_m.group(1), 120) if field_m else ""
+            # 서포터즈·봉사 모집만 있는 건은 공모전이 아니라 대외활동이므로 뺀다
+            fset = {f.strip() for f in fields.split(",") if f.strip()}
+            if fset and fset <= {"대외활동/서포터즈", "봉사활동", "취업/창업", "기타"}:
+                continue
+            dday_m = re.search(r"(D-\d+|D-DAY)", row)
+            deadline = None
+            if dday_m:
+                n = re.search(r"D-(\d+)", dday_m.group(1))
+                deadline = (today + timedelta(days=int(n.group(1)))).isoformat() if n else today.isoformat()
+            organ = re.search(r'<div class="organ">([^<]*)</div>', row)
+            host = clean_text(organ.group(1), 60) if organ else ""
+            tags = contest_tags(title)
+            rec = Rec(
+                source="wevity",
+                title=title,
+                entry_url="https://www.wevity.com/" + url,
+                host=host,
+                category="contest",
+                deadline=deadline,
+                eligibility="",
+                source_url="https://www.wevity.com/" + url,
+                source_id=ix.group(1),
+                note=("분야 " + fields) if fields else "",
+                platform_hint="own_site",
+                tags=tags[:3],
+            )
+            rec.requires = {"login": False, "sns": False, "identity": False, "app": False,
+                            "captcha": False, "purchase": False}
+            basic.append((ix.group(1), rec))
+
+    if fetch_pages and basic:
+        def one(ix: str) -> dict:
+            text = plain_text(http_get(
+                f"https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=1&ix={ix}", timeout=25), 20000)
+            got: dict = {}
+            m = re.search(r"접수기간\s*(\d{4}-\d{2}-\d{2})\s*~\s*(\d{4}-\d{2}-\d{2})", text)
+            if m:
+                got["deadline"] = m.group(2)
+            m = re.search(r"주최/주관\s*(.{2,40}?)\s*(?:후원/협찬|접수기간)", text)
+            if m:
+                got["host"] = clean_text(m.group(1), 60)
+            m = re.search(r"응모대상\s*(.{1,30}?)\s*주최/주관", text)
+            if m:
+                got["who"] = clean_text(m.group(1), 40)
+            parts = []
+            m = re.search(r"총 상금\s*((?:(?!1등 상금|홈페이지|첨부파일).){0,40}?)\s*1등 상금\s*((?:(?!홈페이지|첨부파일).){0,80}?)\s*(?:홈페이지|첨부파일)", text)
+            if m:
+                total, first = clean_text(m.group(1), 20), clean_text(m.group(2), 20)
+                if total and total not in {"전체", "다양한 혜택", "없음", "-"}:
+                    parts.append("총 " + total)
+                if first and first not in {"다양한 혜택", "없음", "-"}:
+                    parts.append("1등 " + first)
+            m = re.search(r"■\s*시상내역\s*[:：]\s*(.{5,120}?)(?:\s*[-■]|\s*문의)", text)
+            if m:
+                got["award"] = clean_text(m.group(1), 120)
+            if parts:
+                got["prize"] = prize_from_award(" · ".join(parts))
+            elif got.get("award"):
+                got["prize"] = got["award"]
+            m = re.search(r"홈페이지\s*(https?://[^\s]+)", text)
+            if m:
+                got["home"] = m.group(1)
+            return got
+
+        cached_details([i for i, _ in basic], cache, one)
+        save_detail_cache("wevity", cache)
+
+    out: list[Rec] = []
+    for ix, rec in basic:
+        d = cache.get(ix) or {}
+        if d.get("deadline"):
+            rec.deadline = d["deadline"]
+        if d.get("host"):
+            rec.host = d["host"]
+        if d.get("who"):
+            rec.eligibility = d["who"]
+        prize = d.get("prize") or ""
+        if prize:
+            rec.prizes = [{"name": prize, "winners": winners_of(prize)}]
+            rec.winners = rec.winners or winners_of(prize)
+        if d.get("home"):
+            rec.note = (rec.note + " 홈페이지 " + d["home"]).strip()
+        # 상금이 없고 '모집' 안내만 있는 건은 공모전이 아니라 대외활동이다
+        if not rec.prizes and re.search(r"모집|서포터즈|기자단|멘토|봉사|모니터단|교육생", rec.title):
+            continue
+        out.append(rec)
+    return out
+
+
+# ──────────────────────────────────────────────────────────────
+# 공모전 — 씽굿(thinkcontest)
+# ──────────────────────────────────────────────────────────────
+def src_thinkcontest(today: date, fetch_pages: bool) -> list[Rec]:
+    """씽굿(thinkcontest.com) — 공개 목록 JSON.
+
+    목록 화면이 쓰는 subList.do 를 그대로 호출한다(로그인 불필요, robots Allow).
+    응답에 접수기간·주최·상금·응모대상이 모두 들어 있어 상세를 따로 받지 않는다.
+    최근 등록 4쪽까지 보고 '접수중·마감임박'만 남긴다.
+    """
+    payloads = [{"recordsPerPage": 10, "currentPageNo": p, "searchStatus": "Y",
+                 "sidx": "", "sord": ""} for p in (1, 2, 3, 4)]
+    out: list[Rec] = []
+    seen: set[str] = set()
+    for body in payloads:
+        req = urllib.request.Request(
+            "https://www.thinkcontest.com/thinkgood/user/contest/subList.do",
+            data=json.dumps(body).encode("utf-8"),
+            headers={"User-Agent": UA, "Content-Type": "application/json",
+                     "Accept": "application/json",
+                     "Referer": "https://www.thinkcontest.com/thinkgood/user/contest/index.do"})
+        with urllib.request.urlopen(req, timeout=30) as res:
+            data = json.loads(res.read().decode("utf-8", "replace"))
+        rows = data.get("listJsonData") or []
+        if not rows:
+            break
+        for r in rows:
+            if (r.get("reg_type") or "contest") != "contest":
+                continue
+            pk = str(r.get("contest_pk") or "")
+            if not pk or pk in seen:
+                continue
+            seen.add(pk)
+            title = clean_text(r.get("program_nm") or "", 160)
+            if not title:
+                continue
+            process = clean_text(r.get("process_nm") or "", 10)
+            if process and process not in {"접수중", "마감임박"}:
+                continue
+            deadline, _ = parse_date(r.get("finish_dt") or r.get("receive_period") or "", today)
+            if not deadline:
+                continue
+            prize = clean_text(r.get("prize_money") or "", 60)
+            award = clean_text(r.get("award_type_etc") or "", 40)
+            if prize and prize not in "총상금":
+                if "원" not in prize and not re.search(r"[A-Za-z]", prize):
+                    prize = prize + "원"
+                prize = "상금 " + prize
+            who = clean_text(r.get("enter_qualified_etc") or "", 50)
+            host = clean_text(r.get("host_company") or r.get("supervises_company") or "", 60)
+            syllabus = plain_text(r.get("competition_syllabus") or "", 1200)
+            tags = contest_tags(title, syllabus)
+            rec = Rec(
+                source="thinkcontest",
+                title=title,
+                entry_url=f"https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk={pk}",
+                host=host,
+                category="contest",
+                deadline=deadline,
+                prizes=[{"name": prize or award, "winners": None}] if (prize or award) else [],
+                eligibility=who,
+                requires={"login": False, "sns": False, "identity": False, "app": False,
+                          "captcha": False, "purchase": False},
+                source_url=f"https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk={pk}",
+                source_id=pk,
+                note=clean_text(r.get("homepage_nm") or "", 40),
+                platform_hint="own_site",
+                tags=tags,
+            )
+            home = (r.get("hompage_url") or "").strip()
+            if home.startswith("http"):
+                rec.note = (rec.note + " " + home).strip()
+            # 상금이 없고 모집·오디션 안내만 있는 건은 공모전이 아니라 대외활동이다
+            if not rec.prizes and re.search(r"모집|오디션|서포터즈|기자단|멘토|모니터", title):
+                continue
+            out.append(rec)
+    return out
+
+
+# ──────────────────────────────────────────────────────────────
+# 공모전 — 콘테스트코리아
+# ──────────────────────────────────────────────────────────────
+CK_ROW_RE = re.compile(
+    r'<li[^>]*>(?:(?!</li>).)*?<div class="title">\s*<a href="(view\.php[^"]*)">(.*?)</a>'
+    r'.*?<li class="icon_1"><strong>주최</strong>\s*\.\s*(.*?)</li>'
+    r'.*?<span class="step-1"><em>접수</em>\s*(.*?)</span>'
+    r'.*?<span class="day"[^>]*>(.*?)</span>\s*<span class="condition"[^>]*>(.*?)</span>', re.S)
+
+
+def src_contestkorea(today: date, fetch_pages: bool) -> list[Rec]:
+    """콘테스트코리아(contestkorea.com) — 마감 임박순 목록 2쪽 + 상세 시상내역.
+
+    로그인 없이 열리는 목록(/sub/list.php)을 쓰고, 상세에서 시상내역·접수기간을
+    한 번만 받아 캐시한다. robots.txt 는 Allow:/ 뿐이다.
+    """
+    cache = detail_cache("contestkorea") if fetch_pages else {}
+    basic: list[tuple[str, Rec]] = []
+    seen: set[str] = set()
+    base = ("https://www.contestkorea.com/sub/list.php?displayrow=12&int_gbn=1&Txt_sGn=1"
+            "&Txt_key=all&Txt_word=&Txt_bcode=&Txt_code1=&Txt_aarea=&Txt_area="
+            "&Txt_sortkey=a.str_aedate&Txt_sortword=asc&Txt_ahost=&Txt_host=&Txt_award="
+            "&Txt_award2=&Txt_code3=&Txt_tipyn=&Txt_comment=&Txt_resultyn=&Txt_actcode=&page={}")
+    for page_no in (1, 2):
+        try:
+            page = http_get(base.format(page_no), timeout=30)
+        except Exception:
+            if page_no == 1:
+                raise
+            break
+        i = page.find("list_style_2")
+        if i < 0:
+            continue
+        for url, title_html, host, period, dday, cond in CK_ROW_RE.findall(page[i:]):
+            cond = clean_text(cond, 10)
+            if cond in {"접수예정", "마감", "심사중", "발표"}:
+                continue
+            title_m = re.search(r'<span class="txt">(.*?)</span>', title_html, re.S)
+            title = clean_text(title_m.group(1) if title_m else title_html, 160)
+            if not title:
+                continue
+            entry = "https://www.contestkorea.com/sub/" + html.unescape(url)
+            if entry in seen:
+                continue
+            seen.add(entry)
+            sid = re.search(r"str_no=([^&]+)", entry)
+            deadline, _ = range_end(period, today)
+            if not deadline and "D-" in dday:
+                n = re.search(r"D-(\d+)", dday)
+                if n:
+                    deadline = (today + timedelta(days=int(n.group(1)))).isoformat()
+            if not deadline:
+                continue
+            cat_m = re.search(r'<span class="category">([^<]*)</span>', title_html)
+            field = clean_text(cat_m.group(1), 40) if cat_m else ""
+            host = clean_text(host, 60)
+            tags = contest_tags(title, field)
+            rec = Rec(
+                source="contestkorea",
+                title=title,
+                entry_url=entry,
+                host=host,
+                category="contest",
+                deadline=deadline,
+                source_url=entry,
+                source_id=sid.group(1) if sid else entry,
+                note=("분야 " + field) if field else "",
+                platform_hint="own_site",
+                tags=tags[:3],
+            )
+            rec.requires = {"login": False, "sns": False, "identity": False, "app": False,
+                            "captcha": False, "purchase": False}
+            basic.append((rec.source_id, rec))
+
+    if fetch_pages and basic:
+        by_id = {i: r for i, r in basic}
+
+        def one(sid: str) -> dict:
+            rec = by_id[sid]
+            text = plain_text(http_get(rec.entry_url, timeout=25), 20000)
+            got: dict = {}
+            m = re.search(r"접수기간\s*(\d{4})\.(\d{2})\.(\d{2})\s*~\s*(\d{4})\.(\d{2})\.(\d{2})", text)
+            if m:
+                got["deadline"] = f"{m.group(4)}-{m.group(5)}-{m.group(6)}"
+            m = re.search(r"시상내역\s*(.{2,130}?)\s*(?:홈페이지|접수방법|참가비용|콘코)", text)
+            if m:
+                got["prize"] = normalize_contest_prize(m.group(1))
+            m = re.search(r"참가대상\s*(.{0,60}?)\s*접수기간", text)
+            if m:
+                who = re.sub(r"\s*,\s*", ", ", clean_text(m.group(1), 60)).strip()
+                who = re.sub(r"^해당자\s*▶?\s*\(", "", who)
+                if ")" in who:
+                    who = who.split(")")[0]
+                got["who"] = who.strip(" ,")
+            m = re.search(r"주최\s*\.\s*주관\s*(.{2,40}?)\s*대표분야", text)
+            if m:
+                got["host"] = clean_text(m.group(1), 60)
+            m = re.search(r"(https?%3A[^\s\"']+|https?://(?!www\.contestkorea)[^\s\"']+)", text)
+            if m and "contestkorea" not in m.group(1):
+                got["home"] = urllib.parse.unquote(m.group(1))
+            return got
+
+        cached_details([i for i, _ in basic], cache, one)
+        save_detail_cache("contestkorea", cache)
+
+    out: list[Rec] = []
+    for sid, rec in basic:
+        d = cache.get(sid) or {}
+        if d.get("deadline"):
+            rec.deadline = d["deadline"]
+        if d.get("prize"):
+            rec.prizes = [{"name": d["prize"], "winners": winners_of(d["prize"])}]
+            rec.winners = winners_of(d["prize"])
+        if d.get("who"):
+            rec.eligibility = d["who"]
+        if d.get("host"):
+            rec.host = d["host"]
+        if d.get("home"):
+            rec.note = (rec.note + " 홈페이지 " + d["home"]).strip()
+        # 상금 없이 모집·오디션 안내만 있는 건은 공모전이 아니라 대외활동이다
+        if not rec.prizes and re.search(r"모집|오디션|서포터즈|기자단|멘토|봉사|모니터", rec.title):
+            continue
+        out.append(rec)
+    return out
+
+
+# ──────────────────────────────────────────────────────────────
+# 공모전 — 올콘
+# ──────────────────────────────────────────────────────────────
+def src_allcon(today: date, fetch_pages: bool) -> list[Rec]:
+    """올콘(all-con.co.kr) — 진행 중 공모전 목록(공개 JSON) 전체.
+
+    목록 화면이 쓰는 ajax.contest_list.php 를 그대로 읽는다(로그인 불필요).
+    응답에 기간·주최·진행상태가 있고, 상세는 /view/contest/{번호} 로 바로 열린다.
+    """
+    out: list[Rec] = []
+    seen: set[str] = set()
+    for page_no in range(1, 9):
+        url = ("https://www.all-con.co.kr/page/ajax.contest_list.php"
+               f"?dataRows=15&page={page_no}&t=1")
+        req = urllib.request.Request(url, headers={
+            "User-Agent": UA, "Accept": "application/json",
+            "Referer": "https://www.all-con.co.kr/list/contest/1",
+            "X-Requested-With": "XMLHttpRequest"})
+        with urllib.request.urlopen(req, timeout=25) as res:
+            data = json.loads(res.read().decode("utf-8", "replace"))
+        rows = data.get("rows") or []
+        if not rows:
+            break
+        for r in rows:
+            srl = str(r.get("cl_srl") or "").strip()
+            if not srl or srl in seen:
+                continue
+            seen.add(srl)
+            title = clean_text(r.get("cl_title") or "", 160)
+            title = re.sub(r"\s*(새글|N새글)$", "", title).strip()
+            if not title:
+                continue
+            status = plain_text(r.get("cl_status") or "", 20)
+            if status and "접수중" not in status and "마감임박" not in status:
+                continue
+            deadline, _ = range_end(r.get("cl_date") or "", today)
+            if not deadline:
+                continue
+            host = clean_text(r.get("cl_host") or "", 60)
+            cate = plain_text(r.get("cl_cate") or "", 60)
+            field = cate.split(" ")[0] if cate else ""
+            tags = contest_tags(title)
+            rec = Rec(
+                source="allcon",
+                title=title,
+                entry_url=f"https://www.all-con.co.kr/view/contest/{srl}",
+                host=host,
+                category="contest",
+                deadline=deadline,
+                source_url=f"https://www.all-con.co.kr/view/contest/{srl}",
+                source_id=srl,
+                note=("분야 " + cate) if cate else "",
+                platform_hint="own_site",
+                tags=tags[:3],
+            )
+            rec.requires = {"login": False, "sns": False, "identity": False, "app": False,
+                            "captcha": False, "purchase": False}
+            out.append(rec)
+        if page_no >= int(data.get("totalPage") or 1):
+            break
+    return out
+
+
 SOURCE_FUNCS = {
     "ddalkak": src_ddalkak,
     "hanpun": src_hanpun,
@@ -1348,6 +2151,12 @@ SOURCE_FUNCS = {
     "lalatap": src_lalatap,
     "eventro": src_eventro,
     "freeticket": src_freeticket,
+    "sayview": src_sayview,
+    "dinnerqueen": src_dinnerqueen,
+    "wevity": src_wevity,
+    "thinkcontest": src_thinkcontest,
+    "contestkorea": src_contestkorea,
+    "allcon": src_allcon,
 }
 
 
@@ -1356,6 +2165,12 @@ SOURCE_FUNCS = {
 # ──────────────────────────────────────────────────────────────
 def similar(a: Rec, b: Rec, ka: str, kb: str, ga: set[str], gb: set[str]) -> bool:
     if ka and ka == kb:
+        # 제목이 같은 공모전이라도 주최가 다르고 마감이 크게 어긋나면 다른 공모전이다
+        if (a.category == "contest" and b.category == "contest"
+                and a.host and b.host and a.host[:6] != b.host[:6]
+                and a.deadline and b.deadline
+                and abs((date.fromisoformat(a.deadline) - date.fromisoformat(b.deadline)).days) > 3):
+            return False
         return True
     if not ka or not kb:
         return False
@@ -1444,6 +2259,12 @@ def merge_group(recs: list[Rec]) -> dict:
     trial_type = next((r.trial_type for r in recs if r.trial_type), "")
     if category == "trial" and not trial_type:
         trial_type = "방문형" if subregion else ""
+    tags: list[str] = []
+    for r in recs:
+        for tg in r.tags:
+            if tg and tg not in tags:
+                tags.append(tg)
+    tags = tags[:3]
     est = next((r.est_minutes for r in recs if r.est_minutes), None)
     added = max([r.added_at for r in recs if r.added_at], default=None)
     agent_forbidden = any(r.agent_forbidden for r in recs)
@@ -1464,7 +2285,7 @@ def merge_group(recs: list[Rec]) -> dict:
         "host": host,
         "category": category,
         "categoryLabel": CATEGORY_LABEL.get(category, "기타"),
-        "prize": prize_text or "경품 공지 참고",
+        "prize": prize_text or ("상금·시상내역은 공모전 상세 참고" if category == "contest" else "경품 공지 참고"),
         "prizes": prizes,
         "winners": winners,
         "deadline": deadline,
@@ -1478,6 +2299,7 @@ def merge_group(recs: list[Rec]) -> dict:
         "region": region,
         "subregion": subregion,
         "trialType": trial_type,
+        "tags": tags,
         "entryUrl": entry_url or "",
         "entryLabel": entry_button_label(entry_rec.source if entry_rec else "", platform),
         "sources": sources,
@@ -1499,6 +2321,12 @@ def entry_button_label(source: str, platform: str) -> str:
         return "공식 페이지에서 응모"
     if source == "yeokdaega":
         return "신청 페이지로"
+    if source == "sayview":
+        return "세이뷰에서 신청"
+    if source == "dinnerqueen":
+        return "디너의여왕에서 신청"
+    if source in {"wevity", "thinkcontest", "contestkorea", "allcon"}:
+        return "공모전 보러 가기"
     return "바로 응모"
 
 
@@ -1569,7 +2397,7 @@ ANNOUNCE_RE = re.compile(
 def is_non_giveaway(e: dict) -> bool:
     """경품이 없고 공모·모집 안내문인 건은 카드에서 뺈다."""
     return (e["prize"] == "경품 공지 참고" and not e["winners"]
-            and bool(ANNOUNCE_RE.search(e["title"])))
+            and bool(ANNOUNCE_RE.search(e["title"])) and e.get("category") != "contest")
 
 
 # ──────────────────────────────────────────────────────────────
