@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-09T17:20:00+09:00",
+ "generatedAt": "2026-12-09T16:30:00+09:00",
  "today": "2026-12-09",
  "source": "서브폰 2 장부",
- "count": 35,
+ "count": 51,
  "summary": {
-  "total": 35,
+  "total": 51,
   "won": 0,
   "lost": 0,
-  "wait": 35,
-  "withAnnounce": 24,
+  "wait": 51,
+  "withAnnounce": 38,
   "announcePassed": 0
  },
  "byKey": {
@@ -152,11 +152,23 @@
    "result": "대기",
    "announcedAt": "2026-12-15"
   },
+  "title:과자 이름 드립 댓글로 배민상품권 받자 이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
   "insta:DgoF26aIYe7": {
    "result": "대기",
    "announcedAt": "2026-12-21"
   },
+  "title:PEACE TRIP 1편 '고향의 봄' 응원 댓글 이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
   "insta:DgoXKjnE-TC": {
+   "result": "대기",
+   "announcedAt": "2027-01-04"
+  },
+  "title:청년상인 응원댓글로 투썸 티라미수 받자 이벤트": {
    "result": "대기",
    "announcedAt": "2027-01-04"
   },
@@ -279,6 +291,134 @@
   "title:캐릭터 세 번째 생일 축하 댓글": {
    "result": "대기",
    "announcedAt": "2026-12-18"
+  },
+  "insta:DgcIPbIlUAr": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "title:아이와 겨울 보내기 계획 댓글로 CU상품권 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "insta:DgeHcJ-hFJq": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:계란 난각번호 퀴즈 맞히고 네이버페이 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:DggyL4UzgjD": {
+   "result": "대기",
+   "announcedAt": "2026-12-10"
+  },
+  "title:미시령 가고픈 명소 댓글로 주유권 4만원 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-10"
+  },
+  "insta:DgeqAVDJ6u8": {
+   "result": "대기",
+   "announcedAt": "2026-12-11"
+  },
+  "title:파우더 필요성을 이모지로 표현하고 경품 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-11"
+  },
+  "insta:Df4CdrUPzO2": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026 지방시대 엑스포 소문내기 이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DghQ2RhxBUu": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "title:용인 자원봉사 SNS 구독하고 CU 5천원 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "insta:DggU1npBefn": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:3만 팔로워 달성 응원하고 고추화삭 치킨 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "insta:DgZnM_Gqwjf": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:올해 최고의 공연 추천하고 네이버페이 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:DgYkaDChmRt": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "title:올해 하나는 성공 이룬 목표 댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "insta:DgoVMrCPdel": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:고용노동부 '내 기분이 좋아지는 일' 댓글 이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:DgoMqNVo-3Y": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "title:독립기념관 '나의 작은 광복' 댓글 이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "insta:DggmOWtEU-D": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:겨울 필수템 댓글 남기고 편의점 상품권 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:DghAr3zjffP": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:올해의 추억과 새해 기대 댓글로 선물 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "insta:DfqZX2wgcVH": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "title:강남구 게시물 좋아요로 커피권 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "insta:Dgewk2rkTAb": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "title:2026 SNS 콘텐츠 만족도 설문": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "insta:DfjFPgUGv8k": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:세컨드솔트 콜라보 원픽 댓글": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -875,6 +1015,278 @@
    "keys": [
     "youtube:kr-0xLZgb1w",
     "title:캐릭터 세 번째 생일 축하 댓글"
+   ]
+  },
+  {
+   "no": 36,
+   "appliedAt": "2026-12-09",
+   "title": "아이와 겨울 보내기 계획 댓글로 CU상품권 받자 이벤트!!",
+   "prize": "CU 모바일상품권 5천원권 (35명)",
+   "deadline": "2026-12-09",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgcIPbIlUAr/",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "@momntalk 팔로우·좋아요·댓글 완료(2026-12-09). 댓글 공지·개별 안내 확인",
+   "keys": [
+    "insta:DgcIPbIlUAr",
+    "title:아이와 겨울 보내기 계획 댓글로 CU상품권 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 37,
+   "appliedAt": "2026-12-09",
+   "title": "계란 난각번호 퀴즈 맞히고 네이버페이 받자 이벤트!!",
+   "prize": "네이버페이 포인트 5천원권 (10명)",
+   "deadline": "2026-12-09",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgeHcJ-hFJq/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@time4eggs(계란자조금) 좋아요·정답 댓글('1번 앞 4자리') 완료(2026-12-09). 게시물 공지·개별 DM 확인",
+   "keys": [
+    "insta:DgeHcJ-hFJq",
+    "title:계란 난각번호 퀴즈 맞히고 네이버페이 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 38,
+   "appliedAt": "2026-12-09",
+   "title": "미시령 가고픈 명소 댓글로 주유권 4만원 받자 이벤트!!",
+   "prize": "SK 모바일 주유권 4만원권 (10명)",
+   "deadline": "2026-12-09",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DggyL4UzgjD/",
+   "result": "대기",
+   "announcedAt": "2026-12-10",
+   "note": "@bdbean26 팔로우·좋아요·댓글(미시령 옛길·인제 자작나무숲) 완료(2026-12-09). 게시물 공지·개별 DM 확인",
+   "keys": [
+    "insta:DggyL4UzgjD",
+    "title:미시령 가고픈 명소 댓글로 주유권 4만원 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 39,
+   "appliedAt": "2026-12-09",
+   "title": "파우더 필요성을 이모지로 표현하고 경품 받자 이벤트!!",
+   "prize": "루스파우더 또는 글로우스틱 샤인 랜덤 1종 (3명)",
+   "deadline": "2026-12-09",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgeqAVDJ6u8/",
+   "result": "대기",
+   "announcedAt": "2026-12-11",
+   "note": "@byur.official 팔로우·좋아요·이모지 댓글 완료(2026-12-09, 스토리 공유는 선택 조건). 개별 DM 확인",
+   "keys": [
+    "insta:DgeqAVDJ6u8",
+    "title:파우더 필요성을 이모지로 표현하고 경품 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 40,
+   "appliedAt": "2026-12-09",
+   "title": "2026 지방시대 엑스포 소문내기 이벤트",
+   "prize": "네이버페이 5천원 (40명 추첨)",
+   "deadline": "2026-12-09",
+   "deadlineTime": "23:59",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Df4CdrUPzO2/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@balance.go.kr 팔로우·좋아요·댓글(친구 태그) 완료(2026-12-09). 프로필 링크 이벤트 폼이 네이버 로그인 강제(form.naver.com)라 폼 미제출 — 발표일 공지 확인 필요",
+   "keys": [
+    "insta:Df4CdrUPzO2",
+    "title:2026 지방시대 엑스포 소문내기 이벤트"
+   ]
+  },
+  {
+   "no": 41,
+   "appliedAt": "2026-12-09",
+   "title": "용인 자원봉사 SNS 구독하고 CU 5천원 받자 이벤트!!",
+   "prize": "CU 모바일 상품권 5천원 (20명, 인스타 10명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DghQ2RhxBUu/",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "@yongin.volunteer 팔로우·좋아요·'참여 완료' 댓글 완료(2026-12-09). 페이스북·블로그 채널 추첨은 미참여, 인스타 추첨만 응모",
+   "keys": [
+    "insta:DghQ2RhxBUu",
+    "title:용인 자원봉사 SNS 구독하고 CU 5천원 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 42,
+   "appliedAt": "2026-12-09",
+   "title": "3만 팔로워 달성 응원하고 고추화삭 치킨 받자 이벤트!!",
+   "prize": "고추화삭 치킨 e쿠폰 (10명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DggU1npBefn/",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "@mexicana_official 팔로우·좋아요·응원 댓글(친구 태그) 완료(2026-12-09). 개별 DM 확인",
+   "keys": [
+    "insta:DggU1npBefn",
+    "title:3만 팔로워 달성 응원하고 고추화삭 치킨 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 43,
+   "appliedAt": "2026-12-09",
+   "title": "올해 최고의 공연 추천하고 네이버페이 받자 이벤트!!",
+   "prize": "네이버페이 포인트 3만원권 (30명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgZnM_Gqwjf/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@kstagefesta 팔로우·좋아요·공연 추천 댓글 완료(2026-12-09). 게시물·개별 안내 확인",
+   "keys": [
+    "insta:DgZnM_Gqwjf",
+    "title:올해 최고의 공연 추천하고 네이버페이 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 44,
+   "appliedAt": "2026-12-09",
+   "title": "올해 하나는 성공 이룬 목표 댓글",
+   "prize": "스타벅스 상품권 1만원권 (20명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgYkaDChmRt/",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "@dongyanglife 팔로우·좋아요·목표 댓글(친구 태그) 완료(2026-12-09). 게시물 공지·개별 DM 확인",
+   "keys": [
+    "insta:DgYkaDChmRt",
+    "title:올해 하나는 성공 이룬 목표 댓글"
+   ]
+  },
+  {
+   "no": 45,
+   "appliedAt": "2026-12-09",
+   "title": "고용노동부 '내 기분이 좋아지는 일' 댓글 이벤트",
+   "prize": "공차 딸기 쥬얼리 요구르트 크러쉬 L (10명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "23:59",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgoVMrCPdel/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@고용노동부 팔로우(기존)·좋아요·댓글 완료(2026-12-09). 게시물 공지 확인",
+   "keys": [
+    "insta:DgoVMrCPdel",
+    "title:고용노동부 '내 기분이 좋아지는 일' 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 46,
+   "appliedAt": "2026-12-09",
+   "title": "독립기념관 '나의 작은 광복' 댓글 이벤트",
+   "prize": "'나의 작은 광복' 씨앗 굿즈 추첨(인원 미공개)",
+   "deadline": "2026-12-11",
+   "deadlineTime": "23:59",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgoMqNVo-3Y/",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "@koreai815 팔로우·좋아요·댓글 완료(2026-12-09). 게시물 공지·개별 안내 확인",
+   "keys": [
+    "insta:DgoMqNVo-3Y",
+    "title:독립기념관 '나의 작은 광복' 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 47,
+   "appliedAt": "2026-12-09",
+   "title": "겨울 필수템 댓글 남기고 편의점 상품권 받자 이벤트!!",
+   "prize": "편의점 상품권 5천원권 (15명)",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DggmOWtEU-D/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@airgokr 팔로우·좋아요·겨울 필수템 댓글(친구 태그) 완료(2026-12-09). 게시물 공지·개별 DM 확인",
+   "keys": [
+    "insta:DggmOWtEU-D",
+    "title:겨울 필수템 댓글 남기고 편의점 상품권 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 48,
+   "appliedAt": "2026-12-09",
+   "title": "올해의 추억과 새해 기대 댓글로 선물 받자 이벤트!!",
+   "prize": "GS25 5천원권 (30명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DghAr3zjffP/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "인스타 댓글·좋아요 완료(2026-12-09). 유튜브 구독·영상 댓글 인증샷이 필요한 구글폼은 미제출(응모 불완전)",
+   "keys": [
+    "insta:DghAr3zjffP",
+    "title:올해의 추억과 새해 기대 댓글로 선물 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 49,
+   "appliedAt": "2026-12-09",
+   "title": "강남구 게시물 좋아요로 커피권 받자 이벤트!!",
+   "prize": "커피 기프티콘(경품 공지 참고)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DfqZX2wgcVH/",
+   "result": "대기",
+   "announcedAt": "2026-12-31",
+   "note": "@gangnam_korea 팔로우·좋아요·댓글 완료(2026-12-09). 당첨자 발표 12/23~31 강남구 인스타 공지 예정",
+   "keys": [
+    "insta:DfqZX2wgcVH",
+    "title:강남구 게시물 좋아요로 커피권 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 50,
+   "appliedAt": "2026-12-09",
+   "title": "2026 SNS 콘텐츠 만족도 설문",
+   "prize": "메가MGC커피 모바일 금액권 1만원권 (20명)",
+   "deadline": "2026-12-09",
+   "deadlineTime": "23:59",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgewk2rkTAb/",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "@seoul_parks_official 팔로우·좋아요 완료(2026-12-09). 설문 링크(12문항)를 프로필 링크트리에서 찾지 못해 설문 미제출(응모 불완전), 발표 12/14 15:00",
+   "keys": [
+    "insta:Dgewk2rkTAb",
+    "title:2026 SNS 콘텐츠 만족도 설문"
+   ]
+  },
+  {
+   "no": 51,
+   "appliedAt": "2026-12-09",
+   "title": "세컨드솔트 콜라보 원픽 댓글",
+   "prize": "세컨드솔트 겨울 신상품 (6명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DfjFPgUGv8k/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@heyday.mag 팔로우·좋아요·원픽 댓글(친구 태그) 완료(2026-12-09). 발표는 댓글 공지·개별 DM(날짜 미표기)",
+   "keys": [
+    "insta:DfjFPgUGv8k",
+    "title:세컨드솔트 콜라보 원픽 댓글"
    ]
   }
  ]
