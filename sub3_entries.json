@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-09T15:07:49+09:00",
+  "generatedAt": "2026-12-09T15:08:50+09:00",
   "today": "2026-12-09",
   "source": "서브폰 3 장부",
-  "count": 4,
+  "count": 5,
   "summary": {
-    "total": 4,
+    "total": 5,
     "won": 0,
     "lost": 0,
-    "wait": 4,
-    "withAnnounce": 3,
+    "wait": 5,
+    "withAnnounce": 4,
     "announcePassed": 0
   },
   "byKey": {
@@ -31,6 +31,10 @@
     "insta:DggtU9IjWR5": {
       "result": "대기",
       "announcedAt": "2026-12-19"
+    },
+    "insta:DgZiF9GH6Jv": {
+      "result": "대기",
+      "announcedAt": "2026-12-18"
     }
   },
   "entries": [
@@ -97,6 +101,22 @@
       "note": "정답 4번 댓글 게시 확인(댓글 837→838), kspokrace 팔로우·좋아요 완료, 태그 @jubi0514",
       "keys": [
         "insta:DggtU9IjWR5"
+      ]
+    },
+    {
+      "no": 5,
+      "appliedAt": "2026-12-09",
+      "platform": "인스타그램",
+      "title": "사이좋은 디지털 세상 디지털·AI 시민성 초성퀴즈 이벤트",
+      "prize": "교촌치킨 허니한마리 세트 (30명)",
+      "deadline": "2026-12-16",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgZiF9GH6Jv/",
+      "result": "대기",
+      "announcedAt": "2026-12-18",
+      "note": "정답 ①개인정보 보호 ②저작권 ③디지털 에티켓 댓글 게시 확인(댓글 1795→1796), digital7942_ 팔로우·좋아요, 태그 @juho_jang91",
+      "keys": [
+        "insta:DgZiF9GH6Jv"
       ]
     }
   ]
