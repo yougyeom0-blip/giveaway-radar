@@ -1475,6 +1475,11 @@ def contest_tags(*texts: str) -> list[str]:
     return [name for name, pat in CONTEST_TAG_RULES if pat.search(blob)][:3]
 
 
+def unescape_js(s: str) -> str:
+    """Next.js 페이로드에 남은 \\u0026 같은 이스케이프를 글자로 되돌린다."""
+    return re.sub(r"\\u([0-9a-fA-F]{4})", lambda m: chr(int(m.group(1), 16)), s or "")
+
+
 def prize_from_award(text: str, limit: int = 120) -> str:
     """'총 1천만원이하 · 1등 20만원' 같은 상금 요약."""
     s = clean_text(text, limit)
@@ -1528,7 +1533,7 @@ def src_sayview(today: date, fetch_pages: bool) -> list[Rec]:
 
         def grab(key: str) -> str:
             m = SAYVIEW_RE[key].search(b)
-            return html.unescape(m.group(1)) if m else ""
+            return unescape_js(html.unescape(m.group(1))) if m else ""
 
         title = clean_text(grab("title") or grab("alt"), 160)
         if not title:
@@ -1674,7 +1679,7 @@ def src_dinnerqueen(today: date, fetch_pages: bool) -> list[Rec]:
         elif "기자단" in badges:
             ttype = "기자단"
         else:
-            ttype = "방문형"
+            ttype = ""
         rec = Rec(
             source="dinnerqueen",
             title=title,
