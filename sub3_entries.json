@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-09T15:14:01+09:00",
+  "generatedAt": "2026-12-09T16:16:46+09:00",
   "today": "2026-12-09",
   "source": "서브폰 3 장부",
-  "count": 10,
+  "count": 16,
   "summary": {
-    "total": 10,
+    "total": 16,
     "won": 0,
     "lost": 0,
-    "wait": 10,
-    "withAnnounce": 9,
+    "wait": 16,
+    "withAnnounce": 11,
     "announcePassed": 0
   },
   "byKey": {
@@ -24,10 +24,6 @@
       "result": "대기",
       "announcedAt": "2026-12-31"
     },
-    "insta:DggUCfBJXA5": {
-      "result": "대기",
-      "announcedAt": "2026-12-31"
-    },
     "insta:DggtU9IjWR5": {
       "result": "대기",
       "announcedAt": "2026-12-19"
@@ -37,10 +33,6 @@
       "announcedAt": "2026-12-18"
     },
     "insta:DgPN-05vQ5t": {
-      "result": "대기",
-      "announcedAt": "2026-12-23"
-    },
-    "gform:1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg": {
       "result": "대기",
       "announcedAt": "2026-12-23"
     },
@@ -59,6 +51,30 @@
     "insta:Dgepm5ViuW0": {
       "result": "대기",
       "announcedAt": "2026-12-14"
+    },
+    "gform:1FAIpQLSfVcVA6Yd4877LqaArsSL-1pgCQaSXeMXyQk-kcSy-UgGfLXQ": {
+      "result": "대기",
+      "announcedAt": "2026-12-16"
+    },
+    "gform:1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:한국도로교통공단 대표홈페이지 고객만족도 설문조사": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:2026년 재정경제부 정책 MVP 국민투표": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:DgtLqv9z4v5": {
+      "result": "대기",
+      "announcedAt": "2026-12-18"
     }
   },
   "entries": [
@@ -222,6 +238,106 @@
       "note": "정답 1번·5번·7번(게시물 힌트 '3개') 댓글 게시 확인(2024→2025), airport.focus 팔로우·좋아요 완료",
       "keys": [
         "insta:Dgepm5ViuW0"
+      ]
+    },
+    {
+      "no": 11,
+      "appliedAt": "2026-12-09",
+      "platform": "구글폼",
+      "title": "[사이언스올] 2026 하반기 이용 만족도 조사 이벤트 (성인용)",
+      "prize": "네이버페이 2만원권(성실응답 10명)·5천원권(200명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfVcVA6Yd4877LqaArsSL-1pgCQaSXeMXyQk-kcSy-UgGfLXQ/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-16",
+      "note": "성인용 폼 5단계 제출 확인(응답 기록됨)",
+      "keys": [
+        "gform:1FAIpQLSfVcVA6Yd4877LqaArsSL-1pgCQaSXeMXyQk-kcSy-UgGfLXQ",
+        "title:사이언스올 이용 만족도 조사 EVENT"
+      ]
+    },
+    {
+      "no": 12,
+      "appliedAt": "2026-12-09",
+      "platform": "구글폼",
+      "title": "2026년 한국잡월드 누리집 만족도 조사",
+      "prize": "올리브영 모바일 상품권 2만원 (30명 추첨)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://forms.gle/MuyzeYMAJNfoFamU7",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "구글폼 5단계 제출 확인",
+      "keys": [
+        "gform:1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg",
+        "title:한국잡월드 누리집 만족도 조사"
+      ]
+    },
+    {
+      "no": 13,
+      "appliedAt": "2026-12-09",
+      "platform": "구글폼",
+      "title": "2026년도 성평등가족부 대표 누리집 이용 만족도 조사",
+      "prize": "커피·제과상품권 1만원권 상당 (300명 추첨)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "누리집 이벤트 페이지 링크로 구글폼 제출 확인",
+      "keys": [
+        "gform:1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ",
+        "title:성평등가족부 대표 누리집 이용 만족도 조사"
+      ]
+    },
+    {
+      "no": 14,
+      "appliedAt": "2026-12-09",
+      "platform": "자체사이트",
+      "title": "한국도로교통공단 대표홈페이지 고객만족도 설문조사",
+      "prize": "온누리상품권 1만원(참여자)·3만원(우수의견)",
+      "deadline": "2026-12-11",
+      "deadlineTime": "",
+      "url": "https://www.koroad.or.kr/common/survey.do?surveyId=5641905b-da02-4468-9de8-1135b433972a",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "10문항 설문 제출, 응답번호 17938, 경품 추첨 응모 체크",
+      "keys": [
+        "title:한국도로교통공단 대표홈페이지 고객만족도 설문조사"
+      ]
+    },
+    {
+      "no": 15,
+      "appliedAt": "2026-12-09",
+      "platform": "자체사이트",
+      "title": "2026년 재정경제부 정책 MVP 국민투표",
+      "prize": "정책과제 투표 참여 경품(공지 참고)",
+      "deadline": "2026-12-11",
+      "deadlineTime": "",
+      "url": "https://finance.opentest.kr/",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "정책과제 5개·지원과제 2개 선택 후 참여 완료 화면 확인",
+      "keys": [
+        "title:2026년 재정경제부 정책 MVP 국민투표"
+      ]
+    },
+    {
+      "no": 16,
+      "appliedAt": "2026-12-09",
+      "platform": "인스타그램",
+      "title": "청년안심주택 팔로워 8만 달성 기념 이벤트",
+      "prize": "네이버페이 3만원(1명)·2만원(4명)·1만원(8명)·아메리카노(67명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgtLqv9z4v5",
+      "result": "대기",
+      "announcedAt": "2026-12-18",
+      "note": "팔로우·좋아요·댓글 게시 확인(공유 버튼은 누르지 않음)",
+      "keys": [
+        "insta:DgtLqv9z4v5",
+        "title:청년안심주택 팔로워 8만 달성 기념 이벤트"
       ]
     }
   ]
