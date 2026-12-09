@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-09T16:05:00+09:00",
+ "generatedAt": "2026-12-09T17:20:00+09:00",
  "today": "2026-12-09",
  "source": "서브폰 2 장부",
- "count": 25,
+ "count": 35,
  "summary": {
-  "total": 25,
+  "total": 35,
   "won": 0,
   "lost": 0,
-  "wait": 25,
-  "withAnnounce": 17,
+  "wait": 35,
+  "withAnnounce": 24,
   "announcePassed": 0
  },
  "byKey": {
@@ -199,6 +199,86 @@
   "title:11월 장애통계데이터포털 방문자 참여 이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-16"
+  },
+  "gform:1FAIpQLSd1J0JWAn4iCcZBOhfeza5iiE62xAhum5b0cFhHYPaTsQRrWg": {
+   "result": "대기",
+   "announcedAt": "2026-12-10"
+  },
+  "title:내 마음속 앵커 U 영상 PICK! 이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-10"
+  },
+  "gform:1FAIpQLSfbqPw9XJlOhpXXNoKs_ejgzqM82G3aee7FycG3wtXwU1_v0w": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:제24회 대한민국창작만화공모전 수상작 트레일러 응원댓글 이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:2PdPV8BnFQs": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2027년 울산 북구 주민 건강요구도 설문조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "youtube:rLfB9GEWLJw": {
+   "result": "대기",
+   "announcedAt": "2026-12-11"
+  },
+  "title:HSAD 구독하고 댓글로 네이버페이 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-11"
+  },
+  "youtube:f5osc_oO9Zs": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:이상적 토크 2화 댓글 남기고 배달의민족 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "youtube:QrkuwJCgSD4": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:한화청소년오케스트라 응원 댓글 이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "youtube:FOhLLdEP_xA": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "title:청렴 응원 메시지 댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "youtube:Vp8AM8TC8bw": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:시청 소감 작성하고 네이버페이 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "youtube:0jBK42uGF-w": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "title:KOBC 오션 아카데미 영상 댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "youtube:kr-0xLZgb1w": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:캐릭터 세 번째 생일 축하 댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
   }
  },
  "entries": [
@@ -626,6 +706,176 @@
    ],
    "result": "대기",
    "no": 25
+  },
+  {
+   "no": 26,
+   "appliedAt": "2026-12-09",
+   "title": "경북 앵커 U 「내 마음속 앵커 U 영상 PICK!」",
+   "prize": "네이버페이 1만원권 20명",
+   "deadline": "2026-12-09",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd1J0JWAn4iCcZBOhfeza5iiE62xAhum5b0cFhHYPaTsQRrWg/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-10",
+   "note": "유튜브 「경북 온동네돌봄 체조」에 @김국진-p2b 댓글 작성 후 구글폼 제출(2026-12-09)",
+   "keys": [
+    "gform:1FAIpQLSd1J0JWAn4iCcZBOhfeza5iiE62xAhum5b0cFhHYPaTsQRrWg",
+    "title:내 마음속 앵커 U 영상 PICK! 이벤트"
+   ]
+  },
+  {
+   "no": 27,
+   "appliedAt": "2026-12-09",
+   "title": "한국만화영상진흥원 「제24회 대한민국창작만화공모전 수상작 트레일러 응원댓글」",
+   "prize": "아메리카노 커피 쿠폰 20명",
+   "deadline": "2026-12-09",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfbqPw9XJlOhpXXNoKs_ejgzqM82G3aee7FycG3wtXwU1_v0w/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "유튜브 트레일러 영상에 @김국진-p2b 댓글 작성 후 구글폼 제출(2026-12-09)",
+   "keys": [
+    "gform:1FAIpQLSfbqPw9XJlOhpXXNoKs_ejgzqM82G3aee7FycG3wtXwU1_v0w",
+    "title:제24회 대한민국창작만화공모전 수상작 트레일러 응원댓글 이벤트"
+   ]
+  },
+  {
+   "no": 28,
+   "appliedAt": "2026-12-09",
+   "title": "울산 북구청 「2027년 주민 건강요구도 설문조사」",
+   "prize": "커피 기프티콘 30명",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/2PdPV8BnFQs",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼 24문항 제출 완료(거주지 농소1동·30대 남성·회사원으로 응답)",
+   "keys": [
+    "naverform:2PdPV8BnFQs",
+    "title:2027년 울산 북구 주민 건강요구도 설문조사"
+   ]
+  },
+  {
+   "no": 29,
+   "appliedAt": "2026-12-09",
+   "title": "HSAD 「영업비밀 EP.2 구독·댓글 이벤트」",
+   "prize": "네이버페이 1만원권 15명",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=rLfB9GEWLJw",
+   "result": "대기",
+   "announcedAt": "2026-12-11",
+   "note": "유튜브 「영업비밀 EP.2」 구독·댓글 작성(@김국진-p2b)",
+   "keys": [
+    "youtube:rLfB9GEWLJw",
+    "title:HSAD 구독하고 댓글로 네이버페이 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 30,
+   "appliedAt": "2026-12-09",
+   "title": "넥센타이어 「이상적 토크 2화 댓글 이벤트」",
+   "prize": "배달의민족 1만원권 20명",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=f5osc_oO9Zs",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "유튜브 「이상적 토크 2화」 구독·댓글 작성(빗길 운전 경험담)",
+   "keys": [
+    "youtube:f5osc_oO9Zs",
+    "title:이상적 토크 2화 댓글 남기고 배달의민족 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 31,
+   "appliedAt": "2026-12-09",
+   "title": "한화TV 「한화청소년오케스트라 응원 댓글 이벤트」",
+   "prize": "BBQ치킨 10명 + 메가커피 20명(총 30명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=QrkuwJCgSD4",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "유튜브 「한화잇슈」 구독·응원 댓글 작성(@김국진-p2b)",
+   "keys": [
+    "youtube:QrkuwJCgSD4",
+    "title:한화청소년오케스트라 응원 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 32,
+   "appliedAt": "2026-12-09",
+   "title": "제주상하수도본부 「청렴 응원 메시지 댓글」",
+   "prize": "아메리카노 기프티콘 40명",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=FOhLLdEP_xA",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "이벤트 안내대로 「저를 물로 보셨나요?」 영상에 구독·댓글 작성",
+   "keys": [
+    "youtube:FOhLLdEP_xA",
+    "title:청렴 응원 메시지 댓글"
+   ]
+  },
+  {
+   "no": 33,
+   "appliedAt": "2026-12-09",
+   "title": "한국발명진흥회 「시청 소감 작성하고 네이버페이 받자」",
+   "prize": "네이버페이 1만원권 10명",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=Vp8AM8TC8bw",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "유튜브 「꿀브랜드 제자 입문기」 구독·시청 소감 댓글 작성",
+   "keys": [
+    "youtube:Vp8AM8TC8bw",
+    "title:시청 소감 작성하고 네이버페이 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 34,
+   "appliedAt": "2026-12-09",
+   "title": "한국해양진흥공사 「KOBC 오션 아카데미 영상 댓글」",
+   "prize": "투썸플레이스 떠먹는 스초생 30명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=0jBK42uGF-w",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "유튜브 하이라이트 영상 구독·댓글 작성(@김국진-p2b)",
+   "keys": [
+    "youtube:0jBK42uGF-w",
+    "title:KOBC 오션 아카데미 영상 댓글"
+   ]
+  },
+  {
+   "no": 35,
+   "appliedAt": "2026-12-09",
+   "title": "사회복지법인 승가원 「캐릭터 세 번째 생일 축하 댓글」",
+   "prize": "케이크 10명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/shorts/kr-0xLZgb1w",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "쇼츠 구독·축하 댓글(정답 '피우리, 이루리')",
+   "keys": [
+    "youtube:kr-0xLZgb1w",
+    "title:캐릭터 세 번째 생일 축하 댓글"
+   ]
   }
  ]
 }
