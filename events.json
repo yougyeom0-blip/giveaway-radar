@@ -1,6 +1,6 @@
 {
  "site": "경품 레이더",
- "generatedAt": "2026-12-09T11:50:02+09:00",
+ "generatedAt": "2026-12-09T11:54:40+09:00",
  "today": "2026-12-09",
  "count": 904,
  "mode": "external",
@@ -12,18 +12,18 @@
    "count": 148,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:50:00+09:00",
-   "mergedCount": 111
+   "fetchedAt": "2026-12-09T11:54:38+09:00",
+   "mergedCount": 112
   },
   {
    "id": "hanpun",
    "name": "한푼줍줍",
    "home": "https://hanpun.xyz/",
-   "count": 48,
+   "count": 50,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:50:00+09:00",
-   "mergedCount": 36
+   "fetchedAt": "2026-12-09T11:54:38+09:00",
+   "mergedCount": 35
   },
   {
    "id": "yeokdaega",
@@ -32,7 +32,7 @@
    "count": 101,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:50:00+09:00",
+   "fetchedAt": "2026-12-09T11:54:38+09:00",
    "mergedCount": 75
   },
   {
@@ -42,7 +42,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://moapick24.com/llms-full.txt: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-09T11:50:00+09:00",
+   "fetchedAt": "2026-12-09T11:54:38+09:00",
    "mergedCount": 0
   },
   {
@@ -52,7 +52,7 @@
    "count": 159,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:50:00+09:00",
+   "fetchedAt": "2026-12-09T11:54:38+09:00",
    "mergedCount": 148
   },
   {
@@ -62,7 +62,7 @@
    "count": 60,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:50:00+09:00",
+   "fetchedAt": "2026-12-09T11:54:38+09:00",
    "mergedCount": 0
   },
   {
@@ -72,7 +72,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://zzalzzalboard.xyz/api/events: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-09T11:50:00+09:00",
+   "fetchedAt": "2026-12-09T11:54:38+09:00",
    "mergedCount": 0
   },
   {
@@ -82,7 +82,7 @@
    "count": 80,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:50:00+09:00",
+   "fetchedAt": "2026-12-09T11:54:38+09:00",
    "mergedCount": 69
   },
   {
@@ -92,7 +92,7 @@
    "count": 18,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:50:00+09:00",
+   "fetchedAt": "2026-12-09T11:54:38+09:00",
    "mergedCount": 16
   },
   {
@@ -102,7 +102,7 @@
    "count": 157,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:50:00+09:00",
+   "fetchedAt": "2026-12-09T11:54:38+09:00",
    "mergedCount": 147
   },
   {
@@ -112,7 +112,7 @@
    "count": 234,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:50:00+09:00",
+   "fetchedAt": "2026-12-09T11:54:38+09:00",
    "mergedCount": 210
   },
   {
@@ -122,7 +122,7 @@
    "count": 47,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:50:00+09:00",
+   "fetchedAt": "2026-12-09T11:54:38+09:00",
    "mergedCount": 47
   },
   {
@@ -132,7 +132,7 @@
    "count": 30,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:50:00+09:00",
+   "fetchedAt": "2026-12-09T11:54:38+09:00",
    "mergedCount": 29
   },
   {
@@ -142,7 +142,7 @@
    "count": 23,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:50:00+09:00",
+   "fetchedAt": "2026-12-09T11:54:38+09:00",
    "mergedCount": 23
   },
   {
@@ -152,7 +152,7 @@
    "count": 29,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:50:00+09:00",
+   "fetchedAt": "2026-12-09T11:54:38+09:00",
    "mergedCount": 29
   },
   {
@@ -162,7 +162,7 @@
    "count": 22,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:50:00+09:00",
+   "fetchedAt": "2026-12-09T11:54:38+09:00",
    "mergedCount": 22
   },
   {
@@ -172,7 +172,7 @@
    "count": 72,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:50:00+09:00",
+   "fetchedAt": "2026-12-09T11:54:38+09:00",
    "mergedCount": 71
   }
  ],
@@ -186,13 +186,13 @@
    "purchase": 5
   },
   "platforms": {
-   "자체사이트": 367,
+   "자체사이트": 368,
    "모아폼": 1,
    "네이버폼": 98,
    "구글폼": 60,
-   "인스타그램": 181,
+   "인스타그램": 179,
    "네이버블로그": 4,
-   "유튜브": 31,
+   "유튜브": 32,
    "X(트위터)": 1,
    "응모처 미확인": 156,
    "페이스북": 1,
@@ -204,9 +204,9 @@
    "rewardrank": 148,
    "eventro": 147,
    "ssalmeok": 69,
-   "ddalkak": 111,
+   "ddalkak": 112,
    "lalatap": 16,
-   "hanpun": 36,
+   "hanpun": 35,
    "sayview": 47,
    "dinnerqueen": 29,
    "contestkorea": 22,
@@ -217,7 +217,7 @@
   }
  },
  "dropped": {
-  "noEntry": 44,
+  "noEntry": 43,
   "notice": 0,
   "dupMerged": 244
  },
@@ -3016,10 +3016,10 @@
    "host": "서울특별시, 서울국제정원박람회 조직위원회",
    "category": "contest",
    "categoryLabel": "공모전",
-   "prize": "상금(총상금 : 2,800만원 / 1위 : 1,000만원)",
+   "prize": "총 2,800만원 · 1위 1,000만원",
    "prizes": [
     {
-     "name": "상금(총상금 : 2,800만원 / 1위 : 1,000만원)",
+     "name": "총 2,800만원 · 1위 1,000만원",
      "winners": null
     }
    ],
@@ -5928,6 +5928,49 @@
    "agentForbidden": false
   },
   {
+   "id": "ae30e63af3",
+   "key": "url:tally.so/r/bZxM7g",
+   "title": "2026 대한민국 청년정책 컨퍼런스 참여자 모집",
+   "host": "도도한콜라보(주)",
+   "category": "other",
+   "categoryLabel": "기타",
+   "prize": "경품 공지 참고",
+   "prizes": [],
+   "winners": null,
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "own_site",
+   "platformLabel": "자체사이트",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://tally.so/r/bZxM7g",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun"
+   ],
+   "sourceNames": [
+    "한푼줍줍"
+   ],
+   "sourceUrl": "https://tally.so/r/bZxM7g",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "a728addb1e",
    "key": "url:contestkorea.com/sub/view.php?Txt_bcode=031410001&int_gbn=1&str_no=202611230026",
    "title": "2026년 3차 사회연대경제 SE브릿지 공모전",
@@ -5979,10 +6022,10 @@
    "host": "농립축산식품부, 한국농어촌공사/더컴퍼니씨협동조합",
    "category": "contest",
    "categoryLabel": "공모전",
-   "prize": "상금(총상금 : 13,500만원 / 1위 : 2,500만원)",
+   "prize": "총 13,500만원 · 1위 2,500만원",
    "prizes": [
     {
-     "name": "상금(총상금 : 13,500만원 / 1위 : 2,500만원)",
+     "name": "총 13,500만원 · 1위 2,500만원",
      "winners": null
     }
    ],
@@ -6210,10 +6253,10 @@
    "host": "망원동월드컵시장 문화관광형시장 육성사업단",
    "category": "contest",
    "categoryLabel": "공모전",
-   "prize": "상금(총상금 : 150만원 / 1위 : 50만원)",
+   "prize": "총 150만원 · 1위 50만원",
    "prizes": [
     {
-     "name": "상금(총상금 : 150만원 / 1위 : 50만원)",
+     "name": "총 150만원 · 1위 50만원",
      "winners": null
     }
    ],
@@ -6445,10 +6488,10 @@
    "host": "전북특별자치도·김제시",
    "category": "contest",
    "categoryLabel": "공모전",
-   "prize": "상금(총상금 : 350만원 / 1위 : 150만원)",
+   "prize": "총 350만원 · 1위 150만원",
    "prizes": [
     {
-     "name": "상금(총상금 : 350만원 / 1위 : 150만원)",
+     "name": "총 350만원 · 1위 150만원",
      "winners": null
     }
    ],
@@ -6493,10 +6536,10 @@
    "host": "춘천MBC",
    "category": "contest",
    "categoryLabel": "공모전",
-   "prize": "상금(총상금 : 490만원 / 1위 : 200만원)",
+   "prize": "총 490만원 · 1위 200만원",
    "prizes": [
     {
-     "name": "상금(총상금 : 490만원 / 1위 : 200만원)",
+     "name": "총 490만원 · 1위 200만원",
      "winners": null
     }
    ],
@@ -6675,10 +6718,10 @@
    "host": "사단법인 한국인삼협회",
    "category": "contest",
    "categoryLabel": "공모전",
-   "prize": "상금(총상금 : 300만원 / 1위 : 100만원)",
+   "prize": "총 300만원 · 1위 100만원",
    "prizes": [
     {
-     "name": "상금(총상금 : 300만원 / 1위 : 100만원)",
+     "name": "총 300만원 · 1위 100만원",
      "winners": null
     }
    ],
@@ -9296,10 +9339,10 @@
    "host": "충청남도자치경찰위원회/충청남도자치경찰위원회",
    "category": "contest",
    "categoryLabel": "공모전",
-   "prize": "상금(총상금 : 600만원 / 1위 : 200만원)",
+   "prize": "총 600만원 · 1위 200만원",
    "prizes": [
     {
-     "name": "상금(총상금 : 600만원 / 1위 : 200만원)",
+     "name": "총 600만원 · 1위 200만원",
      "winners": null
     }
    ],
@@ -9346,10 +9389,10 @@
    "host": "김천시시설관리공단",
    "category": "contest",
    "categoryLabel": "공모전",
-   "prize": "상금(총상금 : 20만원 / 1위 : 10만원)",
+   "prize": "총 20만원 · 1위 10만원",
    "prizes": [
     {
-     "name": "상금(총상금 : 20만원 / 1위 : 10만원)",
+     "name": "총 20만원 · 1위 10만원",
      "winners": null
     }
    ],
@@ -9396,10 +9439,10 @@
    "host": "음성군",
    "category": "contest",
    "categoryLabel": "공모전",
-   "prize": "상금(총상금 : 200만원 / 1위 : 100만원)",
+   "prize": "총 200만원 · 1위 100만원",
    "prizes": [
     {
-     "name": "상금(총상금 : 200만원 / 1위 : 100만원)",
+     "name": "총 200만원 · 1위 100만원",
      "winners": null
     }
    ],
@@ -9589,10 +9632,10 @@
    "host": "사단법인 한국극작가협회",
    "category": "contest",
    "categoryLabel": "공모전",
-   "prize": "상금(총상금 : 300만원 / 1위 : 200만원)",
+   "prize": "총 300만원 · 1위 200만원",
    "prizes": [
     {
-     "name": "상금(총상금 : 300만원 / 1위 : 200만원)",
+     "name": "총 300만원 · 1위 200만원",
      "winners": null
     }
    ],
@@ -9639,10 +9682,10 @@
    "host": "EO Korea/EO Korea",
    "category": "contest",
    "categoryLabel": "공모전",
-   "prize": "상금(총상금 : 1,450만원 / 1위 : 1,000만원) 특전 홍보.교육지원, 행사참여기회",
+   "prize": "총 1,450만원 · 1위 1,000만원 특전 홍보.교육지원, 행사참여기회",
    "prizes": [
     {
-     "name": "상금(총상금 : 1,450만원 / 1위 : 1,000만원) 특전 홍보.교육지원 , 행사참여기회",
+     "name": "총 1,450만원 · 1위 1,000만원 특전 홍보.교육지원 , 행사참여기회",
      "winners": null
     }
    ],
@@ -9679,49 +9722,6 @@
     "올콘"
    ],
    "sourceUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612010042",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "01b3064777",
-   "key": "url:all-con.co.kr/view/contest/545122",
-   "title": "PIECE OF STORY 너의 이야기 한 조각, 우리의 이야기 한 페이지",
-   "host": "스튜디오 여백",
-   "category": "contest",
-   "categoryLabel": "공모전",
-   "prize": "상금·시상내역은 공모전 상세 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-11",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "own_site",
-   "platformLabel": "자체사이트",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.all-con.co.kr/view/contest/545122",
-   "entryLabel": "공모전 보러 가기",
-   "sources": [
-    "allcon"
-   ],
-   "sourceNames": [
-    "올콘"
-   ],
-   "sourceUrl": "https://www.all-con.co.kr/view/contest/545122",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -9766,10 +9766,12 @@
    "entryUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202611190006",
    "entryLabel": "공모전 보러 가기",
    "sources": [
-    "contestkorea"
+    "contestkorea",
+    "allcon"
    ],
    "sourceNames": [
-    "콘테스트코리아"
+    "콘테스트코리아",
+    "올콘"
    ],
    "sourceUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202611190006",
    "estMinutes": null,
@@ -9784,10 +9786,10 @@
    "host": "과학기술정보통신부, NIA(한국지능정보사회진흥원)/(주)카카오",
    "category": "contest",
    "categoryLabel": "공모전",
-   "prize": "상금(총상금 : 4,000만원 / 1위 : 200만원)",
+   "prize": "총 4,000만원 · 1위 200만원",
    "prizes": [
     {
-     "name": "상금(총상금 : 4,000만원 / 1위 : 200만원)",
+     "name": "총 4,000만원 · 1위 200만원",
      "winners": null
     }
    ],
@@ -10021,10 +10023,10 @@
    "host": "에어-비트 시티 미래전략위원회",
    "category": "contest",
    "categoryLabel": "공모전",
-   "prize": "상금(총상금 : 1,000만원 / 1위 : 500만원)",
+   "prize": "총 1,000만원 · 1위 500만원",
    "prizes": [
     {
-     "name": "상금(총상금 : 1,000만원 / 1위 : 500만원)",
+     "name": "총 1,000만원 · 1위 500만원",
      "winners": null
     }
    ],
@@ -10121,10 +10123,10 @@
    "host": "(재)전남테크노파크",
    "category": "contest",
    "categoryLabel": "공모전",
-   "prize": "상금(총상금 : 100만원 / 1위 : 100만원)",
+   "prize": "총 100만원 · 1위 100만원",
    "prizes": [
     {
-     "name": "상금(총상금 : 100만원 / 1위 : 100만원)",
+     "name": "총 100만원 · 1위 100만원",
      "winners": null
     }
    ],
@@ -14298,12 +14300,10 @@
    "entryLabel": "공식 페이지에서 응모",
    "sources": [
     "rewardrank",
-    "hanpun",
     "ssalmeok"
    ],
    "sourceNames": [
     "리워드랭크",
-    "한푼줍줍",
     "쌀먹냥"
    ],
    "sourceUrl": "https://rewardrank.co.kr/events/event-f50126331084f06c8e588128",
@@ -16398,10 +16398,12 @@
    "entryUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113457",
    "entryLabel": "공모전 보러 가기",
    "sources": [
-    "thinkcontest"
+    "thinkcontest",
+    "allcon"
    ],
    "sourceNames": [
-    "씽굿"
+    "씽굿",
+    "올콘"
    ],
    "sourceUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113457",
    "estMinutes": null,
@@ -16543,49 +16545,6 @@
     "한푼줍줍"
    ],
    "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "9d4ad1139b",
-   "key": "url:all-con.co.kr/view/contest/545884",
-   "title": "너의 곁에 세븐일레븐 사진공모전",
-   "host": "코리아세븐",
-   "category": "contest",
-   "categoryLabel": "공모전",
-   "prize": "상금·시상내역은 공모전 상세 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "own_site",
-   "platformLabel": "자체사이트",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.all-con.co.kr/view/contest/545884",
-   "entryLabel": "공모전 보러 가기",
-   "sources": [
-    "allcon"
-   ],
-   "sourceNames": [
-    "올콘"
-   ],
-   "sourceUrl": "https://www.all-con.co.kr/view/contest/545884",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -21595,6 +21554,57 @@
    "agentForbidden": false
   },
   {
+   "id": "55de77833a",
+   "key": "url:thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113525",
+   "title": "「우리 동네 무명(無名) 공간」 명칭 아이디어 공모",
+   "host": "가평군",
+   "category": "contest",
+   "categoryLabel": "공모전",
+   "prize": "상금 20만원",
+   "prizes": [
+    {
+     "name": "상금 20만원",
+     "winners": null
+    }
+   ],
+   "winners": null,
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "own_site",
+   "platformLabel": "자체사이트",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "경기",
+   "subregion": "가평",
+   "trialType": "",
+   "tags": [
+    "문구",
+    "아이디어"
+   ],
+   "entryUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113525",
+   "entryLabel": "공모전 보러 가기",
+   "sources": [
+    "thinkcontest"
+   ],
+   "sourceNames": [
+    "씽굿"
+   ],
+   "sourceUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113525",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "e3dc47e078",
    "key": "naverform:895a3ZiylFa",
    "title": "국립생태원 유튜브 구독 인증 이벤트",
@@ -21907,12 +21917,10 @@
    "entryUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=112718",
    "entryLabel": "공모전 보러 가기",
    "sources": [
-    "wevity",
-    "thinkcontest"
+    "wevity"
    ],
    "sourceNames": [
-    "위비티",
-    "씽굿"
+    "위비티"
    ],
    "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=112718",
    "estMinutes": null,
@@ -23214,10 +23222,10 @@
    "agentForbidden": false
   },
   {
-   "id": "966c00b9ec",
-   "key": "naverform:UccJOCvqsd",
-   "title": "전통시장 AI 홍보영상 공유",
-   "host": "소상공인시장진흥공단",
+   "id": "6fcd073c25",
+   "key": "url:naver.me/xLNp6Cg4",
+   "title": "전통시장 AI 홍보영상 수상작 공유",
+   "host": "소상공인시장진흥공단 경기남부지역본부",
    "category": "follow",
    "categoryLabel": "팔로우",
    "prize": "디지털 온누리상품권 1만원 (25명)",
@@ -23232,8 +23240,8 @@
    "deadlineTime": "",
    "condition": "login",
    "conditionLabel": "로그인 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
+   "platform": "own_site",
+   "platformLabel": "자체사이트",
    "requires": {
     "login": true,
     "sns": false,
@@ -23247,15 +23255,17 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://form.naver.com/response/UccJOCvqsd",
+   "entryUrl": "https://naver.me/xLNp6Cg4",
    "entryLabel": "바로 응모",
    "sources": [
+    "hanpun",
     "eventro"
    ],
    "sourceNames": [
+    "한푼줍줍",
     "이벤트로"
    ],
-   "sourceUrl": "https://www.instagram.com/p/Dgb0vN8j6-D/",
+   "sourceUrl": "https://naver.me/xLNp6Cg4",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "2026-12-18",
@@ -28107,6 +28117,54 @@
    "agentForbidden": false
   },
   {
+   "id": "3dea2e0926",
+   "key": "naverform:1VCSGtcymOf",
+   "title": "하남시 연말 이벤트 2026년 올해 가장 반짝였던 순간은?",
+   "host": "하남시",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "메가커피 기프티콘 2,000원권 (80명)",
+   "prizes": [
+    {
+     "name": "메가커피 기프티콘 2,000원권",
+     "winners": 80
+    }
+   ],
+   "winners": 80,
+   "deadline": "2026-12-17",
+   "deadlineTime": "12:00",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "naver_form",
+   "platformLabel": "네이버폼",
+   "requires": {
+    "login": true,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "경기",
+   "subregion": "하남",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://form.naver.com/response/1VCSGtcymOf",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "ddalkak"
+   ],
+   "sourceNames": [
+    "딸깍"
+   ],
+   "sourceUrl": "https://ddalkak.work/events/hanam-year-end-comment-2612",
+   "estMinutes": 5,
+   "addedAt": "2026-12-04",
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "be53c92d8f",
    "key": "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg",
    "title": "SNS 구독 인증하고 쿠팡이츠 상품권 받자 이벤트!!",
@@ -31063,54 +31121,6 @@
    "agentForbidden": false
   },
   {
-   "id": "d20d219661",
-   "key": "insta:DgglPLKD4A5",
-   "title": "[한국서점연합회] 서점ON 이용 만족도 설문하고 다이소 상품권 받자",
-   "host": "한국서점연합회",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "다이소 모바일상품권 5천원권 (150명)",
-   "prizes": [
-    {
-     "name": "다이소 모바일상품권 5천원권 (150명)",
-     "winners": 150
-    }
-   ],
-   "winners": 150,
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DgglPLKD4A5",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/DgglPLKD4A5",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "5db58b48aa",
    "key": "url:naver.me/5kPHtrsr",
    "title": "사천시 맛집·대표음식 발굴 설문조사",
@@ -31299,54 +31309,6 @@
     "리워드랭크"
    ],
    "sourceUrl": "https://rewardrank.co.kr/events/event-9ba625a621411094834afec7",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "a4b9397e3a",
-   "key": "insta:Dggh5vxElhX",
-   "title": "[2027 논산세계딸기산업엑스..] 다른 그림 찾고 딸기엑스포 입장권 받자",
-   "host": "2027 논산세계딸기산업엑스포",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "2027 논산세계딸기산업엑스포 성인 입장권 2매 외 1종 (60명)",
-   "prizes": [
-    {
-     "name": "2027 논산세계딸기산업엑스포 성인 입장권 2매 외 1종 (60명)",
-     "winners": 60
-    }
-   ],
-   "winners": 60,
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/Dggh5vxElhX",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/Dggh5vxElhX",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -31916,12 +31878,10 @@
    "entryUrl": "https://www.gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_06.html",
    "entryLabel": "공식 페이지에서 응모",
    "sources": [
-    "rewardrank",
-    "hanpun"
+    "rewardrank"
    ],
    "sourceNames": [
-    "리워드랭크",
-    "한푼줍줍"
+    "리워드랭크"
    ],
    "sourceUrl": "https://rewardrank.co.kr/events/event-6ed2454b594aa6351d163e7b",
    "estMinutes": null,
@@ -32858,6 +32818,49 @@
    "sourceUrl": "https://campaign.daum-kg.net/2026sse/",
    "estMinutes": null,
    "addedAt": "2026-12-02",
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "0138111ee1",
+   "key": "url:youtube.com/channel/UCTHZPqsEmZLP5rrCLXJFwNg?sub_confirmation=1",
+   "title": "울산시청 TV 구독",
+   "host": "울산시청",
+   "category": "other",
+   "categoryLabel": "기타",
+   "prize": "경품 공지 참고",
+   "prizes": [],
+   "winners": null,
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "울산",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/channel/UCTHZPqsEmZLP5rrCLXJFwNg?sub_confirmation=1",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun"
+   ],
+   "sourceNames": [
+    "한푼줍줍"
+   ],
+   "sourceUrl": "https://www.youtube.com/channel/UCTHZPqsEmZLP5rrCLXJFwNg?sub_confirmation=1",
+   "estMinutes": null,
+   "addedAt": null,
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -35445,49 +35448,6 @@
    "agentForbidden": false
   },
   {
-   "id": "13e0e43ea8",
-   "key": "url:kbland.ap2.dfn.link/api/v1/click/7eRRe9SoxkySNahp2HxElg?abx_tracker_id=7eRRe9SoxkySNahp2HxElg",
-   "title": "KB 부동산 행운 룰렛",
-   "host": "KB 부동산",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-23",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "own_site",
-   "platformLabel": "자체사이트",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://kbland.ap2.dfn.link/api/v1/click/7eRRe9SoxkySNahp2HxElg?abx_tracker_id=7eRRe9SoxkySNahp2HxElg",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://kbland.ap2.dfn.link/api/v1/click/7eRRe9SoxkySNahp2HxElg?abx_tracker_id=7eRRe9SoxkySNahp2HxElg",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "3efdadcb91",
    "key": "url:all-con.co.kr/view/contest/545879",
    "title": "글링 캐릭터챗 시나리오 공모전",
@@ -35576,6 +35536,49 @@
    ],
    "sourceUrl": "https://freeticket.co.kr/deal/%EB%A6%AC%EB%B8%8C%EC%97%98-%EB%A6%AC%EB%B8%8C%EC%97%98-%EC%A0%84-%EC%A0%9C%ED%92%88-%EC%A4%91-%EB%9E%9C%EB%8D%A4-1%EA%B0%9C-202612/",
    "estMinutes": 3,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "c60721e48d",
+   "key": "url:sople.me/linking?q=aHR0cHM6Ly9zb3BsZS5tZS9zdXJ2ZXkvMzU1MjYyP2JvYXJkVHlwZT1JU1NVRV9QSUNLX1ZPVEUmZ2FtZVNoYXJlS2V5PWI4ZWU4MDhjLTE2MDYtNGU%3D",
+   "title": "소플 앞으로 가장 기대되는 K-수출 유망 시장은?",
+   "host": "소플",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "경품 공지 참고",
+   "prizes": [],
+   "winners": null,
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "own_site",
+   "platformLabel": "자체사이트",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://sople.me/linking?q=aHR0cHM6Ly9zb3BsZS5tZS9zdXJ2ZXkvMzU1MjYyP2JvYXJkVHlwZT1JU1NVRV9QSUNLX1ZPVEUmZ2FtZVNoYXJlS2V5PWI4ZWU4MDhjLTE2MDYtNGU%3D",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun"
+   ],
+   "sourceNames": [
+    "한푼줍줍"
+   ],
+   "sourceUrl": "https://sople.me/linking?q=aHR0cHM6Ly9zb3BsZS5tZS9zdXJ2ZXkvMzU1MjYyP2JvYXJkVHlwZT1JU1NVRV9QSUNLX1ZPVEUmZ2FtZVNoYXJlS2V5PWI4ZWU4MDhjLTE2MDYtNGU%3D",
+   "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
    "agentForbidden": false
@@ -36449,10 +36452,10 @@
    "host": "모두의 보스",
    "category": "contest",
    "categoryLabel": "공모전",
-   "prize": "상금 상금 10만 원",
+   "prize": "상금 10만 원",
    "prizes": [
     {
-     "name": "상금 상금 10만 원",
+     "name": "상금 10만 원",
      "winners": null
     }
    ],
