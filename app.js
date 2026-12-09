@@ -742,7 +742,7 @@
     if (!payload || !Array.isArray(payload.entries)) {
       ALL = [];
       errEl.hidden = false;
-      $("myUpdated").textContent = `${view.label} 기록을 아직 불러오지 못했습니다.`;
+      $("#myUpdated").textContent = `${view.label} 기록을 아직 불러오지 못했습니다.`;
       ["#msTotal", "#msWon", "#msLost", "#msWait"].forEach((sel) => { $(sel).textContent = "—"; });
       listEl.innerHTML = "";
       emptyEl.hidden = true;
