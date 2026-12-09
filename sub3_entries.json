@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-09T15:10:13+09:00",
+  "generatedAt": "2026-12-09T15:11:23+09:00",
   "today": "2026-12-09",
   "source": "서브폰 3 장부",
-  "count": 6,
+  "count": 7,
   "summary": {
-    "total": 6,
+    "total": 7,
     "won": 0,
     "lost": 0,
-    "wait": 6,
-    "withAnnounce": 5,
+    "wait": 7,
+    "withAnnounce": 6,
     "announcePassed": 0
   },
   "byKey": {
@@ -43,6 +43,10 @@
     "gform:1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg": {
       "result": "대기",
       "announcedAt": "2026-12-23"
+    },
+    "insta:Dgoq13CP3C4": {
+      "result": "대기",
+      "announcedAt": "2026-12-16"
     }
   },
   "entries": [
@@ -142,6 +146,22 @@
       "keys": [
         "insta:DgPN-05vQ5t",
         "gform:1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg"
+      ]
+    },
+    {
+      "no": 7,
+      "appliedAt": "2026-12-09",
+      "platform": "인스타그램",
+      "title": "[재정경제부] 국유재산 안전관리 퀴즈 댓글 이벤트",
+      "prize": "커피 쿠폰 (30명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Dgoq13CP3C4",
+      "result": "대기",
+      "announcedAt": "2026-12-16",
+      "note": "정답 '국유재산 안전관리' 댓글 게시 확인(댓글 1200→1201), mofekorea 팔로우·좋아요 완료",
+      "keys": [
+        "insta:Dgoq13CP3C4"
       ]
     }
   ]
