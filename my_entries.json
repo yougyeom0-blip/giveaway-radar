@@ -1,19 +1,35 @@
 {
- "generatedAt": "2026-12-09T17:14:50+09:00",
+ "generatedAt": "2026-12-09T17:22:46+09:00",
  "today": "2026-12-09",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 239,
+ "count": 242,
  "summary": {
-  "total": 239,
+  "total": 242,
   "won": 1,
   "lost": 1,
-  "wait": 237,
-  "withAnnounce": 56,
+  "wait": 240,
+  "withAnnounce": 58,
   "announcePassed": 5
  },
  "byKey": {
+  "insta:Dgi8Xd1kjl4": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "title:서울문화재단독자설문조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "insta:DgcFzcBPCxu": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "title:한국도로공사2026연말결산댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
   "insta:DgfZuVAE_Zv": {
    "result": "대기",
    "announcedAt": "2026-12-24"
@@ -472,6 +488,57 @@
   }
  },
  "entries": [
+  {
+   "no": 242,
+   "appliedAt": "2026-12-09",
+   "platform": "인스타그램+구글폼",
+   "title": "2026 서울문화재단 『문화+서울』 독자 설문조사 (기간 연장)",
+   "prize": "올리브영 기프트카드 111명 추첨",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgi8Xd1kjl4/",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "@monthly_sfac 팔로우+좋아요+참여완료 댓글([계정 비공개], 17:3x) + 프로필 링크 구글폼(1FAIpQLSd5q2lZMHs0dUI…) 5페이지(30대 남성·직장인/인스타·웹진 이용/코너별 만족·서술형/응모자·***-****-****·[계정 비공개]·동의) → \"응답이 기록되었습니다\"(17:37). 발표 12/24",
+   "keys": [
+    "insta:Dgi8Xd1kjl4",
+    "title:서울문화재단독자설문조사"
+   ]
+  },
+  {
+   "no": 241,
+   "appliedAt": "2026-12-09",
+   "platform": "인스타그램+구글폼",
+   "title": "한국도로공사 2026 연말결산 댓글 이벤트",
+   "prize": "음료+디저트 세트 50명 추첨",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgcFzcBPCxu/",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "@koreaexpressway 팔로우+좋아요+기억에 남는 콘텐츠 댓글([계정 비공개], 17:2x) + litt.ly/koreaexpressway 하단 구글폼(1FAIpQLSd3O8wH8_dSbiw6…)에 응모자·@[계정 비공개]·***-****-****·동의 → \"응답이 기록되었습니다\"(17:2x). 발표 12/24",
+   "keys": [
+    "insta:DgcFzcBPCxu",
+    "title:한국도로공사2026연말결산댓글"
+   ]
+  },
+  {
+   "no": 240,
+   "appliedAt": "2026-12-09",
+   "platform": "구글폼",
+   "title": "사이언스올 이용 만족도 조사 EVENT (성인용)",
+   "prize": "성실응답자 네이버페이 포인트 2만원권 210명 추첨",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfVcVA6Yd4877LqaArsSL-1pgCQaSXeMXyQk-kcSy-UgGfLXQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "인스타(@scienceall) 소개. 레이더 링크는 아동·청소년용이라 사이언스올 IG 게시물에서 성인용 폼을 찾아 제출. 5페이지(성별·연령·지역·직업 / 이용실태·만족도 / PART2·3·4 보통 / 개선의견: 참여 절차 단순화·기타 \"해당 없음\") 응모자·***-****-****·동의 → \"응답이 기록되었습니다\" 확인(17:12). ※서브폰3이 같은 폼을 먼저 응모(폰별 별도 기록 원칙)",
+   "keys": [
+    "gform:1FAIpQLSfVcVA6Yd4877LqaArsSL-1pgCQaSXeMXyQk-kcSy-UgGfLXQ",
+    "title:사이언스올이용만족도조사"
+   ]
+  },
   {
    "no": 239,
    "appliedAt": "2026-12-09",
