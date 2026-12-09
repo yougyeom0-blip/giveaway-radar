@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-09T15:12:14+09:00",
+  "generatedAt": "2026-12-09T15:13:13+09:00",
   "today": "2026-12-09",
   "source": "서브폰 3 장부",
-  "count": 8,
+  "count": 9,
   "summary": {
-    "total": 8,
+    "total": 9,
     "won": 0,
     "lost": 0,
-    "wait": 8,
-    "withAnnounce": 7,
+    "wait": 9,
+    "withAnnounce": 8,
     "announcePassed": 0
   },
   "byKey": {
@@ -51,6 +51,10 @@
     "insta:DggoUvbI6Xc": {
       "result": "대기",
       "announcedAt": "2026-12-16"
+    },
+    "insta:DgbZA-4v-rl": {
+      "result": "대기",
+      "announcedAt": "2026-12-10"
     }
   },
   "entries": [
@@ -182,6 +186,22 @@
       "note": "정답 세로1 AI법령검색·가로1 세계법제정보·가로2 형벌합리화, 댓글 게시 확인(1537→1538), moleg.go.kr 팔로우·좋아요",
       "keys": [
         "insta:DggoUvbI6Xc"
+      ]
+    },
+    {
+      "no": 9,
+      "appliedAt": "2026-12-09",
+      "platform": "인스타그램",
+      "title": "[한솔 노피곰] 400호점 달성 기념 축하 댓글 이벤트",
+      "prize": "메가커피 아이스 아메리카노 (40명)",
+      "deadline": "2026-12-09",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgbZA-4v-rl/",
+      "result": "대기",
+      "announcedAt": "2026-12-10",
+      "note": "축하 댓글 게시 확인(댓글 1458→1459), hansol_nopigom 팔로우·좋아요 완료, 당첨은 DM 개별 발표",
+      "keys": [
+        "insta:DgbZA-4v-rl"
       ]
     }
   ]
