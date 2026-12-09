@@ -1,0 +1,207 @@
+{
+ "generatedAt": "2026-12-09T14:59:43+09:00",
+ "today": "2026-12-09",
+ "source": "서브폰 2 장부",
+ "count": 9,
+ "summary": {
+  "total": 9,
+  "won": 0,
+  "lost": 0,
+  "wait": 9,
+  "withAnnounce": 3,
+  "announcePassed": 0
+ },
+ "byKey": {
+  "url:surveyl.ink/answers/W7wjBw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/7": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "gform:1FAIpQLSd3CkHAF15cXCJpJHoiZnv_5OtU9_x4gH2U2SEu5aIR3cnFTg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:I3sSDaSrDyj": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "naverform:BSVsqyqZKSG": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:32V4aoW4jX8": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:F4WAPuqiNFq": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSf59nsrwS3zM0jsOS3yC0nv_NlesOIm7UyyBeDVFW0MRqehCQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "url:beyondapartment.kr/events/xi-292": {
+   "result": "대기",
+   "announcedAt": ""
+  }
+ },
+ "entries": [
+  {
+   "no": 1,
+   "appliedAt": "2026-12-09",
+   "title": "김해시민 민생회복지원금 시민 만족도 설문",
+   "prize": "김해사랑상품권 1만원 700명",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://surveyl.ink/answers/W7wjBw",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "설문 완료 화면 확인(2026-12-09)",
+   "keys": [
+    "url:surveyl.ink/answers/W7wjBw",
+    "title:김해시민 민생회복지원금 시민 만족도 설문"
+   ]
+  },
+  {
+   "no": 2,
+   "appliedAt": "2026-12-09",
+   "title": "장애통계데이터포털 이용자 만족도 및 의견 조사",
+   "prize": "모바일 상품권 5,000원 100명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/7",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "'설문응답이 정상적으로 처리되었습니다' 확인",
+   "keys": [
+    "url:koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/7",
+    "title:장애통계데이터포털 이용자 만족도 및 의견 조사"
+   ]
+  },
+  {
+   "no": 3,
+   "appliedAt": "2026-12-09",
+   "title": "K-SIGHT '수출 공급망 지도' 오픈 이벤트 (바이어 찾기)",
+   "prize": "커피 쿠폰 2만원 50명",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://forms.gle/MniwhQf654SNimp49",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "공급망 지도에서 폴란드 바이어 조회 후 후기 폼 제출, '응답이 기록되었습니다'",
+   "keys": [
+    "gform:1FAIpQLSd3CkHAF15cXCJpJHoiZnv_5OtU9_x4gH2U2SEu5aIR3cnFTg",
+    "title:K-SIGHT 수출 공급망 지도 오픈 이벤트"
+   ]
+  },
+  {
+   "no": 4,
+   "appliedAt": "2026-12-09",
+   "title": "2026년 용인시청소년미래재단 이용(외부) 고객 만족도 조사",
+   "prize": "모바일 기프티콘 50명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/I3sSDaSrDyj",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "네이버폼 비로그인 제출 완료",
+   "keys": [
+    "naverform:I3sSDaSrDyj",
+    "title:2026년 용인시청소년미래재단 이용(외부) 고객 만족도 조사"
+   ]
+  },
+  {
+   "no": 5,
+   "appliedAt": "2026-12-09",
+   "title": "대국민 장애인복지서비스제도 인지조사 및 챗코디 이용만족도 조사",
+   "prize": "CU 모바일 상품권 200명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "23:30",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/BSVsqyqZKSG",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "퀴즈·만족도 응답 제출 완료(2~8번 정답)",
+   "keys": [
+    "naverform:BSVsqyqZKSG",
+    "title:대국민 장애인복지서비스제도 인지조사 및 챗코디 이용만족도 조사"
+   ]
+  },
+  {
+   "no": 6,
+   "appliedAt": "2026-12-09",
+   "title": "2026년 한국장애인개발원 인지도 설문조사 이벤트",
+   "prize": "배달의민족 상품권 1만원 50명",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/32V4aoW4jX8",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼 제출 완료",
+   "keys": [
+    "naverform:32V4aoW4jX8",
+    "title:2026년 한국장애인개발원 인지도 설문조사 이벤트"
+   ]
+  },
+  {
+   "no": 7,
+   "appliedAt": "2026-12-09",
+   "title": "2026년 2차 한국원자력환경공단 누리집 만족도 조사",
+   "prize": "투썸플레이스 아메리카노 100명",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/F4WAPuqiNFq",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼 제출 완료(10페이지)",
+   "keys": [
+    "naverform:F4WAPuqiNFq",
+    "title:2026년 2차 한국원자력환경공단 누리집 만족도 조사"
+   ]
+  },
+  {
+   "no": 8,
+   "appliedAt": "2026-12-09",
+   "title": "2026 위원회 SNS 활동 만족도 조사 (농어업·농어촌특별위원회)",
+   "prize": "커피 기프티콘 1만원권 50명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://forms.gle/PnEG989TZzKUqKRo6",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "구글폼 제출 완료",
+   "keys": [
+    "gform:1FAIpQLSf59nsrwS3zM0jsOS3yC0nv_NlesOIm7UyyBeDVFW0MRqehCQ",
+    "title:2026 위원회 SNS 활동 만족도 조사"
+   ]
+  },
+  {
+   "no": 9,
+   "appliedAt": "2026-12-09",
+   "title": "미래의 나의 일상을 부탁해 (자이 매거진)",
+   "prize": "경품 공지 참고 104명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://beyondapartment.kr/events/xi-292",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "응모 폼 제출(감사 문구 표시), 뉴스레터 수신 동의 포함",
+   "keys": [
+    "url:beyondapartment.kr/events/xi-292",
+    "title:미래의 나의 일상을 부탁해"
+   ]
+  }
+ ]
+}
