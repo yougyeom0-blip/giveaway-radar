@@ -1,8 +1,8 @@
 {
  "site": "경품 레이더",
- "generatedAt": "2026-12-09T11:54:40+09:00",
+ "generatedAt": "2026-12-09T11:57:22+09:00",
  "today": "2026-12-09",
- "count": 904,
+ "count": 903,
  "mode": "external",
  "sources": [
   {
@@ -12,8 +12,8 @@
    "count": 148,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:54:38+09:00",
-   "mergedCount": 112
+   "fetchedAt": "2026-12-09T11:57:20+09:00",
+   "mergedCount": 111
   },
   {
    "id": "hanpun",
@@ -22,7 +22,7 @@
    "count": 50,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:54:38+09:00",
+   "fetchedAt": "2026-12-09T11:57:20+09:00",
    "mergedCount": 35
   },
   {
@@ -32,7 +32,7 @@
    "count": 101,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:54:38+09:00",
+   "fetchedAt": "2026-12-09T11:57:20+09:00",
    "mergedCount": 75
   },
   {
@@ -42,7 +42,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://moapick24.com/llms-full.txt: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-09T11:54:38+09:00",
+   "fetchedAt": "2026-12-09T11:57:20+09:00",
    "mergedCount": 0
   },
   {
@@ -52,7 +52,7 @@
    "count": 159,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:54:38+09:00",
+   "fetchedAt": "2026-12-09T11:57:20+09:00",
    "mergedCount": 148
   },
   {
@@ -62,7 +62,7 @@
    "count": 60,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:54:38+09:00",
+   "fetchedAt": "2026-12-09T11:57:20+09:00",
    "mergedCount": 0
   },
   {
@@ -72,7 +72,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://zzalzzalboard.xyz/api/events: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-09T11:54:38+09:00",
+   "fetchedAt": "2026-12-09T11:57:20+09:00",
    "mergedCount": 0
   },
   {
@@ -82,7 +82,7 @@
    "count": 80,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:54:38+09:00",
+   "fetchedAt": "2026-12-09T11:57:20+09:00",
    "mergedCount": 69
   },
   {
@@ -92,7 +92,7 @@
    "count": 18,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:54:38+09:00",
+   "fetchedAt": "2026-12-09T11:57:20+09:00",
    "mergedCount": 16
   },
   {
@@ -102,7 +102,7 @@
    "count": 157,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:54:38+09:00",
+   "fetchedAt": "2026-12-09T11:57:20+09:00",
    "mergedCount": 147
   },
   {
@@ -112,7 +112,7 @@
    "count": 234,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:54:38+09:00",
+   "fetchedAt": "2026-12-09T11:57:20+09:00",
    "mergedCount": 210
   },
   {
@@ -122,7 +122,7 @@
    "count": 47,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:54:38+09:00",
+   "fetchedAt": "2026-12-09T11:57:20+09:00",
    "mergedCount": 47
   },
   {
@@ -132,7 +132,7 @@
    "count": 30,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:54:38+09:00",
+   "fetchedAt": "2026-12-09T11:57:20+09:00",
    "mergedCount": 29
   },
   {
@@ -142,7 +142,7 @@
    "count": 23,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:54:38+09:00",
+   "fetchedAt": "2026-12-09T11:57:20+09:00",
    "mergedCount": 23
   },
   {
@@ -152,7 +152,7 @@
    "count": 29,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:54:38+09:00",
+   "fetchedAt": "2026-12-09T11:57:20+09:00",
    "mergedCount": 29
   },
   {
@@ -162,7 +162,7 @@
    "count": 22,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:54:38+09:00",
+   "fetchedAt": "2026-12-09T11:57:20+09:00",
    "mergedCount": 22
   },
   {
@@ -172,7 +172,7 @@
    "count": 72,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-09T11:54:38+09:00",
+   "fetchedAt": "2026-12-09T11:57:20+09:00",
    "mergedCount": 71
   }
  ],
@@ -180,7 +180,7 @@
   "conditions": {
    "direct": 321,
    "login": 55,
-   "sns": 509,
+   "sns": 508,
    "identity": 9,
    "app": 5,
    "purchase": 5
@@ -188,7 +188,7 @@
   "platforms": {
    "자체사이트": 368,
    "모아폼": 1,
-   "네이버폼": 98,
+   "네이버폼": 97,
    "구글폼": 60,
    "인스타그램": 179,
    "네이버블로그": 4,
@@ -204,7 +204,7 @@
    "rewardrank": 148,
    "eventro": 147,
    "ssalmeok": 69,
-   "ddalkak": 112,
+   "ddalkak": 111,
    "lalatap": 16,
    "hanpun": 35,
    "sayview": 47,
@@ -217,7 +217,7 @@
   }
  },
  "dropped": {
-  "noEntry": 43,
+  "noEntry": 44,
   "notice": 0,
   "dupMerged": 244
  },
@@ -5521,7 +5521,7 @@
    "eligibility": "",
    "region": "",
    "subregion": "",
-   "trialType": "방문형",
+   "trialType": "",
    "tags": [],
    "entryUrl": "https://dinnerqueen.net/taste/1683662",
    "entryLabel": "디너의여왕에서 신청",
@@ -14684,7 +14684,7 @@
    "eligibility": "",
    "region": "서울",
    "subregion": "",
-   "trialType": "방문형",
+   "trialType": "",
    "tags": [],
    "entryUrl": "https://dinnerqueen.net/taste/1684983",
    "entryLabel": "디너의여왕에서 신청",
@@ -15521,7 +15521,7 @@
   {
    "id": "b66dd0b223",
    "key": "url:sayview.co.kr/campaigns/f84c135a-37f0-4514-91f7-c1222bc279ec",
-   "title": "[서울/송파구] 입술\\u0026눈썹반영구",
+   "title": "[서울/송파구] 입술&눈썹반영구",
    "host": "서유림",
    "category": "trial",
    "categoryLabel": "체험단",
@@ -26046,8 +26046,8 @@
    "agentForbidden": false
   },
   {
-   "id": "968a33b73f",
-   "key": "gshort:ZUA4nJT8RPz4Vvo28",
+   "id": "348331e4c3",
+   "key": "gform:1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ",
    "title": "착한가격업소 및 홈페이지 이용자 만족도 설문조사",
    "host": "행정안전부",
    "category": "survey",
@@ -26083,8 +26083,8 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://forms.gle/ZUA4nJT8RPz4Vvo28",
-   "entryLabel": "공식 페이지에서 응모",
+   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform",
+   "entryLabel": "바로 응모",
    "sources": [
     "ddalkak",
     "rewardrank",
@@ -26097,7 +26097,7 @@
     "쌀먹냥",
     "줍줍노트"
    ],
-   "sourceUrl": "https://rewardrank.co.kr/events/event-2e02f779fabe47c79e728b14",
+   "sourceUrl": "https://ddalkak.work/events/mois-goodprice-survey-2611",
    "estMinutes": 5,
    "addedAt": "2026-11-26",
    "announcedAt": "",
@@ -28114,54 +28114,6 @@
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "2026-12-18",
-   "agentForbidden": false
-  },
-  {
-   "id": "3dea2e0926",
-   "key": "naverform:1VCSGtcymOf",
-   "title": "하남시 연말 이벤트 2026년 올해 가장 반짝였던 순간은?",
-   "host": "하남시",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "메가커피 기프티콘 2,000원권 (80명)",
-   "prizes": [
-    {
-     "name": "메가커피 기프티콘 2,000원권",
-     "winners": 80
-    }
-   ],
-   "winners": 80,
-   "deadline": "2026-12-17",
-   "deadlineTime": "12:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": true,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "경기",
-   "subregion": "하남",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/1VCSGtcymOf",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/hanam-year-end-comment-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-04",
-   "announcedAt": "",
    "agentForbidden": false
   },
   {
