@@ -1,19 +1,43 @@
 {
- "generatedAt": "2026-12-09T16:03:03+09:00",
+ "generatedAt": "2026-12-09T16:35:44+09:00",
  "today": "2026-12-09",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 228,
+ "count": 233,
  "summary": {
-  "total": 228,
+  "total": 233,
   "won": 1,
   "lost": 1,
-  "wait": 226,
-  "withAnnounce": 48,
+  "wait": 231,
+  "withAnnounce": 51,
   "announcePassed": 5
  },
  "byKey": {
+  "insta:DgY7eg1mkmk": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:내친구서울서울갤러리연말sns": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:Dgb8BPeCY8f": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "title:lg헬로비전과자드립": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "insta:DgY1xcPmNBa": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:경상북도개발공사콘텐츠추천댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
   "naverform:EE1e4WI3qrd": {
    "result": "대기",
    "announcedAt": "2026-12-22"
@@ -408,6 +432,91 @@
   }
  },
  "entries": [
+  {
+   "no": 233,
+   "appliedAt": "2026-12-09",
+   "platform": "구글폼",
+   "title": "연구개발특구진흥재단 옥외광고 만족도 조사",
+   "prize": "네이버페이 2,000원권 100명 추첨",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeDl_hIC9DCHxzFqlGv19vJM89mvcWLiQ96UTYsRHRW3eQw6g/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "인스타(@singilcuration) 소개로 유입, 3페이지. 남성·30대·자영업·경상도, Q1 이름만 들어본 적 있었다·Q2 약간 높아졌다, 응모자·***-****-****, 14세 이상·개인정보 동의 → \"응답이 기록되었습니다\" 확인(17:1x). 인스타 팔로우·댓글 증빙은 선택 항목이라 미첨부",
+   "keys": [
+    "gform:1FAIpQLSeDl_hIC9DCHxzFqlGv19vJM89mvcWLiQ96UTYsRHRW3eQw6g",
+    "title:연구개발특구진흥재단옥외광고만족도조사"
+   ]
+  },
+  {
+   "no": 232,
+   "appliedAt": "2026-12-09",
+   "platform": "인스타그램",
+   "title": "한솔교육 노피곰 400호점 오픈 축하 이벤트",
+   "prize": "메가커피 아이스 아메리카노 40명 추첨",
+   "deadline": "2026-12-09",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgbZA-4v-rl/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@son_hansol 노피곰 팔로우+좋아요+축하 댓글([계정 비공개] 명의, 16:58). 별도 폼 없음 → 댓글 게시 확인",
+   "keys": [
+    "insta:DgbZA-4v-rl",
+    "title:한솔교육노피곰400호점오픈축하"
+   ]
+  },
+  {
+   "no": 231,
+   "appliedAt": "2026-12-09",
+   "platform": "인스타그램",
+   "title": "내 친구 서울 서울갤러리 연말 SNS 이벤트 (산타에게 받고 싶은 선물)",
+   "prize": "메가커피 HOT 아메리카노 교환권 50명 추첨",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgY7eg1mkmk/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@friends_seoulgallery 팔로우 + 받고 싶은 선물 댓글([계정 비공개] 명의, 16:43). 별도 폼 없음 → 댓글 게시 확인. 발표 12/16",
+   "keys": [
+    "insta:DgY7eg1mkmk",
+    "title:내친구서울서울갤러리연말sns"
+   ]
+  },
+  {
+   "no": 230,
+   "appliedAt": "2026-12-09",
+   "platform": "인스타그램",
+   "title": "LG헬로비전 과자 드립 EVENT (통신비 절약 언어유희)",
+   "prize": "배달의민족 상품권 5천원권 200명 추첨",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgb8BPeCY8f/",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "@lghellovision_official 팔로우 + 게시물에 과자 이름 활용 통신비 절약 드립 댓글 작성([계정 비공개] 명의, 16:41). 별도 폼 없음 → 댓글 게시 확인. 발표 12/15 DM",
+   "keys": [
+    "insta:Dgb8BPeCY8f",
+    "title:lg헬로비전과자드립"
+   ]
+  },
+  {
+   "no": 229,
+   "appliedAt": "2026-12-09",
+   "platform": "인스타그램+구글폼",
+   "title": "경상북도개발공사 콘텐츠 추천 댓글 이벤트 (2027년 보고싶은 콘텐츠)",
+   "prize": "에어팟5 ANC 1명·네이버페이 3만원권 40명·GS25 1만원권 100명 추첨",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgY1xcPmNBa",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@gbdc_hauri 팔로우 + 게시물 댓글(공공임대·주거지원 카드뉴스 제안) + 프로필 링크의 구글폼(docs.google.com/forms/d/e/1FAIpQLSf9WJjVuW31…)에 팔로우 캡처 업로드·응모자·***-****-****·동의 → \"응답이 기록되었습니다\" 확인(16:30). 발표 12/16",
+   "keys": [
+    "insta:DgY1xcPmNBa",
+    "title:경상북도개발공사콘텐츠추천댓글"
+   ]
+  },
   {
    "no": 228,
    "appliedAt": "2026-12-09",
