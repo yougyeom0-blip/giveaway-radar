@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-09T15:35:25+09:00",
+ "generatedAt": "2026-12-09T16:05:00+09:00",
  "today": "2026-12-09",
  "source": "서브폰 2 장부",
- "count": 20,
+ "count": 25,
  "summary": {
-  "total": 20,
+  "total": 25,
   "won": 0,
   "lost": 0,
-  "wait": 20,
-  "withAnnounce": 14,
+  "wait": 25,
+  "withAnnounce": 17,
   "announcePassed": 0
  },
  "byKey": {
@@ -159,6 +159,46 @@
   "insta:DgoXKjnE-TC": {
    "result": "대기",
    "announcedAt": "2027-01-04"
+  },
+  "url:reb.or.kr/r-one/portal/etc/event01/insertBulletinPage.do": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:부동산테크 리뉴얼 오픈 이벤트 시세 퀴즈": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:smore.im/form/pKljJbrvX3": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:수원문화재단 SNS 만족도조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "url:srv.sthp.kr/survey/20260453": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:인천항만공사 홈페이지 이용자 만족도 조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "url:forms.gle/dHzG9Rn2CEpEG6dP7": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:파주출판문화정보산업단지 기본계획 수립 및 타당성조사 설문조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:koddi.or.kr/stat/html/user/nosr/evnt/notySrvcEvntDtl.do": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:11월 장애통계데이터포털 방문자 참여 이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
   }
  },
  "entries": [
@@ -501,6 +541,91 @@
    ],
    "result": "대기",
    "no": 20
+  },
+  {
+   "appliedAt": "2026-12-09",
+   "title": "2026 부동산테크 리뉴얼 오픈 이벤트 — 시세 퀴즈",
+   "prize": "GS25 모바일상품권 1만원 (350명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://www.reb.or.kr/r-one/portal/etc/event01/insertBulletinPage.do",
+   "announcedAt": "",
+   "note": "서울 영등포구 2025년 3.3㎡당 매매시세 3,700만원 확인해 입력, 010-7660-9715 제출 → '응모가 완료되었습니다' (2026-12-09)",
+   "keys": [
+    "url:reb.or.kr/r-one/portal/etc/event01/insertBulletinPage.do",
+    "title:부동산테크 리뉴얼 오픈 이벤트 시세 퀴즈"
+   ],
+   "result": "대기",
+   "no": 21
+  },
+  {
+   "appliedAt": "2026-12-09",
+   "title": "수원문화재단 SNS 만족도조사",
+   "prize": "네이버페이 1만원 (100명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "설문(smore)",
+   "url": "https://smore.im/form/pKljJbrvX3",
+   "announcedAt": "2026-12-17",
+   "note": "수원문화재단 SNS는 실제 이용 이력이 없어 '알고 있는 채널 없음/모른다' 경로로 응답(8문항: 성별·연령·거주지 경상도·제3자 제공 동의·성명·연락처), '만족도 조사 완료' 화면 확인 (2026-12-09)",
+   "keys": [
+    "url:smore.im/form/pKljJbrvX3",
+    "title:수원문화재단 SNS 만족도조사"
+   ],
+   "result": "대기",
+   "no": 22
+  },
+  {
+   "appliedAt": "2026-12-09",
+   "title": "2026년 고객만족도 설문 조사 (인천항만공사 홈페이지)",
+   "prize": "커피 기프티콘 (200명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://srv.sthp.kr/survey/20260453/",
+   "announcedAt": "2026-12-17",
+   "note": "로그인 없이 30문항 설문+성명·연락처 제출, 주관식 개선의견 2건 작성 (2026-12-09). 4개 웹서비스 중 공식 홈페이지 1건 참여, 추첨은 통합 200명",
+   "keys": [
+    "url:srv.sthp.kr/survey/20260453",
+    "title:인천항만공사 홈페이지 이용자 만족도 조사"
+   ],
+   "result": "대기",
+   "no": 23
+  },
+  {
+   "appliedAt": "2026-12-09",
+   "title": "파주출판문화정보산업단지 기본계획 수립 및 타당성조사 설문조사",
+   "prize": "커피 쿠폰 선착순 (650명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://forms.gle/dHzG9Rn2CEpEG6dP7",
+   "announcedAt": "",
+   "note": "'시민' 자격·경상남도 김해시 거주·방문 경험 없음 경로로 응답, 휴대전화 남기고 제출 → '응답이 기록되었습니다' (2026-12-09)",
+   "keys": [
+    "url:forms.gle/dHzG9Rn2CEpEG6dP7",
+    "title:파주출판문화정보산업단지 기본계획 수립 및 타당성조사 설문조사"
+   ],
+   "result": "대기",
+   "no": 24
+  },
+  {
+   "appliedAt": "2026-12-09",
+   "title": "11월 장애통계데이터포털 방문자 참여 이벤트 (통계 퀴즈)",
+   "prize": "모바일 상품권 5,000원 (70명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://koddi.or.kr/stat/html/user/nosr/evnt/notySrvcEvnt.do",
+   "announcedAt": "2026-12-16",
+   "note": "통계 퀴즈 5문항 정답(화면돋보기·9차·46.4%·파일별 다운로드) 제출 → '정상적으로 등록되었습니다' (2026-12-09)",
+   "keys": [
+    "url:koddi.or.kr/stat/html/user/nosr/evnt/notySrvcEvntDtl.do",
+    "title:11월 장애통계데이터포털 방문자 참여 이벤트"
+   ],
+   "result": "대기",
+   "no": 25
   }
  ]
 }
