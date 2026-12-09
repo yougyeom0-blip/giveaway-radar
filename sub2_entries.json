@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-09T15:19:07+09:00",
+ "generatedAt": "2026-12-09T15:35:25+09:00",
  "today": "2026-12-09",
  "source": "서브폰 2 장부",
- "count": 17,
+ "count": 20,
  "summary": {
-  "total": 17,
+  "total": 20,
   "won": 0,
   "lost": 0,
-  "wait": 17,
-  "withAnnounce": 11,
+  "wait": 20,
+  "withAnnounce": 14,
   "announcePassed": 0
  },
  "byKey": {
@@ -147,6 +147,18 @@
   "title:득 보는 경제이야기 감상평 네이버페이 받자 이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-22"
+  },
+  "insta:Dgb8BPeCY8f": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "insta:DgoF26aIYe7": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "insta:DgoXKjnE-TC": {
+   "result": "대기",
+   "announcedAt": "2027-01-04"
   }
  },
  "entries": [
@@ -438,6 +450,57 @@
     "title:득 보는 경제이야기 감상평 네이버페이 받자 이벤트"
    ],
    "result": "대기"
+  },
+  {
+   "appliedAt": "2026-12-09",
+   "title": "과자 이름 드립 댓글로 배민상품권 받자 이벤트",
+   "prize": "배달의민족 상품권 5천원권 (200명)",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgb8BPeCY8f/",
+   "announcedAt": "2026-12-15",
+   "note": "LG헬로비전 @lghellovision_official 팔로우·좋아요·과자 이름 드립 댓글(@bigcutyj) (2026-12-09)",
+   "keys": [
+    "insta:Dgb8BPeCY8f",
+    "title:과자 이름 드립 댓글로 배민상품권 받자 이벤트"
+   ],
+   "result": "대기",
+   "no": 18
+  },
+  {
+   "appliedAt": "2026-12-09",
+   "title": "PEACE TRIP 1편 '고향의 봄' 응원 댓글 이벤트",
+   "prize": "편의점 모바일 상품권 1만원 (50명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgoF26aIYe7/",
+   "announcedAt": "2026-12-21",
+   "note": "국립평화통일민주교육원 인스타 팔로우·좋아요·응원 댓글(@bigcutyj) (2026-12-09)",
+   "keys": [
+    "insta:DgoF26aIYe7",
+    "title:PEACE TRIP 1편 '고향의 봄' 응원 댓글 이벤트"
+   ],
+   "result": "대기",
+   "no": 19
+  },
+  {
+   "appliedAt": "2026-12-09",
+   "title": "청년상인 응원댓글로 투썸 티라미수 받자 이벤트",
+   "prize": "투썸플레이스 오벌 티라미수 쁘띠 (50명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgoXKjnE-TC/",
+   "announcedAt": "2027-01-04",
+   "note": "전통시장육성재단 @tmdf_story 팔로우(기존)·좋아요·응원 댓글(@bigcutyj) (2026-12-09)",
+   "keys": [
+    "insta:DgoXKjnE-TC",
+    "title:청년상인 응원댓글로 투썸 티라미수 받자 이벤트"
+   ],
+   "result": "대기",
+   "no": 20
   }
  ]
 }
