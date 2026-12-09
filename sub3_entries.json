@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-10T00:14:04+09:00",
+  "generatedAt": "2026-12-10T00:24:34+09:00",
   "today": "2026-12-10",
   "source": "서브폰 3 장부",
-  "count": 20,
+  "count": 25,
   "summary": {
-    "total": 20,
+    "total": 25,
     "won": 0,
     "lost": 0,
-    "wait": 20,
-    "withAnnounce": 12,
+    "wait": 25,
+    "withAnnounce": 13,
     "announcePassed": 0
   },
   "byKey": {
@@ -115,6 +115,26 @@
     "insta:DgeHyp0SrPH": {
       "result": "대기",
       "announcedAt": "2027-01-04"
+    },
+    "gform:1FAIpQLScBOqnf3_QVhTB2RW36tQBqfKd-B5JpHhim1wuhuO6pfYnFVQ": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:DgZg5DAkrpZ": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:DgWFfbHhfmT": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:DgY3Lfnvq_k": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA": {
+      "result": "대기",
+      "announcedAt": "2026-12-16"
     }
   },
   "entries": [
@@ -442,6 +462,86 @@
       "note": "팔로우·좋아요·댓글 게시(지인 태그 1명)",
       "keys": [
         "insta:DgeHyp0SrPH"
+      ]
+    },
+    {
+      "no": 21,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "삼다소담 웹진 73호 구독 이벤트(제주특별자치도개발공사)",
+      "prize": "네이버페이 5만원(1명)·3만원(2명)·3천원(10명)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScBOqnf3_QVhTB2RW36tQBqfKd-B5JpHhim1wuhuO6pfYnFVQ/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "웹진 구독신청 완료 후 참여 폼 제출 확인",
+      "keys": [
+        "gform:1FAIpQLScBOqnf3_QVhTB2RW36tQBqfKd-B5JpHhim1wuhuO6pfYnFVQ"
+      ]
+    },
+    {
+      "no": 22,
+      "appliedAt": "2026-12-10",
+      "platform": "인스타그램",
+      "title": "경상남도 연말 감사 12월 댓글 이벤트",
+      "prize": "도미노피자 세트(1명)·메가MGC커피 고구마라떼(10명)",
+      "deadline": "2026-12-28",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgZg5DAkrpZ/",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "팔로우·좋아요·댓글 게시(지인 태그 1명)",
+      "keys": [
+        "insta:DgZg5DAkrpZ"
+      ]
+    },
+    {
+      "no": 23,
+      "appliedAt": "2026-12-10",
+      "platform": "인스타그램",
+      "title": "서울노동권익센터 일그램 1만 팔로워 축하 댓글 이벤트",
+      "prize": "커피 쿠폰(10명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgWFfbHhfmT/",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "팔로우·좋아요·축하 댓글 게시",
+      "keys": [
+        "insta:DgWFfbHhfmT"
+      ]
+    },
+    {
+      "no": 24,
+      "appliedAt": "2026-12-10",
+      "platform": "인스타그램",
+      "title": "제주국제자유도시개발센터 청년 국제포럼 이름 퀴즈(영리더스포럼)",
+      "prize": "편의점 기프티콘 5천원권(10명)",
+      "deadline": "2026-12-17",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgY3Lfnvq_k/",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "팔로우·좋아요·정답(영리더스포럼) 댓글 게시",
+      "keys": [
+        "insta:DgY3Lfnvq_k"
+      ]
+    },
+    {
+      "no": 25,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "국회방송 연말 감사 구독+댓글 이벤트",
+      "prize": "에어팟5(5명)·BBQ 황금올리브치킨(130명)·스타벅스 아메리카노(150명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-16",
+      "note": "유튜브 구독·이벤트 영상 댓글 게시 후 구독·댓글 인증샷 2장 업로드, 응답 기록 확인",
+      "keys": [
+        "gform:1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA"
       ]
     }
   ]
