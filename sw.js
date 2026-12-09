@@ -1,12 +1,12 @@
 /* 경품 레이더 · 서비스 워커 (홈 화면에 추가 / 앱처럼 열기)
    ─ 정책 ────────────────────────────────────────────────────────────────
-   · HTML 문서와 데이터(events.json·applied.json·my_entries.json): 네트워크 우선 — 항상 최신 경품 목록을 먼저 받는다.
+   · HTML 문서와 데이터(events.json·applied.json·my_entries.json·sub1~5_entries.json): 네트워크 우선 — 항상 최신 경품 목록을 먼저 받는다.
      연결이 없을 때만 마지막으로 받아 둔 목록을 보여 준다.
    · 앱 셸(index·css·js·아이콘·manifest): 설치할 때 미리 받아 두고, 뒤에서 조용히 갱신한다.
    · 다른 출처(CDN 폰트)는 가로채지 않는다.
    · VERSION 을 올리면 활성화될 때 예전 캐시를 지운다.
    · events.json 은 600KB 안팎이라 캐시는 '최근 한 벌'만 남기도록 이름을 고정해 덮어쓴다. */
-const VERSION = "radar-v5";
+const VERSION = "radar-v6";
 const SHELL = VERSION + "-shell";
 const ASSET = VERSION + "-asset";
 
@@ -23,7 +23,17 @@ const PRECACHE = [
   "./apple-touch-icon.png",
 ];
 
-const DATA = ["./events.json", "./applied.json", "./my_entries.json"];
+const DATA = [
+  "./events.json",
+  "./applied.json",
+  "./my_entries.json",
+  /* 서브폰(다른 피클) 기록 — 파일이 없으면 fetch 가 404 로 끝나고 화면에는 탭이 뜨지 않는다 */
+  "./sub1_entries.json",
+  "./sub2_entries.json",
+  "./sub3_entries.json",
+  "./sub4_entries.json",
+  "./sub5_entries.json",
+];
 
 /* 첫 설치 때 목록도 한 벌 받아 둔다 — 설치 직후 비행기 모드로 열어도 마지막 목록이 보이도록. */
 const DATA_PRECACHE = DATA;

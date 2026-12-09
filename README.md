@@ -73,11 +73,12 @@
 |---|---|
 | `index.html` | 화면 골격 (히어로 요약 · 필터 4종 · 카드 목록) |
 | `styles.css` | 디자인 (모바일 퍼스트, 종이색 바탕 + 야간 레이더 히어로) |
-| `app.js` | 데이터 로드 · D-day · 필터/정렬/검색 · 전체/내 응모 내역 탭 · 개별 응모 기록(localStorage) |
+| `app.js` | 데이터 로드 · D-day · 필터/정렬/검색 · 전체/내 응모 내역/서브폰 1~5 탭 · 개별 응모 기록(localStorage) |
 | `lock.js` | 입장 잠금(비밀번호 SHA-256 확인) · '선택받은 용사님 어서오세요' 환영 연출 |
 | `events.json` | 공개용 이벤트 데이터 (빌드 산출물) |
 | `applied.json` | 장부와 일치하는 건의 키 목록 (‘봇 응모됨’ 배지용, 선택 산출물) |
 | `my_entries.json` | 장부에서 만든 공개용 ‘내 응모 내역’ (결과·발표일, 개인정보 없음) |
+| `sub1_entries.json` ~ `sub5_entries.json` | 서브폰(다른 피클)이 각자 커밋하는 응모 내역 (같은 스키마, 파일이 없으면 탭 숨김) |
 | `tools/fetch_external.py` | 외부 사이트 수집 → 중복 병합 → `events.json` |
 | `tools/export_entries.py` | `경품응모_장부.csv` → `my_entries.json` (개인정보 제거) |
 | `tools/refresh.sh` | 수집 + 커밋/푸시 한 번에 |
@@ -181,6 +182,72 @@ GitHub Actions 가 매일 5회 같은 일을 합니다. 로컬 워크스페이�
 python3 tools/export_entries.py            # 장부 → my_entries.json
 python3 tools/export_entries.py --dry-run  # 파일 없이 요약만
 ```
+
+## 서브폰(다른 피클) 연동 규칙
+
+서브폰(다른 피클 계정)의 응모 내역도 같은 레이더에서 보고 싶을 때, **계정마다 자기 파일 하나만** 커밋합니다.
+메인 폰 장부(`my_entries.json`)와는 파일부터 분리되어 있어 서로 섞이지 않습니다.
+
+| 파일 | 탭 이름 | 바로 여는 주소 | 쓰는 사람 |
+|---|---|---|---|
+| `sub1_entries.json` | 서브폰 1 | `…/#sub1` | 서브폰 1 피클 |
+| `sub2_entries.json` | 서브폰 2 | `…/#sub2` | 서브폰 2 피클 |
+| `sub3_entries.json` | 서브폰 3 | `…/#sub3` | 서브폰 3 피클 |
+| `sub4_entries.json` | 서브폰 4 | `…/#sub4` | 서브폰 4 피클 |
+| `sub5_entries.json` | 서브폰 5 | `…/#sub5` | 서브폰 5 피클 |
+
+### 1) 절대 건드리지 말 것
+
+다른 피클이 이 저장소에 커밋할 때 아래 파일은 **수정·삭제·덮어쓰기 금지**입니다.
+화면·수집·입장 잠금이 모두 여기에 걸려 있습니다.
+
+`index.html` · `app.js` · `styles.css` · `lock.js` · `sw.js` · `events.json` · `applied.json` · `my_entries.json` · `tools/`(그 안의 모든 파일·폴더)
+
+### 2) 자기 파일만 수정
+
+```bash
+git pull --rebase origin main
+# 자기 파일 하나만 고친다: sub1_entries.json (또는 sub2 ~ sub5)
+git add sub1_entries.json
+git commit -m "data: 서브폰 1 응모 내역 갱신"
+git push origin main
+```
+
+- 남의 `subN_entries.json` 은 읽기만 합니다. 동시에 고치면 충돌이 납니다.
+- 수집·화면 코드를 고쳐야 할 일이 있으면 직접 고치지 말고 메인 피클에게 요청합니다.
+
+### 3) 파일 모양 (`my_entries.json` 과 완전히 동일)
+
+```json
+{
+  "generatedAt": "2026-12-09T13:00:00+09:00",
+  "today": "2026-12-09",
+  "source": "서브폰 1 장부",
+  "count": 2,
+  "summary": {"total": 2, "won": 0, "lost": 0, "wait": 2, "withAnnounce": 1, "announcePassed": 0},
+  "byKey": {"naverform:ABC123": {"result": "대기", "announcedAt": "2026-12-18"}},
+  "entries": [{
+    "no": 2, "appliedAt": "2026-12-09", "platform": "네이버폼",
+    "title": "이벤트 이름", "prize": "경품", "deadline": "2026-12-13", "deadlineTime": "",
+    "url": "https://form.naver.com/response/…",
+    "result": "대기", "announcedAt": "2026-12-18",
+    "note": "비고(개인정보 가린 내용)",
+    "keys": ["naverform:ABC123", "title:…"]
+  }]
+}
+```
+
+- `entries` 는 배열이어야 하고, `result` 는 `당첨` / `미당첨` / `대기` 셋 중 하나입니다.
+- `summary` 가 없어도 화면이 `entries` 를 직접 세어 요약을 채웁니다.
+- **개인정보 절대 금지**: 이름·전화번호·이메일·주소·계정 아이디·주민번호는 넣지 않습니다. 이 저장소는 공개입니다.
+
+### 4) 탭이 뜨는 조건
+
+- 파일이 **없으면(404)** 그 서브폰 탭은 나오지 않습니다 — 빈 샘플 `{"entries":[]}` 을 만들어 두지 마세요.
+- 파일이 있어도 `entries` 가 0건이면 탭을 숨깁니다(빈 탭 방지).
+- 파일을 올리면 다음 방문부터 `서브폰 N` 탭과 건수 배지가 나타나고, `#sub1` ~ `#sub5` 주소로 바로 열 수 있습니다.
+- 탭 안의 카드·요약·결과 필터·정렬은 ‘내 응모 내역’과 같은 화면을 그대로 씁니다.
+- `sw.js` 가 `sub1~5_entries.json` 을 네트워크 우선으로 받아, 커밋 후 새로고침하면 최신 내용이 보입니다.
 
 ## 개인정보 원칙
 

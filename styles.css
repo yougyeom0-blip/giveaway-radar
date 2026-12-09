@@ -593,11 +593,12 @@ body {
 
 /* ── 탭: 전체 이벤트 / 내 응모 내역 ─────────────────── */
 .tabs {
-  margin-top: 14px; display: flex; gap: 6px;
+  margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px;
   padding: 5px; border-radius: 14px;
   background: var(--bg-2); border: 1px solid var(--line);
   width: fit-content; max-width: 100%;
 }
+.tab[hidden] { display: none; }
 .tab {
   display: inline-flex; align-items: center; gap: 6px;
   padding: 9px 16px; border-radius: 10px; border: 0; cursor: pointer;
@@ -616,7 +617,7 @@ body {
 .tab.is-on b { background: var(--brand-soft); color: var(--brand-deep); }
 @media (max-width: 480px) {
   .tabs { width: 100%; }
-  .tab { flex: 1 1 0; justify-content: center; padding: 9px 10px; font-size: 13px; }
+  .tab { flex: 0 1 auto; justify-content: center; padding: 9px 12px; font-size: 12.5px; }
 }
 
 /* ── 내 응모 내역: 요약 ─────────────────────────── */

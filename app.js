@@ -537,6 +537,21 @@
   let ALL = [];
   let tab = "all";
 
+  /* ── 보기(장부) 정의 ────────────────────────
+     · mine : my_entries.json (이 계정 장부)
+     · sub1~sub5 : 서브폰(다른 피클 계정)이 각자 커밋하는 sub1~5_entries.json
+       파일이 없거나(404) 비어 있으면 탭을 아예 띄우지 않는다 — 빈 탭 방지. */
+  const SUBS = ["sub1", "sub2", "sub3", "sub4", "sub5"];
+  const VIEWS = {
+    mine: { file: "./my_entries.json", label: "내 응모", tabId: "tabMine" },
+  };
+  SUBS.forEach((name) => {
+    const n = name.slice(3);
+    VIEWS[name] = { file: `./${name}_entries.json`, label: `서브폰 ${n}`, tabId: `tabSub${n}` };
+  });
+  const DATA = {};   // name → my_entries.json 과 같은 모양의 payload
+  const viewOf = (name) => (Object.prototype.hasOwnProperty.call(VIEWS, name) ? VIEWS[name] : null);
+
   function startOfToday() {
     const d = new Date();
     d.setHours(0, 0, 0, 0);
@@ -571,11 +586,29 @@
   const RES_CLASS = { "당첨": "won", "미당첨": "lost", "대기": "wait" };
 
   /* ── 탭 ─────────────────────────────── */
+  /* 보기가 바뀌면 앞 보기의 검색어·결과 필터가 따라가지 않게 초기화한다 */
+  function resetMineFilters() {
+    state.q = "";
+    state.result = "all";
+    qEl.value = "";
+    qClear.hidden = true;
+    const box = $("#f-result");
+    if (box) box.querySelectorAll(".chip").forEach((c) => {
+      const on = c.dataset.r === "all";
+      c.classList.toggle("is-on", on);
+      c.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+  }
+
   function show(name) {
-    tab = name === "mine" ? "mine" : "all";
-    const mine = tab === "mine";
+    const next = viewOf(name) ? name : "all";
+    const changed = next !== tab;
+    tab = next;
+    const mine = tab !== "all";
     paneAll.hidden = mine;
     paneMine.hidden = !mine;
+    const view = mine ? viewOf(tab) : null;
+    if (view) paneMine.setAttribute("aria-labelledby", view.tabId);
     document.querySelectorAll(".tabs .tab").forEach((b) => {
       const on = b.dataset.tab === tab;
       b.classList.toggle("is-on", on);
@@ -583,11 +616,13 @@
     });
     try {
       const url = new URL(location.href);
-      if (mine) url.hash = "mine";
+      if (view) url.hash = tab;
       else url.hash = "";
       history.replaceState(null, "", url);
     } catch (e) { /* 해시가 막혀도 화면은 바뀐다 */ }
-    if (mine) {
+    if (view) {
+      if (changed) resetMineFilters();
+      paintView(tab);
       const board = document.querySelector(".board");
       if (board) board.scrollIntoView({ behavior: "smooth", block: "start" });
     }
@@ -686,14 +721,37 @@
     });
   }
 
-  function setData(payload) {
+  /* summary 가 없는 서브폰 파일도 같은 요약 UI 로 보여 주기 위해 직접 센다 */
+  function summarize(entries) {
+    const s = { total: entries.length, won: 0, lost: 0, wait: 0, announcePassed: 0 };
+    entries.forEach((e) => {
+      if (e.result === "당첨") s.won += 1;
+      else if (e.result === "미당첨") s.lost += 1;
+      else s.wait += 1;
+      const n = daysFromToday(e.announcedAt);
+      if (e.result === "대기" && n !== null && n < 0) s.announcePassed += 1;
+    });
+    return s;
+  }
+
+  /* 지금 고른 보기(mine·subN)의 기록으로 카드·요약을 그린다 */
+  function paintView(name) {
+    const view = viewOf(name);
+    if (!view) return;
+    const payload = DATA[name];
     if (!payload || !Array.isArray(payload.entries)) {
+      ALL = [];
       errEl.hidden = false;
-      $("myUpdated").textContent = "내 응모 내역 없음 — 장부 연동 전입니다.";
+      $("myUpdated").textContent = `${view.label} 기록을 아직 불러오지 못했습니다.`;
+      ["#msTotal", "#msWon", "#msLost", "#msWait"].forEach((sel) => { $(sel).textContent = "—"; });
+      listEl.innerHTML = "";
+      emptyEl.hidden = true;
+      resultEl.textContent = "";
+      updateCounts();
       return;
     }
     ALL = payload.entries;
-    const s = payload.summary || {};
+    const s = payload.summary || summarize(ALL);
     $("#msTotal").textContent = Number(s.total || ALL.length).toLocaleString("ko-KR");
     $("#msWon").textContent = Number(s.won || 0).toLocaleString("ko-KR");
     $("#msLost").textContent = Number(s.lost || 0).toLocaleString("ko-KR");
@@ -702,12 +760,44 @@
     const genTxt = gen && !isNaN(gen)
       ? `${gen.getMonth() + 1}월 ${gen.getDate()}일 ${pad(gen.getHours())}:${pad(gen.getMinutes())}`
       : "—";
-    $("#myUpdated").innerHTML = `장부 ${esc(payload.source || "경품응모_장부.csv")} 기준 <b>${ALL.length.toLocaleString("ko-KR")}</b>건 · ${genTxt} 갱신 · 발표일 지난 대기 <b>${Number(s.announcePassed || 0)}</b>건`;
+    const srcLabel = name === "mine" ? `장부 ${esc(payload.source || "경품응모_장부.csv")}` : esc(payload.source || view.file);
+    $("#myUpdated").innerHTML = `${esc(view.label)} · ${srcLabel} 기준 <b>${ALL.length.toLocaleString("ko-KR")}</b>건 · ${genTxt} 갱신 · 발표일 지난 대기 <b>${Number(s.announcePassed || 0)}</b>건`;
     errEl.hidden = true;
     updateCounts();
     render();
   }
+
+  function setData(payload) {
+    DATA.mine = payload;
+    if (tab === "mine") paintView("mine");
+  }
   window.RadarMine = { setData };
+
+  /* ── 서브폰 파일 읽기 ─────────────────────
+     파일이 없으면(404) 조용히 넘어가 탭을 띄우지 않는다 — 화면에 오류도, JS 예외도 남기지 않는다. */
+  async function loadSubs() {
+    await Promise.all(SUBS.map(async (name) => {
+      const view = VIEWS[name];
+      let res;
+      try {
+        res = await fetch(view.file, { cache: "no-cache" });
+      } catch (e) {
+        return; // 연결이 없으면 이번 방문에서는 숨김
+      }
+      if (!res || !res.ok) return;            // 404 · 권한 없음 → 숨김
+      let data;
+      try { data = await res.json(); } catch (e) { return; }
+      if (!data || !Array.isArray(data.entries) || !data.entries.length) return;  // 빈 파일 → 숨김
+      DATA[name] = data;
+      const btn = document.getElementById(view.tabId);
+      if (btn) {
+        const cnt = btn.querySelector("b");
+        if (cnt) cnt.textContent = data.entries.length.toLocaleString("ko-KR");
+        btn.hidden = false;
+      }
+      if ((location.hash || "").replace(/^#/, "").toLowerCase() === name) show(name);
+    }));
+  }
 
   /* ── 이벤트 ─────────────────────────────── */
   $("#f-result").addEventListener("click", (ev) => {
@@ -738,6 +828,20 @@
     render();
   });
 
-  /* 주소에 #mine 이 붙어 있으면 그 탭으로 시작 */
-  if (/^#(mine|my)$/i.test(location.hash)) show("mine");
+  /* 주소의 해시로 바로 열기: #mine / #sub1 … #sub5 */
+  function hashView() {
+    const h = (location.hash || "").replace(/^#/, "").toLowerCase();
+    if (h === "mine" || h === "my") return "mine";
+    if (SUBS.indexOf(h) >= 0) return h;
+    return "";
+  }
+  if (hashView() === "mine") show("mine");
+  /* #subN 은 파일을 읽은 뒤 loadSubs 가 연다(없으면 전체 이벤트 그대로) */
+  window.addEventListener("hashchange", () => {
+    const h = hashView();
+    if (h === "mine") show("mine");
+    else if (h && DATA[h]) show(h);
+    else if (!h && tab !== "all") show("all");
+  });
+  loadSubs();
 })();
