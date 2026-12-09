@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-09T17:00:00+09:00",
- "today": "2026-12-09",
+ "generatedAt": "2026-12-10T08:55:00+09:00",
+ "today": "2026-12-10",
  "source": "서브폰 2 장부",
- "count": 77,
+ "count": 90,
  "summary": {
-  "total": 77,
+  "total": 90,
   "won": 0,
   "lost": 0,
-  "wait": 77,
-  "withAnnounce": 56,
+  "wait": 90,
+  "withAnnounce": 58,
   "announcePassed": 0
  },
  "byKey": {
@@ -574,7 +574,7 @@
   },
   "gform:1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg": {
    "result": "대기",
-   "announcedAt": ""
+   "announcedAt": "2026-12-23"
   },
   "title:한국잡월드 누리집 이용 만족도 조사": {
    "result": "대기",
@@ -631,6 +631,158 @@
   "title:영천시 공식 유튜브 초성 퀴즈 이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-15"
+  },
+  "naverform:DiTjCMpRdfK": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:form.naver.com/response/DiTjCMpRdfK": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:강남구민선9기우수성과온라인투표": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:docs.google.com/forms/d/e/1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg/viewform": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "title:2026년한국잡월드누리집이용만족도조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "naverform:6U9YIulcjGH": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:form.naver.com/response/6U9YIulcjGH": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:국가보훈부온라인채널만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:7CXqh50Qm73": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:form.naver.com/response/7CXqh50Qm73": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2027년북구보건소건강증진사업요구도지역주민설문조사서": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:drwX9JSan0": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:form.naver.com/response/drwX9JSan0": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:KOPIS월간공연전산망만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:CWlBzg7H0Lc": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:form.naver.com/response/CWlBzg7H0Lc": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2027년김포시통합건강증진사업설문조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:22WvoQk3zt6": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:form.naver.com/response/22WvoQk3zt6": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:부천시2027년신년화두사자성어설문조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:70X87Gtiutk": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:form.naver.com/response/70X87Gtiutk": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026년양산시시설관리공단홍보만족도조사실시": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:9pzLvWzoTK9": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:form.naver.com/response/9pzLvWzoTK9": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026년도계양구공식SNS만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:form.naver.com/response/2PdPV8BnFQs": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2027년통합건강증진사업계획수립을위한주민건강요구도설문조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:DgLCmTAuklw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:form.naver.com/response/DgLCmTAuklw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:새로워진KT플라자숨은정답을찾아보세요": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:4NCnNLpiDSS": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:form.naver.com/response/4NCnNLpiDSS": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:국가어항2차설문조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgXrZjMD72g": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "naverform:2XlzbbJ9w2w": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "url:instagram.com/p/DgXrZjMD72g": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:2027학년도신편입생을위한신설학과QuizEVENT": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
   }
  },
  "entries": [
@@ -1945,6 +2097,241 @@
     "youtube:7e-HXmHBRrM",
     "title:영천시 공식 유튜브 초성 퀴즈 이벤트"
    ]
+  },
+  {
+   "no": 78,
+   "appliedAt": "2026-12-10",
+   "title": "강남구 민선9기 우수성과 온라인 투표",
+   "prize": "5,000원 상당 커피쿠폰 300명",
+   "deadline": "2026-12-10",
+   "deadlineTime": "23:30",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/DiTjCMpRdfK",
+   "announcedAt": "",
+   "note": "강남구민 대상(브리프 지침대로 강남구 신사동·거주 5년 미만으로 응답). 만족·불만족 성과 3개 선택, 남성·30대, 휴대폰 010-7660-9715 제출 완료",
+   "keys": [
+    "naverform:DiTjCMpRdfK",
+    "url:form.naver.com/response/DiTjCMpRdfK",
+    "title:강남구민선9기우수성과온라인투표"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 79,
+   "appliedAt": "2026-12-10",
+   "title": "2026년 한국잡월드 누리집 이용 만족도 조사",
+   "prize": "올리브영 상품권 2만원 30명 추첨",
+   "deadline": "2026-12-20",
+   "deadlineTime": "23:59",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg/viewform",
+   "announcedAt": "2026-12-23",
+   "note": "4페이지 설문(누리집 이용행태·만족도·서술형 2건·인구통계) 제출 완료. 발표 12/23",
+   "keys": [
+    "gform:1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg",
+    "url:docs.google.com/forms/d/e/1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg/viewform",
+    "title:2026년한국잡월드누리집이용만족도조사"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 80,
+   "appliedAt": "2026-12-10",
+   "title": "국가보훈부 온라인 채널 만족도 조사",
+   "prize": "네이버페이 포인트 3만원 70명 추첨",
+   "deadline": "2026-12-14",
+   "deadlineTime": "23:59",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/6U9YIulcjGH",
+   "announcedAt": "",
+   "note": "네이버 로그인 후 제출 완료(남성·30대, 채널 3개 이용, 유튜브 채널 평가 4·4·4·4·3, 서술형 3건, 휴대폰 010-7660-9715)",
+   "keys": [
+    "naverform:6U9YIulcjGH",
+    "url:form.naver.com/response/6U9YIulcjGH",
+    "title:국가보훈부온라인채널만족도조사"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 81,
+   "appliedAt": "2026-12-10",
+   "title": "2027년 북구보건소(광주 북구) 건강증진사업 요구도 설문",
+   "prize": "메가커피 2,000원 모바일 쿠폰 1,000명 추첨",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/7CXqh50Qm73",
+   "announcedAt": "",
+   "note": "광주 북구 주민 대상(용봉동 응답). 4페이지(건강상태·질환·요구사업·서술형 4건) 제출 완료",
+   "keys": [
+    "naverform:7CXqh50Qm73",
+    "url:form.naver.com/response/7CXqh50Qm73",
+    "title:2027년북구보건소건강증진사업요구도지역주민설문조사서"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 82,
+   "appliedAt": "2026-12-10",
+   "title": "KOPIS 『월간공연전산망』 만족도 조사",
+   "prize": "투썸플레이스 아메리카노(R) 30명 추첨",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/drwX9JSan0",
+   "announcedAt": "",
+   "note": "일반 관객·월간공연전산망 구독자로 응답, 채널 3개·만족도 5·5·5·4·4, 자유의견 작성, 휴대폰 제출 완료",
+   "keys": [
+    "naverform:drwX9JSan0",
+    "url:form.naver.com/response/drwX9JSan0",
+    "title:KOPIS월간공연전산망만족도조사"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 83,
+   "appliedAt": "2026-12-10",
+   "title": "2027년 김포시 통합건강증진사업 설문조사",
+   "prize": "모바일 쿠폰 100명 추첨",
+   "deadline": "2026-12-15",
+   "deadlineTime": "23:30",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/CWlBzg7H0Lc",
+   "announcedAt": "",
+   "note": "김포시민 대상(사우동·만 35세 응답). 프로그램 인지도·참여경험·필요사업·운영방식 응답 후 제출 완료",
+   "keys": [
+    "naverform:CWlBzg7H0Lc",
+    "url:form.naver.com/response/CWlBzg7H0Lc",
+    "title:2027년김포시통합건강증진사업설문조사"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 84,
+   "appliedAt": "2026-12-10",
+   "title": "[부천시] 2027년 신년화두 사자성어 설문조사",
+   "prize": "음료쿠폰 1만원권 50명 추첨",
+   "deadline": "2026-12-16",
+   "deadlineTime": "18:00",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/22WvoQk3zt6",
+   "announcedAt": "",
+   "note": "신년화두 '화광동진' 선택+이유 작성, 개인정보·제3자 제공 동의 후 제출 완료",
+   "keys": [
+    "naverform:22WvoQk3zt6",
+    "url:form.naver.com/response/22WvoQk3zt6",
+    "title:부천시2027년신년화두사자성어설문조사"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 85,
+   "appliedAt": "2026-12-10",
+   "title": "2026년 양산시시설관리공단 홍보 만족도 조사",
+   "prize": "기프티콘 1만원 10명 추첨",
+   "deadline": "2026-12-11",
+   "deadlineTime": "23:59",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/70X87Gtiutk",
+   "announcedAt": "",
+   "note": "만 5페이지 설문(인지도·이용시설·홍보매체·만족도·개선의견) 제출 완료. 만족도 4문항 모두 '만족'",
+   "keys": [
+    "naverform:70X87Gtiutk",
+    "url:form.naver.com/response/70X87Gtiutk",
+    "title:2026년양산시시설관리공단홍보만족도조사실시"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 86,
+   "appliedAt": "2026-12-10",
+   "title": "2026년도 계양구 공식 SNS 만족도 조사",
+   "prize": "파리바게뜨 티라미수 케이크 모바일쿠폰 30명 추첨",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/9pzLvWzoTK9",
+   "announcedAt": "",
+   "note": "타 시·도 거주·30대 남성으로 응답(만족도 4문항), 서술형 작성, SNS 아이디 bigcutyj 기재, 개인정보·제3자 동의 후 제출 완료",
+   "keys": [
+    "naverform:9pzLvWzoTK9",
+    "url:form.naver.com/response/9pzLvWzoTK9",
+    "title:2026년도계양구공식SNS만족도조사"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 87,
+   "appliedAt": "2026-12-10",
+   "title": "2027년 통합건강증진사업 계획 수립을 위한 주민 건강요구도 설문조사(울산 북구)",
+   "prize": "모바일 쿠폰 5,000원 상당 30명 추첨",
+   "deadline": "2026-12-11",
+   "deadlineTime": "23:00",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/2PdPV8BnFQs",
+   "announcedAt": "",
+   "note": "울산 북구 주민 대상(염포동 응답). 건강상태·질환·참여 저해요인·필요사업·건강리터러시·서술형 응답 후 제출 완료",
+   "keys": [
+    "naverform:2PdPV8BnFQs",
+    "url:form.naver.com/response/2PdPV8BnFQs",
+    "title:2027년통합건강증진사업계획수립을위한주민건강요구도설문조사"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 88,
+   "appliedAt": "2026-12-10",
+   "title": "새로워진 KT플라자, 숨은 정답을 찾아보세요!",
+   "prize": "올리브영 모바일 상품권 1만원권 100명 추첨",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/DgLCmTAuklw",
+   "announcedAt": "",
+   "note": "정답 '통화내역 열람'. 네이버 블로그 이웃추가 실제 수행 후 '이웃추가 완료' 화면 캡처 첨부, 2페이지 제출 완료",
+   "keys": [
+    "naverform:DgLCmTAuklw",
+    "url:form.naver.com/response/DgLCmTAuklw",
+    "title:새로워진KT플라자숨은정답을찾아보세요"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 89,
+   "appliedAt": "2026-12-10",
+   "title": "국가어항 2차설문조사",
+   "prize": "모바일 커피쿠폰 35명 추첨",
+   "deadline": "2026-12-20",
+   "deadlineTime": "18:00",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/4NCnNLpiDSS",
+   "announcedAt": "",
+   "note": "국가어항 인지도·콘텐츠 평가·방문계획·개선의견 2페이지 설문 제출 완료",
+   "keys": [
+    "naverform:4NCnNLpiDSS",
+    "url:form.naver.com/response/4NCnNLpiDSS",
+    "title:국가어항2차설문조사"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 90,
+   "appliedAt": "2026-12-10",
+   "title": "2027학년도 신·편입생을 위한 신설 학과 Quiz EVENT(부산디지털대학교)",
+   "prize": "스타벅스 기프티콘 100명 추첨",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "인스타그램+네이버폼",
+   "url": "https://www.instagram.com/p/DgXrZjMD72g/",
+   "announcedAt": "2026-12-18",
+   "note": "@bdu_univ 팔로우·게시물 좋아요·댓글 '참여완료 AI실무활용학과'(@bigcutyj) 후 팔로잉·좋아요 화면 캡처 첨부해 네이버폼 제출(정답 ① AI실무활용학과). 발표 12/18",
+   "keys": [
+    "insta:DgXrZjMD72g",
+    "naverform:2XlzbbJ9w2w",
+    "url:instagram.com/p/DgXrZjMD72g",
+    "title:2027학년도신편입생을위한신설학과QuizEVENT"
+   ],
+   "result": "대기"
   }
  ]
 }
