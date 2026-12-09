@@ -755,6 +755,8 @@ body {
 /* ── 입장 잠금 · 선택받은 용사님 환영 ─────────────────────────────── */
 html.is-locked { overflow: hidden; }
 html.is-locked body > :not(#lockGate) { display: none !important; }
+/* 잠금 해제 후 초점을 본문으로 옮기되 테두리는 그리지 않는다 */
+main:focus { outline: none; }
 
 .lockgate {
   position: fixed; inset: 0; z-index: 3000;
@@ -774,7 +776,7 @@ html.is-locked body > :not(#lockGate) { display: none !important; }
   padding: 32px 24px 26px; border-radius: 24px; text-align: center;
   background: linear-gradient(180deg, #262019 0%, #1a1410 100%);
   border: 1px solid rgba(255, 205, 158, .18);
-  box-shadow: 0 40px 80px -40px rgba(0, 0, 0, .95), inset 0 1px 0 rgba(255, 255, 255, .05);
+  box-shadow: 0 26px 60px -36px rgba(0, 0, 0, .9);
   animation: lockIn .5s ease-out both;
 }
 @keyframes lockIn { from { opacity: 0; } to { opacity: 1; } }
