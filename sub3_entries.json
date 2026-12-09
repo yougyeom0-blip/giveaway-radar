@@ -1,0 +1,83 @@
+{
+  "generatedAt": "2026-12-09T15:06:41+09:00",
+  "today": "2026-12-09",
+  "source": "서브폰 3 장부",
+  "count": 3,
+  "summary": {
+    "total": 3,
+    "won": 0,
+    "lost": 0,
+    "wait": 3,
+    "withAnnounce": 2,
+    "announcePassed": 0
+  },
+  "byKey": {
+    "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:DgY3vtWD2ZP": {
+      "result": "대기",
+      "announcedAt": "2026-12-16"
+    },
+    "naverform:4lfOlQOSymb": {
+      "result": "대기",
+      "announcedAt": "2026-12-31"
+    },
+    "insta:DggUCfBJXA5": {
+      "result": "대기",
+      "announcedAt": "2026-12-31"
+    }
+  },
+  "entries": [
+    {
+      "no": 1,
+      "appliedAt": "2026-12-09",
+      "platform": "지자체 웹진",
+      "title": "2026년 12월 청정하남 독자퀴즈",
+      "prize": "기프티콘 추첨(인원 미기재)",
+      "deadline": "2026-12-12",
+      "deadlineTime": "",
+      "url": "https://www.hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "정답 '어린이영어'(하남시 어린이영어도서관), 이름·휴대폰·동의 후 '등록되었습니다' 확인(15:20)",
+      "keys": [
+        "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366"
+      ]
+    },
+    {
+      "no": 2,
+      "appliedAt": "2026-12-09",
+      "platform": "인스타그램",
+      "title": "교원라이프 상품명 초성퀴즈 이벤트",
+      "prize": "투썸플레이스 아메리카노 R (70명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgY3vtWD2ZP/",
+      "result": "대기",
+      "announcedAt": "2026-12-16",
+      "note": "힌트 'ㅌㅇ플랜' → 정답 '투어플랜' 댓글 게시 확인(댓글 2308→2309), 팔로우·좋아요 완료(15:30경)",
+      "keys": [
+        "insta:DgY3vtWD2ZP"
+      ]
+    },
+    {
+      "no": 3,
+      "appliedAt": "2026-12-09",
+      "platform": "네이버폼",
+      "title": "[KBCH] 12월 GMO 퀴즈 챌린지",
+      "prize": "메가커피 아메리카노 (30명)",
+      "deadline": "2026-12-16",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/4lfOlQOSymb",
+      "result": "대기",
+      "announcedAt": "2026-12-31",
+      "note": "정답 ① 균사체 ② 크리스퍼 유전자가위, 인스타 댓글 게시(댓글 454→455)·팔로우 유지, 폼 '답변이 제출되었습니다' 확인(15:40)",
+      "keys": [
+        "naverform:4lfOlQOSymb",
+        "insta:DggUCfBJXA5"
+      ]
+    }
+  ]
+}
