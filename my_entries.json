@@ -1,19 +1,27 @@
 {
- "generatedAt": "2026-12-09T11:03:03+09:00",
+ "generatedAt": "2026-12-09T11:14:25+09:00",
  "today": "2026-12-09",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 225,
+ "count": 226,
  "summary": {
-  "total": 225,
+  "total": 226,
   "won": 1,
   "lost": 1,
-  "wait": 223,
-  "withAnnounce": 47,
+  "wait": 224,
+  "withAnnounce": 48,
   "announcePassed": 5
  },
  "byKey": {
+  "naverform:EE1e4WI3qrd": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "title:순천시그니처순천을빛낸순간들시민투표": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
   "naverform:C12N5pv94qW": {
    "result": "대기",
    "announcedAt": "2026-12-18"
@@ -400,6 +408,23 @@
   }
  },
  "entries": [
+  {
+   "no": 226,
+   "appliedAt": "2026-12-09",
+   "platform": "네이버폼",
+   "title": "2026 순천 시그니처, 순천을 빛낸 순간들 — 시민투표(전남 순천시)",
+   "prize": "편의점 모바일 기프티콘 1만원 100명 추첨",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/EE1e4WI3qrd",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "네이버 로그인 없이 6문항. 남성·30대·거주지역은 사실대로 '경상남도 진주시 [주소 비공개]·정책 3개(국립순천대 의대 유치·신청사 시대 개막·순천만국가정원 명소 선정) 선택·***-****-****·개인정보 동의 → '답변이 제출되었습니다' 확인(11:07). 발표 12/22",
+   "keys": [
+    "naverform:EE1e4WI3qrd",
+    "title:순천시그니처순천을빛낸순간들시민투표"
+   ]
+  },
   {
    "no": 225,
    "appliedAt": "2026-12-09",
