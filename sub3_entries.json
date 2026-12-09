@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-10T01:35:00+09:00",
+  "generatedAt": "2026-12-10T01:45:00+09:00",
   "today": "2026-12-10",
   "source": "서브폰 3 장부",
-  "count": 31,
+  "count": 32,
   "summary": {
-    "total": 31,
+    "total": 32,
     "won": 0,
     "lost": 0,
-    "wait": 31,
-    "withAnnounce": 17,
+    "wait": 32,
+    "withAnnounce": 18,
     "announcePassed": 0
   },
   "byKey": {
@@ -638,6 +638,22 @@
       "note": "인스타 팔로우·좋아요·댓글 후 인증샷 2장 첨부, 폼 제출 확인",
       "keys": [
         "gshort:E2SxQx3fVRn9ekYd8"
+      ]
+    },
+    {
+      "no": 32,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "부평것들 유튜브 구독 & 응원 댓글 이벤트",
+      "prize": "네이버페이 2만원(10명)·1만원(20명)·투썸 아메리카노(60명)",
+      "deadline": "2026-12-16",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdv4lQdy8oG8yG-vuWF4fk31CH6qLUVD8LUVFgVdosA3YqXag/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "유튜브 구독·응원 댓글 후 캡처 1장 첨부, 폼 제출 확인",
+      "keys": [
+        "gform:1FAIpQLSdv4lQdy8oG8yG-vuWF4fk31CH6qLUVD8LUVFgVdosA3YqXag"
       ]
     }
   ]
