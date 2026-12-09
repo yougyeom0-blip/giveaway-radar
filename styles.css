@@ -855,10 +855,10 @@ main:focus { outline: none; }
 }
 .welcome-s { margin: 0; font-size: 12.5px; color: #b8a893; }
 
-/* 재방문 토스트: 상단에 가볍게 */
+/* 재방문 토스트: 화면 아래쪽에 가볍게 */
 .welcome.is-toast {
-  inset: calc(env(safe-area-inset-top) + 62px) 0 auto 0;
-  place-items: start center; padding: 0 14px;
+  inset: auto 0 calc(env(safe-area-inset-bottom) + 18px) 0;
+  place-items: end center; padding: 0 14px;
   background: none; -webkit-backdrop-filter: none; backdrop-filter: none;
   pointer-events: none;
   animation: toastIn .42s cubic-bezier(.2, .85, .25, 1) both;
@@ -873,8 +873,8 @@ main:focus { outline: none; }
 .welcome.is-toast .welcome-s { display: none; }
 .welcome.is-toast .welcome-t { margin: 0; font-size: 13.5px; }
 .welcome.is-toast.is-out { animation: toastOut .36s ease forwards; }
-@keyframes toastIn { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: none; } }
-@keyframes toastOut { to { opacity: 0; transform: translateY(-8px); } }
+@keyframes toastIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes toastOut { to { opacity: 0; transform: translateY(8px); } }
 
 @media (prefers-reduced-motion: reduce) {
   .lock-card, .welcome, .welcome-card, .is-shake { animation-duration: .01ms !important; }
