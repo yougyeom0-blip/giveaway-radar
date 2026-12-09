@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-09T16:16:46+09:00",
+  "generatedAt": "2026-12-09T16:20:11+09:00",
   "today": "2026-12-09",
   "source": "서브폰 3 장부",
-  "count": 16,
+  "count": 17,
   "summary": {
-    "total": 16,
+    "total": 17,
     "won": 0,
     "lost": 0,
-    "wait": 16,
+    "wait": 17,
     "withAnnounce": 11,
     "announcePassed": 0
   },
@@ -75,6 +75,10 @@
     "insta:DgtLqv9z4v5": {
       "result": "대기",
       "announcedAt": "2026-12-18"
+    },
+    "title:예산춘추 84호 독자 퀴즈": {
+      "result": "대기",
+      "announcedAt": ""
     }
   },
   "entries": [
@@ -338,6 +342,22 @@
       "keys": [
         "insta:DgtLqv9z4v5",
         "title:청년안심주택 팔로워 8만 달성 기념 이벤트"
+      ]
+    },
+    {
+      "no": 17,
+      "appliedAt": "2026-12-09",
+      "platform": "이메일",
+      "title": "예산춘추 84호 독자 퀴즈 (재정퀴즈·초성퀴즈)",
+      "prize": "문화상품권 3만원권",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://nabo.go.kr/board/file/down.do?fid=33319749",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "정답 메일 제출 확인(재정퀴즈 ②10조원 이상·②6,000억원·③2.7%, 초성퀴즈 세계잉여금, 발송 완료)",
+      "keys": [
+        "title:예산춘추 84호 독자 퀴즈"
       ]
     }
   ]
