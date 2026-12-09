@@ -1,19 +1,43 @@
 {
- "generatedAt": "2026-12-10T08:09:50+09:00",
+ "generatedAt": "2026-12-10T08:30:28+09:00",
  "today": "2026-12-10",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 242,
+ "count": 247,
  "summary": {
-  "total": 242,
+  "total": 247,
   "won": 1,
   "lost": 1,
-  "wait": 240,
-  "withAnnounce": 58,
+  "wait": 245,
+  "withAnnounce": 61,
   "announcePassed": 16
  },
  "byKey": {
+  "insta:Dgo2wWEmYym": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:한성백제박물관재개관특별전유물이모티콘퀴즈": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "gform:1FAIpQLScymP474Mewh2QPIGJerLE5OsRhD6fYbAzqVHb9S65ccHvEmg": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "title:한국교통안전공단공식sns이용자만족도조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "smore:N4a71Hipc8": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:아르코sns이용자만족도조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
   "insta:Dgi8Xd1kjl4": {
    "result": "대기",
    "announcedAt": "2026-12-24"
@@ -488,6 +512,91 @@
   }
  },
  "entries": [
+  {
+   "no": 247,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램",
+   "title": "한성백제박물관 재개관 특별전 유물 이모티콘 퀴즈 이벤트",
+   "prize": "투썸플레이스 1만원권 150명 추첨",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgo2wWEmYym/",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "@seoulbaekjemuseum 팔로우+좋아요+댓글(정답 1.삼국사기 2.삼국유사 3.흑유계수호 4.세발토기 + 전시 기대평, [계정 비공개] 명의 08:41). 폼 없음 → 댓글 게시 확인. 발표 12/17 개별 DM",
+   "keys": [
+    "insta:Dgo2wWEmYym",
+    "title:한성백제박물관재개관특별전유물이모티콘퀴즈"
+   ]
+  },
+  {
+   "no": 246,
+   "appliedAt": "2026-12-10",
+   "platform": "구글폼",
+   "title": "ODA Korea 홈페이지 사용자 만족도 조사(국무조정실 국제개발협력본부)",
+   "prize": "추첨 경품(공지) 50명",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSede_dOXMyn_NELsRn5-8FT99TarHtXduF2R9kIE7zJpedouw/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "7페이지. 포털검색 유입·처음 이용·PC+모바일·ODA 뉴스 관심, 만족 문항 '그렇다', 개선의견 '국가별·분야별 사업 사례 카드화·통계/평가보고서 바로 내려받기·모바일 표 개선', 남성·30대·ODA 지식 '조금 안다', ***-****-****, 개인정보 동의 → \"응답이 기록되었습니다\" 확인(08:32)",
+   "keys": [
+    "gform:1FAIpQLSede_dOXMyn_NELsRn5-8FT99TarHtXduF2R9kIE7zJpedouw",
+    "title:odakorea홈페이지사용자만족도조사"
+   ]
+  },
+  {
+   "no": 245,
+   "appliedAt": "2026-12-10",
+   "platform": "구글폼",
+   "title": "[EVENT] 2026 한국교통안전공단 공식 SNS 이용자 만족도 조사&이벤트",
+   "prize": "컴포즈커피 아메리카노 기프티콘 200명 추첨",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScymP474Mewh2QPIGJerLE5OsRhD6fYbAzqVHb9S65ccHvEmg/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-30",
+   "note": "forms.gle/AYVrmojXWCR1jXyDA→구글폼 2페이지. 30대·공단 대략 인지·자동차검사/교통안전 캠페인 인지·이미지 '국민의 안전을 지키는/전문적인'·만족도 보통·인스타 중심·월1회·만족 1건(콘텐츠)·없음·보완 '정보 확대/흥미 유발'·숏폼+카드뉴스·@kotsa_kr 팔로우 후 프로필 캡처 업로드·응모자·***-****-****·동의 → \"설문에 참여해 주셔서 감사합니다\" 확인(08:26). 발표 12/30",
+   "keys": [
+    "gform:1FAIpQLScymP474Mewh2QPIGJerLE5OsRhD6fYbAzqVHb9S65ccHvEmg",
+    "title:한국교통안전공단공식sns이용자만족도조사"
+   ]
+  },
+  {
+   "no": 244,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램+스모어폼",
+   "title": "아르코 SNS 이용자 만족도 조사(한국문화예술위원회)",
+   "prize": "투썸플레이스 아메리카노R 선착순 150명 + 올리브영 기프트카드 1만원 추첨 26명",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://smore.im/form/N4a71Hipc8",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "@arkokorea 팔로우 유지 + smore 33문항 완주(인스타 중심 이용·월1~4회·이벤트 관심·릴스/카드뉴스 선호·만족도 4점·개선의견 '기간·장소 첫 줄 표기'·추천계정 국립현대미술관/서울시립미술관·30대 남성·응모자·***-****-****·동의) → \"제출 완료\" 확인(08:18). 발표 12/18",
+   "keys": [
+    "smore:N4a71Hipc8",
+    "title:아르코sns이용자만족도조사"
+   ]
+  },
+  {
+   "no": 243,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램+구글폼",
+   "title": "2026 공공디자인 인스타그램 채널 만족도 조사",
+   "prize": "메가MGC커피 HOT 아메리카노 200명 추첨",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgo8c1iPsyH/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@kcdf_publicdesign 팔로우+좋아요+댓글([계정 비공개]) + 프로필 링크 linktr.ee 설문 구글폼(1FAIpQLSepMnkHKV1DO9vPMEcM6ZSb2QGysdpoFt43f4RQ-bW8DG1TnQ) 4페이지: 30대·기타(자영업)·만족도 4점·개선의견 '내년에는 지역별 사례 더 자주'·응모자·***-****-****·@[계정 비공개]·동의 → \"응답이 기록되었습니다\" 확인(08:12). ※서브폰3(matzipnote1)이 같은 이벤트에 이미 참여(폰별 별도 기록)",
+   "keys": [
+    "insta:Dgo8c1iPsyH",
+    "title:공공디자인인스타그램채널만족도조사"
+   ]
+  },
   {
    "no": 242,
    "appliedAt": "2026-12-09",

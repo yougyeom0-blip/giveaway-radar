@@ -1,8 +1,8 @@
 {
  "site": "경품 레이더",
- "generatedAt": "2026-12-10T08:09:50+09:00",
+ "generatedAt": "2026-12-10T08:30:28+09:00",
  "today": "2026-12-10",
- "count": 934,
+ "count": 935,
  "mode": "external",
  "sources": [
   {
@@ -12,8 +12,8 @@
    "count": 174,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T08:09:49+09:00",
-   "mergedCount": 117
+   "fetchedAt": "2026-12-10T08:30:26+09:00",
+   "mergedCount": 118
   },
   {
    "id": "hanpun",
@@ -22,7 +22,7 @@
    "count": 50,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T08:09:49+09:00",
+   "fetchedAt": "2026-12-10T08:30:26+09:00",
    "mergedCount": 36
   },
   {
@@ -32,7 +32,7 @@
    "count": 96,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T08:09:49+09:00",
+   "fetchedAt": "2026-12-10T08:30:26+09:00",
    "mergedCount": 70
   },
   {
@@ -42,7 +42,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://moapick24.com/llms-full.txt: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-10T08:09:49+09:00",
+   "fetchedAt": "2026-12-10T08:30:26+09:00",
    "mergedCount": 0
   },
   {
@@ -52,7 +52,7 @@
    "count": 168,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T08:09:49+09:00",
+   "fetchedAt": "2026-12-10T08:30:26+09:00",
    "mergedCount": 165
   },
   {
@@ -62,7 +62,7 @@
    "count": 0,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T08:09:49+09:00",
+   "fetchedAt": "2026-12-10T08:30:26+09:00",
    "mergedCount": 0
   },
   {
@@ -72,7 +72,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://zzalzzalboard.xyz/api/events: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-10T08:09:49+09:00",
+   "fetchedAt": "2026-12-10T08:30:26+09:00",
    "mergedCount": 0
   },
   {
@@ -82,7 +82,7 @@
    "count": 68,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T08:09:49+09:00",
+   "fetchedAt": "2026-12-10T08:30:26+09:00",
    "mergedCount": 58
   },
   {
@@ -92,7 +92,7 @@
    "count": 12,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T08:09:49+09:00",
+   "fetchedAt": "2026-12-10T08:30:26+09:00",
    "mergedCount": 10
   },
   {
@@ -102,7 +102,7 @@
    "count": 135,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T08:09:49+09:00",
+   "fetchedAt": "2026-12-10T08:30:26+09:00",
    "mergedCount": 127
   },
   {
@@ -112,7 +112,7 @@
    "count": 293,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T08:09:49+09:00",
+   "fetchedAt": "2026-12-10T08:30:26+09:00",
    "mergedCount": 252
   },
   {
@@ -122,7 +122,7 @@
    "count": 42,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T08:09:49+09:00",
+   "fetchedAt": "2026-12-10T08:30:26+09:00",
    "mergedCount": 42
   },
   {
@@ -132,7 +132,7 @@
    "count": 30,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T08:09:49+09:00",
+   "fetchedAt": "2026-12-10T08:30:26+09:00",
    "mergedCount": 28
   },
   {
@@ -142,7 +142,7 @@
    "count": 23,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T08:09:49+09:00",
+   "fetchedAt": "2026-12-10T08:30:26+09:00",
    "mergedCount": 23
   },
   {
@@ -152,7 +152,7 @@
    "count": 27,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T08:09:49+09:00",
+   "fetchedAt": "2026-12-10T08:30:26+09:00",
    "mergedCount": 27
   },
   {
@@ -162,7 +162,7 @@
    "count": 22,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T08:09:49+09:00",
+   "fetchedAt": "2026-12-10T08:30:26+09:00",
    "mergedCount": 22
   },
   {
@@ -172,27 +172,27 @@
    "count": 78,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T08:09:49+09:00",
+   "fetchedAt": "2026-12-10T08:30:26+09:00",
    "mergedCount": 76
   }
  ],
  "counts": {
   "conditions": {
-   "direct": 327,
-   "login": 50,
-   "sns": 538,
+   "direct": 328,
+   "login": 51,
+   "sns": 537,
    "identity": 8,
    "app": 5,
    "purchase": 6
   },
   "platforms": {
-   "자체사이트": 368,
+   "자체사이트": 369,
    "X(트위터)": 1,
    "네이버폼": 96,
    "인스타그램": 183,
-   "유튜브": 33,
+   "유튜브": 32,
    "네이버블로그": 2,
-   "구글폼": 58,
+   "구글폼": 59,
    "응모처 미확인": 185,
    "페이스북": 1,
    "스모어폼": 2,
@@ -201,7 +201,7 @@
   "sources": {
    "yeokdaega": 70,
    "rewardrank": 165,
-   "ddalkak": 117,
+   "ddalkak": 118,
    "ssalmeok": 58,
    "eventro": 127,
    "sayview": 42,
@@ -216,7 +216,7 @@
   }
  },
  "dropped": {
-  "noEntry": 54,
+  "noEntry": 53,
   "notice": 0,
   "dupMerged": 191
  },
@@ -6788,49 +6788,6 @@
    "sourceUrl": "https://rewardrank.co.kr/events/event-1946a82252e8e50dbae39c05",
    "estMinutes": null,
    "addedAt": "2026-12-08",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "939ec8668f",
-   "key": "url:youtube.com/post/UgkxAt7jUNLVcdHzUQaeFQjoa6dyUDjhQjo6?si=QWO8XjGEn_vAtMQB",
-   "title": "국민건강보험 일산병원 유튜브 소식 & 댓글",
-   "host": "플러스메이커스",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-11",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "youtube",
-   "platformLabel": "유튜브",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://youtube.com/post/UgkxAt7jUNLVcdHzUQaeFQjoa6dyUDjhQjo6?si=QWO8XjGEn_vAtMQB",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://youtube.com/post/UgkxAt7jUNLVcdHzUQaeFQjoa6dyUDjhQjo6?si=QWO8XjGEn_vAtMQB",
-   "estMinutes": null,
-   "addedAt": null,
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -22999,6 +22956,49 @@
    "agentForbidden": false
   },
   {
+   "id": "8da31f86c5",
+   "key": "url:suncheon.go.kr/kr/news/0001/0001?boardId=BBS_0000000000000130&category=&cntId=12854&mode=view&pageIdx=",
+   "title": "2026년 순천시립도서관 이용자 만족도 조사",
+   "host": "순천시",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "경품 공지 참고",
+   "prizes": [],
+   "winners": null,
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "own_site",
+   "platformLabel": "자체사이트",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "전남",
+   "subregion": "순천",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.suncheon.go.kr/kr/news/0001/0001?boardId=BBS_0000000000000130&mode=view&cntId=12854&category=&pageIdx=",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun"
+   ],
+   "sourceNames": [
+    "한푼줍줍"
+   ],
+   "sourceUrl": "https://www.suncheon.go.kr/kr/news/0001/0001?boardId=BBS_0000000000000130&mode=view&cntId=12854&category=&pageIdx=",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "646105a2a8",
    "key": "naverform:7BLEl0PBd6D",
    "title": "낭만부부가 소개한 TOPS 최종 30개 브랜드 댓글 이벤트",
@@ -27545,6 +27545,66 @@
    "agentForbidden": false
   },
   {
+   "id": "531920d9b3",
+   "key": "gform:1FAIpQLScLztr4URwK2rsCo-l7n1FreX-KGXjp5kkZ9JuEHxq1Vy3gUg",
+   "title": "에너지정책소통센터·에너지뉴스클리핑(E2U) 퀴즈 이벤트",
+   "host": "한국에너지정보문화재단",
+   "category": "quiz",
+   "categoryLabel": "퀴즈",
+   "prize": "맥북 네오 256GB (1등) (1명) / 에어팟 프로 3세대 (2등) (2명) / 올리브영 3만원권 (3등) (10명) 외 1종",
+   "prizes": [
+    {
+     "name": "맥북 네오 256GB (1등)",
+     "winners": 1
+    },
+    {
+     "name": "에어팟 프로 3세대 (2등)",
+     "winners": 2
+    },
+    {
+     "name": "올리브영 3만원권 (3등)",
+     "winners": 10
+    },
+    {
+     "name": "메가커피 아메리카노(HOT) (4등)",
+     "winners": 300
+    }
+   ],
+   "winners": 313,
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "condition": "login",
+   "conditionLabel": "로그인 필요",
+   "platform": "google_form",
+   "platformLabel": "구글폼",
+   "requires": {
+    "login": true,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLScLztr4URwK2rsCo-l7n1FreX-KGXjp5kkZ9JuEHxq1Vy3gUg/viewform",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "ddalkak"
+   ],
+   "sourceNames": [
+    "딸깍"
+   ],
+   "sourceUrl": "https://ddalkak.work/events/energyinfo-e2u-quiz-survey-2611",
+   "estMinutes": 15,
+   "addedAt": "2026-11-28",
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "936b358444",
    "key": "url:e-policy.or.kr/web/lay1/bbs/S1T15C178/A/34/view.do?article_seq=6787",
    "title": "퀴즈 풀고 맥북 받자! 에너지정책소통센터·에너지뉴스클리핑(E2U) 홍보캠페인",
@@ -30458,49 +30518,6 @@
     "한푼줍줍"
    ],
    "sourceUrl": "https://tour.jb.go.kr/board/view.do?skinId=&boardId=BBS_0000001&menuCd=DOM_000000111005000000&startPage=1&dataSid=52338",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "f84657490e",
-   "key": "url:campaign.daum-kg.net/2026seoulnews/",
-   "title": "[서울시] 10대뉴스 투표하기 치킨50명, 커피300명 추첨",
-   "host": "서울시",
-   "category": "vote",
-   "categoryLabel": "투표",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "own_site",
-   "platformLabel": "자체사이트",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://campaign.daum-kg.net/2026seoulnews/",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://campaign.daum-kg.net/2026seoulnews/",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -39272,6 +39289,49 @@
     "씽굿"
    ],
    "sourceUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113505",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "78063adace",
+   "key": "url:suncheon.go.kr/kr/news/0001/0001?boardId=BBS_0000000000000130&category=&cntId=12862&mode=view&pageIdx=",
+   "title": "2026년 순천 고향사랑기부 연말 이벤트 홍보",
+   "host": "순천시",
+   "category": "other",
+   "categoryLabel": "기타",
+   "prize": "경품 공지 참고",
+   "prizes": [],
+   "winners": null,
+   "deadline": "2026-12-30",
+   "deadlineTime": "",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "own_site",
+   "platformLabel": "자체사이트",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "전남",
+   "subregion": "순천",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.suncheon.go.kr/kr/news/0001/0001?boardId=BBS_0000000000000130&mode=view&cntId=12862&category=&pageIdx=",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun"
+   ],
+   "sourceNames": [
+    "한푼줍줍"
+   ],
+   "sourceUrl": "https://www.suncheon.go.kr/kr/news/0001/0001?boardId=BBS_0000000000000130&mode=view&cntId=12862&category=&pageIdx=",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
