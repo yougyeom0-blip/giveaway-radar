@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-09T16:20:11+09:00",
-  "today": "2026-12-09",
+  "generatedAt": "2026-12-10T00:13:47+09:00",
+  "today": "2026-12-10",
   "source": "서브폰 3 장부",
-  "count": 17,
+  "count": 18,
   "summary": {
-    "total": 17,
+    "total": 18,
     "won": 0,
     "lost": 0,
-    "wait": 17,
-    "withAnnounce": 11,
+    "wait": 18,
+    "withAnnounce": 12,
     "announcePassed": 0
   },
   "byKey": {
@@ -79,6 +79,34 @@
     "title:예산춘추 84호 독자 퀴즈": {
       "result": "대기",
       "announcedAt": ""
+    },
+    "insta:DggUCfBJXA5": {
+      "result": "대기",
+      "announcedAt": "2026-12-31"
+    },
+    "gform:1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "title:사이언스올 이용 만족도 조사 EVENT": {
+      "result": "대기",
+      "announcedAt": "2026-12-16"
+    },
+    "title:한국잡월드 누리집 만족도 조사": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:성평등가족부 대표 누리집 이용 만족도 조사": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:청년안심주택 팔로워 8만 달성 기념 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-18"
+    },
+    "gform:1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg": {
+      "result": "대기",
+      "announcedAt": "2026-12-31"
     }
   },
   "entries": [
@@ -358,6 +386,22 @@
       "note": "정답 메일 제출 확인(재정퀴즈 ②10조원 이상·②6,000억원·③2.7%, 초성퀴즈 세계잉여금, 발송 완료)",
       "keys": [
         "title:예산춘추 84호 독자 퀴즈"
+      ]
+    },
+    {
+      "no": 18,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "KOFICE NOW 12월호 퀴즈 이벤트",
+      "prize": "배달의민족 1만원권(5명)·투썸플레이스 5천원권(10명)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-31",
+      "note": "정답 남극 운석(주시드니한국문화원·보도자료 확인), 뉴스레터 구독 후 제출, 참여 감사 화면 확인",
+      "keys": [
+        "gform:1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg"
       ]
     }
   ]
