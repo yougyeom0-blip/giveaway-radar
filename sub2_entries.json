@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-09T17:10:00+09:00",
+ "generatedAt": "2026-12-09T17:35:00+09:00",
  "today": "2026-12-09",
  "source": "서브폰 2 장부",
- "count": 66,
+ "count": 67,
  "summary": {
-  "total": 66,
+  "total": 67,
   "won": 0,
   "lost": 0,
-  "wait": 66,
+  "wait": 67,
   "withAnnounce": 52,
   "announcePassed": 0
  },
@@ -539,6 +539,14 @@
   "title:일그램 1만 팔로워 달성 축하 댓글": {
    "result": "대기",
    "announcedAt": "2026-12-28"
+  },
+  "insta:DgduHfjpNg5": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:홈파티 메뉴 선택하고 소시지 어묵 챙기자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -1662,6 +1670,23 @@
    "keys": [
     "insta:DgWFfbHhfmT",
     "title:일그램 1만 팔로워 달성 축하 댓글"
+   ]
+  },
+  {
+   "no": 67,
+   "appliedAt": "2026-12-09",
+   "title": "홈파티 메뉴 선택하고 소시지 어묵 챙기자 이벤트!!",
+   "prize": "콤비부어스트 파티 330g 2개+맛있는 전골어묵 270g (30명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgduHfjpNg5/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@hansung1963 팔로우·좋아요·PICK 댓글(소시지 플래터)+친구 태그 완료(2026-12-09). 발표는 12월 3~4째주 개별 DM",
+   "keys": [
+    "insta:DgduHfjpNg5",
+    "title:홈파티 메뉴 선택하고 소시지 어묵 챙기자 이벤트!!"
    ]
   }
  ]
