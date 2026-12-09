@@ -516,7 +516,7 @@ def title_key(title: str) -> str:
     t = re.sub(r"[^0-9a-z가-힣]+", "", t)
     t = re.sub(r"^(20)?2[0-9]년?", "", t)
     t = re.sub(r"(20)?2[0-9]년", "", t)
-    for w in ("이벤트", "응모", "참여", "공지", "안내", "event"):
+    for w in ("이벤트", "응모", "참여", "공지", "안내", "공모전", "콘테스트", "공모", "event"):
         t = t.replace(w, "")
     return t
 
@@ -1918,7 +1918,8 @@ def src_thinkcontest(today: date, fetch_pages: bool) -> list[Rec]:
             if prize and prize not in "총상금":
                 if "원" not in prize and not re.search(r"[A-Za-z]", prize):
                     prize = prize + "원"
-                prize = "상금 " + prize
+                if not prize.startswith("상금"):
+                    prize = "상금 " + prize
             who = clean_text(r.get("enter_qualified_etc") or "", 50)
             host = clean_text(r.get("host_company") or r.get("supervises_company") or "", 60)
             syllabus = plain_text(r.get("competition_syllabus") or "", 1200)
