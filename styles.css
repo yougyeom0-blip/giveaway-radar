@@ -751,3 +751,129 @@ body {
   .pb-short { display: inline; }
   .pb-links a { padding: 4px 7px; font-size: 11px; }
 }
+
+/* ── 입장 잠금 · 선택받은 용사님 환영 ─────────────────────────────── */
+html.is-locked { overflow: hidden; }
+html.is-locked body > :not(#lockGate) { display: none !important; }
+
+.lockgate {
+  position: fixed; inset: 0; z-index: 3000;
+  display: grid; place-items: center;
+  padding: 24px 18px calc(24px + env(safe-area-inset-bottom));
+  overflow-y: auto;
+  background:
+    radial-gradient(820px 460px at 50% 6%, rgba(196, 104, 54, .30), rgba(196, 104, 54, 0) 68%),
+    radial-gradient(620px 380px at 50% 102%, rgba(96, 62, 34, .26), rgba(96, 62, 34, 0) 70%),
+    linear-gradient(180deg, #120f0c 0%, #1c1610 52%, #110e0b 100%);
+  color: #f8f1e6;
+}
+.lockgate[hidden] { display: none; }
+
+.lock-card {
+  position: relative; width: min(392px, 100%);
+  padding: 32px 24px 26px; border-radius: 24px; text-align: center;
+  background: linear-gradient(180deg, #262019 0%, #1a1410 100%);
+  border: 1px solid rgba(255, 205, 158, .18);
+  box-shadow: 0 40px 80px -40px rgba(0, 0, 0, .95), inset 0 1px 0 rgba(255, 255, 255, .05);
+  animation: lockIn .55s cubic-bezier(.2, .85, .25, 1) both;
+}
+@keyframes lockIn { from { opacity: 0; transform: translateY(14px) scale(.97); } to { opacity: 1; transform: none; } }
+
+.lock-radar { display: block; width: 56px; height: 56px; margin: 0 auto 14px; }
+.lock-kicker { margin: 0 0 6px; font-size: 10.5px; font-weight: 800; letter-spacing: .22em; color: #b58a63; }
+.lock-title { margin: 0 0 8px; font-size: 23px; font-weight: 800; letter-spacing: -.02em; color: #fdf6ea; }
+.lock-sub { margin: 0 0 18px; font-size: 13.5px; color: #b8a893; }
+
+.lock-form { display: grid; gap: 10px; }
+.lock-input {
+  width: 100%; padding: 14px 16px; border-radius: 14px;
+  background: #120f0c; border: 1px solid #3a2c20; color: #f8f1e6;
+  font: inherit; font-size: 16px; letter-spacing: .05em;
+  outline: none; transition: border-color .16s, box-shadow .16s;
+}
+.lock-input::placeholder { color: #7d6a56; letter-spacing: 0; }
+.lock-input:focus { border-color: #c46836; box-shadow: 0 0 0 3px rgba(196, 104, 54, .22); }
+
+.lock-msg { margin: 0; min-height: 18px; font-size: 12.5px; font-weight: 700; color: #ff9d7d; }
+.lock-hint { margin: 14px 0 0; font-size: 11.5px; color: #7f6c58; }
+
+.lock-btn {
+  width: 100%; padding: 14px 18px; border: 0; border-radius: 14px; cursor: pointer;
+  background: linear-gradient(180deg, #d07b3f, #a9552a); color: #fff8ef;
+  font: inherit; font-size: 15px; font-weight: 800; letter-spacing: -.01em;
+  box-shadow: 0 14px 26px -14px rgba(196, 104, 54, .85);
+  transition: transform .14s, filter .14s;
+}
+.lock-btn:hover { filter: brightness(1.06); }
+.lock-btn:active { transform: translateY(1px); }
+.lock-btn:disabled { opacity: .62; cursor: progress; }
+
+.is-shake { animation: lockShake .36s ease; }
+@keyframes lockShake {
+  20% { transform: translateX(-6px); } 40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); } 80% { transform: translateX(3px); }
+}
+
+/* 환영 연출 — 한 번 풀 때는 카드, 재방문에는 토스트 */
+.welcome {
+  position: fixed; inset: 0; z-index: 2500;
+  display: grid; place-items: center; padding: 24px;
+  background: radial-gradient(700px 420px at 50% 45%, rgba(22, 17, 12, .55), rgba(14, 11, 8, .84));
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  animation: welFade .4s ease both;
+}
+.welcome[hidden] { display: none; }
+.welcome.is-out { animation: welOut .46s ease forwards; }
+@keyframes welFade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes welOut { to { opacity: 0; } }
+
+.welcome-card {
+  width: min(380px, 100%); padding: 30px 24px 26px; border-radius: 22px; text-align: center;
+  color: #fdf6ea;
+  background: linear-gradient(180deg, rgba(46, 36, 26, .97), rgba(26, 20, 15, .97));
+  border: 1px solid rgba(255, 205, 158, .28);
+  box-shadow: 0 30px 70px -34px rgba(0, 0, 0, .95);
+  animation: welPop .55s cubic-bezier(.2, .9, .25, 1) both;
+}
+@keyframes welPop {
+  from { opacity: 0; transform: translateY(16px) scale(.94); }
+  to { opacity: 1; transform: none; }
+}
+
+.welcome-badge {
+  display: grid; place-items: center; width: 58px; height: 58px; margin: 0 auto 14px;
+  border-radius: 50%; font-size: 26px; line-height: 1; color: #2a1c10;
+  background: radial-gradient(circle at 34% 28%, #ffe6bd, #e0a25a 62%, #b9722f);
+  box-shadow: 0 12px 26px -12px rgba(224, 162, 90, .9), inset 0 1px 0 rgba(255, 255, 255, .6);
+}
+.welcome-k { margin: 0 0 4px; font-size: 10.5px; font-weight: 800; letter-spacing: .24em; color: #c99a6a; }
+.welcome-t {
+  margin: 0 0 8px; font-size: 21px; font-weight: 800; letter-spacing: -.02em;
+  color: #ffe9c9; text-shadow: 0 2px 18px rgba(224, 162, 90, .45);
+}
+.welcome-s { margin: 0; font-size: 12.5px; color: #b8a893; }
+
+/* 재방문 토스트: 상단에 가볍게 */
+.welcome.is-toast {
+  inset: calc(env(safe-area-inset-top) + 62px) 0 auto 0;
+  place-items: start center; padding: 0 14px;
+  background: none; -webkit-backdrop-filter: none; backdrop-filter: none;
+  pointer-events: none;
+  animation: toastIn .42s cubic-bezier(.2, .85, .25, 1) both;
+}
+.welcome.is-toast .welcome-card {
+  display: flex; align-items: center; gap: 10px;
+  width: auto; max-width: 100%; padding: 9px 16px; border-radius: 999px; text-align: left;
+  animation: none;
+}
+.welcome.is-toast .welcome-badge { width: 26px; height: 26px; margin: 0; font-size: 13px; }
+.welcome.is-toast .welcome-k,
+.welcome.is-toast .welcome-s { display: none; }
+.welcome.is-toast .welcome-t { margin: 0; font-size: 13.5px; }
+.welcome.is-toast.is-out { animation: toastOut .36s ease forwards; }
+@keyframes toastIn { from { opacity: 0; transform: translateY(-10px); } to { opacity: 1; transform: none; } }
+@keyframes toastOut { to { opacity: 0; transform: translateY(-8px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .lock-card, .welcome, .welcome-card, .is-shake { animation-duration: .01ms !important; }
+}

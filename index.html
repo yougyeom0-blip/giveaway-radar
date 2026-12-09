@@ -7,6 +7,16 @@
 <meta name="description" content="짤짤보드·이벤트로·프리티켓·쌀먹냥·줍줍노트·모아픽·딸깍·한푼줍줍·오늘역대가·리워드랭크에서 진행 중인 경품·체험단을 하루 여러 번 자동으로 모아, 중복은 하나로 합치고 마감 임박순으로 보여 줍니다. 응모처·조건에 더해 체험단 지역(경남·진주 등) 필터까지." />
 <meta name="theme-color" content="#17130f" />
 <meta name="color-scheme" content="light" />
+<script>
+/* 입장 잠금 — 첫 페인트 전에 상태를 확정해, 인증 전에는 본문이 그려지지 않게 한다.
+   비밀번호 평문은 두지 않고 SHA-256 해시만 비교한다(공개 저장소). */
+(function () {
+  var OK = "5ff91b3bf4723b3351e70beff702a36c937bb24b3c461515bbc3cf2dfca49aac";
+  var pass = false;
+  try { pass = (localStorage.getItem("radar.unlocked.v1") || "") === OK; } catch (e) { pass = false; }
+  if (!pass) document.documentElement.classList.add("is-locked");
+})();
+</script>
 <link rel="icon" href="./icon.svg" type="image/svg+xml" />
 <link rel="icon" href="./icon-192.png" type="image/png" sizes="192x192" />
 <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
@@ -21,9 +31,37 @@
 <meta property="og:description" content="여러 경품 사이트를 자동으로 훑어 중복 없이 정리한 오늘의 경품 목록. 마감 임박순, 응모처·조건 필터." />
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-<link rel="stylesheet" href="./styles.css?v=20261208d" />
+<link rel="stylesheet" href="./styles.css?v=20261209b" />
 </head>
 <body>
+
+<div class="lockgate" id="lockGate" role="dialog" aria-modal="true" aria-labelledby="lockTitle" aria-describedby="lockSub">
+  <div class="lock-card">
+    <span class="radar lock-radar" aria-hidden="true"><i></i></span>
+    <p class="lock-kicker">GIVEAWAY RADAR</p>
+    <h1 class="lock-title" id="lockTitle">경품 레이더</h1>
+    <p class="lock-sub" id="lockSub">들어가려면 비밀번호를 입력해 주세요</p>
+    <form class="lock-form" id="lockForm" novalidate>
+      <label class="sr" for="lockPw">비밀번호</label>
+      <input class="lock-input" id="lockPw" type="password" name="password" inputmode="text"
+             autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="비밀번호"
+             aria-describedby="lockMsg" />
+      <p class="lock-msg" id="lockMsg" role="alert" aria-live="assertive"></p>
+      <button class="lock-btn" id="lockBtn" type="submit">입장하기</button>
+    </form>
+    <p class="lock-hint">개인용으로 운영하는 페이지입니다.</p>
+  </div>
+</div>
+
+<div class="welcome" id="welcome" hidden>
+  <div class="welcome-card" role="status" aria-live="polite">
+    <span class="welcome-badge" aria-hidden="true">✦</span>
+    <p class="welcome-k">WELCOME, HERO</p>
+    <p class="welcome-t">선택받은 용사님 어서오세요</p>
+    <p class="welcome-s">오늘 응모할 경품을 모아 두었습니다</p>
+  </div>
+</div>
+
 <a class="skip" href="#list">목록으로 바로가기</a>
 
 <header class="topbar">
@@ -303,6 +341,7 @@
   </footer>
 </main>
 
-<script src="./app.js?v=20261208d" defer></script>
+<script src="./lock.js?v=20261209b" defer></script>
+<script src="./app.js?v=20261209b" defer></script>
 </body>
 </html>
