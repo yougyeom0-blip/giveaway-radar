@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-10T00:13:47+09:00",
+  "generatedAt": "2026-12-10T00:14:04+09:00",
   "today": "2026-12-10",
   "source": "서브폰 3 장부",
-  "count": 18,
+  "count": 20,
   "summary": {
-    "total": 18,
+    "total": 20,
     "won": 0,
     "lost": 0,
-    "wait": 18,
+    "wait": 20,
     "withAnnounce": 12,
     "announcePassed": 0
   },
@@ -24,6 +24,10 @@
       "result": "대기",
       "announcedAt": "2026-12-31"
     },
+    "insta:DggUCfBJXA5": {
+      "result": "대기",
+      "announcedAt": "2026-12-31"
+    },
     "insta:DggtU9IjWR5": {
       "result": "대기",
       "announcedAt": "2026-12-19"
@@ -33,6 +37,10 @@
       "announcedAt": "2026-12-18"
     },
     "insta:DgPN-05vQ5t": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "gform:1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg": {
       "result": "대기",
       "announcedAt": "2026-12-23"
     },
@@ -56,11 +64,23 @@
       "result": "대기",
       "announcedAt": "2026-12-16"
     },
+    "title:사이언스올 이용 만족도 조사 EVENT": {
+      "result": "대기",
+      "announcedAt": "2026-12-16"
+    },
     "gform:1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg": {
       "result": "대기",
       "announcedAt": ""
     },
+    "title:한국잡월드 누리집 만족도 조사": {
+      "result": "대기",
+      "announcedAt": ""
+    },
     "gform:1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:성평등가족부 대표 누리집 이용 만족도 조사": {
       "result": "대기",
       "announcedAt": ""
     },
@@ -76,37 +96,25 @@
       "result": "대기",
       "announcedAt": "2026-12-18"
     },
-    "title:예산춘추 84호 독자 퀴즈": {
-      "result": "대기",
-      "announcedAt": ""
-    },
-    "insta:DggUCfBJXA5": {
-      "result": "대기",
-      "announcedAt": "2026-12-31"
-    },
-    "gform:1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg": {
-      "result": "대기",
-      "announcedAt": "2026-12-23"
-    },
-    "title:사이언스올 이용 만족도 조사 EVENT": {
-      "result": "대기",
-      "announcedAt": "2026-12-16"
-    },
-    "title:한국잡월드 누리집 만족도 조사": {
-      "result": "대기",
-      "announcedAt": ""
-    },
-    "title:성평등가족부 대표 누리집 이용 만족도 조사": {
-      "result": "대기",
-      "announcedAt": ""
-    },
     "title:청년안심주택 팔로워 8만 달성 기념 이벤트": {
       "result": "대기",
       "announcedAt": "2026-12-18"
     },
+    "title:예산춘추 84호 독자 퀴즈": {
+      "result": "대기",
+      "announcedAt": ""
+    },
     "gform:1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg": {
       "result": "대기",
-      "announcedAt": "2026-12-31"
+      "announcedAt": ""
+    },
+    "insta:DgOV53Jlz1q": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:DgeHyp0SrPH": {
+      "result": "대기",
+      "announcedAt": "2027-01-04"
     }
   },
   "entries": [
@@ -398,10 +406,42 @@
       "deadlineTime": "",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg/viewform",
       "result": "대기",
-      "announcedAt": "2026-12-31",
+      "announcedAt": "",
       "note": "정답 남극 운석(주시드니한국문화원·보도자료 확인), 뉴스레터 구독 후 제출, 참여 감사 화면 확인",
       "keys": [
         "gform:1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg"
+      ]
+    },
+    {
+      "no": 19,
+      "appliedAt": "2026-12-10",
+      "platform": "인스타그램",
+      "title": "건강한 겨울간식 먹는법 댓글 이벤트(한국건강증진개발원)",
+      "prize": "GS25 모바일 상품권(공지 참고)",
+      "deadline": "2026-12-10",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgOV53Jlz1q/",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "팔로우·댓글 게시 확인",
+      "keys": [
+        "insta:DgOV53Jlz1q"
+      ]
+    },
+    {
+      "no": 20,
+      "appliedAt": "2026-12-10",
+      "platform": "인스타그램",
+      "title": "라움클린 연말맞이 GIVEAWAY",
+      "prize": "신세계상품권 10만원(2명)·배민 2만원(5명)·스타벅스 1만원(10명)",
+      "deadline": "2027-01-03",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgeHyp0SrPH/",
+      "result": "대기",
+      "announcedAt": "2027-01-04",
+      "note": "팔로우·좋아요·댓글 게시(지인 태그 1명)",
+      "keys": [
+        "insta:DgeHyp0SrPH"
       ]
     }
   ]
