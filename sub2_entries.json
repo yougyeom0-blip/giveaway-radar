@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-09T17:35:00+09:00",
+ "generatedAt": "2026-12-09T17:00:00+09:00",
  "today": "2026-12-09",
  "source": "서브폰 2 장부",
- "count": 67,
+ "count": 77,
  "summary": {
-  "total": 67,
+  "total": 77,
   "won": 0,
   "lost": 0,
-  "wait": 67,
-  "withAnnounce": 52,
+  "wait": 77,
+  "withAnnounce": 56,
   "announcePassed": 0
  },
  "byKey": {
@@ -547,6 +547,90 @@
   "title:홈파티 메뉴 선택하고 소시지 어묵 챙기자 이벤트!!": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "gform:1FAIpQLSdXz48J4HBQZbUNpLJ1dHNbINgZwnFom6JQKOofE43PF8rmOg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:[제주인놀다] 만족도 설문하고 선착순 CU 5천원권 챙기자": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSeDl_hIC9DCHxzFqlGv19vJM89mvcWLiQ96UTYsRHRW3eQw6g": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:연구개발특구 옥외광고 만족도 조사 이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSeEYrrZ_2rwYu4po2arQzzebjNNelo8KTmN0jok4DdItQEhtg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:파주출판문화정보산업단지 기본계획 수립 및 타당성조사 설문": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:한국잡월드 누리집 이용 만족도 조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:HrPu3fyxJx1": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "url:tfood.go.kr/tfweb/ncs/ncs104View.do": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:식품이력 퀴즈 이벤트 '이력제품 찾아보자'": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "gform:1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:[광주환경공단] SNS 이용 만족도 설문하고 커피쿠폰 받아가자": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSc4DkNqIKbv7nPe9DoGMwyIepnmATT_07VcVqYIBWVwk-zYhw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "youtube:Q3f71_Dsg0c": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:배우 한선화와 함께한 KSPO 신규 TV 광고 퀴즈 이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSc7ycD1Yb1zHnl5GuYbiW6KVL06mAX2SVZ4D70yUKJUD-80Gw": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:강화군 관광 SNS 만족도 조사하고 아박 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "gform:1FAIpQLSey63M2_WK3xpYy2INSADiB_aOueyCAXp6qQP0hLRZK7AB-jA": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "youtube:7e-HXmHBRrM": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "title:영천시 공식 유튜브 초성 퀴즈 이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
   }
  },
  "entries": [
@@ -1687,6 +1771,179 @@
    "keys": [
     "insta:DgduHfjpNg5",
     "title:홈파티 메뉴 선택하고 소시지 어묵 챙기자 이벤트!!"
+   ]
+  },
+  {
+   "no": 68,
+   "appliedAt": "2026-12-09",
+   "title": "[제주인놀다] 만족도 설문하고 선착순 CU 5천원권 챙기자",
+   "prize": "CU 모바일 5천원권 400명(선착순)",
+   "deadline": "2026-12-09",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdXz48J4HBQZbUNpLJ1dHNbINgZwnFom6JQKOofE43PF8rmOg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구글폼 만족도 설문 14문항 제출(완료 화면 확인)",
+   "keys": [
+    "gform:1FAIpQLSdXz48J4HBQZbUNpLJ1dHNbINgZwnFom6JQKOofE43PF8rmOg",
+    "title:[제주인놀다] 만족도 설문하고 선착순 CU 5천원권 챙기자"
+   ]
+  },
+  {
+   "no": 69,
+   "appliedAt": "2026-12-09",
+   "title": "연구개발특구 옥외광고 만족도 조사 이벤트",
+   "prize": "네이버페이 2,000원권 100명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://forms.gle/gkaAcooeKdtPqNga7",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구글폼 4페이지 설문 제출(인스타 증빙은 선택)",
+   "keys": [
+    "gform:1FAIpQLSeDl_hIC9DCHxzFqlGv19vJM89mvcWLiQ96UTYsRHRW3eQw6g",
+    "title:연구개발특구 옥외광고 만족도 조사 이벤트"
+   ]
+  },
+  {
+   "no": 70,
+   "appliedAt": "2026-12-09",
+   "title": "파주출판문화정보산업단지 기본계획 수립 및 타당성조사 설문",
+   "prize": "커피 쿠폰 선착순 650명",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://forms.gle/dHzG9Rn2CEpEG6dP7",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구글폼 장문 설문 제출(거주지 경상남도 김해시로 응답)",
+   "keys": [
+    "gform:1FAIpQLSeEYrrZ_2rwYu4po2arQzzebjNNelo8KTmN0jok4DdItQEhtg",
+    "title:파주출판문화정보산업단지 기본계획 수립 및 타당성조사 설문"
+   ]
+  },
+  {
+   "no": 71,
+   "appliedAt": "2026-12-09",
+   "title": "2026년 한국잡월드 누리집 만족도 조사",
+   "prize": "올리브영 상품권 2만원 30명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://forms.gle/MuyzeYMAJNfoFamU7",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구글폼 3페이지 만족도 조사 제출",
+   "keys": [
+    "gform:1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg",
+    "title:한국잡월드 누리집 이용 만족도 조사"
+   ]
+  },
+  {
+   "no": 72,
+   "appliedAt": "2026-12-09",
+   "title": "식품이력 퀴즈 이벤트 '이력제품 찾아보자'",
+   "prize": "아이스 아메리카노 모바일 쿠폰 100명",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/HrPu3fyxJx1",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "정답 ①(이력번호 948012220271031 꼬박꼬밥초코) 제출",
+   "keys": [
+    "naverform:HrPu3fyxJx1",
+    "url:tfood.go.kr/tfweb/ncs/ncs104View.do",
+    "title:식품이력 퀴즈 이벤트 '이력제품 찾아보자'"
+   ]
+  },
+  {
+   "no": 73,
+   "appliedAt": "2026-12-09",
+   "title": "[광주환경공단] SNS 이용 만족도 설문하고 커피쿠폰 받아가자",
+   "prize": "모바일 커피쿠폰 40명",
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "웹진 만족도 설문 제출(완료 화면 확인)",
+   "keys": [
+    "gform:1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA",
+    "title:[광주환경공단] SNS 이용 만족도 설문하고 커피쿠폰 받아가자"
+   ]
+  },
+  {
+   "no": 74,
+   "appliedAt": "2026-12-09",
+   "title": "장애통계데이터포털 이용자 만족도 및 의견 조사",
+   "prize": "올리브영 기프티콘 1만원 100명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/7",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "포털 자체 온라인 만족도조사 제출(확인창까지 완료)",
+   "keys": [
+    "url:koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/7",
+    "title:장애통계데이터포털 이용자 만족도 및 의견 조사"
+   ]
+  },
+  {
+   "no": 75,
+   "appliedAt": "2026-12-09",
+   "title": "배우 한선화와 함께한 KSPO 신규 TV 광고 퀴즈 이벤트",
+   "prize": "백호돌이 무드등 20명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc4DkNqIKbv7nPe9DoGMwyIepnmATT_07VcVqYIBWVwk-zYhw/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "유튜브 댓글 '정답: 스생권' 게시(@김국진-p2b) 후 구독·댓글 캡처 첨부 제출",
+   "keys": [
+    "gform:1FAIpQLSc4DkNqIKbv7nPe9DoGMwyIepnmATT_07VcVqYIBWVwk-zYhw",
+    "youtube:Q3f71_Dsg0c",
+    "title:배우 한선화와 함께한 KSPO 신규 TV 광고 퀴즈 이벤트"
+   ]
+  },
+  {
+   "no": 76,
+   "appliedAt": "2026-12-09",
+   "title": "강화군 관광 SNS 만족도 조사하고 아박 받자 이벤트!!",
+   "prize": "투썸플레이스 떠먹는 아박 55명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc7ycD1Yb1zHnl5GuYbiW6KVL06mAX2SVZ4D70yUKJUD-80Gw/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "관광 SNS 만족도 설문 + 강화도여행 유튜브 구독 캡처 첨부 제출",
+   "keys": [
+    "gform:1FAIpQLSc7ycD1Yb1zHnl5GuYbiW6KVL06mAX2SVZ4D70yUKJUD-80Gw",
+    "title:강화군 관광 SNS 만족도 조사하고 아박 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 77,
+   "appliedAt": "2026-12-09",
+   "title": "[참여] 영천마실 - 영천에 왔나희? 초성퀴즈",
+   "prize": "네이버페이 포인트 5천원 40명",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=7e-HXmBHRrM",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "정답 '영천공설시장'+시청 소감 댓글 게시 후 구독·댓글 캡처 첨부 제출",
+   "keys": [
+    "gform:1FAIpQLSey63M2_WK3xpYy2INSADiB_aOueyCAXp6qQP0hLRZK7AB-jA",
+    "youtube:7e-HXmHBRrM",
+    "title:영천시 공식 유튜브 초성 퀴즈 이벤트"
    ]
   }
  ]
