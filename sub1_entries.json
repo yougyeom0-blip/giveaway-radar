@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-11T03:34:41+09:00",
+ "generatedAt": "2026-12-11T03:36:42+09:00",
  "today": "2026-12-11",
  "source": "서브폰 1 장부",
- "count": 43,
+ "count": 44,
  "summary": {
-  "total": 43,
+  "total": 44,
   "won": 0,
   "lost": 0,
-  "wait": 43,
-  "withAnnounce": 11,
+  "wait": 44,
+  "withAnnounce": 12,
   "announcePassed": 0
  },
  "byKey": {
@@ -379,6 +379,18 @@
   "title:건강도시 릴레이 이벤트: 마음건강 4행시 챌린지": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "naverform:KRqtEgoJqgw": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "insta:DgtuwwdMnGz": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "title:[인천광역시의회] 12월 이모지 퀴즈 이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
   }
  },
  "entries": [
@@ -1118,6 +1130,24 @@
    ],
    "appliedAt": "2026-12-11",
    "no": 43
+  },
+  {
+   "platform": "네이버폼",
+   "title": "[인천광역시의회] 12월 이모지 퀴즈 이벤트",
+   "prize": "다이소 모바일금액권 1만원 (80명 추첨)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/KRqtEgoJqgw",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "인스타 @incheon.council 팔로우 + 게시물(DgtuwwdMnGz)에 정답 댓글('정답 : 시민 곁에, 든든한 의회 💙') 작성, 아이디·댓글 보이는 캡처 첨부 후 제출(\"답변이 제출되었습니다\" 확인)",
+   "keys": [
+    "naverform:KRqtEgoJqgw",
+    "insta:DgtuwwdMnGz",
+    "title:[인천광역시의회] 12월 이모지 퀴즈 이벤트"
+   ],
+   "appliedAt": "2026-12-11",
+   "no": 44
   }
  ]
 }
