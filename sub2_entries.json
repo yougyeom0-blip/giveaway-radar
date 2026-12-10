@@ -2,13 +2,13 @@
  "generatedAt": "2026-12-10T10:55:00+09:00",
  "today": "2026-12-10",
  "source": "서브폰 2 장부",
- "count": 102,
+ "count": 109,
  "summary": {
-  "total": 102,
+  "total": 109,
   "won": 0,
   "lost": 0,
-  "wait": 102,
-  "withAnnounce": 67,
+  "wait": 109,
+  "withAnnounce": 68,
   "announcePassed": 0
  },
  "byKey": {
@@ -980,7 +980,83 @@
   "title:2026용산구sns이용만족도조사설문이벤트": 110,
   "naverform:9SDuEtCHWji": 111,
   "url:form.naver.com/response/9SDuEtCHWji": 111,
-  "title:동작구도인플루언서가되고싶어": 111
+  "title:동작구도인플루언서가되고싶어": 111,
+  "title:대전동구sns만족도조사이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:GwU6sGLussh": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:form.naver.com/response/GwU6sGLussh": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026한국교통안전공단sns만족도조사이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLScymP474Mewh2QPIGJerLE5OsRhD6fYbAzqVHb9S65ccHvEmg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:sol마이크론커버드콜채권혼합etf상장기념퀴즈이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:HIEL5ludKJ0": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:form.naver.com/response/HIEL5ludKJ0": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:홍성겨울명소댓글로커피쿠폰받자이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "insta:DgoIcqDH7Ms": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:화성여행영상시청이벤트가장가고싶은여행지는": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:HfXAwZO26YN": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:form.naver.com/response/HfXAwZO26YN": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026년하반기서대문마당구독자만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:6f6gFOGSHuS": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:form.naver.com/response/6f6gFOGSHuS": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:부여군이번11월부여어때공모전투표이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:Byo3Xu8s95J": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:form.naver.com/response/Byo3Xu8s95J": {
+   "result": "대기",
+   "announcedAt": ""
+  }
  },
  "entries": [
   {
@@ -2734,6 +2810,130 @@
     "naverform:9SDuEtCHWji",
     "url:form.naver.com/response/9SDuEtCHWji",
     "title:동작구도인플루언서가되고싶어"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 112,
+   "appliedAt": "2026-12-10",
+   "title": "대전 동구 SNS 만족도 조사 이벤트",
+   "prize": "네이버페이 기프티콘 5,000원 90명 추첨",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/GwU6sGLussh",
+   "announcedAt": "",
+   "note": "djdonggu 블로그 이웃 상태 캡처 첨부해 6페이지 설문 제출 완료(제출 후 '이미 참여한 설문' 확인)",
+   "keys": [
+    "naverform:GwU6sGLussh",
+    "url:form.naver.com/response/GwU6sGLussh",
+    "title:대전동구sns만족도조사이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 113,
+   "appliedAt": "2026-12-10",
+   "title": "2026 한국교통안전공단 SNS 이용자 만족도 조사 이벤트",
+   "prize": "컴포즈커피 아메리카노 기프티콘 200명 추첨",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScymP474Mewh2QPIGJerLE5OsRhD6fYbAzqVHb9S65ccHvEmg/viewform",
+   "announcedAt": "",
+   "note": "공단 블로그(autolog) 이웃추가 완료 캡처 첨부, 2페이지 설문+개인정보 동의 제출 완료",
+   "keys": [
+    "gform:1FAIpQLScymP474Mewh2QPIGJerLE5OsRhD6fYbAzqVHb9S65ccHvEmg",
+    "title:2026한국교통안전공단sns만족도조사이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 114,
+   "appliedAt": "2026-12-10",
+   "title": "SOL 마이크론커버드콜채권혼합 ETF 상장 기념 퀴즈 이벤트",
+   "prize": "메가커피 아메리카노 500명 추첨",
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/HIEL5ludKJ0",
+   "announcedAt": "",
+   "note": "첫 분배금 지급일 정답 '12월 16일' 제출 완료(보도자료로 확인)",
+   "keys": [
+    "naverform:HIEL5ludKJ0",
+    "url:form.naver.com/response/HIEL5ludKJ0",
+    "title:sol마이크론커버드콜채권혼합etf상장기념퀴즈이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 115,
+   "appliedAt": "2026-12-10",
+   "title": "홍성 겨울명소 댓글로 커피쿠폰 받자 이벤트",
+   "prize": "모바일 커피쿠폰 5,000원 50명 추첨",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgoIcqDH7Ms/",
+   "announcedAt": "2026-12-17",
+   "note": "[인스타] 팔로우·좋아요·겨울명소 추천 댓글(친구 태그) 완료, 발표는 홍성군 인스타 공지",
+   "keys": [
+    "insta:DgoIcqDH7Ms",
+    "title:홍성겨울명소댓글로커피쿠폰받자이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 116,
+   "appliedAt": "2026-12-10",
+   "title": "화성여행 영상 시청 이벤트 가장 가고 싶은 여행지는?",
+   "prize": "배달의민족 3만원권 5명·1만원권 20명 등 총 55명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/HfXAwZO26YN",
+   "announcedAt": "",
+   "note": "영상 시청 소감 설문 제출 완료(이벤트 게시물 '참여완료' 댓글 인증은 미완료)",
+   "keys": [
+    "naverform:HfXAwZO26YN",
+    "url:form.naver.com/response/HfXAwZO26YN",
+    "title:화성여행영상시청이벤트가장가고싶은여행지는"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 117,
+   "appliedAt": "2026-12-10",
+   "title": "2026년 하반기 서대문마당 구독자 만족도 조사",
+   "prize": "5,000원 상당 모바일 상품권 200명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/6f6gFOGSHuS",
+   "announcedAt": "",
+   "note": "설문 제출 완료(개인정보 동의·구정 알림 수신 동의 포함)",
+   "keys": [
+    "naverform:6f6gFOGSHuS",
+    "url:form.naver.com/response/6f6gFOGSHuS",
+    "title:2026년하반기서대문마당구독자만족도조사"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 118,
+   "appliedAt": "2026-12-10",
+   "title": "부여군 이번 11월, 부여 어때? 공모전 투표 이벤트",
+   "prize": "네이버페이 상품권 1만원 50명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/Byo3Xu8s95J",
+   "announcedAt": "",
+   "note": "buyeoblog 이웃추가·인스타(buyeo_gun) 팔로우 캡처 2장 첨부해 투표 제출 완료",
+   "keys": [
+    "naverform:Byo3Xu8s95J",
+    "url:form.naver.com/response/Byo3Xu8s95J",
+    "title:부여군이번11월부여어때공모전투표이벤트"
    ],
    "result": "대기"
   }
