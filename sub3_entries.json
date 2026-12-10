@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-10T12:13:15+09:00",
+ "generatedAt": "2026-12-10T12:14:57+09:00",
  "today": "2026-12-10",
  "source": "서브폰 3 장부",
- "count": 46,
+ "count": 47,
  "summary": {
-  "total": 46,
+  "total": 47,
   "won": 0,
   "lost": 0,
-  "wait": 46,
+  "wait": 47,
   "withAnnounce": 24,
   "announcePassed": 0
  },
@@ -255,6 +255,14 @@
   "title:경기도주거복지센터 SNS 만족도 조사 이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-15"
+  },
+  "gform:1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:창원문화재단 웹진 문화누리 12월호 오픈북 퀴즈 이벤트": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -1007,6 +1015,23 @@
     "insta:DgglIgHS1ws",
     "gform:1FAIpQLSd53CLM1kxGODHakY8x7y28dt4mMB_IYvH8nvwdjrYENb6GHA",
     "title:경기도주거복지센터 SNS 만족도 조사 이벤트"
+   ]
+  },
+  {
+   "no": 47,
+   "appliedAt": "2026-12-10",
+   "platform": "구글폼",
+   "title": "[창원문화재단] 웹진 '문화누리' 12월호 오픈북 퀴즈 이벤트",
+   "prize": "커피 쿠폰 (5명 추첨)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "17:00",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "로그인 없이 열림, 퀴즈 4문항 정답 제출, 폼 제출 확인(응답이 기록되었습니다).",
+   "keys": [
+    "gform:1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw",
+    "title:창원문화재단 웹진 문화누리 12월호 오픈북 퀴즈 이벤트"
    ]
   }
  ]
