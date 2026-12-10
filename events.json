@@ -1,8 +1,8 @@
 {
  "site": "경품 레이더",
- "generatedAt": "2026-12-10T22:36:47+09:00",
+ "generatedAt": "2026-12-10T23:19:22+09:00",
  "today": "2026-12-10",
- "count": 951,
+ "count": 953,
  "mode": "external",
  "sources": [
   {
@@ -12,8 +12,8 @@
    "count": 202,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T22:36:45+09:00",
-   "mergedCount": 116
+   "fetchedAt": "2026-12-10T23:19:20+09:00",
+   "mergedCount": 119
   },
   {
    "id": "hanpun",
@@ -22,7 +22,7 @@
    "count": 50,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T22:36:45+09:00",
+   "fetchedAt": "2026-12-10T23:19:20+09:00",
    "mergedCount": 30
   },
   {
@@ -32,7 +32,7 @@
    "count": 105,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T22:36:45+09:00",
+   "fetchedAt": "2026-12-10T23:19:20+09:00",
    "mergedCount": 78
   },
   {
@@ -42,18 +42,18 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://moapick24.com/llms-full.txt: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-10T22:36:45+09:00",
+   "fetchedAt": "2026-12-10T23:19:20+09:00",
    "mergedCount": 0
   },
   {
    "id": "rewardrank",
    "name": "리워드랭크",
    "home": "https://rewardrank.co.kr/events",
-   "count": 168,
+   "count": 167,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T22:36:45+09:00",
-   "mergedCount": 161
+   "fetchedAt": "2026-12-10T23:19:20+09:00",
+   "mergedCount": 160
   },
   {
    "id": "eventhouse",
@@ -62,7 +62,7 @@
    "count": 0,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T22:36:45+09:00",
+   "fetchedAt": "2026-12-10T23:19:20+09:00",
    "mergedCount": 0
   },
   {
@@ -72,7 +72,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://zzalzzalboard.xyz/api/events: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-10T22:36:45+09:00",
+   "fetchedAt": "2026-12-10T23:19:20+09:00",
    "mergedCount": 0
   },
   {
@@ -82,7 +82,7 @@
    "count": 94,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T22:36:45+09:00",
+   "fetchedAt": "2026-12-10T23:19:20+09:00",
    "mergedCount": 79
   },
   {
@@ -92,7 +92,7 @@
    "count": 12,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T22:36:45+09:00",
+   "fetchedAt": "2026-12-10T23:19:20+09:00",
    "mergedCount": 10
   },
   {
@@ -102,7 +102,7 @@
    "count": 135,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T22:36:45+09:00",
+   "fetchedAt": "2026-12-10T23:19:20+09:00",
    "mergedCount": 127
   },
   {
@@ -112,7 +112,7 @@
    "count": 293,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T22:36:45+09:00",
+   "fetchedAt": "2026-12-10T23:19:20+09:00",
    "mergedCount": 252
   },
   {
@@ -122,7 +122,7 @@
    "count": 49,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T22:36:45+09:00",
+   "fetchedAt": "2026-12-10T23:19:20+09:00",
    "mergedCount": 49
   },
   {
@@ -132,7 +132,7 @@
    "count": 30,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T22:36:45+09:00",
+   "fetchedAt": "2026-12-10T23:19:20+09:00",
    "mergedCount": 28
   },
   {
@@ -142,7 +142,7 @@
    "count": 22,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T22:36:45+09:00",
+   "fetchedAt": "2026-12-10T23:19:20+09:00",
    "mergedCount": 22
   },
   {
@@ -152,7 +152,7 @@
    "count": 31,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T22:36:45+09:00",
+   "fetchedAt": "2026-12-10T23:19:20+09:00",
    "mergedCount": 31
   },
   {
@@ -162,7 +162,7 @@
    "count": 21,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T22:36:45+09:00",
+   "fetchedAt": "2026-12-10T23:19:20+09:00",
    "mergedCount": 21
   },
   {
@@ -172,7 +172,7 @@
    "count": 82,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T22:36:45+09:00",
+   "fetchedAt": "2026-12-10T23:19:20+09:00",
    "mergedCount": 80
   }
  ],
@@ -180,19 +180,19 @@
   "conditions": {
    "direct": 334,
    "login": 59,
-   "sns": 539,
+   "sns": 541,
    "identity": 8,
    "app": 5,
    "purchase": 6
   },
   "platforms": {
-   "자체사이트": 383,
+   "자체사이트": 382,
    "X(트위터)": 1,
-   "네이버폼": 108,
+   "네이버폼": 109,
    "인스타그램": 178,
    "유튜브": 31,
    "네이버블로그": 2,
-   "구글폼": 56,
+   "구글폼": 58,
    "응모처 미확인": 185,
    "페이스북": 1,
    "카카오톡": 4,
@@ -201,9 +201,9 @@
   },
   "sources": {
    "yeokdaega": 78,
-   "rewardrank": 161,
+   "rewardrank": 160,
    "ssalmeok": 79,
-   "ddalkak": 116,
+   "ddalkak": 119,
    "eventro": 127,
    "dinnerqueen": 28,
    "sayview": 49,
@@ -217,7 +217,7 @@
   }
  },
  "dropped": {
-  "noEntry": 71,
+  "noEntry": 68,
   "notice": 0,
   "dupMerged": 229
  },
@@ -1346,54 +1346,6 @@
    "sourceUrl": "https://ddalkak.work/events/mmca-mmcaweekly-survey-2611",
    "estMinutes": 5,
    "addedAt": "2026-11-27",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "26f447c6a7",
-   "key": "url:bucheon.go.kr/site/program/svy/form?menuid=148003012003&svybisid=185",
-   "title": "2026 하반기 부천시 홈페이지 이용 만족도 설문",
-   "host": "경기 부천시",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "네이버페이 5천원 상당 마일리지 (60명 추첨)",
-   "prizes": [
-    {
-     "name": "네이버페이 5천원 상당 마일리지 (60명 추첨)",
-     "winners": 60
-    }
-   ],
-   "winners": 60,
-   "deadline": "2026-12-10",
-   "deadlineTime": "23:00",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "own_site",
-   "platformLabel": "자체사이트",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "부천시 홈페이지 회원 (로그인 필요)",
-   "region": "경기",
-   "subregion": "부천",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.bucheon.go.kr/site/program/svy/form?menuid=148003012003&svybisid=185",
-   "entryLabel": "공식 페이지에서 응모",
-   "sources": [
-    "rewardrank"
-   ],
-   "sourceNames": [
-    "리워드랭크"
-   ],
-   "sourceUrl": "https://rewardrank.co.kr/events/event-70ff1a11d46a47cd2e2215cd",
-   "estMinutes": null,
-   "addedAt": null,
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -21023,6 +20975,54 @@
    "agentForbidden": false
   },
   {
+   "id": "fc74f10696",
+   "key": "naverform:I3sSDaSrDyj",
+   "title": "2026년 용인시청소년미래재단 고객 만족도 조사",
+   "host": "용인시청소년미래재단",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "기프티콘 (50명)",
+   "prizes": [
+    {
+     "name": "기프티콘",
+     "winners": 50
+    }
+   ],
+   "winners": 50,
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "naver_form",
+   "platformLabel": "네이버폼",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "용인시청소년미래재단 이용 청소년 및 지역주민",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://form.naver.com/response/I3sSDaSrDyj",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "ddalkak"
+   ],
+   "sourceNames": [
+    "딸깍"
+   ],
+   "sourceUrl": "https://ddalkak.work/events/yiyf-customer-survey-2612",
+   "estMinutes": 7,
+   "addedAt": "2026-12-06",
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "f8a4fda00f",
    "key": "insta:DgrKgFpn-Iz",
    "title": "경북개발공사 매입임대주택 입주수요조사 설문 이벤트",
@@ -23941,6 +23941,54 @@
    "sourceUrl": "https://yeokdaega.pages.dev/events/",
    "estMinutes": 10,
    "addedAt": "2026-12-04",
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "2d63cf4867",
+   "key": "gform:1FAIpQLSd2ab50veCTuf3-8SYUBzAz1A49ffgzQn5HGDUxULo2ZoqAMQ",
+   "title": "노원구 2027년 나는 이렇게 될거양 새해 소망 댓글 이벤트",
+   "host": "노원구",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "커피 교환권 5,000원 (250명)",
+   "prizes": [
+    {
+     "name": "커피 교환권 5,000원",
+     "winners": 250
+    }
+   ],
+   "winners": 250,
+   "deadline": "2026-12-16",
+   "deadlineTime": "20:00",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "google_form",
+   "platformLabel": "구글폼",
+   "requires": {
+    "login": true,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "서울",
+   "subregion": "노원",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSd2ab50veCTuf3-8SYUBzAz1A49ffgzQn5HGDUxULo2ZoqAMQ/viewform",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "ddalkak"
+   ],
+   "sourceNames": [
+    "딸깍"
+   ],
+   "sourceUrl": "https://ddalkak.work/events/nowon-new-year-wish-comment-2612",
+   "estMinutes": 5,
+   "addedAt": "2026-12-10",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -32692,6 +32740,54 @@
    ],
    "sourceUrl": "https://rewardrank.co.kr/events/event-df3dabea1dec022767a6107d",
    "estMinutes": 5,
+   "addedAt": "2026-12-10",
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "4fe2e2e24a",
+   "key": "gform:1FAIpQLSeP_dOaWanOy7Ns6hKaxZxhIgoKNzD4Hb4GvBU6YevzqC4HIQ",
+   "title": "성남시의회 크리스마스 특별전 광장 속 이로운을 찾아라",
+   "host": "성남시의회",
+   "category": "quiz",
+   "categoryLabel": "퀴즈",
+   "prize": "투썸플레이스 두바이 초콜릿 생크림 케이크 미니 (30명)",
+   "prizes": [
+    {
+     "name": "투썸플레이스 두바이 초콜릿 생크림 케이크 미니",
+     "winners": 30
+    }
+   ],
+   "winners": 30,
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "google_form",
+   "platformLabel": "구글폼",
+   "requires": {
+    "login": true,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "성남시민",
+   "region": "경기",
+   "subregion": "성남",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeP_dOaWanOy7Ns6hKaxZxhIgoKNzD4Hb4GvBU6YevzqC4HIQ/viewform",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "ddalkak"
+   ],
+   "sourceNames": [
+    "딸깍"
+   ],
+   "sourceUrl": "https://ddalkak.work/events/sncouncil-christmas-iroun-quiz-2612",
+   "estMinutes": 10,
    "addedAt": "2026-12-10",
    "announcedAt": "",
    "agentForbidden": false

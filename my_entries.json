@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-10T22:36:47+09:00",
+ "generatedAt": "2026-12-10T23:19:22+09:00",
  "today": "2026-12-10",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 309,
+ "count": 314,
  "summary": {
-  "total": 309,
+  "total": 314,
   "won": 1,
   "lost": 8,
-  "wait": 300,
+  "wait": 305,
   "withAnnounce": 88,
   "announcePassed": 11
  },
@@ -728,6 +728,91 @@
   }
  },
  "entries": [
+  {
+   "no": 314,
+   "appliedAt": "2026-12-10",
+   "platform": "자체사이트",
+   "title": "2026 인천시 공간정보 포털 아이맵(I-MAP) 이용 만족도 조사",
+   "prize": "커피 쿠폰 5,000원권 (50명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://imap.incheon.go.kr/sgp/ias/publicSrvy/start?srvySn=8",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "남·30대, 12문항+휴대폰 ***-****-**** → \"설문조사에 참여해주셔서 감사합니다\" 완료화면 확인",
+   "keys": [
+    "url:imap.incheon.go.kr/sgp/ias/publicSrvy/start?srvySn=8",
+    "title:인천시공간정보포털아이맵이용만족도조사"
+   ]
+  },
+  {
+   "no": 313,
+   "appliedAt": "2026-12-10",
+   "platform": "구글폼",
+   "title": "[12월] 국립부산과학관 SNS 만족도조사",
+   "prize": "투썸 스초생(3명)·BBQ 황금올리브(7명)·이디야 아메리카노(40명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc8goGBeKU0Do0lSobbFzdbzOATMFvZ33Hljf4N_ypTdrP1rg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구글폼 30문항. 참여조건 전부 수행: @sciport_busan 팔로우 + 12월 일정 게시물에 참여완료 댓글 게시([계정 비공개])",
+   "keys": [
+    "gform:1FAIpQLSc8goGBeKU0Do0lSobbFzdbzOATMFvZ33Hljf4N_ypTdrP1rg",
+    "title:국립부산과학관sns만족도조사"
+   ]
+  },
+  {
+   "no": 312,
+   "appliedAt": "2026-12-10",
+   "platform": "구글폼",
+   "title": "2026년 민주평통 SNS(블로그·페이스북·인스타그램) 채널 만족도 조사",
+   "prize": "모바일 문화상품권 1만원권 (30명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSccDGBOyE_NB8Q4V3oL9c6XjnbDOzvliuI6ATa-hlvgTyZcYA/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구글폼 1페이지 10문항. SNS 아이디 [계정 비공개] 기재, 남·30대·국내 거주",
+   "keys": [
+    "gform:1FAIpQLSccDGBOyE_NB8Q4V3oL9c6XjnbDOzvliuI6ATa-hlvgTyZcYA",
+    "title:민주평통sns채널만족도조사"
+   ]
+  },
+  {
+   "no": 311,
+   "appliedAt": "2026-12-10",
+   "platform": "구글폼",
+   "title": "2026년 관광지식정보시스템 만족체감도 조사 (한국관광공사)",
+   "prize": "올리브영 모바일 상품권 1만원권 (100명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구글폼 7페이지 무로그인. 성별 남·30대·직업 기타(자영업). 외래객/산업통계 활용 문항은 미이용으로 응답",
+   "keys": [
+    "gform:1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ",
+    "title:관광지식정보시스템만족체감도조사"
+   ]
+  },
+  {
+   "no": 310,
+   "appliedAt": "2026-12-10",
+   "platform": "네이버폼",
+   "title": "[식품이력퀴즈] 이력제품 찾아보기 이벤트 (식품안전나라)",
+   "prize": "아이스 아메리카노 모바일 쿠폰 (100명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/HrPu3fyxJx1",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼 무로그인 제출. 정답 ①(948012220271031, 체중조절용조제식) — 공고 내 이력추적번호 힌트와 일치. 이름 응모자·***-****-****",
+   "keys": [
+    "naverform:HrPu3fyxJx1",
+    "title:이력제품찾아보기"
+   ]
+  },
   {
    "no": 309,
    "appliedAt": "2026-12-10",
