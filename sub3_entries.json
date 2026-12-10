@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-10T10:52:00+09:00",
+  "generatedAt": "2026-12-10T11:18:49+09:00",
   "today": "2026-12-10",
   "source": "서브폰 3 장부",
-  "count": 42,
+  "count": 44,
   "summary": {
-    "total": 42,
+    "total": 44,
     "won": 0,
     "lost": 0,
-    "wait": 42,
-    "withAnnounce": 22,
-    "announcePassed": 0
+    "wait": 44,
+    "withAnnounce": 23,
+    "announcePassed": 1
   },
   "byKey": {
     "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366": {
@@ -163,6 +163,14 @@
     "url:instagram.com/p/Dgt3bljmCaE": {
       "result": "대기",
       "announcedAt": "2026-12-28"
+    },
+    "gform:1FAIpQLSd3CkHAF15cXCJpJHoiZnv_5OtU9_x4gH2U2SEu5aIR3cnFTg": {
+      "result": "대기",
+      "announcedAt": "2026-12-22"
+    },
+    "gform:1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA": {
+      "result": "대기",
+      "announcedAt": ""
     }
   },
   "entries": [
@@ -845,6 +853,41 @@
       "keys": [
         "url:instagram.com/p/Dgt3bljmCaE",
         "title:한국사회보장정보원 도전 복지 골든벨"
+      ]
+    },
+    {
+      "no": 43,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "[한국무역보험공사] K-SIGHT '수출 공급망 지도' 오픈 이벤트 — 바이어 찾기 미션",
+      "prize": "커피 쿠폰 2만원 (50명 추첨)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://forms.gle/MniwhQf654SNimp49",
+      "result": "대기",
+      "announcedAt": "2026-12-22",
+      "note": "K-SIGHT Find Buyer System 로그인 없이 조회(중국·화장품 5건), 폼 제출 확인(응답이 기록되었습니다).",
+      "keys": [
+        "gform:1FAIpQLSd3CkHAF15cXCJpJHoiZnv_5OtU9_x4gH2U2SEu5aIR3cnFTg",
+        "gshort:MniwhQf654SNimp49",
+        "title:K-SIGHT 수출 공급망 지도 오픈 이벤트"
+      ]
+    },
+    {
+      "no": 44,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "[광주환경공단] 웹진 '함께 green 광주' 고객 만족도 조사",
+      "prize": "투썸플레이스 아메리카노 (100명 추첨)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "로그인 없이 열림, 폼 제출 확인(응답이 기록되었습니다).",
+      "keys": [
+        "gform:1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA",
+        "title:광주환경공단 웹진 함께 green 광주 고객 만족도 조사"
       ]
     }
   ]
