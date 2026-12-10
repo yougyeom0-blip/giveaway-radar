@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T20:28:29+09:00",
+ "generatedAt": "2026-12-10T21:45:19+09:00",
  "note": "경품응모_장부.csv 와 폼 ID/URL·제목이 일치하는 건. 프론트에서 '봇 응모됨' 배지로 표시한다.",
  "keys": [
   "gform:1FAIpQLSc7ycD1Yb1zHnl5GuYbiW6KVL06mAX2SVZ4D70yUKJUD-80Gw",
@@ -64,6 +64,7 @@
   "naverform:EE1e4WI3qrd",
   "naverform:EJiIF4QygiX",
   "naverform:FaJ2txDa0Ob",
+  "naverform:I3sSDaSrDyj",
   "naverform:IfCtMkjYoPs",
   "naverform:JNGZ0eABOxH",
   "naverform:JeNoRB6NWod",
@@ -83,6 +84,7 @@
   "url:icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80",
   "url:kbedu.or.kr/event/2026/juvenile-support/index.html",
   "url:koroad.or.kr/common/survey.do?surveyId=5641905b-da02-4468-9de8-1135b433972a",
+  "url:mvoting.seoul.go.kr/mvoting/voting/hotissue/selectHotissue.do?vote_no=99947",
   "url:nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
   "url:onlinepage.co.kr/2026_gknu_medical/",
   "url:sayview.co.kr/campaigns/0fc4ad6b-8011-446e-8860-1a21a338b1f6",

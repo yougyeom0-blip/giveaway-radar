@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-10T20:28:30+09:00",
+ "generatedAt": "2026-12-10T21:45:20+09:00",
  "today": "2026-12-10",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 288,
+ "count": 289,
  "summary": {
-  "total": 288,
+  "total": 289,
   "won": 1,
   "lost": 8,
-  "wait": 279,
+  "wait": 280,
   "withAnnounce": 88,
   "announcePassed": 11
  },
@@ -728,6 +728,23 @@
   }
  },
  "entries": [
+  {
+   "no": 289,
+   "appliedAt": "2026-12-10",
+   "platform": "자체사이트",
+   "title": "AI 악용 위험에 대한 시민의견 설문조사 (서울시 엠보팅)",
+   "prize": "커피 기프티콘 (100명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://mvoting.seoul.go.kr/mvoting/voting/hotissue/selectHotissue.do?vote_no=99947",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "동의 2건·설문 5문항·약관 4개·전화 ***-****-****, 02-120 문자 인증(인증번호 입력) → \"투표에 참여해주셔서 감사합니다\" 확인(21:36). 선택: 4.다소 우려 / 채용시험 부정행위·비공개정보 유출 / 채용 공정성·개인정보 유출 / 탐지기술·실시간 감시 / 필요한 수준 불편 감수",
+   "keys": [
+    "url:mvoting.seoul.go.kr/mvoting/voting/hotissue/selectHotissue.do?vote_no=99947",
+    "title:ai악용위험에대한시민의견설문조사"
+   ]
+  },
   {
    "no": 288,
    "appliedAt": "2026-12-10",
