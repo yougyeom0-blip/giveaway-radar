@@ -1,19 +1,19 @@
 {
  "site": "경품 레이더",
- "generatedAt": "2026-12-10T18:23:55+09:00",
+ "generatedAt": "2026-12-10T18:43:54+09:00",
  "today": "2026-12-10",
- "count": 948,
+ "count": 953,
  "mode": "external",
  "sources": [
   {
    "id": "ddalkak",
    "name": "딸깍",
    "home": "https://ddalkak.work/",
-   "count": 204,
+   "count": 202,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T18:23:53+09:00",
-   "mergedCount": 119
+   "fetchedAt": "2026-12-10T18:43:52+09:00",
+   "mergedCount": 120
   },
   {
    "id": "hanpun",
@@ -22,7 +22,7 @@
    "count": 50,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T18:23:53+09:00",
+   "fetchedAt": "2026-12-10T18:43:52+09:00",
    "mergedCount": 34
   },
   {
@@ -32,7 +32,7 @@
    "count": 101,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T18:23:53+09:00",
+   "fetchedAt": "2026-12-10T18:43:52+09:00",
    "mergedCount": 75
   },
   {
@@ -42,7 +42,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://moapick24.com/llms-full.txt: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-10T18:23:53+09:00",
+   "fetchedAt": "2026-12-10T18:43:52+09:00",
    "mergedCount": 0
   },
   {
@@ -52,7 +52,7 @@
    "count": 168,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T18:23:53+09:00",
+   "fetchedAt": "2026-12-10T18:43:52+09:00",
    "mergedCount": 163
   },
   {
@@ -62,7 +62,7 @@
    "count": 0,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T18:23:53+09:00",
+   "fetchedAt": "2026-12-10T18:43:52+09:00",
    "mergedCount": 0
   },
   {
@@ -72,18 +72,18 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://zzalzzalboard.xyz/api/events: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-10T18:23:53+09:00",
+   "fetchedAt": "2026-12-10T18:43:52+09:00",
    "mergedCount": 0
   },
   {
    "id": "ssalmeok",
    "name": "쌀먹냥",
    "home": "https://ssalmeok.net/",
-   "count": 82,
+   "count": 89,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T18:23:53+09:00",
-   "mergedCount": 71
+   "fetchedAt": "2026-12-10T18:43:52+09:00",
+   "mergedCount": 77
   },
   {
    "id": "lalatap",
@@ -92,7 +92,7 @@
    "count": 12,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T18:23:53+09:00",
+   "fetchedAt": "2026-12-10T18:43:52+09:00",
    "mergedCount": 10
   },
   {
@@ -102,7 +102,7 @@
    "count": 135,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T18:23:53+09:00",
+   "fetchedAt": "2026-12-10T18:43:52+09:00",
    "mergedCount": 127
   },
   {
@@ -112,7 +112,7 @@
    "count": 293,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T18:23:53+09:00",
+   "fetchedAt": "2026-12-10T18:43:52+09:00",
    "mergedCount": 252
   },
   {
@@ -122,7 +122,7 @@
    "count": 48,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T18:23:53+09:00",
+   "fetchedAt": "2026-12-10T18:43:52+09:00",
    "mergedCount": 48
   },
   {
@@ -132,7 +132,7 @@
    "count": 30,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T18:23:53+09:00",
+   "fetchedAt": "2026-12-10T18:43:52+09:00",
    "mergedCount": 28
   },
   {
@@ -142,7 +142,7 @@
    "count": 22,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T18:23:53+09:00",
+   "fetchedAt": "2026-12-10T18:43:52+09:00",
    "mergedCount": 22
   },
   {
@@ -152,7 +152,7 @@
    "count": 31,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T18:23:53+09:00",
+   "fetchedAt": "2026-12-10T18:43:52+09:00",
    "mergedCount": 31
   },
   {
@@ -162,7 +162,7 @@
    "count": 21,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T18:23:53+09:00",
+   "fetchedAt": "2026-12-10T18:43:52+09:00",
    "mergedCount": 21
   },
   {
@@ -172,23 +172,23 @@
    "count": 82,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T18:23:53+09:00",
+   "fetchedAt": "2026-12-10T18:43:52+09:00",
    "mergedCount": 80
   }
  ],
  "counts": {
   "conditions": {
-   "direct": 333,
-   "login": 54,
+   "direct": 334,
+   "login": 58,
    "sns": 540,
    "identity": 10,
    "app": 5,
    "purchase": 6
   },
   "platforms": {
-   "자체사이트": 382,
+   "자체사이트": 383,
    "X(트위터)": 1,
-   "네이버폼": 105,
+   "네이버폼": 109,
    "인스타그램": 178,
    "유튜브": 31,
    "네이버블로그": 2,
@@ -202,8 +202,8 @@
   "sources": {
    "yeokdaega": 75,
    "rewardrank": 163,
-   "ddalkak": 119,
-   "ssalmeok": 71,
+   "ssalmeok": 77,
+   "ddalkak": 120,
    "eventro": 127,
    "dinnerqueen": 28,
    "sayview": 48,
@@ -211,15 +211,15 @@
    "hanpun": 34,
    "lalatap": 10,
    "allcon": 80,
-   "wevity": 22,
    "freeticket": 252,
+   "wevity": 22,
    "thinkcontest": 31
   }
  },
  "dropped": {
-  "noEntry": 73,
+  "noEntry": 70,
   "notice": 0,
-  "dupMerged": 218
+  "dupMerged": 221
  },
  "events": [
   {
@@ -340,7 +340,7 @@
    "platform": "x",
    "platformLabel": "X(트위터)",
    "requires": {
-    "login": false,
+    "login": true,
     "sns": true,
     "identity": false,
     "app": false,
@@ -355,14 +355,16 @@
    "entryUrl": "https://x.com/lovepcs21/status/2128720082046157242",
    "entryLabel": "공식 페이지에서 응모",
    "sources": [
-    "rewardrank"
+    "rewardrank",
+    "ssalmeok"
    ],
    "sourceNames": [
-    "리워드랭크"
+    "리워드랭크",
+    "쌀먹냥"
    ],
    "sourceUrl": "https://rewardrank.co.kr/events/event-27820bb4fea5e9bc5d7faaf4",
    "estMinutes": null,
-   "addedAt": null,
+   "addedAt": "2026-12-10",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -3086,26 +3088,21 @@
    "agentForbidden": false
   },
   {
-   "id": "b2f8dd0950",
-   "key": "naverform:BYruN0yTfDm",
-   "title": "상품 실은 퍼즐퀴즈 2026년 12월호",
-   "host": "충주시",
-   "category": "quiz",
-   "categoryLabel": "퀴즈",
-   "prize": "충주사랑 상품권 3만원",
-   "prizes": [
-    {
-     "name": "충주사랑 상품권 3만원",
-     "winners": null
-    }
-   ],
+   "id": "776c356e15",
+   "key": "url:kbedu.or.kr/event/2026/juvenile-support/index.html",
+   "title": "법무부 소년보호기관 인식개선&교직원 응원 이벤트",
+   "host": "교보교육재단",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "경품 공지 참고",
+   "prizes": [],
    "winners": null,
    "deadline": "2026-12-10",
-   "deadlineTime": "18:00",
+   "deadlineTime": "",
    "condition": "direct",
    "conditionLabel": "바로 참여",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
+   "platform": "own_site",
+   "platformLabel": "자체사이트",
    "requires": {
     "login": false,
     "sns": false,
@@ -3114,22 +3111,22 @@
     "captcha": false,
     "purchase": false
    },
-   "eligibility": "충주시민",
-   "region": "충북",
-   "subregion": "충주",
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://form.naver.com/response/BYruN0yTfDm",
+   "entryUrl": "https://kbedu.or.kr/event/2026/juvenile-support/index.html",
    "entryLabel": "바로 응모",
    "sources": [
-    "ddalkak"
+    "ssalmeok"
    ],
    "sourceNames": [
-    "딸깍"
+    "쌀먹냥"
    ],
-   "sourceUrl": "https://ddalkak.work/events/chungju-puzzle-quiz-2612",
-   "estMinutes": 8,
-   "addedAt": "2026-11-25",
+   "sourceUrl": "https://ssalmeok.net/e/20261210-644bda89dd/",
+   "estMinutes": null,
+   "addedAt": "2026-12-10",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -4691,6 +4688,49 @@
    "sourceUrl": "https://ddalkak.work/events/ltikorea-website-survey-2612",
    "estMinutes": 10,
    "addedAt": "2026-12-06",
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "b5771eb34d",
+   "key": "naverform:CpJdSPPzXES",
+   "title": "MAGAZINE KOICA 독자 만족도 조사",
+   "host": "KOICA",
+   "category": "vote",
+   "categoryLabel": "투표",
+   "prize": "경품 공지 참고",
+   "prizes": [],
+   "winners": 50,
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "condition": "login",
+   "conditionLabel": "로그인 필요",
+   "platform": "naver_form",
+   "platformLabel": "네이버폼",
+   "requires": {
+    "login": true,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://form.naver.com/response/CpJdSPPzXES",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "ssalmeok"
+   ],
+   "sourceNames": [
+    "쌀먹냥"
+   ],
+   "sourceUrl": "https://ssalmeok.net/e/20261211-755e36280b/",
+   "estMinutes": null,
+   "addedAt": "2026-12-10",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -6289,49 +6329,6 @@
    "agentForbidden": false
   },
   {
-   "id": "e6f2c0cc65",
-   "key": "url:wevity.com/?c=find&gbn=view&gp=3&gub=1&ix=112745&s=1",
-   "title": "2027 국립아시아문화전당재단 미디어아트 협력 전시 기관 공모 (접수 연장)",
-   "host": "국립아시아문화전당재단",
-   "category": "contest",
-   "categoryLabel": "공모전",
-   "prize": "상금·시상내역은 공모전 상세 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-11",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "own_site",
-   "platformLabel": "자체사이트",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "기타",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=112745",
-   "entryLabel": "공모전 보러 가기",
-   "sources": [
-    "wevity"
-   ],
-   "sourceNames": [
-    "위비티"
-   ],
-   "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=112745",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "9c3b48b9e9",
    "key": "url:contestkorea.com/sub/view.php?Txt_bcode=030110001&int_gbn=1&str_no=202611260001",
    "title": "2027년 사단법인 한국극작가협회 신춘문예",
@@ -6867,6 +6864,92 @@
    "sourceUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202608230007",
    "estMinutes": null,
    "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "38f7a19df1",
+   "key": "naverform:DvRt8UXwKUv",
+   "title": "예천군 호명읍 신도시 예비도로명 선호도 조사",
+   "host": "예천군",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "경품 공지 참고",
+   "prizes": [],
+   "winners": null,
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "condition": "login",
+   "conditionLabel": "로그인 필요",
+   "platform": "naver_form",
+   "platformLabel": "네이버폼",
+   "requires": {
+    "login": true,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "경북",
+   "subregion": "예천",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://form.naver.com/response/DvRt8UXwKUv",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "ssalmeok"
+   ],
+   "sourceNames": [
+    "쌀먹냥"
+   ],
+   "sourceUrl": "https://ssalmeok.net/e/20261211-b62860f488/",
+   "estMinutes": null,
+   "addedAt": "2026-12-10",
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "ff166d8e20",
+   "key": "naverform:C12N5pv94qW",
+   "title": "인천노동권익센터 안전보건웹페이지 낱말 찾기 이벤트",
+   "host": "인천노동권익센터",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "경품 공지 참고",
+   "prizes": [],
+   "winners": null,
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "condition": "login",
+   "conditionLabel": "로그인 필요",
+   "platform": "naver_form",
+   "platformLabel": "네이버폼",
+   "requires": {
+    "login": true,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://form.naver.com/response/C12N5pv94qW",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "ssalmeok"
+   ],
+   "sourceNames": [
+    "쌀먹냥"
+   ],
+   "sourceUrl": "https://ssalmeok.net/e/20261211-d394494f12/",
+   "estMinutes": null,
+   "addedAt": "2026-12-10",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -20897,6 +20980,54 @@
    "agentForbidden": false
   },
   {
+   "id": "fc74f10696",
+   "key": "naverform:I3sSDaSrDyj",
+   "title": "2026년 용인시청소년미래재단 고객 만족도 조사",
+   "host": "용인시청소년미래재단",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "기프티콘 (50명)",
+   "prizes": [
+    {
+     "name": "기프티콘",
+     "winners": 50
+    }
+   ],
+   "winners": 50,
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "naver_form",
+   "platformLabel": "네이버폼",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "용인시청소년미래재단 이용 청소년 및 지역주민",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://form.naver.com/response/I3sSDaSrDyj",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "ddalkak"
+   ],
+   "sourceNames": [
+    "딸깍"
+   ],
+   "sourceUrl": "https://ddalkak.work/events/yiyf-customer-survey-2612",
+   "estMinutes": 7,
+   "addedAt": "2026-12-06",
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "f8a4fda00f",
    "key": "insta:DgrKgFpn-Iz",
    "title": "경북개발공사 매입임대주택 입주수요조사 설문 이벤트",
@@ -24690,7 +24821,7 @@
   {
    "id": "493884a854",
    "key": "naverform:22WvoQk3zt6",
-   "title": "신년화두 사자성어 뽑고 음료쿠폰 1만원 받자 이벤트!!",
+   "title": "2027년 부천시 신년화두 사자성어 설문조사",
    "host": "부천시",
    "category": "survey",
    "categoryLabel": "설문",
@@ -24703,7 +24834,7 @@
    ],
    "winners": 50,
    "deadline": "2026-12-16",
-   "deadlineTime": "",
+   "deadlineTime": "18:00",
    "condition": "login",
    "conditionLabel": "로그인 필요",
    "platform": "naver_form",
@@ -24716,7 +24847,7 @@
     "captcha": false,
     "purchase": false
    },
-   "eligibility": "",
+   "eligibility": "부천시민",
    "region": "경기",
    "subregion": "부천",
    "trialType": "",
@@ -24724,14 +24855,16 @@
    "entryUrl": "https://form.naver.com/response/22WvoQk3zt6",
    "entryLabel": "바로 응모",
    "sources": [
+    "ddalkak",
     "eventro"
    ],
    "sourceNames": [
+    "딸깍",
     "이벤트로"
    ],
-   "sourceUrl": "https://www.instagram.com/p/DgooNVAD-5d/",
-   "estMinutes": null,
-   "addedAt": null,
+   "sourceUrl": "https://ddalkak.work/events/bucheon-new-year-idiom-vote-2612",
+   "estMinutes": 3,
+   "addedAt": "2026-12-08",
    "announcedAt": "2026-12-21",
    "agentForbidden": false
   },
@@ -37413,6 +37546,49 @@
    "agentForbidden": false
   },
   {
+   "id": "b8a6096c76",
+   "key": "naverform:4xuXAnzHhCB",
+   "title": "4분기 정책소통 혁신사례 대국민 심사",
+   "host": "12/23(수)",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "경품 공지 참고",
+   "prizes": [],
+   "winners": null,
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "condition": "login",
+   "conditionLabel": "로그인 필요",
+   "platform": "naver_form",
+   "platformLabel": "네이버폼",
+   "requires": {
+    "login": true,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://form.naver.com/response/4xuXAnzHhCB",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "ssalmeok"
+   ],
+   "sourceNames": [
+    "쌀먹냥"
+   ],
+   "sourceUrl": "https://ssalmeok.net/e/20261223-329f723abb/",
+   "estMinutes": null,
+   "addedAt": "2026-12-10",
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "64a1b4920b",
    "key": "insta:DgtPc2lHnWC",
    "title": "[정책소통K] 정책소통 우수사례 투표하고 갤럭시워치 타자",
@@ -41367,8 +41543,8 @@
    "agentForbidden": false
   },
   {
-   "id": "1a725865b8",
-   "key": "url:wevity.com/?c=find&gbn=view&gp=2&gub=1&ix=112785&s=1",
+   "id": "f2cc33cd35",
+   "key": "url:wevity.com/?c=find&gbn=view&gp=3&gub=1&ix=112785&s=1",
    "title": "봄날엔 Ai런 맛 어때 공모전",
    "host": "봄날엔",
    "category": "contest",
@@ -41400,7 +41576,7 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=112785",
+   "entryUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=112785",
    "entryLabel": "공모전 보러 가기",
    "sources": [
     "wevity",
@@ -41410,7 +41586,7 @@
     "위비티",
     "올콘"
    ],
-   "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=2&ix=112785",
+   "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=112785",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -44694,6 +44870,49 @@
     "올콘"
    ],
    "sourceUrl": "https://www.all-con.co.kr/view/contest/543426",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "025e938039",
+   "key": "url:wevity.com/?c=find&gbn=view&gp=3&gub=1&ix=112772&s=1",
+   "title": "[크리에이터클럽] 포트폴리오 뽐내기 챌린지",
+   "host": "크리에이터클럽",
+   "category": "contest",
+   "categoryLabel": "공모전",
+   "prize": "상금·시상내역은 공모전 상세 참고",
+   "prizes": [],
+   "winners": null,
+   "deadline": "2027-01-31",
+   "deadlineTime": "",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "own_site",
+   "platformLabel": "자체사이트",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "일반인, 대학생, 청소년",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=112772",
+   "entryLabel": "공모전 보러 가기",
+   "sources": [
+    "wevity"
+   ],
+   "sourceNames": [
+    "위비티"
+   ],
+   "sourceUrl": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&gp=3&ix=112772",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",

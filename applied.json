@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T18:23:54+09:00",
+ "generatedAt": "2026-12-10T18:43:53+09:00",
  "note": "경품응모_장부.csv 와 폼 ID/URL·제목이 일치하는 건. 프론트에서 '봇 응모됨' 배지로 표시한다.",
  "keys": [
   "gform:1FAIpQLSc7ycD1Yb1zHnl5GuYbiW6KVL06mAX2SVZ4D70yUKJUD-80Gw",
@@ -7,6 +7,7 @@
   "gform:1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA",
   "gform:1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA",
   "gform:1FAIpQLSc_EVUUFb5pUhrKFkz6pKbv0g1Dg4h7_xz_7MHA2tVs5-0TJA",
+  "gform:1FAIpQLSdDJ6G5o4CTGMZ3v6LUwUJxy-j00aia53tZBYPU5GaBe29pqg",
   "gform:1FAIpQLSdqTqo_GQz4CADQnh5cR4pBUVwlP1kuKjAthe4sMtpVUo36VQ",
   "gform:1FAIpQLSeIkD3V5T-uprDkvXF4M7tv5VPWASAT0B4fRRKrvSNQu6Vg5A",
   "gform:1FAIpQLSeKubMiPyOxp5IuHZ34MgHrk9Ll3_OfPcGmegdemxCMGgWGNg",
@@ -17,6 +18,7 @@
   "gform:1FAIpQLSfVcVA6Yd4877LqaArsSL-1pgCQaSXeMXyQk-kcSy-UgGfLXQ",
   "gform:1FAIpQLSflLZvX-zXHQs82d3N-oK6VuMgBxwcaDO9LFK77fenVpWHbWA",
   "gshort:1GY2c93x1FhA7T7d6",
+  "gshort:KynkpxTWBVYBaqUN9",
   "insta:DgY1xcPmNBa",
   "insta:DgY3vtWD2ZP",
   "insta:DgY7eg1mkmk",
@@ -53,6 +55,7 @@
   "naverform:AzVRgpv7cus",
   "naverform:BGZCjyRpt12",
   "naverform:BSVsqyqZKSG",
+  "naverform:C12N5pv94qW",
   "naverform:CYiHuJ1pbYW",
   "naverform:Cdtyap5QwEM",
   "naverform:CpaIiWRnHsP",
@@ -75,6 +78,7 @@
   "url:gsis.kwdi.re.kr/gsis/kr/event/EventView.html",
   "url:happyedu.moe.go.kr/happy/bbs/selectBoardList.do?bbsId=BBSMSTR_000000005200",
   "url:icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80",
+  "url:kbedu.or.kr/event/2026/juvenile-support/index.html",
   "url:koroad.or.kr/common/survey.do?surveyId=5641905b-da02-4468-9de8-1135b433972a",
   "url:nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
   "url:onlinepage.co.kr/2026_gknu_medical/",

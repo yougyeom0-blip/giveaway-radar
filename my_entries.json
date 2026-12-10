@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-10T18:24:14+09:00",
+ "generatedAt": "2026-12-10T18:43:54+09:00",
  "today": "2026-12-10",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 279,
+ "count": 282,
  "summary": {
-  "total": 279,
+  "total": 282,
   "won": 1,
   "lost": 8,
-  "wait": 270,
+  "wait": 273,
   "withAnnounce": 87,
   "announcePassed": 11
  },
@@ -720,6 +720,57 @@
   }
  },
  "entries": [
+  {
+   "no": 282,
+   "appliedAt": "2026-12-10",
+   "platform": "구글폼",
+   "title": "한국장학재단 유튜브 구독 이벤트",
+   "prize": "올리브영 1만원권 (50명)",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdDJ6G5o4CTGMZ3v6LUwUJxy-j00aia53tZBYPU5GaBe29pqg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "[계정 비공개]@gmail.com·@jangbagunirob 기재, 한국장학재단(@kosafvideo) 구독 후 구독중+프로필 캡처 첨부. '응답이 기록되었습니다' 확인(18:39)",
+   "keys": [
+    "gform:1FAIpQLSdDJ6G5o4CTGMZ3v6LUwUJxy-j00aia53tZBYPU5GaBe29pqg",
+    "title:한국장학재단유튜브구독"
+   ]
+  },
+  {
+   "no": 281,
+   "appliedAt": "2026-12-10",
+   "platform": "구글폼",
+   "title": "영천시 공식 유튜브 초성 퀴즈 이벤트",
+   "prize": "네이버페이 포인트 5천원 (40명 추첨)",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "url": "https://forms.gle/KynkpxTWBVYBaqUN9",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "초성 정답 '영천공설시장'. 별별영천 구독+감상 댓글(@jangbagunirob) 후 댓글·구독 캡처 2장 첨부 제출(9.4MB 이내). '응답이 기록되었습니다' 확인(18:36)",
+   "keys": [
+    "gshort:KynkpxTWBVYBaqUN9",
+    "title:영천시공식유튜브초성퀴즈"
+   ]
+  },
+  {
+   "no": 280,
+   "appliedAt": "2026-12-10",
+   "platform": "구글폼",
+   "title": "축산물품질평가원 홍보 만족도 조사 이벤트",
+   "prize": "투썸플레이스 5,000원권 (40명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "12문항 만족도(다음 페이지에서 개인정보 동의+휴대전화) 무로그인 제출. '응답이 기록되었습니다' 확인(18:34)",
+   "keys": [
+    "gform:1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA",
+    "title:축산물품질평가원홍보만족도조사"
+   ]
+  },
   {
    "no": 279,
    "appliedAt": "2026-12-10",
