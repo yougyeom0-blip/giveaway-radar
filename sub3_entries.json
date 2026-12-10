@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-10T14:45:00+09:00",
+  "generatedAt": "2026-12-10T15:15:31+09:00",
   "today": "2026-12-10",
   "source": "서브폰 3 장부",
-  "count": 50,
+  "count": 52,
   "summary": {
-    "total": 50,
+    "total": 52,
     "won": 0,
     "lost": 0,
-    "wait": 50,
-    "withAnnounce": 26,
+    "wait": 52,
+    "withAnnounce": 27,
     "announcePassed": 0
   },
   "byKey": {
@@ -261,6 +261,50 @@
       "announcedAt": ""
     },
     "title:창원문화재단 웹진 문화누리 12월호 오픈북 퀴즈 이벤트": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:instagram.com/p/DgqxhlkB7Lf": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:2027년예산속숨은낱말을찾아라": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSc8goGBeKU0Do0lSobbFzdbzOATMFvZ33Hljf4N_ypTdrP1rg": {
+      "result": "대기",
+      "announcedAt": "2026-12-17"
+    },
+    "url:instagram.com/p/DgojxxQDwFQ": {
+      "result": "대기",
+      "announcedAt": "2026-12-17"
+    },
+    "title:국립부산과학관SNS만족도조사": {
+      "result": "대기",
+      "announcedAt": "2026-12-17"
+    },
+    "url:instagram.com/p/Dgd6QwkufdK": {
+      "result": "대기",
+      "announcedAt": "2026-12-17"
+    },
+    "title:국산포도어워즈": {
+      "result": "대기",
+      "announcedAt": "2026-12-17"
+    },
+    "gform:1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ": {
+      "result": "대기",
+      "announcedAt": "2026-12-24"
+    },
+    "title:사학연금홍보성과측정종합설문조사": {
+      "result": "대기",
+      "announcedAt": "2026-12-24"
+    },
+    "url:nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:2026년12월재정퀴즈": {
       "result": "대기",
       "announcedAt": ""
     }
@@ -1084,6 +1128,40 @@
       "keys": [
         "url:instagram.com/p/Dgd6QwkufdK",
         "title:국산포도어워즈"
+      ]
+    },
+    {
+      "no": 51,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "2026년도 사학연금 홍보성과측정 종합 설문조사",
+      "prize": "투썸플레이스 아메리카노 R (300명 추첨)",
+      "deadline": "2026-12-16",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-24",
+      "note": "로그인 없이 열림, 일반국민 대상 5단계 설문 제출 확인(응답이 기록되었습니다).",
+      "keys": [
+        "gform:1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ",
+        "title:사학연금홍보성과측정종합설문조사"
+      ]
+    },
+    {
+      "no": 52,
+      "appliedAt": "2026-12-10",
+      "platform": "자체사이트",
+      "title": "2026년 12월 재정퀴즈 (유보통합 완성 목표 시점) - 국회예산정책처",
+      "prize": "모바일 문화상품권 (30명 추첨)",
+      "deadline": "2026-12-31",
+      "deadlineTime": "",
+      "url": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "로그인 없이 열림, 객관식 정답 제출 후 '응모가 완료되었습니다' 확인.",
+      "keys": [
+        "url:nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
+        "title:2026년12월재정퀴즈"
       ]
     }
   ]
