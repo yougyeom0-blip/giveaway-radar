@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-11T03:17:42+09:00",
+ "generatedAt": "2026-12-11T03:21:39+09:00",
  "today": "2026-12-11",
  "source": "서브폰 1 장부",
- "count": 38,
+ "count": 39,
  "summary": {
-  "total": 38,
+  "total": 39,
   "won": 0,
   "lost": 0,
-  "wait": 38,
+  "wait": 39,
   "withAnnounce": 8,
   "announcePassed": 0
  },
@@ -329,6 +329,14 @@
    "announcedAt": ""
   },
   "title:내 일상을 바꿔줄 나만의 AI 정부서비스 매칭 테스트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:imap.incheon.go.kr/sgp/ias/publicSrvy": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:인천광역시 공간정보 포털 아이맵(I-MAP) 서비스 이용 만족도 조사": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -982,6 +990,23 @@
    "keys": [
     "url:smore.im/quiz/8Uy2HmTFsA",
     "title:내 일상을 바꿔줄 나만의 AI 정부서비스 매칭 테스트"
+   ]
+  },
+  {
+   "no": 39,
+   "appliedAt": "2026-12-11",
+   "platform": "자체사이트",
+   "title": "인천광역시 공간정보 포털 아이맵(I-MAP) 서비스 이용 만족도 조사",
+   "prize": "커피 쿠폰 5,000원권 (50명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://imap.incheon.go.kr/sgp/ias/publicSrvy/start?srvySn=8",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "12문항 만족도·개선의견 제출(대상: 외부 시민)",
+   "keys": [
+    "url:imap.incheon.go.kr/sgp/ias/publicSrvy",
+    "title:인천광역시 공간정보 포털 아이맵(I-MAP) 서비스 이용 만족도 조사"
    ]
   }
  ]
