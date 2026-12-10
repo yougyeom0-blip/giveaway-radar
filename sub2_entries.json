@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-10T16:01:35+09:00",
+  "generatedAt": "2026-12-10T16:03:04+09:00",
   "today": "2026-12-10",
   "source": "서브폰 2 장부",
-  "count": 159,
+  "count": 160,
   "summary": {
-    "total": 159,
+    "total": 160,
     "won": 0,
     "lost": 0,
-    "wait": 159,
-    "withAnnounce": 89,
+    "wait": 160,
+    "withAnnounce": 90,
     "announcePassed": 0
   },
   "byKey": {
@@ -1460,6 +1460,14 @@
     "title:2026년 인천항만공사 대국민 웹서비스 고객만족도 설문": {
       "result": "대기",
       "announcedAt": "2026-12-17"
+    },
+    "url:koddi.or.kr/bbs/notice01_view.jsp?brdNum=7431033": {
+      "result": "대기",
+      "announcedAt": "2026-12-16"
+    },
+    "title:2026년 KODDI 통계 뉴스레터 독자 의견조사": {
+      "result": "대기",
+      "announcedAt": "2026-12-16"
     }
   },
   "entries": [
@@ -4193,6 +4201,23 @@
       "keys": [
         "url:icpa.or.kr/article/view.do?articleKey=33119&boardKey=213&menuKey=3988",
         "title:2026년 인천항만공사 대국민 웹서비스 고객만족도 설문"
+      ]
+    },
+    {
+      "no": 169,
+      "appliedAt": "2026-12-10",
+      "deadlineTime": "",
+      "title": "2026년 KODDI 통계 뉴스레터 독자 의견조사",
+      "prize": "모바일 상품권 1만원 상당 (80명 추첨)",
+      "deadline": "2026-12-13",
+      "platform": "자체사이트",
+      "url": "https://koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/9",
+      "announcedAt": "2026-12-16",
+      "note": "1~3호 만족도·디자인·주제·세부내용·전달방식·전반 만족도 10문항과 주관식 3건 응답, 독자 특성(30대·기타 소속) 기재 후 제출. '설문응답이 정상적으로 처리되었습니다' 확인, 당첨자는 12/16 문자 발송",
+      "result": "대기",
+      "keys": [
+        "url:koddi.or.kr/bbs/notice01_view.jsp?brdNum=7431033",
+        "title:2026년 KODDI 통계 뉴스레터 독자 의견조사"
       ]
     }
   ]
