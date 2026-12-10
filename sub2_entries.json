@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-10T18:10:00+09:00",
+ "generatedAt": "2026-12-10T15:39:54+09:00",
  "today": "2026-12-10",
  "source": "서브폰 2 장부",
- "count": 146,
+ "count": 152,
  "summary": {
-  "total": 146,
+  "total": 152,
   "won": 0,
   "lost": 0,
-  "wait": 146,
-  "withAnnounce": 85,
+  "wait": 152,
+  "withAnnounce": 87,
   "announcePassed": 0
  },
  "byKey": {
@@ -1358,6 +1358,54 @@
    "announcedAt": ""
   },
   "title:착한가격업소및홈페이지이용자만족도설문조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSfVcVA6Yd4877LqaArsSL-1pgCQaSXeMXyQk-kcSy-UgGfLXQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:사이언스올 이용 만족도 조사 EVENT": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "gform:1FAIpQLSemSDzY1GFbo3J_rYDMMdRBLZ3jE5WOVeQMsaG8Js6JY516Cw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026 사이언스올 새해 인사말 어드벤트 EVENT": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gshort:6CZtzFapZyGz9J2F9": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSey_btM-DP7u3s5T0sfP2WvnsE_k23tN0fKtJIqnqCCLwKI8w": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:한국화학연구원 인스타그램 팔로워 1만 명 돌파 기념 만족도·선호도 조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "naverform:GDesoNMFXyw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:발명특허웹진 499호 OX 퀴즈 이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:2rNJYMu5rWz": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:마포문화재단 뉴스레터 MACZINE 구독 이벤트": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -3872,6 +3920,108 @@
    "keys": [
     "gshort:ZUA4nJT8RPz4Vvo28",
     "title:착한가격업소및홈페이지이용자만족도설문조사"
+   ]
+  },
+  {
+   "no": 156,
+   "appliedAt": "2026-12-10",
+   "deadlineTime": "",
+   "title": "사이언스올 이용 만족도 조사 EVENT (성인용)",
+   "prize": "네이버페이 2만원권(성실응답 10명)·5천원권(200명)",
+   "deadline": "2026-12-13",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfVcVA6Yd4877LqaArsSL-1pgCQaSXeMXyQk-kcSy-UgGfLXQ/viewform",
+   "announcedAt": "2026-12-16",
+   "note": "성별·연령·거주지역·직업군, 인지 경로·이용 빈도, 만족도 10문항, 주관식 2건 작성 후 5단계 제출(응답 기록 확인)",
+   "result": "대기",
+   "keys": [
+    "gform:1FAIpQLSfVcVA6Yd4877LqaArsSL-1pgCQaSXeMXyQk-kcSy-UgGfLXQ",
+    "title:사이언스올 이용 만족도 조사 EVENT"
+   ]
+  },
+  {
+   "no": 157,
+   "appliedAt": "2026-12-10",
+   "deadlineTime": "",
+   "title": "2026 사이언스올 새해 인사말 어드벤트 EVENT",
+   "prize": "경품 공지 참고(100명)",
+   "deadline": "2026-12-31",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSemSDzY1GFbo3J_rYDMMdRBLZ3jE5WOVeQMsaG8Js6JY516Cw/viewform",
+   "announcedAt": "",
+   "note": "숨은 퀴즈 2문항(① 별 ② 무지개) 정답 제출, 응답 기록 확인. 발표 일정 미공지(사이언스올 공지·개별 안내 확인)",
+   "result": "대기",
+   "keys": [
+    "gform:1FAIpQLSemSDzY1GFbo3J_rYDMMdRBLZ3jE5WOVeQMsaG8Js6JY516Cw",
+    "title:2026 사이언스올 새해 인사말 어드벤트 EVENT"
+   ]
+  },
+  {
+   "no": 158,
+   "appliedAt": "2026-12-10",
+   "deadlineTime": "",
+   "title": "KOFICE NOW 12월호 퀴즈 이벤트",
+   "prize": "배달의민족 1만원권(5명)·투썸플레이스 5천원권(10명)",
+   "deadline": "2026-12-18",
+   "platform": "구글폼",
+   "url": "https://forms.gle/6CZtzFapZyGz9J2F9",
+   "announcedAt": "",
+   "note": "정답 '남극 운석'(트렁크씨어터프로젝트 인터뷰) 제출, 뉴스레터 구독 이메일 기재, 참여 감사 화면 확인. 12월 중 개별 안내",
+   "result": "대기",
+   "keys": [
+    "gshort:6CZtzFapZyGz9J2F9",
+    "gform:1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg"
+   ]
+  },
+  {
+   "no": 159,
+   "appliedAt": "2026-12-10",
+   "deadlineTime": "",
+   "title": "한국화학연구원 인스타그램 팔로워 1만 명 돌파 기념 만족도·선호도 조사",
+   "prize": "올리브영 1만원권(30명)",
+   "deadline": "2026-12-13",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSey_btM-DP7u3s5T0sfP2WvnsE_k23tN0fKtJIqnqCCLwKI8w/viewform",
+   "announcedAt": "2026-12-17",
+   "note": "인스타 팔로우·유튜브 구독 인증샷 첨부, 8문항 설문·한 줄 축하 문구 작성, 응답 기록 확인",
+   "result": "대기",
+   "keys": [
+    "gform:1FAIpQLSey_btM-DP7u3s5T0sfP2WvnsE_k23tN0fKtJIqnqCCLwKI8w",
+    "title:한국화학연구원 인스타그램 팔로워 1만 명 돌파 기념 만족도·선호도 조사"
+   ]
+  },
+  {
+   "no": 160,
+   "appliedAt": "2026-12-10",
+   "deadlineTime": "",
+   "title": "발명특허웹진 499호 OX 퀴즈 이벤트",
+   "prize": "신세계상품권 1만원 모바일쿠폰 (4명 추첨)",
+   "deadline": "2026-12-15",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/GDesoNMFXyw",
+   "announcedAt": "",
+   "note": "OX 정답 X(도마뱀붙이는 접착제가 아닌 발바닥 미세구조로 부착) 제출, '답변이 제출되었습니다' 확인. 500호 웹진 공지·개별 문자 확인",
+   "result": "대기",
+   "keys": [
+    "naverform:GDesoNMFXyw",
+    "title:발명특허웹진 499호 OX 퀴즈 이벤트"
+   ]
+  },
+  {
+   "no": 161,
+   "appliedAt": "2026-12-10",
+   "deadlineTime": "",
+   "title": "마포문화재단 뉴스레터 MACZINE 구독 이벤트",
+   "prize": "투썸플레이스 스초생 홀케이크 모바일쿠폰 (3명 추첨)",
+   "deadline": "2026-12-13",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/2rNJYMu5rWz",
+   "announcedAt": "",
+   "note": "인스타 팔로우·이벤트 게시물 좋아요 완료, 뉴스레터 구독 신청(신청 완료 팝업 확인) 후 폼 제출. 별도 발표 없이 12월 셋째 주 당첨자 개별 쿠폰 발송",
+   "result": "대기",
+   "keys": [
+    "naverform:2rNJYMu5rWz",
+    "title:마포문화재단 뉴스레터 MACZINE 구독 이벤트"
    ]
   }
  ]
