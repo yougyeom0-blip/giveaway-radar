@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-11T03:38:07+09:00",
+ "generatedAt": "2026-12-11T09:25:00+09:00",
  "today": "2026-12-11",
  "source": "서브폰 1 장부",
- "count": 45,
+ "count": 49,
  "summary": {
-  "total": 45,
+  "total": 49,
   "won": 0,
   "lost": 0,
-  "wait": 45,
+  "wait": 49,
   "withAnnounce": 12,
   "announcePassed": 0
  },
@@ -401,6 +401,54 @@
    "announcedAt": ""
   },
   "title:괴산군 농어촌 기본소득 시범사업 최종선정기념 축하댓글 이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:I9wrveCUrHM": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:m.site.naver.com/2myfa": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DguJ3UNE_fZ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:국가기록원 기록 속 정답찾기 이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSf1EU5YdXhZWMXT_zQIxj8r6oDS4hhTT6un2yUAGxaL-x68Pw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:campaign.daum-kg.net/2028g20incheon/index_new.html": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2028 G20 정상회의 인천 유치 응원 서명": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:6U9YIulcjGH": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:naver.me/FsoLmcMg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:국가보훈부 온라인 채널 만족도 조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:10news.kofst.or.kr/vote/vote.asp": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026 올해 10대 뉴스 투표": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -1178,6 +1226,78 @@
    ],
    "appliedAt": "2026-12-11",
    "no": 45
+  },
+  {
+   "no": 46,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "기록 속 정답찾기 이벤트 및 국가기록포털 사용자 만족도 조사 (국가기록원)",
+   "prize": "커피 쿠폰 10,000원 상당 (120명 추첨)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/I9wrveCUrHM",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "퀴즈 2문항(유관순 열사 1919년 1심 징역 5년 / 2005년 자기컵 갖기 운동) + 만족도 5점·개선의견 제출, 네이버폼 '제출' 완료 화면 확인. 국가기록원 인스타 게시물(DguJ3UNE_fZ)의 QR 단축링크 m.site.naver.com/2myfa 경유",
+   "keys": [
+    "naverform:I9wrveCUrHM",
+    "url:m.site.naver.com/2myfa",
+    "insta:DguJ3UNE_fZ",
+    "title:국가기록원 기록 속 정답찾기 이벤트"
+   ]
+  },
+  {
+   "no": 47,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "2028 G20 정상회의 인천 유치 지지 온라인 서명운동",
+   "prize": "신세계상품권 3만원(20명)·메가커피 아메리카노(200명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSf1EU5YdXhZWMXT_zQIxj8r6oDS4hhTT6un2yUAGxaL-x68Pw/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "성명·거주지역·동의 제출, \"응답이 기록되었습니다\" 확인. Daum 공익캠페인 페이지 내 서명 팝업은 iframe 입력이 막혀 폼 직접 URL로 제출",
+   "keys": [
+    "gform:1FAIpQLSf1EU5YdXhZWMXT_zQIxj8r6oDS4hhTT6un2yUAGxaL-x68Pw",
+    "url:campaign.daum-kg.net/2028g20incheon/index_new.html",
+    "title:2028 G20 정상회의 인천 유치 응원 서명"
+   ]
+  },
+  {
+   "no": 48,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "국가보훈부 온라인 채널 만족도 조사",
+   "prize": "네이버페이 포인트 (70명 추첨)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/6U9YIulcjGH",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "6단계 설문(이용 채널·만족도 전 항목 5점·재방문 의향 5점·주관식 2건) 제출 확인. 단축링크 naver.me/FsoLmcMg → 폼 ID 6U9YIulcjGH 대조",
+   "keys": [
+    "naverform:6U9YIulcjGH",
+    "url:naver.me/FsoLmcMg",
+    "title:국가보훈부 온라인 채널 만족도 조사"
+   ]
+  },
+  {
+   "no": 49,
+   "appliedAt": "2026-12-11",
+   "platform": "자체사이트",
+   "title": "2026 올해 10대 뉴스 투표 (한국과학기술단체총연합회)",
+   "prize": "스타벅스 커피 쿠폰(250명)·갤럭시 Z 폴드8 등",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://10news.kofst.or.kr/vote/vote.asp",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "일반 국민 투표로 연구개발 성과 7건·이슈 3건 선택 후 이름·이메일·휴대전화 제출. 제출 직후 \"이미 투표를 마치셨습니다\" 안내가 떠 기록 여부 불확실(같은 IP에서 먼저 투표했을 가능성)",
+   "keys": [
+    "url:10news.kofst.or.kr/vote/vote.asp",
+    "title:2026 올해 10대 뉴스 투표"
+   ]
   }
  ]
 }
