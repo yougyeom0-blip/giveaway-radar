@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-11T00:05:10+09:00",
+ "generatedAt": "2026-12-11T02:14:36+09:00",
  "today": "2026-12-11",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 314,
+ "count": 318,
  "summary": {
-  "total": 314,
+  "total": 318,
   "won": 1,
   "lost": 8,
-  "wait": 305,
+  "wait": 309,
   "withAnnounce": 88,
   "announcePassed": 12
  },
@@ -728,6 +728,74 @@
   }
  },
  "entries": [
+  {
+   "no": 318,
+   "appliedAt": "2026-12-11",
+   "platform": "인스타그램+유튜브",
+   "title": "독도 SNS 만족도 조사하고 메가커피 받자 이벤트(독도재단)",
+   "prize": "메가MGC커피 모바일 금액권 1만원 (45명)",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DghT9gcoxvz/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "인스타 팔로우·좋아요·댓글, 유튜브 K-독도 구독 완료([계정 비공개]). 인증 네이버폼(naver.me/FWT5SyG0→33qAuzntQq6)은 네이버 로그인 벽",
+   "keys": [
+    "insta:DghT9gcoxvz",
+    "title:독도sns만족도조사하고메가커피받자"
+   ]
+  },
+  {
+   "no": 317,
+   "appliedAt": "2026-12-11",
+   "platform": "인스타그램",
+   "title": "대덕구 연말 덕담 댓글 이벤트(대전 대덕구)",
+   "prize": "배달의민족 상품권 1만원 상당 (150명)",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgORLKNk47u/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@daedeokgu 팔로우·좋아요·덕담 댓글 게시([계정 비공개]). 인증 네이버폼은 n[계정 비공개] 로그인 벽으로 미제출",
+   "keys": [
+    "insta:DgORLKNk47u",
+    "title:대덕구연말덕담댓글"
+   ]
+  },
+  {
+   "no": 316,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "제주시 공식 SNS 채널 구독 이벤트",
+   "prize": "쿠팡이츠 30,000원 상품권 (50명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://forms.gle/2SkwRvRa6yZtLYPQA",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "인스타 @wowjejusi 팔로우 + 유튜브 @wowjejusi 구독 후 인증샷 2장 업로드. 인스타 [계정 비공개]·유튜브 @장바구니털이범·응모자·***-****-**** → \"응답이 기록되었습니다\" 확인(03:07)",
+   "keys": [
+    "gshort:2SkwRvRa6yZtLYPQA",
+    "title:제주시공식sns채널구독"
+   ]
+  },
+  {
+   "no": 315,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "2025-2026 한국관광100선 스탬프투어 만족도 조사",
+   "prize": "메가커피 아이스 아메리카노 (100명 추첨)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeUNkD9gO7vkCCFcJJbGZzTHwIXVNhwfmJSOCSdnb4iTPGQEw/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구글폼 2페이지 무로그인·무회원. 8월 이후 참여·SNS/블로그로 인지·7점척도 보통~만족·개선점 특별히 없음 → \"응답이 기록되었습니다\" 확인(02:35)",
+   "keys": [
+    "gform:1FAIpQLSeUNkD9gO7vkCCFcJJbGZzTHwIXVNhwfmJSOCSdnb4iTPGQEw",
+    "title:2026한국관광100선스탬프투어만족도조사"
+   ]
+  },
   {
    "no": 314,
    "appliedAt": "2026-12-10",
