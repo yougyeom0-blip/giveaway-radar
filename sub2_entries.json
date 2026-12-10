@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-10T10:55:00+09:00",
+ "generatedAt": "2026-12-10T11:30:00+09:00",
  "today": "2026-12-10",
  "source": "서브폰 2 장부",
- "count": 109,
+ "count": 118,
  "summary": {
-  "total": 109,
+  "total": 118,
   "won": 0,
   "lost": 0,
-  "wait": 109,
-  "withAnnounce": 68,
+  "wait": 118,
+  "withAnnounce": 76,
   "announcePassed": 0
  },
  "byKey": {
@@ -1056,6 +1056,94 @@
   "url:form.naver.com/response/Byo3Xu8s95J": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "naverform:1VCSGtcymOf": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:form.naver.com/response/1VCSGtcymOf": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:하남시연말이벤트2026년올해가장반짝였던순간은": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgYk4Ikkw8C": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "url:instagram.com/p/DgYk4Ikkw8C": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:유성구유튜브수상기념응원댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "insta:Dgexd3OEh0a": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "url:instagram.com/p/Dgexd3OEh0a": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:울산병원개원영상댓글로배민상품권받자이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "url:youtube.com/watch?v=STttak8vLHw": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:골프존차이나오픈기대평남기고상품권받자이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "url:youtube.com/watch?v=7N-Y9rr2R-Q": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:가장좋아하는김치남기고아메리카노받자이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "url:youtube.com/watch?v=eyBMer5CncU": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  },
+  "title:모비템12월영상댓글": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  },
+  "url:youtube.com/watch?v=MdpKv1Ubxq4": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:영상시청소감작성하고뮤지컬티켓받자이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "naverform:Cl5CfilmSpw": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "url:form.naver.com/response/Cl5CfilmSpw": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "title:국가인권위원회이주인권12월초성퀴즈이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "url:youtube.com/watch?v=tGHdGJSvezg": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:나만의음식조합레시피댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
   }
  },
  "entries": [
@@ -2893,7 +2981,7 @@
    "platform": "네이버폼",
    "url": "https://form.naver.com/response/HfXAwZO26YN",
    "announcedAt": "",
-   "note": "영상 시청 소감 설문 제출 완료(이벤트 게시물 '참여완료' 댓글 인증은 미완료)",
+   "note": "영상 시청 소감 설문 제출 완료 + 이벤트 게시물에 '참여완료' 댓글 게시(12/10)",
    "keys": [
     "naverform:HfXAwZO26YN",
     "url:form.naver.com/response/HfXAwZO26YN",
@@ -2934,6 +3022,163 @@
     "naverform:Byo3Xu8s95J",
     "url:form.naver.com/response/Byo3Xu8s95J",
     "title:부여군이번11월부여어때공모전투표이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 119,
+   "appliedAt": "2026-12-10",
+   "title": "하남시 연말 이벤트 2026년 올해 가장 반짝였던 순간은?",
+   "prize": "메가커피 기프티콘 2,000원권 (80명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "12:00",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/1VCSGtcymOf",
+   "announcedAt": "",
+   "note": "인스타 팔로우·댓글 완료. 네이버폼은 이전 제출분으로 '이미 참여한 설문' 확인(1회 응모·수정 불가)",
+   "keys": [
+    "naverform:1VCSGtcymOf",
+    "url:form.naver.com/response/1VCSGtcymOf",
+    "title:하남시연말이벤트2026년올해가장반짝였던순간은"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 120,
+   "appliedAt": "2026-12-10",
+   "title": "유성구 유튜브 수상 기념 응원 댓글 이벤트",
+   "prize": "투썸 스초생 (10명), 메가커피 아메리카노 (200명)",
+   "deadline": "2026-12-11",
+   "deadlineTime": "23:59",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgYk4Ikkw8C",
+   "announcedAt": "2026-12-18",
+   "note": "유튜브 구독 후 브랜딩 영상에 응원 댓글 기존 게시분 확인, 구독 화면·댓글 화면 캡처 2장을 네이버폼 기존 응답에 추가해 제출",
+   "keys": [
+    "insta:DgYk4Ikkw8C",
+    "url:instagram.com/p/DgYk4Ikkw8C",
+    "title:유성구유튜브수상기념응원댓글이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 121,
+   "appliedAt": "2026-12-10",
+   "title": "울산병원 개원영상 댓글로 배민상품권 받자 이벤트!!",
+   "prize": "배달의민족 상품권 5천원권 (50명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgexd3OEh0a/",
+   "announcedAt": "2026-12-17",
+   "note": "유튜브 구독·좋아요·축하 댓글 기존 게시분 확인, 인증샷 첨부 네이버폼은 이전 제출분으로 '이미 참여한 설문' 확인(수정 불가)",
+   "keys": [
+    "insta:Dgexd3OEh0a",
+    "url:instagram.com/p/Dgexd3OEh0a",
+    "title:울산병원개원영상댓글로배민상품권받자이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 122,
+   "appliedAt": "2026-12-10",
+   "title": "골프존 차이나 오픈 기대평 남기고 상품권 받자 이벤트!!",
+   "prize": "커피상품권 1만원 (10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=STttak8vLHw",
+   "announcedAt": "2026-12-18",
+   "note": "유튜브 구독·좋아요·대회 기대평 댓글 게시",
+   "keys": [
+    "url:youtube.com/watch?v=STttak8vLHw",
+    "title:골프존차이나오픈기대평남기고상품권받자이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 123,
+   "appliedAt": "2026-12-10",
+   "title": "가장 좋아하는 김치 남기고 아메리카노 받자 이벤트!!",
+   "prize": "메가MGC커피 아메리카노 (10명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=7N-Y9rr2R-Q",
+   "announcedAt": "2026-12-21",
+   "note": "유튜브 구독·좋아요·좋아하는 김치(겉절이) 댓글 게시",
+   "keys": [
+    "url:youtube.com/watch?v=7N-Y9rr2R-Q",
+    "title:가장좋아하는김치남기고아메리카노받자이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 124,
+   "appliedAt": "2026-12-10",
+   "title": "모비템 12월 영상 댓글",
+   "prize": "네이버페이 1만원권 (10명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=eyBMer5CncU",
+   "announcedAt": "2027-01-08",
+   "note": "유튜브 구독·좋아요·영상 소감 댓글 게시",
+   "keys": [
+    "url:youtube.com/watch?v=eyBMer5CncU",
+    "title:모비템12월영상댓글"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 125,
+   "appliedAt": "2026-12-10",
+   "title": "영상 시청 소감 작성하고 뮤지컬 티켓 받자 이벤트!!",
+   "prize": "뮤지컬 레베카 티켓 (10명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=MdpKv1Ubxq4",
+   "announcedAt": "2026-12-21",
+   "note": "유튜브 구독·좋아요·낭독 영상 소감 댓글 게시",
+   "keys": [
+    "url:youtube.com/watch?v=MdpKv1Ubxq4",
+    "title:영상시청소감작성하고뮤지컬티켓받자이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 126,
+   "appliedAt": "2026-12-10",
+   "title": "국가인권위원회 이주인권 12월 초성퀴즈 이벤트",
+   "prize": "보조배터리+인권이 인형키링 (5명) / 텀블러+인권이 인형키링 (5명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "23:30",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/Cl5CfilmSpw",
+   "announcedAt": "2026-12-14",
+   "note": "인스타 팔로우·좋아요 후 네이버폼에 초성퀴즈 정답 '이주민'과 인적사항·주소 입력해 제출 완료",
+   "keys": [
+    "naverform:Cl5CfilmSpw",
+    "url:form.naver.com/response/Cl5CfilmSpw",
+    "title:국가인권위원회이주인권12월초성퀴즈이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 127,
+   "appliedAt": "2026-12-10",
+   "title": "나만의 음식 조합 레시피 댓글",
+   "prize": "이마티콘 3만원권 (10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=tGHdGJSvezg",
+   "announcedAt": "2026-12-18",
+   "note": "유튜브 구독·좋아요·음식 조합 레시피 댓글 게시",
+   "keys": [
+    "url:youtube.com/watch?v=tGHdGJSvezg",
+    "title:나만의음식조합레시피댓글"
    ],
    "result": "대기"
   }
