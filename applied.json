@@ -1,8 +1,10 @@
 {
- "generatedAt": "2026-12-10T17:15:03+09:00",
+ "generatedAt": "2026-12-10T18:15:10+09:00",
  "note": "경품응모_장부.csv 와 폼 ID/URL·제목이 일치하는 건. 프론트에서 '봇 응모됨' 배지로 표시한다.",
  "keys": [
+  "gform:1FAIpQLSc7ycD1Yb1zHnl5GuYbiW6KVL06mAX2SVZ4D70yUKJUD-80Gw",
   "gform:1FAIpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q",
+  "gform:1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA",
   "gform:1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA",
   "gform:1FAIpQLSc_EVUUFb5pUhrKFkz6pKbv0g1Dg4h7_xz_7MHA2tVs5-0TJA",
   "gform:1FAIpQLSdqTqo_GQz4CADQnh5cR4pBUVwlP1kuKjAthe4sMtpVUo36VQ",
@@ -23,7 +25,6 @@
   "insta:Dgo8c1iPsyH",
   "insta:DgoF26aIYe7",
   "insta:DgoXKjnE-TC",
-  "insta:DgtLqv9z4v5",
   "insta:DgtVm8YjuIt",
   "naverform:1tZa592W8al",
   "naverform:1zoq55zrvGV",
@@ -66,6 +67,9 @@
   "url:seocho.go.kr/site/seocho/ex/poll/PollUserFForm.do?plIdx=PL00000248&searchType=V",
   "url:srv.sthp.kr/survey/20260453/",
   "url:yangcheon.go.kr/site/yangcheon/ex/poll/PollUserFForm.do?plIdx=PL00000282",
-  "url:yeonje.go.kr/inews/quiz.do?mId=0904000000"
+  "url:yeonje.go.kr/inews/quiz.do?mId=0904000000",
+  "url:youtube.com/watch?v=KrGLaHtwylI",
+  "url:youtube.com/watch?v=sjOfsKna_VQ",
+  "url:youtube.com/watch?v=zjDCpLwfqQA"
  ]
 }
