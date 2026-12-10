@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-10T16:06:38+09:00",
+ "generatedAt": "2026-12-10T17:15:04+09:00",
  "today": "2026-12-10",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 252,
+ "count": 253,
  "summary": {
-  "total": 252,
+  "total": 253,
   "won": 1,
   "lost": 1,
-  "wait": 250,
+  "wait": 251,
   "withAnnounce": 64,
   "announcePassed": 16
  },
@@ -536,6 +536,23 @@
   }
  },
  "entries": [
+  {
+   "no": 253,
+   "appliedAt": "2026-12-10",
+   "platform": "구글폼",
+   "title": "2026 한국잡월드 누리집 만족도 조사",
+   "prize": "올리브영 모바일상품권 2만원권 30명 추첨",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "4페이지 15문항. 1누리집 회원 아님 2거의 방문하지 않음(사실대로) 3포털 검색 유입 4스마트폰 5기타(기관정보 이용) 6보통 7메뉴 구조 개선 의견 작성 8보통 9예약 단계 개선 의견 10만족 11보통 12일정·대상 연령 달력형 안내 제안 13진로체험 프로그램 들어본 적 없음 14기후변화·AI의 일상화 선택 / 거주지역 그 외 기타지역·직업 기타(일반인/직장인)·30대·남자 / 개인정보 동의·응모자·***-****-**** → \"참여해주셔서 감사합니다\" 확인(17:4x). 발표 미확인",
+   "keys": [
+    "gform:1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg",
+    "title:한국잡월드누리집만족도조사"
+   ]
+  },
   {
    "no": 252,
    "appliedAt": "2026-12-10",
