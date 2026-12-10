@@ -4,10 +4,10 @@
  "source": "서브폰 3 장부",
  "count": 70,
  "summary": {
-  "total": 72,
+  "total": 73,
   "won": 0,
   "lost": 0,
-  "wait": 72,
+  "wait": 73,
   "withAnnounce": 38,
   "announcePassed": 1
  },
@@ -1522,6 +1522,23 @@
     "url:tfood.go.kr/tfweb/ncs/ncs104View.do?boardSeq=29966",
     "url:form.naver.com/response/HrPu3fyxJx1",
     "url:naver.me/F93CBfZg"
+   ]
+  },
+  {
+   "no": 73,
+   "appliedAt": "2026-12-10",
+   "platform": "자체웹폼",
+   "title": "2026년 양천구를 빛낸 10대 뉴스 투표",
+   "prize": "모바일 상품권 (200명 추첨)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "00:00",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/poll/PollUserFForm.do?plIdx=PL00000282",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "로그인 없이 제출 완료('정상 처리 되었습니다' alert 확인). 거주동 '기타'(타지역), 30대·남성, 뉴스 5개 선택, 문자알림 미신청, 개인정보 동의. 당첨자는 문자로 개별 통지.",
+   "keys": [
+    "url:yangcheon.go.kr/site/yangcheon/ex/poll/PollUserFForm.do?plIdx=PL00000282",
+    "title:양천구 10대 뉴스 투표 2026"
    ]
   }
  ]
