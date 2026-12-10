@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-11T03:05:51+09:00",
+ "generatedAt": "2026-12-11T03:09:05+09:00",
  "today": "2026-12-11",
  "source": "서브폰 1 장부",
- "count": 34,
+ "count": 36,
  "summary": {
-  "total": 34,
+  "total": 36,
   "won": 0,
   "lost": 0,
-  "wait": 34,
-  "withAnnounce": 7,
+  "wait": 36,
+  "withAnnounce": 8,
   "announcePassed": 0
  },
  "byKey": {
@@ -299,6 +299,22 @@
   "title:구리시 2026 크리스마스 기념 이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-24"
+  },
+  "naverform:F4WAPuqiNFq": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026년 2차 한국원자력환경공단 누리집 만족도 조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSeN08m4KT2LfEyfVl1Kzh1ZXO_IB5xIb0NqlRDASOB8A2W3bw": {
+   "result": "대기",
+   "announcedAt": "2027-01-11"
+  },
+  "title:남녀공학 전환 제주중앙여중 교명 공모": {
+   "result": "대기",
+   "announcedAt": "2027-01-11"
   }
  },
  "entries": [
@@ -883,6 +899,40 @@
     "title:구리시 2026 크리스마스 기념 이벤트"
    ],
    "no": 34
+  },
+  {
+   "no": 35,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "2026년 2차 한국원자력환경공단 누리집(홈페이지) 만족도 조사",
+   "prize": "투썸플레이스 아메리카노 (100명 추첨)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/F4WAPuqiNFq",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "만족도 9문항·개선의견 제출",
+   "keys": [
+    "naverform:F4WAPuqiNFq",
+    "title:2026년 2차 한국원자력환경공단 누리집 만족도 조사"
+   ]
+  },
+  {
+   "no": 36,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "남녀공학 전환 제주중앙여중 교명 공모",
+   "prize": "최우수 50만원 외 (6명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeN08m4KT2LfEyfVl1Kzh1ZXO_IB5xIb0NqlRDASOB8A2W3bw/viewform",
+   "result": "대기",
+   "announcedAt": "2027-01-11",
+   "note": "교명 '제주어울중학교' 제안·사유 작성",
+   "keys": [
+    "gform:1FAIpQLSeN08m4KT2LfEyfVl1Kzh1ZXO_IB5xIb0NqlRDASOB8A2W3bw",
+    "title:남녀공학 전환 제주중앙여중 교명 공모"
+   ]
   }
  ]
 }
