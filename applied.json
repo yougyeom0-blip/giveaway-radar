@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T21:57:03+09:00",
+ "generatedAt": "2026-12-10T21:59:26+09:00",
  "note": "경품응모_장부.csv 와 폼 ID/URL·제목이 일치하는 건. 프론트에서 '봇 응모됨' 배지로 표시한다.",
  "keys": [
   "gform:1FAIpQLSc7ycD1Yb1zHnl5GuYbiW6KVL06mAX2SVZ4D70yUKJUD-80Gw",
@@ -7,7 +7,6 @@
   "gform:1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA",
   "gform:1FAIpQLSc_EVUUFb5pUhrKFkz6pKbv0g1Dg4h7_xz_7MHA2tVs5-0TJA",
   "gform:1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ",
-  "gform:1FAIpQLSd2ab50veCTuf3-8SYUBzAz1A49ffgzQn5HGDUxULo2ZoqAMQ",
   "gform:1FAIpQLSdDJ6G5o4CTGMZ3v6LUwUJxy-j00aia53tZBYPU5GaBe29pqg",
   "gform:1FAIpQLSdqTqo_GQz4CADQnh5cR4pBUVwlP1kuKjAthe4sMtpVUo36VQ",
   "gform:1FAIpQLSeIkD3V5T-uprDkvXF4M7tv5VPWASAT0B4fRRKrvSNQu6Vg5A",
@@ -69,6 +68,7 @@
   "naverform:EE1e4WI3qrd",
   "naverform:EJiIF4QygiX",
   "naverform:FaJ2txDa0Ob",
+  "naverform:I3sSDaSrDyj",
   "naverform:IZ8cP0959uD",
   "naverform:IfCtMkjYoPs",
   "naverform:JNGZ0eABOxH",
