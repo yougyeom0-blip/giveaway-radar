@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-10T18:20:00+09:00",
+  "generatedAt": "2026-12-10T18:32:00+09:00",
   "today": "2026-12-10",
   "source": "서브폰 2 장부",
-  "count": 173,
+  "count": 174,
   "summary": {
-    "total": 173,
+    "total": 174,
     "won": 0,
     "lost": 0,
-    "wait": 173,
-    "withAnnounce": 93,
+    "wait": 174,
+    "withAnnounce": 94,
     "announcePassed": 0
   },
   "byKey": {
@@ -1570,6 +1570,14 @@
       "announcedAt": "2026-12-18"
     },
     "title:스포츠상식퀴즈풀고CU상품권받자이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-18"
+    },
+    "insta:DgrNJ94koIJ": {
+      "result": "대기",
+      "announcedAt": "2026-12-18"
+    },
+    "title:2026년민주평통SNS채널만족도조사": {
       "result": "대기",
       "announcedAt": "2026-12-18"
     }
@@ -4546,6 +4554,24 @@
         "insta:Dgd8-PeMjN-",
         "url:instagram.com/p/Dgd8-PeMjN-",
         "title:스포츠상식퀴즈풀고CU상품권받자이벤트"
+      ]
+    },
+    {
+      "no": 183,
+      "appliedAt": "2026-12-10",
+      "title": "2026년 민주평통 SNS 채널 만족도 조사",
+      "prize": "모바일 문화상품권 1만원권 30명",
+      "deadline": "2026-12-14",
+      "deadlineTime": "",
+      "platform": "인스타그램",
+      "url": "https://www.instagram.com/p/DgrNJ94koIJ/",
+      "result": "대기",
+      "announcedAt": "2026-12-18",
+      "note": "팔로우 후 프로필 링크(litt.ly)의 구글폼 설문 제출, '응답이 기록되었습니다' 확인(2026-12-10)",
+      "keys": [
+        "insta:DgrNJ94koIJ",
+        "url:instagram.com/p/DgrNJ94koIJ",
+        "title:2026년민주평통SNS채널만족도조사"
       ]
     }
   ]
