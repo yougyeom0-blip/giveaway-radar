@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-11T03:11:45+09:00",
+ "generatedAt": "2026-12-11T03:17:42+09:00",
  "today": "2026-12-11",
  "source": "서브폰 1 장부",
- "count": 37,
+ "count": 38,
  "summary": {
-  "total": 37,
+  "total": 38,
   "won": 0,
   "lost": 0,
-  "wait": 37,
+  "wait": 38,
   "withAnnounce": 8,
   "announcePassed": 0
  },
@@ -321,6 +321,14 @@
    "announcedAt": ""
   },
   "title:11월 장애통계데이터포털 방문자 참여 이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:smore.im/quiz/8Uy2HmTFsA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:내 일상을 바꿔줄 나만의 AI 정부서비스 매칭 테스트": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -957,6 +965,23 @@
    "keys": [
     "url:koddi.or.kr/stat/html/user/nosr/evnt/notySrvcEvntDtl.do",
     "title:11월 장애통계데이터포털 방문자 참여 이벤트"
+   ]
+  },
+  {
+   "no": 38,
+   "appliedAt": "2026-12-11",
+   "platform": "스모어폼",
+   "title": "내 일상을 바꿔줄 나만의 AI 정부서비스 매칭 테스트",
+   "prize": "네이버페이 상품권 1만원 (30명 추첨)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://smore.im/quiz/8Uy2HmTFsA",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "9문항 참여·한 줄 제안 작성(스마트 지원금 헌터형)",
+   "keys": [
+    "url:smore.im/quiz/8Uy2HmTFsA",
+    "title:내 일상을 바꿔줄 나만의 AI 정부서비스 매칭 테스트"
    ]
   }
  ]
