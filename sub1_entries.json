@@ -1,291 +1,628 @@
 {
-  "generatedAt": "2026-12-11T04:10:00+09:00",
-  "today": "2026-12-11",
-  "source": "서브폰 1 장부",
-  "count": 13,
-  "summary": {
-    "total": 13,
-    "won": 0,
-    "lost": 0,
-    "wait": 13,
-    "withAnnounce": 2,
-    "announcePassed": 0
+ "generatedAt": "2026-12-11T02:42:18+09:00",
+ "today": "2026-12-11",
+ "source": "서브폰 1 장부",
+ "count": 24,
+ "summary": {
+  "total": 24,
+  "won": 0,
+  "lost": 0,
+  "wait": 24,
+  "withAnnounce": 4,
+  "announcePassed": 0
+ },
+ "byKey": {
+  "url:rtech.or.kr/": {
+   "result": "대기",
+   "announcedAt": ""
   },
-  "byKey": {
-    "url:rtech.or.kr/": {
-      "result": "대기",
-      "announcedAt": ""
-    },
-    "url:mogef.go.kr/cp/ocp/cp_ocp_s001d.do?evtKey=evt943&mid=evt800": {
-      "result": "대기",
-      "announcedAt": ""
-    },
-    "url:history.seoul.go.kr/bbsctt/view.do?bbscttSn=2612090001&key=2210200045": {
-      "result": "대기",
-      "announcedAt": ""
-    },
-    "url:tfood.go.kr/tfweb/ncs/ncs104View.do?boardSeq=29966&menuCd=0001": {
-      "result": "대기",
-      "announcedAt": ""
-    },
-    "naverform:2hBiRtZx8q6": {
-      "result": "대기",
-      "announcedAt": "2026-12-18"
-    },
-    "gform:1FAIpQLSeUNkD9gO7vkCCFcJJbGZzTHwIXVNhwfmJSOCSdnb4iTPGQEw": {
-      "result": "대기",
-      "announcedAt": ""
-    },
-    "naverform:CpJdSPPzXES": {
-      "result": "대기",
-      "announcedAt": ""
-    },
-    "naverform:32V4aoW4jX8": {
-      "result": "대기",
-      "announcedAt": ""
-    },
-    "url:m.site.naver.com/2mnE3": {
-      "result": "대기",
-      "announcedAt": ""
-    },
-    "url:m.site.naver.com/2msOc": {
-      "result": "대기",
-      "announcedAt": ""
-    },
-    "url:naver.me/GprML2S8": {
-      "result": "대기",
-      "announcedAt": ""
-    },
-    "naverform:9pzLvWzoTK9": {
-      "result": "대기",
-      "announcedAt": ""
-    },
-    "identity:쌀력고사": {
-      "result": "대기",
-      "announcedAt": "2026-12-17"
-    }
+  "title:부동산테크 리뉴얼 오픈 이벤트 (시세 퀴즈·옥의 티 찾기)": {
+   "result": "대기",
+   "announcedAt": ""
   },
-  "entries": [
-    {
-      "no": 1,
-      "appliedAt": "2026-12-11",
-      "platform": "자체사이트",
-      "title": "부동산테크 리뉴얼 오픈 이벤트 (시세 퀴즈)",
-      "prize": "GS25 모바일 상품권 1만원 (350명)",
-      "deadline": "2026-12-13",
-      "deadlineTime": "23:59",
-      "url": "https://www.reb.or.kr/r-one/portal/etc/event01/insertBulletinPage.do",
-      "result": "대기",
-      "announcedAt": "",
-      "note": "시세 퀴즈 정답 제출 완료(영등포구 2025년 3.3㎡당 3,700만원) · 서브폰2에 동일 이벤트 기록 있음(중복 응모 가능)",
-      "keys": [
-        "url:rtech.or.kr/",
-        "title:부동산테크 리뉴얼 오픈 이벤트 (시세 퀴즈·옥의 티 찾기)"
-      ]
-    },
-    {
-      "no": 2,
-      "appliedAt": "2026-12-11",
-      "platform": "구글폼",
-      "title": "2026년도 성평등가족부 대표 누리집 이용만족도 조사",
-      "prize": "커피·제과상품권 10,000원권 상당 (300명)",
-      "deadline": "2026-12-20",
-      "deadlineTime": "",
-      "url": "https://forms.gle/qBqAYrDdLrEm7ANK9",
-      "result": "대기",
-      "announcedAt": "",
-      "note": "설문 제출 완료 · 서브폰2에 동일 이벤트 기록 있음(중복 응모 가능)",
-      "keys": [
-        "url:mogef.go.kr/cp/ocp/cp_ocp_s001d.do?evtKey=evt943&mid=evt800",
-        "title:2026년도 성평등가족부 대표 누리집 이용만족도 조사"
-      ]
-    },
-    {
-      "no": 3,
-      "appliedAt": "2026-12-11",
-      "platform": "구글폼",
-      "title": "서울사료총서, 최애 도서 찾기! 투표 이벤트",
-      "prize": "고양이 사쉐(방향제) 50명 추첨",
-      "deadline": "2026-12-13",
-      "deadlineTime": "23:59",
-      "url": "https://forms.gle/aCybAv8jn5D94Zos7",
-      "result": "대기",
-      "announcedAt": "",
-      "note": "도서 투표·개인정보 동의 제출 완료",
-      "keys": [
-        "url:history.seoul.go.kr/bbsctt/view.do?bbscttSn=2612090001&key=2210200045",
-        "title:서울사료총서, 최애 도서 찾기! 투표 이벤트"
-      ]
-    },
-    {
-      "no": 4,
-      "appliedAt": "2026-12-11",
-      "platform": "네이버폼",
-      "title": "식품이력 퀴즈 이벤트 '이력제품 찾아보자'",
-      "prize": "아이스 아메리카노 모바일 쿠폰 (100명)",
-      "deadline": "2026-12-14",
-      "deadlineTime": "",
-      "url": "https://form.naver.com/response/HrPu3fyxJx1",
-      "result": "대기",
-      "announcedAt": "",
-      "note": "정답 ① 948012220271031 제출 완료 · 서브폰2에 동일 이벤트 기록 있음(중복 응모 가능)",
-      "keys": [
-        "url:tfood.go.kr/tfweb/ncs/ncs104View.do?boardSeq=29966&menuCd=0001",
-        "title:식품이력 퀴즈 이벤트 '이력제품 찾아보자'"
-      ]
-    },
-    {
-      "no": 5,
-      "appliedAt": "2026-12-11",
-      "platform": "네이버폼",
-      "title": "해양환경공단 하반기 SNS 만족도 조사 이벤트",
-      "prize": "GS25 기프티콘 5,000원권 (80명)",
-      "deadline": "2026-12-13",
-      "deadlineTime": "",
-      "url": "https://form.naver.com/response/2hBiRtZx8q6",
-      "result": "대기",
-      "announcedAt": "2026-12-18",
-      "note": "만족도 설문 제출 완료",
-      "keys": [
-        "naverform:2hBiRtZx8q6",
-        "title:해양환경공단 하반기 SNS 만족도 조사 이벤트"
-      ]
-    },
-    {
-      "no": 6,
-      "appliedAt": "2026-12-11",
-      "platform": "구글폼",
-      "title": "2025-2026 한국관광 100선 스탬프 투어 만족도 조사 EVENT",
-      "prize": "경품 공지 참고",
-      "deadline": "2026-12-14",
-      "deadlineTime": "",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeUNkD9gO7vkCCFcJJbGZzTHwIXVNhwfmJSOCSdnb4iTPGQEw/viewform",
-      "result": "대기",
-      "announcedAt": "",
-      "note": "만족도 조사 제출 완료",
-      "keys": [
-        "gform:1FAIpQLSeUNkD9gO7vkCCFcJJbGZzTHwIXVNhwfmJSOCSdnb4iTPGQEw",
-        "title:2025-2026 한국관광 100선 스탬프 투어 만족도 조사 EVENT"
-      ]
-    },
-    {
-      "no": 7,
-      "appliedAt": "2026-12-11",
-      "platform": "네이버폼",
-      "title": "MAGAZINE KOICA 독자 만족도 조사",
-      "prize": "경품 공지 참고",
-      "deadline": "2026-12-11",
-      "deadlineTime": "",
-      "url": "https://form.naver.com/response/CpJdSPPzXES",
-      "result": "대기",
-      "announcedAt": "",
-      "note": "독자 만족도 설문 제출 완료",
-      "keys": [
-        "naverform:CpJdSPPzXES",
-        "title:MAGAZINE KOICA 독자 만족도 조사"
-      ]
-    },
-    {
-      "no": 8,
-      "appliedAt": "2026-12-11",
-      "platform": "네이버폼",
-      "title": "2026년 한국장애인개발원 인지도 설문조사 이벤트",
-      "prize": "배달의민족 상품권 1만원권 (50명)",
-      "deadline": "2026-12-14",
-      "deadlineTime": "",
-      "url": "https://form.naver.com/response/32V4aoW4jX8",
-      "result": "대기",
-      "announcedAt": "",
-      "note": "인지도 설문 제출 완료 · 서브폰2에 동일 이벤트 기록 있음(중복 응모 가능)",
-      "keys": [
-        "naverform:32V4aoW4jX8",
-        "title:2026년 한국장애인개발원 인지도 설문조사 이벤트"
-      ]
-    },
-    {
-      "no": 9,
-      "appliedAt": "2026-12-11",
-      "platform": "네이버폼",
-      "title": "인천교통공사 굿즈 공모전 온라인 시민투표",
-      "prize": "커피 기프티콘 1만원 50명 추첨",
-      "deadline": "2026-12-16",
-      "deadlineTime": "23:59",
-      "url": "https://form.naver.com/response/Fuq7mOzFGpo",
-      "result": "대기",
-      "announcedAt": "",
-      "note": "작품 2점 투표 제출 완료",
-      "keys": [
-        "url:m.site.naver.com/2mnE3",
-        "title:인천교통공사 굿즈 공모전 온라인 시민투표"
-      ]
-    },
-    {
-      "no": 10,
-      "appliedAt": "2026-12-11",
-      "platform": "구글폼",
-      "title": "2026 용인문화재단 5대사업 투표",
-      "prize": "이디야 밀크티 50명 추첨",
-      "deadline": "2026-12-22",
-      "deadlineTime": "23:59",
-      "url": "https://m.site.naver.com/2msOc",
-      "result": "대기",
-      "announcedAt": "",
-      "note": "5대사업 투표 제출 완료 · 서브폰2에 동일 이벤트 기록 있음(중복 응모 가능)",
-      "keys": [
-        "url:m.site.naver.com/2msOc",
-        "title:2026 용인문화재단 5대사업 투표"
-      ]
-    },
-    {
-      "no": 11,
-      "appliedAt": "2026-12-11",
-      "platform": "네이버폼",
-      "title": "국민추천제 누리집 대표 문구 공모",
-      "prize": "참여자 중 추첨 커피 쿠폰 1만원 (165명), 최우수작 10만원 (2점)·우수작 5만원 (3점) 상당 선물",
-      "deadline": "2026-12-31",
-      "deadlineTime": "23:59",
-      "url": "https://form.naver.com/response/8KdmBcTRjYg",
-      "result": "대기",
-      "announcedAt": "",
-      "note": "홍보문구 '당신이 알아본 인재, 나라가 함께 키움니다' 외 작성·제출 완료 (2027년 1월 중 발표)",
-      "keys": [
-        "url:naver.me/GprML2S8",
-        "title:국민추천제 누리집 대표 문구 공모"
-      ]
-    },
-    {
-      "no": 12,
-      "appliedAt": "2026-12-11",
-      "platform": "네이버폼",
-      "title": "2026 계양구 SNS 채널 만족도 조사",
-      "prize": "올리브영 상품권 5,000원권 (26명) / GS25 상품권 3,000원권 (64명) / 메가커피 아메리카노 (500명)",
-      "deadline": "2026-12-11",
-      "deadlineTime": "",
-      "url": "https://form.naver.com/response/9pzLvWzoTK9",
-      "result": "대기",
-      "announcedAt": "",
-      "note": "만족도 조사 제출 완료 (당첨자 발표 12/17) · 서브폰2에 동일 이벤트 기록 있음(중복 응모 가능)",
-      "keys": [
-        "naverform:9pzLvWzoTK9",
-        "title:2026 계양구 SNS 채널 만족도 조사"
-      ]
-    },
-    {
-      "no": 13,
-      "appliedAt": "2026-12-11",
-      "platform": "구글폼",
-      "title": "2026 쌀력고사 듣기평가 이벤트",
-      "prize": "네이버페이 포인트 5,000원권 (1,000명)",
-      "deadline": "2026-12-14",
-      "deadlineTime": "",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform",
-      "result": "대기",
-      "announcedAt": "2026-12-17",
-      "note": "듣기평가 4문항 정답 제출 완료(당첨자 개별 발송 12/17)",
-      "keys": [
-        "identity:쌀력고사",
-        "title:2026 쌀력고사 듣기평가 이벤트"
-      ]
-    }
-  ]
+  "url:mogef.go.kr/cp/ocp/cp_ocp_s001d.do?evtKey=evt943&mid=evt800": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026년도 성평등가족부 대표 누리집 이용만족도 조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:history.seoul.go.kr/bbsctt/view.do?bbscttSn=2612090001&key=2210200045": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:서울사료총서, 최애 도서 찾기! 투표 이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:tfood.go.kr/tfweb/ncs/ncs104View.do?boardSeq=29966&menuCd=0001": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:식품이력 퀴즈 이벤트 '이력제품 찾아보자'": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:2hBiRtZx8q6": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:해양환경공단 하반기 SNS 만족도 조사 이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "gform:1FAIpQLSeUNkD9gO7vkCCFcJJbGZzTHwIXVNhwfmJSOCSdnb4iTPGQEw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2025-2026 한국관광 100선 스탬프 투어 만족도 조사 EVENT": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:CpJdSPPzXES": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:MAGAZINE KOICA 독자 만족도 조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:32V4aoW4jX8": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026년 한국장애인개발원 인지도 설문조사 이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:m.site.naver.com/2mnE3": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:인천교통공사 굿즈 공모전 온라인 시민투표": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:m.site.naver.com/2msOc": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026 용인문화재단 5대사업 투표": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:naver.me/GprML2S8": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:국민추천제 누리집 대표 문구 공모": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:9pzLvWzoTK9": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026 계양구 SNS 채널 만족도 조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "identity:쌀력고사": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:2026 쌀력고사 듣기평가 이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "naverform:9sDcc4utZ4a": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:시민이 직접 고르는 2026 과천시 10대 뉴스 투표": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:5TmAsbomONS": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:대전시설관리공단 세계 반부패의 날 기념 OX 퀴즈 이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "naverform:9HliN4OPqzM": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:2026 포항시 10대 뉴스 투표 이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "gshort:dHzG9Rn2CEpEG6dP7": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:파주출판문화정보산업단지 기본계획 수립 및 타당성조사 설문": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gshort:ZUA4nJT8RPz4Vvo28": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:착한가격업소 및 홈페이지 이용자 만족도 설문조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gshort:gkaAcooeKdtPqNga7": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:연구개발특구 옥외광고 만족도 조사 이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:naver.me/GhwFpP8X": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:J6X1JvxcA6": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026 한국문화예술교육진흥원 대표 홈페이지 만족도 조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:naver.me/xhPp6ZQZ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:1I1QjQVzdER": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:올 겨울, 나에게 필요한 부산처방은 이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gshort:tmCb3DMSrXKHJNev7": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026 질병관리청 소통 만족도 조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gshort:MuyzeYMAJNfoFamU7": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026 한국잡월드 누리집 만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:docs.google.com/forms/u/0/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/formResponse": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:사학연금 홍보성과측정 종합 설문조사": {
+   "result": "대기",
+   "announcedAt": ""
+  }
+ },
+ "entries": [
+  {
+   "no": 1,
+   "appliedAt": "2026-12-11",
+   "platform": "자체사이트",
+   "title": "부동산테크 리뉴얼 오픈 이벤트 (시세 퀴즈)",
+   "prize": "GS25 모바일 상품권 1만원 (350명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "url": "https://www.reb.or.kr/r-one/portal/etc/event01/insertBulletinPage.do",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "시세 퀴즈 정답 제출 완료(영등포구 2025년 3.3㎡당 3,700만원) · 서브폰2에 동일 이벤트 기록 있음(중복 응모 가능)",
+   "keys": [
+    "url:rtech.or.kr/",
+    "title:부동산테크 리뉴얼 오픈 이벤트 (시세 퀴즈·옥의 티 찾기)"
+   ]
+  },
+  {
+   "no": 2,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "2026년도 성평등가족부 대표 누리집 이용만족도 조사",
+   "prize": "커피·제과상품권 10,000원권 상당 (300명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://forms.gle/qBqAYrDdLrEm7ANK9",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "설문 제출 완료 · 서브폰2에 동일 이벤트 기록 있음(중복 응모 가능)",
+   "keys": [
+    "url:mogef.go.kr/cp/ocp/cp_ocp_s001d.do?evtKey=evt943&mid=evt800",
+    "title:2026년도 성평등가족부 대표 누리집 이용만족도 조사"
+   ]
+  },
+  {
+   "no": 3,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "서울사료총서, 최애 도서 찾기! 투표 이벤트",
+   "prize": "고양이 사쉐(방향제) 50명 추첨",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "url": "https://forms.gle/aCybAv8jn5D94Zos7",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "도서 투표·개인정보 동의 제출 완료",
+   "keys": [
+    "url:history.seoul.go.kr/bbsctt/view.do?bbscttSn=2612090001&key=2210200045",
+    "title:서울사료총서, 최애 도서 찾기! 투표 이벤트"
+   ]
+  },
+  {
+   "no": 4,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "식품이력 퀴즈 이벤트 '이력제품 찾아보자'",
+   "prize": "아이스 아메리카노 모바일 쿠폰 (100명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/HrPu3fyxJx1",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "정답 ① 948012220271031 제출 완료 · 서브폰2에 동일 이벤트 기록 있음(중복 응모 가능)",
+   "keys": [
+    "url:tfood.go.kr/tfweb/ncs/ncs104View.do?boardSeq=29966&menuCd=0001",
+    "title:식품이력 퀴즈 이벤트 '이력제품 찾아보자'"
+   ]
+  },
+  {
+   "no": 5,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "해양환경공단 하반기 SNS 만족도 조사 이벤트",
+   "prize": "GS25 기프티콘 5,000원권 (80명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/2hBiRtZx8q6",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "만족도 설문 제출 완료",
+   "keys": [
+    "naverform:2hBiRtZx8q6",
+    "title:해양환경공단 하반기 SNS 만족도 조사 이벤트"
+   ]
+  },
+  {
+   "no": 6,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "2025-2026 한국관광 100선 스탬프 투어 만족도 조사 EVENT",
+   "prize": "경품 공지 참고",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeUNkD9gO7vkCCFcJJbGZzTHwIXVNhwfmJSOCSdnb4iTPGQEw/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "만족도 조사 제출 완료",
+   "keys": [
+    "gform:1FAIpQLSeUNkD9gO7vkCCFcJJbGZzTHwIXVNhwfmJSOCSdnb4iTPGQEw",
+    "title:2025-2026 한국관광 100선 스탬프 투어 만족도 조사 EVENT"
+   ]
+  },
+  {
+   "no": 7,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "MAGAZINE KOICA 독자 만족도 조사",
+   "prize": "경품 공지 참고",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/CpJdSPPzXES",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "독자 만족도 설문 제출 완료",
+   "keys": [
+    "naverform:CpJdSPPzXES",
+    "title:MAGAZINE KOICA 독자 만족도 조사"
+   ]
+  },
+  {
+   "no": 8,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "2026년 한국장애인개발원 인지도 설문조사 이벤트",
+   "prize": "배달의민족 상품권 1만원권 (50명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/32V4aoW4jX8",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "인지도 설문 제출 완료 · 서브폰2에 동일 이벤트 기록 있음(중복 응모 가능)",
+   "keys": [
+    "naverform:32V4aoW4jX8",
+    "title:2026년 한국장애인개발원 인지도 설문조사 이벤트"
+   ]
+  },
+  {
+   "no": 9,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "인천교통공사 굿즈 공모전 온라인 시민투표",
+   "prize": "커피 기프티콘 1만원 50명 추첨",
+   "deadline": "2026-12-16",
+   "deadlineTime": "23:59",
+   "url": "https://form.naver.com/response/Fuq7mOzFGpo",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "작품 2점 투표 제출 완료",
+   "keys": [
+    "url:m.site.naver.com/2mnE3",
+    "title:인천교통공사 굿즈 공모전 온라인 시민투표"
+   ]
+  },
+  {
+   "no": 10,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "2026 용인문화재단 5대사업 투표",
+   "prize": "이디야 밀크티 50명 추첨",
+   "deadline": "2026-12-22",
+   "deadlineTime": "23:59",
+   "url": "https://m.site.naver.com/2msOc",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "5대사업 투표 제출 완료 · 서브폰2에 동일 이벤트 기록 있음(중복 응모 가능)",
+   "keys": [
+    "url:m.site.naver.com/2msOc",
+    "title:2026 용인문화재단 5대사업 투표"
+   ]
+  },
+  {
+   "no": 11,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "국민추천제 누리집 대표 문구 공모",
+   "prize": "참여자 중 추첨 커피 쿠폰 1만원 (165명), 최우수작 10만원 (2점)·우수작 5만원 (3점) 상당 선물",
+   "deadline": "2026-12-31",
+   "deadlineTime": "23:59",
+   "url": "https://form.naver.com/response/8KdmBcTRjYg",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "홍보문구 '당신이 알아본 인재, 나라가 함께 키움니다' 외 작성·제출 완료 (2027년 1월 중 발표)",
+   "keys": [
+    "url:naver.me/GprML2S8",
+    "title:국민추천제 누리집 대표 문구 공모"
+   ]
+  },
+  {
+   "no": 12,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "2026 계양구 SNS 채널 만족도 조사",
+   "prize": "올리브영 상품권 5,000원권 (26명) / GS25 상품권 3,000원권 (64명) / 메가커피 아메리카노 (500명)",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/9pzLvWzoTK9",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "만족도 조사 제출 완료 (당첨자 발표 12/17) · 서브폰2에 동일 이벤트 기록 있음(중복 응모 가능)",
+   "keys": [
+    "naverform:9pzLvWzoTK9",
+    "title:2026 계양구 SNS 채널 만족도 조사"
+   ]
+  },
+  {
+   "no": 13,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "2026 쌀력고사 듣기평가 이벤트",
+   "prize": "네이버페이 포인트 5,000원권 (1,000명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "듣기평가 4문항 정답 제출 완료(당첨자 개별 발송 12/17)",
+   "keys": [
+    "identity:쌀력고사",
+    "title:2026 쌀력고사 듣기평가 이벤트"
+   ]
+  },
+  {
+   "no": 14,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "시민이 직접 고르는 2026 과천시 10대 뉴스 투표",
+   "prize": "커피 쿠폰 (400명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/9sDcc4utZ4a",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "10대 뉴스 3개 투표 완료",
+   "keys": [
+    "naverform:9sDcc4utZ4a",
+    "title:시민이 직접 고르는 2026 과천시 10대 뉴스 투표"
+   ]
+  },
+  {
+   "no": 15,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "대전시설관리공단 세계 반부패의 날 기념 OX 퀴즈 이벤트",
+   "prize": "커피 기프티콘 (100명)",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/5TmAsbomONS",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "OX 5문항 정답 제출",
+   "keys": [
+    "naverform:5TmAsbomONS",
+    "title:대전시설관리공단 세계 반부패의 날 기념 OX 퀴즈 이벤트"
+   ]
+  },
+  {
+   "no": 16,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "2026 포항시 10대 뉴스 투표 이벤트",
+   "prize": "투썸플레이스 세트 (70명)",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/9HliN4OPqzM",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "뉴스 3개 투표 완료",
+   "keys": [
+    "naverform:9HliN4OPqzM",
+    "title:2026 포항시 10대 뉴스 투표 이벤트"
+   ]
+  },
+  {
+   "no": 17,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "파주출판문화정보산업단지 기본계획 수립 및 타당성조사 설문",
+   "prize": "커피 쿠폰 선착순 (650명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://forms.gle/dHzG9Rn2CEpEG6dP7",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "19문항 설문 완료(시민·경남 거주 응답)",
+   "keys": [
+    "gshort:dHzG9Rn2CEpEG6dP7",
+    "title:파주출판문화정보산업단지 기본계획 수립 및 타당성조사 설문"
+   ]
+  },
+  {
+   "no": 18,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "착한가격업소 및 홈페이지 이용자 만족도 설문조사",
+   "prize": "모바일 상품권 (최대 103명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://forms.gle/ZUA4nJT8RPz4Vvo28",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "업소·홈페이지 만족도 26문항 완료",
+   "keys": [
+    "gshort:ZUA4nJT8RPz4Vvo28",
+    "title:착한가격업소 및 홈페이지 이용자 만족도 설문조사"
+   ]
+  },
+  {
+   "no": 19,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "연구개발특구 옥외광고 만족도 조사 이벤트",
+   "prize": "네이버페이 2,000원권 (100명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://forms.gle/gkaAcooeKdtPqNga7",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "옥외광고 인지·만족 문항 완료",
+   "keys": [
+    "gshort:gkaAcooeKdtPqNga7",
+    "title:연구개발특구 옥외광고 만족도 조사 이벤트"
+   ]
+  },
+  {
+   "no": 20,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "2026 한국문화예술교육진흥원 대표 홈페이지 만족도 조사",
+   "prize": "네이버페이 포인트 1만원 (100명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://naver.me/GhwFpP8X",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "홈페이지 이용 만족도 19문항 완료",
+   "keys": [
+    "url:naver.me/GhwFpP8X",
+    "naverform:J6X1JvxcA6",
+    "title:2026 한국문화예술교육진흥원 대표 홈페이지 만족도 조사"
+   ]
+  },
+  {
+   "no": 21,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "올 겨울, 나에게 필요한 부산처방은 이벤트",
+   "prize": "부산 온기 꾸러미 (150명)",
+   "deadline": "2027-01-04",
+   "deadlineTime": "",
+   "url": "https://naver.me/xhPp6ZQZ",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "야경 코스 추천 응답·배송지 제출",
+   "keys": [
+    "url:naver.me/xhPp6ZQZ",
+    "naverform:1I1QjQVzdER",
+    "title:올 겨울, 나에게 필요한 부산처방은 이벤트"
+   ]
+  },
+  {
+   "no": 22,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "2026 질병관리청 소통 만족도 조사",
+   "prize": "네이버페이 포인트 1만원 (50명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://forms.gle/tmCb3DMSrXKHJNev7",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "SNS 채널 만족도 10단계 설문 완료",
+   "keys": [
+    "gshort:tmCb3DMSrXKHJNev7",
+    "title:2026 질병관리청 소통 만족도 조사"
+   ]
+  },
+  {
+   "no": 23,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "2026 한국잡월드 누리집 만족도조사",
+   "prize": "올리브영 모바일상품권 2만원 (30명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://forms.gle/MuyzeYMAJNfoFamU7",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "누리집 만족도·개선의견 제출",
+   "keys": [
+    "gshort:MuyzeYMAJNfoFamU7",
+    "title:2026 한국잡월드 누리집 만족도조사"
+   ]
+  },
+  {
+   "no": 24,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "사학연금 홍보성과측정 종합 설문조사",
+   "prize": "경품 공지 참고",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "홍보 매체·콘텐츠 만족도 5단계 설문 완료",
+   "keys": [
+    "url:docs.google.com/forms/u/0/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/formResponse",
+    "title:사학연금 홍보성과측정 종합 설문조사"
+   ]
+  }
+ ]
 }
