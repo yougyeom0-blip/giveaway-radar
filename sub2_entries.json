@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-10T16:55:00+09:00",
+  "generatedAt": "2026-12-10T16:45:00+09:00",
   "today": "2026-12-10",
   "source": "서브폰 2 장부",
-  "count": 166,
+  "count": 170,
   "summary": {
-    "total": 166,
+    "total": 170,
     "won": 0,
     "lost": 0,
-    "wait": 166,
-    "withAnnounce": 90,
+    "wait": 170,
+    "withAnnounce": 91,
     "announcePassed": 0
   },
   "byKey": {
@@ -1514,6 +1514,38 @@
       "announcedAt": ""
     },
     "title:2027년 평택보건소 지역주민 건강요구도 조사": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:dongnae.go.kr/index.dongnae?menuCd=DOM_000000104001009000": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:동래고을 365호 얼쑤동래퀴즈": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSeMp655fZxr_7_y-Z8fd12BCEM8Wlmg2uUpa9agCQFkAC9BCg": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:영종구 평생교육 주민요구조사": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:icouncil.go.kr/main/vote/voteApplyForm.do?vote_seq=100": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:인천의정소식166호독자설문조사": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSc51Z5hKoo-V91X-IIIMLtzxcB3a8NHiPCa_t75WMttOJDPHA": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:[소곳소곳 김포] 플랫폼 만족도 조사": {
       "result": "대기",
       "announcedAt": ""
     }
@@ -4368,6 +4400,74 @@
       "keys": [
         "gform:1u1DMUGeT0IahIqojxt0N7Nxww7zmHhAjxa_I-yA5xv8",
         "title:2027년 평택보건소 지역주민 건강요구도 조사"
+      ]
+    },
+    {
+      "no": 176,
+      "appliedAt": "2026-12-10",
+      "deadlineTime": "",
+      "title": "동래고을 365호 얼쑤동래퀴즈",
+      "prize": "협찬 상품 (우편 발송)",
+      "deadline": "2026-12-14",
+      "platform": "자체사이트",
+      "url": "https://www.dongnae.go.kr/index.dongnae?menuCd=DOM_000000104001009000",
+      "announcedAt": "",
+      "note": "가로세로 정답 A=아·B=풍(보기 ① 아, 풍), 사직야구장 첫 경기 1986년(①) 선택 후 제출 → '이미 응모하셨습니다' 알림. 같은 날 병행 작업에서 먼저 제출된 상태로 확인(중복 응모 불가). 발표는 동래고을 366호·구 누리집 공지",
+      "result": "대기",
+      "keys": [
+        "url:dongnae.go.kr/index.dongnae?menuCd=DOM_000000104001009000",
+        "title:동래고을 365호 얼쑤동래퀴즈"
+      ]
+    },
+    {
+      "no": 177,
+      "appliedAt": "2026-12-10",
+      "deadlineTime": "",
+      "title": "영종구 평생교육 주민요구조사",
+      "prize": "쿠폰 (품목 공지 없음, 100명 추첨)",
+      "deadline": "2026-12-13",
+      "platform": "구글폼",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeMp655fZxr_7_y-Z8fd12BCEM8Wlmg2uUpa9agCQFkAC9BCg/viewform",
+      "announcedAt": "",
+      "note": "18페이지 응답 완료('응답해 주셔서 감사합니다' 확인), 문항 21 주관식 작성 후 추첨 응모 동의·연락처 기재. 거주지 문항은 영종구 거주 아님으로 응답",
+      "result": "대기",
+      "keys": [
+        "gform:1FAIpQLSeMp655fZxr_7_y-Z8fd12BCEM8Wlmg2uUpa9agCQFkAC9BCg",
+        "title:영종구 평생교육 주민요구조사"
+      ]
+    },
+    {
+      "no": 178,
+      "appliedAt": "2026-12-10",
+      "deadlineTime": "23:59",
+      "title": "「인천의정소식」166호 독자 설문조사",
+      "prize": "커피 기프티콘 (6명 추첨)",
+      "deadline": "2027-01-30",
+      "platform": "자체사이트",
+      "url": "https://www.icouncil.go.kr/main/vote/voteApplyForm.do?vote_seq=100",
+      "announcedAt": "",
+      "note": "만족도·구독 이유·개선 의견 9문항과 주관식 소감 작성 후 '설문에 응해주셔서 감사합니다' 확인(참여 2142명). 발표는 인천광역시의회 누리집 공지·개별 안내",
+      "result": "대기",
+      "keys": [
+        "url:icouncil.go.kr/main/vote/voteApplyForm.do?vote_seq=100",
+        "title:인천의정소식166호독자설문조사"
+      ]
+    },
+    {
+      "no": 179,
+      "appliedAt": "2026-12-10",
+      "deadlineTime": "",
+      "title": "[소곳소곳 김포] 플랫폼 만족도 조사",
+      "prize": "1만원 상당 모바일 교환권 (10명 추첨)",
+      "deadline": "2026-12-20",
+      "platform": "구글폼",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc51Z5hKoo-V91X-IIIMLtzxcB3a8NHiPCa_t75WMttOJDPHA/viewform",
+      "announcedAt": "",
+      "note": "'그 외 지역 거주' 절차로 응답, 이용 목적·만족도 4문항·개선 의견·희망 기능·스탬프 투어 경험 작성 후 '응답이 기록되었습니다' 확인",
+      "result": "대기",
+      "keys": [
+        "gform:1FAIpQLSc51Z5hKoo-V91X-IIIMLtzxcB3a8NHiPCa_t75WMttOJDPHA",
+        "title:[소곳소곳 김포] 플랫폼 만족도 조사"
       ]
     }
   ]
