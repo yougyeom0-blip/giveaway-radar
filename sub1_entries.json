@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-11T03:36:42+09:00",
+ "generatedAt": "2026-12-11T03:38:07+09:00",
  "today": "2026-12-11",
  "source": "서브폰 1 장부",
- "count": 44,
+ "count": 45,
  "summary": {
-  "total": 44,
+  "total": 45,
   "won": 0,
   "lost": 0,
-  "wait": 44,
+  "wait": 45,
   "withAnnounce": 12,
   "announcePassed": 0
  },
@@ -391,6 +391,18 @@
   "title:[인천광역시의회] 12월 이모지 퀴즈 이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-23"
+  },
+  "naverform:zo4nDfCgFD": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgtRpxEgaGY": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:괴산군 농어촌 기본소득 시범사업 최종선정기념 축하댓글 이벤트": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -1148,6 +1160,24 @@
    ],
    "appliedAt": "2026-12-11",
    "no": 44
+  },
+  {
+   "platform": "네이버폼",
+   "title": "[괴산군] 2027년 농어촌기본소득 시범사업 최종선정기념 축하댓글 이벤트",
+   "prize": "모바일 기프티콘 (100명 추첨)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "23:30",
+   "url": "https://form.naver.com/response/zo4nDfCgFD",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "인스타 @goesangun 이벤트 게시물(DgtRpxEgaGY)에 축하댓글 작성 후 아이디·댓글 보이는 캡처 첨부·제출(\\\"답변이 제출되었습니다\\\" 확인). 단축링크 naver.me/xoGyST42 → 폼 ID zo4nDfCgFD 대조",
+   "keys": [
+    "naverform:zo4nDfCgFD",
+    "insta:DgtRpxEgaGY",
+    "title:괴산군 농어촌 기본소득 시범사업 최종선정기념 축하댓글 이벤트"
+   ],
+   "appliedAt": "2026-12-11",
+   "no": 45
   }
  ]
 }
