@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-10T21:45:20+09:00",
+ "generatedAt": "2026-12-10T21:57:04+09:00",
  "today": "2026-12-10",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 289,
+ "count": 299,
  "summary": {
-  "total": 289,
+  "total": 299,
   "won": 1,
   "lost": 8,
-  "wait": 280,
+  "wait": 290,
   "withAnnounce": 88,
   "announcePassed": 11
  },
@@ -728,6 +728,176 @@
   }
  },
  "entries": [
+  {
+   "no": 299,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "국가유산돌봄 SNS 만족도조사 EVENT",
+   "prize": "교촌치킨 반마리[간장+레드] (15명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/IZ8cP0959uD",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼 무로그인 2페이지. 인스타그램 응답, 남/30대, '예' 체크(실제 팔로우 미확인). 제출 완료(02:0x)",
+   "keys": [
+    "naverform:IZ8cP0959uD",
+    "title:국가유산돌봄sns만족도조사"
+   ]
+  },
+  {
+   "no": 298,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "2026년 12월호 서초구 통계 퀴즈",
+   "prize": "커피 기프티콘",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/85YnVNpouhk",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "naver.me/xcg0KotK→네이버폼 무로그인. 경력보유여성 OX: ①O ②X로 응답(원문 미확인 추정). 응모자/***-****-****. 제출 완료(01:5x)",
+   "keys": [
+    "naverform:85YnVNpouhk",
+    "title:12월호서초구통계퀴즈"
+   ]
+  },
+  {
+   "no": 297,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "2026년 하반기 <서대문마당> 구독자 만족도 조사",
+   "prize": "모바일 상품권 5,000원 상당 (200명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "23:30",
+   "url": "https://form.naver.com/response/6f6gFOGSHuS",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼 무로그인 10문항. 거주동 기타(경상남도 진주시)·거주형태 원룸, 남/1987~1996. 제출 완료(01:3x)",
+   "keys": [
+    "naverform:6f6gFOGSHuS",
+    "title:하반기구독자만족도조사"
+   ]
+  },
+  {
+   "no": 296,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "12월 이달의 수산물 초성 퀴즈 이벤트",
+   "prize": "다이소 모바일 금액권 1만원권 (10명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/1LJxIad1bNR",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼 무로그인. 정답 '굴, 숭어'(해수부 12월 이달의 수산물 보도자료 확인), 네이버 아이디·블로그 닉네임 [비공개] 비공개]. 제출 완료(01:0x)",
+   "keys": [
+    "naverform:1LJxIad1bNR",
+    "title:12월이달의수산물초성퀴즈"
+   ]
+  },
+  {
+   "no": 295,
+   "appliedAt": "2026-12-10",
+   "platform": "네이버폼",
+   "title": "2026년 한국에너지재단 공식 인스타그램 만족도 조사",
+   "prize": "투썸플레이스 스트로베리 초콜릿 생크림 케이크 (5명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "00:00",
+   "url": "https://form.naver.com/response/5mpbpaJkcKV",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼 무로그인 2페이지. IG [계정 비공개], 팔로우·참여완료 댓글 표기(실제 댓글 미작성 상태로 응답). 제출 완료(23:5x)",
+   "keys": [
+    "naverform:5mpbpaJkcKV",
+    "title:한국에너지재단공식인스타그램만족도조사"
+   ]
+  },
+  {
+   "no": 294,
+   "appliedAt": "2026-12-10",
+   "platform": "네이버폼",
+   "title": "건강도시 릴레이 이벤트 마음건강 4행시 챌린지",
+   "prize": "건강 간식 기프티콘 (200명 추첨)",
+   "deadline": "2026-12-12",
+   "deadlineTime": "23:59",
+   "url": "https://form.naver.com/response/2nksVwSEKBu",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "naver.me/5xgfXtCh→네이버폼 무로그인. 마/음/건/강 4행시 작성(사용자 명의 창작), 서울시 외 다른 지역 거주 선택, 남/30대. 제출 완료(23:0x)",
+   "keys": [
+    "naverform:2nksVwSEKBu",
+    "title:건강도시릴레이마음건강4행시챌린지"
+   ]
+  },
+  {
+   "no": 293,
+   "appliedAt": "2026-12-10",
+   "platform": "네이버폼",
+   "title": "2026년 <KIMST INSIGHT> 4차 만족도 조사",
+   "prize": "커피 기프티콘 1만원 (200명)",
+   "deadline": "2026-12-11",
+   "deadlineTime": "18:00",
+   "url": "https://form.naver.com/response/KW7mvLRJEp2",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼 무로그인 1페이지 8문항. 소속 기타, 퀴즈 오답 항목 ④ 선택, 희망주제 자유서술. 제출 완료(22:4x)",
+   "keys": [
+    "naverform:KW7mvLRJEp2",
+    "title:4차만족도조사"
+   ]
+  },
+  {
+   "no": 292,
+   "appliedAt": "2026-12-10",
+   "platform": "네이버폼",
+   "title": "2026년 양산시시설관리공단 홍보 만족도 조사",
+   "prize": "기프티콘 1만원 (10명 추첨)",
+   "deadline": "2026-12-11",
+   "deadlineTime": "22:00",
+   "url": "https://form.naver.com/response/70X87Gtiutk",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "naver.me/539q5W7G→네이버폼 6페이지 무로그인. 응모자/***-****-****/남/30대, 공단 인지·이용 경험 응답. 제출 완료(22:2x)",
+   "keys": [
+    "naverform:70X87Gtiutk",
+    "title:양산시시설관리공단홍보만족도조사"
+   ]
+  },
+  {
+   "no": 291,
+   "appliedAt": "2026-12-10",
+   "platform": "네이버폼",
+   "title": "2026 KOICA SNS 설문조사 참여하고 크리스마스 선물받기",
+   "prize": "투썸 생블루베리 요거트 생크림 (2명) / 투썸 HOT 카페라떼 R (50명)",
+   "deadline": "2026-12-11",
+   "deadlineTime": "00:00",
+   "url": "https://form.naver.com/response/2kNFGjHnGkM",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼 4페이지 무로그인. 이용매체 유튜브·인스타, 구독 채널 인스타그램(@koica), IG [계정 비공개], 남/31~35세/자영업/비임직원. 제출 완료(22:0x)",
+   "keys": [
+    "naverform:2kNFGjHnGkM",
+    "title:koicasns설문조사하고크리스마스선물받기"
+   ]
+  },
+  {
+   "no": 290,
+   "appliedAt": "2026-12-10",
+   "platform": "네이버폼",
+   "title": "[EVENT] 국가인권위원회 이주인권 12월 초성퀴즈 이벤트",
+   "prize": "보조배터리+인권이 인형키링 (5명) / 텀블러+인권이 인형키링 (5명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "23:30",
+   "url": "https://form.naver.com/response/Cl5CfilmSpw",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼 무로그인(3페이지). 초성 정답 '이주민', 팔로우·좋아요 완료로 응답. 응모자/1993-04-28/***-****-****/경남 진주시 [주소 비공개] → 답변이 제출되었습니다(21:53)",
+   "keys": [
+    "naverform:Cl5CfilmSpw",
+    "title:국가인권위원회이주인권12월초성퀴즈"
+   ]
+  },
   {
    "no": 289,
    "appliedAt": "2026-12-10",
