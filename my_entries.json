@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-10T23:19:22+09:00",
- "today": "2026-12-10",
+ "generatedAt": "2026-12-11T00:05:10+09:00",
+ "today": "2026-12-11",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
@@ -11,7 +11,7 @@
   "lost": 8,
   "wait": 305,
   "withAnnounce": 88,
-  "announcePassed": 11
+  "announcePassed": 12
  },
  "byKey": {
   "url:youtube.com/watch?v=HiCV9bDG4KU": {
