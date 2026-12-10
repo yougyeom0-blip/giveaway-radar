@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-10T10:32:00+09:00",
+  "generatedAt": "2026-12-10T10:36:00+09:00",
   "today": "2026-12-10",
   "source": "서브폰 3 장부",
-  "count": 40,
+  "count": 41,
   "summary": {
-    "total": 40,
+    "total": 41,
     "won": 0,
     "lost": 0,
-    "wait": 40,
-    "withAnnounce": 20,
+    "wait": 41,
+    "withAnnounce": 21,
     "announcePassed": 0
   },
   "byKey": {
@@ -155,6 +155,10 @@
     "url:instagram.com/p/DgooUTRPsk7": {
       "result": "대기",
       "announcedAt": "2026-12-23"
+    },
+    "url:instagram.com/p/DgriGkwnd_g": {
+      "result": "대기",
+      "announcedAt": "2026-12-15"
     }
   },
   "entries": [
@@ -803,6 +807,23 @@
       "keys": [
         "url:instagram.com/p/DgooUTRPsk7",
         "title:한국도로공사 캐릭터 순서 퍼즐 맞추기"
+      ]
+    },
+    {
+      "no": 41,
+      "appliedAt": "2026-12-10",
+      "platform": "인스타그램+구글폼",
+      "title": "[기획예산처] 돈워리 예산 퀴즈 13회차",
+      "prize": "5천원 상당 편의점 쿠폰(10명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgriGkwnd_g/",
+      "result": "대기",
+      "announcedAt": "2026-12-15",
+      "note": "인스타 댓글 '정답: 1번 누리' 게시(523) + 댓글 캡처 첨부해 구글폼 제출 '응답이 기록되었습니다' 확인. 팔로우 조건 없음.",
+      "keys": [
+        "url:instagram.com/p/DgriGkwnd_g",
+        "title:기획예산처 돈워리 예산 퀴즈 13회차"
       ]
     }
   ]
