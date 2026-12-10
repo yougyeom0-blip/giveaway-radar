@@ -4,11 +4,11 @@
  "source": "서브폰 3 장부",
  "count": 63,
  "summary": {
-  "total": 63,
+  "total": 65,
   "won": 0,
   "lost": 0,
-  "wait": 63,
-  "withAnnounce": 31,
+  "wait": 65,
+  "withAnnounce": 32,
   "announcePassed": 1
  },
  "byKey": {
@@ -1359,6 +1359,40 @@
    "keys": [
     "url:instagram.com/p/DfbGrFFk_FN",
     "title:더현대 대구 크리스마스 댓글 이벤트 2026"
+   ]
+  },
+  {
+   "no": 64,
+   "appliedAt": "2026-12-10",
+   "platform": "구글폼",
+   "title": "「파주출판문화정보산업단지 기본계획 수립 및 타당성조사」 설문조사 - 경기도·파주시",
+   "prize": "커피 쿠폰 선착순 650명",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://forms.gle/dHzG9Rn2CEpEG6dP7",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "로그인 없이 구글폼 제출 완료('응답이 기록되었습니다'). 유형 '시민', 거주 파주시 외(경상남도 진주시), 35~39세·남. 출판도시 방문 경험 없음으로 응답(미방문 경로 질문은 건너뜀).",
+   "keys": [
+    "url:forms.gle/dHzG9Rn2CEpEG6dP7",
+    "url:docs.google.com/forms/d/e/1FAIpQLSeEYrrZ_2rwYu4po2arQzzebjNNelo8KTmN0jok4DdItQEhtg"
+   ]
+  },
+  {
+   "no": 65,
+   "appliedAt": "2026-12-10",
+   "platform": "구글폼",
+   "title": "2026년 한국잡월드 누리집 이용 만족도 조사",
+   "prize": "올리브영 모바일상품권 2만원 (30명 추첨)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://forms.gle/MuyzeYMAJNfoFamU7",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "로그인 없이 구글폼 4페이지 제출 완료(감사 인사 확인). 회원 아님·거의 방문하지 않음·경로 '기타(이벤트 안내 링크)'로 응답, 주관식은 '방문 경험이 적어 의견을 드리기 어렵습니다'로 기재. 일반사항 '그 외 기타지역/일반인/30대/남'.",
+   "keys": [
+    "url:forms.gle/MuyzeYMAJNfoFamU7",
+    "url:docs.google.com/forms/d/e/1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg"
    ]
   }
  ]
