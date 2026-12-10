@@ -1,8 +1,8 @@
 {
  "site": "경품 레이더",
- "generatedAt": "2026-12-10T20:09:27+09:00",
+ "generatedAt": "2026-12-10T20:25:42+09:00",
  "today": "2026-12-10",
- "count": 953,
+ "count": 951,
  "mode": "external",
  "sources": [
   {
@@ -12,8 +12,8 @@
    "count": 202,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:09:25+09:00",
-   "mergedCount": 119
+   "fetchedAt": "2026-12-10T20:25:40+09:00",
+   "mergedCount": 118
   },
   {
    "id": "hanpun",
@@ -22,8 +22,8 @@
    "count": 50,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:09:25+09:00",
-   "mergedCount": 33
+   "fetchedAt": "2026-12-10T20:25:40+09:00",
+   "mergedCount": 32
   },
   {
    "id": "yeokdaega",
@@ -32,7 +32,7 @@
    "count": 101,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:09:25+09:00",
+   "fetchedAt": "2026-12-10T20:25:40+09:00",
    "mergedCount": 75
   },
   {
@@ -42,7 +42,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://moapick24.com/llms-full.txt: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-10T20:09:25+09:00",
+   "fetchedAt": "2026-12-10T20:25:40+09:00",
    "mergedCount": 0
   },
   {
@@ -52,7 +52,7 @@
    "count": 168,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:09:25+09:00",
+   "fetchedAt": "2026-12-10T20:25:40+09:00",
    "mergedCount": 161
   },
   {
@@ -62,7 +62,7 @@
    "count": 0,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:09:25+09:00",
+   "fetchedAt": "2026-12-10T20:25:40+09:00",
    "mergedCount": 0
   },
   {
@@ -72,7 +72,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://zzalzzalboard.xyz/api/events: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-10T20:09:25+09:00",
+   "fetchedAt": "2026-12-10T20:25:40+09:00",
    "mergedCount": 0
   },
   {
@@ -82,7 +82,7 @@
    "count": 94,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:09:25+09:00",
+   "fetchedAt": "2026-12-10T20:25:40+09:00",
    "mergedCount": 79
   },
   {
@@ -92,7 +92,7 @@
    "count": 12,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:09:25+09:00",
+   "fetchedAt": "2026-12-10T20:25:40+09:00",
    "mergedCount": 10
   },
   {
@@ -102,7 +102,7 @@
    "count": 135,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:09:25+09:00",
+   "fetchedAt": "2026-12-10T20:25:40+09:00",
    "mergedCount": 127
   },
   {
@@ -112,7 +112,7 @@
    "count": 293,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:09:25+09:00",
+   "fetchedAt": "2026-12-10T20:25:40+09:00",
    "mergedCount": 252
   },
   {
@@ -122,7 +122,7 @@
    "count": 49,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:09:25+09:00",
+   "fetchedAt": "2026-12-10T20:25:40+09:00",
    "mergedCount": 49
   },
   {
@@ -132,7 +132,7 @@
    "count": 30,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:09:25+09:00",
+   "fetchedAt": "2026-12-10T20:25:40+09:00",
    "mergedCount": 28
   },
   {
@@ -142,7 +142,7 @@
    "count": 22,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:09:25+09:00",
+   "fetchedAt": "2026-12-10T20:25:40+09:00",
    "mergedCount": 22
   },
   {
@@ -152,7 +152,7 @@
    "count": 31,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:09:25+09:00",
+   "fetchedAt": "2026-12-10T20:25:40+09:00",
    "mergedCount": 31
   },
   {
@@ -162,7 +162,7 @@
    "count": 21,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:09:25+09:00",
+   "fetchedAt": "2026-12-10T20:25:40+09:00",
    "mergedCount": 21
   },
   {
@@ -172,7 +172,7 @@
    "count": 82,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:09:25+09:00",
+   "fetchedAt": "2026-12-10T20:25:40+09:00",
    "mergedCount": 80
   }
  ],
@@ -180,7 +180,7 @@
   "conditions": {
    "direct": 334,
    "login": 59,
-   "sns": 541,
+   "sns": 539,
    "identity": 8,
    "app": 5,
    "purchase": 6
@@ -189,10 +189,10 @@
    "자체사이트": 382,
    "X(트위터)": 1,
    "네이버폼": 109,
-   "인스타그램": 178,
+   "인스타그램": 177,
    "유튜브": 31,
    "네이버블로그": 2,
-   "구글폼": 58,
+   "구글폼": 57,
    "응모처 미확인": 185,
    "페이스북": 1,
    "카카오톡": 4,
@@ -203,12 +203,12 @@
    "yeokdaega": 75,
    "rewardrank": 161,
    "ssalmeok": 79,
-   "ddalkak": 119,
+   "ddalkak": 118,
    "eventro": 127,
    "dinnerqueen": 28,
    "sayview": 49,
    "contestkorea": 21,
-   "hanpun": 33,
+   "hanpun": 32,
    "lalatap": 10,
    "allcon": 80,
    "freeticket": 252,
@@ -217,9 +217,9 @@
   }
  },
  "dropped": {
-  "noEntry": 68,
+  "noEntry": 69,
   "notice": 0,
-  "dupMerged": 228
+  "dupMerged": 229
  },
  "events": [
   {
@@ -15409,7 +15409,7 @@
    "platform": "own_site",
    "platformLabel": "자체사이트",
    "requires": {
-    "login": false,
+    "login": true,
     "sns": true,
     "identity": false,
     "app": false,
@@ -23945,54 +23945,6 @@
    "agentForbidden": false
   },
   {
-   "id": "2d63cf4867",
-   "key": "gform:1FAIpQLSd2ab50veCTuf3-8SYUBzAz1A49ffgzQn5HGDUxULo2ZoqAMQ",
-   "title": "노원구 2027년 나는 이렇게 될거양 새해 소망 댓글 이벤트",
-   "host": "노원구",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "커피 교환권 5,000원 (250명)",
-   "prizes": [
-    {
-     "name": "커피 교환권 5,000원",
-     "winners": 250
-    }
-   ],
-   "winners": 250,
-   "deadline": "2026-12-16",
-   "deadlineTime": "20:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": true,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "서울",
-   "subregion": "노원",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSd2ab50veCTuf3-8SYUBzAz1A49ffgzQn5HGDUxULo2ZoqAMQ/viewform",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/nowon-new-year-wish-comment-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-10",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "834609b4fa",
    "key": "gshort:E2SxQx3fVRn9ekYd8",
    "title": "노원구 2027년 새해 소망 댓글 이벤트",
@@ -29396,54 +29348,6 @@
    "agentForbidden": false
   },
   {
-   "id": "af77ef7800",
-   "key": "insta:DgpSaNtEg0k",
-   "title": "[충북소방본부] SNS 구독하고 설문 참여해 편의점 1만원 받자",
-   "host": "충북소방본부",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "편의점 기프티콘 1만원권 (280명)",
-   "prizes": [
-    {
-     "name": "편의점 기프티콘 1만원권 (280명)",
-     "winners": 280
-    }
-   ],
-   "winners": 280,
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DgpSaNtEg0k",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/DgpSaNtEg0k",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "aad58d2cd9",
    "key": "naverform:A6zFJ0uUTg3",
    "title": "2026 대한민국 펀드대상 올해의 혁신ETF 수상 기념 퀴즈 이벤트",
@@ -32079,8 +31983,8 @@
   {
    "id": "0bee3cb035",
    "key": "moaform:answers",
-   "title": "[한국해양수산개발원] 설문조사",
-   "host": "한국해양수산개발원",
+   "title": "[경기도 자원] 봉사 만족도 조사",
+   "host": "경기도 자원",
    "category": "survey",
    "categoryLabel": "설문",
    "prize": "경품 공지 참고",
@@ -32105,7 +32009,7 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://answer.moaform.com/answers/Me4BGa",
+   "entryUrl": "https://answer.moaform.com/answers/W7wo72?utm_content=link_in_bio&fbclid=PAb21jcAWHXwpleHRuA2FlbQMxMDAAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAactRQBgH_yh1H85oD8mlzEmvXDa4oSrhUoWSnZRGIG_1JM0i9gsq5AH2yI-kg_aem_0Xf6kuHYS0H_1NBrAoGyNw",
    "entryLabel": "바로 응모",
    "sources": [
     "hanpun",
@@ -32115,7 +32019,7 @@
     "한푼줍줍",
     "쌀먹냥"
    ],
-   "sourceUrl": "https://answer.moaform.com/answers/Me4BGa",
+   "sourceUrl": "https://answer.moaform.com/answers/W7wo72?utm_content=link_in_bio&fbclid=PAb21jcAWHXwpleHRuA2FlbQMxMDAAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAactRQBgH_yh1H85oD8mlzEmvXDa4oSrhUoWSnZRGIG_1JM0i9gsq5AH2yI-kg_aem_0Xf6kuHYS0H_1NBrAoGyNw",
    "estMinutes": null,
    "addedAt": "2026-12-10",
    "announcedAt": "",

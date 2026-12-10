@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-10T20:09:27+09:00",
+ "generatedAt": "2026-12-10T20:25:42+09:00",
  "today": "2026-12-10",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 283,
+ "count": 288,
  "summary": {
-  "total": 283,
+  "total": 288,
   "won": 1,
   "lost": 8,
-  "wait": 274,
+  "wait": 279,
   "withAnnounce": 88,
   "announcePassed": 11
  },
@@ -728,6 +728,91 @@
   }
  },
  "entries": [
+  {
+   "no": 288,
+   "appliedAt": "2026-12-10",
+   "platform": "구글폼",
+   "title": "사학연금 2026년도 홍보성과측정 종합 설문조사",
+   "prize": "투썸플레이스 (300명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "5페이지 무로그인(일반 국민). '응답이 기록되었습니다' 확인(20:55)",
+   "keys": [
+    "gform:1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ",
+    "title:사학연금도홍보성과측정종합설문조사"
+   ]
+  },
+  {
+   "no": 287,
+   "appliedAt": "2026-12-10",
+   "platform": "네이버폼",
+   "title": "2026년 용인시청소년미래재단 이용(외부) 고객 만족도 조사",
+   "prize": "기프티콘 (50명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/I3sSDaSrDyj",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "3페이지 무로그인 제출. '참여 경험 없음' 선택·이름/휴대전화 기재, 제출 완료 확인(20:44)",
+   "keys": [
+    "naverform:I3sSDaSrDyj",
+    "title:용인시청소년미래재단이용고객만족도조사"
+   ]
+  },
+  {
+   "no": 286,
+   "appliedAt": "2026-12-10",
+   "platform": "기관 홈페이지",
+   "title": "대구시 금주의 퀴즈 제382회",
+   "prize": "경품 공지 참고 (정답자 10명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=382",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "정답 '인권', 거주지역 기타(경상남도 진주시). '신청하신 내용이 등록되었습니다' 확인(20:33)",
+   "keys": [
+    "url:daegu.go.kr/front/quiz/responseQuiz.do?round=382",
+    "title:대구시금주의퀴즈제382회"
+   ]
+  },
+  {
+   "no": 285,
+   "appliedAt": "2026-12-10",
+   "platform": "구글폼",
+   "title": "2026년 화물차 최고속도제한 스티커 대국민 인식도 조사",
+   "prize": "커피 기프티콘 (인원 미공개)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "한국교통안전공단·12문항 무로그인. 성명·***-****-**** 기재 → '응답이 기록되었습니다'(20:22)",
+   "keys": [
+    "gform:1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ",
+    "title:화물차최고속도제한스티커대국민인식도조사"
+   ]
+  },
+  {
+   "no": 284,
+   "appliedAt": "2026-12-10",
+   "platform": "네이버폼",
+   "title": "2026 경남청년 온라인 채널 만족도 조사",
+   "prize": "올리브영 상품권 5,000원권 (100명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/Bk9LZClM5EE",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "22문항 무로그인 제출(남·30대·경남 진주·자영업). 제출 완료 화면 확인(20:11)",
+   "keys": [
+    "naverform:Bk9LZClM5EE",
+    "title:경남청년온라인채널만족도조사"
+   ]
+  },
   {
    "no": 283,
    "appliedAt": "2026-12-10",
