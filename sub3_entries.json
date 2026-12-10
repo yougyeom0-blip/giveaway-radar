@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-10T10:36:00+09:00",
+  "generatedAt": "2026-12-10T10:52:00+09:00",
   "today": "2026-12-10",
   "source": "서브폰 3 장부",
-  "count": 41,
+  "count": 42,
   "summary": {
-    "total": 41,
+    "total": 42,
     "won": 0,
     "lost": 0,
-    "wait": 41,
-    "withAnnounce": 21,
+    "wait": 42,
+    "withAnnounce": 22,
     "announcePassed": 0
   },
   "byKey": {
@@ -159,6 +159,10 @@
     "url:instagram.com/p/DgriGkwnd_g": {
       "result": "대기",
       "announcedAt": "2026-12-15"
+    },
+    "url:instagram.com/p/Dgt3bljmCaE": {
+      "result": "대기",
+      "announcedAt": "2026-12-28"
     }
   },
   "entries": [
@@ -824,6 +828,23 @@
       "keys": [
         "url:instagram.com/p/DgriGkwnd_g",
         "title:기획예산처 돈워리 예산 퀴즈 13회차"
+      ]
+    },
+    {
+      "no": 42,
+      "appliedAt": "2026-12-10",
+      "platform": "인스타그램(댓글)",
+      "title": "[한국사회보장정보원] 복지멤버십 캐릭터와 함께! 도전 복지 골든벨",
+      "prize": "투썸플레이스 아메리카노 모바일 교환권(40명)",
+      "deadline": "2026-12-22",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Dgt3bljmCaE/",
+      "result": "대기",
+      "announcedAt": "2026-12-28",
+      "note": "@ssiskorea 팔로우 + 댓글 '1번 1 / 2번 O / 3번 O' 게시(562→563 확인). 폼 없음(댓글만). 3문항 모두 게시물 퀴즈 이미지·힌트로 정답 확인.",
+      "keys": [
+        "url:instagram.com/p/Dgt3bljmCaE",
+        "title:한국사회보장정보원 도전 복지 골든벨"
       ]
     }
   ]
