@@ -1,8 +1,8 @@
 {
  "site": "경품 레이더",
- "generatedAt": "2026-12-10T11:25:18+09:00",
+ "generatedAt": "2026-12-10T12:05:57+09:00",
  "today": "2026-12-10",
- "count": 939,
+ "count": 940,
  "mode": "external",
  "sources": [
   {
@@ -12,7 +12,7 @@
    "count": 204,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T11:25:16+09:00",
+   "fetchedAt": "2026-12-10T12:05:56+09:00",
    "mergedCount": 123
   },
   {
@@ -22,7 +22,7 @@
    "count": 50,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T11:25:16+09:00",
+   "fetchedAt": "2026-12-10T12:05:56+09:00",
    "mergedCount": 36
   },
   {
@@ -32,7 +32,7 @@
    "count": 96,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T11:25:16+09:00",
+   "fetchedAt": "2026-12-10T12:05:56+09:00",
    "mergedCount": 70
   },
   {
@@ -42,7 +42,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://moapick24.com/llms-full.txt: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-10T11:25:16+09:00",
+   "fetchedAt": "2026-12-10T12:05:56+09:00",
    "mergedCount": 0
   },
   {
@@ -52,7 +52,7 @@
    "count": 168,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T11:25:16+09:00",
+   "fetchedAt": "2026-12-10T12:05:56+09:00",
    "mergedCount": 165
   },
   {
@@ -62,7 +62,7 @@
    "count": 0,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T11:25:16+09:00",
+   "fetchedAt": "2026-12-10T12:05:56+09:00",
    "mergedCount": 0
   },
   {
@@ -72,7 +72,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://zzalzzalboard.xyz/api/events: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-10T11:25:16+09:00",
+   "fetchedAt": "2026-12-10T12:05:56+09:00",
    "mergedCount": 0
   },
   {
@@ -82,7 +82,7 @@
    "count": 68,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T11:25:16+09:00",
+   "fetchedAt": "2026-12-10T12:05:56+09:00",
    "mergedCount": 58
   },
   {
@@ -92,7 +92,7 @@
    "count": 12,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T11:25:16+09:00",
+   "fetchedAt": "2026-12-10T12:05:56+09:00",
    "mergedCount": 10
   },
   {
@@ -102,7 +102,7 @@
    "count": 135,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T11:25:16+09:00",
+   "fetchedAt": "2026-12-10T12:05:56+09:00",
    "mergedCount": 127
   },
   {
@@ -112,18 +112,18 @@
    "count": 293,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T11:25:16+09:00",
+   "fetchedAt": "2026-12-10T12:05:56+09:00",
    "mergedCount": 252
   },
   {
    "id": "sayview",
    "name": "세이뷰",
    "home": "https://sayview.co.kr/campaigns",
-   "count": 42,
+   "count": 43,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T11:25:16+09:00",
-   "mergedCount": 42
+   "fetchedAt": "2026-12-10T12:05:56+09:00",
+   "mergedCount": 43
   },
   {
    "id": "dinnerqueen",
@@ -132,7 +132,7 @@
    "count": 30,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T11:25:16+09:00",
+   "fetchedAt": "2026-12-10T12:05:56+09:00",
    "mergedCount": 28
   },
   {
@@ -142,7 +142,7 @@
    "count": 22,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T11:25:16+09:00",
+   "fetchedAt": "2026-12-10T12:05:56+09:00",
    "mergedCount": 22
   },
   {
@@ -152,7 +152,7 @@
    "count": 30,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T11:25:16+09:00",
+   "fetchedAt": "2026-12-10T12:05:56+09:00",
    "mergedCount": 30
   },
   {
@@ -162,7 +162,7 @@
    "count": 21,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T11:25:16+09:00",
+   "fetchedAt": "2026-12-10T12:05:56+09:00",
    "mergedCount": 21
   },
   {
@@ -172,7 +172,7 @@
    "count": 79,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T11:25:16+09:00",
+   "fetchedAt": "2026-12-10T12:05:56+09:00",
    "mergedCount": 77
   }
  ],
@@ -180,13 +180,13 @@
   "conditions": {
    "direct": 328,
    "login": 50,
-   "sns": 540,
+   "sns": 541,
    "identity": 10,
    "app": 5,
    "purchase": 6
   },
   "platforms": {
-   "자체사이트": 371,
+   "자체사이트": 372,
    "X(트위터)": 1,
    "네이버폼": 102,
    "인스타그램": 182,
@@ -205,7 +205,7 @@
    "ssalmeok": 58,
    "eventro": 127,
    "dinnerqueen": 28,
-   "sayview": 42,
+   "sayview": 43,
    "hanpun": 36,
    "contestkorea": 21,
    "allcon": 77,
@@ -28753,6 +28753,54 @@
    ],
    "sourceUrl": "https://freeticket.co.kr/deal/%EC%B9%B4%EB%A9%94%EB%9E%A9-%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EB%AC%B4%EC%8B%A0%EC%82%AC-5%EB%A7%8C-%EC%9B%90-%EC%83%81%ED%92%88%EA%B6%8C-202612/",
    "estMinutes": 2,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "a11bec5bd6",
+   "key": "url:sayview.co.kr/campaigns/517a8580-a140-4520-9c02-843ed824d222",
+   "title": "[서울/강서구] 브런치·파스타 2인 식사 체험",
+   "host": "",
+   "category": "trial",
+   "categoryLabel": "체험단",
+   "prize": "지중해식 웜 샐러드(16,900원) · 프렌치 토스트(18,900원) · 베이컨 크림 뇨끼(20,900원) 중 1가지 + 아메리카노 또는 허브티 L 2… (5명)",
+   "prizes": [
+    {
+     "name": "지중해식 웜 샐러드(16,900원) · 프렌치 토스트(18,900원) · 베이컨 크림 뇨끼(20,900원) 중 1가지 + 아메리카노 또는 허브티 L 2…",
+     "winners": 5
+    }
+   ],
+   "winners": 5,
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "own_site",
+   "platformLabel": "자체사이트",
+   "requires": {
+    "login": true,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "서울",
+   "subregion": "강서",
+   "trialType": "방문형",
+   "tags": [],
+   "entryUrl": "https://sayview.co.kr/campaigns/517a8580-a140-4520-9c02-843ed824d222",
+   "entryLabel": "세이뷰에서 신청",
+   "sources": [
+    "sayview"
+   ],
+   "sourceNames": [
+    "세이뷰"
+   ],
+   "sourceUrl": "https://sayview.co.kr/campaigns/517a8580-a140-4520-9c02-843ed824d222",
+   "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
    "agentForbidden": false
