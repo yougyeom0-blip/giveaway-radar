@@ -1,6 +1,6 @@
 {
  "site": "경품 레이더",
- "generatedAt": "2026-12-10T20:07:22+09:00",
+ "generatedAt": "2026-12-10T20:09:27+09:00",
  "today": "2026-12-10",
  "count": 953,
  "mode": "external",
@@ -12,7 +12,7 @@
    "count": 202,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:07:21+09:00",
+   "fetchedAt": "2026-12-10T20:09:25+09:00",
    "mergedCount": 119
   },
   {
@@ -22,7 +22,7 @@
    "count": 50,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:07:21+09:00",
+   "fetchedAt": "2026-12-10T20:09:25+09:00",
    "mergedCount": 33
   },
   {
@@ -32,7 +32,7 @@
    "count": 101,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:07:21+09:00",
+   "fetchedAt": "2026-12-10T20:09:25+09:00",
    "mergedCount": 75
   },
   {
@@ -42,7 +42,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://moapick24.com/llms-full.txt: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-10T20:07:21+09:00",
+   "fetchedAt": "2026-12-10T20:09:25+09:00",
    "mergedCount": 0
   },
   {
@@ -52,7 +52,7 @@
    "count": 168,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:07:21+09:00",
+   "fetchedAt": "2026-12-10T20:09:25+09:00",
    "mergedCount": 161
   },
   {
@@ -62,7 +62,7 @@
    "count": 0,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:07:21+09:00",
+   "fetchedAt": "2026-12-10T20:09:25+09:00",
    "mergedCount": 0
   },
   {
@@ -72,7 +72,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://zzalzzalboard.xyz/api/events: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-10T20:07:21+09:00",
+   "fetchedAt": "2026-12-10T20:09:25+09:00",
    "mergedCount": 0
   },
   {
@@ -82,7 +82,7 @@
    "count": 94,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:07:21+09:00",
+   "fetchedAt": "2026-12-10T20:09:25+09:00",
    "mergedCount": 79
   },
   {
@@ -92,7 +92,7 @@
    "count": 12,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:07:21+09:00",
+   "fetchedAt": "2026-12-10T20:09:25+09:00",
    "mergedCount": 10
   },
   {
@@ -102,7 +102,7 @@
    "count": 135,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:07:21+09:00",
+   "fetchedAt": "2026-12-10T20:09:25+09:00",
    "mergedCount": 127
   },
   {
@@ -112,7 +112,7 @@
    "count": 293,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:07:21+09:00",
+   "fetchedAt": "2026-12-10T20:09:25+09:00",
    "mergedCount": 252
   },
   {
@@ -122,7 +122,7 @@
    "count": 49,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:07:21+09:00",
+   "fetchedAt": "2026-12-10T20:09:25+09:00",
    "mergedCount": 49
   },
   {
@@ -132,7 +132,7 @@
    "count": 30,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:07:21+09:00",
+   "fetchedAt": "2026-12-10T20:09:25+09:00",
    "mergedCount": 28
   },
   {
@@ -142,7 +142,7 @@
    "count": 22,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:07:21+09:00",
+   "fetchedAt": "2026-12-10T20:09:25+09:00",
    "mergedCount": 22
   },
   {
@@ -152,7 +152,7 @@
    "count": 31,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:07:21+09:00",
+   "fetchedAt": "2026-12-10T20:09:25+09:00",
    "mergedCount": 31
   },
   {
@@ -162,7 +162,7 @@
    "count": 21,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:07:21+09:00",
+   "fetchedAt": "2026-12-10T20:09:25+09:00",
    "mergedCount": 21
   },
   {
@@ -172,7 +172,7 @@
    "count": 82,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:07:21+09:00",
+   "fetchedAt": "2026-12-10T20:09:25+09:00",
    "mergedCount": 80
   }
  ],
@@ -15409,7 +15409,7 @@
    "platform": "own_site",
    "platformLabel": "자체사이트",
    "requires": {
-    "login": true,
+    "login": false,
     "sns": true,
     "identity": false,
     "app": false,
