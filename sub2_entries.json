@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-10T17:00:00+09:00",
+ "generatedAt": "2026-12-10T18:10:00+09:00",
  "today": "2026-12-10",
  "source": "서브폰 2 장부",
- "count": 144,
+ "count": 146,
  "summary": {
-  "total": 144,
+  "total": 146,
   "won": 0,
   "lost": 0,
-  "wait": 144,
+  "wait": 146,
   "withAnnounce": 85,
   "announcePassed": 0
  },
@@ -1342,6 +1342,22 @@
    "announcedAt": ""
   },
   "title:연구개발특구옥외광고만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:naver.me/58qKhGaL": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2차한국원자력환경공단누리집만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gshort:ZUA4nJT8RPz4Vvo28": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:착한가격업소및홈페이지이용자만족도설문조사": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -3822,6 +3838,40 @@
    "keys": [
     "gshort:gkaAcooeKdtPqNga7",
     "title:연구개발특구옥외광고만족도조사"
+   ]
+  },
+  {
+   "no": 154,
+   "appliedAt": "2026-12-10",
+   "deadlineTime": "",
+   "title": "2026년 2차 한국원자력환경공단 누리집 만족도 조사",
+   "prize": "투썸플레이스 아메리카노 (100명 추첨)",
+   "deadline": "2026-12-18",
+   "platform": "네이버폼",
+   "url": "https://naver.me/58qKhGaL",
+   "announcedAt": "",
+   "note": "개인정보·제3자 제공 동의 후 10페이지 응답(방문빈도·기기·메뉴 만족도), 주관식 2건(통계 화면·PDF 개선) 작성, '답변이 제출되었습니다' 확인",
+   "result": "대기",
+   "keys": [
+    "url:naver.me/58qKhGaL",
+    "title:2차한국원자력환경공단누리집만족도조사"
+   ]
+  },
+  {
+   "no": 155,
+   "appliedAt": "2026-12-10",
+   "deadlineTime": "",
+   "title": "착한가격업소 및 홈페이지 이용자 만족도 설문조사",
+   "prize": "모바일 편의점 상품권 5천원 (100명)·아이스크림 1만원 (3명)",
+   "deadline": "2026-12-16",
+   "platform": "구글폼",
+   "url": "https://forms.gle/ZUA4nJT8RPz4Vvo28",
+   "announcedAt": "",
+   "note": "업소 미이용 응답자로 홈페이지 만족도 13문항과 건의사항 작성, 개인정보 동의 후 제출(감사 화면 확인)",
+   "result": "대기",
+   "keys": [
+    "gshort:ZUA4nJT8RPz4Vvo28",
+    "title:착한가격업소및홈페이지이용자만족도설문조사"
    ]
   }
  ]
