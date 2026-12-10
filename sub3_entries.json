@@ -4,10 +4,10 @@
  "source": "서브폰 3 장부",
  "count": 70,
  "summary": {
-  "total": 73,
+  "total": 74,
   "won": 0,
   "lost": 0,
-  "wait": 73,
+  "wait": 74,
   "withAnnounce": 38,
   "announcePassed": 1
  },
@@ -1539,6 +1539,23 @@
    "keys": [
     "url:yangcheon.go.kr/site/yangcheon/ex/poll/PollUserFForm.do?plIdx=PL00000282",
     "title:양천구 10대 뉴스 투표 2026"
+   ]
+  },
+  {
+   "no": 74,
+   "appliedAt": "2026-12-10",
+   "platform": "자체웹폼",
+   "title": "2026년 12월 재정퀴즈 (유보통합 완성 목표 시점)",
+   "prize": "모바일 커피쿠폰 (정답자 추첨)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "로그인 없이 제출 완료('응모가 완료되었습니다' alert 확인). 정답 ③ 2030년 — NABO 나보포커스 제178호·아주경제 보도 및 교육부 2026년 8월 하반기 업무계획(2026→2030 조정)으로 확인. 이름·010-2934-1122 등록.",
+   "keys": [
+    "url:nabo.go.kr/ko/fiscalQuiz/quiz.do",
+    "title:재정퀴즈 2026년 12월 유보통합"
    ]
   }
  ]
