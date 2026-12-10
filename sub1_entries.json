@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-11T03:21:39+09:00",
+ "generatedAt": "2026-12-11T03:28:19+09:00",
  "today": "2026-12-11",
  "source": "서브폰 1 장부",
- "count": 39,
+ "count": 41,
  "summary": {
-  "total": 39,
+  "total": 41,
   "won": 0,
   "lost": 0,
-  "wait": 39,
-  "withAnnounce": 8,
+  "wait": 41,
+  "withAnnounce": 10,
   "announcePassed": 0
  },
  "byKey": {
@@ -339,6 +339,30 @@
   "title:인천광역시 공간정보 포털 아이맵(I-MAP) 서비스 이용 만족도 조사": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "gform:1FAIpQLSeLphXxm__138f6v6pXF4kNbv8IsPY_WO8AuOt-Ng53lvCmMg": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "insta:DgtWUE7sBcw": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:내가 뽑은 정책소통 K 지식재산처 응원 이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "naverform:3msrzEXK5cW": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:DgovYKAj0WI": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:[건강보험심사평가원] 건강 스탬프 모으기 EVENT 12월": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
   }
  },
  "entries": [
@@ -1007,6 +1031,42 @@
    "keys": [
     "url:imap.incheon.go.kr/sgp/ias/publicSrvy",
     "title:인천광역시 공간정보 포털 아이맵(I-MAP) 서비스 이용 만족도 조사"
+   ]
+  },
+  {
+   "no": 40,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "내가 뽑은 정책소통 K 지식재산처 응원 이벤트",
+   "prize": "갤럭시 워치9 (1명) / 아이스 아메리카노 (700명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeLphXxm__138f6v6pXF4kNbv8IsPY_WO8AuOt-Ng53lvCmMg/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "인스타 @moipkorea 이벤트 게시물 좋아요+응원 댓글 작성 후 인증샷 2장 첨부 제출(구글폼 제출 완료 화면 확인)",
+   "keys": [
+    "gform:1FAIpQLSeLphXxm__138f6v6pXF4kNbv8IsPY_WO8AuOt-Ng53lvCmMg",
+    "insta:DgtWUE7sBcw",
+    "title:내가 뽑은 정책소통 K 지식재산처 응원 이벤트"
+   ]
+  },
+  {
+   "no": 41,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "[건강보험심사평가원] 건강 스탬프 모으기 EVENT 12월",
+   "prize": "네이버페이 포인트 5,000원 (100명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/3msrzEXK5cW",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "인스타 @ok_hira 팔로우 인증 캡처 첨부·제출 완료(\"답변이 제출되었습니다\" 확인). 댓글은 동일 이벤트 게시물(insta:DgovYKAj0WI)에 yougyeom0 계정으로 기작성돼 있어 jamesgyeom 댓글은 추가하지 않음(중복 위험)",
+   "keys": [
+    "naverform:3msrzEXK5cW",
+    "insta:DgovYKAj0WI",
+    "title:[건강보험심사평가원] 건강 스탬프 모으기 EVENT 12월"
    ]
   }
  ]
