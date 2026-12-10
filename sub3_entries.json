@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-10T17:26:00+09:00",
+ "generatedAt": "2026-12-10T18:30:00+09:00",
  "today": "2026-12-10",
  "source": "서브폰 3 장부",
- "count": 59,
+ "count": 60,
  "summary": {
-  "total": 59,
+  "total": 60,
   "won": 0,
   "lost": 0,
-  "wait": 59,
+  "wait": 60,
   "withAnnounce": 28,
   "announcePassed": 0
  },
@@ -1294,6 +1294,23 @@
    "note": "로그인 없이 열림. 정답 O(2024년 방송프로그램 수출 6.12억달러 > 수입 0.74억달러, 방송통계 대시보드 확인). 제출 뒤 '응모가 완료되었습니다' 확인.",
    "keys": [
     "url:mediastat.or.kr/kor/event/EventPage.html"
+   ]
+  },
+  {
+   "no": 60,
+   "appliedAt": "2026-12-10",
+   "platform": "이메일",
+   "title": "청정하남 12월호 독자퀴즈(낱말퍼즐) - 하남시",
+   "prize": "모바일 상품권(10명 추첨)",
+   "deadline": "2026-12-12",
+   "deadlineTime": "",
+   "url": "https://www.hanam.go.kr/cleanh/cleanhBbsNttWebView.do?key=4348&nttNo=3566",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "메일(hanamevent2026@naver.com)로 정답 제출 완료, Gmail 발송 확인. 정답 6개 모두 12월호 지면 기사로 확인(네트왓킹·민선9기·스마트쉘터·스마트·민원팀·한파쉼터)",
+   "keys": [
+    "url:hanam.go.kr/cleanh/cleanhBbsNttWebView.do?key=4348&nttNo=3566",
+    "title:청정하남 독자퀴즈 2026-12"
    ]
   }
  ]
