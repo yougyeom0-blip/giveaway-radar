@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-10T21:59:27+09:00",
+ "generatedAt": "2026-12-10T22:29:22+09:00",
  "today": "2026-12-10",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 299,
+ "count": 302,
  "summary": {
-  "total": 299,
+  "total": 302,
   "won": 1,
   "lost": 8,
-  "wait": 290,
+  "wait": 293,
   "withAnnounce": 88,
   "announcePassed": 11
  },
@@ -728,6 +728,57 @@
   }
  },
  "entries": [
+  {
+   "no": 302,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램",
+   "title": "2026 GKL사회공헌재단 SNS 콘텐츠 어워즈 이벤트",
+   "prize": "음료 기프티콘 (30명 / IG 10·FB 10·YT 10)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DghBgwMEie9/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@gkl_foundation 팔로우+좋아요+\"3번 햅삐지키리 서포터즈\" 선택 이유 댓글 게시([계정 비공개], 22:47 확인). 인증 네이버폼(프로필 링크트리)은 네이버 로그인 필수로 미제출.",
+   "keys": [
+    "insta:DghBgwMEie9",
+    "title:gkl사회공헌재단sns콘텐츠어워즈"
+   ]
+  },
+  {
+   "no": 301,
+   "appliedAt": "2026-12-10",
+   "platform": "유튜브",
+   "title": "고립·은둔청년 인식개선교육 영상 댓글 이벤트(마인두TV)",
+   "prize": "소정의 선물 (100명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=p46VH0qbnJs",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "영상 시청 후 응원 댓글 게시(@jangbagunirob 22:41, 1차 시도 Returned error 후 재게시 성공). 인증폼 naver.me/GdTZrdGJ → 404 페이지 없음으로 미제출. 캡처 downloads/sns-1210/yt_isolation_comment2-2026-12-10-222547.png",
+   "keys": [
+    "url:youtube.com/watch?v=p46VH0qbnJs",
+    "title:고립은둔청년인식개선교육영상댓글"
+   ]
+  },
+  {
+   "no": 300,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램",
+   "title": "수성구 겨울명소 추천 이벤트(@suseongtogether)",
+   "prize": "투썸플레이스 아메리카노 (50명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DggqyCPSiJ1/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@suseongtogether 팔로우+좋아요+겨울명소 추천 댓글 게시([계정 비공개], 22:24 확인). 인증 네이버폼(naver.me/FUi4ESpD→form.naver.com/response/D6lPwGGZMhd)이 n[계정 비공개] 로그인으로 리다이렉트되어 미제출. 캡처 downloads/sns-1210/ig_suseong_comment-2026-12-10-222451.png",
+   "keys": [
+    "insta:DggqyCPSiJ1",
+    "title:수성구겨울명소추천"
+   ]
+  },
   {
    "no": 299,
    "appliedAt": "2026-12-10",

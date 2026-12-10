@@ -1,6 +1,6 @@
 {
  "site": "경품 레이더",
- "generatedAt": "2026-12-10T21:59:27+09:00",
+ "generatedAt": "2026-12-10T22:29:22+09:00",
  "today": "2026-12-10",
  "count": 952,
  "mode": "external",
@@ -12,8 +12,8 @@
    "count": 202,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T21:59:25+09:00",
-   "mergedCount": 118
+   "fetchedAt": "2026-12-10T22:29:20+09:00",
+   "mergedCount": 117
   },
   {
    "id": "hanpun",
@@ -22,8 +22,8 @@
    "count": 50,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T21:59:25+09:00",
-   "mergedCount": 31
+   "fetchedAt": "2026-12-10T22:29:20+09:00",
+   "mergedCount": 30
   },
   {
    "id": "yeokdaega",
@@ -32,7 +32,7 @@
    "count": 105,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T21:59:25+09:00",
+   "fetchedAt": "2026-12-10T22:29:20+09:00",
    "mergedCount": 78
   },
   {
@@ -42,7 +42,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://moapick24.com/llms-full.txt: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-10T21:59:25+09:00",
+   "fetchedAt": "2026-12-10T22:29:20+09:00",
    "mergedCount": 0
   },
   {
@@ -52,7 +52,7 @@
    "count": 168,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T21:59:25+09:00",
+   "fetchedAt": "2026-12-10T22:29:20+09:00",
    "mergedCount": 161
   },
   {
@@ -62,7 +62,7 @@
    "count": 0,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T21:59:25+09:00",
+   "fetchedAt": "2026-12-10T22:29:20+09:00",
    "mergedCount": 0
   },
   {
@@ -72,7 +72,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://zzalzzalboard.xyz/api/events: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-10T21:59:25+09:00",
+   "fetchedAt": "2026-12-10T22:29:20+09:00",
    "mergedCount": 0
   },
   {
@@ -82,7 +82,7 @@
    "count": 94,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T21:59:25+09:00",
+   "fetchedAt": "2026-12-10T22:29:20+09:00",
    "mergedCount": 79
   },
   {
@@ -92,7 +92,7 @@
    "count": 12,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T21:59:25+09:00",
+   "fetchedAt": "2026-12-10T22:29:20+09:00",
    "mergedCount": 10
   },
   {
@@ -102,7 +102,7 @@
    "count": 135,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T21:59:25+09:00",
+   "fetchedAt": "2026-12-10T22:29:20+09:00",
    "mergedCount": 127
   },
   {
@@ -112,7 +112,7 @@
    "count": 293,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T21:59:25+09:00",
+   "fetchedAt": "2026-12-10T22:29:20+09:00",
    "mergedCount": 252
   },
   {
@@ -122,7 +122,7 @@
    "count": 49,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T21:59:25+09:00",
+   "fetchedAt": "2026-12-10T22:29:20+09:00",
    "mergedCount": 49
   },
   {
@@ -132,7 +132,7 @@
    "count": 30,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T21:59:25+09:00",
+   "fetchedAt": "2026-12-10T22:29:20+09:00",
    "mergedCount": 28
   },
   {
@@ -142,7 +142,7 @@
    "count": 22,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T21:59:25+09:00",
+   "fetchedAt": "2026-12-10T22:29:20+09:00",
    "mergedCount": 22
   },
   {
@@ -152,7 +152,7 @@
    "count": 31,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T21:59:25+09:00",
+   "fetchedAt": "2026-12-10T22:29:20+09:00",
    "mergedCount": 31
   },
   {
@@ -162,7 +162,7 @@
    "count": 21,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T21:59:25+09:00",
+   "fetchedAt": "2026-12-10T22:29:20+09:00",
    "mergedCount": 21
   },
   {
@@ -172,7 +172,7 @@
    "count": 82,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T21:59:25+09:00",
+   "fetchedAt": "2026-12-10T22:29:20+09:00",
    "mergedCount": 80
   }
  ],
@@ -203,12 +203,12 @@
    "yeokdaega": 78,
    "rewardrank": 161,
    "ssalmeok": 79,
-   "ddalkak": 118,
+   "ddalkak": 117,
    "eventro": 127,
    "dinnerqueen": 28,
    "sayview": 49,
    "contestkorea": 21,
-   "hanpun": 31,
+   "hanpun": 30,
    "lalatap": 10,
    "allcon": 80,
    "freeticket": 252,
@@ -217,9 +217,9 @@
   }
  },
  "dropped": {
-  "noEntry": 69,
+  "noEntry": 70,
   "notice": 0,
-  "dupMerged": 231
+  "dupMerged": 229
  },
  "events": [
   {
@@ -2904,8 +2904,8 @@
    "agentForbidden": false
   },
   {
-   "id": "a69aab80fe",
-   "key": "url:instagram.com/accounts/login/?is_from_rle=&next=https%3A%2F%2Fwww.instagram.com%2Fp%2FDfqZX2wgcVH%2F",
+   "id": "ec9ed15f3a",
+   "key": "insta:DfqZX2wgcVH",
    "title": "강남구 게시물 좋아요로 커피권 받자 이벤트!!",
    "host": "서울특별시 강남구",
    "category": "survey",
@@ -2932,7 +2932,7 @@
    "subregion": "강남",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fp%2FDfqZX2wgcVH%2F&is_from_rle",
+   "entryUrl": "https://www.instagram.com/p/DfqZX2wgcVH/",
    "entryLabel": "바로 응모",
    "sources": [
     "ssalmeok"
@@ -2947,8 +2947,8 @@
    "agentForbidden": false
   },
   {
-   "id": "148d4babbb",
-   "key": "url:instagram.com/accounts/login/?is_from_rle=&next=https%3A%2F%2Fwww.instagram.com%2Fp%2FDgOV53Jlz1q%2F",
+   "id": "0823e28a55",
+   "key": "insta:DgOV53Jlz1q",
    "title": "건강한 겨울간식 먹는법 댓글로 GS25 상품권 받자 이벤트!!",
    "host": "한국건강증진개발원",
    "category": "comment",
@@ -2975,7 +2975,7 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fp%2FDgOV53Jlz1q%2F&is_from_rle",
+   "entryUrl": "https://www.instagram.com/p/DgOV53Jlz1q/",
    "entryLabel": "바로 응모",
    "sources": [
     "ssalmeok"
@@ -13997,8 +13997,8 @@
    "agentForbidden": false
   },
   {
-   "id": "fa89225372",
-   "key": "url:instagram.com/accounts/login/?is_from_rle=&next=https%3A%2F%2Fwww.instagram.com%2Fp%2FDgEql0YhLs-%2F",
+   "id": "ea8f6d5d77",
+   "key": "insta:DgEql0YhLs-",
    "title": "문화예술패스 활용팁 댓글로 문화상품권 받자 이벤트!!",
    "host": "대한민국 정부",
    "category": "comment",
@@ -14025,7 +14025,7 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fp%2FDgEql0YhLs-%2F&is_from_rle",
+   "entryUrl": "https://www.instagram.com/p/DgEql0YhLs-/",
    "entryLabel": "바로 응모",
    "sources": [
     "ssalmeok"
@@ -23977,7 +23977,7 @@
    "trialType": "",
    "tags": [],
    "entryUrl": "https://form.naver.com/response/1zoq55zrvGV",
-   "entryLabel": "신청 페이지로",
+   "entryLabel": "바로 응모",
    "sources": [
     "ddalkak",
     "yeokdaega"
@@ -23986,7 +23986,7 @@
     "딸깍",
     "오늘역대가"
    ],
-   "sourceUrl": "https://yeokdaega.pages.dev/events/",
+   "sourceUrl": "https://ddalkak.work/events/gyeyang-tour-survey-quiz-2612",
    "estMinutes": 10,
    "addedAt": "2026-12-04",
    "announcedAt": "",
@@ -24914,7 +24914,7 @@
   {
    "id": "493884a854",
    "key": "naverform:22WvoQk3zt6",
-   "title": "2027년 부천시 신년화두 사자성어 설문조사",
+   "title": "신년화두 사자성어 뽑고 음료쿠폰 1만원 받자 이벤트!!",
    "host": "부천시",
    "category": "survey",
    "categoryLabel": "설문",
@@ -24927,7 +24927,7 @@
    ],
    "winners": 50,
    "deadline": "2026-12-16",
-   "deadlineTime": "18:00",
+   "deadlineTime": "",
    "condition": "login",
    "conditionLabel": "로그인 필요",
    "platform": "naver_form",
@@ -24940,7 +24940,7 @@
     "captcha": false,
     "purchase": false
    },
-   "eligibility": "부천시민",
+   "eligibility": "",
    "region": "경기",
    "subregion": "부천",
    "trialType": "",
@@ -24948,16 +24948,14 @@
    "entryUrl": "https://form.naver.com/response/22WvoQk3zt6",
    "entryLabel": "바로 응모",
    "sources": [
-    "ddalkak",
     "eventro"
    ],
    "sourceNames": [
-    "딸깍",
     "이벤트로"
    ],
-   "sourceUrl": "https://ddalkak.work/events/bucheon-new-year-idiom-vote-2612",
-   "estMinutes": 3,
-   "addedAt": "2026-12-08",
+   "sourceUrl": "https://www.instagram.com/p/DgooNVAD-5d/",
+   "estMinutes": null,
+   "addedAt": null,
    "announcedAt": "2026-12-21",
    "agentForbidden": false
   },
@@ -36112,56 +36110,6 @@
    "agentForbidden": false
   },
   {
-   "id": "b17b13ff8d",
-   "key": "insta:DgromY4kUTk",
-   "title": "수산부산물 영상 퀴즈 이벤트",
-   "host": "한국어촌어항공단",
-   "category": "quiz",
-   "categoryLabel": "퀴즈",
-   "prize": "커피상품권 1만원 외 1종 (68명)",
-   "prizes": [
-    {
-     "name": "커피상품권 1만원 외 1종 (68명)",
-     "winners": 68
-    }
-   ],
-   "winners": 68,
-   "deadline": "2026-12-22",
-   "deadlineTime": "23:59",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "누구나",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DgromY4kUTk",
-   "entryLabel": "공식 페이지에서 응모",
-   "sources": [
-    "rewardrank",
-    "hanpun"
-   ],
-   "sourceNames": [
-    "리워드랭크",
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://rewardrank.co.kr/events/event-74256763ff15369038fcc81a",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "b7a975dca9",
    "key": "url:m.site.naver.com/2msOc",
    "title": "2026 용인문화재단 5대사업 투표",
@@ -36301,6 +36249,54 @@
    ],
    "sourceUrl": "https://freeticket.co.kr/deal/%ED%95%9C%EA%B5%AD%EB%8F%84%EB%A1%9C%EA%B3%B5%EC%82%AC-%EC%9D%8C%EB%A3%8C-%EB%94%94%EC%A0%80%ED%8A%B8-%EC%84%B8%ED%8A%B8-202612/",
    "estMinutes": 10,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "b17b13ff8d",
+   "key": "insta:DgromY4kUTk",
+   "title": "수산부산물 영상 퀴즈 이벤트",
+   "host": "한국어촌어항공단",
+   "category": "quiz",
+   "categoryLabel": "퀴즈",
+   "prize": "커피 교환권 5천원 48명 추첨",
+   "prizes": [
+    {
+     "name": "커피 교환권 5천원 48명 추첨",
+     "winners": 48
+    }
+   ],
+   "winners": 48,
+   "deadline": "2026-12-22",
+   "deadlineTime": "23:59",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "누구나",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DgromY4kUTk",
+   "entryLabel": "공식 페이지에서 응모",
+   "sources": [
+    "rewardrank"
+   ],
+   "sourceNames": [
+    "리워드랭크"
+   ],
+   "sourceUrl": "https://rewardrank.co.kr/events/event-74256763ff15369038fcc81a",
+   "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
    "agentForbidden": false
