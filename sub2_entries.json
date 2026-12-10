@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-10T15:40:00+09:00",
+ "generatedAt": "2026-12-10T16:00:00+09:00",
  "today": "2026-12-10",
  "source": "서브폰 2 장부",
- "count": 126,
+ "count": 138,
  "summary": {
-  "total": 126,
+  "total": 138,
   "won": 0,
   "lost": 0,
-  "wait": 126,
-  "withAnnounce": 82,
+  "wait": 138,
+  "withAnnounce": 85,
   "announcePassed": 0
  },
  "byKey": {
@@ -1208,6 +1208,94 @@
   "title:안녕남양주시의회연말덕담": {
    "result": "대기",
    "announcedAt": "2026-12-16"
+  },
+  "title:영천시공식유튜브초성퀴즈": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "gform:1FAIpQLSfH1PkGquNBOi_cWx1k-RRiFE4jkcziLsPtVZB3obO4FR5K_Q": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "title:kindsns채널인지도및만족도조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "gform:1FAIpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:정부디지털소통활동온라인평가": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSeKubMiPyOxp5IuHZ34MgHrk9Ll3_OfPcGmegdemxCMGgWGNg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:하반기국립해양박물관sns만족도설문조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSfJ_7k5ts7-hKTH0ez1r80A7jqwLo3A17dk6-BA_B57Gh-CWQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:경기도농수산진흥원홍보효과설문조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DggqyCPSiJ1": {
+   "result": "대기",
+   "announcedAt": "2026-12-11"
+  },
+  "title:수성구겨울명소추천": {
+   "result": "대기",
+   "announcedAt": "2026-12-11"
+  },
+  "url:d1xj9jnsghsoar.cloudfront.net/?addr=1": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:울산문화관광재단고객만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:4xuXAnzHhCB": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:내가뽑은정책소통k4분기국민심사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSc_EVUUFb5pUhrKFkz6pKbv0g1Dg4h7_xz_7MHA2tVs5-0TJA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:안성시sns만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:파주출판문화정보산업단지기본계획수립및타당성조사설문조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSc8goGBeKU0Do0lSobbFzdbzOATMFvZ33Hljf4N_ypTdrP1rg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:국립부산과학관sns만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:문화예술홍보서포터즈시민만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -3380,6 +3468,210 @@
    "keys": [
     "naverform:ElugCUTMKRW",
     "title:안녕남양주시의회연말덕담"
+   ]
+  },
+  {
+   "no": 136,
+   "appliedAt": "2026-12-10",
+   "deadlineTime": "",
+   "title": "영천시 공식 유튜브 초성 퀴즈 이벤트",
+   "prize": "네이버페이 포인트 5천원 (40명 추첨)",
+   "deadline": "2026-12-11",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSey63M2_WK3xpYy2INSADiB_aOueyCAXp6qQP0hLRZK7AB-jA/viewform",
+   "announcedAt": "2026-12-15",
+   "note": "영천시 공식 유튜브(별별영천) 구독 상태 확인, 초성퀴즈 영상에 정답 '영천공설시장' 댓글 확인·시청 소감 첨부, 댓글 캡처와 채널 구독중 캡처 2장 올려 구글폼 제출",
+   "result": "대기",
+   "keys": [
+    "gform:1FAIpQLSey63M2_WK3xpYy2INSADiB_aOueyCAXp6qQP0hLRZK7AB-jA",
+    "title:영천시공식유튜브초성퀴즈"
+   ]
+  },
+  {
+   "no": 137,
+   "appliedAt": "2026-12-10",
+   "deadlineTime": "",
+   "title": "KIND SNS 채널 인지도 및 만족도조사",
+   "prize": "네이버페이 포인트 1만원권 (550명)",
+   "deadline": "2026-12-11",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfH1PkGquNBOi_cWx1k-RRiFE4jkcziLsPtVZB3obO4FR5K_Q/viewform",
+   "announcedAt": "2026-12-15",
+   "note": "기관 인지도·채널 구독 여부·콘텐츠 만족도 문항 응답, 주관식에 개선 의견 작성해 제출",
+   "result": "대기",
+   "keys": [
+    "gform:1FAIpQLSfH1PkGquNBOi_cWx1k-RRiFE4jkcziLsPtVZB3obO4FR5K_Q",
+    "title:kindsns채널인지도및만족도조사"
+   ]
+  },
+  {
+   "no": 138,
+   "appliedAt": "2026-12-10",
+   "deadlineTime": "",
+   "title": "2026 정부 디지털 소통 활동 온라인 평가",
+   "prize": "디지털 온누리상품권 3만원 (50명) / 커피 교환권",
+   "deadline": "2026-12-13",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q/viewform",
+   "announcedAt": "",
+   "note": "정부 채널별 이용 빈도·소통 평가 5개 블록 리커트 응답, 인적사항과 연락처 넣어 제출",
+   "result": "대기",
+   "keys": [
+    "gform:1FAIpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q",
+    "title:정부디지털소통활동온라인평가"
+   ]
+  },
+  {
+   "no": 139,
+   "appliedAt": "2026-12-10",
+   "deadlineTime": "",
+   "title": "2026 하반기 국립해양박물관 SNS 만족도 설문조사",
+   "prize": "투썸플레이스 커피 쿠폰 (100명)",
+   "deadline": "2026-12-13",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeKubMiPyOxp5IuHZ34MgHrk9Ll3_OfPcGmegdemxCMGgWGNg/viewform",
+   "announcedAt": "",
+   "note": "콘텐츠 만족도·개선 희망 콘텐츠 응답, 주관식에 전시 비하인드 콘텐츠 요청 의견 작성해 제출",
+   "result": "대기",
+   "keys": [
+    "gform:1FAIpQLSeKubMiPyOxp5IuHZ34MgHrk9Ll3_OfPcGmegdemxCMGgWGNg",
+    "title:하반기국립해양박물관sns만족도설문조사"
+   ]
+  },
+  {
+   "no": 140,
+   "appliedAt": "2026-12-10",
+   "deadlineTime": "",
+   "title": "2026년 경기도농수산진흥원 홍보 효과 설문조사",
+   "prize": "모바일 아이스 아메리카노 교환권 (50명)",
+   "deadline": "2026-12-13",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfJ_7k5ts7-hKTH0ez1r80A7jqwLo3A17dk6-BA_B57Gh-CWQ/viewform",
+   "announcedAt": "",
+   "note": "기관 인지 경로·채널 이용·홍보 콘텐츠 인식 문항 응답, 거주 지역은 경상도로 제출",
+   "result": "대기",
+   "keys": [
+    "gform:1FAIpQLSfJ_7k5ts7-hKTH0ez1r80A7jqwLo3A17dk6-BA_B57Gh-CWQ",
+    "title:경기도농수산진흥원홍보효과설문조사"
+   ]
+  },
+  {
+   "no": 141,
+   "appliedAt": "2026-12-10",
+   "deadlineTime": "",
+   "title": "수성구 겨울명소 추천 이벤트",
+   "prize": "투썸플레이스 아메리카노 (50명)",
+   "deadline": "2026-12-10",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DggqyCPSiJ1/",
+   "announcedAt": "2026-12-11",
+   "note": "인스타 팔로우·좋아요 후 수성못 야경 산책 추천 댓글 게시, 팔로잉 화면과 댓글 캡처 2장 첨부해 네이버폼 제출(스레드 팔로우는 계정 없어 미진행)",
+   "result": "대기",
+   "keys": [
+    "insta:DggqyCPSiJ1",
+    "title:수성구겨울명소추천"
+   ]
+  },
+  {
+   "no": 142,
+   "appliedAt": "2026-12-10",
+   "deadlineTime": "",
+   "title": "2026년 울산문화관광재단 고객 만족도조사",
+   "prize": "커피 쿠폰 5천원 (200명 추첨)",
+   "deadline": "2026-12-13",
+   "platform": "자체사이트",
+   "url": "https://d1xj9jnsghsoar.cloudfront.net/?addr=1",
+   "announcedAt": "",
+   "note": "일반시민으로 20문항 만족도·주관식 개선 의견 응답해 제출, 응답 저장 확인",
+   "result": "대기",
+   "keys": [
+    "url:d1xj9jnsghsoar.cloudfront.net/?addr=1",
+    "title:울산문화관광재단고객만족도조사"
+   ]
+  },
+  {
+   "no": 143,
+   "appliedAt": "2026-12-10",
+   "deadlineTime": "",
+   "title": "내가 뽑은 정책소통 K 4분기 국민심사",
+   "prize": "갤럭시 워치9 (1명) / 아이스 아메리카노 (700명)",
+   "deadline": "2026-12-16",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/4xuXAnzHhCB",
+   "announcedAt": "",
+   "note": "우수 정책소통 후보 2곳 선택 후 인적사항·개인정보 동의 넣어 제출",
+   "result": "대기",
+   "keys": [
+    "naverform:4xuXAnzHhCB",
+    "title:내가뽑은정책소통k4분기국민심사"
+   ]
+  },
+  {
+   "no": 144,
+   "appliedAt": "2026-12-10",
+   "deadlineTime": "",
+   "title": "2026 안성시 SNS 만족도 조사 이벤트",
+   "prize": "네이버페이 2만원 (5명) / 네이버페이 (110명)",
+   "deadline": "2026-12-14",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc_EVUUFb5pUhrKFkz6pKbv0g1Dg4h7_xz_7MHA2tVs5-0TJA/viewform",
+   "announcedAt": "",
+   "note": "SNS 이용 채널·선호 콘텐츠·만족도 18문항 응답, 주관식 의견 작성해 제출",
+   "result": "대기",
+   "keys": [
+    "gform:1FAIpQLSc_EVUUFb5pUhrKFkz6pKbv0g1Dg4h7_xz_7MHA2tVs5-0TJA",
+    "title:안성시sns만족도조사"
+   ]
+  },
+  {
+   "no": 145,
+   "appliedAt": "2026-12-10",
+   "deadlineTime": "",
+   "title": "파주출판문화정보산업단지 기본계획 수립 및 타당성조사 설문조사",
+   "prize": "커피 쿠폰 선착순 (650명)",
+   "deadline": "2026-12-31",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeEYrrZ_2rwYu4po2arQzzebjNNelo8KTmN0jok4DdItQEhtg/viewform",
+   "announcedAt": "",
+   "note": "시민 응답자로 방문 경험·필요 시설·프로그램 선호 6페이지 응답, 주관식 의견과 연락처 넣어 제출",
+   "result": "대기",
+   "keys": [
+    "gform:1FAIpQLSeEYrrZ_2rwYu4po2arQzzebjNNelo8KTmN0jok4DdItQEhtg",
+    "title:파주출판문화정보산업단지기본계획수립및타당성조사설문조사"
+   ]
+  },
+  {
+   "no": 146,
+   "appliedAt": "2026-12-10",
+   "deadlineTime": "",
+   "title": "[12월] 국립부산과학관 SNS 만족도조사",
+   "prize": "투썸플레이스 스초생 (3명) / BBQ (50명)",
+   "deadline": "2026-12-14",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc8goGBeKU0Do0lSobbFzdbzOATMFvZ33Hljf4N_ypTdrP1rg/viewform",
+   "announcedAt": "",
+   "note": "채널별 콘텐츠 만족도 33문항 응답, 주관식 개선 의견 작성해 제출",
+   "result": "대기",
+   "keys": [
+    "gform:1FAIpQLSc8goGBeKU0Do0lSobbFzdbzOATMFvZ33Hljf4N_ypTdrP1rg",
+    "title:국립부산과학관sns만족도조사"
+   ]
+  },
+  {
+   "no": 147,
+   "appliedAt": "2026-12-10",
+   "deadlineTime": "",
+   "title": "2026 문화예술 홍보 서포터즈 「문화G기」 시민 만족도 조사",
+   "prize": "스타벅스 커피쿠폰 1만원 (40명 추첨)",
+   "deadline": "2026-12-15",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA/viewform",
+   "announcedAt": "",
+   "note": "콘텐츠 접촉 경험·선호 형식·향후 희망 소식 문항과 주관식 의견 작성, 개인정보 동의 후 제출",
+   "result": "대기",
+   "keys": [
+    "gform:1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA",
+    "title:문화예술홍보서포터즈시민만족도조사"
    ]
   }
  ]
