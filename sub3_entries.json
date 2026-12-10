@@ -4,11 +4,11 @@
  "source": "서브폰 3 장부",
  "count": 65,
  "summary": {
-  "total": 65,
+  "total": 69,
   "won": 0,
   "lost": 0,
-  "wait": 65,
-  "withAnnounce": 32,
+  "wait": 69,
+  "withAnnounce": 36,
   "announcePassed": 1
  },
  "byKey": {
@@ -1393,6 +1393,75 @@
    "keys": [
     "url:forms.gle/MuyzeYMAJNfoFamU7",
     "url:docs.google.com/forms/d/e/1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg"
+   ]
+  },
+  {
+   "no": 66,
+   "appliedAt": "2026-12-10",
+   "platform": "자체웹폼",
+   "title": "한국여성정책연구원 성인지통계 12월 퀴즈",
+   "prize": "문화상품권 (30명 추첨)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html",
+   "result": "대기",
+   "announcedAt": "2027-01-14",
+   "note": "로그인 없이 2문항 퀴즈 제출 완료(결과 페이지 '참여해 주셔서 감사합니다' 확인). 1문항 '특정직/51.7'(인포그래픽 26-11 실측: 정무직 12.7·일반직 40.7·특정직 51.7·별정직 35.6, 지방 특정직 57.9로 최고), 2문항 GII OX는 O(HDR 2023 GII 0.038·193개국 12위). 발표는 '매달 2째주 목요일' 기준 다음 회차.",
+   "keys": [
+    "url:gsis.kwdi.re.kr/gsis/kr/event/EventView.html",
+    "title:성인지통계 12월 퀴즈"
+   ]
+  },
+  {
+   "no": 67,
+   "appliedAt": "2026-12-10",
+   "platform": "네이버폼",
+   "title": "발명특허웹진 Vol.499 OX 퀴즈 이벤트",
+   "prize": "신세계상품권 1만원 (4명 추첨)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/GDesoNMFXyw",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "webzine.kipa.org/web/vol499의 '참여하기'가 naver.me/x8koW9Il → form.naver.com 응답 URL로 열려 로그인 없이 제출 완료('제출되었습니다' 확인). 정답 X(도마뱀붙이는 접착제가 아니라 반데르발스 힘으로 벽을 오름). 발표 12/24 및 500호 웹진 게재.",
+   "keys": [
+    "url:webzine.kipa.org/web/vol499",
+    "url:form.naver.com/response/GDesoNMFXyw",
+    "url:naver.me/x8koW9Il"
+   ]
+  },
+  {
+   "no": 68,
+   "appliedAt": "2026-12-10",
+   "platform": "네이버폼",
+   "title": "내 곁에 국민연금 2026년 하반기호 OX 퀴즈",
+   "prize": "커피 기프티콘 (15명 추첨)",
+   "deadline": "2026-12-25",
+   "deadlineTime": "23:30",
+   "url": "https://form.naver.com/response/GPydxAZDVPH",
+   "result": "대기",
+   "announcedAt": "2026-12-31",
+   "note": "npswebzine.kr/html/vol206/event-03.php의 참여하기가 네이버폼으로 열려 로그인 없이 제출 완료('답변이 제출되었습니다' 확인). 3문항 모두 O — 2027년 생애 첫 연금보험료 첫 1개월분(4만1천원) 지원, 2027년 군복무 크레딧 실제 복무기간 전체 인정, 치매안심재산관리서비스 설명 일치(모두 206호 본문 확인). 구독 여부 '미구독'으로 응답.",
+   "keys": [
+    "url:npswebzine.kr/html/vol206/event-03.php",
+    "url:form.naver.com/response/GPydxAZDVPH"
+   ]
+  },
+  {
+   "no": 69,
+   "appliedAt": "2026-12-10",
+   "platform": "네이버폼",
+   "title": "내 곁에 국민연금 2026년 하반기호 초성 퀴즈",
+   "prize": "커피 기프티콘 (15명 추첨)",
+   "deadline": "2026-12-25",
+   "deadlineTime": "23:30",
+   "url": "https://form.naver.com/response/85CTF0wqK8r",
+   "result": "대기",
+   "announcedAt": "2026-12-31",
+   "note": "npswebzine.kr/html/vol206/event-02.php의 참여하기가 네이버폼으로 열려 로그인 없이 제출 완료('답변이 제출되었습니다' 확인). 정답 '치매안심재산관리서비스'(초성 ㅊㅁㅇㅅㅈㅅㄱㄹㅅㅂㅅ 11자와 일치, 206호 NPS 키워드 돋보기 본문 확인). 구독 여부 '미구독'으로 응답.",
+   "keys": [
+    "url:npswebzine.kr/html/vol206/event-02.php",
+    "url:form.naver.com/response/85CTF0wqK8r"
    ]
   }
  ]
