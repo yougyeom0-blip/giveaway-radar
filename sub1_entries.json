@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-11T02:50:10+09:00",
+ "generatedAt": "2026-12-11T02:53:46+09:00",
  "today": "2026-12-11",
  "source": "서브폰 1 장부",
- "count": 27,
+ "count": 28,
  "summary": {
-  "total": 27,
+  "total": 28,
   "won": 0,
   "lost": 0,
-  "wait": 27,
-  "withAnnounce": 5,
+  "wait": 28,
+  "withAnnounce": 6,
   "announcePassed": 0
  },
  "byKey": {
@@ -235,6 +235,14 @@
   "title:2026년 장애통계데이터포털 이용자 의견조사": {
    "result": "대기",
    "announcedAt": "2026-12-16"
+  },
+  "naverform:DvRt8UXwKUv": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:예천군 호명읍 신도시 예비도로명 선호도 조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
   }
  },
  "entries": [
@@ -697,6 +705,23 @@
    "keys": [
     "url:koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/7",
     "title:2026년 장애통계데이터포털 이용자 의견조사"
+   ]
+  },
+  {
+   "no": 28,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "예천군 호명읍 신도시 2단계 예비도로명 선호도 조사",
+   "prize": "홍보물품 (50명 추첨)",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/DvRt8UXwKUv",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "도로명 그룹·개별 선호 9문항 투표 완료",
+   "keys": [
+    "naverform:DvRt8UXwKUv",
+    "title:예천군 호명읍 신도시 예비도로명 선호도 조사"
    ]
   }
  ]
