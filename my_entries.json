@@ -1,19 +1,35 @@
 {
- "generatedAt": "2026-12-10T08:30:28+09:00",
+ "generatedAt": "2026-12-10T11:25:18+09:00",
  "today": "2026-12-10",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 247,
+ "count": 250,
  "summary": {
-  "total": 247,
+  "total": 250,
   "won": 1,
   "lost": 1,
-  "wait": 245,
-  "withAnnounce": 61,
+  "wait": 248,
+  "withAnnounce": 63,
   "announcePassed": 16
  },
  "byKey": {
+  "url:youtube.com/watch?v=lYzKUSZGiaQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:고용노동부고객상담센터1350남성직원육아휴직사업주지원금": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "naverform:I9wrveCUrHM": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:국가기록포털기록속정답찾기퀴즈": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
   "insta:Dgo2wWEmYym": {
    "result": "대기",
    "announcedAt": "2026-12-17"
@@ -512,6 +528,57 @@
   }
  },
  "entries": [
+  {
+   "no": 250,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램+구글폼",
+   "title": "2026년 순천시 SNS 공식채널 만족도 조사",
+   "prize": "네이버페이 포인트 1만원권 250명 추첨",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgtVm8YjuIt/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@suncheon_si 팔로우 + '만족도' 댓글([계정 비공개], 11:38) + DM 자동회신 링크 구글폼(1FAIpQLSer5svNIxdIAvZyer8WhShEMBpy9j-CVBhc3_HZT8nu2ARFPA) 6페이지: 인스타 1~3회/관광·축제·명소 정보/만족·그렇다/숏폼+사진/30대·기타(경상남도 진주시)·인스타그램 유입/이벤트 참여 '네'/인스타 구독 @[계정 비공개]/응모자·***-****-****·동의 2건 → \"설문에 참여해 주셔서 감사합니다\" 확인(11:45)",
+   "keys": [
+    "insta:DgtVm8YjuIt",
+    "title:순천시sns공식채널만족도조사"
+   ]
+  },
+  {
+   "no": 249,
+   "appliedAt": "2026-12-10",
+   "platform": "유튜브",
+   "title": "고용노동부 고객상담센터 1350 남성 직원 육아휴직 사업주 지원금 이벤트",
+   "prize": "투썸 떠먹는 스트로베리 초콜릿 생크림 50명·컴포즈 아메리카노(HOT) 100명 추첨",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=lYzKUSZGiaQ",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "1350 유튜브 채널 구독 상태([계정 비공개]·장바구니털이범) 유지 + 이벤트 영상 공개 댓글 게시(11:15, '배우자 출산휴가 눈치 없는 분위기·육아기 근로시간 단축 급여·고용24 절차' 요청). 별도 폼 없음 → 댓글 게시 확인. 발표 12/17 커뮤니티",
+   "keys": [
+    "url:youtube.com/watch?v=lYzKUSZGiaQ",
+    "title:고용노동부고객상담센터1350남성직원육아휴직사업주지원금"
+   ]
+  },
+  {
+   "no": 248,
+   "appliedAt": "2026-12-10",
+   "platform": "네이버폼",
+   "title": "[행정안전부 국가기록원] 국가기록포털 '기록 속 정답 찾기' 퀴즈 이벤트",
+   "prize": "커피쿠폰 1만원권 120명 추첨",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/I9wrveCUrHM",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "인스타 @archives_kr 게시물(DgtuXofnyGh) 카드뉴스 힌트 → QR(m.site.naver.com/2myfa→naver.me/xzHqTUak). 네이버 로그인 없이 폼 열림. 4페이지: 퀴즈① 유관순 1919년 1심 형량=5년(국가기록원 소장 병천·동면계 형사사건부 기록), 퀴즈② 2005년 '자기 컵 갖기 운동' / 포털 만족도 4점·통합검색+기록물 열람·개선의견 작성 / 응모자·***-****-****·개인정보 동의 → \"답변이 제출되었습니다\" 확인(11:10). 발표 12/18 인스타·페이스북",
+   "keys": [
+    "naverform:I9wrveCUrHM",
+    "title:국가기록포털기록속정답찾기퀴즈"
+   ]
+  },
   {
    "no": 247,
    "appliedAt": "2026-12-10",
