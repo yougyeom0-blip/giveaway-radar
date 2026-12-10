@@ -1,19 +1,187 @@
 {
- "generatedAt": "2026-12-10T18:15:33+09:00",
+ "generatedAt": "2026-12-10T18:20:30+09:00",
  "today": "2026-12-10",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 258,
+ "count": 279,
  "summary": {
-  "total": 258,
+  "total": 279,
   "won": 1,
   "lost": 8,
-  "wait": 249,
-  "withAnnounce": 66,
+  "wait": 270,
+  "withAnnounce": 87,
   "announcePassed": 11
  },
  "byKey": {
+  "insta:DgY3vtWD2ZP": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:교원그룹교원라이프상품명초성퀴즈": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:Dgt4uogkxvI": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:강원랜드마음채움센터하루이모지댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "insta:Dgd6QwkufdK": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:한국포도협회2026국산포도어워즈댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:Dgevlq8ExNo": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:청년정책사용설명서2026셀프시상식댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:Dgg2YERjw8a": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:국민체력100새해건강목표댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:DgocrbvkvtJ": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:홈씨씨연속1위기록퀴즈": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:DgYqaWhE-cX": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:그린솔방청오일퀴즈댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:DghFtpdTuxQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "title:비발디파크연말계획댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "insta:DgoIcqDH7Ms": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:홍성군겨울명소추천댓글커피쿠폰": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:DgrJK6_IJe3": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:국민연금공단성탄절소원네글자댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "insta:DgcGgODn8lG": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "title:나비스우리동네덕분에연말감사댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "insta:Dgoae3Mkj-U": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:반다이남코코리아3만팔로워달성축하": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:DgbRGLEE4Rp": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:메디쥬얼리올겨울피부선물선택댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:DgeHyp0SrPH": {
+   "result": "대기",
+   "announcedAt": "2027-12-31"
+  },
+  "title:라움클린연말맞이감사댓글": {
+   "result": "대기",
+   "announcedAt": "2027-12-31"
+  },
+  "url:sayview.co.kr/campaigns/787b4597-4c12-4583-8508-b3ec17246ce6": {
+   "result": "대기",
+   "announcedAt": "2027-01-04"
+  },
+  "title:pdrnegf": {
+   "result": "대기",
+   "announcedAt": "2027-01-04"
+  },
+  "url:sayview.co.kr/campaigns/c82f3d4b-3d81-4e3a-b6cb-5535c736bc12": {
+   "result": "대기",
+   "announcedAt": "2026-12-27"
+  },
+  "title:황치즈찹쌀누룽지24g30개숏폼체험단": {
+   "result": "대기",
+   "announcedAt": "2026-12-27"
+  },
+  "url:sayview.co.kr/campaigns/47d0a949-8f1c-48c3-848f-09456670091d": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "title:아노드국내산헤링본진동방지패드유튜브쇼츠체험단": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "url:sayview.co.kr/campaigns/c4dfbe57-ef0b-4de0-a0fc-3e28f5b56ac2": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "title:더미스랩브라이트포텐셜크림100ml": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "url:sayview.co.kr/campaigns/0fc4ad6b-8011-446e-8860-1a21a338b1f6": {
+   "result": "대기",
+   "announcedAt": "2026-12-27"
+  },
+  "title:아노드50mm와이드캐리어벨트유튜브쇼츠체험단": {
+   "result": "대기",
+   "announcedAt": "2026-12-27"
+  },
+  "url:sayview.co.kr/campaigns/686e65de-4de3-43dd-8ef6-654e4039cd1c": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "title:프리미엄노르웨이고등어살5팩": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "url:sayview.co.kr/campaigns/10de3f9c-08ef-430e-be9b-acecb2c56014": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "title:닥터덴트레이원샷가글": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
   "url:youtube.com/watch?v=KrGLaHtwylI": {
    "result": "대기",
    "announcedAt": "2026-12-17"
@@ -552,6 +720,363 @@
   }
  },
  "entries": [
+  {
+   "no": 279,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램",
+   "title": "교원그룹 교원라이프 상품명 초성퀴즈 이벤트",
+   "prize": "투썸플레이스 아메리카노 R (70명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgY3vtWD2ZP/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "팔로우+좋아요+퀴즈 정답 '1번 투어플랜' 댓글([계정 비공개] 19:5x) 게시 확인(댓글 2496→2497). 발표 12/16 개별 DM",
+   "keys": [
+    "insta:DgY3vtWD2ZP",
+    "title:교원그룹교원라이프상품명초성퀴즈"
+   ]
+  },
+  {
+   "no": 278,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램",
+   "title": "강원랜드 마음채움센터 하루 이모지 댓글 이벤트",
+   "prize": "네이버페이 포인트 1만원권 (10명 추첨)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgt4uogkxvI/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "팔로우+좋아요+이모지로 표현한 하루 댓글([계정 비공개] 19:5x) 노출 확인(댓글 390→391). 발표 12/18",
+   "keys": [
+    "insta:Dgt4uogkxvI",
+    "title:강원랜드마음채움센터하루이모지댓글"
+   ]
+  },
+  {
+   "no": 277,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램",
+   "title": "한국포도협회 2026 국산 포도 어워즈 댓글 이벤트",
+   "prize": "요아정 그레이프베리 (20명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgd6QwkufdK/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "팔로우+좋아요+최애 품종 'No.4 머스켓베일리A'와 이유 댓글([계정 비공개] 19:4x) 확인(댓글 997→998). 발표 12/16",
+   "keys": [
+    "insta:Dgd6QwkufdK",
+    "title:한국포도협회2026국산포도어워즈댓글"
+   ]
+  },
+  {
+   "no": 276,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램",
+   "title": "청년정책사용설명서 2026 셀프시상식 댓글 이벤트",
+   "prize": "커피 모바일쿠폰 2만원권 (10명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgevlq8ExNo/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "팔로우+좋아요+상 이름 '끝까지 버텼상'과 이유 댓글(@matzipnote1 태그, [계정 비공개] 19:3x) 확인(댓글 999→1000). 발표 12/16",
+   "keys": [
+    "insta:Dgevlq8ExNo",
+    "title:청년정책사용설명서2026셀프시상식댓글"
+   ]
+  },
+  {
+   "no": 275,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램",
+   "title": "국민체력100 2027년 새해 건강 목표 댓글 이벤트",
+   "prize": "올리브영 모바일상품권 1만원 (10명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgg2YERjw8a/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "팔로우+좋아요+2027년 운동 목표 댓글([계정 비공개] 19:3x) 노출 확인. 댓글 필수·폼 없음. 발표 12/16",
+   "keys": [
+    "insta:Dgg2YERjw8a",
+    "title:국민체력100새해건강목표댓글"
+   ]
+  },
+  {
+   "no": 274,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램",
+   "title": "홈씨씨 연속 1위 기록 퀴즈 이벤트",
+   "prize": "투썸플레이스 아메리카노 (20명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgocrbvkvtJ/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "팔로우+좋아요+퀴즈 정답(①17년 ②10년)과 축하 댓글([계정 비공개] 19:2x) 게시 확인(댓글 772→773). 발표 12/16",
+   "keys": [
+    "insta:DgocrbvkvtJ",
+    "title:홈씨씨연속1위기록퀴즈"
+   ]
+  },
+  {
+   "no": 273,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램",
+   "title": "그린솔 방청오일 퀴즈 댓글 이벤트",
+   "prize": "프리미엄 윤활방청제 그린솔 미니 (10명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgYqaWhE-cX/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "팔로우+좋아요+퀴즈 정답 '약 2배'와 사용처 댓글(@mychoinki_88 @bigcutyj 태그, [계정 비공개] 19:1x) 확인(댓글 237→238). 발표 12/16",
+   "keys": [
+    "insta:DgYqaWhE-cX",
+    "title:그린솔방청오일퀴즈댓글"
+   ]
+  },
+  {
+   "no": 272,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램",
+   "title": "비발디파크 연말 계획 댓글 이벤트",
+   "prize": "뚜레쥬르 케이크 속에 순우유 (10명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DghFtpdTuxQ/",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "팔로우+좋아요+연말 계획 댓글(@bigcutyj 태그, [계정 비공개] 19:1x) 게시 확인(댓글 2737→2738). 발표 12/15",
+   "keys": [
+    "insta:DghFtpdTuxQ",
+    "title:비발디파크연말계획댓글"
+   ]
+  },
+  {
+   "no": 271,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램",
+   "title": "홍성군 겨울명소 추천 댓글 커피쿠폰 이벤트",
+   "prize": "모바일 커피쿠폰 5,000원 (50명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgoIcqDH7Ms/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "팔로우+좋아요+③ 홍주성 성곽길 선택 이유 댓글(@juho_jang91 태그, [계정 비공개] 19:0x) 노출 확인(댓글 1213→1214). 발표 12/16",
+   "keys": [
+    "insta:DgoIcqDH7Ms",
+    "title:홍성군겨울명소추천댓글커피쿠폰"
+   ]
+  },
+  {
+   "no": 270,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램",
+   "title": "국민연금공단 성탄절 소원 네 글자 댓글 이벤트",
+   "prize": "공차 브라운슈가 쥬얼리 밀크티 L (40명 추첨)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrJK6_IJe3/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "좋아요+네 글자 소원 '건강행복' 댓글([계정 비공개] 18:5x) 게시 확인(댓글 1653→1654). 폼 없음. 발표 12/18",
+   "keys": [
+    "insta:DgrJK6_IJe3",
+    "title:국민연금공단성탄절소원네글자댓글"
+   ]
+  },
+  {
+   "no": 269,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램",
+   "title": "나비스 우리 동네 덕분에 연말 감사 댓글 이벤트",
+   "prize": "투썸플레이스 5천원권 20명·1만원권 10명·케이크 5명·BBQ 5명 (총 40명 추첨)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgcGgODn8lG/",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "팔로우+좋아요+'진주 상대동 남강 산책로' 댓글([계정 비공개] 18:5x) 노출 확인. 1인 1회 참여. 발표 12/22",
+   "keys": [
+    "insta:DgcGgODn8lG",
+    "title:나비스우리동네덕분에연말감사댓글"
+   ]
+  },
+  {
+   "no": 268,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램",
+   "title": "반다이남코코리아 3만 팔로워 달성 축하 이벤트",
+   "prize": "반다이남코코리아 멤버십 5,000P (30명 추첨)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgoae3Mkj-U/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "팔로우+좋아요+축하·기대 콘텐츠 댓글(@bigcutyj @mychoinki_88 @juho_jang91 태그, [계정 비공개] 18:4x) 노출 확인. 당첨 시 홈페이지 회원가입 필요. 발표 12/16",
+   "keys": [
+    "insta:Dgoae3Mkj-U",
+    "title:반다이남코코리아3만팔로워달성축하"
+   ]
+  },
+  {
+   "no": 267,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램",
+   "title": "메디쥬얼리 올겨울 피부 선물 선택 댓글 이벤트",
+   "prize": "시카 크림 50ml (30명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgbRGLEE4Rp/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "팔로우+좋아요+저장+'1번 시카 크림' 선택 이유 댓글(@mychoinki_88 @jamesgyeom 태그, [계정 비공개] 18:3x) 노출 확인(댓글 726). 폼 없음. 발표 12/16 개별 안내",
+   "keys": [
+    "insta:DgbRGLEE4Rp",
+    "title:메디쥬얼리올겨울피부선물선택댓글"
+   ]
+  },
+  {
+   "no": 266,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램",
+   "title": "라움클린 연말맞이 감사 댓글 이벤트",
+   "prize": "신세계 상품권 10만원 2명·배달의민족 2만원 5명·스타벅스 1만원 10명 (총 17명 추첨)",
+   "deadline": "2027-01-03",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgeHyp0SrPH/",
+   "result": "대기",
+   "announcedAt": "2027-12-31",
+   "note": "팔로우+좋아요+'참여' 댓글([계정 비공개], 18:2x) + 추첨 기회 2배용 친구 태그 댓글(@jamesgyeom) 2건 모두 게시물 노출 확인(댓글 1313→1314). 별도 폼 없음. 발표 12/31~1/3",
+   "keys": [
+    "insta:DgeHyp0SrPH",
+    "title:라움클린연말맞이감사댓글"
+   ]
+  },
+  {
+   "no": 265,
+   "appliedAt": "2026-12-10",
+   "platform": "세이뷰",
+   "title": "PDRN·EGF·EXOSOME 트리플 마스크팩 (5매입) 50명",
+   "prize": "트리플 마스크팩 본품 1박스 5매입 (50명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://sayview.co.kr/campaigns/787b4597-4c12-4583-8508-b3ec17246ce6",
+   "result": "대기",
+   "announcedAt": "2027-01-04",
+   "note": "체험단·배송형·후기기한 2027/1/4 (발표 12/15·구글폼 후기·포토리뷰 시 카페 5천원권)",
+   "keys": [
+    "url:sayview.co.kr/campaigns/787b4597-4c12-4583-8508-b3ec17246ce6",
+    "title:pdrnegf"
+   ]
+  },
+  {
+   "no": 264,
+   "appliedAt": "2026-12-10",
+   "platform": "세이뷰",
+   "title": "황치즈 찹쌀누룽지 24g 30개 숏폼 체험단",
+   "prize": "황치즈군고구마맛 24g×30개·12,900원 상당 (100명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://sayview.co.kr/campaigns/c82f3d4b-3d81-4e3a-b6cb-5535c736bc12",
+   "result": "대기",
+   "announcedAt": "2026-12-27",
+   "note": "체험단·배송형·후기기한 12/27 (발표 12/14·유튜브 쇼츠 선택·배송비 무료)",
+   "keys": [
+    "url:sayview.co.kr/campaigns/c82f3d4b-3d81-4e3a-b6cb-5535c736bc12",
+    "title:황치즈찹쌀누룽지24g30개숏폼체험단"
+   ]
+  },
+  {
+   "no": 263,
+   "appliedAt": "2026-12-10",
+   "platform": "세이뷰",
+   "title": "[제품협찬] 아노드 국내산 헤링본 진동방지패드 유튜브 쇼츠 체험단",
+   "prize": "국내산 헤링본 진동방지패드 8개입 (5명)",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "url": "https://sayview.co.kr/campaigns/47d0a949-8f1c-48c3-848f-09456670091d",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "체험단·배송형·후기기한 12/28 (발표 12/12·유튜브 쇼츠)",
+   "keys": [
+    "url:sayview.co.kr/campaigns/47d0a949-8f1c-48c3-848f-09456670091d",
+    "title:아노드국내산헤링본진동방지패드유튜브쇼츠체험단"
+   ]
+  },
+  {
+   "no": 262,
+   "appliedAt": "2026-12-10",
+   "platform": "세이뷰",
+   "title": "더미스랩 (병원 화장품) 브라이트 포텐셜 크림 100ml",
+   "prize": "브라이트 포텐셜 크림 100ml·55,000원 상당 (5명)",
+   "deadline": "2026-12-12",
+   "deadlineTime": "",
+   "url": "https://sayview.co.kr/campaigns/c4dfbe57-ef0b-4de0-a0fc-3e28f5b56ac2",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "체험단·배송형·후기기한 12/23 (발표 12/13·네이버 블로그)",
+   "keys": [
+    "url:sayview.co.kr/campaigns/c4dfbe57-ef0b-4de0-a0fc-3e28f5b56ac2",
+    "title:더미스랩브라이트포텐셜크림100ml"
+   ]
+  },
+  {
+   "no": 261,
+   "appliedAt": "2026-12-10",
+   "platform": "세이뷰",
+   "title": "[제품협찬] 아노드 50mm 와이드 캐리어벨트 유튜브 쇼츠 체험단",
+   "prize": "캐리어벨트 1+1 세트 (5명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "url": "https://sayview.co.kr/campaigns/0fc4ad6b-8011-446e-8860-1a21a338b1f6",
+   "result": "대기",
+   "announcedAt": "2026-12-27",
+   "note": "체험단·배송형·후기기한 12/27 (발표 12/11·유튜브 쇼츠)",
+   "keys": [
+    "url:sayview.co.kr/campaigns/0fc4ad6b-8011-446e-8860-1a21a338b1f6",
+    "title:아노드50mm와이드캐리어벨트유튜브쇼츠체험단"
+   ]
+  },
+  {
+   "no": 260,
+   "appliedAt": "2026-12-10",
+   "platform": "세이뷰",
+   "title": "[재택] 프리미엄 노르웨이 고등어살 5팩",
+   "prize": "노르웨이 고등어 160g×5팩 (5명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://sayview.co.kr/campaigns/686e65de-4de3-43dd-8ef6-654e4039cd1c",
+   "result": "대기",
+   "announcedAt": "2026-12-31",
+   "note": "체험단·배송형·후기기한 12/31 (발표 12/18·인스타 릴스 30초·원고 사전 확인)",
+   "keys": [
+    "url:sayview.co.kr/campaigns/686e65de-4de3-43dd-8ef6-654e4039cd1c",
+    "title:프리미엄노르웨이고등어살5팩"
+   ]
+  },
+  {
+   "no": 259,
+   "appliedAt": "2026-12-10",
+   "platform": "세이뷰",
+   "title": "[재택] 닥터 덴트레이 원샷 가글",
+   "prize": "2만원 상당 원샷 가글 1병 (20명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://sayview.co.kr/campaigns/10de3f9c-08ef-430e-be9b-acecb2c56014",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "체험단·배송형·후기기한 12/22 (발표 12/14·네이버 블로그 1,500자+사진·영상 15개)",
+   "keys": [
+    "url:sayview.co.kr/campaigns/10de3f9c-08ef-430e-be9b-acecb2c56014",
+    "title:닥터덴트레이원샷가글"
+   ]
+  },
   {
    "no": 258,
    "appliedAt": "2026-12-10",
