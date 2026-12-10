@@ -1,8 +1,8 @@
 {
  "site": "경품 레이더",
- "generatedAt": "2026-12-10T20:25:42+09:00",
+ "generatedAt": "2026-12-10T20:28:30+09:00",
  "today": "2026-12-10",
- "count": 951,
+ "count": 950,
  "mode": "external",
  "sources": [
   {
@@ -12,8 +12,8 @@
    "count": 202,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:25:40+09:00",
-   "mergedCount": 118
+   "fetchedAt": "2026-12-10T20:28:28+09:00",
+   "mergedCount": 116
   },
   {
    "id": "hanpun",
@@ -22,7 +22,7 @@
    "count": 50,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:25:40+09:00",
+   "fetchedAt": "2026-12-10T20:28:28+09:00",
    "mergedCount": 32
   },
   {
@@ -32,7 +32,7 @@
    "count": 101,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:25:40+09:00",
+   "fetchedAt": "2026-12-10T20:28:28+09:00",
    "mergedCount": 75
   },
   {
@@ -42,7 +42,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://moapick24.com/llms-full.txt: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-10T20:25:40+09:00",
+   "fetchedAt": "2026-12-10T20:28:28+09:00",
    "mergedCount": 0
   },
   {
@@ -52,7 +52,7 @@
    "count": 168,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:25:40+09:00",
+   "fetchedAt": "2026-12-10T20:28:28+09:00",
    "mergedCount": 161
   },
   {
@@ -62,7 +62,7 @@
    "count": 0,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:25:40+09:00",
+   "fetchedAt": "2026-12-10T20:28:28+09:00",
    "mergedCount": 0
   },
   {
@@ -72,7 +72,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://zzalzzalboard.xyz/api/events: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-10T20:25:40+09:00",
+   "fetchedAt": "2026-12-10T20:28:28+09:00",
    "mergedCount": 0
   },
   {
@@ -82,7 +82,7 @@
    "count": 94,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:25:40+09:00",
+   "fetchedAt": "2026-12-10T20:28:28+09:00",
    "mergedCount": 79
   },
   {
@@ -92,7 +92,7 @@
    "count": 12,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:25:40+09:00",
+   "fetchedAt": "2026-12-10T20:28:28+09:00",
    "mergedCount": 10
   },
   {
@@ -102,7 +102,7 @@
    "count": 135,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:25:40+09:00",
+   "fetchedAt": "2026-12-10T20:28:28+09:00",
    "mergedCount": 127
   },
   {
@@ -112,7 +112,7 @@
    "count": 293,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:25:40+09:00",
+   "fetchedAt": "2026-12-10T20:28:28+09:00",
    "mergedCount": 252
   },
   {
@@ -122,7 +122,7 @@
    "count": 49,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:25:40+09:00",
+   "fetchedAt": "2026-12-10T20:28:28+09:00",
    "mergedCount": 49
   },
   {
@@ -132,7 +132,7 @@
    "count": 30,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:25:40+09:00",
+   "fetchedAt": "2026-12-10T20:28:28+09:00",
    "mergedCount": 28
   },
   {
@@ -142,7 +142,7 @@
    "count": 22,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:25:40+09:00",
+   "fetchedAt": "2026-12-10T20:28:28+09:00",
    "mergedCount": 22
   },
   {
@@ -152,7 +152,7 @@
    "count": 31,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:25:40+09:00",
+   "fetchedAt": "2026-12-10T20:28:28+09:00",
    "mergedCount": 31
   },
   {
@@ -162,7 +162,7 @@
    "count": 21,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:25:40+09:00",
+   "fetchedAt": "2026-12-10T20:28:28+09:00",
    "mergedCount": 21
   },
   {
@@ -172,13 +172,13 @@
    "count": 82,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-10T20:25:40+09:00",
+   "fetchedAt": "2026-12-10T20:28:28+09:00",
    "mergedCount": 80
   }
  ],
  "counts": {
   "conditions": {
-   "direct": 334,
+   "direct": 333,
    "login": 59,
    "sns": 539,
    "identity": 8,
@@ -188,7 +188,7 @@
   "platforms": {
    "자체사이트": 382,
    "X(트위터)": 1,
-   "네이버폼": 109,
+   "네이버폼": 108,
    "인스타그램": 177,
    "유튜브": 31,
    "네이버블로그": 2,
@@ -203,7 +203,7 @@
    "yeokdaega": 75,
    "rewardrank": 161,
    "ssalmeok": 79,
-   "ddalkak": 118,
+   "ddalkak": 116,
    "eventro": 127,
    "dinnerqueen": 28,
    "sayview": 49,
@@ -217,9 +217,9 @@
   }
  },
  "dropped": {
-  "noEntry": 69,
+  "noEntry": 71,
   "notice": 0,
-  "dupMerged": 229
+  "dupMerged": 228
  },
  "events": [
   {
@@ -20975,54 +20975,6 @@
    "agentForbidden": false
   },
   {
-   "id": "fc74f10696",
-   "key": "naverform:I3sSDaSrDyj",
-   "title": "2026년 용인시청소년미래재단 고객 만족도 조사",
-   "host": "용인시청소년미래재단",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "기프티콘 (50명)",
-   "prizes": [
-    {
-     "name": "기프티콘",
-     "winners": 50
-    }
-   ],
-   "winners": 50,
-   "deadline": "2026-12-15",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "용인시청소년미래재단 이용 청소년 및 지역주민",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/I3sSDaSrDyj",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/yiyf-customer-survey-2612",
-   "estMinutes": 7,
-   "addedAt": "2026-12-06",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "f8a4fda00f",
    "key": "insta:DgrKgFpn-Iz",
    "title": "경북개발공사 매입임대주택 입주수요조사 설문 이벤트",
@@ -24864,7 +24816,7 @@
   {
    "id": "493884a854",
    "key": "naverform:22WvoQk3zt6",
-   "title": "2027년 부천시 신년화두 사자성어 설문조사",
+   "title": "신년화두 사자성어 뽑고 음료쿠폰 1만원 받자 이벤트!!",
    "host": "부천시",
    "category": "survey",
    "categoryLabel": "설문",
@@ -24877,7 +24829,7 @@
    ],
    "winners": 50,
    "deadline": "2026-12-16",
-   "deadlineTime": "18:00",
+   "deadlineTime": "",
    "condition": "login",
    "conditionLabel": "로그인 필요",
    "platform": "naver_form",
@@ -24890,7 +24842,7 @@
     "captcha": false,
     "purchase": false
    },
-   "eligibility": "부천시민",
+   "eligibility": "",
    "region": "경기",
    "subregion": "부천",
    "trialType": "",
@@ -24898,16 +24850,14 @@
    "entryUrl": "https://form.naver.com/response/22WvoQk3zt6",
    "entryLabel": "바로 응모",
    "sources": [
-    "ddalkak",
     "eventro"
    ],
    "sourceNames": [
-    "딸깍",
     "이벤트로"
    ],
-   "sourceUrl": "https://ddalkak.work/events/bucheon-new-year-idiom-vote-2612",
-   "estMinutes": 3,
-   "addedAt": "2026-12-08",
+   "sourceUrl": "https://www.instagram.com/p/DgooNVAD-5d/",
+   "estMinutes": null,
+   "addedAt": null,
    "announcedAt": "2026-12-21",
    "agentForbidden": false
   },
