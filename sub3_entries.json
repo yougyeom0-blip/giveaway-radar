@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-10T14:20:00+09:00",
+  "generatedAt": "2026-12-10T14:45:00+09:00",
   "today": "2026-12-10",
   "source": "서브폰 3 장부",
-  "count": 49,
+  "count": 50,
   "summary": {
-    "total": 49,
+    "total": 50,
     "won": 0,
     "lost": 0,
-    "wait": 49,
-    "withAnnounce": 25,
+    "wait": 50,
+    "withAnnounce": 26,
     "announcePassed": 0
   },
   "byKey": {
@@ -1067,6 +1067,23 @@
         "gform:1FAIpQLSc8goGBeKU0Do0lSobbFzdbzOATMFvZ33Hljf4N_ypTdrP1rg",
         "url:instagram.com/p/DgojxxQDwFQ",
         "title:국립부산과학관SNS만족도조사"
+      ]
+    },
+    {
+      "no": 50,
+      "appliedAt": "2026-12-10",
+      "platform": "인스타그램",
+      "title": "2026 국산 포도 어워즈 (한국포도협회)",
+      "prize": "요아정 그레이프베리 (추첨 20명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Dgd6QwkufdK/",
+      "result": "대기",
+      "announcedAt": "2026-12-17",
+      "note": "이벤트 요구로 팔로우·게시물 좋아요 후 최애 포도+이유 댓글 게시(댓글수 982→983 확인). 폼 없음. 당첨은 개별 DM 안내.",
+      "keys": [
+        "url:instagram.com/p/Dgd6QwkufdK",
+        "title:국산포도어워즈"
       ]
     }
   ]
