@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-10T19:15:00+09:00",
- "today": "2026-12-10",
+ "generatedAt": "2026-12-11T08:46:53+09:00",
+ "today": "2026-12-11",
  "source": "서브폰 2 장부",
- "count": 184,
+ "count": 195,
  "summary": {
-  "total": 184,
+  "total": 195,
   "won": 0,
   "lost": 0,
-  "wait": 184,
-  "withAnnounce": 101,
+  "wait": 195,
+  "withAnnounce": 104,
   "announcePassed": 0
  },
  "byKey": {
@@ -70,7 +70,7 @@
   },
   "gform:1FAIpQLSf59nsrwS3zM0jsOS3yC0nv_NlesOIm7UyyBeDVFW0MRqehCQ": {
    "result": "대기",
-   "announcedAt": "2026-12-17"
+   "announcedAt": ""
   },
   "title:2026 위원회 SNS 활동 만족도 조사": {
    "result": "대기",
@@ -999,7 +999,7 @@
   },
   "gform:1FAIpQLScymP474Mewh2QPIGJerLE5OsRhD6fYbAzqVHb9S65ccHvEmg": {
    "result": "대기",
-   "announcedAt": ""
+   "announcedAt": "2026-12-30"
   },
   "title:sol마이크론커버드콜채권혼합etf상장기념퀴즈이벤트": {
    "result": "대기",
@@ -1688,6 +1688,86 @@
   "title:에정타운채널만족도조사이벤트": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "url:smore.im/quiz/8VVNx5CyYO": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:ai민주정부ox퀴즈": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:smore.im/quiz/8Uy2HmTFsA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:내일상을바꿔줄나만의ai정부서비스매칭테스트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSe4YsZx4wVsySdKvSNSplz4WDAitpbYPmt8EKlzOns1dnO_PQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026서시공어워드시민투표이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:사학연금2026년도홍보성과측정종합설문조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:농어업·농어촌특별위원회2026sns만족도조사이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSfV1haRempnoo3J0KoejDvK6Tm0IzgmSLI4WcF9olbKWJr_ww": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:울산광역시의회2026년sns만족도조사이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "gform:1FAIpQLSczZ-rsDWkVpACYHp8Cic_Y3is32XCq7D8zaDaFP7rAUsDgcQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:서울사료총서,최애도서찾기!투표이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "nform:Ab8mFY6c0tH": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:조세심판원2026년우수심판례대국민투표이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "nform:7CXqh50Qm73": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2027년북구보건소건강증진사업요구도지역주민설문조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026한국교통안전공단sns이용자만족도조사이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "gform:1FAIpQLSeLphXxm__138f6v6pXF4kNbv8IsPY_WO8AuOt-Ng53lvCmMg": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:내가뽑은정책소통k지식재산처응원이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
   }
  },
  "entries": [
@@ -4859,6 +4939,193 @@
     "url:instagram.com/p/DgoMuNJD2sC",
     "gform:1FAIpQLSftxbTgfmQq3lORePx867QiuPTIp0N3m0Byo4iKs1-kyPvRQQ",
     "title:에정타운채널만족도조사이벤트"
+   ]
+  },
+  {
+   "no": 185,
+   "appliedAt": "2026-12-11",
+   "title": "AI 민주정부 OX 퀴즈",
+   "prize": "네이버페이 상품권 1만원 30명 추첨",
+   "deadline": "2026-12-15",
+   "deadlineTime": "23:59",
+   "platform": "스모어폼",
+   "url": "https://smore.im/quiz/8VVNx5CyYO",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "OX 6문항 참여, 제출 완료 화면 확인(2026-12-11)",
+   "keys": [
+    "url:smore.im/quiz/8VVNx5CyYO",
+    "title:ai민주정부ox퀴즈"
+   ]
+  },
+  {
+   "no": 186,
+   "appliedAt": "2026-12-11",
+   "title": "내 일상을 바꿔줄 나만의 AI 정부서비스 매칭 테스트",
+   "prize": "네이버페이 상품권 1만원 30명 추첨",
+   "deadline": "2026-12-15",
+   "deadlineTime": "23:59",
+   "platform": "스모어폼",
+   "url": "https://smore.im/quiz/8Uy2HmTFsA",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "9단계 매칭 테스트 완료·결과 화면 도달(2026-12-11)",
+   "keys": [
+    "url:smore.im/quiz/8Uy2HmTFsA",
+    "title:내일상을바꿔줄나만의ai정부서비스매칭테스트"
+   ]
+  },
+  {
+   "no": 187,
+   "appliedAt": "2026-12-11",
+   "title": "2026 서시공 어워드 시민투표 이벤트",
+   "prize": "스타벅스 아메리카노 120명",
+   "deadline": "2026-12-11",
+   "deadlineTime": "16:00",
+   "platform": "인스타그램+구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSe4YsZx4wVsySdKvSNSplz4WDAitpbYPmt8EKlzOns1dnO_PQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "인스타 팔로우 후 투표 2건·개인정보 동의해 제출 완료(2026-12-11)",
+   "keys": [
+    "gform:1FAIpQLSe4YsZx4wVsySdKvSNSplz4WDAitpbYPmt8EKlzOns1dnO_PQ",
+    "title:2026서시공어워드시민투표이벤트"
+   ]
+  },
+  {
+   "no": 188,
+   "appliedAt": "2026-12-11",
+   "title": "사학연금 2026년도 홍보성과측정 종합 설문조사",
+   "prize": "경품 공지 참고(설문 참여 추첨)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "5페이지 SNS 만족도 설문 응답, 제출 완료(2026-12-11)",
+   "keys": [
+    "gform:1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ",
+    "title:사학연금2026년도홍보성과측정종합설문조사"
+   ]
+  },
+  {
+   "no": 189,
+   "appliedAt": "2026-12-11",
+   "title": "농어업·농어촌특별위원회 2026 SNS 만족도 조사 이벤트",
+   "prize": "커피 기프티콘 1만원권 50명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSf59nsrwS3zM0jsOS3yC0nv_NlesOIm7UyyBeDVFW0MRqehCQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "6페이지 SNS 채널별 만족도 설문 응답, 참여 완료 화면 확인(2026-12-11)",
+   "keys": [
+    "gform:1FAIpQLSf59nsrwS3zM0jsOS3yC0nv_NlesOIm7UyyBeDVFW0MRqehCQ",
+    "title:농어업·농어촌특별위원회2026sns만족도조사이벤트"
+   ]
+  },
+  {
+   "no": 190,
+   "appliedAt": "2026-12-11",
+   "title": "울산광역시의회 2026년 SNS 만족도 조사 이벤트",
+   "prize": "올리브영 1만원권 5명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "인스타그램+구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfV1haRempnoo3J0KoejDvK6Tm0IzgmSLI4WcF9olbKWJr_ww/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "인스타 팔로우 후 만족도 설문 제출 완료(2026-12-11), 발표 12/18 공지",
+   "keys": [
+    "gform:1FAIpQLSfV1haRempnoo3J0KoejDvK6Tm0IzgmSLI4WcF9olbKWJr_ww",
+    "title:울산광역시의회2026년sns만족도조사이벤트"
+   ]
+  },
+  {
+   "no": 191,
+   "appliedAt": "2026-12-11",
+   "title": "서울사료총서, 최애 도서 찾기! 투표 이벤트",
+   "prize": "고양이 사쉐(방향제) 50명 추첨",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSczZ-rsDWkVpACYHp8Cic_Y3is32XCq7D8zaDaFP7rAUsDgcQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "최애 도서 1권 투표·개인정보 동의해 제출 완료(2026-12-11)",
+   "keys": [
+    "gform:1FAIpQLSczZ-rsDWkVpACYHp8Cic_Y3is32XCq7D8zaDaFP7rAUsDgcQ",
+    "title:서울사료총서,최애도서찾기!투표이벤트"
+   ]
+  },
+  {
+   "no": 192,
+   "appliedAt": "2026-12-11",
+   "title": "조세심판원 2026년 우수심판례 대국민 투표 이벤트",
+   "prize": "네이버페이 1만원 100명·교보문고 5만원 10명",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/Ab8mFY6c0tH",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "비로그인 네이버폼 제출 완료. 우수 심판례 2건 선택·선정 이유 각 100자 이상 작성, 제출 확인(2026-12-11)",
+   "keys": [
+    "nform:Ab8mFY6c0tH",
+    "title:조세심판원2026년우수심판례대국민투표이벤트"
+   ]
+  },
+  {
+   "no": 193,
+   "appliedAt": "2026-12-11",
+   "title": "2027년 북구보건소 건강증진사업 요구도 지역주민 설문조사",
+   "prize": "메가커피 2,000원 모바일 쿠폰 1,000명 추첨",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/7CXqh50Qm73",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "비로그인 네이버폼 3페이지 제출 완료. 거주지역은 해당 지역(운암동)으로 응답, 제출 확인(2026-12-11)",
+   "keys": [
+    "nform:7CXqh50Qm73",
+    "title:2027년북구보건소건강증진사업요구도지역주민설문조사"
+   ]
+  },
+  {
+   "no": 194,
+   "appliedAt": "2026-12-11",
+   "title": "2026 한국교통안전공단 SNS 이용자 만족도 조사 이벤트",
+   "prize": "컴포즈커피 아메리카노 200명 추첨",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램+구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScymP474Mewh2QPIGJerLE5OsRhD6fYbAzqVHb9S65ccHvEmg/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-30",
+   "note": "2페이지 만족도 설문(23문항) 응답 후 인스타 팔로우 인증 캡처 첨부해 제출 완료(2026-12-11), 발표 12/30",
+   "keys": [
+    "gform:1FAIpQLScymP474Mewh2QPIGJerLE5OsRhD6fYbAzqVHb9S65ccHvEmg",
+    "title:2026한국교통안전공단sns이용자만족도조사이벤트"
+   ]
+  },
+  {
+   "no": 195,
+   "appliedAt": "2026-12-11",
+   "title": "내가 뽑은 정책소통 K 지식재산처 응원 이벤트",
+   "prize": "아이스 아메리카노 700명·갤럭시 워치9 1명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "인스타그램+구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeLphXxm__138f6v6pXF4kNbv8IsPY_WO8AuOt-Ng53lvCmMg/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "이벤트 게시물 좋아요·응원 댓글 작성 후 인증샷 2장 첨부해 제출 완료(2026-12-11), 발표 12/21",
+   "keys": [
+    "gform:1FAIpQLSeLphXxm__138f6v6pXF4kNbv8IsPY_WO8AuOt-Ng53lvCmMg",
+    "title:내가뽑은정책소통k지식재산처응원이벤트"
    ]
   }
  ]
