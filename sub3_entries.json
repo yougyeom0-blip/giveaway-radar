@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-10T18:45:00+09:00",
-  "today": "2026-12-10",
+  "generatedAt": "2026-12-11T08:40:00+09:00",
+  "today": "2026-12-11",
   "source": "서브폰 3 장부",
-  "count": 75,
+  "count": 76,
   "summary": {
-    "total": 75,
+    "total": 76,
     "won": 0,
     "lost": 0,
-    "wait": 75,
+    "wait": 76,
     "withAnnounce": 38,
     "announcePassed": 1
   },
@@ -331,6 +331,10 @@
     "url:form.naver.com/response/Cl5CfilmSpw": {
       "result": "대기",
       "announcedAt": "2026-12-14"
+    },
+    "url:smore.im/quiz/8VVNx5CyYO": {
+      "result": "대기",
+      "announcedAt": ""
     }
   },
   "entries": [
@@ -1574,6 +1578,23 @@
         "url:form.naver.com/response/F4WAPuqiNFq",
         "url:naver.me/58qKhGaL",
         "url:korad.or.kr/korad/board/view.do?board_idx=1332752"
+      ]
+    },
+    {
+      "no": 76,
+      "appliedAt": "2026-12-11",
+      "platform": "smore",
+      "title": "AI 민주정부 OX 퀴즈",
+      "prize": "네이버페이 상품권 1만원 (30명 추첨)",
+      "deadline": "2026-12-15",
+      "deadlineTime": "23:59",
+      "url": "https://smore.im/quiz/8VVNx5CyYO",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "로그인 없이 OX퀴즈 15문항 풀이 후 제출 · '이벤트 참여가 완료되었습니다' 확인",
+      "keys": [
+        "url:smore.im/quiz/8VVNx5CyYO",
+        "title:AI 민주정부 OX 퀴즈"
       ]
     }
   ]
