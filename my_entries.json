@@ -1,19 +1,27 @@
 {
- "generatedAt": "2026-12-10T12:05:57+09:00",
+ "generatedAt": "2026-12-10T14:22:07+09:00",
  "today": "2026-12-10",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 250,
+ "count": 252,
  "summary": {
-  "total": 250,
+  "total": 252,
   "won": 1,
   "lost": 1,
-  "wait": 248,
-  "withAnnounce": 63,
+  "wait": 250,
+  "withAnnounce": 64,
   "announcePassed": 16
  },
  "byKey": {
+  "gform:1FAIpQLSd2ab50veCTuf3-8SYUBzAz1A49ffgzQn5HGDUxULo2ZoqAMQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:노원구새해소망댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
   "url:youtube.com/watch?v=lYzKUSZGiaQ": {
    "result": "대기",
    "announcedAt": "2026-12-17"
@@ -528,6 +536,40 @@
   }
  },
  "entries": [
+  {
+   "no": 252,
+   "appliedAt": "2026-12-10",
+   "platform": "유튜브+구글폼",
+   "title": "노원구 2027년 새해 소망 댓글 이벤트(새해 나는 이렇게 될거양)",
+   "prize": "커피 교환권 5,000원 250명 추첨",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd2ab50veCTuf3-8SYUBzAz1A49ffgzQn5HGDUxULo2ZoqAMQ/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "유튜브 @nowongu_official(노원 NOW) 구독 + 커뮤니티 게시물(UgkxVlcjduM52a466wmAB7LvWlLdJj9PWqYV) 좋아요·새해 소망 댓글 게시([계정 비공개]=@jangbagunirob, 14:17) + 구독/댓글 캡처 2장 첨부 → \"응답이 기록되었습니다\" 확인(14:22). 발표 12/18 유튜브 게시물",
+   "keys": [
+    "gform:1FAIpQLSd2ab50veCTuf3-8SYUBzAz1A49ffgzQn5HGDUxULo2ZoqAMQ",
+    "title:노원구새해소망댓글"
+   ]
+  },
+  {
+   "no": 251,
+   "appliedAt": "2026-12-10",
+   "platform": "네이버폼",
+   "title": "2026년 강북구 유튜브, SNS 만족도 조사 이벤트",
+   "prize": "모바일 상품권 1만원권 200명 추첨",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/CYiHuJ1pbYW",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버 로그인 없이 폼 열림(3페이지·21문항). 개인정보 동의, 거주동 \"[거주지 비공개]\"(비구민 응답 허용 문항), 강북구 SNS 시청경험 없음·채널 인지 낮음으로 응답, 개선의견 2건 작성 → \"답변이 제출되었습니다\" 확인(14:12)",
+   "keys": [
+    "naverform:CYiHuJ1pbYW",
+    "title:강북구유튜브sns만족도조사"
+   ]
+  },
   {
    "no": 250,
    "appliedAt": "2026-12-10",
