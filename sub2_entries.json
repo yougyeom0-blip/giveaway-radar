@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T09:30:00+09:00",
+ "generatedAt": "2026-12-10T10:55:00+09:00",
  "today": "2026-12-10",
  "source": "서브폰 2 장부",
  "count": 99,
@@ -8,7 +8,7 @@
   "won": 0,
   "lost": 0,
   "wait": 99,
-  "withAnnounce": 64,
+  "withAnnounce": 66,
   "announcePassed": 0
  },
  "byKey": {
@@ -899,6 +899,78 @@
   "title:인천교통공사ITC굿즈공모전온라인시민투표": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "insta:DghBgwMEie9": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "title:올해의 SNS 콘텐츠 추천댓글로 음료권 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "insta:DghT9gcoxvz": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:독도 SNS 만족도 조사하고 메가커피 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:DgovYKAj0WI": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:궁금한 비급여 진료비 댓글로 네이버페이 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:DgEql0YhLs-": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:문화예술패스 활용팁 댓글로 문화상품권 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgpBebyEY-N": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "title:충북교육에 바라는 점 남기고 배라 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "insta:Dgoae3Mkj-U": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:축하와 희망 콘텐츠 댓글로 5천P 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "insta:DgrJK6_IJe3": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:성탄절 소원 네 글자로 쓰고 공차 밀크티 타자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "insta:Dgt4uogkxvI": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:하루 이모지 댓글로 네이버페이 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "insta:DgtVm8YjuIt": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "title:SNS 만족도 설문하고 네이버페이 받자 이벤트!!": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
   }
  },
  "entries": [
@@ -2448,6 +2520,159 @@
     "title:2027학년도신편입생을위한신설학과QuizEVENT"
    ],
    "result": "대기"
+  },
+  {
+   "no": 100,
+   "appliedAt": "2026-12-10",
+   "title": "올해의 SNS 콘텐츠 추천댓글로 음료권 받자 이벤트!!",
+   "prize": "음료 기프티콘 (30명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DghBgwMEie9",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "인스타 팔로우·좋아요·추천 댓글 작성 후 네이버폼 제출(팔로우·댓글 캡처 첨부)",
+   "keys": [
+    "insta:DghBgwMEie9",
+    "title:올해의 SNS 콘텐츠 추천댓글로 음료권 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 101,
+   "appliedAt": "2026-12-10",
+   "title": "독도 SNS 만족도 조사하고 메가커피 받자 이벤트!!",
+   "prize": "메가MGC커피 모바일 금액권 1만원 (45명)",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DghT9gcoxvz",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "팔로우·좋아요·친구소환 댓글 + 네이버폼 만족도 설문 제출(팔로우 캡처 첨부)",
+   "keys": [
+    "insta:DghT9gcoxvz",
+    "title:독도 SNS 만족도 조사하고 메가커피 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 102,
+   "appliedAt": "2026-12-10",
+   "title": "궁금한 비급여 진료비 댓글로 네이버페이 받자 이벤트!!",
+   "prize": "네이버페이 포인트 5천원 (100명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgovYKAj0WI",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "기존 댓글 확인 + 네이버폼 건강 스탬프 제출(팔로우 캡처 첨부)",
+   "keys": [
+    "insta:DgovYKAj0WI",
+    "title:궁금한 비급여 진료비 댓글로 네이버페이 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 103,
+   "appliedAt": "2026-12-10",
+   "title": "문화예술패스 활용팁 댓글로 문화상품권 받자 이벤트!!",
+   "prize": "문화상품권 2만원 100명·치킨 50명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgEql0YhLs-",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "좋아요·활용팁 댓글 작성(발표일 미기재)",
+   "keys": [
+    "insta:DgEql0YhLs-",
+    "title:문화예술패스 활용팁 댓글로 문화상품권 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 104,
+   "appliedAt": "2026-12-10",
+   "title": "충북교육에 바라는 점 남기고 배라 받자 이벤트!!",
+   "prize": "배스킨라빈스 싱글레귤러 (100명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgpBebyEY-N",
+   "result": "대기",
+   "announcedAt": "2026-12-31",
+   "note": "팔로우·좋아요·댓글 + 네이버폼 제출(팔로우·댓글 캡처 첨부)",
+   "keys": [
+    "insta:DgpBebyEY-N",
+    "title:충북교육에 바라는 점 남기고 배라 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 105,
+   "appliedAt": "2026-12-10",
+   "title": "축하와 희망 콘텐츠 댓글로 5천P 받자 이벤트!!",
+   "prize": "반다이남코코리아 멤버십 5000P (30명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgoae3Mkj-U",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "팔로우·좋아요·댓글(친구 태그) 작성",
+   "keys": [
+    "insta:Dgoae3Mkj-U",
+    "title:축하와 희망 콘텐츠 댓글로 5천P 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 106,
+   "appliedAt": "2026-12-10",
+   "title": "성탄절 소원 네 글자로 쓰고 공차 밀크티 타자 이벤트!!",
+   "prize": "공차 브라운슈가 쥬얼리 밀크티 L (40명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgrJK6_IJe3",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "팔로우·좋아요·네 글자 소원 댓글 작성",
+   "keys": [
+    "insta:DgrJK6_IJe3",
+    "title:성탄절 소원 네 글자로 쓰고 공차 밀크티 타자 이벤트!!"
+   ]
+  },
+  {
+   "no": 107,
+   "appliedAt": "2026-12-10",
+   "title": "하루 이모지 댓글로 네이버페이 받자 이벤트!!",
+   "prize": "네이버페이 포인트 1만원 (10명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgt4uogkxvI",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "팔로우·좋아요·이모지 댓글 작성",
+   "keys": [
+    "insta:Dgt4uogkxvI",
+    "title:하루 이모지 댓글로 네이버페이 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 108,
+   "appliedAt": "2026-12-10",
+   "title": "SNS 만족도 설문하고 네이버페이 받자 이벤트!!",
+   "prize": "네이버페이 포인트 1만원권 (250명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgtVm8YjuIt",
+   "result": "대기",
+   "announcedAt": "2026-12-30",
+   "note": "팔로우·좋아요·만족도 댓글 → DM 설문 링크로 구글폼 제출 완료",
+   "keys": [
+    "insta:DgtVm8YjuIt",
+    "title:SNS 만족도 설문하고 네이버페이 받자 이벤트!!"
+   ]
   }
  ]
 }
