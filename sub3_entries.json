@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-10T15:18:57+09:00",
+  "generatedAt": "2026-12-10T17:20:00+09:00",
   "today": "2026-12-10",
   "source": "서브폰 3 장부",
-  "count": 54,
+  "count": 55,
   "summary": {
-    "total": 54,
+    "total": 55,
     "won": 0,
     "lost": 0,
-    "wait": 54,
+    "wait": 55,
     "withAnnounce": 27,
     "announcePassed": 0
   },
@@ -1212,6 +1212,23 @@
       "keys": [
         "url:icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80",
         "title:인천의정소식166호독자이벤트"
+      ]
+    },
+    {
+      "no": 55,
+      "appliedAt": "2026-12-10",
+      "platform": "자체사이트",
+      "title": "동래고을 365호 얼쑤동래퀴즈",
+      "prize": "협찬 상품 (우편 발송)",
+      "deadline": "2026-12-14",
+      "deadlineTime": "",
+      "url": "https://www.dongnae.go.kr/index.dongnae?cpath=&menuCd=DOM_000000104001009000",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "로그인 없이 열림, 응모 폼 제출 후 alert '응모 완료되었습니다' 확인",
+      "keys": [
+        "url:dongnae.go.kr/index.dongnae?cpath=&menuCd=DOM_000000104001009000",
+        "title:동래고을 365호 얼쑤동래퀴즈"
       ]
     }
   ]
