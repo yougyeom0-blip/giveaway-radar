@@ -2,13 +2,13 @@
  "generatedAt": "2026-12-10T18:30:00+09:00",
  "today": "2026-12-10",
  "source": "서브폰 3 장부",
- "count": 62,
+ "count": 63,
  "summary": {
-  "total": 62,
+  "total": 63,
   "won": 0,
   "lost": 0,
-  "wait": 62,
-  "withAnnounce": 30,
+  "wait": 63,
+  "withAnnounce": 31,
   "announcePassed": 1
  },
  "byKey": {
@@ -1343,6 +1343,22 @@
    "keys": [
     "url:instagram.com/p/DghFtpdTuxQ",
     "title:비발디파크 연말 계획 댓글 이벤트 2026-12"
+   ]
+  },
+  {
+   "no": 63,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램",
+   "title": "더현대 대구 크리스마스 댓글 이벤트(소원 남기기)",
+   "prize": "H.Point 5만P (5명 추첨)",
+   "deadline": "2026-12-31",
+   "url": "https://www.instagram.com/p/DfbGrFFk_FN/",
+   "result": "대기",
+   "announcedAt": "2027-01-05",
+   "note": "요구대로 @thehyundai_daegu 팔로우(신규·회수 예정 2027-01-05)+좋아요+크리스마스 소원 댓글 작성. 게시물에 matzipnote1 댓글 표시로 확인.",
+   "keys": [
+    "url:instagram.com/p/DfbGrFFk_FN",
+    "title:더현대 대구 크리스마스 댓글 이벤트 2026"
    ]
   }
  ]
