@@ -2,14 +2,14 @@
  "generatedAt": "2026-12-10T18:30:00+09:00",
  "today": "2026-12-10",
  "source": "서브폰 3 장부",
- "count": 60,
+ "count": 62,
  "summary": {
-  "total": 60,
+  "total": 62,
   "won": 0,
   "lost": 0,
-  "wait": 60,
-  "withAnnounce": 28,
-  "announcePassed": 0
+  "wait": 62,
+  "withAnnounce": 30,
+  "announcePassed": 1
  },
  "byKey": {
   "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366": {
@@ -1311,6 +1311,38 @@
    "keys": [
     "url:hanam.go.kr/cleanh/cleanhBbsNttWebView.do?key=4348&nttNo=3566",
     "title:청정하남 독자퀴즈 2026-12"
+   ]
+  },
+  {
+   "no": 61,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램",
+   "title": "KIND SNS 채널 인지도·만족도 조사",
+   "prize": "네이버페이 5,000원 (100명 추첨)",
+   "deadline": "2026-12-11",
+   "url": "https://www.instagram.com/p/DghQtgiD5tG/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "인스타 게시물 → 프로필 링크트리(linktr.ee/kindkr.adm) → Google Form 제출('응답이 기록되었습니다'). 인스타 팔로우(기존)·좋아요·댓글 완료. 유튜브/블로그 채널 구독은 미완(선택).",
+   "keys": [
+    "url:instagram.com/p/DghQtgiD5tG",
+    "title:KIND SNS 채널 인지도 및 만족도조사 2026H2"
+   ]
+  },
+  {
+   "no": 62,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램",
+   "title": "비발디파크 연말 계획 댓글 이벤트",
+   "prize": "뚜레쥬르 '케이크 속에 순우유' (10명 추첨)",
+   "deadline": "2026-12-13",
+   "url": "https://www.instagram.com/p/DghFtpdTuxQ/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "요구대로 @vivaldipark.ski_ocean 팔로우(신규·회수 예정 2026-12-21)+좋아요+연말 계획 댓글 작성. 댓글 수 2740→2741 확인.",
+   "keys": [
+    "url:instagram.com/p/DghFtpdTuxQ",
+    "title:비발디파크 연말 계획 댓글 이벤트 2026-12"
    ]
   }
  ]
