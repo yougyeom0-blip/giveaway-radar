@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-10T11:30:00+09:00",
+ "generatedAt": "2026-12-10T15:40:00+09:00",
  "today": "2026-12-10",
  "source": "서브폰 2 장부",
- "count": 118,
+ "count": 126,
  "summary": {
-  "total": 118,
+  "total": 126,
   "won": 0,
   "lost": 0,
-  "wait": 118,
-  "withAnnounce": 76,
+  "wait": 126,
+  "withAnnounce": 82,
   "announcePassed": 0
  },
  "byKey": {
@@ -1144,6 +1144,70 @@
   "title:나만의음식조합레시피댓글": {
    "result": "대기",
    "announcedAt": "2026-12-18"
+  },
+  "gform:1FAIpQLScRda8YFkGqe-Gx65tsqBQXDGwcrhOvmHgv4_EJp2Ff-DpRhQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-11"
+  },
+  "title:제주세계유산본부단어퀴즈타임": {
+   "result": "대기",
+   "announcedAt": "2026-12-11"
+  },
+  "gform:1FAIpQLSeIkD3V5T-uprDkvXF4M7tv5VPWASAT0B4fRRKrvSNQu6Vg5A": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:웹사이트한류조사연구아카이브만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:Dz2htxeHEeb": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:관악구힐링명소댓글": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:98uyohSw6tz": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "title:국립대구과학관메리조이크리스마스": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "naverform:87S2VsNK30p": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:국립스포츠박물관12월유물퀴즈": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "naverform:FPUpcsaWRw9": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:한국농수산식품유통공사김장2행시": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "naverform:5mpbpaJkcKV": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:한국에너지재단공식인스타그램만족도조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "naverform:ElugCUTMKRW": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:안녕남양주시의회연말덕담": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
   }
  },
  "entries": [
@@ -3181,6 +3245,142 @@
     "title:나만의음식조합레시피댓글"
    ],
    "result": "대기"
+  },
+  {
+   "no": 128,
+   "appliedAt": "2026-12-10",
+   "title": "제주세계유산본부 단어 퀴즈 타임 이벤트",
+   "prize": "메가커피 아메리카노 모바일 교환권 (50명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScRda8YFkGqe-Gx65tsqBQXDGwcrhOvmHgv4_EJp2Ff-DpRhQ/viewform",
+   "announcedAt": "2026-12-11",
+   "note": "유튜브 구독·좋아요 후 재개관 영상에 정답 '한라산박물관' 댓글 게시, 인스타·유튜브 구독 체크해 구글폼 제출",
+   "result": "대기",
+   "keys": [
+    "gform:1FAIpQLScRda8YFkGqe-Gx65tsqBQXDGwcrhOvmHgv4_EJp2Ff-DpRhQ",
+    "title:제주세계유산본부단어퀴즈타임"
+   ]
+  },
+  {
+   "no": 129,
+   "appliedAt": "2026-12-10",
+   "title": "2026 웹사이트 한류 조사연구 아카이브 만족도 조사",
+   "prize": "투썸플레이스 아메리카노 기프티콘 (30명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeIkD3V5T-uprDkvXF4M7tv5VPWASAT0B4fRRKrvSNQu6Vg5A/viewform",
+   "announcedAt": "",
+   "note": "4페이지 설문(이용빈도·유용도·만족도·개선의견) 끝까지 응답, '응답이 기록되었습니다' 확인",
+   "result": "대기",
+   "keys": [
+    "gform:1FAIpQLSeIkD3V5T-uprDkvXF4M7tv5VPWASAT0B4fRRKrvSNQu6Vg5A",
+    "title:웹사이트한류조사연구아카이브만족도조사"
+   ]
+  },
+  {
+   "no": 130,
+   "appliedAt": "2026-12-10",
+   "title": "관악구 힐링명소 댓글 이벤트",
+   "prize": "네이버페이 포인트 1만원권 (30명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/Dz2htxeHEeb",
+   "announcedAt": "",
+   "note": "관악구청 유튜브 구독 후 구독 화면 캡처 첨부, 힐링명소 답변·인적사항 입력해 제출 완료",
+   "result": "대기",
+   "keys": [
+    "naverform:Dz2htxeHEeb",
+    "title:관악구힐링명소댓글"
+   ]
+  },
+  {
+   "no": 131,
+   "appliedAt": "2026-12-10",
+   "title": "국립대구과학관 메리 조이 크리스마스 EVENT",
+   "prize": "레고 2종 중 1종 (동물의 숲 또는 스타워즈) (11명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/98uyohSw6tz",
+   "announcedAt": "2026-12-14",
+   "note": "인스타 팔로우·좋아요·크리스마스 덕담 댓글 게시, 인스타 팔로우·유튜브 구독·댓글 캡처 3장 첨부해 제출",
+   "result": "대기",
+   "keys": [
+    "naverform:98uyohSw6tz",
+    "title:국립대구과학관메리조이크리스마스"
+   ]
+  },
+  {
+   "no": 132,
+   "appliedAt": "2026-12-10",
+   "title": "국립스포츠박물관 12월 유물 퀴즈 이벤트",
+   "prize": "배달의민족 모바일상품권 1만원 (10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/87S2VsNK30p",
+   "announcedAt": "2026-12-16",
+   "note": "인스타 팔로우·좋아요 후 정답 '기보배 선수' 댓글 게시, 팔로우·댓글 캡처 2장 첨부해 제출",
+   "result": "대기",
+   "keys": [
+    "naverform:87S2VsNK30p",
+    "title:국립스포츠박물관12월유물퀴즈"
+   ]
+  },
+  {
+   "no": 133,
+   "appliedAt": "2026-12-10",
+   "title": "한국농수산식품유통공사 김장 2행시 이벤트",
+   "prize": "3만원 상당 (10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/FPUpcsaWRw9",
+   "announcedAt": "2026-12-16",
+   "note": "인스타 팔로우·좋아요 후 제시어 '김장' 2행시 댓글 게시, 팔로우·댓글 캡처 2장 첨부해 제출",
+   "result": "대기",
+   "keys": [
+    "naverform:FPUpcsaWRw9",
+    "title:한국농수산식품유통공사김장2행시"
+   ]
+  },
+  {
+   "no": 134,
+   "appliedAt": "2026-12-10",
+   "title": "2026년 한국에너지재단 공식 인스타그램 만족도 조사",
+   "prize": "투썸플레이스 스트로베리 초콜릿 생크림 케이크 (5명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/5mpbpaJkcKV",
+   "announcedAt": "2026-12-18",
+   "note": "인스타 팔로우·좋아요·'참여완료' 친구소환 댓글 후 만족도 19문항 제출",
+   "result": "대기",
+   "keys": [
+    "naverform:5mpbpaJkcKV",
+    "title:한국에너지재단공식인스타그램만족도조사"
+   ]
+  },
+  {
+   "no": 135,
+   "appliedAt": "2026-12-10",
+   "title": "[이벤트] 2026년 안녕! 남양주시의회 연말 덕담 이벤트",
+   "prize": "신세계 상품권 2만원권 (58명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/ElugCUTMKRW",
+   "announcedAt": "2026-12-16",
+   "note": "인스타 팔로우·좋아요·연말 덕담 댓글 게시, 활동내역·프로필 팔로잉 캡처 2장 첨부해 제출",
+   "result": "대기",
+   "keys": [
+    "naverform:ElugCUTMKRW",
+    "title:안녕남양주시의회연말덕담"
+   ]
   }
  ]
 }
