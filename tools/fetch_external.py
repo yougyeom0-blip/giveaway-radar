@@ -184,6 +184,44 @@ def http_get(url: str, timeout: float = 25, retries: int = 2, encoding: str | No
     raise RuntimeError(f"GET 실패 {url}: {last}")
 
 
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    """302를 따라가지 않고 Location 헤더를 직접 확인하기 위한 핸들러."""
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):  # noqa: D401
+        return None
+
+
+def resolve_redirect(url: str, base: str = "https://ssalmeok.net", hops: int = 3) -> str:
+    """'/go/<slug>' 같은 상대 링크를 절대 주소로 바꾸고 302 목적지까지 따라간다.
+
+    쌀먹냥 등 모음 사이트의 응모 링크가 내부 리다이렉트('/go/…')로 바뀌어
+    원래 폼 주소가 사라지는 경우가 있어, Location 헤더를 따라 실제 폼 URL을 얻는다.
+    실패하면 절대 주소로만 바꿔 돌려준다.
+    """
+    if not url:
+        return url
+    if url.startswith("/"):
+        url = base.rstrip("/") + url
+    if not re.match(r"^https?://", url):
+        return url
+    target = url
+    for _ in range(hops):
+        try:
+            req = urllib.request.Request(target, headers={"User-Agent": UA}, method="HEAD")
+            opener = urllib.request.build_opener(NoRedirect)
+            with opener.open(req, timeout=10) as res:  # 200이면 더 갈 곳 없음
+                return target
+        except urllib.error.HTTPError as exc:
+            loc = exc.headers.get("Location") if exc.headers else None
+            if exc.code in (301, 302, 303, 307, 308) and loc:
+                target = urllib.parse.urljoin(target, loc)
+                continue
+            return target
+        except Exception:  # noqa: BLE001
+            return target
+    return target
+
+
 def tidy_prize(s: str) -> str:
     """'1 만원권 ( 추첨 170 명 )' 같은 표기 정리."""
     s = s or ""
@@ -1168,6 +1206,8 @@ def src_ssalmeok(today: date, fetch_pages: bool) -> list[Rec]:
                     host = part
             apply_m = re.search(r'class="[^"]*apply-link" href="([^"]+)"', row)
             entry = html.unescape(apply_m.group(1)) if apply_m else ""
+            if entry.startswith("/"):
+                entry = resolve_redirect(entry)
             detail_m = re.search(r'<a class="row" href="([^"]+)"', row)
             kind = attr("data-kind")
             cat = {"quiz": "quiz", "vote": "vote", "survey": "survey"}.get(kind, "survey")
