@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-10T16:45:00+09:00",
+  "generatedAt": "2026-12-10T18:20:00+09:00",
   "today": "2026-12-10",
   "source": "서브폰 2 장부",
-  "count": 170,
+  "count": 173,
   "summary": {
-    "total": 170,
+    "total": 173,
     "won": 0,
     "lost": 0,
-    "wait": 170,
-    "withAnnounce": 91,
+    "wait": 173,
+    "withAnnounce": 93,
     "announcePassed": 0
   },
   "byKey": {
@@ -1548,6 +1548,30 @@
     "title:[소곳소곳 김포] 플랫폼 만족도 조사": {
       "result": "대기",
       "announcedAt": ""
+    },
+    "insta:DgqzXbgk920": {
+      "result": "대기",
+      "announcedAt": "2026-12-15"
+    },
+    "title:희망헤드폰댓글로스타벅스받자이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-15"
+    },
+    "insta:DgOc1ZckxRY": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:11월KOQUIZ항공교통관리기술": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:Dgd8-PeMjN-": {
+      "result": "대기",
+      "announcedAt": "2026-12-18"
+    },
+    "title:스포츠상식퀴즈풀고CU상품권받자이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-18"
     }
   },
   "entries": [
@@ -4468,6 +4492,60 @@
       "keys": [
         "gform:1FAIpQLSc51Z5hKoo-V91X-IIIMLtzxcB3a8NHiPCa_t75WMttOJDPHA",
         "title:[소곳소곳 김포] 플랫폼 만족도 조사"
+      ]
+    },
+    {
+      "no": 180,
+      "appliedAt": "2026-12-10",
+      "title": "희망 헤드폰 댓글로 스타벅스 받자 이벤트",
+      "prize": "스타벅스 아이스 아메리카노 5명",
+      "deadline": "2026-12-14",
+      "deadlineTime": "",
+      "platform": "인스타그램",
+      "url": "https://www.instagram.com/p/DgqzXbgk920/",
+      "result": "대기",
+      "announcedAt": "2026-12-15",
+      "note": "팔로우·좋아요·댓글(3번 모델 추천) 게시 확인(2026-12-10)",
+      "keys": [
+        "insta:DgqzXbgk920",
+        "url:instagram.com/p/DgqzXbgk920",
+        "title:희망헤드폰댓글로스타벅스받자이벤트"
+      ]
+    },
+    {
+      "no": 181,
+      "appliedAt": "2026-12-10",
+      "title": "11월 KO-QUIZ (항공교통관리 기술)",
+      "prize": "올리브영 상품권 1만원 5명 추첨",
+      "deadline": "2026-12-14",
+      "deadlineTime": "",
+      "platform": "인스타그램",
+      "url": "https://www.instagram.com/p/DgOc1ZckxRY",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "팔로우·좋아요·정답 댓글(3번) 게시 확인(2026-12-10)",
+      "keys": [
+        "insta:DgOc1ZckxRY",
+        "url:instagram.com/p/DgOc1ZckxRY",
+        "title:11월KOQUIZ항공교통관리기술"
+      ]
+    },
+    {
+      "no": 182,
+      "appliedAt": "2026-12-10",
+      "title": "스포츠 상식퀴즈 풀고 CU 상품권 받자 이벤트",
+      "prize": "CU 모바일상품권 5천원권 20명",
+      "deadline": "2026-12-11",
+      "deadlineTime": "",
+      "platform": "인스타그램",
+      "url": "https://www.instagram.com/p/Dgd8-PeMjN-/",
+      "result": "대기",
+      "announcedAt": "2026-12-18",
+      "note": "팔로우·좋아요·정답 댓글(1번 보치아) + 구글폼에 팔로우·댓글 인증샷 2장 제출, '응답이 기록되었습니다' 확인(2026-12-10)",
+      "keys": [
+        "insta:Dgd8-PeMjN-",
+        "url:instagram.com/p/Dgd8-PeMjN-",
+        "title:스포츠상식퀴즈풀고CU상품권받자이벤트"
       ]
     }
   ]
