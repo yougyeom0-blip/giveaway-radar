@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-11T03:32:28+09:00",
+ "generatedAt": "2026-12-11T03:34:41+09:00",
  "today": "2026-12-11",
  "source": "서브폰 1 장부",
- "count": 42,
+ "count": 43,
  "summary": {
-  "total": 42,
+  "total": 43,
   "won": 0,
   "lost": 0,
-  "wait": 42,
+  "wait": 43,
   "withAnnounce": 11,
   "announcePassed": 0
  },
@@ -371,6 +371,14 @@
   "title:건강보험심사평가원 나에게 숨겨진 히어로 능력은? 테스트 인증 이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-16"
+  },
+  "naverform:2nksVwSEKBu": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:건강도시 릴레이 이벤트: 마음건강 4행시 챌린지": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -1093,6 +1101,23 @@
    ],
    "appliedAt": "2026-12-11",
    "no": 42
+  },
+  {
+   "platform": "네이버폼",
+   "title": "건강도시 릴레이 이벤트: 마음건강 4행시 챌린지 (노원구보건소)",
+   "prize": "건강 간식 기프티콘 (200명 추첨)",
+   "deadline": "2026-12-12",
+   "deadlineTime": "23:30",
+   "url": "https://form.naver.com/response/2nksVwSEKBu",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "4행시 제출 완료(\"답변이 제출되었습니다\" 확인). 단축링크 naver.me/5xgfXtCh → 폼 ID 2nksVwSEKBu 로 중복 대조함. 거주지 '서울시 외 다른 지역' 선택",
+   "keys": [
+    "naverform:2nksVwSEKBu",
+    "title:건강도시 릴레이 이벤트: 마음건강 4행시 챌린지"
+   ],
+   "appliedAt": "2026-12-11",
+   "no": 43
   }
  ]
 }
