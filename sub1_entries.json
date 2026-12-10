@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-11T03:09:05+09:00",
+ "generatedAt": "2026-12-11T03:11:45+09:00",
  "today": "2026-12-11",
  "source": "서브폰 1 장부",
- "count": 36,
+ "count": 37,
  "summary": {
-  "total": 36,
+  "total": 37,
   "won": 0,
   "lost": 0,
-  "wait": 36,
+  "wait": 37,
   "withAnnounce": 8,
   "announcePassed": 0
  },
@@ -315,6 +315,14 @@
   "title:남녀공학 전환 제주중앙여중 교명 공모": {
    "result": "대기",
    "announcedAt": "2027-01-11"
+  },
+  "url:koddi.or.kr/stat/html/user/nosr/evnt/notySrvcEvntDtl.do": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:11월 장애통계데이터포털 방문자 참여 이벤트": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -932,6 +940,23 @@
    "keys": [
     "gform:1FAIpQLSeN08m4KT2LfEyfVl1Kzh1ZXO_IB5xIb0NqlRDASOB8A2W3bw",
     "title:남녀공학 전환 제주중앙여중 교명 공모"
+   ]
+  },
+  {
+   "no": 37,
+   "appliedAt": "2026-12-11",
+   "platform": "자체사이트",
+   "title": "11월 장애통계데이터포털 방문자 참여 이벤트 (통계 퀴즈)",
+   "prize": "모바일 상품권 5천원 (70명 추첨)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://koddi.or.kr/stat/html/user/nosr/evnt/notySrvcEvntDtl.do",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "웹접근성·패널조사 등 4문항 퀴즈 정답 제출",
+   "keys": [
+    "url:koddi.or.kr/stat/html/user/nosr/evnt/notySrvcEvntDtl.do",
+    "title:11월 장애통계데이터포털 방문자 참여 이벤트"
    ]
   }
  ]
