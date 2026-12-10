@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-10T08:33:31+09:00",
+ "generatedAt": "2026-12-10T09:35:00+09:00",
  "today": "2026-12-10",
  "source": "서브폰 3 장부",
- "count": 36,
+ "count": 39,
  "summary": {
-  "total": 36,
+  "total": 39,
   "won": 0,
   "lost": 0,
-  "wait": 36,
+  "wait": 39,
   "withAnnounce": 19,
-  "announcePassed": 1
+  "announcePassed": 0
  },
  "byKey": {
   "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366": {
@@ -734,6 +734,54 @@
    "note": "블로그·페이스북·인스타 채널 만족도(보통 응답), 아이디 기재, 폼 제출 확인",
    "keys": [
     "gform:1FAIpQLSccDGBOyE_NB8Q4V3oL9c6XjnbDOzvliuI6ATa-hlvgTyZcYA"
+   ]
+  },
+  {
+   "no": 37,
+   "appliedAt": "2026-12-10",
+   "platform": "구글폼",
+   "title": "[영상물등급위원회] SNS 이용자 만족도 조사 이벤트",
+   "prize": "투썸 스초생 케이크(5명)·컬쳐랜드 모바일 문화상품권 2만원권(30명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "응답이 기록되었습니다 제출 확인, @kmrb_pr 인스타 팔로우 완료",
+   "keys": [
+    "gform:1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA"
+   ]
+  },
+  {
+   "no": 38,
+   "appliedAt": "2026-12-10",
+   "platform": "구글폼",
+   "title": "2026년 관광지식정보시스템 만족체감도 조사",
+   "prize": "올리브영 모바일 상품권 1만원권(100명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "이용 경험 없음으로 응답, 응답 기록 확인(별도 응모정보 문항 없음)",
+   "keys": [
+    "gform:1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ"
+   ]
+  },
+  {
+   "no": 39,
+   "appliedAt": "2026-12-10",
+   "platform": "구글폼",
+   "title": "2028 G20 정상회의 인천 유치 지지 온라인 서명운동",
+   "prize": "신세계 상품권 3만원(20명)·메가커피 아메리카노(200명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "23:59",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSf1EU5YdXhZWMXT_zQIxj8r6oDS4hhTT6un2yUAGxaL-x68Pw/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "성명·거주지역 서명 폼, 폼 제출 확인",
+   "keys": [
+    "gform:1FAIpQLSf1EU5YdXhZWMXT_zQIxj8r6oDS4hhTT6un2yUAGxaL-x68Pw"
    ]
   }
  ]
