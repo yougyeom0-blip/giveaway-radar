@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-11T08:06:02+09:00",
+ "generatedAt": "2026-12-11T08:37:13+09:00",
  "today": "2026-12-11",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 318,
+ "count": 325,
  "summary": {
-  "total": 318,
+  "total": 325,
   "won": 1,
   "lost": 8,
-  "wait": 309,
+  "wait": 316,
   "withAnnounce": 88,
   "announcePassed": 12
  },
@@ -728,6 +728,125 @@
   }
  },
  "entries": [
+  {
+   "no": 325,
+   "appliedAt": "2026-12-11",
+   "platform": "유튜브+구글폼",
+   "title": "서울미래인재재단 비전선포식 영상 시청 댓글 이벤트",
+   "prize": "GS25 모바일상품권 5천원 (30명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://forms.gle/hxi8hH7ctBaMjdt89",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "유튜브 @서울미래인재재단 구독·좋아요·댓글(@jangbagunirob) 후 캡처 업로드, 핸드폰 ***-****-**** → \"응답이 기록되었습니다\"",
+   "keys": [
+    "gshort:hxi8hH7ctBaMjdt89",
+    "title:서울미래인재재단비전선포식영상시청댓글"
+   ]
+  },
+  {
+   "no": 324,
+   "appliedAt": "2026-12-11",
+   "platform": "인스타그램",
+   "title": "대한민국은 공연중 공연 어워즈 - 올해 최고의 공연 추천 댓글 이벤트",
+   "prize": "네이버페이 포인트 3만원권 (30명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgZnM_Gqwjf/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "인스타 @kstagefesta 팔로우·좋아요·공연 추천 댓글 게시([계정 비공개]). 폼 없음(댓글 추첨)",
+   "keys": [
+    "insta:DgZnM_Gqwjf",
+    "title:대한민국은공연중공연어워즈올해최고의공연추천댓글"
+   ]
+  },
+  {
+   "no": 323,
+   "appliedAt": "2026-12-11",
+   "platform": "유튜브+구글폼",
+   "title": "부평것들 유튜브 구독 & 응원 댓글 이벤트(부평구)",
+   "prize": "네이버페이 2만원(10명)·1만원(20명)·투썸 아메리카노(60명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdv4lQdy8oG8yG-vuWF4fk31CH6qLUVD8LUVFgVdosA3YqXag/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "유튜브 @bp_us 구독 + 부평대첩 영상 응원 댓글, 캡처 1장 업로드(응모자/@jangbagunirob) → \"응답이 기록되었습니다\"",
+   "keys": [
+    "gform:1FAIpQLSdv4lQdy8oG8yG-vuWF4fk31CH6qLUVD8LUVFgVdosA3YqXag",
+    "title:부평것들유튜브구독응원댓글"
+   ]
+  },
+  {
+   "no": 322,
+   "appliedAt": "2026-12-11",
+   "platform": "유튜브+구글폼",
+   "title": "백호돌이 X 마선호 스트릿 피지컬 파이트 댓글 이벤트(국민체육진흥공단)",
+   "prize": "백호돌이 크리스마스 트리 인형 (30명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://forms.gle/qjojbmWcYwmk6pV79",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "유튜브 @kspotiger 구독 + 턱걸이 편 응원 댓글 캡처 2장 업로드 → \"응답이 기록되었습니다\"",
+   "keys": [
+    "gshort:qjojbmWcYwmk6pV79",
+    "title:백호돌이x마선호스트릿피지컬파이트댓글"
+   ]
+  },
+  {
+   "no": 321,
+   "appliedAt": "2026-12-11",
+   "platform": "유튜브+구글폼",
+   "title": "배우 한선화와 함께한 KSPO 신규 TV 광고 퀴즈 이벤트",
+   "prize": "백호돌이 무드등 (20명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://forms.gle/DqwMaRTvgfAZNLmAA",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "유튜브 @kspo88 구독 + 광고 영상 정답 댓글(스생권) 캡처 2장 업로드(응모자/***-****-****/진주 주소) → \"응답이 기록되었습니다\"",
+   "keys": [
+    "gshort:DqwMaRTvgfAZNLmAA",
+    "title:배우한선화와함께한kspo신규tv광고퀴즈"
+   ]
+  },
+  {
+   "no": 320,
+   "appliedAt": "2026-12-11",
+   "platform": "인스타그램+유튜브+구글폼",
+   "title": "한국화학연구원 인스타 팔로워 1만 명 돌파 기념 만족도·선호도 조사",
+   "prize": "올리브영 10,000원권 (30명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://forms.gle/UdoSFZBguDD7MvLv7",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "인스타 @chemielove 팔로우 + 유튜브 @krict 구독 캡처 1장 업로드 → \"응답이 기록되었습니다\"",
+   "keys": [
+    "gshort:UdoSFZBguDD7MvLv7",
+    "title:한국화학연구원인스타팔로워1만명돌파기념만족도선호도조사"
+   ]
+  },
+  {
+   "no": 319,
+   "appliedAt": "2026-12-11",
+   "platform": "인스타그램+구글폼",
+   "title": "중고제 과거시험 바로알기 퀴즈 이벤트(충남문화관광재단)",
+   "prize": "스타벅스 e카드 교환권 1만원 (250명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://forms.gle/rGPpW3qQiQbRuf4G8",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "인스타 @cnctf_official 팔로우·좋아요·정답 댓글(1번3/2번1/3번김창룡) 게시([계정 비공개]) 후 댓글 캡처 업로드 → \"응답이 기록되었습니다\"",
+   "keys": [
+    "gshort:rGPpW3qQiQbRuf4G8",
+    "title:중고제과거시험바로알기퀴즈"
+   ]
+  },
   {
    "no": 318,
    "appliedAt": "2026-12-11",
