@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-11T03:28:19+09:00",
+ "generatedAt": "2026-12-11T03:32:28+09:00",
  "today": "2026-12-11",
  "source": "서브폰 1 장부",
- "count": 41,
+ "count": 42,
  "summary": {
-  "total": 41,
+  "total": 42,
   "won": 0,
   "lost": 0,
-  "wait": 41,
-  "withAnnounce": 10,
+  "wait": 42,
+  "withAnnounce": 11,
   "announcePassed": 0
  },
  "byKey": {
@@ -361,6 +361,14 @@
    "announcedAt": "2026-12-16"
   },
   "title:[건강보험심사평가원] 건강 스탬프 모으기 EVENT 12월": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "naverform:DOirTVCThQg": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:건강보험심사평가원 나에게 숨겨진 히어로 능력은? 테스트 인증 이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-16"
   }
@@ -1068,6 +1076,23 @@
     "insta:DgovYKAj0WI",
     "title:[건강보험심사평가원] 건강 스탬프 모으기 EVENT 12월"
    ]
+  },
+  {
+   "platform": "네이버폼",
+   "title": "[건강보험심사평가원] <나에게 숨겨진 히어로 능력은?> 테스트 인증 이벤트",
+   "prize": "네이버페이 포인트 5,000원권 (100명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/DOirTVCThQg",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "히어로 미션 테스트(12문항) 완료 후 결과 카드('말보다 행동이 빠른 실행형 히어로') 캡처를 폼 3번 항목에 첨부·제출(\"답변이 제출되었습니다\" 확인). @ok_hira 팔로우는 기존 응모에서 유지 중",
+   "keys": [
+    "naverform:DOirTVCThQg",
+    "title:건강보험심사평가원 나에게 숨겨진 히어로 능력은? 테스트 인증 이벤트"
+   ],
+   "appliedAt": "2026-12-11",
+   "no": 42
   }
  ]
 }
