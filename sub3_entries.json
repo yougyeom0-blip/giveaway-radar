@@ -4,12 +4,12 @@
  "source": "서브폰 3 장부",
  "count": 70,
  "summary": {
-  "total": 70,
+  "total": 72,
   "won": 0,
   "lost": 0,
-  "wait": 70,
-  "withAnnounce": 37,
-  "announcePassed": 0
+  "wait": 72,
+  "withAnnounce": 38,
+  "announcePassed": 1
  },
  "byKey": {
   "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366": {
@@ -1487,6 +1487,41 @@
    "keys": [
     "naverform:Cl5CfilmSpw",
     "url:form.naver.com/response/Cl5CfilmSpw"
+   ]
+  },
+  {
+   "no": 71,
+   "appliedAt": "2026-12-10",
+   "platform": "자체웹폼",
+   "title": "연제퀴즈 371호 — 거제권역 공공도서관 빈칸 맞히기",
+   "prize": "우편 발송 상품 (미정)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "url": "https://yeonje.go.kr/inews/quiz.do?mId=0904000000",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "로그인 없이 제출 완료('정상적으로 응모 되었습니다' alert 확인). 정답 '도서관'(거제권역 공공도서관, 2030년 개관 목표 — 연제구 보도자료로 확인). 우편 발송지 52831 진주시 사들로 157 센텀리버파크 관리사무소. 발표는 다음 호(372호).",
+   "keys": [
+    "url:yeonje.go.kr/inews/quiz.do",
+    "title:연제퀴즈 371호"
+   ]
+  },
+  {
+   "no": 72,
+   "appliedAt": "2026-12-10",
+   "platform": "네이버폼",
+   "title": "식품이력 퀴즈 이벤트 '이력제품 찾아보자'",
+   "prize": "아이스 아메리카노 모바일 쿠폰 (100명 추첨)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/HrPu3fyxJx1",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "tfood.go.kr 공지의 응모 링크(naver.me/F93CBfZg)가 네이버폼으로 열려 로그인 없이 제출 완료. 정답 ① 948012220271031 — 공지 힌트의 체중조절용조제식 이력번호와 일치. 발표 12/18.",
+   "keys": [
+    "url:tfood.go.kr/tfweb/ncs/ncs104View.do?boardSeq=29966",
+    "url:form.naver.com/response/HrPu3fyxJx1",
+    "url:naver.me/F93CBfZg"
    ]
   }
  ]
