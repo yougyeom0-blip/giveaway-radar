@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-10T17:15:00+09:00",
+ "generatedAt": "2026-12-10T17:26:00+09:00",
  "today": "2026-12-10",
  "source": "서브폰 3 장부",
- "count": 58,
+ "count": 59,
  "summary": {
-  "total": 58,
+  "total": 59,
   "won": 0,
   "lost": 0,
-  "wait": 58,
-  "withAnnounce": 27,
+  "wait": 59,
+  "withAnnounce": 28,
   "announcePassed": 0
  },
  "byKey": {
@@ -1278,6 +1278,22 @@
    "note": "로그인 없이 열림. 정답 ③(와이어로프로 부두 줄다리기 대회) — ①·②는 newspick_2_vol95 본문에 기술로 명시. '정상적으로 접수되었습니다' 확인.",
    "keys": [
     "url:bpawebzine.com/join_event_vol95"
+   ]
+  },
+  {
+   "no": 59,
+   "appliedAt": "2026-12-10",
+   "platform": "자체사이트",
+   "title": "방송통계포털 12월 방송통계 OX 퀴즈 이벤트",
+   "prize": "온라인 상품권 3만원(1명)·치킨 세트(3명)·커피(200명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.mediastat.or.kr/kor/event/EventPage.html",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "로그인 없이 열림. 정답 O(2024년 방송프로그램 수출 6.12억달러 > 수입 0.74억달러, 방송통계 대시보드 확인). 제출 뒤 '응모가 완료되었습니다' 확인.",
+   "keys": [
+    "url:mediastat.or.kr/kor/event/EventPage.html"
    ]
   }
  ]
