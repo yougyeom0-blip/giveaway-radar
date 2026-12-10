@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-10T15:15:31+09:00",
+  "generatedAt": "2026-12-10T15:18:57+09:00",
   "today": "2026-12-10",
   "source": "서브폰 3 장부",
-  "count": 52,
+  "count": 54,
   "summary": {
-    "total": 52,
+    "total": 54,
     "won": 0,
     "lost": 0,
-    "wait": 52,
+    "wait": 54,
     "withAnnounce": 27,
     "announcePassed": 0
   },
@@ -305,6 +305,22 @@
       "announcedAt": ""
     },
     "title:2026년12월재정퀴즈": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:daegu.go.kr/front/quiz/responseQuiz.do?round=382": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:대구시금주의퀴즈제382회": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:인천의정소식166호독자이벤트": {
       "result": "대기",
       "announcedAt": ""
     }
@@ -1162,6 +1178,40 @@
       "keys": [
         "url:nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
         "title:2026년12월재정퀴즈"
+      ]
+    },
+    {
+      "no": 53,
+      "appliedAt": "2026-12-10",
+      "platform": "자체사이트",
+      "title": "대구시 금주의 퀴즈 제382회 (인권주간) - 대구광역시",
+      "prize": "경품 (정답자 10명 추첨)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=382",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "로그인 없이 열림, 빈칸 퀴즈 정답 제출 후 '신청하신 내용이 등록되었습니다' 확인.",
+      "keys": [
+        "url:daegu.go.kr/front/quiz/responseQuiz.do?round=382",
+        "title:대구시금주의퀴즈제382회"
+      ]
+    },
+    {
+      "no": 54,
+      "appliedAt": "2026-12-10",
+      "platform": "자체사이트",
+      "title": "「인천의정소식」166호 독자 이벤트 - 의회 속 숨은 공간 찾기",
+      "prize": "기프티콘 (6명 추첨)",
+      "deadline": "2027-01-30",
+      "deadlineTime": "23:59",
+      "url": "https://www.icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "로그인 없이 열림, 장소 이름·역할 작성 제출 후 '퀴즈이벤트 신청되었습니다' 확인.",
+      "keys": [
+        "url:icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80",
+        "title:인천의정소식166호독자이벤트"
       ]
     }
   ]
