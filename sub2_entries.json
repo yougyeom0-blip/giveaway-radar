@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-10T16:03:04+09:00",
+  "generatedAt": "2026-12-10T16:55:00+09:00",
   "today": "2026-12-10",
   "source": "서브폰 2 장부",
-  "count": 160,
+  "count": 166,
   "summary": {
-    "total": 160,
+    "total": 166,
     "won": 0,
     "lost": 0,
-    "wait": 160,
+    "wait": 166,
     "withAnnounce": 90,
     "announcePassed": 0
   },
@@ -1468,6 +1468,54 @@
     "title:2026년 KODDI 통계 뉴스레터 독자 의견조사": {
       "result": "대기",
       "announcedAt": "2026-12-16"
+    },
+    "naverform:AYO5MtpICMQ": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:2026년 순천시립도서관 이용자 만족도 조사": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "naverform:DV4mC0KzNFe": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:인천시 공공디자인 진흥계획 재정비 시민 설문조사": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:happyedu.moe.go.kr": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:행복한교육 2026 겨울호 빈칸 퀴즈": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "naverform:9HliN4OPqzM": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:2026 포항시 10대 뉴스 투표 이벤트": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "naverform:Bk9LZClM5EE": {
+      "result": "대기",
+      "announcedAt": "2026-12-18"
+    },
+    "title:2026 경남청년 온라인 채널 만족도 조사": {
+      "result": "대기",
+      "announcedAt": "2026-12-18"
+    },
+    "gform:1u1DMUGeT0IahIqojxt0N7Nxww7zmHhAjxa_I-yA5xv8": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:2027년 평택보건소 지역주민 건강요구도 조사": {
+      "result": "대기",
+      "announcedAt": ""
     }
   },
   "entries": [
@@ -4218,6 +4266,108 @@
       "keys": [
         "url:koddi.or.kr/bbs/notice01_view.jsp?brdNum=7431033",
         "title:2026년 KODDI 통계 뉴스레터 독자 의견조사"
+      ]
+    },
+    {
+      "no": 170,
+      "appliedAt": "2026-12-10",
+      "deadlineTime": "",
+      "title": "2026년 순천시립도서관 이용자 만족도 조사",
+      "prize": "다이소 모바일 상품권 5,000원 (200명)",
+      "deadline": "2026-12-15",
+      "platform": "네이버폼",
+      "url": "https://form.naver.com/response/AYO5MtpICMQ",
+      "announcedAt": "",
+      "note": "도서관 이용도서·프로그램·시설 만족도 등 28문항 응답 후 연락처 입력해 제출 완료. 당첨자 12월 중 개별 문자 발송",
+      "result": "대기",
+      "keys": [
+        "naverform:AYO5MtpICMQ",
+        "title:2026년 순천시립도서관 이용자 만족도 조사"
+      ]
+    },
+    {
+      "no": 171,
+      "appliedAt": "2026-12-10",
+      "deadlineTime": "",
+      "title": "인천시 공공디자인 진흥계획 재정비 시민 설문조사",
+      "prize": "커피 쿠폰 5,000원 상당 (100명 추첨)",
+      "deadline": "2026-12-23",
+      "platform": "네이버폼",
+      "url": "https://form.naver.com/response/DV4mC0KzNFe",
+      "announcedAt": "",
+      "note": "개인정보 동의부터 시민 인식·개선 아이디어까지 6페이지 26문항 응답 후 제출 완료. 당첨자 12월 중 개별 연락",
+      "result": "대기",
+      "keys": [
+        "naverform:DV4mC0KzNFe",
+        "title:인천시 공공디자인 진흥계획 재정비 시민 설문조사"
+      ]
+    },
+    {
+      "no": 172,
+      "appliedAt": "2026-12-10",
+      "deadlineTime": "",
+      "title": "행복한교육 2026 겨울호 빈칸 퀴즈",
+      "prize": "모바일 상품권 (추첨, 인원 미공지)",
+      "deadline": "2026-12-31",
+      "platform": "자체사이트",
+      "url": "https://happyedu.moe.go.kr/",
+      "announcedAt": "",
+      "note": "겨울호 빈칸 퀴즈 정답 '사회정서' 입력, 이름·연락처·개인정보 동의 후 '이벤트가 참여되었습니다' 확인. 당첨자 개별 발송",
+      "result": "대기",
+      "keys": [
+        "url:happyedu.moe.go.kr",
+        "title:행복한교육 2026 겨울호 빈칸 퀴즈"
+      ]
+    },
+    {
+      "no": 173,
+      "appliedAt": "2026-12-10",
+      "deadlineTime": "",
+      "title": "2026 포항시 10대 뉴스 투표 이벤트",
+      "prize": "투썸플레이스 화이트 스초생+커피 2잔 세트 (70명)",
+      "deadline": "2026-12-11",
+      "platform": "네이버폼",
+      "url": "https://form.naver.com/response/9HliN4OPqzM",
+      "announcedAt": "",
+      "note": "10대 뉴스 후보 3건 선택·참여경로·SNS 아이디·연락처 기재 후 제출 완료. 당첨자는 SNS 공지·개별 연락",
+      "result": "대기",
+      "keys": [
+        "naverform:9HliN4OPqzM",
+        "title:2026 포항시 10대 뉴스 투표 이벤트"
+      ]
+    },
+    {
+      "no": 174,
+      "appliedAt": "2026-12-10",
+      "deadlineTime": "",
+      "title": "2026 경남청년 온라인 채널 만족도 조사",
+      "prize": "올리브영 상품권 5,000원권 (100명 추첨)",
+      "deadline": "2026-12-15",
+      "platform": "네이버폼",
+      "url": "https://form.naver.com/response/Bk9LZClM5EE",
+      "announcedAt": "2026-12-18",
+      "note": "채널 만족도·신뢰도·개선의견 등 22문항 응답 후 제출 완료. 당첨자 12/18 개별 연락",
+      "result": "대기",
+      "keys": [
+        "naverform:Bk9LZClM5EE",
+        "title:2026 경남청년 온라인 채널 만족도 조사"
+      ]
+    },
+    {
+      "no": 175,
+      "appliedAt": "2026-12-10",
+      "deadlineTime": "",
+      "title": "2027년 평택보건소 지역주민 건강요구도 조사",
+      "prize": "모바일 커피쿠폰 2,000원 상당 (100명 추첨)",
+      "deadline": "2026-12-20",
+      "platform": "구글폼",
+      "url": "https://docs.google.com/forms/d/1u1DMUGeT0IahIqojxt0N7Nxww7zmHhAjxa_I-yA5xv8",
+      "announcedAt": "",
+      "note": "지역주민 건강요구도 15문항 응답 후 제출 완료(응답 완료 화면 확인). 당첨자 개별 문자 발송",
+      "result": "대기",
+      "keys": [
+        "gform:1u1DMUGeT0IahIqojxt0N7Nxww7zmHhAjxa_I-yA5xv8",
+        "title:2027년 평택보건소 지역주민 건강요구도 조사"
       ]
     }
   ]
