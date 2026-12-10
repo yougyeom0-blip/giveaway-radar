@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-10T18:30:00+09:00",
+ "generatedAt": "2026-12-10T18:45:00+09:00",
  "today": "2026-12-10",
  "source": "서브폰 3 장부",
- "count": 65,
+ "count": 70,
  "summary": {
-  "total": 69,
+  "total": 70,
   "won": 0,
   "lost": 0,
-  "wait": 69,
-  "withAnnounce": 36,
-  "announcePassed": 1
+  "wait": 70,
+  "withAnnounce": 37,
+  "announcePassed": 0
  },
  "byKey": {
   "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366": {
@@ -323,6 +323,14 @@
   "title:인천의정소식166호독자이벤트": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "naverform:Cl5CfilmSpw": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "url:form.naver.com/response/Cl5CfilmSpw": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
   }
  },
  "entries": [
@@ -1462,6 +1470,23 @@
    "keys": [
     "url:npswebzine.kr/html/vol206/event-02.php",
     "url:form.naver.com/response/85CTF0wqK8r"
+   ]
+  },
+  {
+   "no": 70,
+   "appliedAt": "2026-12-10",
+   "platform": "네이버폼",
+   "title": "국가인권위원회 이주인권 퀴즈",
+   "prize": "보조배터리·텀블러 10명",
+   "deadline": "2026-12-10",
+   "deadlineTime": "23:30",
+   "url": "https://form.naver.com/response/Cl5CfilmSpw",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "로그인 없이 열림 · 폼 제출 확인('답변이 제출되었습니다' / '이벤트에 참여해 주셔서 감사합니다'). 초성퀴즈 정답 이주민. 다만 같은 폼·같은 인적사항으로 서브폰 2가 2026-12-10 11:26에 이미 제출 기록(no.126) — 1인 1회 중복 응모 위험, 되돌릴 수 없음.",
+   "keys": [
+    "naverform:Cl5CfilmSpw",
+    "url:form.naver.com/response/Cl5CfilmSpw"
    ]
   }
  ]
