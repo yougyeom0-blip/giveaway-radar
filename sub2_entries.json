@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-10T19:05:00+09:00",
+ "generatedAt": "2026-12-10T19:15:00+09:00",
  "today": "2026-12-10",
  "source": "서브폰 2 장부",
- "count": 180,
+ "count": 184,
  "summary": {
-  "total": 180,
+  "total": 184,
   "won": 0,
   "lost": 0,
-  "wait": 180,
-  "withAnnounce": 99,
+  "wait": 184,
+  "withAnnounce": 101,
   "announcePassed": 0
  },
  "byKey": {
@@ -1632,6 +1632,62 @@
   "title:2028G20정상회의인천유치지지온라인서명운동": {
    "result": "대기",
    "announcedAt": "2027-01-08"
+  },
+  "insta:DghOdOznQ1p": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "url:instagram.com/p/DghOdOznQ1p": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:숨은단어퀴즈맞히고배민5천원받자이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:Dgd-oKwD7bf": {
+   "result": "대기",
+   "announcedAt": "2026-12-11"
+  },
+  "url:instagram.com/p/Dgd-oKwD7bf": {
+   "result": "대기",
+   "announcedAt": "2026-12-11"
+  },
+  "title:연구성과홍보고객만족도설문": {
+   "result": "대기",
+   "announcedAt": "2026-12-11"
+  },
+  "insta:DgO8QCVE5CZ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:instagram.com/p/DgO8QCVE5CZ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "nform:DvRt8UXwKUv": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:예천신도시2단계예비도로명선호도설문": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgoMuNJD2sC": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:instagram.com/p/DgoMuNJD2sC": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSftxbTgfmQq3lORePx867QiuPTIp0N3m0Byo4iKs1-kyPvRQQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:에정타운채널만족도조사이벤트": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -4729,6 +4785,80 @@
     "url:campaign.daum-kg.net/2028g20incheon/index_new.html",
     "gform:1FAIpQLSf1EU5YdXhZWMXT_zQIxj8r6oDS4hhTT6un2yUAGxaL-x68Pw",
     "title:2028G20정상회의인천유치지지온라인서명운동"
+   ]
+  },
+  {
+   "no": 190,
+   "appliedAt": "2026-12-10",
+   "title": "숨은 단어 퀴즈 맞히고 배민 5천원 받자 이벤트",
+   "prize": "배달의민족 모바일 상품권 5천원 (20명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DghOdOznQ1p/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "이미지 기울여 확인한 정답 '공공자산 쇼핑몰 온비드'로 구글폼 제출 완료, 참여완료 댓글 게시 확인(2026-12-10)",
+   "keys": [
+    "insta:DghOdOznQ1p",
+    "url:instagram.com/p/DghOdOznQ1p",
+    "title:숨은단어퀴즈맞히고배민5천원받자이벤트"
+   ]
+  },
+  {
+   "no": 191,
+   "appliedAt": "2026-12-10",
+   "title": "연구성과 홍보 고객만족도 설문",
+   "prize": "투썸플레이스 아메리카노 모바일 상품권 (30명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgd-oKwD7bf/",
+   "result": "대기",
+   "announcedAt": "2026-12-11",
+   "note": "프로필 링크의 온라인 서비스 만족도 조사(설문) 제출 완료, 제출 확인 화면 확인(2026-12-10)",
+   "keys": [
+    "insta:Dgd-oKwD7bf",
+    "url:instagram.com/p/Dgd-oKwD7bf",
+    "title:연구성과홍보고객만족도설문"
+   ]
+  },
+  {
+   "no": 192,
+   "appliedAt": "2026-12-10",
+   "title": "예천 신도시 2단계 예비 도로명 선호도 설문",
+   "prize": "소정의 홍보물품 (50명 추첨)",
+   "deadline": "2026-12-11",
+   "deadlineTime": "23:59",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgO8QCVE5CZ",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "게시물 QR의 네이버폼 8페이지 설문(연령·거주지·도로명 선호) 제출 완료, 제출 확인(2026-12-10)",
+   "keys": [
+    "insta:DgO8QCVE5CZ",
+    "url:instagram.com/p/DgO8QCVE5CZ",
+    "nform:DvRt8UXwKUv",
+    "title:예천신도시2단계예비도로명선호도설문"
+   ]
+  },
+  {
+   "no": 193,
+   "appliedAt": "2026-12-10",
+   "title": "에정타운 채널 만족도 조사 이벤트",
+   "prize": "투썸플레이스 아메리카노 50명 추첨",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgoMuNJD2sC",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "프로필 링크의 구글폼 6섹션 만족도 조사 제출 완료, 응답 기록 확인(2026-12-10)",
+   "keys": [
+    "insta:DgoMuNJD2sC",
+    "url:instagram.com/p/DgoMuNJD2sC",
+    "gform:1FAIpQLSftxbTgfmQq3lORePx867QiuPTIp0N3m0Byo4iKs1-kyPvRQQ",
+    "title:에정타운채널만족도조사이벤트"
    ]
   }
  ]
