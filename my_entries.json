@@ -1,19 +1,27 @@
 {
- "generatedAt": "2026-12-10T18:43:54+09:00",
+ "generatedAt": "2026-12-10T18:47:08+09:00",
  "today": "2026-12-10",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 282,
+ "count": 283,
  "summary": {
-  "total": 282,
+  "total": 283,
   "won": 1,
   "lost": 8,
-  "wait": 273,
-  "withAnnounce": 87,
+  "wait": 274,
+  "withAnnounce": 88,
   "announcePassed": 11
  },
  "byKey": {
+  "url:youtube.com/watch?v=HiCV9bDG4KU": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "title:제철대첩파이널구독댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
   "insta:DgY3vtWD2ZP": {
    "result": "대기",
    "announcedAt": "2026-12-16"
@@ -720,6 +728,23 @@
   }
  },
  "entries": [
+  {
+   "no": 283,
+   "appliedAt": "2026-12-10",
+   "platform": "유튜브",
+   "title": "제철대첩 파이널 구독·댓글 이벤트 (NH농협중앙회)",
+   "prize": "이달의 과일 미니 (50명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=HiCV9bDG4KU",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "농협중앙회 공식 유튜브 구독('구독중' 18:52)·좋아요 없이 퀴즈 '순무청' 정답+시청소감 댓글(@jangbagunirob 18:33) 게시 확인. 발표 12/15",
+   "keys": [
+    "url:youtube.com/watch?v=HiCV9bDG4KU",
+    "title:제철대첩파이널구독댓글"
+   ]
+  },
   {
    "no": 282,
    "appliedAt": "2026-12-10",
