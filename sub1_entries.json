@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-11T02:42:18+09:00",
+ "generatedAt": "2026-12-11T02:50:10+09:00",
  "today": "2026-12-11",
  "source": "서브폰 1 장부",
- "count": 24,
+ "count": 27,
  "summary": {
-  "total": 24,
+  "total": 27,
   "won": 0,
   "lost": 0,
-  "wait": 24,
-  "withAnnounce": 4,
+  "wait": 27,
+  "withAnnounce": 5,
   "announcePassed": 0
  },
  "byKey": {
@@ -211,6 +211,30 @@
   "title:사학연금 홍보성과측정 종합 설문조사": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "naverform:HfXAwZO26YN": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:화성여행 영상 시청 이벤트 가장 가고 싶은 여행지는?": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:Byo3Xu8s95J": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:[부여군 공모전 이벤트] 투표하고 네이버페이 받아가세요": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/7": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:2026년 장애통계데이터포털 이용자 의견조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
   }
  },
  "entries": [
@@ -622,6 +646,57 @@
    "keys": [
     "url:docs.google.com/forms/u/0/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/formResponse",
     "title:사학연금 홍보성과측정 종합 설문조사"
+   ]
+  },
+  {
+   "no": 25,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "화성시문화관광재단 <영상 시청 이벤트> 가장 가고 싶은 여행지는?",
+   "prize": "배달의민족 상품권 (총 55명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/HfXAwZO26YN",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "서해랑 제부도해상케이블카 선택·소감 제출",
+   "keys": [
+    "naverform:HfXAwZO26YN",
+    "title:화성여행 영상 시청 이벤트 가장 가고 싶은 여행지는?"
+   ]
+  },
+  {
+   "no": 26,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "[부여군 공모전 이벤트] 투표하고 네이버페이 받아가세요",
+   "prize": "네이버페이 상품권 1만원 (50명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/Byo3Xu8s95J",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "부여 여행 공모전 작품 투표·SNS 팔로우 인증 첨부",
+   "keys": [
+    "naverform:Byo3Xu8s95J",
+    "title:[부여군 공모전 이벤트] 투표하고 네이버페이 받아가세요"
+   ]
+  },
+  {
+   "no": 27,
+   "appliedAt": "2026-12-11",
+   "platform": "자체사이트",
+   "title": "2026년 장애통계데이터포털 이용자 의견조사",
+   "prize": "모바일 상품권 (100명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/7",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "포털 이용 만족도·개선 의견 조사 제출",
+   "keys": [
+    "url:koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/7",
+    "title:2026년 장애통계데이터포털 이용자 의견조사"
    ]
   }
  ]
