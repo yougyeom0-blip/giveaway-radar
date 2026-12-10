@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-10T08:55:00+09:00",
+ "generatedAt": "2026-12-10T09:30:00+09:00",
  "today": "2026-12-10",
  "source": "서브폰 2 장부",
- "count": 90,
+ "count": 99,
  "summary": {
-  "total": 90,
+  "total": 99,
   "won": 0,
   "lost": 0,
-  "wait": 90,
-  "withAnnounce": 58,
+  "wait": 99,
+  "withAnnounce": 64,
   "announcePassed": 0
  },
  "byKey": {
@@ -783,6 +783,122 @@
   "title:2027학년도신편입생을위한신설학과QuizEVENT": {
    "result": "대기",
    "announcedAt": "2026-12-18"
+  },
+  "naverform:5TmAsbomONS": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "url:form.naver.com/response/5TmAsbomONS": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:대전시설관리공단세계반부패의날기념OX퀴즈이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "gform:1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "url:docs.google.com/forms/d/e/1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ/viewform": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:관광지식정보시스템만족체감도조사이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "gform:1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:docs.google.com/forms/d/e/1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA/viewform": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:영상물등급위원회SNS이용자만족도조사이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:daegu.go.kr/front/quiz/responseQuiz.do?round=382": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "title:대구시금주의퀴즈제382회": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "naverform:CYiHuJ1pbYW": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:form.naver.com/response/CYiHuJ1pbYW": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026년강북구유튜브,SNS만족도조사이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:Jtqvi0Kcwsa": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "url:form.naver.com/response/Jtqvi0Kcwsa": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "title:인플루엔자감염병퀴즈": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "naverform:85YnVNpouhk": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "url:form.naver.com/response/85YnVNpouhk": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:서초통계12월호OX퀴즈": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "naverform:GPydxAZDVPH": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "url:form.naver.com/response/GPydxAZDVPH": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "title:2026년하반기호OX퀴즈": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "naverform:85CTF0wqK8r": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "url:form.naver.com/response/85CTF0wqK8r": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "title:2026년하반기호초성퀴즈": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "naverform:Fuq7mOzFGpo": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:form.naver.com/response/Fuq7mOzFGpo": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:인천교통공사ITC굿즈공모전온라인시민투표": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
