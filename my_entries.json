@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-10T22:29:22+09:00",
+ "generatedAt": "2026-12-10T22:34:53+09:00",
  "today": "2026-12-10",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 302,
+ "count": 309,
  "summary": {
-  "total": 302,
+  "total": 309,
   "won": 1,
   "lost": 8,
-  "wait": 293,
+  "wait": 300,
   "withAnnounce": 88,
   "announcePassed": 11
  },
@@ -728,6 +728,125 @@
   }
  },
  "entries": [
+  {
+   "no": 309,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램",
+   "title": "멕시카나 3만 팔로워 달성 응원 이벤트",
+   "prize": "고추화삭 치킨 e쿠폰 (10명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DggU1npBefn/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@mexicana_official 팔로우+좋아요+응원 댓글+친구 태그(@juho_jang91 멘션만) 게시([계정 비공개]). DM 발표",
+   "keys": [
+    "insta:DggU1npBefn",
+    "title:멕시카나3만팔로워달성응원"
+   ]
+  },
+  {
+   "no": 308,
+   "appliedAt": "2026-12-10",
+   "platform": "인스타그램",
+   "title": "용인시자원봉사센터 SNS 구독 이벤트",
+   "prize": "CU 모바일 상품권 5천원 (IG 10명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DghQ2RhxBUu/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "IG 팔로우+좋아요+응원 댓글 게시([계정 비공개]). 조건 중 페이스북 페이지 좋아요(사용자 지시로 제외)·네이버 블로그 이웃추가(로그인 필요)는 미수행",
+   "keys": [
+    "insta:DghQ2RhxBUu",
+    "title:용인시자원봉사센터sns구독"
+   ]
+  },
+  {
+   "no": 307,
+   "appliedAt": "2026-12-10",
+   "platform": "유튜브",
+   "title": "[HSAD] 영업비밀 EP.2 구독+댓글 이벤트",
+   "prize": "네이버페이 1만원권 (15명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=rLfB9GEWLJw",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "HSAD 채널 구독+좋아요+EP.2 감상 댓글 게시(@jangbagunirob). 인증 구글폼 forms.gle/WvuagucmBg72GBVa9는 \"더 이상 응답을 받지 않습니다(closedform)\"로 미제출. 캡처 downloads/sns-1210/yt_hsad_done-2026-12-10-223250.png",
+   "keys": [
+    "url:youtube.com/watch?v=rLfB9GEWLJw",
+    "title:영업비밀ep2구독댓글"
+   ]
+  },
+  {
+   "no": 306,
+   "appliedAt": "2026-12-10",
+   "platform": "유튜브",
+   "title": "[이상적 토크] 2화 겨울 운전 댓글 이벤트 (넥센타이어)",
+   "prize": "배달의민족 1만원권 (20명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=f5osc_oO9Zs",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "채널 구독+좋아요+겨울 살얼음 운전 경험·안전운전 다짐 댓글 게시(@jangbagunirob). 설명상 별도 폼 없음",
+   "keys": [
+    "url:youtube.com/watch?v=f5osc_oO9Zs",
+    "title:2화겨울운전댓글"
+   ]
+  },
+  {
+   "no": 305,
+   "appliedAt": "2026-12-10",
+   "platform": "유튜브",
+   "title": "자연을 걷고 전북을 만나다 · 전북삼천리길 영상 댓글",
+   "prize": "메가커피 아메리카노 (50명)",
+   "deadline": "2026-12-10",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=UHJ1UxEl6o4",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "전북생태관광 채널 구독+영상 좋아요+가장 걷고 싶은 길(임실 옥정호) 댓글 게시(@jangbagunirob). 영상 설명에 별도 폼 없음(레이더 기준 메가커피 50명)",
+   "keys": [
+    "url:youtube.com/watch?v=UHJ1UxEl6o4",
+    "title:자연을걷고전북을만나다전북삼천리길영상댓글"
+   ]
+  },
+  {
+   "no": 304,
+   "appliedAt": "2026-12-10",
+   "platform": "구글폼",
+   "title": "[영상물등급위원회] SNS 이용자 만족도 조사 EVENT",
+   "prize": "컬쳐랜드 모바일 문화상품권 2만원 (30명) / 투썸 스초생 케이크 (5명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "3개월 내 미접함→이유·의향·개선의견 응답, 인스타 [계정 비공개], 응모자/***-****-****. \"응답이 기록되었습니다\" 확인(23:18)",
+   "keys": [
+    "gform:1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA",
+    "title:sns이용자만족도조사"
+   ]
+  },
+  {
+   "no": 303,
+   "appliedAt": "2026-12-10",
+   "platform": "구글폼",
+   "title": "[서울시설공단] 2026 서시공 어워드 시민투표 이벤트",
+   "prize": "스타벅스 아메리카노 (120명)",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSe4YsZx4wVsySdKvSNSplz4WDAitpbYPmt8EKlzOns1dnO_PQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "인스타그램 [계정 비공개] 기재(팔로우 표기), 우수성과 2개 선택(지하도상가 광고물 불연화·도심형 복합휴게공간), 14세 이상 동의. \"응답이 기록되었습니다\" 확인(23:05)",
+   "keys": [
+    "gform:1FAIpQLSe4YsZx4wVsySdKvSNSplz4WDAitpbYPmt8EKlzOns1dnO_PQ",
+    "title:서시공어워드시민투표"
+   ]
+  },
   {
    "no": 302,
    "appliedAt": "2026-12-10",
