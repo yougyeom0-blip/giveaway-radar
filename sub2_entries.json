@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-11T16:10:00+09:00",
+ "generatedAt": "2026-12-11T16:55:00+09:00",
  "today": "2026-12-11",
  "source": "서브폰 2 장부",
- "count": 247,
+ "count": 253,
  "summary": {
-  "total": 247,
+  "total": 253,
   "won": 0,
   "lost": 0,
-  "wait": 247,
-  "withAnnounce": 126,
+  "wait": 253,
+  "withAnnounce": 133,
   "announcePassed": 0
  },
  "byKey": {
@@ -531,7 +531,19 @@
   "naverform:ILvbAn4zlZu": 1,
   "title:교통약자 배려문화 및 임산부 배려석 설문조사": 1,
   "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg": 1,
-  "title:SNS 구독 인증하고 쿠팡이츠 상품권 받자 이벤트!!": 1
+  "title:SNS 구독 인증하고 쿠팡이츠 상품권 받자 이벤트!!": 1,
+  "url:https://www.instagram.com/p/DgwF-mwjXmz/": 248,
+  "title:카라멜무료세차권이벤트": 248,
+  "url:https://www.instagram.com/p/DgyVB3xzuVE/": 249,
+  "title:2026멕시카나어워드최애치킨투표": 249,
+  "url:https://www.instagram.com/p/DgeHyp0SrPH/": 250,
+  "title:라움클린연말맞이GIVEAWAY": 250,
+  "url:https://www.instagram.com/p/DgzGGbSEg_0/": 251,
+  "title:경남청년12월소통왕댓글이벤트": 251,
+  "url:https://www.instagram.com/p/DggoUvbI6Xc/": 252,
+  "title:법제처주요업무십자말풀이이벤트": 252,
+  "url:https://www.instagram.com/p/DgqxhlkB7Lf/": 253,
+  "title:2027년예산속숨은낱말을찾아라": 253
  },
  "entries": [
   {
@@ -4771,6 +4783,108 @@
    "keys": [
     "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg",
     "title:SNS 구독 인증하고 쿠팡이츠 상품권 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 248,
+   "appliedAt": "2026-12-11",
+   "title": "카라멜 무료 세차권 이벤트",
+   "prize": "카라멜 세차권 1회권(1명)·GS칼텍스 5천원(3명)·메가커피(10명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgwF-mwjXmz/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "팔로우(@car.amel_official)·좋아요·온수세차 필요 이유 댓글 게시 확인 (2026-12-11)",
+   "keys": [
+    "url:https://www.instagram.com/p/DgwF-mwjXmz/",
+    "title:카라멜무료세차권이벤트"
+   ]
+  },
+  {
+   "no": 249,
+   "appliedAt": "2026-12-11",
+   "title": "2026 멕시카나 어워드 최애 치킨 투표",
+   "prize": "투표 1위 치킨 e쿠폰 (100명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgyVB3xzuVE/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우(@mexicana_official)·좋아요·최애 치킨(양념치킨) 댓글 투표 (2026-12-11)",
+   "keys": [
+    "url:https://www.instagram.com/p/DgyVB3xzuVE/",
+    "title:2026멕시카나어워드최애치킨투표"
+   ]
+  },
+  {
+   "no": 250,
+   "appliedAt": "2026-12-11",
+   "title": "라움클린 연말맞이 GIVEAWAY",
+   "prize": "신세계 10만원(2명)·배민 2만원(5명)·스타벅스 1만원(10명)",
+   "deadline": "2027-01-03",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgeHyp0SrPH/",
+   "result": "대기",
+   "announcedAt": "2027-01-04",
+   "note": "팔로우(@raumclean)·좋아요·'참여' 댓글+친구 태그 (2026-12-11)",
+   "keys": [
+    "url:https://www.instagram.com/p/DgeHyp0SrPH/",
+    "title:라움클린연말맞이GIVEAWAY"
+   ]
+  },
+  {
+   "no": 251,
+   "appliedAt": "2026-12-11",
+   "title": "경남청년 12월 소통왕 댓글 이벤트",
+   "prize": "배달의민족 상품권 5,000원 (40명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgzGGbSEg_0/",
+   "result": "대기",
+   "announcedAt": "2027-01-05",
+   "note": "팔로우(@gsnd_youth)·12월 게시물(경남 겨울 명소)에 댓글, 좋아요. 공지 게시물(DgZsbAekvE8)은 댓글창 비활성 (2026-12-11)",
+   "keys": [
+    "url:https://www.instagram.com/p/DgzGGbSEg_0/",
+    "title:경남청년12월소통왕댓글이벤트"
+   ]
+  },
+  {
+   "no": 252,
+   "appliedAt": "2026-12-11",
+   "title": "법제처 주요 업무 십자말풀이 이벤트",
+   "prize": "GS25 모바일상품권 5천원권 (20명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DggoUvbI6Xc/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "팔로우(@moleg.go.kr)·좋아요·정답 댓글(AI법령검색·세계법제정보·형벌합리화) (2026-12-11)",
+   "keys": [
+    "url:https://www.instagram.com/p/DggoUvbI6Xc/",
+    "title:법제처주요업무십자말풀이이벤트"
+   ]
+  },
+  {
+   "no": 253,
+   "appliedAt": "2026-12-11",
+   "title": "2027년 예산 속 숨은 낱말을 찾아라",
+   "prize": "커피 쿠폰 (10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgqxhlkB7Lf/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우(@mofekorea)·좋아요·낱말 5개 댓글(국부펀드·수출금융·전략투자·융자기금·공급망) (2026-12-11)",
+   "keys": [
+    "url:https://www.instagram.com/p/DgqxhlkB7Lf/",
+    "title:2027년예산속숨은낱말을찾아라"
    ]
   }
  ]
