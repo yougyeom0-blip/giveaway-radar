@@ -1,2901 +1,2901 @@
 {
- "generatedAt": "2026-12-12T09:15:00+09:00",
- "today": "2026-12-12",
- "source": "서브폰 3 장부",
- "count": 143,
- "summary": {
-  "total": 143,
-  "won": 0,
-  "lost": 0,
-  "wait": 143,
-  "withAnnounce": 73,
-  "announcePassed": 1
- },
- "byKey": {
-  "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:DgY3vtWD2ZP": {
-   "result": "대기",
-   "announcedAt": "2026-12-16"
-  },
-  "naverform:4lfOlQOSymb": {
-   "result": "대기",
-   "announcedAt": "2026-12-31"
-  },
-  "insta:DggUCfBJXA5": {
-   "result": "대기",
-   "announcedAt": "2026-12-31"
-  },
-  "insta:DggtU9IjWR5": {
-   "result": "대기",
-   "announcedAt": "2026-12-19"
-  },
-  "insta:DgZiF9GH6Jv": {
-   "result": "대기",
-   "announcedAt": "2026-12-18"
-  },
-  "insta:DgPN-05vQ5t": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "gform:1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "insta:Dgoq13CP3C4": {
-   "result": "대기",
-   "announcedAt": "2026-12-16"
-  },
-  "insta:DggoUvbI6Xc": {
-   "result": "대기",
-   "announcedAt": "2026-12-16"
-  },
-  "insta:DgbZA-4v-rl": {
-   "result": "대기",
-   "announcedAt": "2026-12-10"
-  },
-  "insta:Dgepm5ViuW0": {
-   "result": "대기",
-   "announcedAt": "2026-12-14"
-  },
-  "gform:1FAIpQLSfVcVA6Yd4877LqaArsSL-1pgCQaSXeMXyQk-kcSy-UgGfLXQ": {
-   "result": "대기",
-   "announcedAt": "2026-12-16"
-  },
-  "title:사이언스올 이용 만족도 조사 EVENT": {
-   "result": "대기",
-   "announcedAt": "2026-12-16"
-  },
-  "gform:1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국잡월드 누리집 만족도 조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:성평등가족부 대표 누리집 이용 만족도 조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국도로교통공단 대표홈페이지 고객만족도 설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:2026년 재정경제부 정책 MVP 국민투표": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:DgtLqv9z4v5": {
-   "result": "대기",
-   "announcedAt": "2026-12-18"
-  },
-  "title:청년안심주택 팔로워 8만 달성 기념 이벤트": {
-   "result": "대기",
-   "announcedAt": "2026-12-18"
-  },
-  "title:예산춘추 84호 독자 퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:DgOV53Jlz1q": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:DgeHyp0SrPH": {
-   "result": "대기",
-   "announcedAt": "2027-01-04"
-  },
-  "gform:1FAIpQLScBOqnf3_QVhTB2RW36tQBqfKd-B5JpHhim1wuhuO6pfYnFVQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:DgZg5DAkrpZ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:DgWFfbHhfmT": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:DgY3Lfnvq_k": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA": {
-   "result": "대기",
-   "announcedAt": "2026-12-16"
-  },
-  "gform:1FAIpQLSdDJ6G5o4CTGMZ3v6LUwUJxy-j00aia53tZBYPU5GaBe29pqg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSey_btM-DP7u3s5T0sfP2WvnsE_k23tN0fKtJIqnqCCLwKI8w": {
-   "result": "대기",
-   "announcedAt": "2026-12-17"
-  },
-  "gform:1QKyUa6qIvrfTgdk289mspHsDKCBfnSE_YH9Do8dkhIE": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg": {
-   "result": "대기",
-   "announcedAt": "2026-12-18"
-  },
-  "gform:1FAIpQLSfFcv42jkpT_1tfNNpvexH_jhwuLymR94bBZ_iGCf9ujWDrNg": {
-   "result": "대기",
-   "announcedAt": "2026-12-24"
-  },
-  "gshort:E2SxQx3fVRn9ekYd8": {
-   "result": "대기",
-   "announcedAt": "2026-12-18"
-  },
-  "gform:1FAIpQLSdv4lQdy8oG8yG-vuWF4fk31CH6qLUVD8LUVFgVdosA3YqXag": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "gform:1FAIpQLSdgKVN4hNVPRMfwU3PfE-6q7w6nuqOGMFMlJgYesVGfIPpq5w": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:d1xj9jnsghsoar.cloudfront.net/": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSe4YsZx4wVsySdKvSNSplz4WDAitpbYPmt8EKlzOns1dnO_PQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSccDGBOyE_NB8Q4V3oL9c6XjnbDOzvliuI6ATa-hlvgTyZcYA": {
-   "result": "대기",
-   "announcedAt": "2026-12-18"
-  },
-  "gform:1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSf1EU5YdXhZWMXT_zQIxj8r6oDS4hhTT6un2yUAGxaL-x68Pw": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:instagram.com/p/DgooUTRPsk7": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "title:한국도로공사 캐릭터 순서 퍼즐 맞추기": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "url:instagram.com/p/DgriGkwnd_g": {
-   "result": "대기",
-   "announcedAt": "2026-12-15"
-  },
-  "title:기획예산처 돈워리 예산 퀴즈 13회차": {
-   "result": "대기",
-   "announcedAt": "2026-12-15"
-  },
-  "url:instagram.com/p/Dgt3bljmCaE": {
-   "result": "대기",
-   "announcedAt": "2026-12-28"
-  },
-  "title:한국사회보장정보원 도전 복지 골든벨": {
-   "result": "대기",
-   "announcedAt": "2026-12-28"
-  },
-  "gform:1FAIpQLSd3CkHAF15cXCJpJHoiZnv_5OtU9_x4gH2U2SEu5aIR3cnFTg": {
-   "result": "대기",
-   "announcedAt": "2026-12-22"
-  },
-  "gshort:MniwhQf654SNimp49": {
-   "result": "대기",
-   "announcedAt": "2026-12-22"
-  },
-  "title:K-SIGHT 수출 공급망 지도 오픈 이벤트": {
-   "result": "대기",
-   "announcedAt": "2026-12-22"
-  },
-  "gform:1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:광주환경공단 웹진 함께 green 광주 고객 만족도 조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:youtube.com/watch?v=HiCV9bDG4KU": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:NH농협 제철대첩 파이널 구독댓글 이벤트": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:DgglIgHS1ws": {
-   "result": "대기",
-   "announcedAt": "2026-12-15"
-  },
-  "gform:1FAIpQLSd53CLM1kxGODHakY8x7y28dt4mMB_IYvH8nvwdjrYENb6GHA": {
-   "result": "대기",
-   "announcedAt": "2026-12-15"
-  },
-  "title:경기도주거복지센터 SNS 만족도 조사 이벤트": {
-   "result": "대기",
-   "announcedAt": "2026-12-15"
-  },
-  "gform:1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:창원문화재단 웹진 문화누리 12월호 오픈북 퀴즈 이벤트": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:instagram.com/p/DgqxhlkB7Lf": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:2027년예산속숨은낱말을찾아라": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSc8goGBeKU0Do0lSobbFzdbzOATMFvZ33Hljf4N_ypTdrP1rg": {
-   "result": "대기",
-   "announcedAt": "2026-12-17"
-  },
-  "url:instagram.com/p/DgojxxQDwFQ": {
-   "result": "대기",
-   "announcedAt": "2026-12-17"
-  },
-  "title:국립부산과학관SNS만족도조사": {
-   "result": "대기",
-   "announcedAt": "2026-12-17"
-  },
-  "url:instagram.com/p/Dgd6QwkufdK": {
-   "result": "대기",
-   "announcedAt": "2026-12-17"
-  },
-  "title:국산포도어워즈": {
-   "result": "대기",
-   "announcedAt": "2026-12-17"
-  },
-  "gform:1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ": {
-   "result": "대기",
-   "announcedAt": "2026-12-24"
-  },
-  "title:사학연금홍보성과측정종합설문조사": {
-   "result": "대기",
-   "announcedAt": "2026-12-24"
-  },
-  "url:nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:2026년12월재정퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:daegu.go.kr/front/quiz/responseQuiz.do?round=382": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:대구시금주의퀴즈제382회": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:인천의정소식166호독자이벤트": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:Cl5CfilmSpw": {
-   "result": "대기",
-   "announcedAt": "2026-12-14"
-  },
-  "url:form.naver.com/response/Cl5CfilmSpw": {
-   "result": "대기",
-   "announcedAt": "2026-12-14"
-  },
-  "url:smore.im/quiz/8VVNx5CyYO": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "youtube:HjIkzDzFFtM": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "youtube:MN7auLcJBds": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "youtube:tU3swmm48Og": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "youtube:HSFX_P2geEo": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "youtube:GxQlXTCjfAg": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "gform:1FAIpQLSfn35GeujBGo6MG_QqMnqxhhHplhuHbfoz8PpfzgiE2sZrvAQ": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "title:인천광역시의회 문화복지위원회 댓글 이벤트": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "youtube:XSkRoDaYxH4": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "gform:1FAIpQLSccjxe44pPKT_ZPTT31S7DfLgw_xYExYhPem2ALJF8_pHsXoA": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "title:인천광역시의회 의회운영위원회 댓글 이벤트": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "youtube:Q9rFIfzfOpU": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "gform:1FAIpQLScc4Y6yb81k4QpgmhGlsaBdlj0KiIDx-UOtRZ_wQUf4P1gctw": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "title:인천광역시의회 산업경제위원회 댓글 이벤트": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "youtube:wKd2OXqvvMM": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "title:부산광역시의회 기획재경위원회 행정문화위원회 댓글 이벤트": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "youtube:W8V1PT8aioc": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "title:부산광역시의회 복지환경위원회 건설교통위원회 댓글 이벤트": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "youtube:EwS1T-48dCM": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "title:부산광역시의회 해양도시안전위원회 교육위원회 댓글 이벤트": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "youtube:KrGLaHtwylI": {
-   "result": "대기",
-   "announcedAt": "2026-12-17"
-  },
-  "title:교보생명 퇴직연금 보증형 실적배당보험 퀴즈 이벤트": {
-   "result": "대기",
-   "announcedAt": "2026-12-17"
-  },
-  "youtube:Vp8AM8TC8bw": {
-   "result": "대기",
-   "announcedAt": "2026-12-14"
-  },
-  "title:한국발명진흥회 시청 소감 댓글 이벤트": {
-   "result": "대기",
-   "announcedAt": "2026-12-14"
-  },
-  "youtube:8m-FPPKd8gg": {
-   "result": "대기",
-   "announcedAt": "2026-12-31"
-  },
-  "title:NH농협카드 아시아오픈마라톤 권화운 댓글 이벤트": {
-   "result": "대기",
-   "announcedAt": "2026-12-31"
-  },
-  "url:https://docs.google.com/forms/d/e/1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw/viewform": {
-   "result": "대기",
-   "announcedAt": "2026-12-28"
-  },
-  "title:[TIME ETF] 연금 투자 고민, 연금 AGENT에게 털어놓기 이벤트": {
-   "result": "대기",
-   "announcedAt": "2026-12-28"
-  },
-  "url:https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:착한가격업소 및 홈페이지 이용자 만족도 설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:https://docs.google.com/forms/d/e/1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ/viewform": {
-   "result": "대기",
-   "announcedAt": "2026-12-18"
-  },
-  "title:2026 지역N문화 만족도 조사 이벤트": {
-   "result": "대기",
-   "announcedAt": "2026-12-18"
-  },
-  "url:https://docs.google.com/forms/d/e/1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA/viewform": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:2026 문화예술 홍보 서포터즈 「문화G기」 시민 만족도 조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:https://docs.google.com/forms/d/e/1FAIpQLSfJ_7k5ts7-hKTH0ez1r80A7jqwLo3A17dk6-BA_B57Gh-CWQ/viewform": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:2026년 경기도농수산진흥원 홍보 효과 설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:https://docs.google.com/forms/d/e/1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA/viewform": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:풍수해·지진재해보험 OX 퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  }
- },
- "entries": [
-  {
-   "no": 1,
-   "appliedAt": "2026-12-09",
-   "platform": "지자체 웹진",
-   "title": "2026년 12월 청정하남 독자퀴즈",
-   "prize": "기프티콘 추첨(인원 미기재)",
-   "deadline": "2026-12-12",
-   "deadlineTime": "",
-   "url": "https://www.hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "정답 '어린이영어'(하남시 어린이영어도서관), 이름·휴대폰·동의 후 '등록되었습니다' 확인",
-   "keys": [
-    "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366"
-   ]
-  },
-  {
-   "no": 2,
-   "appliedAt": "2026-12-09",
-   "platform": "인스타그램",
-   "title": "교원라이프 상품명 초성퀴즈 이벤트",
-   "prize": "투썸플레이스 아메리카노 R (70명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgY3vtWD2ZP/",
-   "result": "대기",
-   "announcedAt": "2026-12-16",
-   "note": "힌트 'ㅌㅇ플랜' → 정답 '투어플랜' 댓글 게시 확인(댓글 2308→2309), 팔로우·좋아요 완료",
-   "keys": [
-    "insta:DgY3vtWD2ZP"
-   ]
-  },
-  {
-   "no": 3,
-   "appliedAt": "2026-12-09",
-   "platform": "네이버폼",
-   "title": "[KBCH] 12월 GMO 퀴즈 챌린지",
-   "prize": "메가커피 아메리카노 (30명)",
-   "deadline": "2026-12-16",
-   "deadlineTime": "",
-   "url": "https://form.naver.com/response/4lfOlQOSymb",
-   "result": "대기",
-   "announcedAt": "2026-12-31",
-   "note": "정답 ① 균사체 ② 크리스퍼 유전자가위, 인스타 댓글 게시(댓글 454→455)·팔로우 유지, 폼 '답변이 제출되었습니다' 확인",
-   "keys": [
-    "naverform:4lfOlQOSymb",
-    "insta:DggUCfBJXA5"
-   ]
-  },
-  {
-   "no": 4,
-   "appliedAt": "2026-12-09",
-   "platform": "인스타그램",
-   "title": "진짜 희망길벗 로고 찾기 퀴즈 이벤트",
-   "prize": "메가커피 카페라떼 (30명)",
-   "deadline": "2026-12-16",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DggtU9IjWR5/",
-   "result": "대기",
-   "announcedAt": "2026-12-19",
-   "note": "정답 4번 댓글 게시 확인(댓글 837→838), kspokrace 팔로우·좋아요 완료, 태그 @jubi0514",
-   "keys": [
-    "insta:DggtU9IjWR5"
-   ]
-  },
-  {
-   "no": 5,
-   "appliedAt": "2026-12-09",
-   "platform": "인스타그램",
-   "title": "사이좋은 디지털 세상 디지털·AI 시민성 초성퀴즈 이벤트",
-   "prize": "교촌치킨 허니한마리 세트 (30명)",
-   "deadline": "2026-12-16",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgZiF9GH6Jv/",
-   "result": "대기",
-   "announcedAt": "2026-12-18",
-   "note": "정답 ①개인정보 보호 ②저작권 ③디지털 에티켓 댓글 게시 확인(댓글 1795→1796), digital7942_ 팔로우·좋아요, 태그 @juho_jang91",
-   "keys": [
-    "insta:DgZiF9GH6Jv"
-   ]
-  },
-  {
-   "no": 6,
-   "appliedAt": "2026-12-09",
-   "platform": "구글폼",
-   "title": "[질병관리청] 이달의 건강소식 퀴즈 이벤트(11월) 항생제 내성 예방",
-   "prize": "카페 기프티콘 (30명)",
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "url": "https://forms.gle/ZqzUNYd1hJogpU8M7",
-   "result": "대기",
-   "announcedAt": "2026-12-23",
-   "note": "정답 ④ 타인 항생제 복용하기, 인스타 댓글 게시 확인(1075→1076)·좋아요, 구글폼 '응답이 기록되었습니다' 확인",
-   "keys": [
-    "insta:DgPN-05vQ5t",
-    "gform:1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg"
-   ]
-  },
-  {
-   "no": 7,
-   "appliedAt": "2026-12-09",
-   "platform": "인스타그램",
-   "title": "[재정경제부] 국유재산 안전관리 퀴즈 댓글 이벤트",
-   "prize": "커피 쿠폰 (30명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/Dgoq13CP3C4",
-   "result": "대기",
-   "announcedAt": "2026-12-16",
-   "note": "정답 '국유재산 안전관리' 댓글 게시 확인(댓글 1200→1201), mofekorea 팔로우·좋아요 완료",
-   "keys": [
-    "insta:Dgoq13CP3C4"
-   ]
-  },
-  {
-   "no": 8,
-   "appliedAt": "2026-12-09",
-   "platform": "인스타그램",
-   "title": "[법제처] 주요 업무 십자말풀이 댓글 이벤트",
-   "prize": "GS25 모바일상품권 5천원권 (20명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DggoUvbI6Xc/",
-   "result": "대기",
-   "announcedAt": "2026-12-16",
-   "note": "정답 세로1 AI법령검색·가로1 세계법제정보·가로2 형벌합리화, 댓글 게시 확인(1537→1538), moleg.go.kr 팔로우·좋아요",
-   "keys": [
-    "insta:DggoUvbI6Xc"
-   ]
-  },
-  {
-   "no": 9,
-   "appliedAt": "2026-12-09",
-   "platform": "인스타그램",
-   "title": "[한솔 노피곰] 400호점 달성 기념 축하 댓글 이벤트",
-   "prize": "메가커피 아이스 아메리카노 (40명)",
-   "deadline": "2026-12-09",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgbZA-4v-rl/",
-   "result": "대기",
-   "announcedAt": "2026-12-10",
-   "note": "축하 댓글 게시 확인(댓글 1458→1459), hansol_nopigom 팔로우·좋아요 완료, 당첨은 DM 개별 발표 / [2026-12-12] 인스타 DM·요청함 확인 — 당첨 DM 없음",
-   "keys": [
-    "insta:DgbZA-4v-rl"
-   ]
-  },
-  {
-   "no": 10,
-   "appliedAt": "2026-12-09",
-   "platform": "인스타그램",
-   "title": "[에어포트포커스] 울산공항 이미지 개수 맞히기 이벤트",
-   "prize": "네이버페이 5천원권 (10명)",
-   "deadline": "2026-12-09",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/Dgepm5ViuW0/",
-   "result": "대기",
-   "announcedAt": "2026-12-14",
-   "note": "정답 1번·5번·7번(게시물 힌트 '3개') 댓글 게시 확인(2024→2025), airport.focus 팔로우·좋아요 완료",
-   "keys": [
-    "insta:Dgepm5ViuW0"
-   ]
-  },
-  {
-   "no": 11,
-   "appliedAt": "2026-12-09",
-   "platform": "구글폼",
-   "title": "[사이언스올] 2026 하반기 이용 만족도 조사 이벤트 (성인용)",
-   "prize": "네이버페이 2만원권(성실응답 10명)·5천원권(200명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfVcVA6Yd4877LqaArsSL-1pgCQaSXeMXyQk-kcSy-UgGfLXQ/viewform",
-   "result": "대기",
-   "announcedAt": "2026-12-16",
-   "note": "성인용 폼 5단계 제출 확인(응답 기록됨)",
-   "keys": [
-    "gform:1FAIpQLSfVcVA6Yd4877LqaArsSL-1pgCQaSXeMXyQk-kcSy-UgGfLXQ",
-    "title:사이언스올 이용 만족도 조사 EVENT"
-   ]
-  },
-  {
-   "no": 12,
-   "appliedAt": "2026-12-09",
-   "platform": "구글폼",
-   "title": "2026년 한국잡월드 누리집 만족도 조사",
-   "prize": "올리브영 모바일 상품권 2만원 (30명 추첨)",
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "url": "https://forms.gle/MuyzeYMAJNfoFamU7",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "구글폼 5단계 제출 확인",
-   "keys": [
-    "gform:1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg",
-    "title:한국잡월드 누리집 만족도 조사"
-   ]
-  },
-  {
-   "no": 13,
-   "appliedAt": "2026-12-09",
-   "platform": "구글폼",
-   "title": "2026년도 성평등가족부 대표 누리집 이용 만족도 조사",
-   "prize": "커피·제과상품권 1만원권 상당 (300명 추첨)",
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ/viewform",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "누리집 이벤트 페이지 링크로 구글폼 제출 확인",
-   "keys": [
-    "gform:1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ",
-    "title:성평등가족부 대표 누리집 이용 만족도 조사"
-   ]
-  },
-  {
-   "no": 14,
-   "appliedAt": "2026-12-09",
-   "platform": "자체사이트",
-   "title": "한국도로교통공단 대표홈페이지 고객만족도 설문조사",
-   "prize": "온누리상품권 1만원(참여자)·3만원(우수의견)",
-   "deadline": "2026-12-11",
-   "deadlineTime": "",
-   "url": "https://www.koroad.or.kr/common/survey.do?surveyId=5641905b-da02-4468-9de8-1135b433972a",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "10문항 설문 제출, 응답번호 17938, 경품 추첨 응모 체크",
-   "keys": [
-    "title:한국도로교통공단 대표홈페이지 고객만족도 설문조사"
-   ]
-  },
-  {
-   "no": 15,
-   "appliedAt": "2026-12-09",
-   "platform": "자체사이트",
-   "title": "2026년 재정경제부 정책 MVP 국민투표",
-   "prize": "정책과제 투표 참여 경품(공지 참고)",
-   "deadline": "2026-12-11",
-   "deadlineTime": "",
-   "url": "https://finance.opentest.kr/",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "정책과제 5개·지원과제 2개 선택 후 참여 완료 화면 확인",
-   "keys": [
-    "title:2026년 재정경제부 정책 MVP 국민투표"
-   ]
-  },
-  {
-   "no": 16,
-   "appliedAt": "2026-12-09",
-   "platform": "인스타그램",
-   "title": "청년안심주택 팔로워 8만 달성 기념 이벤트",
-   "prize": "네이버페이 3만원(1명)·2만원(4명)·1만원(8명)·아메리카노(67명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgtLqv9z4v5",
-   "result": "대기",
-   "announcedAt": "2026-12-18",
-   "note": "팔로우·좋아요·댓글 게시 확인(공유 버튼은 누르지 않음)",
-   "keys": [
-    "insta:DgtLqv9z4v5",
-    "title:청년안심주택 팔로워 8만 달성 기념 이벤트"
-   ]
-  },
-  {
-   "no": 17,
-   "appliedAt": "2026-12-09",
-   "platform": "이메일",
-   "title": "예산춘추 84호 독자 퀴즈 (재정퀴즈·초성퀴즈)",
-   "prize": "문화상품권 3만원권",
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "url": "https://nabo.go.kr/board/file/down.do?fid=33319749",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "정답 메일 제출 확인(재정퀴즈 ②10조원 이상·②6,000억원·③2.7%, 초성퀴즈 세계잉여금, 발송 완료)",
-   "keys": [
-    "title:예산춘추 84호 독자 퀴즈"
-   ]
-  },
-  {
-   "no": 18,
-   "appliedAt": "2026-12-10",
-   "platform": "구글폼",
-   "title": "KOFICE NOW 12월호 퀴즈 이벤트",
-   "prize": "배달의민족 1만원권(5명)·투썸플레이스 5천원권(10명)",
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg/viewform",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "정답 남극 운석(주시드니한국문화원·보도자료 확인), 뉴스레터 구독 후 제출, 참여 감사 화면 확인",
-   "keys": [
-    "gform:1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg"
-   ]
-  },
-  {
-   "no": 19,
-   "appliedAt": "2026-12-10",
-   "platform": "인스타그램",
-   "title": "건강한 겨울간식 먹는법 댓글 이벤트(한국건강증진개발원)",
-   "prize": "GS25 모바일 상품권(공지 참고)",
-   "deadline": "2026-12-10",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgOV53Jlz1q/",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "팔로우·댓글 게시 확인",
-   "keys": [
-    "insta:DgOV53Jlz1q"
-   ]
-  },
-  {
-   "no": 20,
-   "appliedAt": "2026-12-10",
-   "platform": "인스타그램",
-   "title": "라움클린 연말맞이 GIVEAWAY",
-   "prize": "신세계상품권 10만원(2명)·배민 2만원(5명)·스타벅스 1만원(10명)",
-   "deadline": "2027-01-03",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgeHyp0SrPH/",
-   "result": "대기",
-   "announcedAt": "2027-01-04",
-   "note": "팔로우·좋아요·댓글 게시(지인 태그 1명)",
-   "keys": [
-    "insta:DgeHyp0SrPH"
-   ]
-  },
-  {
-   "no": 21,
-   "appliedAt": "2026-12-10",
-   "platform": "구글폼",
-   "title": "삼다소담 웹진 73호 구독 이벤트(제주특별자치도개발공사)",
-   "prize": "네이버페이 5만원(1명)·3만원(2명)·3천원(10명)",
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLScBOqnf3_QVhTB2RW36tQBqfKd-B5JpHhim1wuhuO6pfYnFVQ/viewform",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "웹진 구독신청 완료 후 참여 폼 제출 확인",
-   "keys": [
-    "gform:1FAIpQLScBOqnf3_QVhTB2RW36tQBqfKd-B5JpHhim1wuhuO6pfYnFVQ"
-   ]
-  },
-  {
-   "no": 22,
-   "appliedAt": "2026-12-10",
-   "platform": "인스타그램",
-   "title": "경상남도 연말 감사 12월 댓글 이벤트",
-   "prize": "도미노피자 세트(1명)·메가MGC커피 고구마라떼(10명)",
-   "deadline": "2026-12-28",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgZg5DAkrpZ/",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "팔로우·좋아요·댓글 게시(지인 태그 1명)",
-   "keys": [
-    "insta:DgZg5DAkrpZ"
-   ]
-  },
-  {
-   "no": 23,
-   "appliedAt": "2026-12-10",
-   "platform": "인스타그램",
-   "title": "서울노동권익센터 일그램 1만 팔로워 축하 댓글 이벤트",
-   "prize": "커피 쿠폰(10명)",
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgWFfbHhfmT/",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "팔로우·좋아요·축하 댓글 게시",
-   "keys": [
-    "insta:DgWFfbHhfmT"
-   ]
-  },
-  {
-   "no": 24,
-   "appliedAt": "2026-12-10",
-   "platform": "인스타그램",
-   "title": "제주국제자유도시개발센터 청년 국제포럼 이름 퀴즈(영리더스포럼)",
-   "prize": "편의점 기프티콘 5천원권(10명)",
-   "deadline": "2026-12-17",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgY3Lfnvq_k/",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "팔로우·좋아요·정답(영리더스포럼) 댓글 게시",
-   "keys": [
-    "insta:DgY3Lfnvq_k"
-   ]
-  },
-  {
-   "no": 25,
-   "appliedAt": "2026-12-10",
-   "platform": "구글폼",
-   "title": "국회방송 연말 감사 구독+댓글 이벤트",
-   "prize": "에어팟5(5명)·BBQ 황금올리브치킨(130명)·스타벅스 아메리카노(150명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform",
-   "result": "대기",
-   "announcedAt": "2026-12-16",
-   "note": "유튜브 구독·이벤트 영상 댓글 게시 후 구독·댓글 인증샷 2장 업로드, 응답 기록 확인",
-   "keys": [
-    "gform:1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA"
-   ]
-  },
-  {
-   "no": 26,
-   "appliedAt": "2026-12-10",
-   "platform": "구글폼",
-   "title": "한국장학재단 유튜브 구독 이벤트",
-   "prize": "올리브영 1만원권(50명)",
-   "deadline": "2026-12-11",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdDJ6G5o4CTGMZ3v6LUwUJxy-j00aia53tZBYPU5GaBe29pqg/viewform",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "구독 인증샷 첨부·제출 확인",
-   "keys": [
-    "gform:1FAIpQLSdDJ6G5o4CTGMZ3v6LUwUJxy-j00aia53tZBYPU5GaBe29pqg"
-   ]
-  },
-  {
-   "no": 27,
-   "appliedAt": "2026-12-10",
-   "platform": "구글폼",
-   "title": "한국화학연구원 인스타그램 팔로워 1만 명 돌파 기념 설문 이벤트",
-   "prize": "올리브영 1만원권(30명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSey_btM-DP7u3s5T0sfP2WvnsE_k23tN0fKtJIqnqCCLwKI8w/viewform",
-   "result": "대기",
-   "announcedAt": "2026-12-17",
-   "note": "인스타 팔로우 인증샷 첨부·설문 제출 확인",
-   "keys": [
-    "gform:1FAIpQLSey_btM-DP7u3s5T0sfP2WvnsE_k23tN0fKtJIqnqCCLwKI8w"
-   ]
-  },
-  {
-   "no": 28,
-   "appliedAt": "2026-12-10",
-   "platform": "구글폼",
-   "title": "축산물품질평가원 홍보 만족도 조사 이벤트",
-   "prize": "투썸플레이스 5천원권(40명)",
-   "deadline": "2026-12-10",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/1QKyUa6qIvrfTgdk289mspHsDKCBfnSE_YH9Do8dkhIE/viewform",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "홍보 만족도 설문 제출 확인",
-   "keys": [
-    "gform:1QKyUa6qIvrfTgdk289mspHsDKCBfnSE_YH9Do8dkhIE"
-   ]
-  },
-  {
-   "no": 29,
-   "appliedAt": "2026-12-10",
-   "platform": "구글폼",
-   "title": "제주시 공식 SNS 채널 구독 이벤트",
-   "prize": "쿠팡이츠 3만원 상품권(50명)",
-   "deadline": "2026-12-17",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg/viewform",
-   "result": "대기",
-   "announcedAt": "2026-12-18",
-   "note": "인스타 팔로우·유튜브 구독 인증샷 2장 첨부, 폼 제출 확인",
-   "keys": [
-    "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg"
-   ]
-  },
-  {
-   "no": 30,
-   "appliedAt": "2026-12-10",
-   "platform": "구글폼",
-   "title": "대구교육청 QUIZ EVENT (AI 평가플랫폼 이름 맞히기)",
-   "prize": "생딸기 프레지에 케이크(25명)",
-   "deadline": "2026-12-21",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfFcv42jkpT_1tfNNpvexH_jhwuLymR94bBZ_iGCf9ujWDrNg/viewform",
-   "result": "대기",
-   "announcedAt": "2026-12-24",
-   "note": "정답 뎁스(DEPTH), 인스타·유튜브 인증샷 2장 첨부, 폼 제출 확인",
-   "keys": [
-    "gform:1FAIpQLSfFcv42jkpT_1tfNNpvexH_jhwuLymR94bBZ_iGCf9ujWDrNg"
-   ]
-  },
-  {
-   "no": 31,
-   "appliedAt": "2026-12-10",
-   "platform": "구글폼",
-   "title": "노원구 2027년 새해 소망 댓글 이벤트",
-   "prize": "커피 교환권 5천원(250명)",
-   "deadline": "2026-12-16",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd2ab50veCTuf3-8SYUBzAz1A49ffgzQn5HGDUxULo2ZoqAMQ/viewform",
-   "result": "대기",
-   "announcedAt": "2026-12-18",
-   "note": "인스타 팔로우·좋아요·댓글 후 인증샷 2장 첨부, 폼 제출 확인",
-   "keys": [
-    "gshort:E2SxQx3fVRn9ekYd8"
-   ]
-  },
-  {
-   "no": 32,
-   "appliedAt": "2026-12-10",
-   "platform": "구글폼",
-   "title": "부평것들 유튜브 구독 & 응원 댓글 이벤트",
-   "prize": "네이버페이 2만원(10명)·1만원(20명)·투썸 아메리카노(60명)",
-   "deadline": "2026-12-16",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdv4lQdy8oG8yG-vuWF4fk31CH6qLUVD8LUVFgVdosA3YqXag/viewform",
-   "result": "대기",
-   "announcedAt": "2026-12-23",
-   "note": "유튜브 구독·응원 댓글 후 캡처 1장 첨부, 폼 제출 확인",
-   "keys": [
-    "gform:1FAIpQLSdv4lQdy8oG8yG-vuWF4fk31CH6qLUVD8LUVFgVdosA3YqXag"
-   ]
-  },
-  {
-   "no": 33,
-   "appliedAt": "2026-12-10",
-   "platform": "구글폼",
-   "title": "맥심 윈터 모카라떼 만들기 참가 신청",
-   "prize": "윈터 모카라떼 만들기 키트(500명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgKVN4hNVPRMfwU3PfE-6q7w6nuqOGMFMlJgYesVGfIPpq5w/viewform",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "인스타그램 아이디·배송지 기재, @maxim_happy_recipe 팔로우 완료, 폼 제출 확인",
-   "keys": [
-    "gform:1FAIpQLSdgKVN4hNVPRMfwU3PfE-6q7w6nuqOGMFMlJgYesVGfIPpq5w"
-   ]
-  },
-  {
-   "no": 34,
-   "appliedAt": "2026-12-10",
-   "platform": "자체사이트",
-   "title": "2026년 울산문화관광재단 고객 만족도조사",
-   "prize": "커피 쿠폰 5천원(200명 추첨)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://d1xj9jnsghsoar.cloudfront.net/?addr=1",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "19문항 만족도(경험없음·보통 응답), '설문에 응해 주셔서 감사합니다' 제출 확인",
-   "keys": [
-    "url:d1xj9jnsghsoar.cloudfront.net/"
-   ]
-  },
-  {
-   "no": 35,
-   "appliedAt": "2026-12-10",
-   "platform": "구글폼",
-   "title": "[서울시설공단] 2026 서시공 어워드 시민투표",
-   "prize": "스타벅스 아메리카노(120명)",
-   "deadline": "2026-12-11",
-   "deadlineTime": "16:00",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSe4YsZx4wVsySdKvSNSplz4WDAitpbYPmt8EKlzOns1dnO_PQ/viewform",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "우수과제 2건 투표·인스타 아이디 기재, 폼 제출 확인, @seoulmoment 팔로우 완료",
-   "keys": [
-    "gform:1FAIpQLSe4YsZx4wVsySdKvSNSplz4WDAitpbYPmt8EKlzOns1dnO_PQ"
-   ]
-  },
-  {
-   "no": 36,
-   "appliedAt": "2026-12-10",
-   "platform": "구글폼",
-   "title": "2026년 민주평통 SNS 채널 만족도 조사",
-   "prize": "모바일 문화상품권 1만원(30명)",
-   "deadline": "2026-12-14",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSccDGBOyE_NB8Q4V3oL9c6XjnbDOzvliuI6ATa-hlvgTyZcYA/viewform",
-   "result": "대기",
-   "announcedAt": "2026-12-18",
-   "note": "블로그·페이스북·인스타 채널 만족도(보통 응답), 아이디 기재, 폼 제출 확인",
-   "keys": [
-    "gform:1FAIpQLSccDGBOyE_NB8Q4V3oL9c6XjnbDOzvliuI6ATa-hlvgTyZcYA"
-   ]
-  },
-  {
-   "no": 37,
-   "appliedAt": "2026-12-10",
-   "platform": "구글폼",
-   "title": "[영상물등급위원회] SNS 이용자 만족도 조사 이벤트",
-   "prize": "투썸 스초생 케이크(5명)·컬쳐랜드 모바일 문화상품권 2만원권(30명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA/viewform",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "응답이 기록되었습니다 제출 확인, @kmrb_pr 인스타 팔로우 완료",
-   "keys": [
-    "gform:1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA"
-   ]
-  },
-  {
-   "no": 38,
-   "appliedAt": "2026-12-10",
-   "platform": "구글폼",
-   "title": "2026년 관광지식정보시스템 만족체감도 조사",
-   "prize": "올리브영 모바일 상품권 1만원권(100명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ/viewform",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "이용 경험 없음으로 응답, 응답 기록 확인(별도 응모정보 문항 없음)",
-   "keys": [
-    "gform:1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ"
-   ]
-  },
-  {
-   "no": 39,
-   "appliedAt": "2026-12-10",
-   "platform": "구글폼",
-   "title": "2028 G20 정상회의 인천 유치 지지 온라인 서명운동",
-   "prize": "신세계 상품권 3만원(20명)·메가커피 아메리카노(200명)",
-   "deadline": "2026-12-31",
-   "deadlineTime": "23:59",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSf1EU5YdXhZWMXT_zQIxj8r6oDS4hhTT6un2yUAGxaL-x68Pw/viewform",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "성명·거주지역 서명 폼, 폼 제출 확인",
-   "keys": [
-    "gform:1FAIpQLSf1EU5YdXhZWMXT_zQIxj8r6oDS4hhTT6un2yUAGxaL-x68Pw"
-   ]
-  },
-  {
-   "no": 40,
-   "appliedAt": "2026-12-10",
-   "platform": "인스타그램+구글폼",
-   "title": "[한국도로공사] 길통이와 차로차로 10주년 캐릭터 순서 퍼즐 맞추기 이벤트",
-   "prize": "10주년 미니키링 인형세트(100명)·캐릭터 키캡키링(100명)",
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgooUTRPsk7/",
-   "result": "대기",
-   "announcedAt": "2026-12-23",
-   "note": "인스타 댓글 정답 'A-2, B-1, C-3' 게시(댓글 671→672 확인) + 프로필 링크 구글폼 제출 '응답이 기록되었습니다' 확인. 팔로우는 기존 팔로잉 상태.",
-   "keys": [
-    "url:instagram.com/p/DgooUTRPsk7",
-    "title:한국도로공사 캐릭터 순서 퍼즐 맞추기"
-   ]
-  },
-  {
-   "no": 41,
-   "appliedAt": "2026-12-10",
-   "platform": "인스타그램+구글폼",
-   "title": "[기획예산처] 돈워리 예산 퀴즈 13회차",
-   "prize": "5천원 상당 편의점 쿠폰(10명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgriGkwnd_g/",
-   "result": "대기",
-   "announcedAt": "2026-12-15",
-   "note": "인스타 댓글 '정답: 1번 누리' 게시(523) + 댓글 캡처 첨부해 구글폼 제출 '응답이 기록되었습니다' 확인. 팔로우 조건 없음.",
-   "keys": [
-    "url:instagram.com/p/DgriGkwnd_g",
-    "title:기획예산처 돈워리 예산 퀴즈 13회차"
-   ]
-  },
-  {
-   "no": 42,
-   "appliedAt": "2026-12-10",
-   "platform": "인스타그램(댓글)",
-   "title": "[한국사회보장정보원] 복지멤버십 캐릭터와 함께! 도전 복지 골든벨",
-   "prize": "투썸플레이스 아메리카노 모바일 교환권(40명)",
-   "deadline": "2026-12-22",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/Dgt3bljmCaE/",
-   "result": "대기",
-   "announcedAt": "2026-12-28",
-   "note": "@ssiskorea 팔로우 + 댓글 '1번 1 / 2번 O / 3번 O' 게시(562→563 확인). 폼 없음(댓글만). 3문항 모두 게시물 퀴즈 이미지·힌트로 정답 확인.",
-   "keys": [
-    "url:instagram.com/p/Dgt3bljmCaE",
-    "title:한국사회보장정보원 도전 복지 골든벨"
-   ]
-  },
-  {
-   "no": 43,
-   "appliedAt": "2026-12-10",
-   "platform": "구글폼",
-   "title": "[한국무역보험공사] K-SIGHT '수출 공급망 지도' 오픈 이벤트 — 바이어 찾기 미션",
-   "prize": "커피 쿠폰 2만원 (50명 추첨)",
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "url": "https://forms.gle/MniwhQf654SNimp49",
-   "result": "대기",
-   "announcedAt": "2026-12-22",
-   "note": "K-SIGHT Find Buyer System 로그인 없이 조회(중국·화장품 5건), 폼 제출 확인(응답이 기록되었습니다).",
-   "keys": [
-    "gform:1FAIpQLSd3CkHAF15cXCJpJHoiZnv_5OtU9_x4gH2U2SEu5aIR3cnFTg",
-    "gshort:MniwhQf654SNimp49",
-    "title:K-SIGHT 수출 공급망 지도 오픈 이벤트"
-   ]
-  },
-  {
-   "no": 44,
-   "appliedAt": "2026-12-10",
-   "platform": "구글폼",
-   "title": "[광주환경공단] 웹진 '함께 green 광주' 고객 만족도 조사",
-   "prize": "투썸플레이스 아메리카노 (100명 추첨)",
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA/viewform",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "로그인 없이 열림, 폼 제출 확인(응답이 기록되었습니다).",
-   "keys": [
-    "gform:1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA",
-    "title:광주환경공단 웹진 함께 green 광주 고객 만족도 조사"
-   ]
-  },
-  {
-   "no": 45,
-   "appliedAt": "2026-12-10",
-   "platform": "유튜브(댓글)",
-   "title": "[NH농협중앙회] 제철대첩 파이널 구독댓글 이벤트 EP.12",
-   "prize": "이달의 과일 미니 (50명 추첨)",
-   "deadline": "2026-12-10",
-   "deadlineTime": "",
-   "url": "https://www.youtube.com/watch?v=HiCV9bDG4KU",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "퀴즈 정답 '순무청' 댓글 게시 확인(@matzipnote1, 1초 전). 구독은 하지 않음.",
-   "keys": [
-    "url:youtube.com/watch?v=HiCV9bDG4KU",
-    "title:NH농협 제철대첩 파이널 구독댓글 이벤트"
-   ]
-  },
-  {
-   "no": 46,
-   "appliedAt": "2026-12-10",
-   "platform": "인스타그램+구글폼",
-   "title": "[경기도주거복지센터] SNS 만족도 조사 이벤트",
-   "prize": "투썸플레이스 아메리카노 (100명 추첨)",
-   "deadline": "2026-12-11",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgglIgHS1ws/",
-   "result": "대기",
-   "announcedAt": "2026-12-15",
-   "note": "계정 팔로우(신규)·좋아요·'참여완료' 댓글 게시 확인(댓글 수 1382→1383), 구글폼 제출 확인(응답이 기록되었습니다).",
-   "keys": [
-    "insta:DgglIgHS1ws",
-    "gform:1FAIpQLSd53CLM1kxGODHakY8x7y28dt4mMB_IYvH8nvwdjrYENb6GHA",
-    "title:경기도주거복지센터 SNS 만족도 조사 이벤트"
-   ]
-  },
-  {
-   "no": 47,
-   "appliedAt": "2026-12-10",
-   "platform": "구글폼",
-   "title": "[창원문화재단] 웹진 '문화누리' 12월호 오픈북 퀴즈 이벤트",
-   "prize": "커피 쿠폰 (5명 추첨)",
-   "deadline": "2026-12-15",
-   "deadlineTime": "17:00",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw/viewform",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "로그인 없이 열림, 퀴즈 4문항 정답 제출, 폼 제출 확인(응답이 기록되었습니다).",
-   "keys": [
-    "gform:1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw",
-    "title:창원문화재단 웹진 문화누리 12월호 오픈북 퀴즈 이벤트"
-   ]
-  },
-  {
-   "no": 48,
-   "appliedAt": "2026-12-10",
-   "platform": "인스타그램",
-   "title": "2027년 예산 속 숨은 낱말을 찾아라! (재정경제부)",
-   "prize": "커피 쿠폰 (10명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgqxhlkB7Lf/",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "인스타 팔로우·게시물 좋아요 후 숨은 낱말 5개 댓글 게시(댓글수 949→950 확인). 폼 없음",
-   "keys": [
-    "url:instagram.com/p/DgqxhlkB7Lf",
-    "title:2027년예산속숨은낱말을찾아라"
-   ]
-  },
-  {
-   "no": 49,
-   "appliedAt": "2026-12-10",
-   "platform": "구글폼",
-   "title": "[12월] 국립부산과학관 SNS 만족도조사",
-   "prize": "투썸플레이스 스초생(3명)·BBQ 황금올리브치킨(7명)·이디야 아메리카노(40명) 총 50명",
-   "deadline": "2026-12-14",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc8goGBeKU0Do0lSobbFzdbzOATMFvZ33Hljf4N_ypTdrP1rg/viewform",
-   "result": "대기",
-   "announcedAt": "2026-12-17",
-   "note": "로그인 없이 열림, 설문 30문항 제출 확인(응답이 기록되었습니다). 인스타 @sciport_busan 팔로우·게시물 좋아요·응원 댓글(친구 소환) 게시 완료.",
-   "keys": [
-    "gform:1FAIpQLSc8goGBeKU0Do0lSobbFzdbzOATMFvZ33Hljf4N_ypTdrP1rg",
-    "url:instagram.com/p/DgojxxQDwFQ",
-    "title:국립부산과학관SNS만족도조사"
-   ]
-  },
-  {
-   "no": 50,
-   "appliedAt": "2026-12-10",
-   "platform": "인스타그램",
-   "title": "2026 국산 포도 어워즈 (한국포도협회)",
-   "prize": "요아정 그레이프베리 (추첨 20명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/Dgd6QwkufdK/",
-   "result": "대기",
-   "announcedAt": "2026-12-17",
-   "note": "이벤트 요구로 팔로우·게시물 좋아요 후 최애 포도+이유 댓글 게시(댓글수 982→983 확인). 폼 없음. 당첨은 개별 DM 안내.",
-   "keys": [
-    "url:instagram.com/p/Dgd6QwkufdK",
-    "title:국산포도어워즈"
-   ]
-  },
-  {
-   "no": 51,
-   "appliedAt": "2026-12-10",
-   "platform": "구글폼",
-   "title": "2026년도 사학연금 홍보성과측정 종합 설문조사",
-   "prize": "투썸플레이스 아메리카노 R (300명 추첨)",
-   "deadline": "2026-12-16",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/viewform",
-   "result": "대기",
-   "announcedAt": "2026-12-24",
-   "note": "로그인 없이 열림, 일반국민 대상 5단계 설문 제출 확인(응답이 기록되었습니다).",
-   "keys": [
-    "gform:1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ",
-    "title:사학연금홍보성과측정종합설문조사"
-   ]
-  },
-  {
-   "no": 52,
-   "appliedAt": "2026-12-10",
-   "platform": "자체사이트",
-   "title": "2026년 12월 재정퀴즈 (유보통합 완성 목표 시점) - 국회예산정책처",
-   "prize": "모바일 문화상품권 (30명 추첨)",
-   "deadline": "2026-12-31",
-   "deadlineTime": "",
-   "url": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "로그인 없이 열림, 객관식 정답 제출 후 '응모가 완료되었습니다' 확인.",
-   "keys": [
-    "url:nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
-    "title:2026년12월재정퀴즈"
-   ]
-  },
-  {
-   "no": 53,
-   "appliedAt": "2026-12-10",
-   "platform": "자체사이트",
-   "title": "대구시 금주의 퀴즈 제382회 (인권주간) - 대구광역시",
-   "prize": "경품 (정답자 10명 추첨)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=382",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "로그인 없이 열림, 빈칸 퀴즈 정답 제출 후 '신청하신 내용이 등록되었습니다' 확인.",
-   "keys": [
-    "url:daegu.go.kr/front/quiz/responseQuiz.do?round=382",
-    "title:대구시금주의퀴즈제382회"
-   ]
-  },
-  {
-   "no": 54,
-   "appliedAt": "2026-12-10",
-   "platform": "자체사이트",
-   "title": "「인천의정소식」166호 독자 이벤트 - 의회 속 숨은 공간 찾기",
-   "prize": "기프티콘 (6명 추첨)",
-   "deadline": "2027-01-30",
-   "deadlineTime": "23:59",
-   "url": "https://www.icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "로그인 없이 열림, 장소 이름·역할 작성 제출 후 '퀴즈이벤트 신청되었습니다' 확인.",
-   "keys": [
-    "url:icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80",
-    "title:인천의정소식166호독자이벤트"
-   ]
-  },
-  {
-   "no": 55,
-   "appliedAt": "2026-12-10",
-   "platform": "자체사이트",
-   "title": "동래고을 365호 얼쑤동래퀴즈",
-   "prize": "협찬 상품 (우편 발송)",
-   "deadline": "2026-12-14",
-   "deadlineTime": "",
-   "url": "https://www.dongnae.go.kr/index.dongnae?cpath=&menuCd=DOM_000000104001009000",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "로그인 없이 열림, 응모 폼 제출 후 alert '응모 완료되었습니다' 확인",
-   "keys": [
-    "url:dongnae.go.kr/index.dongnae?cpath=&menuCd=DOM_000000104001009000",
-    "title:동래고을 365호 얼쑤동래퀴즈"
-   ]
-  },
-  {
-   "no": 56,
-   "appliedAt": "2026-12-10",
-   "platform": "구글폼",
-   "title": "[한국농어촌공사] 웹진 독자마당 11+12월호 퀴즈 이벤트",
-   "prize": "배달의민족 5만원권(2명)·투썸플레이스 5천원권(20명)",
-   "deadline": "2026-12-31",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdUftMmmyKYg91gt0LIFfMqTEkKqSernbE6g6I6WUxpnVBu0Q/viewform",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "웹진 event2의 '이벤트 참여하기' → 구글폼, 로그인 없이 열림. 정답 ② 옥구서부수리조합(11+12월호 road.html에 1908.12.8 전북 옥구 설립 명시). '응답이 기록되었습니다' 확인.",
-   "keys": [
-    "gform:1FAIpQLSdUftMmmyKYg91gt0LIFfMqTEkKqSernbE6g6I6WUxpnVBu0Q",
-    "url:ekr.or.kr/Kkrpub/webzine/2026/11+12/event2"
-   ]
-  },
-  {
-   "no": 57,
-   "appliedAt": "2026-12-10",
-   "platform": "자체사이트",
-   "title": "월간 <서울의회> 독자 이벤트 vol.290 낱말퀴즈",
-   "prize": "투썸플레이스 떠먹는 아박+아메리카노(10명)",
-   "deadline": "2026-12-30",
-   "deadlineTime": "",
-   "url": "https://webzine.smc.seoul.kr/2026/12/event.html",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "로그인 없이 열림. 정답 6개 모두 웹진 기사로 확인(02·05·05_02·03·09·10). 제출 뒤 alert '퀴즈 이벤트에 참여 완료 되었습니다.'",
-   "keys": [
-    "url:webzine.smc.seoul.kr/2026/12/event.html"
-   ]
-  },
-  {
-   "no": 58,
-   "appliedAt": "2026-12-10",
-   "platform": "자체사이트",
-   "title": "부산항만공사 BPA 웹진 vol.95 해범이·뿌뿌 찾기 퀴즈",
-   "prize": "소정의 경품(10명 추첨)",
-   "deadline": "2026-12-16",
-   "deadlineTime": "",
-   "url": "https://bpawebzine.com/join_event_vol95",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "로그인 없이 열림. 정답 ③(와이어로프로 부두 줄다리기 대회) — ①·②는 newspick_2_vol95 본문에 기술로 명시. '정상적으로 접수되었습니다' 확인.",
-   "keys": [
-    "url:bpawebzine.com/join_event_vol95"
-   ]
-  },
-  {
-   "no": 59,
-   "appliedAt": "2026-12-10",
-   "platform": "자체사이트",
-   "title": "방송통계포털 12월 방송통계 OX 퀴즈 이벤트",
-   "prize": "온라인 상품권 3만원(1명)·치킨 세트(3명)·커피(200명)",
-   "deadline": "2026-12-21",
-   "deadlineTime": "",
-   "url": "https://www.mediastat.or.kr/kor/event/EventPage.html",
-   "result": "대기",
-   "announcedAt": "2026-12-23",
-   "note": "로그인 없이 열림. 정답 O(2024년 방송프로그램 수출 6.12억달러 > 수입 0.74억달러, 방송통계 대시보드 확인). 제출 뒤 '응모가 완료되었습니다' 확인.",
-   "keys": [
-    "url:mediastat.or.kr/kor/event/EventPage.html"
-   ]
-  },
-  {
-   "no": 60,
-   "appliedAt": "2026-12-10",
-   "platform": "이메일",
-   "title": "청정하남 12월호 독자퀴즈(낱말퍼즐) - 하남시",
-   "prize": "모바일 상품권(10명 추첨)",
-   "deadline": "2026-12-12",
-   "deadlineTime": "",
-   "url": "https://www.hanam.go.kr/cleanh/cleanhBbsNttWebView.do?key=4348&nttNo=3566",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "메일(hanamevent2026@naver.com)로 정답 제출 완료, Gmail 발송 확인. 정답 6개 모두 12월호 지면 기사로 확인(네트왓킹·민선9기·스마트쉘터·스마트·민원팀·한파쉼터)",
-   "keys": [
-    "url:hanam.go.kr/cleanh/cleanhBbsNttWebView.do?key=4348&nttNo=3566",
-    "title:청정하남 독자퀴즈 2026-12"
-   ]
-  },
-  {
-   "no": 61,
-   "appliedAt": "2026-12-10",
-   "platform": "인스타그램",
-   "title": "KIND SNS 채널 인지도·만족도 조사",
-   "prize": "네이버페이 5,000원 (100명 추첨)",
-   "deadline": "2026-12-11",
-   "url": "https://www.instagram.com/p/DghQtgiD5tG/",
-   "result": "대기",
-   "announcedAt": "2026-12-16",
-   "note": "인스타 게시물 → 프로필 링크트리(linktr.ee/kindkr.adm) → Google Form 제출('응답이 기록되었습니다'). 인스타 팔로우(기존)·좋아요·댓글 완료. 유튜브/블로그 채널 구독은 미완(선택).",
-   "keys": [
-    "url:instagram.com/p/DghQtgiD5tG",
-    "title:KIND SNS 채널 인지도 및 만족도조사 2026H2"
-   ]
-  },
-  {
-   "no": 62,
-   "appliedAt": "2026-12-10",
-   "platform": "인스타그램",
-   "title": "비발디파크 연말 계획 댓글 이벤트",
-   "prize": "뚜레쥬르 '케이크 속에 순우유' (10명 추첨)",
-   "deadline": "2026-12-13",
-   "url": "https://www.instagram.com/p/DghFtpdTuxQ/",
-   "result": "대기",
-   "announcedAt": "2026-12-21",
-   "note": "요구대로 @vivaldipark.ski_ocean 팔로우(신규·회수 예정 2026-12-21)+좋아요+연말 계획 댓글 작성. 댓글 수 2740→2741 확인.",
-   "keys": [
-    "url:instagram.com/p/DghFtpdTuxQ",
-    "title:비발디파크 연말 계획 댓글 이벤트 2026-12"
-   ]
-  },
-  {
-   "no": 63,
-   "appliedAt": "2026-12-10",
-   "platform": "인스타그램",
-   "title": "더현대 대구 크리스마스 댓글 이벤트(소원 남기기)",
-   "prize": "H.Point 5만P (5명 추첨)",
-   "deadline": "2026-12-31",
-   "url": "https://www.instagram.com/p/DfbGrFFk_FN/",
-   "result": "대기",
-   "announcedAt": "2027-01-05",
-   "note": "요구대로 @thehyundai_daegu 팔로우(신규·회수 예정 2027-01-05)+좋아요+크리스마스 소원 댓글 작성. 게시물에 matzipnote1 댓글 표시로 확인.",
-   "keys": [
-    "url:instagram.com/p/DfbGrFFk_FN",
-    "title:더현대 대구 크리스마스 댓글 이벤트 2026"
-   ]
-  },
-  {
-   "no": 64,
-   "appliedAt": "2026-12-10",
-   "platform": "구글폼",
-   "title": "「파주출판문화정보산업단지 기본계획 수립 및 타당성조사」 설문조사 - 경기도·파주시",
-   "prize": "커피 쿠폰 선착순 650명",
-   "deadline": "2026-12-31",
-   "deadlineTime": "",
-   "url": "https://forms.gle/dHzG9Rn2CEpEG6dP7",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "로그인 없이 구글폼 제출 완료('응답이 기록되었습니다'). 유형 '시민', 거주 파주시 외(경상남도 진주시), 35~39세·남. 출판도시 방문 경험 없음으로 응답(미방문 경로 질문은 건너뜀).",
-   "keys": [
-    "url:forms.gle/dHzG9Rn2CEpEG6dP7",
-    "url:docs.google.com/forms/d/e/1FAIpQLSeEYrrZ_2rwYu4po2arQzzebjNNelo8KTmN0jok4DdItQEhtg"
-   ]
-  },
-  {
-   "no": 65,
-   "appliedAt": "2026-12-10",
-   "platform": "구글폼",
-   "title": "2026년 한국잡월드 누리집 이용 만족도 조사",
-   "prize": "올리브영 모바일상품권 2만원 (30명 추첨)",
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "url": "https://forms.gle/MuyzeYMAJNfoFamU7",
-   "result": "대기",
-   "announcedAt": "2026-12-23",
-   "note": "로그인 없이 구글폼 4페이지 제출 완료(감사 인사 확인). 회원 아님·거의 방문하지 않음·경로 '기타(이벤트 안내 링크)'로 응답, 주관식은 '방문 경험이 적어 의견을 드리기 어렵습니다'로 기재. 일반사항 '그 외 기타지역/일반인/30대/남'.",
-   "keys": [
-    "url:forms.gle/MuyzeYMAJNfoFamU7",
-    "url:docs.google.com/forms/d/e/1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg"
-   ]
-  },
-  {
-   "no": 66,
-   "appliedAt": "2026-12-10",
-   "platform": "자체웹폼",
-   "title": "한국여성정책연구원 성인지통계 12월 퀴즈",
-   "prize": "문화상품권 (30명 추첨)",
-   "deadline": "2026-12-31",
-   "deadlineTime": "",
-   "url": "https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html",
-   "result": "대기",
-   "announcedAt": "2027-01-14",
-   "note": "로그인 없이 2문항 퀴즈 제출 완료(결과 페이지 '참여해 주셔서 감사합니다' 확인). 1문항 '특정직/51.7'(인포그래픽 26-11 실측: 정무직 12.7·일반직 40.7·특정직 51.7·별정직 35.6, 지방 특정직 57.9로 최고), 2문항 GII OX는 O(HDR 2023 GII 0.038·193개국 12위). 발표는 '매달 2째주 목요일' 기준 다음 회차.",
-   "keys": [
-    "url:gsis.kwdi.re.kr/gsis/kr/event/EventView.html",
-    "title:성인지통계 12월 퀴즈"
-   ]
-  },
-  {
-   "no": 67,
-   "appliedAt": "2026-12-10",
-   "platform": "네이버폼",
-   "title": "발명특허웹진 Vol.499 OX 퀴즈 이벤트",
-   "prize": "신세계상품권 1만원 (4명 추첨)",
-   "deadline": "2026-12-15",
-   "deadlineTime": "",
-   "url": "https://form.naver.com/response/GDesoNMFXyw",
-   "result": "대기",
-   "announcedAt": "2026-12-24",
-   "note": "webzine.kipa.org/web/vol499의 '참여하기'가 naver.me/x8koW9Il → form.naver.com 응답 URL로 열려 로그인 없이 제출 완료('제출되었습니다' 확인). 정답 X(도마뱀붙이는 접착제가 아니라 반데르발스 힘으로 벽을 오름). 발표 12/24 및 500호 웹진 게재.",
-   "keys": [
-    "url:webzine.kipa.org/web/vol499",
-    "url:form.naver.com/response/GDesoNMFXyw",
-    "url:naver.me/x8koW9Il"
-   ]
-  },
-  {
-   "no": 68,
-   "appliedAt": "2026-12-10",
-   "platform": "네이버폼",
-   "title": "내 곁에 국민연금 2026년 하반기호 OX 퀴즈",
-   "prize": "커피 기프티콘 (15명 추첨)",
-   "deadline": "2026-12-25",
-   "deadlineTime": "23:30",
-   "url": "https://form.naver.com/response/GPydxAZDVPH",
-   "result": "대기",
-   "announcedAt": "2026-12-31",
-   "note": "npswebzine.kr/html/vol206/event-03.php의 참여하기가 네이버폼으로 열려 로그인 없이 제출 완료('답변이 제출되었습니다' 확인). 3문항 모두 O — 2027년 생애 첫 연금보험료 첫 1개월분(4만1천원) 지원, 2027년 군복무 크레딧 실제 복무기간 전체 인정, 치매안심재산관리서비스 설명 일치(모두 206호 본문 확인). 구독 여부 '미구독'으로 응답.",
-   "keys": [
-    "url:npswebzine.kr/html/vol206/event-03.php",
-    "url:form.naver.com/response/GPydxAZDVPH"
-   ]
-  },
-  {
-   "no": 69,
-   "appliedAt": "2026-12-10",
-   "platform": "네이버폼",
-   "title": "내 곁에 국민연금 2026년 하반기호 초성 퀴즈",
-   "prize": "커피 기프티콘 (15명 추첨)",
-   "deadline": "2026-12-25",
-   "deadlineTime": "23:30",
-   "url": "https://form.naver.com/response/85CTF0wqK8r",
-   "result": "대기",
-   "announcedAt": "2026-12-31",
-   "note": "npswebzine.kr/html/vol206/event-02.php의 참여하기가 네이버폼으로 열려 로그인 없이 제출 완료('답변이 제출되었습니다' 확인). 정답 '치매안심재산관리서비스'(초성 ㅊㅁㅇㅅㅈㅅㄱㄹㅅㅂㅅ 11자와 일치, 206호 NPS 키워드 돋보기 본문 확인). 구독 여부 '미구독'으로 응답.",
-   "keys": [
-    "url:npswebzine.kr/html/vol206/event-02.php",
-    "url:form.naver.com/response/85CTF0wqK8r"
-   ]
-  },
-  {
-   "no": 70,
-   "appliedAt": "2026-12-10",
-   "platform": "네이버폼",
-   "title": "국가인권위원회 이주인권 퀴즈",
-   "prize": "보조배터리·텀블러 10명",
-   "deadline": "2026-12-10",
-   "deadlineTime": "23:30",
-   "url": "https://form.naver.com/response/Cl5CfilmSpw",
-   "result": "대기",
-   "announcedAt": "2026-12-14",
-   "note": "로그인 없이 열림 · 폼 제출 확인('답변이 제출되었습니다' / '이벤트에 참여해 주셔서 감사합니다'). 초성퀴즈 정답 이주민. 다만 같은 폼·같은 인적사항으로 서브폰 2가 2026-12-10 11:26에 이미 제출 기록(no.126) — 1인 1회 중복 응모 위험, 되돌릴 수 없음.",
-   "keys": [
-    "naverform:Cl5CfilmSpw",
-    "url:form.naver.com/response/Cl5CfilmSpw"
-   ]
-  },
-  {
-   "no": 71,
-   "appliedAt": "2026-12-10",
-   "platform": "자체웹폼",
-   "title": "연제퀴즈 371호 — 거제권역 공공도서관 빈칸 맞히기",
-   "prize": "우편 발송 상품 (미정)",
-   "deadline": "2026-12-10",
-   "deadlineTime": "",
-   "url": "https://yeonje.go.kr/inews/quiz.do?mId=0904000000",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "로그인 없이 제출 완료('정상적으로 응모 되었습니다' alert 확인). 정답 '도서관'(거제권역 공공도서관, 2030년 개관 목표 — 연제구 보도자료로 확인). 우편 발송지 기재. 발표는 다음 호(372호).",
-   "keys": [
-    "url:yeonje.go.kr/inews/quiz.do",
-    "title:연제퀴즈 371호"
-   ]
-  },
-  {
-   "no": 72,
-   "appliedAt": "2026-12-10",
-   "platform": "네이버폼",
-   "title": "식품이력 퀴즈 이벤트 '이력제품 찾아보자'",
-   "prize": "아이스 아메리카노 모바일 쿠폰 (100명 추첨)",
-   "deadline": "2026-12-14",
-   "deadlineTime": "",
-   "url": "https://form.naver.com/response/HrPu3fyxJx1",
-   "result": "대기",
-   "announcedAt": "2026-12-18",
-   "note": "tfood.go.kr 공지의 응모 링크(naver.me/F93CBfZg)가 네이버폼으로 열려 로그인 없이 제출 완료. 정답 ① 948012220271031 — 공지 힌트의 체중조절용조제식 이력번호와 일치. 발표 12/18.",
-   "keys": [
-    "url:tfood.go.kr/tfweb/ncs/ncs104View.do?boardSeq=29966",
-    "url:form.naver.com/response/HrPu3fyxJx1",
-    "url:naver.me/F93CBfZg"
-   ]
-  },
-  {
-   "no": 73,
-   "appliedAt": "2026-12-10",
-   "platform": "자체웹폼",
-   "title": "2026년 양천구를 빛낸 10대 뉴스 투표",
-   "prize": "모바일 상품권 (200명 추첨)",
-   "deadline": "2026-12-15",
-   "deadlineTime": "00:00",
-   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/poll/PollUserFForm.do?plIdx=PL00000282",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "로그인 없이 제출 완료('정상 처리 되었습니다' alert 확인). 거주동 '기타'(타지역), 30대·남성, 뉴스 5개 선택, 문자알림 미신청, 개인정보 동의. 당첨자는 문자로 개별 통지.",
-   "keys": [
-    "url:yangcheon.go.kr/site/yangcheon/ex/poll/PollUserFForm.do?plIdx=PL00000282",
-    "title:양천구 10대 뉴스 투표 2026"
-   ]
-  },
-  {
-   "no": 74,
-   "appliedAt": "2026-12-10",
-   "platform": "자체웹폼",
-   "title": "2026년 12월 재정퀴즈 (유보통합 완성 목표 시점)",
-   "prize": "모바일 커피쿠폰 (정답자 추첨)",
-   "deadline": "2026-12-31",
-   "deadlineTime": "",
-   "url": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "로그인 없이 제출 완료('응모가 완료되었습니다' alert 확인). 정답 ③ 2030년 — NABO 나보포커스 제178호·아주경제 보도 및 교육부 2026년 8월 하반기 업무계획(2026→2030 조정)으로 확인. 이름·연락처 등록.",
-   "keys": [
-    "url:nabo.go.kr/ko/fiscalQuiz/quiz.do",
-    "title:재정퀴즈 2026년 12월 유보통합"
-   ]
-  },
-  {
-   "no": 75,
-   "appliedAt": "2026-12-10",
-   "platform": "네이버폼",
-   "title": "2026년 2차 한국원자력환경공단 누리집 만족도 조사",
-   "prize": "투썸플레이스 아메리카노 기프티콘 (100명 추첨)",
-   "deadline": "2026-12-18",
-   "deadlineTime": "23:59",
-   "url": "https://form.naver.com/response/F4WAPuqiNFq",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "공단 공지의 응모 링크(naver.me/58qKhGaL)가 네이버폼으로 열려 로그인 없이 제출 완료('답변이 제출되었습니다' 확인). 기간 12/07 10:00~12/19 00:00. 30대·연1회 이상 방문·PC·방문목적 기타(공지사항·이벤트 확인)·알림마당>공지사항, 만족도 문항은 모두 '보통', 주관식은 비움.",
-   "keys": [
-    "url:form.naver.com/response/F4WAPuqiNFq",
-    "url:naver.me/58qKhGaL",
-    "url:korad.or.kr/korad/board/view.do?board_idx=1332752"
-   ]
-  },
-  {
-   "no": 76,
-   "appliedAt": "2026-12-11",
-   "platform": "smore",
-   "title": "AI 민주정부 OX 퀴즈",
-   "prize": "네이버페이 상품권 1만원 (30명 추첨)",
-   "deadline": "2026-12-15",
-   "deadlineTime": "23:59",
-   "url": "https://smore.im/quiz/8VVNx5CyYO",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "로그인 없이 OX퀴즈 15문항 풀이 후 제출 · '이벤트 참여가 완료되었습니다' 확인",
-   "keys": [
-    "url:smore.im/quiz/8VVNx5CyYO",
-    "title:AI 민주정부 OX 퀴즈"
-   ]
-  },
-  {
-   "no": 77,
-   "appliedAt": "2026-12-11",
-   "platform": "네이버폼",
-   "title": "2026년 양산시시설관리공단 홍보 만족도 조사 실시",
-   "prize": "기프티콘 1만원 (10명 추첨)",
-   "deadline": "2026-12-11",
-   "deadlineTime": "22:00",
-   "url": "https://form.naver.com/response/70X87Gtiutk",
-   "announcedAt": "",
-   "note": "로그인 없이 6단계 설문 제출 완료('답변이 제출되었습니다' 확인). 공단 시설·홍보 채널 이용 경험이 없어 인지도·이용 문항은 '잘 모른다/이용하지 않음/기타(해당 없음)', 만족도는 '보통'으로 응답.",
-   "keys": [
-    "url:form.naver.com/response/70X87Gtiutk",
-    "title:양산시시설관리공단 홍보 만족도"
-   ],
-   "result": "대기"
-  },
-  {
-   "no": 78,
-   "appliedAt": "2026-12-11",
-   "platform": "자체웹폼",
-   "title": "2026 안전운전통합민원 고객만족도 설문조사",
-   "prize": "디지털 온누리상품권 1만원 (75명) + 우수 의견 3만원 (5명)",
-   "deadline": "2026-12-11",
-   "deadlineTime": "",
-   "url": "https://www.koroad.or.kr/common/survey.do?surveyId=933c6939-9fd5-495b-869f-cd2c70deeffd",
-   "announcedAt": "",
-   "note": "로그인 없이 설문 제출 완료(접수번호 24342 확인). 30대·스마트폰/태블릿·이용 서비스는 '기타(이용 경험 없음)', 만족도 문항은 '보통', 개선 의견 주관식 작성.",
-   "keys": [
-    "url:koroad.or.kr/common/survey.do?surveyId=933c6939-9fd5-495b-869f-cd2c70deeffd",
-    "title:안전운전통합민원 고객만족도"
-   ],
-   "result": "대기"
-  },
-  {
-   "no": 79,
-   "appliedAt": "2026-12-11",
-   "platform": "구글폼",
-   "title": "2026 쌀력고사 | 듣기평가 이벤트",
-   "prize": "네이버페이 5,000원 (1,000명 추첨)",
-   "deadline": "2026-12-14",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform",
-   "announcedAt": "2026-12-17",
-   "note": "로그인 없이 4문항 제출 완료('응시 완료' 확인). 정답 ②/④/④/한국쌀산업연합회.",
-   "keys": [
-    "url:docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform",
-    "title:2026 쌀력고사 듣기평가"
-   ],
-   "result": "대기"
-  },
-  {
-   "no": 80,
-   "appliedAt": "2026-12-11",
-   "platform": "구글폼",
-   "title": "2026년 관광지식정보시스템 만족체감도 조사",
-   "prize": "올리브영 모바일 상품권 1만원 (100명 추첨)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ/viewform",
-   "announcedAt": "",
-   "note": "로그인 없이 제출 완료('응답이 기록되었습니다' 확인). 2026년 시스템 이용 경험 문항은 '아니오'로 응답.",
-   "keys": [
-    "url:docs.google.com/forms/d/e/1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ/viewform",
-    "title:관광지식정보시스템 만족체감도"
-   ],
-   "result": "대기"
-  },
-  {
-   "no": 81,
-   "appliedAt": "2026-12-11",
-   "platform": "네이버폼",
-   "title": "2026년 국립환경과학원 대표홈페이지 서비스 만족도 조사",
-   "prize": "모바일 기프티콘 (50명 추첨)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://form.naver.com/response/AzVRgpv7cus",
-   "announcedAt": "",
-   "note": "로그인 없이 6단계 설문 제출 완료('답변이 제출되었습니다' 확인). 방문 경로 '인터넷 뉴스·기사'·'처음 방문'·'최신 알림정보 확인', 항목별 만족도 '보통', 닉네임 문항은 별칭 기재.",
-   "keys": [
-    "url:form.naver.com/response/AzVRgpv7cus",
-    "title:국립환경과학원 대표홈페이지 만족도"
-   ],
-   "result": "대기"
-  },
-  {
-   "no": 82,
-   "appliedAt": "2026-12-11",
-   "platform": "네이버폼",
-   "title": "한국문화예술교육진흥원 대표누리집 만족도 조사 EVENT",
-   "prize": "네이버페이 포인트 1만원 (100명 추첨)",
-   "deadline": "2026-12-15",
-   "deadlineTime": "",
-   "url": "https://form.naver.com/response/J6X1JvxcA6",
-   "announcedAt": "",
-   "note": "로그인 없이 5단계 설문 제출 완료('답변이 제출되었습니다' 확인). 30대·직업 기타(엔지니어), 방문 경로 '포털 검색'·'연 1회 이상'·'공지 확인', 만족도 모두 '보통', 개선 의견 작성.",
-   "keys": [
-    "url:form.naver.com/response/J6X1JvxcA6",
-    "url:naver.me/GhwFpP8X",
-    "title:한국문화예술교육진흥원 대표누리집 만족도"
-   ],
-   "result": "대기"
-  },
-  {
-   "no": 83,
-   "appliedAt": "2026-12-11",
-   "platform": "구글폼",
-   "title": "2026년도 부산항 10대 성과 대국민 투표",
-   "prize": "커피 쿠폰 (100명 추첨)",
-   "deadline": "2026-12-16",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q/viewform",
-   "announcedAt": "2026-12-21",
-   "note": "로그인 없이 제출 완료('응답이 기록되었습니다' 확인). 15개 후보 중 3개(물동량 기록·친환경 전환·피지컬 AI 항만) 선택, 휴대폰번호 입력.",
-   "keys": [
-    "url:docs.google.com/forms/d/e/1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q/viewform",
-    "url:m.site.naver.com/2mstw",
-    "title:부산항 10대 성과 투표"
-   ],
-   "result": "대기"
-  },
-  {
-   "no": 84,
-   "appliedAt": "2026-12-11",
-   "platform": "네이버폼",
-   "title": "대덕라이프 2026년 12월호(263호) 십자말풀이 정답입력",
-   "prize": "모바일 기프티콘 (추첨 인원 미표기)",
-   "deadline": "2026-12-20",
-   "deadlineTime": "23:30",
-   "url": "https://form.naver.com/response/6bPFs7yGQOI",
-   "announcedAt": "",
-   "note": "로그인 없이 정답 10개 제출 완료('답변이 제출되었습니다' 확인). 가로 눈꽃·연말정산·붕어빵·들말두레소리·곶감 / 세로 눈사람·지정석·어린이·보건소·감탄사.",
-   "keys": [
-    "url:form.naver.com/response/6bPFs7yGQOI",
-    "title:대덕라이프 십자말풀이"
-   ],
-   "result": "대기"
-  },
-  {
-   "no": 85,
-   "appliedAt": "2026-12-11",
-   "platform": "인스타그램",
-   "title": "전통시장육성재단 청년상인 응원댓글 이벤트",
-   "prize": "투썸플레이스 오벌 티라미수 쁘띠 (50명)",
-   "deadline": "2026-12-21",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgoXKjnE-TC/",
-   "result": "대기",
-   "announcedAt": "2027-01-04",
-   "note": "인스타 @matzipnote1 팔로우·좋아요·응원 댓글 완료(댓글 980→981), 폼 없음",
-   "keys": [
-    "insta:DgoXKjnE-TC",
-    "title:청년상인 응원댓글 이벤트"
-   ]
-  },
-  {
-   "no": 86,
-   "appliedAt": "2026-12-11",
-   "platform": "인스타그램",
-   "title": "뿌뿌 크리스마스 선물 이벤트",
-   "prize": "뿌뿌 클리커 (10명)",
-   "deadline": "2026-12-14",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgqwFP0CFcD/",
-   "result": "대기",
-   "announcedAt": "2026-12-15",
-   "note": "인스타 @matzipnote1 팔로우·좋아요·댓글('뿌뿌') 완료 — 게시물에 내 댓글 표시 확인, 폼 없음",
-   "keys": [
-    "insta:DgqwFP0CFcD",
-    "title:뿌뿌 크리스마스 선물 이벤트"
-   ]
-  },
-  {
-   "no": 87,
-   "appliedAt": "2026-12-11",
-   "platform": "인스타그램",
-   "title": "경남청년 12월 소통왕 댓글 이벤트",
-   "prize": "배달의민족 상품권 5,000원 (40명)",
-   "deadline": "2026-12-31",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/gsnd_youth/p/DgtqtsRktqo/",
-   "result": "대기",
-   "announcedAt": "2027-01-05",
-   "note": "인스타 @matzipnote1 팔로우(기존)·좋아요·12월 게시물 댓글 완료(댓글 34→35), 폼 없음",
-   "keys": [
-    "insta:DgtqtsRktqo",
-    "insta:DgZsbAekvE8",
-    "title:경남청년 12월 소통왕 댓글 이벤트"
-   ]
-  },
-  {
-   "no": 88,
-   "appliedAt": "2026-12-11",
-   "platform": "네이버폼",
-   "title": "2026년 스마트 양평톡톡 만족도 조사",
-   "prize": "메가MGC커피 아메리카노(레이더 표기 50명 추첨, 폼 안내 우수 답변 30명×3만원 상당)",
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "url": "https://form.naver.com/response/CUle9X7sxYG",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "네이버 로그인 없이 열린 응답 폼. 12단계 설문 제출 확인('답변이 제출되었습니다')",
-   "keys": [
-    "naverform:CUle9X7sxYG",
-    "title:스마트 양평톡톡 만족도 조사"
-   ]
-  },
-  {
-   "no": 89,
-   "appliedAt": "2026-12-11",
-   "platform": "자체웹폼",
-   "title": "2026년 국립수산과학원 홈페이지 이용자 만족도 설문조사",
-   "prize": "모바일 상품권 35명 추첨",
-   "deadline": "2026-12-11",
-   "deadlineTime": "18:00",
-   "url": "https://www.nifs.go.kr/qestnar/actionQestnarAgree.do?QUSTNR_ID=00007",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "개인정보 동의 후 자체 설문 제출 확인(감사 인사 alert)",
-   "keys": [
-    "url:https://www.nifs.go.kr/qestnar/actionQestnarAgree.do?QUSTNR_ID=00007",
-    "title:국립수산과학원 홈페이지 이용자 만족도"
-   ]
-  },
-  {
-   "no": 90,
-   "appliedAt": "2026-12-11",
-   "platform": "구글폼",
-   "title": "2026 지역N문화 만족도 조사 이벤트",
-   "prize": "카톡 선물하기 3만원×10명 + 이디야 아메리카노×100명",
-   "deadline": "2026-12-16",
-   "deadlineTime": "",
-   "url": "https://forms.gle/muEPYC9Xp81wTVfB8",
-   "result": "대기",
-   "announcedAt": "2026-12-18",
-   "note": "폼 제출 확인(참여해 주셔서 감사합니다), 로그인 없이 열림",
-   "keys": [
-    "url:https://forms.gle/muEPYC9Xp81wTVfB8",
-    "title:2026 지역N문화 만족도 조사 이벤트"
-   ]
-  },
-  {
-   "no": 92,
-   "appliedAt": "2026-12-11",
-   "platform": "네이버폼",
-   "title": "2026년 12월호 서초구 통계 퀴즈",
-   "prize": "커피 기프티콘(인원 미공지)",
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "url": "https://form.naver.com/response/85YnVNpouhk",
-   "result": "대기",
-   "announcedAt": "2026-12-21",
-   "note": "네이버 로그인 없이 제출 완료, OX 2문항",
-   "keys": [
-    "naverform:85YnVNpouhk",
-    "title:2026년 12월호 서초구 통계 퀴즈"
-   ]
-  },
-  {
-   "no": 93,
-   "appliedAt": "2026-12-11",
-   "platform": "네이버폼",
-   "title": "[비짓부산] 올 겨울, 나에게 필요한 부산처방은? 이벤트",
-   "prize": "부산 온기 꾸러미(부기 파우치 등 5종)×150명",
-   "deadline": "2027-01-04",
-   "deadlineTime": "",
-   "url": "https://form.naver.com/response/1I1QjQVzdER",
-   "result": "대기",
-   "announcedAt": "2027-01-07",
-   "note": "네이버 로그인 없이 제출 완료(답변이 제출되었습니다), 배송지 입력형",
-   "keys": [
-    "naverform:1I1QjQVzdER",
-    "title:[비짓부산] 올 겨울, 나에게 필요한 부산처방은? 이벤트"
-   ]
-  },
-  {
-   "no": 94,
-   "appliedAt": "2026-12-11",
-   "platform": "네이버폼",
-   "title": "한국마사회 12월 건전ON 영상 댓글 이벤트",
-   "prize": "배달의민족 5만원(8명)·BBQ 치킨(32명)·스타벅스 아메리카노(64명), 총 104명",
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "url": "https://naver.me/Fc6Of0YP",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "유튜브 수상작 2편([1번] 경마장 법도, [2번] 건전경마 ON 레이스)에 감상평·응원 댓글 게시 후 네이버폼 제출 확인('답변이 제출되었습니다'). 폼은 로그인 없이 열림. 당첨은 12월 말 개별 연락.",
-   "keys": [
-    "url:naver.me/Fc6Of0YP",
-    "youtube:2NJ3XNLea40",
-    "youtube:8_kivAEuTaU",
-    "title:한국마사회 12월 건전ON 영상 댓글 이벤트"
-   ]
-  },
-  {
-   "no": 95,
-   "appliedAt": "2026-12-11",
-   "platform": "유튜브",
-   "title": "국회방송 ⌜연말 감사 댓글 이벤트⌟",
-   "prize": "Apple 에어팟 5(5명)·BBQ 황금올리브치킨+콜라(130명)·스타벅스 아메리카노(150명), 총 285명",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://youtube.com/shorts/KFPNSkuFnIk",
-   "result": "대기",
-   "announcedAt": "2026-12-16",
-   "note": "유튜브 채널 구독 후 이벤트 게시물에 응원·감사 댓글 게시. 구독 화면·댓글 화면 캡처 2장을 구글폼에 첨부해 제출 확인('응답이 기록되었습니다'). 당첨자는 유튜브 커뮤니티 공지.",
-   "keys": [
-    "youtube:KFPNSkuFnIk",
-    "gform:1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA",
-    "title:국회방송 연말 감사 댓글 이벤트"
-   ]
-  },
-  {
-   "no": 96,
-   "appliedAt": "2026-12-11",
-   "platform": "인스타그램",
-   "title": "서울갤러리 연말 SNS 이벤트 (산타에게 받고 싶은 선물)",
-   "prize": "메가커피 HOT 아메리카노 교환권 (50명)",
-   "deadline": "2026-12-11",
-   "deadlineTime": "24:00",
-   "url": "https://www.instagram.com/p/DgY7eg1mkmk/",
-   "result": "대기",
-   "announcedAt": "2026-12-16",
-   "note": "댓글 12-04 선행(같은 계정), 팔로우 12-11 완료",
-   "keys": [
-    "insta:DgY7eg1mkmk",
-    "title:산타에게 받고 싶은 선물 댓글로 커피 받자 이벤트!!"
-   ]
-  },
-  {
-   "no": 97,
-   "appliedAt": "2026-12-11",
-   "platform": "인스타그램",
-   "title": "PEACE TRIP 1편 고향의 봄 응원 댓글 이벤트",
-   "prize": "편의점 모바일 상품권 1만원 (50명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgoF26aIYe7/",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "좋아요·응원 댓글 완료(폼 없음)",
-   "keys": [
-    "insta:DgoF26aIYe7",
-    "title:PEACE TRIP 1편 고향의 봄 응원 댓글 이벤트"
-   ]
-  },
-  {
-   "no": 98,
-   "appliedAt": "2026-12-11",
-   "platform": "인스타그램",
-   "title": "국민연금공단 성탄절 소원 네 글자 이벤트",
-   "prize": "공차 브라운슈가 쥬얼리 밀크티 L (40명)",
-   "deadline": "2026-12-15",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgrJK6_IJe3/",
-   "result": "대기",
-   "announcedAt": "2026-12-17",
-   "note": "좋아요·소원 댓글 완료(폼 없음)",
-   "keys": [
-    "insta:DgrJK6_IJe3",
-    "title:성탄절 소원 네 글자로 쓰고 공차 밀크티 타자 이벤트!!"
-   ]
-  },
-  {
-   "no": 99,
-   "appliedAt": "2026-12-11",
-   "platform": "인스타그램",
-   "title": "메디쥬얼리 올겨울 피부 선물 선택 댓글",
-   "prize": "시카 크림 50ml (30명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgbRGLEE4Rp/",
-   "result": "대기",
-   "announcedAt": "2026-12-14",
-   "note": "팔로우·좋아요·저장·댓글 완료(폼 없음)",
-   "keys": [
-    "insta:DgbRGLEE4Rp",
-    "title:올겨울 피부 선물 선택 댓글"
-   ]
-  },
-  {
-   "no": 100,
-   "appliedAt": "2026-12-11",
-   "platform": "인스타그램",
-   "title": "2026 셀프시상식 댓글 이벤트 (청년정책사용설명서)",
-   "prize": "커피 모바일쿠폰 2만원권 (10명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/Dgevlq8ExNo/",
-   "result": "대기",
-   "announcedAt": "2026-12-18",
-   "note": "좋아요·상 이름 댓글 완료(폼 없음)",
-   "keys": [
-    "insta:Dgevlq8ExNo",
-    "title:2026 셀프시상식 댓글"
-   ]
-  },
-  {
-   "no": 101,
-   "appliedAt": "2026-12-11",
-   "platform": "네이버폼",
-   "title": "2026년 <KIMST INSIGHT> 4차 만족도 조사",
-   "prize": "커피 기프티콘 1만원 (200명)",
-   "deadline": "2026-12-11",
-   "deadlineTime": "",
-   "url": "https://form.naver.com/response/KW7mvLRJEp2",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 퀴즈 포함, 1페이지 폼 제출 확인",
-   "keys": [
-    "url:https://form.naver.com/response/KW7mvLRJEp2",
-    "title:2026년 <KIMST INSIGHT> 4차 만족도 조사"
-   ]
-  },
-  {
-   "no": 102,
-   "appliedAt": "2026-12-11",
-   "platform": "네이버폼",
-   "title": "2026년 강북구 캐릭터 선호도 조사",
-   "prize": "모바일 상품권 1만원권 (150명)",
-   "deadline": "2026-12-11",
-   "deadlineTime": "",
-   "url": "https://form.naver.com/response/EJiIF4QygiX",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 폼 제출 확인",
-   "keys": [
-    "url:https://form.naver.com/response/EJiIF4QygiX",
-    "title:2026년 강북구 캐릭터 선호도 조사"
-   ]
-  },
-  {
-   "no": 103,
-   "appliedAt": "2026-12-11",
-   "platform": "네이버폼",
-   "title": "2026년 광산구 SNS 채널 만족도 조사",
-   "prize": "배달앱 모바일쿠폰 1만원권 (100명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://form.naver.com/response/FaJ2txDa0Ob",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 폼 제출 확인",
-   "keys": [
-    "url:https://form.naver.com/response/FaJ2txDa0Ob",
-    "title:2026년 광산구 SNS 채널 만족도 조사"
-   ]
-  },
-  {
-   "no": 104,
-   "appliedAt": "2026-12-11",
-   "platform": "네이버폼",
-   "title": "2026년 양평군 군정홍보 선호도 및 실태조사",
-   "prize": "모바일 편의점 상품권 1만원권 (200명)",
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "url": "https://form.naver.com/response/AXwqcHBrOdW",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "중복 재응모(사용자 지시 2026-12-11) sub1·sub2 선행(이름 다름) · 폼 제출 확인",
-   "keys": [
-    "url:https://form.naver.com/response/AXwqcHBrOdW",
-    "title:2026년 양평군 군정홍보 선호도 및 실태조사"
-   ]
-  },
-  {
-   "no": 105,
-   "appliedAt": "2026-12-11",
-   "platform": "네이버폼",
-   "title": "2026년 농지은행 인지도 및 홍보 만족도 조사",
-   "prize": "모바일 쿠폰 1만원 (최대 300명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://form.naver.com/response/7vukTIu6qqA",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 2페이지 폼 제출 확인",
-   "keys": [
-    "url:https://form.naver.com/response/7vukTIu6qqA",
-    "title:2026년 농지은행 인지도 및 홍보 만족도 조사"
-   ]
-  },
-  {
-   "no": 106,
-   "appliedAt": "2026-12-11",
-   "platform": "네이버폼",
-   "title": "2026년 강북구 유튜브·SNS 만족도 조사",
-   "prize": "모바일 상품권 1만원권 (200명)",
-   "deadline": "2026-12-14",
-   "deadlineTime": "",
-   "url": "https://form.naver.com/response/CYiHuJ1pbYW",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 3페이지 폼 제출 확인",
-   "keys": [
-    "url:https://form.naver.com/response/CYiHuJ1pbYW",
-    "title:2026년 강북구 유튜브·SNS 만족도 조사"
-   ]
-  },
-  {
-   "no": 107,
-   "appliedAt": "2026-12-11",
-   "platform": "구글폼",
-   "title": "2026년도 성평등가족부 대표 누리집 이용 만족도 조사",
-   "prize": "커피·제과상품권 1만원권 (300명)",
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "url": "https://forms.gle/qBqAYrDdLrEm7ANK9",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "중복 재응모(사용자 지시 2026-12-11) my_entries·sub1·sub2 선행(이름 다름) · 응답 기록 확인",
-   "keys": [
-    "url:https://forms.gle/qBqAYrDdLrEm7ANK9",
-    "title:2026년도 성평등가족부 대표 누리집 이용 만족도 조사"
-   ]
-  },
-  {
-   "no": 108,
-   "appliedAt": "2026-12-11",
-   "platform": "네이버폼",
-   "title": "[조세심판원] 2026년 우수심판례 대국민 투표 이벤트",
-   "prize": "네이버페이 1만원(100명)·교보문고 5만원(10명)",
-   "deadline": "2026-12-17",
-   "deadlineTime": "",
-   "url": "https://form.naver.com/response/Ab8mFY6c0tH",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "중복 재응모(사용자 지시 2026-12-11) sub1·sub2 선행(이름 다름) · 선정이유 100자 이상 작성, 폼 제출 확인",
-   "keys": [
-    "url:https://form.naver.com/response/Ab8mFY6c0tH",
-    "title:[조세심판원] 2026년 우수심판례 대국민 투표 이벤트"
-   ]
-  },
-  {
-   "no": 109,
-   "appliedAt": "2026-12-11",
-   "platform": "네이버폼",
-   "title": "건강도시 릴레이 이벤트 마음건강 4행시 챌린지",
-   "prize": "건강 간식 기프티콘 (200명)",
-   "deadline": "2026-12-12",
-   "deadlineTime": "",
-   "url": "https://form.naver.com/response/2nksVwSEKBu",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "중복 재응모(사용자 지시 2026-12-11) my_entries·sub1 선행(이름 다름) · 4행시 작성, 폼 제출 확인",
-   "keys": [
-    "url:https://form.naver.com/response/2nksVwSEKBu",
-    "title:건강도시 릴레이 이벤트 마음건강 4행시 챌린지"
-   ]
-  },
-  {
-   "no": 110,
-   "appliedAt": "2026-12-11",
-   "platform": "네이버폼",
-   "title": "2026년 국민체육진흥공단 SNS 만족도 조사",
-   "prize": "아이스 아메리카노 기프티콘 (100명)",
-   "deadline": "2026-12-11",
-   "deadlineTime": "",
-   "url": "https://form.naver.com/response/9rzNXA8oObD",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 폼 제출 확인",
-   "keys": [
-    "url:https://form.naver.com/response/9rzNXA8oObD",
-    "title:2026년 국민체육진흥공단 SNS 만족도 조사"
-   ]
-  },
-  {
-   "no": 111,
-   "appliedAt": "2026-12-11",
-   "platform": "네이버폼",
-   "title": "2027년 백호돌이 캘린더 나눔 이벤트",
-   "prize": "2027년 백호돌이 달력 (100명)",
-   "deadline": "2026-12-17",
-   "deadlineTime": "",
-   "url": "https://form.naver.com/response/9ltwdyDFt3U",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 배송지 입력, 폼 제출 확인",
-   "keys": [
-    "url:https://form.naver.com/response/9ltwdyDFt3U",
-    "title:2027년 백호돌이 캘린더 나눔 이벤트"
-   ]
-  },
-  {
-   "no": 112,
-   "appliedAt": "2026-12-11",
-   "platform": "네이버폼",
-   "title": "2026 괴산군 SNS를 빛낸 최고의 콘텐츠를 뽑아라",
-   "prize": "모바일 기프티콘 5,000원 상당 (100명)",
-   "deadline": "2026-12-14",
-   "deadlineTime": "",
-   "url": "https://form.naver.com/response/LHr6TKmacam",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "중복 재응모(사용자 지시 2026-12-11) my_entries·sub2 선행(이름 다름) · 투표형 폼 제출 확인",
-   "keys": [
-    "url:https://form.naver.com/response/LHr6TKmacam",
-    "title:2026 괴산군 SNS를 빛낸 최고의 콘텐츠를 뽑아라"
-   ]
-  },
-  {
-   "no": 113,
-   "appliedAt": "2026-12-11",
-   "platform": "네이버폼",
-   "title": "2026 서울역사박물관 SNS 만족도 조사 이벤트",
-   "prize": "기프티콘 추첨(당첨 인원 미공지)",
-   "deadline": "2026-12-14",
-   "deadlineTime": "",
-   "url": "https://form.naver.com/response/IfCtMkjYoPs",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 2페이지 폼 제출 확인",
-   "keys": [
-    "url:https://form.naver.com/response/IfCtMkjYoPs",
-    "title:2026 서울역사박물관 SNS 만족도 조사 이벤트"
-   ]
-  },
-  {
-   "no": 114,
-   "appliedAt": "2026-12-11",
-   "platform": "네이버폼",
-   "title": "국가유산돌봄 SNS 만족도조사 EVENT",
-   "prize": "교촌치킨 반마리(간장+레드) (15명)",
-   "deadline": "2026-12-22",
-   "deadlineTime": "",
-   "url": "https://form.naver.com/response/IZ8cP0959uD",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 2페이지 폼 제출 확인",
-   "keys": [
-    "url:https://form.naver.com/response/IZ8cP0959uD",
-    "title:국가유산돌봄 SNS 만족도조사 EVENT"
-   ]
-  },
-  {
-   "no": 115,
-   "appliedAt": "2026-12-11",
-   "platform": "구글폼",
-   "title": "[TIME ETF] 연금 투자 고민, 연금 AGENT에게 털어놓기 이벤트",
-   "prize": "투썸플레이스 따뜻한 아메리카노R (200명)",
-   "deadline": "2026-12-15",
-   "deadlineTime": "",
-   "url": "https://forms.gle/jsUQuu1idkzYGz3A8",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 응답 기록 확인",
-   "keys": [
-    "url:https://forms.gle/jsUQuu1idkzYGz3A8",
-    "title:[TIME ETF] 연금 투자 고민 이벤트"
-   ]
-  },
-  {
-   "no": 116,
-   "appliedAt": "2026-12-11",
-   "platform": "유튜브",
-   "title": "인천광역시의회 행정안전위원회 댓글 이벤트 — 평범한 하루는 어떻게 지켜질까요?",
-   "prize": "다이소 모바일 금액권 1만원(3명)·메가커피 HOT 아메리카노(20명)",
-   "deadline": "2026-12-21",
-   "deadlineTime": "",
-   "url": "https://www.youtube.com/watch?v=HjIkzDzFFtM",
-   "result": "대기",
-   "announcedAt": "2026-12-23",
-   "note": "구독·좋아요 후 정답 '든든' 감상 댓글, 구글폼 제출 확인",
-   "keys": [
-    "youtube:HjIkzDzFFtM",
-    "gform:1FAIpQLSenBiX4e2B1dVW0Sv1YER2_c1PRNPDV4VqTDUBMoA29yA1miA",
-    "title:인천광역시의회 행정안전위원회 댓글 이벤트"
-   ]
-  },
-  {
-   "no": 117,
-   "appliedAt": "2026-12-11",
-   "platform": "유튜브",
-   "title": "인천광역시의회 도시건설위원회 댓글 이벤트 — 우리가 살아갈 인천은 어떤 모습이어야 할까요?",
-   "prize": "마스터치 모바일 금액권 1만원(3명)·메가커피 HOT 아메리카노(20명)",
-   "deadline": "2026-12-21",
-   "deadlineTime": "",
-   "url": "https://www.youtube.com/watch?v=MN7auLcJBds",
-   "result": "대기",
-   "announcedAt": "2026-12-23",
-   "note": "구독·좋아요 후 정답 '균형' 감상 댓글, 구글폼 제출 확인",
-   "keys": [
-    "youtube:MN7auLcJBds",
-    "gform:1FAIpQLScA2v3-H2CpNCklpr2abxPHWzNfaI7cXjb5FMgcu17af_yDhA",
-    "title:인천광역시의회 도시건설위원회 댓글 이벤트"
-   ]
-  },
-  {
-   "no": 118,
-   "appliedAt": "2026-12-11",
-   "platform": "유튜브",
-   "title": "인천광역시의회 교육위원회 댓글 이벤트 — 한 아이의 오늘은 어떤 내일이 될까요?",
-   "prize": "크리스피크림 도넛 오리지널글레이즈드 세트(3명)·메가커피 HOT 아메리카노(20명)",
-   "deadline": "2026-12-21",
-   "deadlineTime": "",
-   "url": "https://www.youtube.com/watch?v=tU3swmm48Og",
-   "result": "대기",
-   "announcedAt": "2026-12-23",
-   "note": "구독·좋아요 후 정답 '배움' 감상 댓글, 구글폼 제출 확인",
-   "keys": [
-    "youtube:tU3swmm48Og",
-    "gform:1FAIpQLSezrWRzMWiOJlL1028IrykwuchciRkLipHhKfU-nSdJ_1F2uw",
-    "title:인천광역시의회 교육위원회 댓글 이벤트"
-   ]
-  },
-  {
-   "no": 119,
-   "appliedAt": "2026-12-11",
-   "platform": "유튜브",
-   "title": "인천광역시의회 환경교통위원회 댓글 이벤트 — 더 빠른 도시와 더 푸른 도시",
-   "prize": "배달의민족 모바일상품권 1만원(3명)·메가커피 HOT 아메리카노(20명)",
-   "deadline": "2026-12-21",
-   "deadlineTime": "",
-   "url": "https://www.youtube.com/watch?v=HSFX_P2geEo",
-   "result": "대기",
-   "announcedAt": "2026-12-23",
-   "note": "구독·좋아요 후 정답 '내일' 감상 댓글, 구글폼 제출 확인",
-   "keys": [
-    "youtube:HSFX_P2geEo",
-    "gform:1FAIpQLSfBtAD-FsUDFuBVIrRMJsAisj3cnTQWTijaFQieVQv3bn7iFw",
-    "title:인천광역시의회 환경교통위원회 댓글 이벤트"
-   ]
-  },
-  {
-   "no": 120,
-   "appliedAt": "2026-12-11",
-   "platform": "인스타그램",
-   "title": "국민체력100 '2027년 나의 새해 목표' 댓글 이벤트",
-   "prize": "올리브영 모바일상품권 1만원 (10명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/Dgg2YERjw8a/",
-   "result": "대기",
-   "announcedAt": "2026-12-16",
-   "note": "인스타 @national_fitness_award 팔로우+건강 목표 댓글. 화면에서 '지금' 댓글 확인",
-   "keys": [
-    "insta:Dgg2YERjw8a",
-    "title:국민체력100 2027 새해 목표"
-   ]
-  },
-  {
-   "no": 121,
-   "appliedAt": "2026-12-11",
-   "platform": "인스타그램",
-   "title": "강원랜드 KLACC '요즘 나의 하루를 이모지로' 댓글 이벤트",
-   "prize": "네이버페이 포인트 1만원권 (10명)",
-   "deadline": "2026-12-15",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/Dgt4uogkxvI/",
-   "result": "대기",
-   "announcedAt": "2026-12-18",
-   "note": "인스타 @kangwonland_klacc 팔로우+좋아요+이모지 댓글. 댓글 '지금' 확인",
-   "keys": [
-    "insta:Dgt4uogkxvI",
-    "title:KLACC 하루 이모지"
-   ]
-  },
-  {
-   "no": 122,
-   "appliedAt": "2026-12-11",
-   "platform": "인스타그램",
-   "title": "반다이남코코리아 3만 팔로워 달성 감사 이벤트",
-   "prize": "멤버십 포인트 5,000P (30명)",
-   "deadline": "2026-12-14",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/Dgoae3Mkj-U/",
-   "result": "대기",
-   "announcedAt": "2026-12-17",
-   "note": "팔로우+좋아요+축하·콘텐츠 댓글. 당첨 시에만 멤버십 가입 필요",
-   "keys": [
-    "insta:Dgoae3Mkj-U",
-    "title:반다이남코코리아 3만 팔로워"
-   ]
-  },
-  {
-   "no": 123,
-   "appliedAt": "2026-12-11",
-   "platform": "인스타그램",
-   "title": "고용노동부 '내 기분이 좋아지는 일' 댓글 이벤트",
-   "prize": "공차 딸기 쥬얼리 요구르트 크러쉬 L (10명)",
-   "deadline": "2026-12-14",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgoVMrCPdel/",
-   "result": "대기",
-   "announcedAt": "2026-12-16",
-   "note": "인스타 @moel.tomorrow 팔로우 필수+댓글. 발표는 개별 DM",
-   "keys": [
-    "insta:DgoVMrCPdel",
-    "title:고용노동부 내 기분이 좋아지는 일"
-   ]
-  },
-  {
-   "no": 124,
-   "appliedAt": "2026-12-11",
-   "platform": "인스타그램",
-   "title": "행복얼라이언스 행복퀴즈 — 12월 14일 허그데이",
-   "prize": "CU 모바일 상품권 5천원권 (인원 미공개)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/Dgopanhzvfo/",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "정답 댓글만(팔로우 조건 없음). 발표는 개별 DM, 날짜 미공지",
-   "keys": [
-    "insta:Dgopanhzvfo",
-    "title:행복얼라이언스 허그데이"
-   ]
-  },
-  {
-   "no": 125,
-   "appliedAt": "2026-12-11",
-   "platform": "인스타그램",
-   "title": "KCC글라스 한국품질만족지수 4관왕 기념 퀴즈 이벤트",
-   "prize": "투썸 아메리카노 기프티콘 (20명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgocrbvkvtJ/",
-   "result": "대기",
-   "announcedAt": "2026-12-21",
-   "note": "팔로우+좋아요+정답(①17년 ②10년) 댓글. 당첨 시 네이버폼으로 연락처 제출",
-   "keys": [
-    "insta:DgocrbvkvtJ",
-    "title:KCC글라스 4관왕 퀴즈"
-   ]
-  },
-  {
-   "no": 126,
-   "appliedAt": "2026-12-11",
-   "platform": "인스타그램",
-   "title": "2026 멕시카나 어워드 — 최애 치킨 댓글 투표",
-   "prize": "투표 1위 치킨 e쿠폰 (100명)",
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgyVB3xzuVE/",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "팔로우+후보 4종 중 한 가지 댓글 투표. 게시물당 1회만 참여",
-   "keys": [
-    "insta:DgyVB3xzuVE",
-    "title:멕시카나 어워드"
-   ]
-  },
-  {
-   "appliedAt": "2026-12-11",
-   "platform": "유튜브",
-   "title": "인천광역시의회 문화복지위원회 댓글 이벤트 — 우리는 어떤 도시에서 살고 싶을까요?",
-   "prize": "네이버페이 포인트 1만원(3명)·메가커피 HOT 아메리카노(20명)",
-   "deadline": "2026-12-21",
-   "deadlineTime": "",
-   "url": "https://www.youtube.com/watch?v=GxQlXTCjfAg",
-   "result": "대기",
-   "announcedAt": "2026-12-23",
-   "note": "구독 유지·좋아요 후 정답 '웃음' 감상 댓글 게시(공시혁), 구글폼 제출 확인. 정답은 영상 1:11 '모두가 살고싶은 도시를 만드는!' 화면으로 확인",
-   "keys": [
-    "youtube:GxQlXTCjfAg",
-    "gform:1FAIpQLSfn35GeujBGo6MG_QqMnqxhhHplhuHbfoz8PpfzgiE2sZrvAQ",
-    "title:인천광역시의회 문화복지위원회 댓글 이벤트"
-   ],
-   "no": 127
-  },
-  {
-   "appliedAt": "2026-12-11",
-   "platform": "유튜브",
-   "title": "인천광역시의회 의회운영위원회 댓글 이벤트 — 시민의 목소리는 어떻게 의회에 닿을까요?",
-   "prize": "올리브영 모바일상품권(3명)·메가커피 HOT 아메리카노(20명)",
-   "deadline": "2026-12-21",
-   "deadlineTime": "",
-   "url": "https://www.youtube.com/watch?v=XSkRoDaYxH4",
-   "result": "대기",
-   "announcedAt": "2026-12-23",
-   "note": "구독 유지·좋아요 후 정답 '신뢰' 감상 댓글 게시, 구글폼 제출 확인. 정답은 영상 1:08 '원칙 위에 신뢰를 세우는 의정' 카드로 확인",
-   "keys": [
-    "youtube:XSkRoDaYxH4",
-    "gform:1FAIpQLSccjxe44pPKT_ZPTT31S7DfLgw_xYExYhPem2ALJF8_pHsXoA",
-    "title:인천광역시의회 의회운영위원회 댓글 이벤트"
-   ],
-   "no": 128
-  },
-  {
-   "appliedAt": "2026-12-11",
-   "platform": "유튜브",
-   "title": "인천광역시의회 산업경제위원회 댓글 이벤트 — 인천의 성장은 어디에서 시작될까요?",
-   "prize": "CU 모바일상품권 1만원(3명)·메가커피 HOT 아메리카노(20명)",
-   "deadline": "2026-12-21",
-   "deadlineTime": "",
-   "url": "https://www.youtube.com/watch?v=Q9rFIfzfOpU",
-   "result": "대기",
-   "announcedAt": "2026-12-23",
-   "note": "구독 유지·좋아요 후 정답 '가능성' 감상 댓글 게시, 구글폼 제출 확인. 정답은 영상 0:31 '이들의 가능성을 응원해' 화면으로 확인",
-   "keys": [
-    "youtube:Q9rFIfzfOpU",
-    "gform:1FAIpQLScc4Y6yb81k4QpgmhGlsaBdlj0KiIDx-UOtRZ_wQUf4P1gctw",
-    "title:인천광역시의회 산업경제위원회 댓글 이벤트"
-   ],
-   "no": 129
-  },
-  {
-   "appliedAt": "2026-12-11",
-   "platform": "유튜브",
-   "title": "부산광역시의회 상임위원회 플레이리스트 이벤트 — 기획재경위원회 × 행정문화위원회",
-   "prize": "메가커피 기프티콘 1만원권(20명)",
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "url": "https://www.youtube.com/watch?v=wKd2OXqvvMM",
-   "result": "대기",
-   "announcedAt": "2026-12-23",
-   "note": "기존 구독·좋아요 후 퀴즈 정답 '① 부산시의회'와 시청 후기 댓글 게시(폼 없음, 댓글로 추첨)",
-   "keys": [
-    "youtube:wKd2OXqvvMM",
-    "title:부산광역시의회 기획재경위원회 행정문화위원회 댓글 이벤트"
-   ],
-   "no": 130
-  },
-  {
-   "appliedAt": "2026-12-11",
-   "platform": "유튜브",
-   "title": "부산광역시의회 상임위원회 플레이리스트 이벤트 — 복지환경위원회 × 건설교통위원회",
-   "prize": "메가커피 기프티콘 1만원권(20명)",
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "url": "https://www.youtube.com/watch?v=W8V1PT8aioc",
-   "result": "대기",
-   "announcedAt": "2026-12-23",
-   "note": "기존 구독·좋아요 후 퀴즈 정답 '② 정례회'와 시청 후기 댓글 게시(폼 없음)",
-   "keys": [
-    "youtube:W8V1PT8aioc",
-    "title:부산광역시의회 복지환경위원회 건설교통위원회 댓글 이벤트"
-   ],
-   "no": 131
-  },
-  {
-   "appliedAt": "2026-12-11",
-   "platform": "유튜브",
-   "title": "부산광역시의회 상임위원회 플레이리스트 이벤트 — 해양도시안전위원회 × 교육위원회",
-   "prize": "메가커피 기프티콘 1만원권(20명)",
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "url": "https://www.youtube.com/watch?v=EwS1T-48dCM",
-   "result": "대기",
-   "announcedAt": "2026-12-23",
-   "note": "기존 구독·좋아요 후 퀴즈 정답 '① 행정사무감사'와 시청 후기 댓글 게시(폼 없음)",
-   "keys": [
-    "youtube:EwS1T-48dCM",
-    "title:부산광역시의회 해양도시안전위원회 교육위원회 댓글 이벤트"
-   ],
-   "no": 132
-  },
-  {
-   "appliedAt": "2026-12-11",
-   "platform": "유튜브",
-   "title": "교보생명 퇴직연금 보증형 실적배당보험 출시 기념 퀴즈 이벤트",
-   "prize": "투썸플레이스 아메리카노(HOT) 모바일 쿠폰(100명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://www.youtube.com/watch?v=KrGLaHtwylI",
-   "result": "대기",
-   "announcedAt": "2026-12-17",
-   "note": "기존 구독·좋아요 후 정답 '② 20년' 댓글 게시(폼 없음)",
-   "keys": [
-    "youtube:KrGLaHtwylI",
-    "title:교보생명 퇴직연금 보증형 실적배당보험 퀴즈 이벤트"
-   ],
-   "no": 133
-  },
-  {
-   "appliedAt": "2026-12-11",
-   "platform": "유튜브",
-   "title": "한국발명진흥회 소상공인 IP 창출 지원사업 영상 시청 소감 이벤트",
-   "prize": "네이버페이 포인트 1만원(10명)",
-   "deadline": "2026-12-11",
-   "deadlineTime": "",
-   "url": "https://www.youtube.com/watch?v=Vp8AM8TC8bw",
-   "result": "대기",
-   "announcedAt": "2026-12-14",
-   "note": "기존 구독·좋아요 후 시청 소감 댓글 게시(폼 없음, 커뮤니티 공지 발표)",
-   "keys": [
-    "youtube:Vp8AM8TC8bw",
-    "title:한국발명진흥회 시청 소감 댓글 이벤트"
-   ],
-   "no": 134
-  },
-  {
-   "appliedAt": "2026-12-11",
-   "platform": "유튜브",
-   "title": "NH농협카드 아시아오픈마라톤 X 권화운 댓글 이벤트",
-   "prize": "스타벅스 아이스 아메리카노(R)(100명)",
-   "deadline": "2026-12-24",
-   "deadlineTime": "",
-   "url": "https://www.youtube.com/watch?v=8m-FPPKd8gg",
-   "result": "대기",
-   "announcedAt": "2026-12-31",
-   "note": "기존 구독·좋아요 유지, 공시혁 계정 댓글 12-10 게시 확인 — 게시물당 1회 규칙으로 재댓글 없음(폼 없음, 개별 안내)",
-   "keys": [
-    "youtube:8m-FPPKd8gg",
-    "title:NH농협카드 아시아오픈마라톤 권화운 댓글 이벤트"
-   ],
-   "no": 135
-  },
-  {
-   "appliedAt": "2026-12-12",
-   "platform": "유튜브",
-   "title": "이마트 '시식하고 가세요2 EP.3' 나만의 음식 조합 레시피 댓글 이벤트",
-   "prize": "이마티콘 3만원권(10명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://www.youtube.com/watch?v=tGHdGJSvezg",
-   "result": "대기",
-   "announcedAt": "2026-12-18",
-   "note": "신규 구독·좋아요 후 레시피 댓글 게시(폼 없음, 발표 12-18 공지)",
-   "keys": [
-    "youtube:tGHdGJSvezg",
-    "title:나만의 음식 조합 레시피 댓글"
-   ],
-   "no": 136
-  },
-  {
-   "appliedAt": "2026-12-12",
-   "platform": "유튜브",
-   "title": "골프존 2026 차이나 오픈 기대평 댓글 이벤트",
-   "prize": "커피상품권 1만원권(10명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://www.youtube.com/watch?v=STttak8vLHw",
-   "result": "대기",
-   "announcedAt": "2026-12-18",
-   "note": "기대평 댓글 게시(구독·좋아요 조건 없어 구독 안 함, 발표 12-18 당첨 댓글 대댓글)",
-   "keys": [
-    "youtube:STttak8vLHw",
-    "title:골프존 차이나 오픈 기대평 댓글"
-   ],
-   "no": 137
-  },
-  {
-   "appliedAt": "2026-12-12",
-   "platform": "유튜브",
-   "title": "승가원 캐릭터 세 번째 생일 축하 댓글 이벤트",
-   "prize": "케이크(10명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://www.youtube.com/shorts/kr-0xLZgb1w",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "신규 구독 후 정답 '피우리, 이루리'+생일 축하 댓글 게시(폼 없음, 발표일 미기재)",
-   "keys": [
-    "yt:kr-0xLZgb1w",
-    "title:캐릭터 세 번째 생일 축하 댓글"
-   ],
-   "no": 138
-  },
-  {
-   "no": 139,
-   "appliedAt": "2026-12-12",
-   "platform": "구글폼",
-   "title": "[TIME ETF] 연금 투자 고민, 연금 AGENT에게 털어놓기 이벤트",
-   "prize": "투썸플레이스 아메리카노 (200명)",
-   "deadline": "2026-12-15",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw/viewform",
-   "result": "대기",
-   "announcedAt": "2026-12-28",
-   "note": "응답 기록 확인. 당첨 발표 12-28",
-   "keys": [
-    "url:https://docs.google.com/forms/d/e/1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw/viewform",
-    "title:[TIME ETF] 연금 투자 고민, 연금 AGENT에게 털어놓기 이벤트"
-   ]
-  },
-  {
-   "no": 140,
-   "appliedAt": "2026-12-12",
-   "platform": "구글폼",
-   "title": "착한가격업소 및 홈페이지 이용자 만족도 설문조사",
-   "prize": "모바일 아이스크림 1만원(3명)·편의점 5천원 등 (103명)",
-   "deadline": "2026-12-16",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "응답 기록 확인. my 선행(이름 다름)",
-   "keys": [
-    "url:https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform",
-    "title:착한가격업소 및 홈페이지 이용자 만족도 설문조사"
-   ]
-  },
-  {
-   "no": 141,
-   "appliedAt": "2026-12-12",
-   "platform": "구글폼",
-   "title": "2026 지역N문화 만족도 조사 이벤트",
-   "prize": "경품 공지 참고 (110명 추첨)",
-   "deadline": "2026-12-16",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ/viewform",
-   "result": "대기",
-   "announcedAt": "2026-12-18",
-   "note": "응답 확인. 발표 12-18. my 선행(이름 다름)",
-   "keys": [
-    "url:https://docs.google.com/forms/d/e/1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ/viewform",
-    "title:2026 지역N문화 만족도 조사 이벤트"
-   ]
-  },
-  {
-   "no": 142,
-   "appliedAt": "2026-12-12",
-   "platform": "구글폼",
-   "title": "2026 문화예술 홍보 서포터즈 「문화G기」 시민 만족도 조사",
-   "prize": "스타벅스 커피쿠폰 1만원 (40명)",
-   "deadline": "2026-12-15",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA/viewform",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "폼 제출 확인. my·sub2 선행(이름 다름)",
-   "keys": [
-    "url:https://docs.google.com/forms/d/e/1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA/viewform",
-    "title:2026 문화예술 홍보 서포터즈 「문화G기」 시민 만족도 조사"
-   ]
-  },
-  {
-   "no": 143,
-   "appliedAt": "2026-12-12",
-   "platform": "구글폼",
-   "title": "2026년 경기도농수산진흥원 홍보 효과 설문조사",
-   "prize": "모바일 아이스 아메리카노 교환권 (50명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfJ_7k5ts7-hKTH0ez1r80A7jqwLo3A17dk6-BA_B57Gh-CWQ/viewform",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "응답 기록 확인. my·sub2 선행(이름 다름)",
-   "keys": [
-    "url:https://docs.google.com/forms/d/e/1FAIpQLSfJ_7k5ts7-hKTH0ez1r80A7jqwLo3A17dk6-BA_B57Gh-CWQ/viewform",
-    "title:2026년 경기도농수산진흥원 홍보 효과 설문조사"
-   ]
-  },
-  {
-   "no": 144,
-   "appliedAt": "2026-12-12",
-   "platform": "구글폼",
-   "title": "풍수해·지진재해보험 OX 퀴즈",
-   "prize": "편의점 모바일상품권 5,000원 상당 (1,000명)",
-   "deadline": "2026-12-12",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA/viewform",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "폼 제출 확인(OX 5문항)",
-   "keys": [
-    "url:https://docs.google.com/forms/d/e/1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA/viewform",
-    "title:풍수해·지진재해보험 OX 퀴즈"
-   ]
-  }
- ]
+  "generatedAt": "2026-12-12T09:15:00+09:00",
+  "today": "2026-12-12",
+  "source": "서브폰 3 장부",
+  "count": 143,
+  "summary": {
+    "total": 143,
+    "won": 0,
+    "lost": 0,
+    "wait": 143,
+    "withAnnounce": 73,
+    "announcePassed": 1
+  },
+  "byKey": {
+    "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:DgY3vtWD2ZP": {
+      "result": "대기",
+      "announcedAt": "2026-12-16"
+    },
+    "naverform:4lfOlQOSymb": {
+      "result": "대기",
+      "announcedAt": "2026-12-31"
+    },
+    "insta:DggUCfBJXA5": {
+      "result": "대기",
+      "announcedAt": "2026-12-31"
+    },
+    "insta:DggtU9IjWR5": {
+      "result": "대기",
+      "announcedAt": "2026-12-19"
+    },
+    "insta:DgZiF9GH6Jv": {
+      "result": "대기",
+      "announcedAt": "2026-12-18"
+    },
+    "insta:DgPN-05vQ5t": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "gform:1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "insta:Dgoq13CP3C4": {
+      "result": "대기",
+      "announcedAt": "2026-12-16"
+    },
+    "insta:DggoUvbI6Xc": {
+      "result": "대기",
+      "announcedAt": "2026-12-16"
+    },
+    "insta:DgbZA-4v-rl": {
+      "result": "대기",
+      "announcedAt": "2026-12-10"
+    },
+    "insta:Dgepm5ViuW0": {
+      "result": "대기",
+      "announcedAt": "2026-12-14"
+    },
+    "gform:1FAIpQLSfVcVA6Yd4877LqaArsSL-1pgCQaSXeMXyQk-kcSy-UgGfLXQ": {
+      "result": "대기",
+      "announcedAt": "2026-12-16"
+    },
+    "title:사이언스올 이용 만족도 조사 EVENT": {
+      "result": "대기",
+      "announcedAt": "2026-12-16"
+    },
+    "gform:1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:한국잡월드 누리집 만족도 조사": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:성평등가족부 대표 누리집 이용 만족도 조사": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:한국도로교통공단 대표홈페이지 고객만족도 설문조사": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:2026년 재정경제부 정책 MVP 국민투표": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:DgtLqv9z4v5": {
+      "result": "대기",
+      "announcedAt": "2026-12-18"
+    },
+    "title:청년안심주택 팔로워 8만 달성 기념 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-18"
+    },
+    "title:예산춘추 84호 독자 퀴즈": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:DgOV53Jlz1q": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:DgeHyp0SrPH": {
+      "result": "대기",
+      "announcedAt": "2027-01-04"
+    },
+    "gform:1FAIpQLScBOqnf3_QVhTB2RW36tQBqfKd-B5JpHhim1wuhuO6pfYnFVQ": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:DgZg5DAkrpZ": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:DgWFfbHhfmT": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:DgY3Lfnvq_k": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA": {
+      "result": "대기",
+      "announcedAt": "2026-12-16"
+    },
+    "gform:1FAIpQLSdDJ6G5o4CTGMZ3v6LUwUJxy-j00aia53tZBYPU5GaBe29pqg": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSey_btM-DP7u3s5T0sfP2WvnsE_k23tN0fKtJIqnqCCLwKI8w": {
+      "result": "대기",
+      "announcedAt": "2026-12-17"
+    },
+    "gform:1QKyUa6qIvrfTgdk289mspHsDKCBfnSE_YH9Do8dkhIE": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg": {
+      "result": "대기",
+      "announcedAt": "2026-12-18"
+    },
+    "gform:1FAIpQLSfFcv42jkpT_1tfNNpvexH_jhwuLymR94bBZ_iGCf9ujWDrNg": {
+      "result": "대기",
+      "announcedAt": "2026-12-24"
+    },
+    "gshort:E2SxQx3fVRn9ekYd8": {
+      "result": "대기",
+      "announcedAt": "2026-12-18"
+    },
+    "gform:1FAIpQLSdv4lQdy8oG8yG-vuWF4fk31CH6qLUVD8LUVFgVdosA3YqXag": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "gform:1FAIpQLSdgKVN4hNVPRMfwU3PfE-6q7w6nuqOGMFMlJgYesVGfIPpq5w": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:d1xj9jnsghsoar.cloudfront.net/": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSe4YsZx4wVsySdKvSNSplz4WDAitpbYPmt8EKlzOns1dnO_PQ": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSccDGBOyE_NB8Q4V3oL9c6XjnbDOzvliuI6ATa-hlvgTyZcYA": {
+      "result": "대기",
+      "announcedAt": "2026-12-18"
+    },
+    "gform:1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSf1EU5YdXhZWMXT_zQIxj8r6oDS4hhTT6un2yUAGxaL-x68Pw": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:instagram.com/p/DgooUTRPsk7": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "title:한국도로공사 캐릭터 순서 퍼즐 맞추기": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "url:instagram.com/p/DgriGkwnd_g": {
+      "result": "대기",
+      "announcedAt": "2026-12-15"
+    },
+    "title:기획예산처 돈워리 예산 퀴즈 13회차": {
+      "result": "대기",
+      "announcedAt": "2026-12-15"
+    },
+    "url:instagram.com/p/Dgt3bljmCaE": {
+      "result": "대기",
+      "announcedAt": "2026-12-28"
+    },
+    "title:한국사회보장정보원 도전 복지 골든벨": {
+      "result": "대기",
+      "announcedAt": "2026-12-28"
+    },
+    "gform:1FAIpQLSd3CkHAF15cXCJpJHoiZnv_5OtU9_x4gH2U2SEu5aIR3cnFTg": {
+      "result": "대기",
+      "announcedAt": "2026-12-22"
+    },
+    "gshort:MniwhQf654SNimp49": {
+      "result": "대기",
+      "announcedAt": "2026-12-22"
+    },
+    "title:K-SIGHT 수출 공급망 지도 오픈 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-22"
+    },
+    "gform:1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:광주환경공단 웹진 함께 green 광주 고객 만족도 조사": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:youtube.com/watch?v=HiCV9bDG4KU": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:NH농협 제철대첩 파이널 구독댓글 이벤트": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:DgglIgHS1ws": {
+      "result": "대기",
+      "announcedAt": "2026-12-15"
+    },
+    "gform:1FAIpQLSd53CLM1kxGODHakY8x7y28dt4mMB_IYvH8nvwdjrYENb6GHA": {
+      "result": "대기",
+      "announcedAt": "2026-12-15"
+    },
+    "title:경기도주거복지센터 SNS 만족도 조사 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-15"
+    },
+    "gform:1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:창원문화재단 웹진 문화누리 12월호 오픈북 퀴즈 이벤트": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:instagram.com/p/DgqxhlkB7Lf": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:2027년예산속숨은낱말을찾아라": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSc8goGBeKU0Do0lSobbFzdbzOATMFvZ33Hljf4N_ypTdrP1rg": {
+      "result": "대기",
+      "announcedAt": "2026-12-17"
+    },
+    "url:instagram.com/p/DgojxxQDwFQ": {
+      "result": "대기",
+      "announcedAt": "2026-12-17"
+    },
+    "title:국립부산과학관SNS만족도조사": {
+      "result": "대기",
+      "announcedAt": "2026-12-17"
+    },
+    "url:instagram.com/p/Dgd6QwkufdK": {
+      "result": "대기",
+      "announcedAt": "2026-12-17"
+    },
+    "title:국산포도어워즈": {
+      "result": "대기",
+      "announcedAt": "2026-12-17"
+    },
+    "gform:1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ": {
+      "result": "대기",
+      "announcedAt": "2026-12-24"
+    },
+    "title:사학연금홍보성과측정종합설문조사": {
+      "result": "대기",
+      "announcedAt": "2026-12-24"
+    },
+    "url:nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:2026년12월재정퀴즈": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:daegu.go.kr/front/quiz/responseQuiz.do?round=382": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:대구시금주의퀴즈제382회": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:인천의정소식166호독자이벤트": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "naverform:Cl5CfilmSpw": {
+      "result": "대기",
+      "announcedAt": "2026-12-14"
+    },
+    "url:form.naver.com/response/Cl5CfilmSpw": {
+      "result": "대기",
+      "announcedAt": "2026-12-14"
+    },
+    "url:smore.im/quiz/8VVNx5CyYO": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "youtube:HjIkzDzFFtM": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "youtube:MN7auLcJBds": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "youtube:tU3swmm48Og": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "youtube:HSFX_P2geEo": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "youtube:GxQlXTCjfAg": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "gform:1FAIpQLSfn35GeujBGo6MG_QqMnqxhhHplhuHbfoz8PpfzgiE2sZrvAQ": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "title:인천광역시의회 문화복지위원회 댓글 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "youtube:XSkRoDaYxH4": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "gform:1FAIpQLSccjxe44pPKT_ZPTT31S7DfLgw_xYExYhPem2ALJF8_pHsXoA": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "title:인천광역시의회 의회운영위원회 댓글 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "youtube:Q9rFIfzfOpU": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "gform:1FAIpQLScc4Y6yb81k4QpgmhGlsaBdlj0KiIDx-UOtRZ_wQUf4P1gctw": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "title:인천광역시의회 산업경제위원회 댓글 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "youtube:wKd2OXqvvMM": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "title:부산광역시의회 기획재경위원회 행정문화위원회 댓글 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "youtube:W8V1PT8aioc": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "title:부산광역시의회 복지환경위원회 건설교통위원회 댓글 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "youtube:EwS1T-48dCM": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "title:부산광역시의회 해양도시안전위원회 교육위원회 댓글 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "youtube:KrGLaHtwylI": {
+      "result": "대기",
+      "announcedAt": "2026-12-17"
+    },
+    "title:교보생명 퇴직연금 보증형 실적배당보험 퀴즈 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-17"
+    },
+    "youtube:Vp8AM8TC8bw": {
+      "result": "대기",
+      "announcedAt": "2026-12-14"
+    },
+    "title:한국발명진흥회 시청 소감 댓글 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-14"
+    },
+    "youtube:8m-FPPKd8gg": {
+      "result": "대기",
+      "announcedAt": "2026-12-31"
+    },
+    "title:NH농협카드 아시아오픈마라톤 권화운 댓글 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-31"
+    },
+    "url:https://docs.google.com/forms/d/e/1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw/viewform": {
+      "result": "대기",
+      "announcedAt": "2026-12-28"
+    },
+    "title:[TIME ETF] 연금 투자 고민, 연금 AGENT에게 털어놓기 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-28"
+    },
+    "url:https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:착한가격업소 및 홈페이지 이용자 만족도 설문조사": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:https://docs.google.com/forms/d/e/1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ/viewform": {
+      "result": "대기",
+      "announcedAt": "2026-12-18"
+    },
+    "title:2026 지역N문화 만족도 조사 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-18"
+    },
+    "url:https://docs.google.com/forms/d/e/1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA/viewform": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:2026 문화예술 홍보 서포터즈 「문화G기」 시민 만족도 조사": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:https://docs.google.com/forms/d/e/1FAIpQLSfJ_7k5ts7-hKTH0ez1r80A7jqwLo3A17dk6-BA_B57Gh-CWQ/viewform": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:2026년 경기도농수산진흥원 홍보 효과 설문조사": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:https://docs.google.com/forms/d/e/1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA/viewform": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:풍수해·지진재해보험 OX 퀴즈": {
+      "result": "대기",
+      "announcedAt": ""
+    }
+  },
+  "entries": [
+    {
+      "no": 1,
+      "appliedAt": "2026-12-09",
+      "platform": "지자체 웹진",
+      "title": "2026년 12월 청정하남 독자퀴즈",
+      "prize": "기프티콘 추첨(인원 미기재)",
+      "deadline": "2026-12-12",
+      "deadlineTime": "",
+      "url": "https://www.hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "정답 '어린이영어'(하남시 어린이영어도서관), 이름·휴대폰·동의 후 '등록되었습니다' 확인",
+      "keys": [
+        "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366"
+      ]
+    },
+    {
+      "no": 2,
+      "appliedAt": "2026-12-09",
+      "platform": "인스타그램",
+      "title": "교원라이프 상품명 초성퀴즈 이벤트",
+      "prize": "투썸플레이스 아메리카노 R (70명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgY3vtWD2ZP/",
+      "result": "대기",
+      "announcedAt": "2026-12-16",
+      "note": "힌트 'ㅌㅇ플랜' → 정답 '투어플랜' 댓글 게시 확인(댓글 2308→2309), 팔로우·좋아요 완료",
+      "keys": [
+        "insta:DgY3vtWD2ZP"
+      ]
+    },
+    {
+      "no": 3,
+      "appliedAt": "2026-12-09",
+      "platform": "네이버폼",
+      "title": "[KBCH] 12월 GMO 퀴즈 챌린지",
+      "prize": "메가커피 아메리카노 (30명)",
+      "deadline": "2026-12-16",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/4lfOlQOSymb",
+      "result": "대기",
+      "announcedAt": "2026-12-31",
+      "note": "정답 ① 균사체 ② 크리스퍼 유전자가위, 인스타 댓글 게시(댓글 454→455)·팔로우 유지, 폼 '답변이 제출되었습니다' 확인",
+      "keys": [
+        "naverform:4lfOlQOSymb",
+        "insta:DggUCfBJXA5"
+      ]
+    },
+    {
+      "no": 4,
+      "appliedAt": "2026-12-09",
+      "platform": "인스타그램",
+      "title": "진짜 희망길벗 로고 찾기 퀴즈 이벤트",
+      "prize": "메가커피 카페라떼 (30명)",
+      "deadline": "2026-12-16",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DggtU9IjWR5/",
+      "result": "대기",
+      "announcedAt": "2026-12-19",
+      "note": "정답 4번 댓글 게시 확인(댓글 837→838), kspokrace 팔로우·좋아요 완료, 태그 @jubi0514",
+      "keys": [
+        "insta:DggtU9IjWR5"
+      ]
+    },
+    {
+      "no": 5,
+      "appliedAt": "2026-12-09",
+      "platform": "인스타그램",
+      "title": "사이좋은 디지털 세상 디지털·AI 시민성 초성퀴즈 이벤트",
+      "prize": "교촌치킨 허니한마리 세트 (30명)",
+      "deadline": "2026-12-16",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgZiF9GH6Jv/",
+      "result": "대기",
+      "announcedAt": "2026-12-18",
+      "note": "정답 ①개인정보 보호 ②저작권 ③디지털 에티켓 댓글 게시 확인(댓글 1795→1796), digital7942_ 팔로우·좋아요, 태그 @juho_jang91",
+      "keys": [
+        "insta:DgZiF9GH6Jv"
+      ]
+    },
+    {
+      "no": 6,
+      "appliedAt": "2026-12-09",
+      "platform": "구글폼",
+      "title": "[질병관리청] 이달의 건강소식 퀴즈 이벤트(11월) 항생제 내성 예방",
+      "prize": "카페 기프티콘 (30명)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://forms.gle/ZqzUNYd1hJogpU8M7",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "정답 ④ 타인 항생제 복용하기, 인스타 댓글 게시 확인(1075→1076)·좋아요, 구글폼 '응답이 기록되었습니다' 확인",
+      "keys": [
+        "insta:DgPN-05vQ5t",
+        "gform:1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg"
+      ]
+    },
+    {
+      "no": 7,
+      "appliedAt": "2026-12-09",
+      "platform": "인스타그램",
+      "title": "[재정경제부] 국유재산 안전관리 퀴즈 댓글 이벤트",
+      "prize": "커피 쿠폰 (30명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Dgoq13CP3C4",
+      "result": "대기",
+      "announcedAt": "2026-12-16",
+      "note": "정답 '국유재산 안전관리' 댓글 게시 확인(댓글 1200→1201), mofekorea 팔로우·좋아요 완료",
+      "keys": [
+        "insta:Dgoq13CP3C4"
+      ]
+    },
+    {
+      "no": 8,
+      "appliedAt": "2026-12-09",
+      "platform": "인스타그램",
+      "title": "[법제처] 주요 업무 십자말풀이 댓글 이벤트",
+      "prize": "GS25 모바일상품권 5천원권 (20명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DggoUvbI6Xc/",
+      "result": "대기",
+      "announcedAt": "2026-12-16",
+      "note": "정답 세로1 AI법령검색·가로1 세계법제정보·가로2 형벌합리화, 댓글 게시 확인(1537→1538), moleg.go.kr 팔로우·좋아요",
+      "keys": [
+        "insta:DggoUvbI6Xc"
+      ]
+    },
+    {
+      "no": 9,
+      "appliedAt": "2026-12-09",
+      "platform": "인스타그램",
+      "title": "[한솔 노피곰] 400호점 달성 기념 축하 댓글 이벤트",
+      "prize": "메가커피 아이스 아메리카노 (40명)",
+      "deadline": "2026-12-09",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgbZA-4v-rl/",
+      "result": "대기",
+      "announcedAt": "2026-12-10",
+      "note": "축하 댓글 게시 확인(댓글 1458→1459), hansol_nopigom 팔로우·좋아요 완료, 당첨은 DM 개별 발표 / [2026-12-12] 인스타 DM·요청함 확인 — 당첨 DM 없음",
+      "keys": [
+        "insta:DgbZA-4v-rl"
+      ]
+    },
+    {
+      "no": 10,
+      "appliedAt": "2026-12-09",
+      "platform": "인스타그램",
+      "title": "[에어포트포커스] 울산공항 이미지 개수 맞히기 이벤트",
+      "prize": "네이버페이 5천원권 (10명)",
+      "deadline": "2026-12-09",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Dgepm5ViuW0/",
+      "result": "대기",
+      "announcedAt": "2026-12-14",
+      "note": "정답 1번·5번·7번(게시물 힌트 '3개') 댓글 게시 확인(2024→2025), airport.focus 팔로우·좋아요 완료",
+      "keys": [
+        "insta:Dgepm5ViuW0"
+      ]
+    },
+    {
+      "no": 11,
+      "appliedAt": "2026-12-09",
+      "platform": "구글폼",
+      "title": "[사이언스올] 2026 하반기 이용 만족도 조사 이벤트 (성인용)",
+      "prize": "네이버페이 2만원권(성실응답 10명)·5천원권(200명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfVcVA6Yd4877LqaArsSL-1pgCQaSXeMXyQk-kcSy-UgGfLXQ/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-16",
+      "note": "성인용 폼 5단계 제출 확인(응답 기록됨)",
+      "keys": [
+        "gform:1FAIpQLSfVcVA6Yd4877LqaArsSL-1pgCQaSXeMXyQk-kcSy-UgGfLXQ",
+        "title:사이언스올 이용 만족도 조사 EVENT"
+      ]
+    },
+    {
+      "no": 12,
+      "appliedAt": "2026-12-09",
+      "platform": "구글폼",
+      "title": "2026년 한국잡월드 누리집 만족도 조사",
+      "prize": "올리브영 모바일 상품권 2만원 (30명 추첨)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://forms.gle/MuyzeYMAJNfoFamU7",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "구글폼 5단계 제출 확인",
+      "keys": [
+        "gform:1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg",
+        "title:한국잡월드 누리집 만족도 조사"
+      ]
+    },
+    {
+      "no": 13,
+      "appliedAt": "2026-12-09",
+      "platform": "구글폼",
+      "title": "2026년도 성평등가족부 대표 누리집 이용 만족도 조사",
+      "prize": "커피·제과상품권 1만원권 상당 (300명 추첨)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "누리집 이벤트 페이지 링크로 구글폼 제출 확인",
+      "keys": [
+        "gform:1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ",
+        "title:성평등가족부 대표 누리집 이용 만족도 조사"
+      ]
+    },
+    {
+      "no": 14,
+      "appliedAt": "2026-12-09",
+      "platform": "자체사이트",
+      "title": "한국도로교통공단 대표홈페이지 고객만족도 설문조사",
+      "prize": "온누리상품권 1만원(참여자)·3만원(우수의견)",
+      "deadline": "2026-12-11",
+      "deadlineTime": "",
+      "url": "https://www.koroad.or.kr/common/survey.do?surveyId=5641905b-da02-4468-9de8-1135b433972a",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "10문항 설문 제출, 응답번호 17938, 경품 추첨 응모 체크",
+      "keys": [
+        "title:한국도로교통공단 대표홈페이지 고객만족도 설문조사"
+      ]
+    },
+    {
+      "no": 15,
+      "appliedAt": "2026-12-09",
+      "platform": "자체사이트",
+      "title": "2026년 재정경제부 정책 MVP 국민투표",
+      "prize": "정책과제 투표 참여 경품(공지 참고)",
+      "deadline": "2026-12-11",
+      "deadlineTime": "",
+      "url": "https://finance.opentest.kr/",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "정책과제 5개·지원과제 2개 선택 후 참여 완료 화면 확인",
+      "keys": [
+        "title:2026년 재정경제부 정책 MVP 국민투표"
+      ]
+    },
+    {
+      "no": 16,
+      "appliedAt": "2026-12-09",
+      "platform": "인스타그램",
+      "title": "청년안심주택 팔로워 8만 달성 기념 이벤트",
+      "prize": "네이버페이 3만원(1명)·2만원(4명)·1만원(8명)·아메리카노(67명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgtLqv9z4v5",
+      "result": "대기",
+      "announcedAt": "2026-12-18",
+      "note": "팔로우·좋아요·댓글 게시 확인(공유 버튼은 누르지 않음)",
+      "keys": [
+        "insta:DgtLqv9z4v5",
+        "title:청년안심주택 팔로워 8만 달성 기념 이벤트"
+      ]
+    },
+    {
+      "no": 17,
+      "appliedAt": "2026-12-09",
+      "platform": "이메일",
+      "title": "예산춘추 84호 독자 퀴즈 (재정퀴즈·초성퀴즈)",
+      "prize": "문화상품권 3만원권",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://nabo.go.kr/board/file/down.do?fid=33319749",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "정답 메일 제출 확인(재정퀴즈 ②10조원 이상·②6,000억원·③2.7%, 초성퀴즈 세계잉여금, 발송 완료)",
+      "keys": [
+        "title:예산춘추 84호 독자 퀴즈"
+      ]
+    },
+    {
+      "no": 18,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "KOFICE NOW 12월호 퀴즈 이벤트",
+      "prize": "배달의민족 1만원권(5명)·투썸플레이스 5천원권(10명)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "정답 남극 운석(주시드니한국문화원·보도자료 확인), 뉴스레터 구독 후 제출, 참여 감사 화면 확인",
+      "keys": [
+        "gform:1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg"
+      ]
+    },
+    {
+      "no": 19,
+      "appliedAt": "2026-12-10",
+      "platform": "인스타그램",
+      "title": "건강한 겨울간식 먹는법 댓글 이벤트(한국건강증진개발원)",
+      "prize": "GS25 모바일 상품권(공지 참고)",
+      "deadline": "2026-12-10",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgOV53Jlz1q/",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "팔로우·댓글 게시 확인",
+      "keys": [
+        "insta:DgOV53Jlz1q"
+      ]
+    },
+    {
+      "no": 20,
+      "appliedAt": "2026-12-10",
+      "platform": "인스타그램",
+      "title": "라움클린 연말맞이 GIVEAWAY",
+      "prize": "신세계상품권 10만원(2명)·배민 2만원(5명)·스타벅스 1만원(10명)",
+      "deadline": "2027-01-03",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgeHyp0SrPH/",
+      "result": "대기",
+      "announcedAt": "2027-01-04",
+      "note": "팔로우·좋아요·댓글 게시(지인 태그 1명)",
+      "keys": [
+        "insta:DgeHyp0SrPH"
+      ]
+    },
+    {
+      "no": 21,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "삼다소담 웹진 73호 구독 이벤트(제주특별자치도개발공사)",
+      "prize": "네이버페이 5만원(1명)·3만원(2명)·3천원(10명)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScBOqnf3_QVhTB2RW36tQBqfKd-B5JpHhim1wuhuO6pfYnFVQ/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "웹진 구독신청 완료 후 참여 폼 제출 확인",
+      "keys": [
+        "gform:1FAIpQLScBOqnf3_QVhTB2RW36tQBqfKd-B5JpHhim1wuhuO6pfYnFVQ"
+      ]
+    },
+    {
+      "no": 22,
+      "appliedAt": "2026-12-10",
+      "platform": "인스타그램",
+      "title": "경상남도 연말 감사 12월 댓글 이벤트",
+      "prize": "도미노피자 세트(1명)·메가MGC커피 고구마라떼(10명)",
+      "deadline": "2026-12-28",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgZg5DAkrpZ/",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "팔로우·좋아요·댓글 게시(지인 태그 1명)",
+      "keys": [
+        "insta:DgZg5DAkrpZ"
+      ]
+    },
+    {
+      "no": 23,
+      "appliedAt": "2026-12-10",
+      "platform": "인스타그램",
+      "title": "서울노동권익센터 일그램 1만 팔로워 축하 댓글 이벤트",
+      "prize": "커피 쿠폰(10명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgWFfbHhfmT/",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "팔로우·좋아요·축하 댓글 게시",
+      "keys": [
+        "insta:DgWFfbHhfmT"
+      ]
+    },
+    {
+      "no": 24,
+      "appliedAt": "2026-12-10",
+      "platform": "인스타그램",
+      "title": "제주국제자유도시개발센터 청년 국제포럼 이름 퀴즈(영리더스포럼)",
+      "prize": "편의점 기프티콘 5천원권(10명)",
+      "deadline": "2026-12-17",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgY3Lfnvq_k/",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "팔로우·좋아요·정답(영리더스포럼) 댓글 게시",
+      "keys": [
+        "insta:DgY3Lfnvq_k"
+      ]
+    },
+    {
+      "no": 25,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "국회방송 연말 감사 구독+댓글 이벤트",
+      "prize": "에어팟5(5명)·BBQ 황금올리브치킨(130명)·스타벅스 아메리카노(150명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-16",
+      "note": "유튜브 구독·이벤트 영상 댓글 게시 후 구독·댓글 인증샷 2장 업로드, 응답 기록 확인",
+      "keys": [
+        "gform:1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA"
+      ]
+    },
+    {
+      "no": 26,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "한국장학재단 유튜브 구독 이벤트",
+      "prize": "올리브영 1만원권(50명)",
+      "deadline": "2026-12-11",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdDJ6G5o4CTGMZ3v6LUwUJxy-j00aia53tZBYPU5GaBe29pqg/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "구독 인증샷 첨부·제출 확인",
+      "keys": [
+        "gform:1FAIpQLSdDJ6G5o4CTGMZ3v6LUwUJxy-j00aia53tZBYPU5GaBe29pqg"
+      ]
+    },
+    {
+      "no": 27,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "한국화학연구원 인스타그램 팔로워 1만 명 돌파 기념 설문 이벤트",
+      "prize": "올리브영 1만원권(30명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSey_btM-DP7u3s5T0sfP2WvnsE_k23tN0fKtJIqnqCCLwKI8w/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-17",
+      "note": "인스타 팔로우 인증샷 첨부·설문 제출 확인",
+      "keys": [
+        "gform:1FAIpQLSey_btM-DP7u3s5T0sfP2WvnsE_k23tN0fKtJIqnqCCLwKI8w"
+      ]
+    },
+    {
+      "no": 28,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "축산물품질평가원 홍보 만족도 조사 이벤트",
+      "prize": "투썸플레이스 5천원권(40명)",
+      "deadline": "2026-12-10",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/1QKyUa6qIvrfTgdk289mspHsDKCBfnSE_YH9Do8dkhIE/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "홍보 만족도 설문 제출 확인",
+      "keys": [
+        "gform:1QKyUa6qIvrfTgdk289mspHsDKCBfnSE_YH9Do8dkhIE"
+      ]
+    },
+    {
+      "no": 29,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "제주시 공식 SNS 채널 구독 이벤트",
+      "prize": "쿠팡이츠 3만원 상품권(50명)",
+      "deadline": "2026-12-17",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-18",
+      "note": "인스타 팔로우·유튜브 구독 인증샷 2장 첨부, 폼 제출 확인",
+      "keys": [
+        "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg"
+      ]
+    },
+    {
+      "no": 30,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "대구교육청 QUIZ EVENT (AI 평가플랫폼 이름 맞히기)",
+      "prize": "생딸기 프레지에 케이크(25명)",
+      "deadline": "2026-12-21",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfFcv42jkpT_1tfNNpvexH_jhwuLymR94bBZ_iGCf9ujWDrNg/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-24",
+      "note": "정답 뎁스(DEPTH), 인스타·유튜브 인증샷 2장 첨부, 폼 제출 확인",
+      "keys": [
+        "gform:1FAIpQLSfFcv42jkpT_1tfNNpvexH_jhwuLymR94bBZ_iGCf9ujWDrNg"
+      ]
+    },
+    {
+      "no": 31,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "노원구 2027년 새해 소망 댓글 이벤트",
+      "prize": "커피 교환권 5천원(250명)",
+      "deadline": "2026-12-16",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd2ab50veCTuf3-8SYUBzAz1A49ffgzQn5HGDUxULo2ZoqAMQ/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-18",
+      "note": "인스타 팔로우·좋아요·댓글 후 인증샷 2장 첨부, 폼 제출 확인",
+      "keys": [
+        "gshort:E2SxQx3fVRn9ekYd8"
+      ]
+    },
+    {
+      "no": 32,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "부평것들 유튜브 구독 & 응원 댓글 이벤트",
+      "prize": "네이버페이 2만원(10명)·1만원(20명)·투썸 아메리카노(60명)",
+      "deadline": "2026-12-16",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdv4lQdy8oG8yG-vuWF4fk31CH6qLUVD8LUVFgVdosA3YqXag/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "유튜브 구독·응원 댓글 후 캡처 1장 첨부, 폼 제출 확인",
+      "keys": [
+        "gform:1FAIpQLSdv4lQdy8oG8yG-vuWF4fk31CH6qLUVD8LUVFgVdosA3YqXag"
+      ]
+    },
+    {
+      "no": 33,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "맥심 윈터 모카라떼 만들기 참가 신청",
+      "prize": "윈터 모카라떼 만들기 키트(500명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgKVN4hNVPRMfwU3PfE-6q7w6nuqOGMFMlJgYesVGfIPpq5w/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "인스타그램 아이디·배송지 기재, @maxim_happy_recipe 팔로우 완료, 폼 제출 확인",
+      "keys": [
+        "gform:1FAIpQLSdgKVN4hNVPRMfwU3PfE-6q7w6nuqOGMFMlJgYesVGfIPpq5w"
+      ]
+    },
+    {
+      "no": 34,
+      "appliedAt": "2026-12-10",
+      "platform": "자체사이트",
+      "title": "2026년 울산문화관광재단 고객 만족도조사",
+      "prize": "커피 쿠폰 5천원(200명 추첨)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://d1xj9jnsghsoar.cloudfront.net/?addr=1",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "19문항 만족도(경험없음·보통 응답), '설문에 응해 주셔서 감사합니다' 제출 확인",
+      "keys": [
+        "url:d1xj9jnsghsoar.cloudfront.net/"
+      ]
+    },
+    {
+      "no": 35,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "[서울시설공단] 2026 서시공 어워드 시민투표",
+      "prize": "스타벅스 아메리카노(120명)",
+      "deadline": "2026-12-11",
+      "deadlineTime": "16:00",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSe4YsZx4wVsySdKvSNSplz4WDAitpbYPmt8EKlzOns1dnO_PQ/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "우수과제 2건 투표·인스타 아이디 기재, 폼 제출 확인, @seoulmoment 팔로우 완료",
+      "keys": [
+        "gform:1FAIpQLSe4YsZx4wVsySdKvSNSplz4WDAitpbYPmt8EKlzOns1dnO_PQ"
+      ]
+    },
+    {
+      "no": 36,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "2026년 민주평통 SNS 채널 만족도 조사",
+      "prize": "모바일 문화상품권 1만원(30명)",
+      "deadline": "2026-12-14",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSccDGBOyE_NB8Q4V3oL9c6XjnbDOzvliuI6ATa-hlvgTyZcYA/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-18",
+      "note": "블로그·페이스북·인스타 채널 만족도(보통 응답), 아이디 기재, 폼 제출 확인",
+      "keys": [
+        "gform:1FAIpQLSccDGBOyE_NB8Q4V3oL9c6XjnbDOzvliuI6ATa-hlvgTyZcYA"
+      ]
+    },
+    {
+      "no": 37,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "[영상물등급위원회] SNS 이용자 만족도 조사 이벤트",
+      "prize": "투썸 스초생 케이크(5명)·컬쳐랜드 모바일 문화상품권 2만원권(30명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "응답이 기록되었습니다 제출 확인, @kmrb_pr 인스타 팔로우 완료",
+      "keys": [
+        "gform:1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA"
+      ]
+    },
+    {
+      "no": 38,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "2026년 관광지식정보시스템 만족체감도 조사",
+      "prize": "올리브영 모바일 상품권 1만원권(100명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "이용 경험 없음으로 응답, 응답 기록 확인(별도 응모정보 문항 없음)",
+      "keys": [
+        "gform:1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ"
+      ]
+    },
+    {
+      "no": 39,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "2028 G20 정상회의 인천 유치 지지 온라인 서명운동",
+      "prize": "신세계 상품권 3만원(20명)·메가커피 아메리카노(200명)",
+      "deadline": "2026-12-31",
+      "deadlineTime": "23:59",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf1EU5YdXhZWMXT_zQIxj8r6oDS4hhTT6un2yUAGxaL-x68Pw/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "성명·거주지역 서명 폼, 폼 제출 확인",
+      "keys": [
+        "gform:1FAIpQLSf1EU5YdXhZWMXT_zQIxj8r6oDS4hhTT6un2yUAGxaL-x68Pw"
+      ]
+    },
+    {
+      "no": 40,
+      "appliedAt": "2026-12-10",
+      "platform": "인스타그램+구글폼",
+      "title": "[한국도로공사] 길통이와 차로차로 10주년 캐릭터 순서 퍼즐 맞추기 이벤트",
+      "prize": "10주년 미니키링 인형세트(100명)·캐릭터 키캡키링(100명)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgooUTRPsk7/",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "인스타 댓글 정답 'A-2, B-1, C-3' 게시(댓글 671→672 확인) + 프로필 링크 구글폼 제출 '응답이 기록되었습니다' 확인. 팔로우는 기존 팔로잉 상태.",
+      "keys": [
+        "url:instagram.com/p/DgooUTRPsk7",
+        "title:한국도로공사 캐릭터 순서 퍼즐 맞추기"
+      ]
+    },
+    {
+      "no": 41,
+      "appliedAt": "2026-12-10",
+      "platform": "인스타그램+구글폼",
+      "title": "[기획예산처] 돈워리 예산 퀴즈 13회차",
+      "prize": "5천원 상당 편의점 쿠폰(10명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgriGkwnd_g/",
+      "result": "대기",
+      "announcedAt": "2026-12-15",
+      "note": "인스타 댓글 '정답: 1번 누리' 게시(523) + 댓글 캡처 첨부해 구글폼 제출 '응답이 기록되었습니다' 확인. 팔로우 조건 없음.",
+      "keys": [
+        "url:instagram.com/p/DgriGkwnd_g",
+        "title:기획예산처 돈워리 예산 퀴즈 13회차"
+      ]
+    },
+    {
+      "no": 42,
+      "appliedAt": "2026-12-10",
+      "platform": "인스타그램(댓글)",
+      "title": "[한국사회보장정보원] 복지멤버십 캐릭터와 함께! 도전 복지 골든벨",
+      "prize": "투썸플레이스 아메리카노 모바일 교환권(40명)",
+      "deadline": "2026-12-22",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Dgt3bljmCaE/",
+      "result": "대기",
+      "announcedAt": "2026-12-28",
+      "note": "@ssiskorea 팔로우 + 댓글 '1번 1 / 2번 O / 3번 O' 게시(562→563 확인). 폼 없음(댓글만). 3문항 모두 게시물 퀴즈 이미지·힌트로 정답 확인.",
+      "keys": [
+        "url:instagram.com/p/Dgt3bljmCaE",
+        "title:한국사회보장정보원 도전 복지 골든벨"
+      ]
+    },
+    {
+      "no": 43,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "[한국무역보험공사] K-SIGHT '수출 공급망 지도' 오픈 이벤트 — 바이어 찾기 미션",
+      "prize": "커피 쿠폰 2만원 (50명 추첨)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://forms.gle/MniwhQf654SNimp49",
+      "result": "대기",
+      "announcedAt": "2026-12-22",
+      "note": "K-SIGHT Find Buyer System 로그인 없이 조회(중국·화장품 5건), 폼 제출 확인(응답이 기록되었습니다).",
+      "keys": [
+        "gform:1FAIpQLSd3CkHAF15cXCJpJHoiZnv_5OtU9_x4gH2U2SEu5aIR3cnFTg",
+        "gshort:MniwhQf654SNimp49",
+        "title:K-SIGHT 수출 공급망 지도 오픈 이벤트"
+      ]
+    },
+    {
+      "no": 44,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "[광주환경공단] 웹진 '함께 green 광주' 고객 만족도 조사",
+      "prize": "투썸플레이스 아메리카노 (100명 추첨)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "로그인 없이 열림, 폼 제출 확인(응답이 기록되었습니다).",
+      "keys": [
+        "gform:1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA",
+        "title:광주환경공단 웹진 함께 green 광주 고객 만족도 조사"
+      ]
+    },
+    {
+      "no": 45,
+      "appliedAt": "2026-12-10",
+      "platform": "유튜브(댓글)",
+      "title": "[NH농협중앙회] 제철대첩 파이널 구독댓글 이벤트 EP.12",
+      "prize": "이달의 과일 미니 (50명 추첨)",
+      "deadline": "2026-12-10",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=HiCV9bDG4KU",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "퀴즈 정답 '순무청' 댓글 게시 확인(@matzipnote1, 1초 전). 구독은 하지 않음.",
+      "keys": [
+        "url:youtube.com/watch?v=HiCV9bDG4KU",
+        "title:NH농협 제철대첩 파이널 구독댓글 이벤트"
+      ]
+    },
+    {
+      "no": 46,
+      "appliedAt": "2026-12-10",
+      "platform": "인스타그램+구글폼",
+      "title": "[경기도주거복지센터] SNS 만족도 조사 이벤트",
+      "prize": "투썸플레이스 아메리카노 (100명 추첨)",
+      "deadline": "2026-12-11",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgglIgHS1ws/",
+      "result": "대기",
+      "announcedAt": "2026-12-15",
+      "note": "계정 팔로우(신규)·좋아요·'참여완료' 댓글 게시 확인(댓글 수 1382→1383), 구글폼 제출 확인(응답이 기록되었습니다).",
+      "keys": [
+        "insta:DgglIgHS1ws",
+        "gform:1FAIpQLSd53CLM1kxGODHakY8x7y28dt4mMB_IYvH8nvwdjrYENb6GHA",
+        "title:경기도주거복지센터 SNS 만족도 조사 이벤트"
+      ]
+    },
+    {
+      "no": 47,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "[창원문화재단] 웹진 '문화누리' 12월호 오픈북 퀴즈 이벤트",
+      "prize": "커피 쿠폰 (5명 추첨)",
+      "deadline": "2026-12-15",
+      "deadlineTime": "17:00",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "로그인 없이 열림, 퀴즈 4문항 정답 제출, 폼 제출 확인(응답이 기록되었습니다).",
+      "keys": [
+        "gform:1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw",
+        "title:창원문화재단 웹진 문화누리 12월호 오픈북 퀴즈 이벤트"
+      ]
+    },
+    {
+      "no": 48,
+      "appliedAt": "2026-12-10",
+      "platform": "인스타그램",
+      "title": "2027년 예산 속 숨은 낱말을 찾아라! (재정경제부)",
+      "prize": "커피 쿠폰 (10명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgqxhlkB7Lf/",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "인스타 팔로우·게시물 좋아요 후 숨은 낱말 5개 댓글 게시(댓글수 949→950 확인). 폼 없음",
+      "keys": [
+        "url:instagram.com/p/DgqxhlkB7Lf",
+        "title:2027년예산속숨은낱말을찾아라"
+      ]
+    },
+    {
+      "no": 49,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "[12월] 국립부산과학관 SNS 만족도조사",
+      "prize": "투썸플레이스 스초생(3명)·BBQ 황금올리브치킨(7명)·이디야 아메리카노(40명) 총 50명",
+      "deadline": "2026-12-14",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc8goGBeKU0Do0lSobbFzdbzOATMFvZ33Hljf4N_ypTdrP1rg/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-17",
+      "note": "로그인 없이 열림, 설문 30문항 제출 확인(응답이 기록되었습니다). 인스타 @sciport_busan 팔로우·게시물 좋아요·응원 댓글(친구 소환) 게시 완료.",
+      "keys": [
+        "gform:1FAIpQLSc8goGBeKU0Do0lSobbFzdbzOATMFvZ33Hljf4N_ypTdrP1rg",
+        "url:instagram.com/p/DgojxxQDwFQ",
+        "title:국립부산과학관SNS만족도조사"
+      ]
+    },
+    {
+      "no": 50,
+      "appliedAt": "2026-12-10",
+      "platform": "인스타그램",
+      "title": "2026 국산 포도 어워즈 (한국포도협회)",
+      "prize": "요아정 그레이프베리 (추첨 20명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Dgd6QwkufdK/",
+      "result": "대기",
+      "announcedAt": "2026-12-17",
+      "note": "이벤트 요구로 팔로우·게시물 좋아요 후 최애 포도+이유 댓글 게시(댓글수 982→983 확인). 폼 없음. 당첨은 개별 DM 안내.",
+      "keys": [
+        "url:instagram.com/p/Dgd6QwkufdK",
+        "title:국산포도어워즈"
+      ]
+    },
+    {
+      "no": 51,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "2026년도 사학연금 홍보성과측정 종합 설문조사",
+      "prize": "투썸플레이스 아메리카노 R (300명 추첨)",
+      "deadline": "2026-12-16",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-24",
+      "note": "로그인 없이 열림, 일반국민 대상 5단계 설문 제출 확인(응답이 기록되었습니다).",
+      "keys": [
+        "gform:1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ",
+        "title:사학연금홍보성과측정종합설문조사"
+      ]
+    },
+    {
+      "no": 52,
+      "appliedAt": "2026-12-10",
+      "platform": "자체사이트",
+      "title": "2026년 12월 재정퀴즈 (유보통합 완성 목표 시점) - 국회예산정책처",
+      "prize": "모바일 문화상품권 (30명 추첨)",
+      "deadline": "2026-12-31",
+      "deadlineTime": "",
+      "url": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "로그인 없이 열림, 객관식 정답 제출 후 '응모가 완료되었습니다' 확인.",
+      "keys": [
+        "url:nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
+        "title:2026년12월재정퀴즈"
+      ]
+    },
+    {
+      "no": 53,
+      "appliedAt": "2026-12-10",
+      "platform": "자체사이트",
+      "title": "대구시 금주의 퀴즈 제382회 (인권주간) - 대구광역시",
+      "prize": "경품 (정답자 10명 추첨)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=382",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "로그인 없이 열림, 빈칸 퀴즈 정답 제출 후 '신청하신 내용이 등록되었습니다' 확인.",
+      "keys": [
+        "url:daegu.go.kr/front/quiz/responseQuiz.do?round=382",
+        "title:대구시금주의퀴즈제382회"
+      ]
+    },
+    {
+      "no": 54,
+      "appliedAt": "2026-12-10",
+      "platform": "자체사이트",
+      "title": "「인천의정소식」166호 독자 이벤트 - 의회 속 숨은 공간 찾기",
+      "prize": "기프티콘 (6명 추첨)",
+      "deadline": "2027-01-30",
+      "deadlineTime": "23:59",
+      "url": "https://www.icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "로그인 없이 열림, 장소 이름·역할 작성 제출 후 '퀴즈이벤트 신청되었습니다' 확인.",
+      "keys": [
+        "url:icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80",
+        "title:인천의정소식166호독자이벤트"
+      ]
+    },
+    {
+      "no": 55,
+      "appliedAt": "2026-12-10",
+      "platform": "자체사이트",
+      "title": "동래고을 365호 얼쑤동래퀴즈",
+      "prize": "협찬 상품 (우편 발송)",
+      "deadline": "2026-12-14",
+      "deadlineTime": "",
+      "url": "https://www.dongnae.go.kr/index.dongnae?cpath=&menuCd=DOM_000000104001009000",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "로그인 없이 열림, 응모 폼 제출 후 alert '응모 완료되었습니다' 확인",
+      "keys": [
+        "url:dongnae.go.kr/index.dongnae?cpath=&menuCd=DOM_000000104001009000",
+        "title:동래고을 365호 얼쑤동래퀴즈"
+      ]
+    },
+    {
+      "no": 56,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "[한국농어촌공사] 웹진 독자마당 11+12월호 퀴즈 이벤트",
+      "prize": "배달의민족 5만원권(2명)·투썸플레이스 5천원권(20명)",
+      "deadline": "2026-12-31",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdUftMmmyKYg91gt0LIFfMqTEkKqSernbE6g6I6WUxpnVBu0Q/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "웹진 event2의 '이벤트 참여하기' → 구글폼, 로그인 없이 열림. 정답 ② 옥구서부수리조합(11+12월호 road.html에 1908.12.8 전북 옥구 설립 명시). '응답이 기록되었습니다' 확인.",
+      "keys": [
+        "gform:1FAIpQLSdUftMmmyKYg91gt0LIFfMqTEkKqSernbE6g6I6WUxpnVBu0Q",
+        "url:ekr.or.kr/Kkrpub/webzine/2026/11+12/event2"
+      ]
+    },
+    {
+      "no": 57,
+      "appliedAt": "2026-12-10",
+      "platform": "자체사이트",
+      "title": "월간 <서울의회> 독자 이벤트 vol.290 낱말퀴즈",
+      "prize": "투썸플레이스 떠먹는 아박+아메리카노(10명)",
+      "deadline": "2026-12-30",
+      "deadlineTime": "",
+      "url": "https://webzine.smc.seoul.kr/2026/12/event.html",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "로그인 없이 열림. 정답 6개 모두 웹진 기사로 확인(02·05·05_02·03·09·10). 제출 뒤 alert '퀴즈 이벤트에 참여 완료 되었습니다.'",
+      "keys": [
+        "url:webzine.smc.seoul.kr/2026/12/event.html"
+      ]
+    },
+    {
+      "no": 58,
+      "appliedAt": "2026-12-10",
+      "platform": "자체사이트",
+      "title": "부산항만공사 BPA 웹진 vol.95 해범이·뿌뿌 찾기 퀴즈",
+      "prize": "소정의 경품(10명 추첨)",
+      "deadline": "2026-12-16",
+      "deadlineTime": "",
+      "url": "https://bpawebzine.com/join_event_vol95",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "로그인 없이 열림. 정답 ③(와이어로프로 부두 줄다리기 대회) — ①·②는 newspick_2_vol95 본문에 기술로 명시. '정상적으로 접수되었습니다' 확인.",
+      "keys": [
+        "url:bpawebzine.com/join_event_vol95"
+      ]
+    },
+    {
+      "no": 59,
+      "appliedAt": "2026-12-10",
+      "platform": "자체사이트",
+      "title": "방송통계포털 12월 방송통계 OX 퀴즈 이벤트",
+      "prize": "온라인 상품권 3만원(1명)·치킨 세트(3명)·커피(200명)",
+      "deadline": "2026-12-21",
+      "deadlineTime": "",
+      "url": "https://www.mediastat.or.kr/kor/event/EventPage.html",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "로그인 없이 열림. 정답 O(2024년 방송프로그램 수출 6.12억달러 > 수입 0.74억달러, 방송통계 대시보드 확인). 제출 뒤 '응모가 완료되었습니다' 확인.",
+      "keys": [
+        "url:mediastat.or.kr/kor/event/EventPage.html"
+      ]
+    },
+    {
+      "no": 60,
+      "appliedAt": "2026-12-10",
+      "platform": "이메일",
+      "title": "청정하남 12월호 독자퀴즈(낱말퍼즐) - 하남시",
+      "prize": "모바일 상품권(10명 추첨)",
+      "deadline": "2026-12-12",
+      "deadlineTime": "",
+      "url": "https://www.hanam.go.kr/cleanh/cleanhBbsNttWebView.do?key=4348&nttNo=3566",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "메일(hanamevent2026@naver.com)로 정답 제출 완료, Gmail 발송 확인. 정답 6개 모두 12월호 지면 기사로 확인(네트왓킹·민선9기·스마트쉘터·스마트·민원팀·한파쉼터)",
+      "keys": [
+        "url:hanam.go.kr/cleanh/cleanhBbsNttWebView.do?key=4348&nttNo=3566",
+        "title:청정하남 독자퀴즈 2026-12"
+      ]
+    },
+    {
+      "no": 61,
+      "appliedAt": "2026-12-10",
+      "platform": "인스타그램",
+      "title": "KIND SNS 채널 인지도·만족도 조사",
+      "prize": "네이버페이 5,000원 (100명 추첨)",
+      "deadline": "2026-12-11",
+      "url": "https://www.instagram.com/p/DghQtgiD5tG/",
+      "result": "대기",
+      "announcedAt": "2026-12-16",
+      "note": "인스타 게시물 → 프로필 링크트리(linktr.ee/kindkr.adm) → Google Form 제출('응답이 기록되었습니다'). 인스타 팔로우(기존)·좋아요·댓글 완료. 유튜브/블로그 채널 구독은 미완(선택).",
+      "keys": [
+        "url:instagram.com/p/DghQtgiD5tG",
+        "title:KIND SNS 채널 인지도 및 만족도조사 2026H2"
+      ]
+    },
+    {
+      "no": 62,
+      "appliedAt": "2026-12-10",
+      "platform": "인스타그램",
+      "title": "비발디파크 연말 계획 댓글 이벤트",
+      "prize": "뚜레쥬르 '케이크 속에 순우유' (10명 추첨)",
+      "deadline": "2026-12-13",
+      "url": "https://www.instagram.com/p/DghFtpdTuxQ/",
+      "result": "대기",
+      "announcedAt": "2026-12-21",
+      "note": "요구대로 @vivaldipark.ski_ocean 팔로우(신규·회수 예정 2026-12-21)+좋아요+연말 계획 댓글 작성. 댓글 수 2740→2741 확인.",
+      "keys": [
+        "url:instagram.com/p/DghFtpdTuxQ",
+        "title:비발디파크 연말 계획 댓글 이벤트 2026-12"
+      ]
+    },
+    {
+      "no": 63,
+      "appliedAt": "2026-12-10",
+      "platform": "인스타그램",
+      "title": "더현대 대구 크리스마스 댓글 이벤트(소원 남기기)",
+      "prize": "H.Point 5만P (5명 추첨)",
+      "deadline": "2026-12-31",
+      "url": "https://www.instagram.com/p/DfbGrFFk_FN/",
+      "result": "대기",
+      "announcedAt": "2027-01-05",
+      "note": "요구대로 @thehyundai_daegu 팔로우(신규·회수 예정 2027-01-05)+좋아요+크리스마스 소원 댓글 작성. 게시물에 matzipnote1 댓글 표시로 확인.",
+      "keys": [
+        "url:instagram.com/p/DfbGrFFk_FN",
+        "title:더현대 대구 크리스마스 댓글 이벤트 2026"
+      ]
+    },
+    {
+      "no": 64,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "「파주출판문화정보산업단지 기본계획 수립 및 타당성조사」 설문조사 - 경기도·파주시",
+      "prize": "커피 쿠폰 선착순 650명",
+      "deadline": "2026-12-31",
+      "deadlineTime": "",
+      "url": "https://forms.gle/dHzG9Rn2CEpEG6dP7",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "로그인 없이 구글폼 제출 완료('응답이 기록되었습니다'). 유형 '시민', 거주 파주시 외(경상남도 진주시), 35~39세·남. 출판도시 방문 경험 없음으로 응답(미방문 경로 질문은 건너뜀).",
+      "keys": [
+        "url:forms.gle/dHzG9Rn2CEpEG6dP7",
+        "url:docs.google.com/forms/d/e/1FAIpQLSeEYrrZ_2rwYu4po2arQzzebjNNelo8KTmN0jok4DdItQEhtg"
+      ]
+    },
+    {
+      "no": 65,
+      "appliedAt": "2026-12-10",
+      "platform": "구글폼",
+      "title": "2026년 한국잡월드 누리집 이용 만족도 조사",
+      "prize": "올리브영 모바일상품권 2만원 (30명 추첨)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://forms.gle/MuyzeYMAJNfoFamU7",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "로그인 없이 구글폼 4페이지 제출 완료(감사 인사 확인). 회원 아님·거의 방문하지 않음·경로 '기타(이벤트 안내 링크)'로 응답, 주관식은 '방문 경험이 적어 의견을 드리기 어렵습니다'로 기재. 일반사항 '그 외 기타지역/일반인/30대/남'.",
+      "keys": [
+        "url:forms.gle/MuyzeYMAJNfoFamU7",
+        "url:docs.google.com/forms/d/e/1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg"
+      ]
+    },
+    {
+      "no": 66,
+      "appliedAt": "2026-12-10",
+      "platform": "자체웹폼",
+      "title": "한국여성정책연구원 성인지통계 12월 퀴즈",
+      "prize": "문화상품권 (30명 추첨)",
+      "deadline": "2026-12-31",
+      "deadlineTime": "",
+      "url": "https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html",
+      "result": "대기",
+      "announcedAt": "2027-01-14",
+      "note": "로그인 없이 2문항 퀴즈 제출 완료(결과 페이지 '참여해 주셔서 감사합니다' 확인). 1문항 '특정직/51.7'(인포그래픽 26-11 실측: 정무직 12.7·일반직 40.7·특정직 51.7·별정직 35.6, 지방 특정직 57.9로 최고), 2문항 GII OX는 O(HDR 2023 GII 0.038·193개국 12위). 발표는 '매달 2째주 목요일' 기준 다음 회차.",
+      "keys": [
+        "url:gsis.kwdi.re.kr/gsis/kr/event/EventView.html",
+        "title:성인지통계 12월 퀴즈"
+      ]
+    },
+    {
+      "no": 67,
+      "appliedAt": "2026-12-10",
+      "platform": "네이버폼",
+      "title": "발명특허웹진 Vol.499 OX 퀴즈 이벤트",
+      "prize": "신세계상품권 1만원 (4명 추첨)",
+      "deadline": "2026-12-15",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/GDesoNMFXyw",
+      "result": "대기",
+      "announcedAt": "2026-12-24",
+      "note": "webzine.kipa.org/web/vol499의 '참여하기'가 naver.me/x8koW9Il → form.naver.com 응답 URL로 열려 로그인 없이 제출 완료('제출되었습니다' 확인). 정답 X(도마뱀붙이는 접착제가 아니라 반데르발스 힘으로 벽을 오름). 발표 12/24 및 500호 웹진 게재.",
+      "keys": [
+        "url:webzine.kipa.org/web/vol499",
+        "url:form.naver.com/response/GDesoNMFXyw",
+        "url:naver.me/x8koW9Il"
+      ]
+    },
+    {
+      "no": 68,
+      "appliedAt": "2026-12-10",
+      "platform": "네이버폼",
+      "title": "내 곁에 국민연금 2026년 하반기호 OX 퀴즈",
+      "prize": "커피 기프티콘 (15명 추첨)",
+      "deadline": "2026-12-25",
+      "deadlineTime": "23:30",
+      "url": "https://form.naver.com/response/GPydxAZDVPH",
+      "result": "대기",
+      "announcedAt": "2026-12-31",
+      "note": "npswebzine.kr/html/vol206/event-03.php의 참여하기가 네이버폼으로 열려 로그인 없이 제출 완료('답변이 제출되었습니다' 확인). 3문항 모두 O — 2027년 생애 첫 연금보험료 첫 1개월분(4만1천원) 지원, 2027년 군복무 크레딧 실제 복무기간 전체 인정, 치매안심재산관리서비스 설명 일치(모두 206호 본문 확인). 구독 여부 '미구독'으로 응답.",
+      "keys": [
+        "url:npswebzine.kr/html/vol206/event-03.php",
+        "url:form.naver.com/response/GPydxAZDVPH"
+      ]
+    },
+    {
+      "no": 69,
+      "appliedAt": "2026-12-10",
+      "platform": "네이버폼",
+      "title": "내 곁에 국민연금 2026년 하반기호 초성 퀴즈",
+      "prize": "커피 기프티콘 (15명 추첨)",
+      "deadline": "2026-12-25",
+      "deadlineTime": "23:30",
+      "url": "https://form.naver.com/response/85CTF0wqK8r",
+      "result": "대기",
+      "announcedAt": "2026-12-31",
+      "note": "npswebzine.kr/html/vol206/event-02.php의 참여하기가 네이버폼으로 열려 로그인 없이 제출 완료('답변이 제출되었습니다' 확인). 정답 '치매안심재산관리서비스'(초성 ㅊㅁㅇㅅㅈㅅㄱㄹㅅㅂㅅ 11자와 일치, 206호 NPS 키워드 돋보기 본문 확인). 구독 여부 '미구독'으로 응답.",
+      "keys": [
+        "url:npswebzine.kr/html/vol206/event-02.php",
+        "url:form.naver.com/response/85CTF0wqK8r"
+      ]
+    },
+    {
+      "no": 70,
+      "appliedAt": "2026-12-10",
+      "platform": "네이버폼",
+      "title": "국가인권위원회 이주인권 퀴즈",
+      "prize": "보조배터리·텀블러 10명",
+      "deadline": "2026-12-10",
+      "deadlineTime": "23:30",
+      "url": "https://form.naver.com/response/Cl5CfilmSpw",
+      "result": "대기",
+      "announcedAt": "2026-12-14",
+      "note": "로그인 없이 열림 · 폼 제출 확인('답변이 제출되었습니다' / '이벤트에 참여해 주셔서 감사합니다'). 초성퀴즈 정답 이주민. 다만 같은 폼·같은 인적사항으로 서브폰 2가 2026-12-10 11:26에 이미 제출 기록(no.126) — 1인 1회 중복 응모 위험, 되돌릴 수 없음.",
+      "keys": [
+        "naverform:Cl5CfilmSpw",
+        "url:form.naver.com/response/Cl5CfilmSpw"
+      ]
+    },
+    {
+      "no": 71,
+      "appliedAt": "2026-12-10",
+      "platform": "자체웹폼",
+      "title": "연제퀴즈 371호 — 거제권역 공공도서관 빈칸 맞히기",
+      "prize": "우편 발송 상품 (미정)",
+      "deadline": "2026-12-10",
+      "deadlineTime": "",
+      "url": "https://yeonje.go.kr/inews/quiz.do?mId=0904000000",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "로그인 없이 제출 완료('정상적으로 응모 되었습니다' alert 확인). 정답 '도서관'(거제권역 공공도서관, 2030년 개관 목표 — 연제구 보도자료로 확인). 우편 발송지 기재. 발표는 다음 호(372호).",
+      "keys": [
+        "url:yeonje.go.kr/inews/quiz.do",
+        "title:연제퀴즈 371호"
+      ]
+    },
+    {
+      "no": 72,
+      "appliedAt": "2026-12-10",
+      "platform": "네이버폼",
+      "title": "식품이력 퀴즈 이벤트 '이력제품 찾아보자'",
+      "prize": "아이스 아메리카노 모바일 쿠폰 (100명 추첨)",
+      "deadline": "2026-12-14",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/HrPu3fyxJx1",
+      "result": "대기",
+      "announcedAt": "2026-12-18",
+      "note": "tfood.go.kr 공지의 응모 링크(naver.me/F93CBfZg)가 네이버폼으로 열려 로그인 없이 제출 완료. 정답 ① 948012220271031 — 공지 힌트의 체중조절용조제식 이력번호와 일치. 발표 12/18.",
+      "keys": [
+        "url:tfood.go.kr/tfweb/ncs/ncs104View.do?boardSeq=29966",
+        "url:form.naver.com/response/HrPu3fyxJx1",
+        "url:naver.me/F93CBfZg"
+      ]
+    },
+    {
+      "no": 73,
+      "appliedAt": "2026-12-10",
+      "platform": "자체웹폼",
+      "title": "2026년 양천구를 빛낸 10대 뉴스 투표",
+      "prize": "모바일 상품권 (200명 추첨)",
+      "deadline": "2026-12-15",
+      "deadlineTime": "00:00",
+      "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/poll/PollUserFForm.do?plIdx=PL00000282",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "로그인 없이 제출 완료('정상 처리 되었습니다' alert 확인). 거주동 '기타'(타지역), 30대·남성, 뉴스 5개 선택, 문자알림 미신청, 개인정보 동의. 당첨자는 문자로 개별 통지.",
+      "keys": [
+        "url:yangcheon.go.kr/site/yangcheon/ex/poll/PollUserFForm.do?plIdx=PL00000282",
+        "title:양천구 10대 뉴스 투표 2026"
+      ]
+    },
+    {
+      "no": 74,
+      "appliedAt": "2026-12-10",
+      "platform": "자체웹폼",
+      "title": "2026년 12월 재정퀴즈 (유보통합 완성 목표 시점)",
+      "prize": "모바일 커피쿠폰 (정답자 추첨)",
+      "deadline": "2026-12-31",
+      "deadlineTime": "",
+      "url": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "로그인 없이 제출 완료('응모가 완료되었습니다' alert 확인). 정답 ③ 2030년 — NABO 나보포커스 제178호·아주경제 보도 및 교육부 2026년 8월 하반기 업무계획(2026→2030 조정)으로 확인. 이름·연락처 등록.",
+      "keys": [
+        "url:nabo.go.kr/ko/fiscalQuiz/quiz.do",
+        "title:재정퀴즈 2026년 12월 유보통합"
+      ]
+    },
+    {
+      "no": 75,
+      "appliedAt": "2026-12-10",
+      "platform": "네이버폼",
+      "title": "2026년 2차 한국원자력환경공단 누리집 만족도 조사",
+      "prize": "투썸플레이스 아메리카노 기프티콘 (100명 추첨)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "23:59",
+      "url": "https://form.naver.com/response/F4WAPuqiNFq",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "공단 공지의 응모 링크(naver.me/58qKhGaL)가 네이버폼으로 열려 로그인 없이 제출 완료('답변이 제출되었습니다' 확인). 기간 12/07 10:00~12/19 00:00. 30대·연1회 이상 방문·PC·방문목적 기타(공지사항·이벤트 확인)·알림마당>공지사항, 만족도 문항은 모두 '보통', 주관식은 비움.",
+      "keys": [
+        "url:form.naver.com/response/F4WAPuqiNFq",
+        "url:naver.me/58qKhGaL",
+        "url:korad.or.kr/korad/board/view.do?board_idx=1332752"
+      ]
+    },
+    {
+      "no": 76,
+      "appliedAt": "2026-12-11",
+      "platform": "smore",
+      "title": "AI 민주정부 OX 퀴즈",
+      "prize": "네이버페이 상품권 1만원 (30명 추첨)",
+      "deadline": "2026-12-15",
+      "deadlineTime": "23:59",
+      "url": "https://smore.im/quiz/8VVNx5CyYO",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "로그인 없이 OX퀴즈 15문항 풀이 후 제출 · '이벤트 참여가 완료되었습니다' 확인",
+      "keys": [
+        "url:smore.im/quiz/8VVNx5CyYO",
+        "title:AI 민주정부 OX 퀴즈"
+      ]
+    },
+    {
+      "no": 77,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026년 양산시시설관리공단 홍보 만족도 조사 실시",
+      "prize": "기프티콘 1만원 (10명 추첨)",
+      "deadline": "2026-12-11",
+      "deadlineTime": "22:00",
+      "url": "https://form.naver.com/response/70X87Gtiutk",
+      "announcedAt": "",
+      "note": "로그인 없이 6단계 설문 제출 완료('답변이 제출되었습니다' 확인). 공단 시설·홍보 채널 이용 경험이 없어 인지도·이용 문항은 '잘 모른다/이용하지 않음/기타(해당 없음)', 만족도는 '보통'으로 응답.",
+      "keys": [
+        "url:form.naver.com/response/70X87Gtiutk",
+        "title:양산시시설관리공단 홍보 만족도"
+      ],
+      "result": "대기"
+    },
+    {
+      "no": 78,
+      "appliedAt": "2026-12-11",
+      "platform": "자체웹폼",
+      "title": "2026 안전운전통합민원 고객만족도 설문조사",
+      "prize": "디지털 온누리상품권 1만원 (75명) + 우수 의견 3만원 (5명)",
+      "deadline": "2026-12-11",
+      "deadlineTime": "",
+      "url": "https://www.koroad.or.kr/common/survey.do?surveyId=933c6939-9fd5-495b-869f-cd2c70deeffd",
+      "announcedAt": "",
+      "note": "로그인 없이 설문 제출 완료(접수번호 24342 확인). 30대·스마트폰/태블릿·이용 서비스는 '기타(이용 경험 없음)', 만족도 문항은 '보통', 개선 의견 주관식 작성.",
+      "keys": [
+        "url:koroad.or.kr/common/survey.do?surveyId=933c6939-9fd5-495b-869f-cd2c70deeffd",
+        "title:안전운전통합민원 고객만족도"
+      ],
+      "result": "대기"
+    },
+    {
+      "no": 79,
+      "appliedAt": "2026-12-11",
+      "platform": "구글폼",
+      "title": "2026 쌀력고사 | 듣기평가 이벤트",
+      "prize": "네이버페이 5,000원 (1,000명 추첨)",
+      "deadline": "2026-12-14",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform",
+      "announcedAt": "2026-12-17",
+      "note": "로그인 없이 4문항 제출 완료('응시 완료' 확인). 정답 ②/④/④/한국쌀산업연합회.",
+      "keys": [
+        "url:docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform",
+        "title:2026 쌀력고사 듣기평가"
+      ],
+      "result": "대기"
+    },
+    {
+      "no": 80,
+      "appliedAt": "2026-12-11",
+      "platform": "구글폼",
+      "title": "2026년 관광지식정보시스템 만족체감도 조사",
+      "prize": "올리브영 모바일 상품권 1만원 (100명 추첨)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ/viewform",
+      "announcedAt": "",
+      "note": "로그인 없이 제출 완료('응답이 기록되었습니다' 확인). 2026년 시스템 이용 경험 문항은 '아니오'로 응답.",
+      "keys": [
+        "url:docs.google.com/forms/d/e/1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ/viewform",
+        "title:관광지식정보시스템 만족체감도"
+      ],
+      "result": "대기"
+    },
+    {
+      "no": 81,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026년 국립환경과학원 대표홈페이지 서비스 만족도 조사",
+      "prize": "모바일 기프티콘 (50명 추첨)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/AzVRgpv7cus",
+      "announcedAt": "",
+      "note": "로그인 없이 6단계 설문 제출 완료('답변이 제출되었습니다' 확인). 방문 경로 '인터넷 뉴스·기사'·'처음 방문'·'최신 알림정보 확인', 항목별 만족도 '보통', 닉네임 문항은 별칭 기재.",
+      "keys": [
+        "url:form.naver.com/response/AzVRgpv7cus",
+        "title:국립환경과학원 대표홈페이지 만족도"
+      ],
+      "result": "대기"
+    },
+    {
+      "no": 82,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "한국문화예술교육진흥원 대표누리집 만족도 조사 EVENT",
+      "prize": "네이버페이 포인트 1만원 (100명 추첨)",
+      "deadline": "2026-12-15",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/J6X1JvxcA6",
+      "announcedAt": "",
+      "note": "로그인 없이 5단계 설문 제출 완료('답변이 제출되었습니다' 확인). 30대·직업 기타(엔지니어), 방문 경로 '포털 검색'·'연 1회 이상'·'공지 확인', 만족도 모두 '보통', 개선 의견 작성.",
+      "keys": [
+        "url:form.naver.com/response/J6X1JvxcA6",
+        "url:naver.me/GhwFpP8X",
+        "title:한국문화예술교육진흥원 대표누리집 만족도"
+      ],
+      "result": "대기"
+    },
+    {
+      "no": 83,
+      "appliedAt": "2026-12-11",
+      "platform": "구글폼",
+      "title": "2026년도 부산항 10대 성과 대국민 투표",
+      "prize": "커피 쿠폰 (100명 추첨)",
+      "deadline": "2026-12-16",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q/viewform",
+      "announcedAt": "2026-12-21",
+      "note": "로그인 없이 제출 완료('응답이 기록되었습니다' 확인). 15개 후보 중 3개(물동량 기록·친환경 전환·피지컬 AI 항만) 선택, 휴대폰번호 입력.",
+      "keys": [
+        "url:docs.google.com/forms/d/e/1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q/viewform",
+        "url:m.site.naver.com/2mstw",
+        "title:부산항 10대 성과 투표"
+      ],
+      "result": "대기"
+    },
+    {
+      "no": 84,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "대덕라이프 2026년 12월호(263호) 십자말풀이 정답입력",
+      "prize": "모바일 기프티콘 (추첨 인원 미표기)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "23:30",
+      "url": "https://form.naver.com/response/6bPFs7yGQOI",
+      "announcedAt": "",
+      "note": "로그인 없이 정답 10개 제출 완료('답변이 제출되었습니다' 확인). 가로 눈꽃·연말정산·붕어빵·들말두레소리·곶감 / 세로 눈사람·지정석·어린이·보건소·감탄사.",
+      "keys": [
+        "url:form.naver.com/response/6bPFs7yGQOI",
+        "title:대덕라이프 십자말풀이"
+      ],
+      "result": "대기"
+    },
+    {
+      "no": 85,
+      "appliedAt": "2026-12-11",
+      "platform": "인스타그램",
+      "title": "전통시장육성재단 청년상인 응원댓글 이벤트",
+      "prize": "투썸플레이스 오벌 티라미수 쁘띠 (50명)",
+      "deadline": "2026-12-21",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgoXKjnE-TC/",
+      "result": "대기",
+      "announcedAt": "2027-01-04",
+      "note": "인스타 @matzipnote1 팔로우·좋아요·응원 댓글 완료(댓글 980→981), 폼 없음",
+      "keys": [
+        "insta:DgoXKjnE-TC",
+        "title:청년상인 응원댓글 이벤트"
+      ]
+    },
+    {
+      "no": 86,
+      "appliedAt": "2026-12-11",
+      "platform": "인스타그램",
+      "title": "뿌뿌 크리스마스 선물 이벤트",
+      "prize": "뿌뿌 클리커 (10명)",
+      "deadline": "2026-12-14",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgqwFP0CFcD/",
+      "result": "대기",
+      "announcedAt": "2026-12-15",
+      "note": "인스타 @matzipnote1 팔로우·좋아요·댓글('뿌뿌') 완료 — 게시물에 내 댓글 표시 확인, 폼 없음",
+      "keys": [
+        "insta:DgqwFP0CFcD",
+        "title:뿌뿌 크리스마스 선물 이벤트"
+      ]
+    },
+    {
+      "no": 87,
+      "appliedAt": "2026-12-11",
+      "platform": "인스타그램",
+      "title": "경남청년 12월 소통왕 댓글 이벤트",
+      "prize": "배달의민족 상품권 5,000원 (40명)",
+      "deadline": "2026-12-31",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/gsnd_youth/p/DgtqtsRktqo/",
+      "result": "대기",
+      "announcedAt": "2027-01-05",
+      "note": "인스타 @matzipnote1 팔로우(기존)·좋아요·12월 게시물 댓글 완료(댓글 34→35), 폼 없음",
+      "keys": [
+        "insta:DgtqtsRktqo",
+        "insta:DgZsbAekvE8",
+        "title:경남청년 12월 소통왕 댓글 이벤트"
+      ]
+    },
+    {
+      "no": 88,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026년 스마트 양평톡톡 만족도 조사",
+      "prize": "메가MGC커피 아메리카노(레이더 표기 50명 추첨, 폼 안내 우수 답변 30명×3만원 상당)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/CUle9X7sxYG",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "네이버 로그인 없이 열린 응답 폼. 12단계 설문 제출 확인('답변이 제출되었습니다')",
+      "keys": [
+        "naverform:CUle9X7sxYG",
+        "title:스마트 양평톡톡 만족도 조사"
+      ]
+    },
+    {
+      "no": 89,
+      "appliedAt": "2026-12-11",
+      "platform": "자체웹폼",
+      "title": "2026년 국립수산과학원 홈페이지 이용자 만족도 설문조사",
+      "prize": "모바일 상품권 35명 추첨",
+      "deadline": "2026-12-11",
+      "deadlineTime": "18:00",
+      "url": "https://www.nifs.go.kr/qestnar/actionQestnarAgree.do?QUSTNR_ID=00007",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "개인정보 동의 후 자체 설문 제출 확인(감사 인사 alert)",
+      "keys": [
+        "url:https://www.nifs.go.kr/qestnar/actionQestnarAgree.do?QUSTNR_ID=00007",
+        "title:국립수산과학원 홈페이지 이용자 만족도"
+      ]
+    },
+    {
+      "no": 90,
+      "appliedAt": "2026-12-11",
+      "platform": "구글폼",
+      "title": "2026 지역N문화 만족도 조사 이벤트",
+      "prize": "카톡 선물하기 3만원×10명 + 이디야 아메리카노×100명",
+      "deadline": "2026-12-16",
+      "deadlineTime": "",
+      "url": "https://forms.gle/muEPYC9Xp81wTVfB8",
+      "result": "대기",
+      "announcedAt": "2026-12-18",
+      "note": "폼 제출 확인(참여해 주셔서 감사합니다), 로그인 없이 열림",
+      "keys": [
+        "url:https://forms.gle/muEPYC9Xp81wTVfB8",
+        "title:2026 지역N문화 만족도 조사 이벤트"
+      ]
+    },
+    {
+      "no": 92,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026년 12월호 서초구 통계 퀴즈",
+      "prize": "커피 기프티콘(인원 미공지)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/85YnVNpouhk",
+      "result": "대기",
+      "announcedAt": "2026-12-21",
+      "note": "네이버 로그인 없이 제출 완료, OX 2문항",
+      "keys": [
+        "naverform:85YnVNpouhk",
+        "title:2026년 12월호 서초구 통계 퀴즈"
+      ]
+    },
+    {
+      "no": 93,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "[비짓부산] 올 겨울, 나에게 필요한 부산처방은? 이벤트",
+      "prize": "부산 온기 꾸러미(부기 파우치 등 5종)×150명",
+      "deadline": "2027-01-04",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/1I1QjQVzdER",
+      "result": "대기",
+      "announcedAt": "2027-01-07",
+      "note": "네이버 로그인 없이 제출 완료(답변이 제출되었습니다), 배송지 입력형",
+      "keys": [
+        "naverform:1I1QjQVzdER",
+        "title:[비짓부산] 올 겨울, 나에게 필요한 부산처방은? 이벤트"
+      ]
+    },
+    {
+      "no": 94,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "한국마사회 12월 건전ON 영상 댓글 이벤트",
+      "prize": "배달의민족 5만원(8명)·BBQ 치킨(32명)·스타벅스 아메리카노(64명), 총 104명",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://naver.me/Fc6Of0YP",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "유튜브 수상작 2편([1번] 경마장 법도, [2번] 건전경마 ON 레이스)에 감상평·응원 댓글 게시 후 네이버폼 제출 확인('답변이 제출되었습니다'). 폼은 로그인 없이 열림. 당첨은 12월 말 개별 연락.",
+      "keys": [
+        "url:naver.me/Fc6Of0YP",
+        "youtube:2NJ3XNLea40",
+        "youtube:8_kivAEuTaU",
+        "title:한국마사회 12월 건전ON 영상 댓글 이벤트"
+      ]
+    },
+    {
+      "no": 95,
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "국회방송 ⌜연말 감사 댓글 이벤트⌟",
+      "prize": "Apple 에어팟 5(5명)·BBQ 황금올리브치킨+콜라(130명)·스타벅스 아메리카노(150명), 총 285명",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://youtube.com/shorts/KFPNSkuFnIk",
+      "result": "대기",
+      "announcedAt": "2026-12-16",
+      "note": "유튜브 채널 구독 후 이벤트 게시물에 응원·감사 댓글 게시. 구독 화면·댓글 화면 캡처 2장을 구글폼에 첨부해 제출 확인('응답이 기록되었습니다'). 당첨자는 유튜브 커뮤니티 공지.",
+      "keys": [
+        "youtube:KFPNSkuFnIk",
+        "gform:1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA",
+        "title:국회방송 연말 감사 댓글 이벤트"
+      ]
+    },
+    {
+      "no": 96,
+      "appliedAt": "2026-12-11",
+      "platform": "인스타그램",
+      "title": "서울갤러리 연말 SNS 이벤트 (산타에게 받고 싶은 선물)",
+      "prize": "메가커피 HOT 아메리카노 교환권 (50명)",
+      "deadline": "2026-12-11",
+      "deadlineTime": "24:00",
+      "url": "https://www.instagram.com/p/DgY7eg1mkmk/",
+      "result": "대기",
+      "announcedAt": "2026-12-16",
+      "note": "댓글 12-04 선행(같은 계정), 팔로우 12-11 완료",
+      "keys": [
+        "insta:DgY7eg1mkmk",
+        "title:산타에게 받고 싶은 선물 댓글로 커피 받자 이벤트!!"
+      ]
+    },
+    {
+      "no": 97,
+      "appliedAt": "2026-12-11",
+      "platform": "인스타그램",
+      "title": "PEACE TRIP 1편 고향의 봄 응원 댓글 이벤트",
+      "prize": "편의점 모바일 상품권 1만원 (50명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgoF26aIYe7/",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "좋아요·응원 댓글 완료(폼 없음)",
+      "keys": [
+        "insta:DgoF26aIYe7",
+        "title:PEACE TRIP 1편 고향의 봄 응원 댓글 이벤트"
+      ]
+    },
+    {
+      "no": 98,
+      "appliedAt": "2026-12-11",
+      "platform": "인스타그램",
+      "title": "국민연금공단 성탄절 소원 네 글자 이벤트",
+      "prize": "공차 브라운슈가 쥬얼리 밀크티 L (40명)",
+      "deadline": "2026-12-15",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgrJK6_IJe3/",
+      "result": "대기",
+      "announcedAt": "2026-12-17",
+      "note": "좋아요·소원 댓글 완료(폼 없음)",
+      "keys": [
+        "insta:DgrJK6_IJe3",
+        "title:성탄절 소원 네 글자로 쓰고 공차 밀크티 타자 이벤트!!"
+      ]
+    },
+    {
+      "no": 99,
+      "appliedAt": "2026-12-11",
+      "platform": "인스타그램",
+      "title": "메디쥬얼리 올겨울 피부 선물 선택 댓글",
+      "prize": "시카 크림 50ml (30명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgbRGLEE4Rp/",
+      "result": "대기",
+      "announcedAt": "2026-12-14",
+      "note": "팔로우·좋아요·저장·댓글 완료(폼 없음)",
+      "keys": [
+        "insta:DgbRGLEE4Rp",
+        "title:올겨울 피부 선물 선택 댓글"
+      ]
+    },
+    {
+      "no": 100,
+      "appliedAt": "2026-12-11",
+      "platform": "인스타그램",
+      "title": "2026 셀프시상식 댓글 이벤트 (청년정책사용설명서)",
+      "prize": "커피 모바일쿠폰 2만원권 (10명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Dgevlq8ExNo/",
+      "result": "대기",
+      "announcedAt": "2026-12-18",
+      "note": "좋아요·상 이름 댓글 완료(폼 없음)",
+      "keys": [
+        "insta:Dgevlq8ExNo",
+        "title:2026 셀프시상식 댓글"
+      ]
+    },
+    {
+      "no": 101,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026년 <KIMST INSIGHT> 4차 만족도 조사",
+      "prize": "커피 기프티콘 1만원 (200명)",
+      "deadline": "2026-12-11",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/KW7mvLRJEp2",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 퀴즈 포함, 1페이지 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/KW7mvLRJEp2",
+        "title:2026년 <KIMST INSIGHT> 4차 만족도 조사"
+      ]
+    },
+    {
+      "no": 102,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026년 강북구 캐릭터 선호도 조사",
+      "prize": "모바일 상품권 1만원권 (150명)",
+      "deadline": "2026-12-11",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/EJiIF4QygiX",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/EJiIF4QygiX",
+        "title:2026년 강북구 캐릭터 선호도 조사"
+      ]
+    },
+    {
+      "no": 103,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026년 광산구 SNS 채널 만족도 조사",
+      "prize": "배달앱 모바일쿠폰 1만원권 (100명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/FaJ2txDa0Ob",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/FaJ2txDa0Ob",
+        "title:2026년 광산구 SNS 채널 만족도 조사"
+      ]
+    },
+    {
+      "no": 104,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026년 양평군 군정홍보 선호도 및 실태조사",
+      "prize": "모바일 편의점 상품권 1만원권 (200명)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/AXwqcHBrOdW",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) sub1·sub2 선행(이름 다름) · 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/AXwqcHBrOdW",
+        "title:2026년 양평군 군정홍보 선호도 및 실태조사"
+      ]
+    },
+    {
+      "no": 105,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026년 농지은행 인지도 및 홍보 만족도 조사",
+      "prize": "모바일 쿠폰 1만원 (최대 300명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/7vukTIu6qqA",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 2페이지 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/7vukTIu6qqA",
+        "title:2026년 농지은행 인지도 및 홍보 만족도 조사"
+      ]
+    },
+    {
+      "no": 106,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026년 강북구 유튜브·SNS 만족도 조사",
+      "prize": "모바일 상품권 1만원권 (200명)",
+      "deadline": "2026-12-14",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/CYiHuJ1pbYW",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 3페이지 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/CYiHuJ1pbYW",
+        "title:2026년 강북구 유튜브·SNS 만족도 조사"
+      ]
+    },
+    {
+      "no": 107,
+      "appliedAt": "2026-12-11",
+      "platform": "구글폼",
+      "title": "2026년도 성평등가족부 대표 누리집 이용 만족도 조사",
+      "prize": "커피·제과상품권 1만원권 (300명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://forms.gle/qBqAYrDdLrEm7ANK9",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries·sub1·sub2 선행(이름 다름) · 응답 기록 확인",
+      "keys": [
+        "url:https://forms.gle/qBqAYrDdLrEm7ANK9",
+        "title:2026년도 성평등가족부 대표 누리집 이용 만족도 조사"
+      ]
+    },
+    {
+      "no": 108,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "[조세심판원] 2026년 우수심판례 대국민 투표 이벤트",
+      "prize": "네이버페이 1만원(100명)·교보문고 5만원(10명)",
+      "deadline": "2026-12-17",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/Ab8mFY6c0tH",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) sub1·sub2 선행(이름 다름) · 선정이유 100자 이상 작성, 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/Ab8mFY6c0tH",
+        "title:[조세심판원] 2026년 우수심판례 대국민 투표 이벤트"
+      ]
+    },
+    {
+      "no": 109,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "건강도시 릴레이 이벤트 마음건강 4행시 챌린지",
+      "prize": "건강 간식 기프티콘 (200명)",
+      "deadline": "2026-12-12",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/2nksVwSEKBu",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries·sub1 선행(이름 다름) · 4행시 작성, 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/2nksVwSEKBu",
+        "title:건강도시 릴레이 이벤트 마음건강 4행시 챌린지"
+      ]
+    },
+    {
+      "no": 110,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026년 국민체육진흥공단 SNS 만족도 조사",
+      "prize": "아이스 아메리카노 기프티콘 (100명)",
+      "deadline": "2026-12-11",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/9rzNXA8oObD",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/9rzNXA8oObD",
+        "title:2026년 국민체육진흥공단 SNS 만족도 조사"
+      ]
+    },
+    {
+      "no": 111,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2027년 백호돌이 캘린더 나눔 이벤트",
+      "prize": "2027년 백호돌이 달력 (100명)",
+      "deadline": "2026-12-17",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/9ltwdyDFt3U",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 배송지 입력, 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/9ltwdyDFt3U",
+        "title:2027년 백호돌이 캘린더 나눔 이벤트"
+      ]
+    },
+    {
+      "no": 112,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026 괴산군 SNS를 빛낸 최고의 콘텐츠를 뽑아라",
+      "prize": "모바일 기프티콘 5,000원 상당 (100명)",
+      "deadline": "2026-12-14",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/LHr6TKmacam",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries·sub2 선행(이름 다름) · 투표형 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/LHr6TKmacam",
+        "title:2026 괴산군 SNS를 빛낸 최고의 콘텐츠를 뽑아라"
+      ]
+    },
+    {
+      "no": 113,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026 서울역사박물관 SNS 만족도 조사 이벤트",
+      "prize": "기프티콘 추첨(당첨 인원 미공지)",
+      "deadline": "2026-12-14",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/IfCtMkjYoPs",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 2페이지 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/IfCtMkjYoPs",
+        "title:2026 서울역사박물관 SNS 만족도 조사 이벤트"
+      ]
+    },
+    {
+      "no": 114,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "국가유산돌봄 SNS 만족도조사 EVENT",
+      "prize": "교촌치킨 반마리(간장+레드) (15명)",
+      "deadline": "2026-12-22",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/IZ8cP0959uD",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 2페이지 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/IZ8cP0959uD",
+        "title:국가유산돌봄 SNS 만족도조사 EVENT"
+      ]
+    },
+    {
+      "no": 115,
+      "appliedAt": "2026-12-11",
+      "platform": "구글폼",
+      "title": "[TIME ETF] 연금 투자 고민, 연금 AGENT에게 털어놓기 이벤트",
+      "prize": "투썸플레이스 따뜻한 아메리카노R (200명)",
+      "deadline": "2026-12-15",
+      "deadlineTime": "",
+      "url": "https://forms.gle/jsUQuu1idkzYGz3A8",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 응답 기록 확인",
+      "keys": [
+        "url:https://forms.gle/jsUQuu1idkzYGz3A8",
+        "title:[TIME ETF] 연금 투자 고민 이벤트"
+      ]
+    },
+    {
+      "no": 116,
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "인천광역시의회 행정안전위원회 댓글 이벤트 — 평범한 하루는 어떻게 지켜질까요?",
+      "prize": "다이소 모바일 금액권 1만원(3명)·메가커피 HOT 아메리카노(20명)",
+      "deadline": "2026-12-21",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=HjIkzDzFFtM",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "구독·좋아요 후 정답 '든든' 감상 댓글, 구글폼 제출 확인",
+      "keys": [
+        "youtube:HjIkzDzFFtM",
+        "gform:1FAIpQLSenBiX4e2B1dVW0Sv1YER2_c1PRNPDV4VqTDUBMoA29yA1miA",
+        "title:인천광역시의회 행정안전위원회 댓글 이벤트"
+      ]
+    },
+    {
+      "no": 117,
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "인천광역시의회 도시건설위원회 댓글 이벤트 — 우리가 살아갈 인천은 어떤 모습이어야 할까요?",
+      "prize": "마스터치 모바일 금액권 1만원(3명)·메가커피 HOT 아메리카노(20명)",
+      "deadline": "2026-12-21",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=MN7auLcJBds",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "구독·좋아요 후 정답 '균형' 감상 댓글, 구글폼 제출 확인",
+      "keys": [
+        "youtube:MN7auLcJBds",
+        "gform:1FAIpQLScA2v3-H2CpNCklpr2abxPHWzNfaI7cXjb5FMgcu17af_yDhA",
+        "title:인천광역시의회 도시건설위원회 댓글 이벤트"
+      ]
+    },
+    {
+      "no": 118,
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "인천광역시의회 교육위원회 댓글 이벤트 — 한 아이의 오늘은 어떤 내일이 될까요?",
+      "prize": "크리스피크림 도넛 오리지널글레이즈드 세트(3명)·메가커피 HOT 아메리카노(20명)",
+      "deadline": "2026-12-21",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=tU3swmm48Og",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "구독·좋아요 후 정답 '배움' 감상 댓글, 구글폼 제출 확인",
+      "keys": [
+        "youtube:tU3swmm48Og",
+        "gform:1FAIpQLSezrWRzMWiOJlL1028IrykwuchciRkLipHhKfU-nSdJ_1F2uw",
+        "title:인천광역시의회 교육위원회 댓글 이벤트"
+      ]
+    },
+    {
+      "no": 119,
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "인천광역시의회 환경교통위원회 댓글 이벤트 — 더 빠른 도시와 더 푸른 도시",
+      "prize": "배달의민족 모바일상품권 1만원(3명)·메가커피 HOT 아메리카노(20명)",
+      "deadline": "2026-12-21",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=HSFX_P2geEo",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "구독·좋아요 후 정답 '내일' 감상 댓글, 구글폼 제출 확인",
+      "keys": [
+        "youtube:HSFX_P2geEo",
+        "gform:1FAIpQLSfBtAD-FsUDFuBVIrRMJsAisj3cnTQWTijaFQieVQv3bn7iFw",
+        "title:인천광역시의회 환경교통위원회 댓글 이벤트"
+      ]
+    },
+    {
+      "no": 120,
+      "appliedAt": "2026-12-11",
+      "platform": "인스타그램",
+      "title": "국민체력100 '2027년 나의 새해 목표' 댓글 이벤트",
+      "prize": "올리브영 모바일상품권 1만원 (10명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Dgg2YERjw8a/",
+      "result": "대기",
+      "announcedAt": "2026-12-16",
+      "note": "인스타 @national_fitness_award 팔로우+건강 목표 댓글. 화면에서 '지금' 댓글 확인",
+      "keys": [
+        "insta:Dgg2YERjw8a",
+        "title:국민체력100 2027 새해 목표"
+      ]
+    },
+    {
+      "no": 121,
+      "appliedAt": "2026-12-11",
+      "platform": "인스타그램",
+      "title": "강원랜드 KLACC '요즘 나의 하루를 이모지로' 댓글 이벤트",
+      "prize": "네이버페이 포인트 1만원권 (10명)",
+      "deadline": "2026-12-15",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Dgt4uogkxvI/",
+      "result": "대기",
+      "announcedAt": "2026-12-18",
+      "note": "인스타 @kangwonland_klacc 팔로우+좋아요+이모지 댓글. 댓글 '지금' 확인",
+      "keys": [
+        "insta:Dgt4uogkxvI",
+        "title:KLACC 하루 이모지"
+      ]
+    },
+    {
+      "no": 122,
+      "appliedAt": "2026-12-11",
+      "platform": "인스타그램",
+      "title": "반다이남코코리아 3만 팔로워 달성 감사 이벤트",
+      "prize": "멤버십 포인트 5,000P (30명)",
+      "deadline": "2026-12-14",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Dgoae3Mkj-U/",
+      "result": "대기",
+      "announcedAt": "2026-12-17",
+      "note": "팔로우+좋아요+축하·콘텐츠 댓글. 당첨 시에만 멤버십 가입 필요",
+      "keys": [
+        "insta:Dgoae3Mkj-U",
+        "title:반다이남코코리아 3만 팔로워"
+      ]
+    },
+    {
+      "no": 123,
+      "appliedAt": "2026-12-11",
+      "platform": "인스타그램",
+      "title": "고용노동부 '내 기분이 좋아지는 일' 댓글 이벤트",
+      "prize": "공차 딸기 쥬얼리 요구르트 크러쉬 L (10명)",
+      "deadline": "2026-12-14",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgoVMrCPdel/",
+      "result": "대기",
+      "announcedAt": "2026-12-16",
+      "note": "인스타 @moel.tomorrow 팔로우 필수+댓글. 발표는 개별 DM",
+      "keys": [
+        "insta:DgoVMrCPdel",
+        "title:고용노동부 내 기분이 좋아지는 일"
+      ]
+    },
+    {
+      "no": 124,
+      "appliedAt": "2026-12-11",
+      "platform": "인스타그램",
+      "title": "행복얼라이언스 행복퀴즈 — 12월 14일 허그데이",
+      "prize": "CU 모바일 상품권 5천원권 (인원 미공개)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Dgopanhzvfo/",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "정답 댓글만(팔로우 조건 없음). 발표는 개별 DM, 날짜 미공지",
+      "keys": [
+        "insta:Dgopanhzvfo",
+        "title:행복얼라이언스 허그데이"
+      ]
+    },
+    {
+      "no": 125,
+      "appliedAt": "2026-12-11",
+      "platform": "인스타그램",
+      "title": "KCC글라스 한국품질만족지수 4관왕 기념 퀴즈 이벤트",
+      "prize": "투썸 아메리카노 기프티콘 (20명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgocrbvkvtJ/",
+      "result": "대기",
+      "announcedAt": "2026-12-21",
+      "note": "팔로우+좋아요+정답(①17년 ②10년) 댓글. 당첨 시 네이버폼으로 연락처 제출",
+      "keys": [
+        "insta:DgocrbvkvtJ",
+        "title:KCC글라스 4관왕 퀴즈"
+      ]
+    },
+    {
+      "no": 126,
+      "appliedAt": "2026-12-11",
+      "platform": "인스타그램",
+      "title": "2026 멕시카나 어워드 — 최애 치킨 댓글 투표",
+      "prize": "투표 1위 치킨 e쿠폰 (100명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgyVB3xzuVE/",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "팔로우+후보 4종 중 한 가지 댓글 투표. 게시물당 1회만 참여",
+      "keys": [
+        "insta:DgyVB3xzuVE",
+        "title:멕시카나 어워드"
+      ]
+    },
+    {
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "인천광역시의회 문화복지위원회 댓글 이벤트 — 우리는 어떤 도시에서 살고 싶을까요?",
+      "prize": "네이버페이 포인트 1만원(3명)·메가커피 HOT 아메리카노(20명)",
+      "deadline": "2026-12-21",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=GxQlXTCjfAg",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "구독 유지·좋아요 후 정답 '웃음' 감상 댓글 게시(공시혁), 구글폼 제출 확인. 정답은 영상 1:11 '모두가 살고싶은 도시를 만드는!' 화면으로 확인",
+      "keys": [
+        "youtube:GxQlXTCjfAg",
+        "gform:1FAIpQLSfn35GeujBGo6MG_QqMnqxhhHplhuHbfoz8PpfzgiE2sZrvAQ",
+        "title:인천광역시의회 문화복지위원회 댓글 이벤트"
+      ],
+      "no": 127
+    },
+    {
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "인천광역시의회 의회운영위원회 댓글 이벤트 — 시민의 목소리는 어떻게 의회에 닿을까요?",
+      "prize": "올리브영 모바일상품권(3명)·메가커피 HOT 아메리카노(20명)",
+      "deadline": "2026-12-21",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=XSkRoDaYxH4",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "구독 유지·좋아요 후 정답 '신뢰' 감상 댓글 게시, 구글폼 제출 확인. 정답은 영상 1:08 '원칙 위에 신뢰를 세우는 의정' 카드로 확인",
+      "keys": [
+        "youtube:XSkRoDaYxH4",
+        "gform:1FAIpQLSccjxe44pPKT_ZPTT31S7DfLgw_xYExYhPem2ALJF8_pHsXoA",
+        "title:인천광역시의회 의회운영위원회 댓글 이벤트"
+      ],
+      "no": 128
+    },
+    {
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "인천광역시의회 산업경제위원회 댓글 이벤트 — 인천의 성장은 어디에서 시작될까요?",
+      "prize": "CU 모바일상품권 1만원(3명)·메가커피 HOT 아메리카노(20명)",
+      "deadline": "2026-12-21",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=Q9rFIfzfOpU",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "구독 유지·좋아요 후 정답 '가능성' 감상 댓글 게시, 구글폼 제출 확인. 정답은 영상 0:31 '이들의 가능성을 응원해' 화면으로 확인",
+      "keys": [
+        "youtube:Q9rFIfzfOpU",
+        "gform:1FAIpQLScc4Y6yb81k4QpgmhGlsaBdlj0KiIDx-UOtRZ_wQUf4P1gctw",
+        "title:인천광역시의회 산업경제위원회 댓글 이벤트"
+      ],
+      "no": 129
+    },
+    {
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "부산광역시의회 상임위원회 플레이리스트 이벤트 — 기획재경위원회 × 행정문화위원회",
+      "prize": "메가커피 기프티콘 1만원권(20명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=wKd2OXqvvMM",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "기존 구독·좋아요 후 퀴즈 정답 '① 부산시의회'와 시청 후기 댓글 게시(폼 없음, 댓글로 추첨)",
+      "keys": [
+        "youtube:wKd2OXqvvMM",
+        "title:부산광역시의회 기획재경위원회 행정문화위원회 댓글 이벤트"
+      ],
+      "no": 130
+    },
+    {
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "부산광역시의회 상임위원회 플레이리스트 이벤트 — 복지환경위원회 × 건설교통위원회",
+      "prize": "메가커피 기프티콘 1만원권(20명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=W8V1PT8aioc",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "기존 구독·좋아요 후 퀴즈 정답 '② 정례회'와 시청 후기 댓글 게시(폼 없음)",
+      "keys": [
+        "youtube:W8V1PT8aioc",
+        "title:부산광역시의회 복지환경위원회 건설교통위원회 댓글 이벤트"
+      ],
+      "no": 131
+    },
+    {
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "부산광역시의회 상임위원회 플레이리스트 이벤트 — 해양도시안전위원회 × 교육위원회",
+      "prize": "메가커피 기프티콘 1만원권(20명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=EwS1T-48dCM",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "기존 구독·좋아요 후 퀴즈 정답 '① 행정사무감사'와 시청 후기 댓글 게시(폼 없음)",
+      "keys": [
+        "youtube:EwS1T-48dCM",
+        "title:부산광역시의회 해양도시안전위원회 교육위원회 댓글 이벤트"
+      ],
+      "no": 132
+    },
+    {
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "교보생명 퇴직연금 보증형 실적배당보험 출시 기념 퀴즈 이벤트",
+      "prize": "투썸플레이스 아메리카노(HOT) 모바일 쿠폰(100명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=KrGLaHtwylI",
+      "result": "대기",
+      "announcedAt": "2026-12-17",
+      "note": "기존 구독·좋아요 후 정답 '② 20년' 댓글 게시(폼 없음)",
+      "keys": [
+        "youtube:KrGLaHtwylI",
+        "title:교보생명 퇴직연금 보증형 실적배당보험 퀴즈 이벤트"
+      ],
+      "no": 133
+    },
+    {
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "한국발명진흥회 소상공인 IP 창출 지원사업 영상 시청 소감 이벤트",
+      "prize": "네이버페이 포인트 1만원(10명)",
+      "deadline": "2026-12-11",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=Vp8AM8TC8bw",
+      "result": "대기",
+      "announcedAt": "2026-12-14",
+      "note": "기존 구독·좋아요 후 시청 소감 댓글 게시(폼 없음, 커뮤니티 공지 발표)",
+      "keys": [
+        "youtube:Vp8AM8TC8bw",
+        "title:한국발명진흥회 시청 소감 댓글 이벤트"
+      ],
+      "no": 134
+    },
+    {
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "NH농협카드 아시아오픈마라톤 X 권화운 댓글 이벤트",
+      "prize": "스타벅스 아이스 아메리카노(R)(100명)",
+      "deadline": "2026-12-24",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=8m-FPPKd8gg",
+      "result": "대기",
+      "announcedAt": "2026-12-31",
+      "note": "기존 구독·좋아요 유지, 공시혁 계정 댓글 12-10 게시 확인 — 게시물당 1회 규칙으로 재댓글 없음(폼 없음, 개별 안내)",
+      "keys": [
+        "youtube:8m-FPPKd8gg",
+        "title:NH농협카드 아시아오픈마라톤 권화운 댓글 이벤트"
+      ],
+      "no": 135
+    },
+    {
+      "appliedAt": "2026-12-12",
+      "platform": "유튜브",
+      "title": "이마트 '시식하고 가세요2 EP.3' 나만의 음식 조합 레시피 댓글 이벤트",
+      "prize": "이마티콘 3만원권(10명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=tGHdGJSvezg",
+      "result": "대기",
+      "announcedAt": "2026-12-18",
+      "note": "신규 구독·좋아요 후 레시피 댓글 게시(폼 없음, 발표 12-18 공지)",
+      "keys": [
+        "youtube:tGHdGJSvezg",
+        "title:나만의 음식 조합 레시피 댓글"
+      ],
+      "no": 136
+    },
+    {
+      "appliedAt": "2026-12-12",
+      "platform": "유튜브",
+      "title": "골프존 2026 차이나 오픈 기대평 댓글 이벤트",
+      "prize": "커피상품권 1만원권(10명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=STttak8vLHw",
+      "result": "대기",
+      "announcedAt": "2026-12-18",
+      "note": "기대평 댓글 게시(구독·좋아요 조건 없어 구독 안 함, 발표 12-18 당첨 댓글 대댓글)",
+      "keys": [
+        "youtube:STttak8vLHw",
+        "title:골프존 차이나 오픈 기대평 댓글"
+      ],
+      "no": 137
+    },
+    {
+      "appliedAt": "2026-12-12",
+      "platform": "유튜브",
+      "title": "승가원 캐릭터 세 번째 생일 축하 댓글 이벤트",
+      "prize": "케이크(10명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/shorts/kr-0xLZgb1w",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "신규 구독 후 정답 '피우리, 이루리'+생일 축하 댓글 게시(폼 없음, 발표일 미기재)",
+      "keys": [
+        "yt:kr-0xLZgb1w",
+        "title:캐릭터 세 번째 생일 축하 댓글"
+      ],
+      "no": 138
+    },
+    {
+      "no": 139,
+      "appliedAt": "2026-12-12",
+      "platform": "구글폼",
+      "title": "[TIME ETF] 연금 투자 고민, 연금 AGENT에게 털어놓기 이벤트",
+      "prize": "투썸플레이스 아메리카노 (200명)",
+      "deadline": "2026-12-15",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-28",
+      "note": "응답 기록 확인. 당첨 발표 12-28",
+      "keys": [
+        "url:https://docs.google.com/forms/d/e/1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw/viewform",
+        "title:[TIME ETF] 연금 투자 고민, 연금 AGENT에게 털어놓기 이벤트"
+      ]
+    },
+    {
+      "no": 140,
+      "appliedAt": "2026-12-12",
+      "platform": "구글폼",
+      "title": "착한가격업소 및 홈페이지 이용자 만족도 설문조사",
+      "prize": "모바일 아이스크림 1만원(3명)·편의점 5천원 등 (103명)",
+      "deadline": "2026-12-16",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "응답 기록 확인. my 선행(이름 다름)",
+      "keys": [
+        "url:https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform",
+        "title:착한가격업소 및 홈페이지 이용자 만족도 설문조사"
+      ]
+    },
+    {
+      "no": 141,
+      "appliedAt": "2026-12-12",
+      "platform": "구글폼",
+      "title": "2026 지역N문화 만족도 조사 이벤트",
+      "prize": "경품 공지 참고 (110명 추첨)",
+      "deadline": "2026-12-16",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-18",
+      "note": "응답 확인. 발표 12-18. my 선행(이름 다름)",
+      "keys": [
+        "url:https://docs.google.com/forms/d/e/1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ/viewform",
+        "title:2026 지역N문화 만족도 조사 이벤트"
+      ]
+    },
+    {
+      "no": 142,
+      "appliedAt": "2026-12-12",
+      "platform": "구글폼",
+      "title": "2026 문화예술 홍보 서포터즈 「문화G기」 시민 만족도 조사",
+      "prize": "스타벅스 커피쿠폰 1만원 (40명)",
+      "deadline": "2026-12-15",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "폼 제출 확인. my·sub2 선행(이름 다름)",
+      "keys": [
+        "url:https://docs.google.com/forms/d/e/1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA/viewform",
+        "title:2026 문화예술 홍보 서포터즈 「문화G기」 시민 만족도 조사"
+      ]
+    },
+    {
+      "no": 143,
+      "appliedAt": "2026-12-12",
+      "platform": "구글폼",
+      "title": "2026년 경기도농수산진흥원 홍보 효과 설문조사",
+      "prize": "모바일 아이스 아메리카노 교환권 (50명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfJ_7k5ts7-hKTH0ez1r80A7jqwLo3A17dk6-BA_B57Gh-CWQ/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "응답 기록 확인. my·sub2 선행(이름 다름)",
+      "keys": [
+        "url:https://docs.google.com/forms/d/e/1FAIpQLSfJ_7k5ts7-hKTH0ez1r80A7jqwLo3A17dk6-BA_B57Gh-CWQ/viewform",
+        "title:2026년 경기도농수산진흥원 홍보 효과 설문조사"
+      ]
+    },
+    {
+      "no": 144,
+      "appliedAt": "2026-12-12",
+      "platform": "구글폼",
+      "title": "풍수해·지진재해보험 OX 퀴즈",
+      "prize": "편의점 모바일상품권 5,000원 상당 (1,000명)",
+      "deadline": "2026-12-12",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "폼 제출 확인(OX 5문항)",
+      "keys": [
+        "url:https://docs.google.com/forms/d/e/1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA/viewform",
+        "title:풍수해·지진재해보험 OX 퀴즈"
+      ]
+    }
+  ]
 }
