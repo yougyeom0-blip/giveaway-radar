@@ -2,12 +2,12 @@
   "generatedAt": "2026-12-11T12:10:00+09:00",
   "today": "2026-12-11",
   "source": "서브폰 1 장부",
-  "count": 63,
+  "count": 64,
   "summary": {
-    "total": 63,
+    "total": 64,
     "won": 0,
     "lost": 0,
-    "wait": 63,
+    "wait": 64,
     "withAnnounce": 12,
     "announcePassed": 0
   },
@@ -541,6 +541,14 @@
       "announcedAt": ""
     },
     "insta:DgqqpjCBbd_": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "naverform:LhDQNa5W9xi": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:규제합리화랑 친구되기 블로그 이웃 추가 이벤트": {
       "result": "대기",
       "announcedAt": ""
     }
@@ -1624,6 +1632,23 @@
       "no": 63,
       "appliedAt": "2026-12-11",
       "deadlineTime": "",
+      "result": "대기",
+      "announcedAt": ""
+    },
+    {
+      "no": 64,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버블로그",
+      "title": "규제합리화랑 친구되기 블로그 이웃 추가 이벤트",
+      "prize": "치킨 모바일교환권 (100명)",
+      "deadline": "2026-12-15",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/LhDQNa5W9xi",
+      "note": "국무조정실 규제합리화 블로그(koreareg) 이웃 추가 후 '이웃추가 완료' 캡처 업로드, 참여계정 wkdghals2 기재, 제출 완료('답변이 제출되었습니다')",
+      "keys": [
+        "naverform:LhDQNa5W9xi",
+        "title:규제합리화랑 친구되기 블로그 이웃 추가 이벤트"
+      ],
       "result": "대기",
       "announcedAt": ""
     }
