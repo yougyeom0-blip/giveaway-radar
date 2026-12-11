@@ -2,7 +2,7 @@
  "generatedAt": "2026-12-11T09:15:33+09:00",
  "today": "2026-12-11",
  "source": "서브폰 2 장부",
- "count": 208,
+ "count": 209,
  "summary": {
   "total": 202,
   "won": 0,
@@ -4023,6 +4023,23 @@
    "keys": [
     "url:https://form.naver.com/response/KNGJGVBy05Z",
     "title:겨울철동파방지ox퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 209,
+   "appliedAt": "2026-12-11",
+   "title": "2026 한전KPS SNS·사보 만족도 조사",
+   "prize": "네이버페이 1만원(10명)·5천원(30명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "platform": "인스타그램+구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeNU3uyOKrCkFaWP3m3P2Lcp-LyYr3UX9VkFI-3aINRTYuDQg/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "팔로우(@kpstoryroom) 후 프로필 링크트리→구글폼 만족도 조사 7페이지 제출('응답이 기록되었습니다') 2026-12-11",
+   "keys": [
+    "url:https://docs.google.com/forms/d/e/1FAIpQLSeNU3uyOKrCkFaWP3m3P2Lcp-LyYr3UX9VkFI-3aINRTYuDQg/viewform",
+    "title:2026한전kpssns·사보만족도조사"
    ]
   }
  ]
