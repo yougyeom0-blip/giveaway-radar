@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-11T12:17:01+09:00",
+  "generatedAt": "2026-12-11T12:45:00+09:00",
   "today": "2026-12-11",
   "source": "서브폰 3 장부",
-  "count": 114,
+  "count": 116,
   "summary": {
-    "total": 114,
+    "total": 116,
     "won": 0,
     "lost": 0,
-    "wait": 114,
-    "withAnnounce": 51,
+    "wait": 116,
+    "withAnnounce": 53,
     "announcePassed": 1
   },
   "byKey": {
@@ -335,6 +335,14 @@
     "url:smore.im/quiz/8VVNx5CyYO": {
       "result": "대기",
       "announcedAt": ""
+    },
+    "youtube:HjIkzDzFFtM": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "youtube:MN7auLcJBds": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
     }
   },
   "entries": [
@@ -2247,6 +2255,42 @@
       "keys": [
         "url:https://forms.gle/jsUQuu1idkzYGz3A8",
         "title:[TIME ETF] 연금 투자 고민 이벤트"
+      ]
+    },
+    {
+      "no": 116,
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "인천광역시의회 행정안전위원회 댓글 이벤트 — 평범한 하루는 어떻게 지켜질까요?",
+      "prize": "다이소 모바일 금액권 1만원(3명)·메가커피 HOT 아메리카노(20명)",
+      "deadline": "2026-12-21",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=HjIkzDzFFtM",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "구독·좋아요 후 정답 '든든' 감상 댓글, 구글폼 제출 확인",
+      "keys": [
+        "youtube:HjIkzDzFFtM",
+        "gform:1FAIpQLSenBiX4e2B1dVW0Sv1YER2_c1PRNPDV4VqTDUBMoA29yA1miA",
+        "title:인천광역시의회 행정안전위원회 댓글 이벤트"
+      ]
+    },
+    {
+      "no": 117,
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "인천광역시의회 도시건설위원회 댓글 이벤트 — 우리가 살아갈 인천은 어떤 모습이어야 할까요?",
+      "prize": "마스터치 모바일 금액권 1만원(3명)·메가커피 HOT 아메리카노(20명)",
+      "deadline": "2026-12-21",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=MN7auLcJBds",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "구독·좋아요 후 정답 '균형' 감상 댓글, 구글폼 제출 확인",
+      "keys": [
+        "youtube:MN7auLcJBds",
+        "gform:1FAIpQLScA2v3-H2CpNCklpr2abxPHWzNfaI7cXjb5FMgcu17af_yDhA",
+        "title:인천광역시의회 도시건설위원회 댓글 이벤트"
       ]
     }
   ]
