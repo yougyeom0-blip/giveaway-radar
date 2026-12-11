@@ -2,13 +2,13 @@
  "generatedAt": "2026-12-11T12:27:10+09:00",
  "today": "2026-12-11",
  "source": "서브폰 2 장부",
- "count": 223,
+ "count": 225,
  "summary": {
-  "total": 223,
+  "total": 225,
   "won": 0,
   "lost": 0,
-  "wait": 223,
-  "withAnnounce": 121,
+  "wait": 225,
+  "withAnnounce": 122,
   "announcePassed": 0
  },
  "byKey": {
@@ -4305,6 +4305,38 @@
    "keys": [
     "gshort:xNX3DA16KEB5sk3PA",
     "title:저작권TV 「웹툰 계약의 정석」 시청 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 224,
+   "appliedAt": "2026-12-11",
+   "title": "2026년 ODA Korea 홈페이지 사용자 만족도 조사",
+   "prize": "커피 기프티콘 (50명 추첨)",
+   "deadline": "2026-12-11",
+   "deadlineTime": "23:59",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSede_dOXMyn_NELsRn5-8FT99TarHtXduF2R9kIE7zJpedouw/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "15페이지 설문 제출, 완료 화면 확인. 남/30대/경남 김해, 연락처 010-7660-9715",
+   "keys": [
+    "title:2026년 ODA Korea 홈페이지 사용자 만족도 조사"
+   ]
+  },
+  {
+   "no": 225,
+   "appliedAt": "2026-12-11",
+   "title": "2026년 순천시 SNS 공식채널 만족도 조사",
+   "prize": "메가MGC커피 핫 아메리카노 (50명 추첨)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "23:59",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSer5svNIxdIAvZyer8WhShEMBpy9j-CVBhc3_HZT8nu2ARFPA/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "6페이지 제출·완료 화면 확인. 유튜브 순천시(@suncheon-si) 실제 구독 후 응모(@김국진-p2b)",
+   "keys": [
+    "title:2026년 순천시 SNS 공식채널 만족도 조사"
    ]
   }
  ]
