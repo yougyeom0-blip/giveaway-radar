@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-11T09:15:33+09:00",
+ "generatedAt": "2026-12-11T10:45:11+09:00",
  "today": "2026-12-11",
  "source": "서브폰 2 장부",
- "count": 209,
+ "count": 212,
  "summary": {
-  "total": 202,
+  "total": 205,
   "won": 0,
   "lost": 0,
-  "wait": 202,
-  "withAnnounce": 105,
+  "wait": 205,
+  "withAnnounce": 107,
   "announcePassed": 0
  },
  "byKey": {
@@ -444,7 +444,13 @@
   "url:form.naver.com/response/AXwqcHBrOdW": 201,
   "title:2026년양평군군정홍보선호도및실태조사": 201,
   "url:form.naver.com/response/16Lc6DKwgBD": 202,
-  "title:도민과함께여는2027년정미년강원특별자치도에바란다": 202
+  "title:도민과함께여는2027년정미년강원특별자치도에바란다": 202,
+  "url:https://docs.google.com/forms/d/e/1FAIpQLSeNr7fEjxMD6vqey8XpxZshFwoWlx2PS_8gb6ucquuxMI7CbA/viewform": 1,
+  "title:2026kitsns만족도조사이벤트": 1,
+  "url:https://docs.google.com/forms/d/e/1FAIpQLSc7zc8gH2QgrcMS0ZZ9d5IQL-J7wdmTzdIjgbBr-JVIXPq7vg/viewform": 1,
+  "title:eventlh초성퀴즈이벤트ㅁㄷㄹㅈㅌ": 1,
+  "url:https://docs.google.com/forms/d/e/1FAIpQLSeMBgDiXapr_UheYsy4BzOdHQGJguPL8YE1UpOKM2yMhv_A1w/viewform": 1,
+  "title:event2026년lhsns어땠나요댓글이벤트": 1
  },
  "entries": [
   {
@@ -4040,6 +4046,57 @@
    "keys": [
     "url:https://docs.google.com/forms/d/e/1FAIpQLSeNU3uyOKrCkFaWP3m3P2Lcp-LyYr3UX9VkFI-3aINRTYuDQg/viewform",
     "title:2026한전kpssns·사보만족도조사"
+   ]
+  },
+  {
+   "no": 210,
+   "appliedAt": "2026-12-11",
+   "title": "2026 KIT SNS 만족도 조사 이벤트",
+   "prize": "투썸플레이스 떠먹는 스초생 (15명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "유튜브+구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeNr7fEjxMD6vqey8XpxZshFwoWlx2PS_8gb6ucquuxMI7CbA/viewform",
+   "announcedAt": "",
+   "note": "국가독성과학연구소 KIT 유튜브 채널 구독·[독(毒)특한 출근] EP.1 좋아요+댓글 @김국진-p2b 후 구독/댓글 인증샷 2장 구글폼 7페이지 제출('응답이 기록되었습니다') 2026-12-11",
+   "result": "대기",
+   "keys": [
+    "url:https://docs.google.com/forms/d/e/1FAIpQLSeNr7fEjxMD6vqey8XpxZshFwoWlx2PS_8gb6ucquuxMI7CbA/viewform",
+    "title:2026kitsns만족도조사이벤트"
+   ]
+  },
+  {
+   "no": 211,
+   "appliedAt": "2026-12-11",
+   "title": "[EVENT] LH 초성퀴즈 이벤트 (ㅁㄷㄹㅈㅌ)",
+   "prize": "네이버페이 포인트 5,000원권 (30명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램+구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc7zc8gH2QgrcMS0ZZ9d5IQL-J7wdmTzdIjgbBr-JVIXPq7vg/viewform",
+   "announcedAt": "2026-12-16",
+   "note": "@with_lh_official 팔로우·좋아요·정답 댓글('모듈러주택') @bigcutyj 작성 후 댓글/팔로우 인증샷 2장 구글폼 제출 완료 2026-12-11",
+   "result": "대기",
+   "keys": [
+    "url:https://docs.google.com/forms/d/e/1FAIpQLSc7zc8gH2QgrcMS0ZZ9d5IQL-J7wdmTzdIjgbBr-JVIXPq7vg/viewform",
+    "title:eventlh초성퀴즈이벤트ㅁㄷㄹㅈㅌ"
+   ]
+  },
+  {
+   "no": 212,
+   "appliedAt": "2026-12-11",
+   "title": "[EVENT] 2026년 LH SNS, 어땠나요? 댓글 이벤트",
+   "prize": "네이버페이 포인트 1만원권 (30명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램+구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeMBgDiXapr_UheYsy4BzOdHQGJguPL8YE1UpOKM2yMhv_A1w/viewform",
+   "announcedAt": "2026-12-23",
+   "note": "@with_lh_official 좋아요·올해 좋았던 점+내년 바람 댓글 @bigcutyj 작성 후 댓글/팔로우 인증샷 2장 구글폼 제출 완료 2026-12-11",
+   "result": "대기",
+   "keys": [
+    "url:https://docs.google.com/forms/d/e/1FAIpQLSeMBgDiXapr_UheYsy4BzOdHQGJguPL8YE1UpOKM2yMhv_A1w/viewform",
+    "title:event2026년lhsns어땠나요댓글이벤트"
    ]
   }
  ]
