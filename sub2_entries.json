@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-11T16:40:00+09:00",
- "today": "2026-12-11",
+ "generatedAt": "2026-12-12T08:41:40+09:00",
+ "today": "2026-12-12",
  "source": "서브폰 2 장부",
- "count": 264,
+ "count": 269,
  "summary": {
-  "total": 264,
+  "total": 269,
   "won": 0,
   "lost": 0,
-  "wait": 264,
+  "wait": 269,
   "withAnnounce": 143,
   "announcePassed": 0
  },
@@ -570,7 +570,19 @@
   "title:아르떼라이브러리 디지털도서관 개편 만족도 조사": 263,
   "gform:1FAIpQLSeBEA2iJ0CyNP7k_UtsNHDMUJO3pTj4gT4-JceuGqmOZihF9A": 264,
   "insta:DgooUTRPsk7": 264,
-  "title:한국도로공사 길통이와 차로차로 탄생 10주년 퀴즈": 264
+  "title:한국도로공사 길통이와 차로차로 탄생 10주년 퀴즈": 264,
+  "gform:1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA": 265,
+  "url:docs.google.com/forms/d/e/1faipqlscj7mr4y6whjbvkaqc9_6sfmatnz5rwx75tq-a36hgxxhkzpa/viewform": 265,
+  "title:풍수해·지진재해보험 OX 퀴즈": 265,
+  "url:form.naver.com/response/aomyfsxvyfc": 266,
+  "title:2026 소통채널 만족도 조사": 266,
+  "url:form.naver.com/response/cyihuj1pbyw": 267,
+  "title:[이벤트] 2026년 강북구 유튜브, SNS 만족도 조사": 267,
+  "gform:1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ": 268,
+  "url:docs.google.com/forms/d/e/1faipqlsczztck1snd_4emqbkzm75eacaygnm3diddz8a6hjva7y_zeq/viewform": 268,
+  "title:2026 지역N문화 만족도 조사 이벤트": 268,
+  "url:form.naver.com/response/1i1qjqvzder": 269,
+  "title:[비짓부산] 겨울관광 특화페이지 '올 겨울, 나에게 필요한 부산처방은?' 이벤트": 269
  },
  "entries": [
   {
@@ -5103,6 +5115,93 @@
     "gform:1FAIpQLSeBEA2iJ0CyNP7k_UtsNHDMUJO3pTj4gT4-JceuGqmOZihF9A",
     "insta:DgooUTRPsk7",
     "title:한국도로공사 길통이와 차로차로 탄생 10주년 퀴즈"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 265,
+   "appliedAt": "2026-12-12",
+   "title": "풍수해·지진재해보험 OX 퀴즈",
+   "prize": "편의점 모바일상품권 5,000원 상당 (1,000명 추첨)",
+   "deadline": "2026-12-12",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA/viewform",
+   "announcedAt": "2026-12-18",
+   "note": "5문항 OX 정답 제출, '응답이 기록되었습니다' 확인",
+   "keys": [
+    "gform:1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA",
+    "url:docs.google.com/forms/d/e/1faipqlscj7mr4y6whjbvkaqc9_6sfmatnz5rwx75tq-a36hgxxhkzpa/viewform",
+    "title:풍수해·지진재해보험 OX 퀴즈"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 266,
+   "appliedAt": "2026-12-12",
+   "title": "2026 소통채널 만족도 조사",
+   "prize": "네이버페이 포인트 1만원 (550명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/AOMyFsxvyFC",
+   "announcedAt": "",
+   "note": "10페이지 만족도 설문 제출('답변이 제출되었습니다'), 비로그인 응모",
+   "keys": [
+    "url:form.naver.com/response/aomyfsxvyfc",
+    "title:2026 소통채널 만족도 조사"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 267,
+   "appliedAt": "2026-12-12",
+   "title": "[이벤트] 2026년 강북구 유튜브, SNS 만족도 조사",
+   "prize": "온누리상품권 1만원 (200명 추첨)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/CYiHuJ1pbYW",
+   "announcedAt": "",
+   "note": "3페이지 설문 제출('답변이 제출되었습니다'), 거주동은 강북구 수유동으로 응답",
+   "keys": [
+    "url:form.naver.com/response/cyihuj1pbyw",
+    "title:[이벤트] 2026년 강북구 유튜브, SNS 만족도 조사"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 268,
+   "appliedAt": "2026-12-12",
+   "title": "2026 지역N문화 만족도 조사 이벤트",
+   "prize": "투썸플레이스 아메리카노 R 기프티콘 (110명 추첨)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ/viewform",
+   "announcedAt": "2026-12-18",
+   "note": "5페이지 만족도 설문 제출, '응답이 기록되었습니다' 확인(발표 12/18 안내)",
+   "keys": [
+    "gform:1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ",
+    "url:docs.google.com/forms/d/e/1faipqlsczztck1snd_4emqbkzm75eacaygnm3diddz8a6hjva7y_zeq/viewform",
+    "title:2026 지역N문화 만족도 조사 이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 269,
+   "appliedAt": "2026-12-12",
+   "title": "[비짓부산] 겨울관광 특화페이지 '올 겨울, 나에게 필요한 부산처방은?' 이벤트",
+   "prize": "부산 온기 꾸러미(부기 굿즈) 400세트",
+   "deadline": "2027-01-04",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/1I1QjQVzdER",
+   "announcedAt": "",
+   "note": "따뜻한 온천(SOAK) 선택·허심청 온천탕 소개, 배송지 입력 후 제출('답변이 제출되었습니다')",
+   "keys": [
+    "url:form.naver.com/response/1i1qjqvzder",
+    "title:[비짓부산] 겨울관광 특화페이지 '올 겨울, 나에게 필요한 부산처방은?' 이벤트"
    ],
    "result": "대기"
   }
