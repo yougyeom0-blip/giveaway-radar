@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-11T12:45:00+09:00",
+  "generatedAt": "2026-12-11T13:20:00+09:00",
   "today": "2026-12-11",
   "source": "서브폰 3 장부",
-  "count": 86,
+  "count": 87,
   "summary": {
-    "total": 86,
+    "total": 87,
     "won": 0,
     "lost": 0,
-    "wait": 86,
-    "withAnnounce": 42,
+    "wait": 87,
+    "withAnnounce": 43,
     "announcePassed": 1
   },
   "byKey": {
@@ -1767,6 +1767,24 @@
       "keys": [
         "insta:DgqwFP0CFcD",
         "title:뿌뿌 크리스마스 선물 이벤트"
+      ]
+    },
+    {
+      "no": 87,
+      "appliedAt": "2026-12-11",
+      "platform": "인스타그램",
+      "title": "경남청년 12월 소통왕 댓글 이벤트",
+      "prize": "배달의민족 상품권 5,000원 (40명)",
+      "deadline": "2026-12-31",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/gsnd_youth/p/DgtqtsRktqo/",
+      "result": "대기",
+      "announcedAt": "2027-01-05",
+      "note": "인스타 @matzipnote1 팔로우(기존)·좋아요·12월 게시물 댓글 완료(댓글 34→35), 폼 없음",
+      "keys": [
+        "insta:DgtqtsRktqo",
+        "insta:DgZsbAekvE8",
+        "title:경남청년 12월 소통왕 댓글 이벤트"
       ]
     }
   ]
