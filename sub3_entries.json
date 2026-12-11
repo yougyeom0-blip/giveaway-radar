@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-11T08:55:00+09:00",
+  "generatedAt": "2026-12-11T09:43:00+09:00",
   "today": "2026-12-11",
   "source": "서브폰 3 장부",
-  "count": 76,
+  "count": 82,
   "summary": {
-    "total": 76,
+    "total": 82,
     "won": 0,
     "lost": 0,
-    "wait": 76,
-    "withAnnounce": 38,
+    "wait": 82,
+    "withAnnounce": 39,
     "announcePassed": 1
   },
   "byKey": {
@@ -1596,6 +1596,109 @@
         "url:smore.im/quiz/8VVNx5CyYO",
         "title:AI 민주정부 OX 퀴즈"
       ]
+    },
+    {
+      "no": 77,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026년 양산시시설관리공단 홍보 만족도 조사 실시",
+      "prize": "기프티콘 1만원 (10명 추첨)",
+      "deadline": "2026-12-11",
+      "deadlineTime": "22:00",
+      "url": "https://form.naver.com/response/70X87Gtiutk",
+      "announcedAt": "",
+      "note": "로그인 없이 6단계 설문 제출 완료('답변이 제출되었습니다' 확인). 공단 시설·홍보 채널 이용 경험이 없어 인지도·이용 문항은 '잘 모른다/이용하지 않음/기타(해당 없음)', 만족도는 '보통'으로 응답.",
+      "keys": [
+        "url:form.naver.com/response/70X87Gtiutk",
+        "title:양산시시설관리공단 홍보 만족도"
+      ],
+      "result": "대기"
+    },
+    {
+      "no": 78,
+      "appliedAt": "2026-12-11",
+      "platform": "자체웹폼",
+      "title": "2026 안전운전통합민원 고객만족도 설문조사",
+      "prize": "디지털 온누리상품권 1만원 (75명) + 우수 의견 3만원 (5명)",
+      "deadline": "2026-12-11",
+      "deadlineTime": "",
+      "url": "https://www.koroad.or.kr/common/survey.do?surveyId=933c6939-9fd5-495b-869f-cd2c70deeffd",
+      "announcedAt": "",
+      "note": "로그인 없이 설문 제출 완료(접수번호 24342 확인). 30대·스마트폰/태블릿·이용 서비스는 '기타(이용 경험 없음)', 만족도 문항은 '보통', 개선 의견 주관식 작성.",
+      "keys": [
+        "url:koroad.or.kr/common/survey.do?surveyId=933c6939-9fd5-495b-869f-cd2c70deeffd",
+        "title:안전운전통합민원 고객만족도"
+      ],
+      "result": "대기"
+    },
+    {
+      "no": 79,
+      "appliedAt": "2026-12-11",
+      "platform": "구글폼",
+      "title": "2026 쌀력고사 | 듣기평가 이벤트",
+      "prize": "네이버페이 5,000원 (1,000명 추첨)",
+      "deadline": "2026-12-14",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform",
+      "announcedAt": "2026-12-17",
+      "note": "로그인 없이 4문항 제출 완료('응시 완료' 확인). 정답 ②/④/④/한국쌀산업연합회.",
+      "keys": [
+        "url:docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform",
+        "title:2026 쌀력고사 듣기평가"
+      ],
+      "result": "대기"
+    },
+    {
+      "no": 80,
+      "appliedAt": "2026-12-11",
+      "platform": "구글폼",
+      "title": "2026년 관광지식정보시스템 만족체감도 조사",
+      "prize": "올리브영 모바일 상품권 1만원 (100명 추첨)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ/viewform",
+      "announcedAt": "",
+      "note": "로그인 없이 제출 완료('응답이 기록되었습니다' 확인). 2026년 시스템 이용 경험 문항은 '아니오'로 응답.",
+      "keys": [
+        "url:docs.google.com/forms/d/e/1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ/viewform",
+        "title:관광지식정보시스템 만족체감도"
+      ],
+      "result": "대기"
+    },
+    {
+      "no": 81,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026년 국립환경과학원 대표홈페이지 서비스 만족도 조사",
+      "prize": "모바일 기프티콘 (50명 추첨)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/AzVRgpv7cus",
+      "announcedAt": "",
+      "note": "로그인 없이 6단계 설문 제출 완료('답변이 제출되었습니다' 확인). 방문 경로 '인터넷 뉴스·기사'·'처음 방문'·'최신 알림정보 확인', 항목별 만족도 '보통', 닉네임 문항은 별칭 기재.",
+      "keys": [
+        "url:form.naver.com/response/AzVRgpv7cus",
+        "title:국립환경과학원 대표홈페이지 만족도"
+      ],
+      "result": "대기"
+    },
+    {
+      "no": 82,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "한국문화예술교육진흥원 대표누리집 만족도 조사 EVENT",
+      "prize": "네이버페이 포인트 1만원 (100명 추첨)",
+      "deadline": "2026-12-15",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/J6X1JvxcA6",
+      "announcedAt": "",
+      "note": "로그인 없이 5단계 설문 제출 완료('답변이 제출되었습니다' 확인). 30대·직업 기타(엔지니어), 방문 경로 '포털 검색'·'연 1회 이상'·'공지 확인', 만족도 모두 '보통', 개선 의견 작성.",
+      "keys": [
+        "url:form.naver.com/response/J6X1JvxcA6",
+        "url:naver.me/GhwFpP8X",
+        "title:한국문화예술교육진흥원 대표누리집 만족도"
+      ],
+      "result": "대기"
     }
   ]
 }
