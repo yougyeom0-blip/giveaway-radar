@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-11T10:51:44+09:00",
+ "generatedAt": "2026-12-11T11:24:55+09:00",
  "today": "2026-12-11",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 335,
+ "count": 340,
  "summary": {
-  "total": 335,
+  "total": 340,
   "won": 1,
   "lost": 8,
-  "wait": 326,
+  "wait": 331,
   "withAnnounce": 88,
   "announcePassed": 12
  },
@@ -729,6 +729,91 @@
  },
  "entries": [
   {
+   "no": 340,
+   "appliedAt": "2026-12-11",
+   "platform": "기관 홈페이지",
+   "title": "대구광역시 금주의 퀴즈 제382회 (정답 인권)",
+   "prize": "소정 상품권 (10명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=382",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "정답 \"인권\"(2026 대구인권주간)·거주지 기타 \"경상남도 진주시\" → \"신청하신 내용이 등록되었습니다\"",
+   "keys": [
+    "url:daegu.go.kr/front/quiz/responseQuiz.do?round=382",
+    "title:대구광역시금주의퀴즈제382회"
+   ]
+  },
+  {
+   "no": 339,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "창원문화재단 문화누리 12월호 시민참여마당 오픈북 퀴즈",
+   "prize": "커피 쿠폰 (5명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "4문항 정답 제출(②④③④)+개인정보 동의 → \"응답이 기록되었습니다\"",
+   "keys": [
+    "gform:1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw",
+    "title:창원문화재단문화누리12월호시민마당오픈북퀴즈"
+   ]
+  },
+  {
+   "no": 338,
+   "appliedAt": "2026-12-11",
+   "platform": "스모어폼",
+   "title": "내 일상을 바꿔줄 나만의 AI 정부서비스 매칭 테스트",
+   "prize": "네이버페이 상품권 1만원 (30명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://smore.im/quiz/8Uy2HmTFsA",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "무로그인·이름/연락처 → 매칭 테스트 6문항(주관식 제안 포함) 완료, 결과 페이지(tm=a89a9ce4) 도달",
+   "keys": [
+    "url:smore.im/quiz/8Uy2HmTFsA",
+    "title:내일상을바꿔줄나만의ai정부서비스매칭테스트"
+   ]
+  },
+  {
+   "no": 337,
+   "appliedAt": "2026-12-11",
+   "platform": "스모어폼",
+   "title": "AI 민주정부 OX 퀴즈",
+   "prize": "네이버페이 상품권 1만원 (30명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://smore.im/quiz/8VVNx5CyYO",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "무로그인·이름/연락처 → OX 15문항 → \"이벤트 참여가 완료되었습니다\" 확인(혜택알리미 7,000종 문항만 오답)",
+   "keys": [
+    "url:smore.im/quiz/8VVNx5CyYO",
+    "title:ai민주정부ox퀴즈"
+   ]
+  },
+  {
+   "no": 336,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "2026 쌀력고사 듣기평가 이벤트(한국쌀산업연합회)",
+   "prize": "네이버페이 포인트 5,000원권 (1,000명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "vo.la/qCeD78L 경유 인스타 프로필 링크 폼 / 4문항+성함·연락처 → \"응시 완료!\" 확인",
+   "keys": [
+    "gform:1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA",
+    "title:쌀력고사듣기평가"
+   ]
+  },
+  {
    "no": 335,
    "appliedAt": "2026-12-11",
    "platform": "인스타그램+구글폼",
@@ -739,7 +824,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc7zc8gH2QgrcMS0ZZ9d5IQL-J7wdmTzdIjgbBr-JVIXPq7vg/viewform",
    "result": "대기",
    "announcedAt": "",
-   "note": "@with_lh_official 팔로우 + 게시물(DggeXP7D3Q0) 정답 댓글, 캡처 2장 업로드 → \"응답이 기록되었습니다\"",
+   "note": "⚠️중복 제출: sub2_entries #211(12/11 10:45)과 같은 폼 / @with_lh_official 팔로우 + 게시물(DggeXP7D3Q0) 정답 댓글, 캡처 2장 업로드 → \"응답이 기록되었습니다\"",
    "keys": [
     "gform:1FAIpQLSc7zc8gH2QgrcMS0ZZ9d5IQL-J7wdmTzdIjgbBr-JVIXPq7vg",
     "title:lh초성퀴즈"
@@ -773,7 +858,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeHh5yNCw_xxuiw2MmbQ1ATjAsjLOcsoMd_7tWxmbJVgi9FXg/viewform",
    "result": "대기",
    "announcedAt": "",
-   "note": "구글폼 5페이지(30대·남성·자영업) → \"응답이 기록되었습니다\"",
+   "note": "⚠️중복 제출: sub2_entries #198(12/11)과 같은 폼 / 구글폼 5페이지(30대·남성·자영업) → \"응답이 기록되었습니다\"",
    "keys": [
     "gform:1FAIpQLSeHh5yNCw_xxuiw2MmbQ1ATjAsjLOcsoMd_7tWxmbJVgi9FXg",
     "title:한국국제문화교류진흥원홈페이지이용자만족도조사"
@@ -790,7 +875,7 @@
    "url": "https://www.acrc.go.kr/survey/surveyVote.es?qsnId=202600006",
    "result": "대기",
    "announcedAt": "",
-   "note": "무로그인 자체 설문 12문항 + 개인정보 동의(응모자/***-****-****) → \"설문조사에 참여해주셔서 감사합니다\"",
+   "note": "⚠️중복 제출: sub2_entries #199(12/11)과 같은 폼 / 무로그인 자체 설문 12문항 + 개인정보 동의(응모자/***-****-****) → \"설문조사에 참여해주셔서 감사합니다\"",
    "keys": [
     "url:acrc.go.kr/survey/surveyVote.es?qsnId=202600006",
     "title:국민권익위원회대표홈페이지이용자만족도조사"
@@ -807,7 +892,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfFcv42jkpT_1tfNNpvexH_jhwuLymR94bBZ_iGCf9ujWDrNg/viewform",
    "result": "대기",
    "announcedAt": "",
-   "note": "@dgeduon 유튜브 구독 + 인스타 팔로우, 정답 DEPTH, 캡처 2장 업로드",
+   "note": "⚠️중복 제출: sub3_entries #30(12/10)과 같은 폼 / @dgeduon 유튜브 구독 + 인스타 팔로우, 정답 DEPTH, 캡처 2장 업로드",
    "keys": [
     "gform:1FAIpQLSfFcv42jkpT_1tfNNpvexH_jhwuLymR94bBZ_iGCf9ujWDrNg",
     "title:대구교육청quiz"
@@ -824,7 +909,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg/viewform",
    "result": "대기",
    "announcedAt": "",
-   "note": "무로그인 3문항(응모자/***-****-****) → \"응답이 기록되었습니다\"",
+   "note": "⚠️중복 제출: sub1_entries #52(12/11)·sub2_entries #187(12/10)과 같은 폼 / 무로그인 3문항(응모자/***-****-****) → \"응답이 기록되었습니다\"",
    "keys": [
     "gform:1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg",
     "title:용인문화재단5대사업을뽑아주세요"
@@ -841,7 +926,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeMBgDiXapr_UheYsy4BzOdHQGJguPL8YE1UpOKM2yMhv_A1w/viewform",
    "result": "대기",
    "announcedAt": "",
-   "note": "@with_lh_official 팔로우 + 이벤트 게시물 댓글(DguGsh6GCqI), 댓글·팔로우 캡처 2장 업로드",
+   "note": "⚠️중복 제출: sub2_entries #212(12/11 10:45)과 같은 폼 / @with_lh_official 팔로우 + 이벤트 게시물 댓글(DguGsh6GCqI), 댓글·팔로우 캡처 2장 업로드",
    "keys": [
     "gform:1FAIpQLSeMBgDiXapr_UheYsy4BzOdHQGJguPL8YE1UpOKM2yMhv_A1w",
     "title:lhsns어땠나요"
@@ -875,7 +960,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg/viewform",
    "result": "대기",
    "announcedAt": "",
-   "note": "인스타 @koreadca 팔로우·좋아요 + 정답 4번 댓글([계정 비공개]) → 폼 제출",
+   "note": "⚠️중복 제출: sub3_entries #6(12/09)과 같은 폼 / 인스타 @koreadca 팔로우·좋아요 + 정답 4번 댓글([계정 비공개]) → 폼 제출",
    "keys": [
     "gform:1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg",
     "title:이달의건강소식퀴즈항생제내성예방방법"
