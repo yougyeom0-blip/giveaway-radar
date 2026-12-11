@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-11T10:45:11+09:00",
+ "generatedAt": "2026-12-11T12:27:10+09:00",
  "today": "2026-12-11",
  "source": "서브폰 2 장부",
- "count": 212,
+ "count": 223,
  "summary": {
-  "total": 205,
+  "total": 223,
   "won": 0,
   "lost": 0,
-  "wait": 205,
-  "withAnnounce": 107,
+  "wait": 223,
+  "withAnnounce": 121,
   "announcePassed": 0
  },
  "byKey": {
@@ -343,7 +343,7 @@
   "title:부동산테크 리뉴얼 오픈 이벤트 (시세 퀴즈)": 162,
   "gform:1FAIpQLSflLZvX-zXHQs82d3N-oK6VuMgBxwcaDO9LFK77fenVpWHbWA": 163,
   "title:(대국민) 건설현장 워크웨어(작업복) 이미지 및 선호도 설문조사": 163,
-  "url:daegu.go.kr/front/quiz/responseQuiz.do?round=382": 164,
+  "url:daegu.go.kr/front/quiz/responseQuiz.do?round=382": 1,
   "title:대구광역시 금주의 퀴즈 제382회": 164,
   "naverform:LHr6TKmacam": 165,
   "title:2026 괴산군 SNS를 빛낸 최고의 콘텐츠를 뽑아라!": 165,
@@ -450,7 +450,28 @@
   "url:https://docs.google.com/forms/d/e/1FAIpQLSc7zc8gH2QgrcMS0ZZ9d5IQL-J7wdmTzdIjgbBr-JVIXPq7vg/viewform": 1,
   "title:eventlh초성퀴즈이벤트ㅁㄷㄹㅈㅌ": 1,
   "url:https://docs.google.com/forms/d/e/1FAIpQLSeMBgDiXapr_UheYsy4BzOdHQGJguPL8YE1UpOKM2yMhv_A1w/viewform": 1,
-  "title:event2026년lhsns어땠나요댓글이벤트": 1
+  "title:event2026년lhsns어땠나요댓글이벤트": 1,
+  "gform:1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw": 1,
+  "title:창원문화재단 웹진 문화누리 12월호 오픈북 퀴즈 이벤트": 1,
+  "gform:1FAIpQLSccDGBOyE_NB8Q4V3oL9c6XjnbDOzvliuI6ATa-hlvgTyZcYA": 1,
+  "title:2026년 민주평통 SNS 만족도 조사": 1,
+  "gform:1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ": 1,
+  "title:2026년 화물차 최고속도제한 스티커 대국민 인식도 조사": 1,
+  "gform:1FAIpQLSepWVP2pp28ewURFFATHQcGavi7hbooYWSwwS_U29jJQtJbAQ": 1,
+  "title:2026 산업연구원 홈페이지 제2차 만족도 조사": 1,
+  "insta:DgY7eg1mkmk": 1,
+  "title:산타에게 받고 싶은 선물 댓글로 커피 받자 이벤트!!": 1,
+  "insta:DghFtpdTuxQ": 1,
+  "title:연말 계획 댓글 남기고 순우유 케이크 받자 이벤트!!": 1,
+  "title:대구시 금주의 퀴즈 제382회 (정답자 10명 추첨)": 1,
+  "insta:Dgoq13CP3C4": 1,
+  "title:재정경제부 국유재산 안전관리 퀴즈 댓글 이벤트": 1,
+  "gshort:MuyzeYMAJNfoFamU7": 1,
+  "title:2026 한국잡월드 누리집 만족도조사": 1,
+  "gform:1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA": 1,
+  "title:영상물등급위원회 SNS 이용자 만족도 조사 이벤트": 1,
+  "gshort:xNX3DA16KEB5sk3PA": 1,
+  "title:저작권TV 「웹툰 계약의 정석」 시청 댓글 이벤트": 1
  },
  "entries": [
   {
@@ -4097,6 +4118,193 @@
    "keys": [
     "url:https://docs.google.com/forms/d/e/1FAIpQLSeMBgDiXapr_UheYsy4BzOdHQGJguPL8YE1UpOKM2yMhv_A1w/viewform",
     "title:event2026년lhsns어땠나요댓글이벤트"
+   ]
+  },
+  {
+   "no": 213,
+   "appliedAt": "2026-12-11",
+   "title": "창원문화재단 웹진 문화누리 12월호 오픈북 퀴즈 이벤트",
+   "prize": "커피 쿠폰 (5명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "17:00",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "주최 폼 제출 완료 화면 확인(구글폼, 4문항 오픈북 퀴즈)",
+   "keys": [
+    "gform:1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw",
+    "title:창원문화재단 웹진 문화누리 12월호 오픈북 퀴즈 이벤트"
+   ]
+  },
+  {
+   "no": 214,
+   "appliedAt": "2026-12-11",
+   "title": "2026년 민주평통 SNS 만족도 조사",
+   "prize": "모바일 문화상품권 1만원권 (30명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSccDGBOyE_NB8Q4V3oL9c6XjnbDOzvliuI6ATa-hlvgTyZcYA/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "구글폼 제출 완료(블로그·페이스북·인스타 만족도 10문항)",
+   "keys": [
+    "gform:1FAIpQLSccDGBOyE_NB8Q4V3oL9c6XjnbDOzvliuI6ATa-hlvgTyZcYA",
+    "title:2026년 민주평통 SNS 만족도 조사"
+   ]
+  },
+  {
+   "no": 215,
+   "appliedAt": "2026-12-11",
+   "title": "2026년 화물차 최고속도제한 스티커 대국민 인식도 조사",
+   "prize": "커피 쿠폰 (100명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구글폼 제출 완료(인식도 12문항)",
+   "keys": [
+    "gform:1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ",
+    "title:2026년 화물차 최고속도제한 스티커 대국민 인식도 조사"
+   ]
+  },
+  {
+   "no": 216,
+   "appliedAt": "2026-12-11",
+   "title": "2026 산업연구원 홈페이지 제2차 만족도 조사",
+   "prize": "음료권 모바일쿠폰 (50명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSepWVP2pp28ewURFFATHQcGavi7hbooYWSwwS_U29jJQtJbAQ/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "구글폼 2페이지 제출 완료(뉴스레터 이메일 ggugjin01 입력)",
+   "keys": [
+    "gform:1FAIpQLSepWVP2pp28ewURFFATHQcGavi7hbooYWSwwS_U29jJQtJbAQ",
+    "title:2026 산업연구원 홈페이지 제2차 만족도 조사"
+   ]
+  },
+  {
+   "no": 217,
+   "appliedAt": "2026-12-11",
+   "title": "산타에게 받고 싶은 선물 댓글로 커피 받자 이벤트!!",
+   "prize": "메가커피 HOT 아메리카노 교환권 (50명)",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgY7eg1mkmk/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "인스타 @bigcutyj 팔로우·좋아요·댓글 게시 완료",
+   "keys": [
+    "insta:DgY7eg1mkmk",
+    "title:산타에게 받고 싶은 선물 댓글로 커피 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 218,
+   "appliedAt": "2026-12-11",
+   "title": "연말 계획 댓글 남기고 순우유 케이크 받자 이벤트!!",
+   "prize": "뚜레쥬르 케이크 속에 순우유 (10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DghFtpdTuxQ/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "인스타 @bigcutyj 팔로우·좋아요·댓글 게시 완료",
+   "keys": [
+    "insta:DghFtpdTuxQ",
+    "title:연말 계획 댓글 남기고 순우유 케이크 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 219,
+   "appliedAt": "2026-12-11",
+   "title": "대구시 금주의 퀴즈 제382회 (정답자 10명 추첨)",
+   "prize": "경품 공지 참고",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=382",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "정답 '인권' 입력, 응모하기 접수 알림 확인",
+   "keys": [
+    "url:daegu.go.kr/front/quiz/responseQuiz.do?round=382",
+    "title:대구시 금주의 퀴즈 제382회 (정답자 10명 추첨)"
+   ]
+  },
+  {
+   "no": 220,
+   "appliedAt": "2026-12-11",
+   "title": "재정경제부 국유재산 안전관리 퀴즈 댓글 이벤트",
+   "prize": "커피 쿠폰 30명 추첨",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgoq13CP3C4",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "인스타 @bigcutyj 팔로우·좋아요·정답 댓글 게시 완료",
+   "keys": [
+    "insta:Dgoq13CP3C4",
+    "title:재정경제부 국유재산 안전관리 퀴즈 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 221,
+   "appliedAt": "2026-12-11",
+   "title": "2026 한국잡월드 누리집 만족도조사",
+   "prize": "올리브영 모바일상품권 2만원권 (30명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://forms.gle/MuyzeYMAJNfoFamU7",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "구글폼 4페이지 제출 완료",
+   "keys": [
+    "gshort:MuyzeYMAJNfoFamU7",
+    "title:2026 한국잡월드 누리집 만족도조사"
+   ]
+  },
+  {
+   "no": 222,
+   "appliedAt": "2026-12-11",
+   "title": "영상물등급위원회 SNS 이용자 만족도 조사 이벤트",
+   "prize": "투썸플레이스 스초생 케이크 (5명) / 컬쳐랜드 모바일 문화상품권 2만원권 (30명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "구글폼 6페이지 제출 완료 + @kmrb_pr 팔로우",
+   "keys": [
+    "gform:1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA",
+    "title:영상물등급위원회 SNS 이용자 만족도 조사 이벤트"
+   ]
+  },
+  {
+   "no": 223,
+   "appliedAt": "2026-12-11",
+   "title": "저작권TV 「웹툰 계약의 정석」 시청 댓글 이벤트",
+   "prize": "네이버페이 1만원(10명)·5천원(20명), 투썸 아이스 아메리카노(30명) 추첨",
+   "deadline": "2026-12-17",
+   "deadlineTime": "23:59",
+   "platform": "구글폼",
+   "url": "https://forms.gle/xNX3DA16KEB5sk3PA",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "유튜브 EP.01 댓글 게시·캡처 업로드 후 구글폼 제출 완료",
+   "keys": [
+    "gshort:xNX3DA16KEB5sk3PA",
+    "title:저작권TV 「웹툰 계약의 정석」 시청 댓글 이벤트"
    ]
   }
  ]
