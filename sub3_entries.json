@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-11T13:00:00+09:00",
-  "today": "2026-12-11",
+  "generatedAt": "2026-12-12T08:20:00+09:00",
+  "today": "2026-12-12",
   "source": "서브폰 3 장부",
-  "count": 134,
+  "count": 137,
   "summary": {
-    "total": 134,
+    "total": 137,
     "won": 0,
     "lost": 0,
-    "wait": 134,
-    "withAnnounce": 69,
+    "wait": 137,
+    "withAnnounce": 71,
     "announcePassed": 1
   },
   "byKey": {
@@ -2695,6 +2695,57 @@
         "title:NH농협카드 아시아오픈마라톤 권화운 댓글 이벤트"
       ],
       "no": 135
+    },
+    {
+      "appliedAt": "2026-12-12",
+      "platform": "유튜브",
+      "title": "이마트 '시식하고 가세요2 EP.3' 나만의 음식 조합 레시피 댓글 이벤트",
+      "prize": "이마티콘 3만원권(10명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=tGHdGJSvezg",
+      "result": "대기",
+      "announcedAt": "2026-12-18",
+      "note": "신규 구독·좋아요 후 레시피 댓글 게시(폼 없음, 발표 12-18 공지)",
+      "keys": [
+        "youtube:tGHdGJSvezg",
+        "title:나만의 음식 조합 레시피 댓글"
+      ],
+      "no": 136
+    },
+    {
+      "appliedAt": "2026-12-12",
+      "platform": "유튜브",
+      "title": "골프존 2026 차이나 오픈 기대평 댓글 이벤트",
+      "prize": "커피상품권 1만원권(10명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=STttak8vLHw",
+      "result": "대기",
+      "announcedAt": "2026-12-18",
+      "note": "기대평 댓글 게시(구독·좋아요 조건 없어 구독 안 함, 발표 12-18 당첨 댓글 대댓글)",
+      "keys": [
+        "youtube:STttak8vLHw",
+        "title:골프존 차이나 오픈 기대평 댓글"
+      ],
+      "no": 137
+    },
+    {
+      "appliedAt": "2026-12-12",
+      "platform": "유튜브",
+      "title": "승가원 캐릭터 세 번째 생일 축하 댓글 이벤트",
+      "prize": "케이크(10명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/shorts/kr-0xLZgb1w",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "신규 구독 후 정답 '피우리, 이루리'+생일 축하 댓글 게시(폼 없음, 발표일 미기재)",
+      "keys": [
+        "yt:kr-0xLZgb1w",
+        "title:캐릭터 세 번째 생일 축하 댓글"
+      ],
+      "no": 138
     }
   ]
 }
