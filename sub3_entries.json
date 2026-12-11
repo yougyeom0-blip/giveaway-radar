@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-12T09:15:00+09:00",
+  "generatedAt": "2026-12-12T09:55:00+09:00",
   "today": "2026-12-12",
   "source": "서브폰 3 장부",
-  "count": 143,
+  "count": 145,
   "summary": {
-    "total": 143,
+    "total": 145,
     "won": 0,
     "lost": 0,
-    "wait": 143,
+    "wait": 145,
     "withAnnounce": 73,
     "announcePassed": 1
   },
@@ -481,6 +481,22 @@
       "announcedAt": ""
     },
     "title:풍수해·지진재해보험 OX 퀴즈": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:https://imap.incheon.go.kr/sgp/ias/publicSrvy/participate?srvySn=8": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:인천 공간정보 포털 아이맵(I-MAP) 이용 만족도 조사": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:https://form.naver.com/response/ILvbAn4zlZu": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:따뜻한 서울 지하철 「교통약자 배려문화 및 임산부 배려석」 설문조사": {
       "result": "대기",
       "announcedAt": ""
     }
@@ -2895,6 +2911,40 @@
       "keys": [
         "url:https://docs.google.com/forms/d/e/1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA/viewform",
         "title:풍수해·지진재해보험 OX 퀴즈"
+      ]
+    },
+    {
+      "no": 145,
+      "appliedAt": "2026-12-12",
+      "platform": "자체폼",
+      "title": "인천 공간정보 포털 아이맵(I-MAP) 이용 만족도 조사",
+      "prize": "모바일 커피 쿠폰 5,000원 (50명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://imap.incheon.go.kr/sgp/ias/publicSrvy/participate?srvySn=8",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "설문 제출 완료(제출 화면 확인). 로그인 없이 열림",
+      "keys": [
+        "url:https://imap.incheon.go.kr/sgp/ias/publicSrvy/participate?srvySn=8",
+        "title:인천 공간정보 포털 아이맵(I-MAP) 이용 만족도 조사"
+      ]
+    },
+    {
+      "no": 146,
+      "appliedAt": "2026-12-12",
+      "platform": "네이버폼",
+      "title": "따뜻한 서울 지하철 「교통약자 배려문화 및 임산부 배려석」 설문조사",
+      "prize": "올리브영 모바일상품권 5,000원 (50명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/ILvbAn4zlZu",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "네이버폼 '답변이 제출되었습니다' 확인. 로그인 없이 열림",
+      "keys": [
+        "url:https://form.naver.com/response/ILvbAn4zlZu",
+        "title:따뜻한 서울 지하철 「교통약자 배려문화 및 임산부 배려석」 설문조사"
       ]
     }
   ]
