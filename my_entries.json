@@ -1,19 +1,99 @@
 {
- "generatedAt": "2026-12-11T12:05:29+09:00",
+ "generatedAt": "2026-12-11T14:13:20+09:00",
  "today": "2026-12-11",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 340,
+ "count": 350,
  "summary": {
-  "total": 340,
+  "total": 350,
   "won": 1,
   "lost": 8,
-  "wait": 331,
-  "withAnnounce": 88,
+  "wait": 341,
+  "withAnnounce": 98,
   "announcePassed": 12
  },
  "byKey": {
+  "url:dinnerqueen.net/taste/1670255": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:저당귀리비스킷": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "url:dinnerqueen.net/taste/1670269": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:저당녹두비스킷": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "url:dinnerqueen.net/taste/1681769": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:마카다미아": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "url:dinnerqueen.net/taste/1693719": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:제주산햇콜라비": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "url:dinnerqueen.net/taste/1693760": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:쌍화차율무차": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "url:dinnerqueen.net/taste/1693857": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:호박팥차액상차": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "url:dinnerqueen.net/taste/1685685": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "title:심플리프로즌김페스토매운맛": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "url:dinnerqueen.net/taste/1681907": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:맥스컷프로크롬7차": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "url:dinnerqueen.net/taste/1695526": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:모노밀올리브오일대마종자유": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "url:dinnerqueen.net/taste/1695523": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:알파cd효소워터보리차맛": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
   "url:youtube.com/watch?v=HiCV9bDG4KU": {
    "result": "대기",
    "announcedAt": "2026-12-15"
@@ -728,6 +808,176 @@
   }
  },
  "entries": [
+  {
+   "no": 350,
+   "appliedAt": "2026-12-11",
+   "platform": "디너의여왕",
+   "title": "[스낵큐] 저당 귀리비스킷 (릴스)",
+   "prize": "저당 귀리비스킷 356g 1개",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1670255",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/16 · 신청 65/10 · 릴스 확인란 '네'",
+   "keys": [
+    "url:dinnerqueen.net/taste/1670255",
+    "title:저당귀리비스킷"
+   ]
+  },
+  {
+   "no": 349,
+   "appliedAt": "2026-12-11",
+   "platform": "디너의여왕",
+   "title": "[스낵큐] 저당 녹두비스킷 (릴스)",
+   "prize": "저당 녹두비스킷 356g 1개",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1670269",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/16 · 신청 56/10 · 릴스 확인란 '네'",
+   "keys": [
+    "url:dinnerqueen.net/taste/1670269",
+    "title:저당녹두비스킷"
+   ]
+  },
+  {
+   "no": 348,
+   "appliedAt": "2026-12-11",
+   "platform": "디너의여왕",
+   "title": "[세다람쥐코리아] 마카다미아 (릴스)",
+   "prize": "마카다미아 100g+160g (19,800원 상당)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1681769",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/17 · 신청 58/10",
+   "keys": [
+    "url:dinnerqueen.net/taste/1681769",
+    "title:마카다미아"
+   ]
+  },
+  {
+   "no": 347,
+   "appliedAt": "2026-12-11",
+   "platform": "디너의여왕",
+   "title": "[아미고트레이딩] 제주산 햇콜라비 (릴스)",
+   "prize": "제주산 햇콜라비 5kg",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1693719",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/17 · 신청 58/12",
+   "keys": [
+    "url:dinnerqueen.net/taste/1693719",
+    "title:제주산햇콜라비"
+   ]
+  },
+  {
+   "no": 346,
+   "appliedAt": "2026-12-11",
+   "platform": "디너의여왕",
+   "title": "[이디야커피] 쌍화차/율무차 (릴스)",
+   "prize": "쌍화차·율무차 중 랜덤 2PACK(20ea)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1693760",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/17 · 신청 89/30",
+   "keys": [
+    "url:dinnerqueen.net/taste/1693760",
+    "title:쌍화차율무차"
+   ]
+  },
+  {
+   "no": 345,
+   "appliedAt": "2026-12-11",
+   "platform": "디너의여왕",
+   "title": "[조은보담] 호박팥차 액상차 (릴스)",
+   "prize": "호박팥차 액상차 15포",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1693857",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/17 · 신청 56/20",
+   "keys": [
+    "url:dinnerqueen.net/taste/1693857",
+    "title:호박팥차액상차"
+   ]
+  },
+  {
+   "no": 344,
+   "appliedAt": "2026-12-11",
+   "platform": "디너의여왕",
+   "title": "[제라진컴퍼니] 심플리프로즌 김페스토 매운맛 (릴스)",
+   "prize": "감태바질페스토 36g 5개입",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1685685",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/15 · 신청 86/50",
+   "keys": [
+    "url:dinnerqueen.net/taste/1685685",
+    "title:심플리프로즌김페스토매운맛"
+   ]
+  },
+  {
+   "no": 343,
+   "appliedAt": "2026-12-11",
+   "platform": "디너의여왕",
+   "title": "[헬스헬퍼] 맥스컷 프로 크롬 7차 (릴스)",
+   "prize": "맥스컷 프로 크롬 120캡슐 1개",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1681907",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/17 · 신청 28/50",
+   "keys": [
+    "url:dinnerqueen.net/taste/1681907",
+    "title:맥스컷프로크롬7차"
+   ]
+  },
+  {
+   "no": 342,
+   "appliedAt": "2026-12-11",
+   "platform": "디너의여왕",
+   "title": "[비타민마을] 모노밀 올리브오일&대마종자유 (릴스)",
+   "prize": "모노밀 올리브오일&대마종자유 2in1 1개",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1695526",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/18 · 신청 3/200",
+   "keys": [
+    "url:dinnerqueen.net/taste/1695526",
+    "title:모노밀올리브오일대마종자유"
+   ]
+  },
+  {
+   "no": 341,
+   "appliedAt": "2026-12-11",
+   "platform": "디너의여왕",
+   "title": "[비타민마을] 알파CD 효소워터 보리차맛 (릴스)",
+   "prize": "알파CD 효소워터 보리차맛 1박스",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1695523",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/18 · 리뷰 12/19~1/2 · 신청 1/100",
+   "keys": [
+    "url:dinnerqueen.net/taste/1695523",
+    "title:알파cd효소워터보리차맛"
+   ]
+  },
   {
    "no": 340,
    "appliedAt": "2026-12-11",
