@@ -1,19 +1,43 @@
 {
- "generatedAt": "2026-12-12T08:07:22+09:00",
+ "generatedAt": "2026-12-12T08:25:58+09:00",
  "today": "2026-12-12",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 354,
+ "count": 361,
  "summary": {
-  "total": 354,
+  "total": 361,
   "won": 1,
   "lost": 8,
-  "wait": 345,
-  "withAnnounce": 101,
+  "wait": 352,
+  "withAnnounce": 104,
   "announcePassed": 28
  },
  "byKey": {
+  "gform:1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "title:연금투자고민연금agent에게털어놓기": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "gform:1FAIpQLSf9WJjVuW31LN8M54z3vcOGtf0HyQFA3eu3wZH898FRE210Fw": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:경상북도개발공사콘텐츠추천댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "gform:1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:풍수해지진재해보험ox퀴즈": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
   "naverform:ABc3sS8FLAG": {
    "result": "대기",
    "announcedAt": "2026-12-14"
@@ -434,10 +458,6 @@
    "result": "대기",
    "announcedAt": "2026-12-16"
   },
-  "title:경상북도개발공사콘텐츠추천댓글": {
-   "result": "대기",
-   "announcedAt": "2026-12-16"
-  },
   "naverform:EE1e4WI3qrd": {
    "result": "대기",
    "announcedAt": "2026-12-22"
@@ -832,6 +852,125 @@
   }
  },
  "entries": [
+  {
+   "no": 361,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "발명특허웹진 Vol499 OX 퀴즈 이벤트",
+   "prize": "신세계상품권 1만원 모바일쿠폰 (4명 추첨)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/GDesoNMFXyw",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "발명특허웹진 499호 발명툰 도마뱀붙이 접착제 → 정답 X · 응모자/***-****-****/[계정 비공개]@naver.com · 동의 → \"답변이 제출되었습니다\" 확인(09:02) · 발표 500호",
+   "keys": [
+    "naverform:GDesoNMFXyw",
+    "title:발명특허웹진vol499ox퀴즈"
+   ]
+  },
+  {
+   "no": 360,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "[TIME ETF] 연금 투자 고민, 연금 AGENT에게 털어놓기 이벤트",
+   "prize": "투썸플레이스 아메리카노 (200명 추첨)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "응모자/***-****-**** · 고민 2개 선택 · 연금저축·IRP 자산배분 질문 · 동의 → \"응답이 기록되었습니다\" 확인(08:48) · 발표 12/28",
+   "keys": [
+    "gform:1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw",
+    "title:연금투자고민연금agent에게털어놓기"
+   ]
+  },
+  {
+   "no": 359,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "2026년 부산항 10대 성과 대국민 투표",
+   "prize": "커피 기프티콘 (100명 추첨)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "부산항만공사 공지 QR(m.site.naver.com/2mstw) → 15개 후보 중 3개(크루즈 허브 육성·ESG 경영·친환경 전환) 선택 + ***-****-**** → \"응답이 기록되었습니다\" 확인(08:41) · 발송 12/21",
+   "keys": [
+    "gform:1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q",
+    "title:부산항10대성과대국민투표"
+   ]
+  },
+  {
+   "no": 358,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "2026 한국문화예술교육진흥원 대표누리집 만족도 조사 EVENT",
+   "prize": "네이버페이 포인트 1만원 (100명 추첨)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/J6X1JvxcA6",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "naver.me/GhwFpP8X → 로그인 없이 열림(5페이지) · 동의2·응모자/***-****-****·30대·직업 기타(자영업) → 방문경로 포털검색·연1회·공지확인 → 만족도 10문항 보통 → 의견 → \"답변이 제출되었습니다\" 확인(08:34)",
+   "keys": [
+    "naverform:J6X1JvxcA6",
+    "title:한국문화예술교육진흥원대표누리집만족도조사"
+   ]
+  },
+  {
+   "no": 357,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "서울특별시광역치매센터 치매 인식 가치(같이) 바꾸기 이벤트",
+   "prize": "추첨 경품(게시물 공지)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd0HvHgwRu3baZ2mjM_emIQsKfBFpQwhcIdKWqokzTOAxkkAg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "인스타 @seouldementia 신규 팔로우 → 12/08 게시물에 @[계정 비공개] \"응모완료\" 댓글(08:22) → 퀴즈 정답 ④(치매안심 재산관리 서비스)·성별·연령·만족도 4점 → ***-****-****·동의 → \"응답이 기록되었습니다\" 확인(08:24) · 폼에 저장 중지 배너 있었으나 제출 확인됨",
+   "keys": [
+    "gform:1FAIpQLSd0HvHgwRu3baZ2mjM_emIQsKfBFpQwhcIdKWqokzTOAxkkAg",
+    "title:서울특별시광역치매센터치매인식가치바꾸기"
+   ]
+  },
+  {
+   "no": 356,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "경상북도개발공사 콘텐츠 추천 댓글 이벤트",
+   "prize": "에어팟5 ANC(1명)·네이버페이 3만원(40명)·GS25 1만원(100명) 추첨",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSf9WJjVuW31LN8M54z3vcOGtf0HyQFA3eu3wZH898FRE210Fw/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "인스타 @gbdc_hauri 기존 팔로잉 확인 → 팔로우 화면 캡처 업로드 → 12/03 이벤트 게시물에 @[계정 비공개] 댓글 게시(08:18) → 콘텐츠 제안·응모자/***-****-****·동의 → \"응답이 기록되었습니다\" 확인(08:15) · 발표 12/16",
+   "keys": [
+    "gform:1FAIpQLSf9WJjVuW31LN8M54z3vcOGtf0HyQFA3eu3wZH898FRE210Fw",
+    "title:경상북도개발공사콘텐츠추천댓글"
+   ]
+  },
+  {
+   "no": 355,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "풍수해·지진재해보험 OX 퀴즈",
+   "prize": "편의점 모바일상품권 5,000원 상당 (1,000명 추첨)",
+   "deadline": "2026-12-12",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "행정안전부 OX 5문항(X·O·O·X·O) → 동의 → 응모자/***-****-**** → \"응답이 기록되었습니다\" 확인(08:10) · 발표·발송 12/18 이내",
+   "keys": [
+    "gform:1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA",
+    "title:풍수해지진재해보험ox퀴즈"
+   ]
+  },
   {
    "no": 354,
    "appliedAt": "2026-12-11",

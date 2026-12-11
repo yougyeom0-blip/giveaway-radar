@@ -1,6 +1,6 @@
 {
  "site": "경품 레이더",
- "generatedAt": "2026-12-12T08:07:22+09:00",
+ "generatedAt": "2026-12-12T08:25:58+09:00",
  "today": "2026-12-12",
  "count": 878,
  "mode": "external",
@@ -12,7 +12,7 @@
    "count": 188,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T08:07:20+09:00",
+   "fetchedAt": "2026-12-12T08:25:57+09:00",
    "mergedCount": 105
   },
   {
@@ -22,7 +22,7 @@
    "count": 50,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T08:07:20+09:00",
+   "fetchedAt": "2026-12-12T08:25:57+09:00",
    "mergedCount": 36
   },
   {
@@ -32,7 +32,7 @@
    "count": 102,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T08:07:20+09:00",
+   "fetchedAt": "2026-12-12T08:25:57+09:00",
    "mergedCount": 74
   },
   {
@@ -42,7 +42,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://moapick24.com/llms-full.txt: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-12T08:07:20+09:00",
+   "fetchedAt": "2026-12-12T08:25:57+09:00",
    "mergedCount": 0
   },
   {
@@ -52,7 +52,7 @@
    "count": 156,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T08:07:20+09:00",
+   "fetchedAt": "2026-12-12T08:25:57+09:00",
    "mergedCount": 141
   },
   {
@@ -62,7 +62,7 @@
    "count": 0,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T08:07:20+09:00",
+   "fetchedAt": "2026-12-12T08:25:57+09:00",
    "mergedCount": 0
   },
   {
@@ -72,7 +72,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://zzalzzalboard.xyz/api/events: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-12T08:07:20+09:00",
+   "fetchedAt": "2026-12-12T08:25:57+09:00",
    "mergedCount": 0
   },
   {
@@ -82,7 +82,7 @@
    "count": 128,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T08:07:20+09:00",
+   "fetchedAt": "2026-12-12T08:25:57+09:00",
    "mergedCount": 100
   },
   {
@@ -92,7 +92,7 @@
    "count": 12,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T08:07:20+09:00",
+   "fetchedAt": "2026-12-12T08:25:57+09:00",
    "mergedCount": 10
   },
   {
@@ -102,7 +102,7 @@
    "count": 104,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T08:07:20+09:00",
+   "fetchedAt": "2026-12-12T08:25:57+09:00",
    "mergedCount": 94
   },
   {
@@ -112,7 +112,7 @@
    "count": 271,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T08:07:20+09:00",
+   "fetchedAt": "2026-12-12T08:25:57+09:00",
    "mergedCount": 224
   },
   {
@@ -122,7 +122,7 @@
    "count": 48,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T08:07:20+09:00",
+   "fetchedAt": "2026-12-12T08:25:57+09:00",
    "mergedCount": 48
   },
   {
@@ -132,7 +132,7 @@
    "count": 30,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T08:07:20+09:00",
+   "fetchedAt": "2026-12-12T08:25:57+09:00",
    "mergedCount": 26
   },
   {
@@ -142,7 +142,7 @@
    "count": 22,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T08:07:20+09:00",
+   "fetchedAt": "2026-12-12T08:25:57+09:00",
    "mergedCount": 22
   },
   {
@@ -152,7 +152,7 @@
    "count": 32,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T08:07:20+09:00",
+   "fetchedAt": "2026-12-12T08:25:57+09:00",
    "mergedCount": 32
   },
   {
@@ -162,7 +162,7 @@
    "count": 24,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T08:07:20+09:00",
+   "fetchedAt": "2026-12-12T08:25:57+09:00",
    "mergedCount": 23
   },
   {
@@ -172,14 +172,14 @@
    "count": 83,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T08:07:20+09:00",
+   "fetchedAt": "2026-12-12T08:25:57+09:00",
    "mergedCount": 81
   }
  ],
  "counts": {
   "conditions": {
-   "direct": 325,
-   "login": 56,
+   "direct": 324,
+   "login": 57,
    "sns": 477,
    "identity": 9,
    "app": 4,
@@ -187,8 +187,8 @@
   },
   "platforms": {
    "구글폼": 56,
-   "자체사이트": 378,
-   "네이버폼": 92,
+   "자체사이트": 377,
+   "네이버폼": 93,
    "인스타그램": 152,
    "유튜브": 21,
    "스모어폼": 3,
@@ -7868,8 +7868,8 @@
    "agentForbidden": false
   },
   {
-   "id": "1c63df3563",
-   "key": "url:accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fdocs.google.com%2Fforms%2Fd%2Fe%2F1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA%2Fviewform&dsh=S-450703698%3A1797030283391066&flowEntry=ServiceLogin&flowName=WebLiteSignIn&followup=https%3A%2F%2Fdocs.google.com%2Fforms%2Fd%2Fe%2F1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA%2Fviewform&ltmpl=forms&osid=1&passive=1209600&service=wise",
+   "id": "a9d144f930",
+   "key": "url:accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fdocs.google.com%2Fforms%2Fd%2Fe%2F1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA%2Fviewform&dsh=S455784748%3A1797031417264198&flowEntry=ServiceLogin&flowName=WebLiteSignIn&followup=https%3A%2F%2Fdocs.google.com%2Fforms%2Fd%2Fe%2F1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA%2Fviewform&ltmpl=forms&osid=1&passive=1209600&service=wise",
    "title": "국회방송 ⌜연말 감사 댓글 이벤트⌟ 🎄",
    "host": "국회방송",
    "category": "comment",
@@ -7896,7 +7896,7 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform&followup=https://docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform&ltmpl=forms&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-450703698:1797030283391066",
+   "entryUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform&followup=https://docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform&ltmpl=forms&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S455784748:1797031417264198",
    "entryLabel": "바로 응모",
    "sources": [
     "ssalmeok"
@@ -22107,20 +22107,24 @@
    "agentForbidden": false
   },
   {
-   "id": "73a0b906d8",
-   "key": "naverform:KNGJGVBy05Z",
-   "title": "대구상수도사업본부 겨울철 동파방지 OX퀴즈 이벤트",
-   "host": "대구광역시상수도사업본부",
-   "category": "quiz",
-   "categoryLabel": "퀴즈",
-   "prize": "투썸플레이스 아이스 아메리카노 R (20명)",
+   "id": "3289d6bc4b",
+   "key": "naverform:2WbLtvqk7P7",
+   "title": "대한결핵협회 공식 SNS 구독 이벤트",
+   "host": "대한결핵협회",
+   "category": "follow",
+   "categoryLabel": "팔로우",
+   "prize": "배달의민족 3만원권 (3명) / 메가MGC커피 아이스아메리카노 (20명)",
    "prizes": [
     {
-     "name": "투썸플레이스 아이스 아메리카노 R",
+     "name": "배달의민족 3만원권",
+     "winners": 3
+    },
+    {
+     "name": "메가MGC커피 아이스아메리카노",
      "winners": 20
     }
    ],
-   "winners": 20,
+   "winners": 23,
    "deadline": "2026-12-18",
    "deadlineTime": "23:30",
    "condition": "sns",
@@ -22128,19 +22132,19 @@
    "platform": "naver_form",
    "platformLabel": "네이버폼",
    "requires": {
-    "login": false,
+    "login": true,
     "sns": true,
     "identity": false,
     "app": false,
     "captcha": false,
     "purchase": false
    },
-   "eligibility": "",
+   "eligibility": "만 14세 이상",
    "region": "",
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://form.naver.com/response/KNGJGVBy05Z",
+   "entryUrl": "https://form.naver.com/response/2WbLtvqk7P7",
    "entryLabel": "바로 응모",
    "sources": [
     "ddalkak"
@@ -22148,8 +22152,8 @@
    "sourceNames": [
     "딸깍"
    ],
-   "sourceUrl": "https://ddalkak.work/events/daeguwater-freeze-ox-quiz-2612",
-   "estMinutes": 3,
+   "sourceUrl": "https://ddalkak.work/events/knta-sns-follow-2612",
+   "estMinutes": 5,
    "addedAt": "2026-12-10",
    "announcedAt": "",
    "agentForbidden": false
@@ -25068,8 +25072,8 @@
    "agentForbidden": false
   },
   {
-   "id": "5db58b48aa",
-   "key": "url:naver.me/5kPHtrsr",
+   "id": "305a8a9258",
+   "key": "url:link.naver.com/bridge?dst=naversearchapp%3A%2F%2Finappbrowser%3Furl%3Dhttps%253A%252F%252Fform.naver.com%252Fresponse%252FDuZ8xVwlfPP%26version%3D10%26sourceReferer%3Dshare&url=https%3A%2F%2Fform.naver.com%2Fresponse%2FDuZ8xVwlfPP",
    "title": "사천시 맛집·대표음식 발굴 설문조사",
    "host": "사천시",
    "category": "survey",
@@ -25101,7 +25105,7 @@
    "subregion": "사천",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://naver.me/5kPHtrsr",
+   "entryUrl": "https://link.naver.com/bridge?url=https%3A%2F%2Fform.naver.com%2Fresponse%2FDuZ8xVwlfPP&dst=naversearchapp%3A%2F%2Finappbrowser%3Furl%3Dhttps%253A%252F%252Fform.naver.com%252Fresponse%252FDuZ8xVwlfPP%26version%3D10%26sourceReferer%3Dshare",
    "entryLabel": "바로 응모",
    "sources": [
     "ddalkak",
@@ -25118,8 +25122,8 @@
    "agentForbidden": false
   },
   {
-   "id": "470a1870df",
-   "key": "url:naver.me/FWT5uBmf",
+   "id": "4ecf912b71",
+   "key": "naverform:BHYVR6InSQX",
    "title": "1Q 200커버드콜액티브 ETF 신규 상장 퀴즈 이벤트(~12/20)",
    "host": "12/20(일)",
    "category": "survey",
@@ -25129,12 +25133,12 @@
    "winners": 100,
    "deadline": "2026-12-20",
    "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "own_site",
-   "platformLabel": "자체사이트",
+   "condition": "login",
+   "conditionLabel": "로그인 필요",
+   "platform": "naver_form",
+   "platformLabel": "네이버폼",
    "requires": {
-    "login": false,
+    "login": true,
     "sns": false,
     "identity": false,
     "app": false,
@@ -25146,7 +25150,7 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://naver.me/FWT5uBmf",
+   "entryUrl": "https://form.naver.com/response/BHYVR6InSQX",
    "entryLabel": "바로 응모",
    "sources": [
     "ssalmeok"
