@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-12T08:41:40+09:00",
+ "generatedAt": "2026-12-12T08:52:33+09:00",
  "today": "2026-12-12",
  "source": "서브폰 2 장부",
- "count": 269,
+ "count": 274,
  "summary": {
-  "total": 269,
+  "total": 274,
   "won": 0,
   "lost": 0,
-  "wait": 269,
+  "wait": 274,
   "withAnnounce": 143,
   "announcePassed": 0
  },
@@ -582,7 +582,17 @@
   "url:docs.google.com/forms/d/e/1faipqlsczztck1snd_4emqbkzm75eacaygnm3diddz8a6hjva7y_zeq/viewform": 268,
   "title:2026 지역N문화 만족도 조사 이벤트": 268,
   "url:form.naver.com/response/1i1qjqvzder": 269,
-  "title:[비짓부산] 겨울관광 특화페이지 '올 겨울, 나에게 필요한 부산처방은?' 이벤트": 269
+  "title:[비짓부산] 겨울관광 특화페이지 '올 겨울, 나에게 필요한 부산처방은?' 이벤트": 269,
+  "url:docs.google.com/forms/d/e/1faipqlsfbu5zyvqtdu1umh9byqrknjwbyyjouuhhq6mm-q6pmef2qoa/viewform": 270,
+  "title:2026 남원 IC 명칭 변경 시민 의견 수렴 이벤트": 270,
+  "url:form.naver.com/response/4jz7mcci3pr": 271,
+  "title:북항 재개발사업 국민체감도 설문조사": 271,
+  "url:form.naver.com/response/1ljxiad1bnr": 272,
+  "title:12월 이달의 수산물 초성 퀴즈 이벤트": 272,
+  "url:form.naver.com/response/faj2txda0ob": 273,
+  "title:2026 광산구 SNS 만족도 설문조사": 273,
+  "url:form.naver.com/response/8dzf4fc3ry0": 274,
+  "title:<모두의 카드> 정책 홍보 캠페인 설문조사": 274
  },
  "entries": [
   {
@@ -5202,6 +5212,91 @@
    "keys": [
     "url:form.naver.com/response/1i1qjqvzder",
     "title:[비짓부산] 겨울관광 특화페이지 '올 겨울, 나에게 필요한 부산처방은?' 이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 270,
+   "appliedAt": "2026-12-12",
+   "title": "2026 남원 IC 명칭 변경 시민 의견 수렴 이벤트",
+   "prize": "경품 공지 참고 (남원시 이벤트)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA/viewform",
+   "announcedAt": "",
+   "note": "광한루 명칭 변경 찬성·이유 선택, 추가의견·인적사항 제출('응답이 기록되었습니다')",
+   "keys": [
+    "url:docs.google.com/forms/d/e/1faipqlsfbu5zyvqtdu1umh9byqrknjwbyyjouuhhq6mm-q6pmef2qoa/viewform",
+    "title:2026 남원 IC 명칭 변경 시민 의견 수렴 이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 271,
+   "appliedAt": "2026-12-12",
+   "title": "북항 재개발사업 국민체감도 설문조사",
+   "prize": "모바일 커피쿠폰 (50명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/4Jz7MccI3Pr",
+   "announcedAt": "",
+   "note": "6페이지 설문 제출('답변이 제출되었습니다'), 비로그인 응모",
+   "keys": [
+    "url:form.naver.com/response/4jz7mcci3pr",
+    "title:북항 재개발사업 국민체감도 설문조사"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 272,
+   "appliedAt": "2026-12-12",
+   "title": "12월 이달의 수산물 초성 퀴즈 이벤트",
+   "prize": "다이소 모바일 금액권 1만원권 (10명 추첨)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/1LJxIad1bNR",
+   "announcedAt": "2026-12-31",
+   "note": "정답 '숭어'(초성 ㅅㅇ) 제출('답변이 제출되었습니다'). 인스타 공개 댓글 단계는 별도",
+   "keys": [
+    "url:form.naver.com/response/1ljxiad1bnr",
+    "title:12월 이달의 수산물 초성 퀴즈 이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 273,
+   "appliedAt": "2026-12-12",
+   "title": "2026 광산구 SNS 만족도 설문조사",
+   "prize": "모바일 상품권 (100명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/FaJ2txDa0Ob",
+   "announcedAt": "2026-12-15",
+   "note": "단일 페이지 설문 제출('답변이 제출되었습니다'), 거주지는 광산구로 응답",
+   "keys": [
+    "url:form.naver.com/response/faj2txda0ob",
+    "title:2026 광산구 SNS 만족도 설문조사"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 274,
+   "appliedAt": "2026-12-12",
+   "title": "<모두의 카드> 정책 홍보 캠페인 설문조사",
+   "prize": "모바일 상품권 (100명 추첨)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/8dZF4fC3RY0",
+   "announcedAt": "",
+   "note": "35문항 단일 페이지 설문 제출('답변이 제출되었습니다')",
+   "keys": [
+    "url:form.naver.com/response/8dzf4fc3ry0",
+    "title:<모두의 카드> 정책 홍보 캠페인 설문조사"
    ],
    "result": "대기"
   }
