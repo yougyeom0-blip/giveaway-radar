@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-11T12:40:00+09:00",
+  "generatedAt": "2026-12-11T13:00:00+09:00",
   "today": "2026-12-11",
   "source": "서브폰 3 장부",
-  "count": 125,
+  "count": 134,
   "summary": {
-    "total": 125,
+    "total": 134,
     "won": 0,
     "lost": 0,
-    "wait": 125,
-    "withAnnounce": 60,
+    "wait": 134,
+    "withAnnounce": 69,
     "announcePassed": 1
   },
   "byKey": {
@@ -351,6 +351,90 @@
     "youtube:HSFX_P2geEo": {
       "result": "대기",
       "announcedAt": "2026-12-23"
+    },
+    "youtube:GxQlXTCjfAg": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "gform:1FAIpQLSfn35GeujBGo6MG_QqMnqxhhHplhuHbfoz8PpfzgiE2sZrvAQ": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "title:인천광역시의회 문화복지위원회 댓글 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "youtube:XSkRoDaYxH4": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "gform:1FAIpQLSccjxe44pPKT_ZPTT31S7DfLgw_xYExYhPem2ALJF8_pHsXoA": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "title:인천광역시의회 의회운영위원회 댓글 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "youtube:Q9rFIfzfOpU": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "gform:1FAIpQLScc4Y6yb81k4QpgmhGlsaBdlj0KiIDx-UOtRZ_wQUf4P1gctw": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "title:인천광역시의회 산업경제위원회 댓글 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "youtube:wKd2OXqvvMM": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "title:부산광역시의회 기획재경위원회 행정문화위원회 댓글 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "youtube:W8V1PT8aioc": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "title:부산광역시의회 복지환경위원회 건설교통위원회 댓글 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "youtube:EwS1T-48dCM": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "title:부산광역시의회 해양도시안전위원회 교육위원회 댓글 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "youtube:KrGLaHtwylI": {
+      "result": "대기",
+      "announcedAt": "2026-12-17"
+    },
+    "title:교보생명 퇴직연금 보증형 실적배당보험 퀴즈 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-17"
+    },
+    "youtube:Vp8AM8TC8bw": {
+      "result": "대기",
+      "announcedAt": "2026-12-14"
+    },
+    "title:한국발명진흥회 시청 소감 댓글 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-14"
+    },
+    "youtube:8m-FPPKd8gg": {
+      "result": "대기",
+      "announcedAt": "2026-12-31"
+    },
+    "title:NH농협카드 아시아오픈마라톤 권화운 댓글 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-31"
     }
   },
   "entries": [
@@ -2455,6 +2539,162 @@
         "insta:DgyVB3xzuVE",
         "title:멕시카나 어워드"
       ]
+    },
+    {
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "인천광역시의회 문화복지위원회 댓글 이벤트 — 우리는 어떤 도시에서 살고 싶을까요?",
+      "prize": "네이버페이 포인트 1만원(3명)·메가커피 HOT 아메리카노(20명)",
+      "deadline": "2026-12-21",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=GxQlXTCjfAg",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "구독 유지·좋아요 후 정답 '웃음' 감상 댓글 게시(공시혁), 구글폼 제출 확인. 정답은 영상 1:11 '모두가 살고싶은 도시를 만드는!' 화면으로 확인",
+      "keys": [
+        "youtube:GxQlXTCjfAg",
+        "gform:1FAIpQLSfn35GeujBGo6MG_QqMnqxhhHplhuHbfoz8PpfzgiE2sZrvAQ",
+        "title:인천광역시의회 문화복지위원회 댓글 이벤트"
+      ],
+      "no": 127
+    },
+    {
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "인천광역시의회 의회운영위원회 댓글 이벤트 — 시민의 목소리는 어떻게 의회에 닿을까요?",
+      "prize": "올리브영 모바일상품권(3명)·메가커피 HOT 아메리카노(20명)",
+      "deadline": "2026-12-21",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=XSkRoDaYxH4",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "구독 유지·좋아요 후 정답 '신뢰' 감상 댓글 게시, 구글폼 제출 확인. 정답은 영상 1:08 '원칙 위에 신뢰를 세우는 의정' 카드로 확인",
+      "keys": [
+        "youtube:XSkRoDaYxH4",
+        "gform:1FAIpQLSccjxe44pPKT_ZPTT31S7DfLgw_xYExYhPem2ALJF8_pHsXoA",
+        "title:인천광역시의회 의회운영위원회 댓글 이벤트"
+      ],
+      "no": 128
+    },
+    {
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "인천광역시의회 산업경제위원회 댓글 이벤트 — 인천의 성장은 어디에서 시작될까요?",
+      "prize": "CU 모바일상품권 1만원(3명)·메가커피 HOT 아메리카노(20명)",
+      "deadline": "2026-12-21",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=Q9rFIfzfOpU",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "구독 유지·좋아요 후 정답 '가능성' 감상 댓글 게시, 구글폼 제출 확인. 정답은 영상 0:31 '이들의 가능성을 응원해' 화면으로 확인",
+      "keys": [
+        "youtube:Q9rFIfzfOpU",
+        "gform:1FAIpQLScc4Y6yb81k4QpgmhGlsaBdlj0KiIDx-UOtRZ_wQUf4P1gctw",
+        "title:인천광역시의회 산업경제위원회 댓글 이벤트"
+      ],
+      "no": 129
+    },
+    {
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "부산광역시의회 상임위원회 플레이리스트 이벤트 — 기획재경위원회 × 행정문화위원회",
+      "prize": "메가커피 기프티콘 1만원권(20명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=wKd2OXqvvMM",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "기존 구독·좋아요 후 퀴즈 정답 '① 부산시의회'와 시청 후기 댓글 게시(폼 없음, 댓글로 추첨)",
+      "keys": [
+        "youtube:wKd2OXqvvMM",
+        "title:부산광역시의회 기획재경위원회 행정문화위원회 댓글 이벤트"
+      ],
+      "no": 130
+    },
+    {
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "부산광역시의회 상임위원회 플레이리스트 이벤트 — 복지환경위원회 × 건설교통위원회",
+      "prize": "메가커피 기프티콘 1만원권(20명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=W8V1PT8aioc",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "기존 구독·좋아요 후 퀴즈 정답 '② 정례회'와 시청 후기 댓글 게시(폼 없음)",
+      "keys": [
+        "youtube:W8V1PT8aioc",
+        "title:부산광역시의회 복지환경위원회 건설교통위원회 댓글 이벤트"
+      ],
+      "no": 131
+    },
+    {
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "부산광역시의회 상임위원회 플레이리스트 이벤트 — 해양도시안전위원회 × 교육위원회",
+      "prize": "메가커피 기프티콘 1만원권(20명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=EwS1T-48dCM",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "기존 구독·좋아요 후 퀴즈 정답 '① 행정사무감사'와 시청 후기 댓글 게시(폼 없음)",
+      "keys": [
+        "youtube:EwS1T-48dCM",
+        "title:부산광역시의회 해양도시안전위원회 교육위원회 댓글 이벤트"
+      ],
+      "no": 132
+    },
+    {
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "교보생명 퇴직연금 보증형 실적배당보험 출시 기념 퀴즈 이벤트",
+      "prize": "투썸플레이스 아메리카노(HOT) 모바일 쿠폰(100명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=KrGLaHtwylI",
+      "result": "대기",
+      "announcedAt": "2026-12-17",
+      "note": "기존 구독·좋아요 후 정답 '② 20년' 댓글 게시(폼 없음)",
+      "keys": [
+        "youtube:KrGLaHtwylI",
+        "title:교보생명 퇴직연금 보증형 실적배당보험 퀴즈 이벤트"
+      ],
+      "no": 133
+    },
+    {
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "한국발명진흥회 소상공인 IP 창출 지원사업 영상 시청 소감 이벤트",
+      "prize": "네이버페이 포인트 1만원(10명)",
+      "deadline": "2026-12-11",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=Vp8AM8TC8bw",
+      "result": "대기",
+      "announcedAt": "2026-12-14",
+      "note": "기존 구독·좋아요 후 시청 소감 댓글 게시(폼 없음, 커뮤니티 공지 발표)",
+      "keys": [
+        "youtube:Vp8AM8TC8bw",
+        "title:한국발명진흥회 시청 소감 댓글 이벤트"
+      ],
+      "no": 134
+    },
+    {
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "NH농협카드 아시아오픈마라톤 X 권화운 댓글 이벤트",
+      "prize": "스타벅스 아이스 아메리카노(R)(100명)",
+      "deadline": "2026-12-24",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=8m-FPPKd8gg",
+      "result": "대기",
+      "announcedAt": "2026-12-31",
+      "note": "기존 구독·좋아요 유지, 공시혁 계정 댓글 12-10 게시 확인 — 게시물당 1회 규칙으로 재댓글 없음(폼 없음, 개별 안내)",
+      "keys": [
+        "youtube:8m-FPPKd8gg",
+        "title:NH농협카드 아시아오픈마라톤 권화운 댓글 이벤트"
+      ],
+      "no": 135
     }
   ]
 }
