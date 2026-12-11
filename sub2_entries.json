@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-11T16:55:00+09:00",
+ "generatedAt": "2026-12-11T17:20:00+09:00",
  "today": "2026-12-11",
  "source": "서브폰 2 장부",
- "count": 253,
+ "count": 254,
  "summary": {
-  "total": 253,
+  "total": 254,
   "won": 0,
   "lost": 0,
-  "wait": 253,
-  "withAnnounce": 133,
+  "wait": 254,
+  "withAnnounce": 134,
   "announcePassed": 0
  },
  "byKey": {
@@ -543,7 +543,9 @@
   "url:https://www.instagram.com/p/DggoUvbI6Xc/": 252,
   "title:법제처주요업무십자말풀이이벤트": 252,
   "url:https://www.instagram.com/p/DgqxhlkB7Lf/": 253,
-  "title:2027년예산속숨은낱말을찾아라": 253
+  "title:2027년예산속숨은낱말을찾아라": 253,
+  "url:https://www.instagram.com/p/DggtU9IjWR5/": 254,
+  "title:희망길벗로고찾기퀴즈이벤트": 254
  },
  "entries": [
   {
@@ -4885,6 +4887,23 @@
    "keys": [
     "url:https://www.instagram.com/p/DgqxhlkB7Lf/",
     "title:2027년예산속숨은낱말을찾아라"
+   ]
+  },
+  {
+   "no": 254,
+   "appliedAt": "2026-12-11",
+   "title": "희망길벗 로고 찾기 퀴즈 이벤트",
+   "prize": "메가커피 카페라떼 (30명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DggtU9IjWR5/",
+   "result": "대기",
+   "announcedAt": "2026-12-19",
+   "note": "팔로우(@kspokrace)·좋아요·정답 댓글(4번) 게시 확인 (2026-12-11)",
+   "keys": [
+    "url:https://www.instagram.com/p/DggtU9IjWR5/",
+    "title:희망길벗로고찾기퀴즈이벤트"
    ]
   }
  ]
