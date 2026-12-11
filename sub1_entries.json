@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-11T11:40:00+09:00",
+ "generatedAt": "2026-12-11T12:10:00+09:00",
  "today": "2026-12-11",
  "source": "서브폰 1 장부",
- "count": 52,
+ "count": 57,
  "summary": {
-  "total": 52,
+  "total": 57,
   "won": 0,
   "lost": 0,
-  "wait": 52,
+  "wait": 57,
   "withAnnounce": 12,
   "announcePassed": 0
  },
@@ -461,6 +461,58 @@
    "announcedAt": ""
   },
   "gform:1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSeUjEWHjgZ9mgw8Zy11tWxgKiibSxTw4kj0JCN8HA_VuwdPdw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "instagram:DgYqkUNE-EP": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:중고제 과거시험 · 바로알기 퀴즈 이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSd2ab50veCTuf3-8SYUBzAz1A49ffgzQn5HGDUxULo2ZoqAMQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "youtube:UgkxVlcjduM52a466wmAB7LvWlLdJj9PWqYV": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:새해 나는 이렇게 될거양": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:5w7xSAtt9vm": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "instagram:DgpBebyEY-N": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:충북교육에 바라는 한 마디": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:ELzF1DEjgGU": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:국가정상화 프로젝트 캠페인 만족도 조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "instagram:DgoMqNVo-3Y": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:독립기념관 나의 작은 광복 댓글 이벤트": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -1361,6 +1413,94 @@
     "gform:1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg",
     "title:용인문화재단 2026 5대사업을 뽑아주세요 이벤트"
    ]
+  },
+  {
+   "no": 53,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "중고제 과거시험 · 바로알기 퀴즈 이벤트 (충남문화관광재단)",
+   "prize": "스타벅스 e카드 교환권 1만원 (250명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://forms.gle/rGPpW3qQiQbRuf4G8",
+   "note": "인스타 @cnctf_official 팔로우·좋아요·정답 댓글(1번3/2번1/3번김창룡) 후 캡처 1장 첨부, '응답이 기록되었습니다' 확인",
+   "keys": [
+    "gform:1FAIpQLSeUjEWHjgZ9mgw8Zy11tWxgKiibSxTw4kj0JCN8HA_VuwdPdw",
+    "instagram:DgYqkUNE-EP",
+    "title:중고제 과거시험 · 바로알기 퀴즈 이벤트"
+   ],
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "no": 54,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "2027년 새해 나는 이렇게 될거양 이벤트 (노원구 노원NOW)",
+   "prize": "커피 교환권 5천원 상당 (250명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://forms.gle/E2SxQx3fVRn9ekYd8",
+   "note": "유튜브 노원NOW 구독·게시물 댓글 작성 후 구독/댓글 캡처 2장 첨부, 응답 기록 확인",
+   "keys": [
+    "gform:1FAIpQLSd2ab50veCTuf3-8SYUBzAz1A49ffgzQn5HGDUxULo2ZoqAMQ",
+    "youtube:UgkxVlcjduM52a466wmAB7LvWlLdJj9PWqYV",
+    "title:새해 나는 이렇게 될거양"
+   ],
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "no": 55,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "충북교육에 바라는 한 마디 이벤트 (충청북도교육청)",
+   "prize": "배스킨라빈스 싱글레귤러 (100명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/5w7xSAtt9vm",
+   "note": "인스타 @cb_edugram 팔로우·좋아요·댓글, 팔로우/댓글 캡처 2장 첨부, '답변이 제출되었습니다' 확인",
+   "keys": [
+    "naverform:5w7xSAtt9vm",
+    "instagram:DgpBebyEY-N",
+    "title:충북교육에 바라는 한 마디"
+   ],
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "no": 56,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "〈국가정상화 프로젝트〉 캠페인 만족도 조사",
+   "prize": "장보기 상품권 1만원(5명)·문화상품권 5천원(20명)·편의점 2천원(175명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/ELzF1DEjgGU",
+   "note": "영상 3편 시청 후 29문항 응답(주관식 3개 성실 기재), '답변이 제출되었습니다' 확인",
+   "keys": [
+    "naverform:ELzF1DEjgGU",
+    "title:국가정상화 프로젝트 캠페인 만족도 조사"
+   ],
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "no": 57,
+   "appliedAt": "2026-12-11",
+   "platform": "인스타그램",
+   "title": "독립기념관 '나의 작은 광복' 댓글 이벤트",
+   "prize": "'나의 작은 광복' 씨앗 굿즈 (인원 미공개)",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgoMqNVo-3Y/",
+   "note": "인스타 @koreai815 팔로우·좋아요·'나의 작은 광복' 댓글 작성(댓글 218번째로 게시 확인)",
+   "keys": [
+    "instagram:DgoMqNVo-3Y",
+    "title:독립기념관 나의 작은 광복 댓글 이벤트"
+   ],
+   "result": "대기",
+   "announcedAt": ""
   }
  ]
 }
