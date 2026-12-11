@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-11T21:00:00+09:00",
+ "generatedAt": "2026-12-11T16:40:00+09:00",
  "today": "2026-12-11",
  "source": "서브폰 2 장부",
- "count": 259,
+ "count": 264,
  "summary": {
-  "total": 259,
+  "total": 264,
   "won": 0,
   "lost": 0,
-  "wait": 259,
-  "withAnnounce": 134,
+  "wait": 264,
+  "withAnnounce": 143,
   "announcePassed": 0
  },
  "byKey": {
@@ -555,7 +555,22 @@
   "insta:Dgo8c1iPsyH": 258,
   "title:공공디자인 채널 만족도 조사하고 커피 받자 이벤트!!": 258,
   "insta:Dgi8Xd1kjl4": 259,
-  "title:『문화+서울』 독자 설문조사 (기간 연장)": 259
+  "title:『문화+서울』 독자 설문조사 (기간 연장)": 259,
+  "gform:1FAIpQLSd53CLM1kxGODHakY8x7y28dt4mMB_IYvH8nvwdjrYENb6GHA": 260,
+  "insta:DgglIgHS1ws": 260,
+  "title:경기도주거복지센터 SNS 만족도 조사 EVENT": 260,
+  "naverform:1p58JGpk1nJ": 261,
+  "insta:DgrKgFpn-Iz": 261,
+  "title:경북개발공사 매입임대주택 입주수요조사 설문 이벤트": 261,
+  "gform:1FAIpQLSf9WJjVuW31LN8M54z3vcOGtf0HyQFA3eu3wZH898FRE210Fw": 262,
+  "insta:DgY1xcPmNBa": 262,
+  "title:경상북도개발공사 2027 보고 싶은 콘텐츠 댓글 이벤트": 262,
+  "naverform:GBYgnFB5Gql": 263,
+  "insta:DgrM_GhkT6J": 263,
+  "title:아르떼라이브러리 디지털도서관 개편 만족도 조사": 263,
+  "gform:1FAIpQLSeBEA2iJ0CyNP7k_UtsNHDMUJO3pTj4gT4-JceuGqmOZihF9A": 264,
+  "insta:DgooUTRPsk7": 264,
+  "title:한국도로공사 길통이와 차로차로 탄생 10주년 퀴즈": 264
  },
  "entries": [
   {
@@ -4402,7 +4417,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSede_dOXMyn_NELsRn5-8FT99TarHtXduF2R9kIE7zJpedouw/viewform",
    "result": "대기",
    "announcedAt": "",
-   "note": "15페이지 설문 제출, 완료 화면 확인. 남/30대/경남 김해, 연락처 010-7660-9715",
+   "note": "15페이지 설문 제출, 완료 화면 확인. 남/30대/경남 김해, 연락처 입력",
    "keys": [
     "title:2026년 ODA Korea 홈페이지 사용자 만족도 조사"
    ]
@@ -5000,6 +5015,96 @@
     "insta:Dgi8Xd1kjl4",
     "title:『문화+서울』 독자 설문조사 (기간 연장)"
    ]
+  },
+  {
+   "no": 260,
+   "appliedAt": "2026-12-11",
+   "title": "경기도주거복지센터 SNS 만족도 조사 EVENT",
+   "prize": "투썸플레이스 아메리카노 (100명)",
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://forms.gle/TL3b2ZKdSRt3APRz5",
+   "announcedAt": "2026-12-15",
+   "note": "프로필 링크 구글폼 3페이지 제출('응답이 기록되었습니다'), 기존 팔로우 유지·좋아요·'참여완료' 댓글 게시",
+   "keys": [
+    "gform:1FAIpQLSd53CLM1kxGODHakY8x7y28dt4mMB_IYvH8nvwdjrYENb6GHA",
+    "insta:DgglIgHS1ws",
+    "title:경기도주거복지센터 SNS 만족도 조사 EVENT"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 261,
+   "appliedAt": "2026-12-11",
+   "title": "경북개발공사 매입임대주택 입주수요조사 설문 이벤트",
+   "prize": "커피 기프티콘 5천원 (50명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "23:59",
+   "platform": "인스타그램",
+   "url": "https://form.naver.com/response/1p58JGpk1nJ",
+   "announcedAt": "2026-12-17",
+   "note": "프로필 링크 네이버폼(비로그인) 제출 완료, 좋아요·'설문 참여 완료' 댓글 게시",
+   "keys": [
+    "naverform:1p58JGpk1nJ",
+    "insta:DgrKgFpn-Iz",
+    "title:경북개발공사 매입임대주택 입주수요조사 설문 이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 262,
+   "appliedAt": "2026-12-11",
+   "title": "경상북도개발공사 2027 보고 싶은 콘텐츠 댓글 이벤트",
+   "prize": "에어팟5 ANC (1명)·네이버페이 3만원 (40명)·GS25 1만원권 (100명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "platform": "인스타그램",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSf9WJjVuW31LN8M54z3vcOGtf0HyQFA3eu3wZH898FRE210Fw/viewform",
+   "announcedAt": "2026-12-16",
+   "note": "팔로우 화면 캡처 첨부해 구글폼 제출('응답이 기록되었습니다'), 댓글은 12/6에 이미 게시돼 있어 그대로 유지",
+   "keys": [
+    "gform:1FAIpQLSf9WJjVuW31LN8M54z3vcOGtf0HyQFA3eu3wZH898FRE210Fw",
+    "insta:DgY1xcPmNBa",
+    "title:경상북도개발공사 2027 보고 싶은 콘텐츠 댓글 이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 263,
+   "appliedAt": "2026-12-11",
+   "title": "아르떼라이브러리 디지털도서관 개편 만족도 조사",
+   "prize": "메가커피 아메리카노 (100명)·네이버페이 5천원 (50명)·1만원 (15명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "23:59",
+   "platform": "인스타그램",
+   "url": "https://form.naver.com/response/GBYgnFB5Gql",
+   "announcedAt": "2026-12-22",
+   "note": "누리집 공지 링크의 네이버폼(비로그인) 5페이지 제출 완료, 신규 팔로우·좋아요·참여완료 댓글 게시",
+   "keys": [
+    "naverform:GBYgnFB5Gql",
+    "insta:DgrM_GhkT6J",
+    "title:아르떼라이브러리 디지털도서관 개편 만족도 조사"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 264,
+   "appliedAt": "2026-12-11",
+   "title": "한국도로공사 길통이와 차로차로 탄생 10주년 퀴즈",
+   "prize": "10주년 미니키링 인형세트 (100명)·캐릭터 키캡키링 (100명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "23:59",
+   "platform": "인스타그램",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeBEA2iJ0CyNP7k_UtsNHDMUJO3pTj4gT4-JceuGqmOZihF9A/viewform",
+   "announcedAt": "2026-12-23",
+   "note": "정답(A-2,B-1,C-3) 댓글 게시 후 프로필 링크 구글폼 제출('응답이 기록되었습니다')",
+   "keys": [
+    "gform:1FAIpQLSeBEA2iJ0CyNP7k_UtsNHDMUJO3pTj4gT4-JceuGqmOZihF9A",
+    "insta:DgooUTRPsk7",
+    "title:한국도로공사 길통이와 차로차로 탄생 10주년 퀴즈"
+   ],
+   "result": "대기"
   }
  ]
 }
