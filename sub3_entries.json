@@ -2,13 +2,13 @@
  "generatedAt": "2026-12-11T11:50:00+09:00",
  "today": "2026-12-11",
  "source": "서브폰 3 장부",
- "count": 93,
+ "count": 94,
  "summary": {
-  "total": 93,
+  "total": 94,
   "won": 0,
   "lost": 0,
-  "wait": 93,
-  "withAnnounce": 46,
+  "wait": 94,
+  "withAnnounce": 47,
   "announcePassed": 1
  },
  "byKey": {
@@ -1889,6 +1889,24 @@
     "youtube:2NJ3XNLea40",
     "youtube:8_kivAEuTaU",
     "title:한국마사회 12월 건전ON 영상 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 95,
+   "appliedAt": "2026-12-11",
+   "platform": "유튜브",
+   "title": "국회방송 ⌜연말 감사 댓글 이벤트⌟",
+   "prize": "Apple 에어팟 5(5명)·BBQ 황금올리브치킨+콜라(130명)·스타벅스 아메리카노(150명), 총 285명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://youtube.com/shorts/KFPNSkuFnIk",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "유튜브 채널 구독 후 이벤트 게시물에 응원·감사 댓글 게시. 구독 화면·댓글 화면 캡처 2장을 구글폼에 첨부해 제출 확인('응답이 기록되었습니다'). 당첨자는 유튜브 커뮤니티 공지.",
+   "keys": [
+    "youtube:KFPNSkuFnIk",
+    "gform:1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA",
+    "title:국회방송 연말 감사 댓글 이벤트"
    ]
   }
  ]
