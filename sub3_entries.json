@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-11T12:20:00+09:00",
+  "generatedAt": "2026-12-11T12:17:01+09:00",
   "today": "2026-12-11",
   "source": "서브폰 3 장부",
-  "count": 99,
+  "count": 114,
   "summary": {
-    "total": 99,
+    "total": 114,
     "won": 0,
     "lost": 0,
-    "wait": 99,
+    "wait": 114,
     "withAnnounce": 51,
     "announcePassed": 1
   },
@@ -1992,6 +1992,261 @@
       "keys": [
         "insta:Dgevlq8ExNo",
         "title:2026 셀프시상식 댓글"
+      ]
+    },
+    {
+      "no": 101,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026년 <KIMST INSIGHT> 4차 만족도 조사",
+      "prize": "커피 기프티콘 1만원 (200명)",
+      "deadline": "2026-12-11",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/KW7mvLRJEp2",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 퀴즈 포함, 1페이지 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/KW7mvLRJEp2",
+        "title:2026년 <KIMST INSIGHT> 4차 만족도 조사"
+      ]
+    },
+    {
+      "no": 102,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026년 강북구 캐릭터 선호도 조사",
+      "prize": "모바일 상품권 1만원권 (150명)",
+      "deadline": "2026-12-11",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/EJiIF4QygiX",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/EJiIF4QygiX",
+        "title:2026년 강북구 캐릭터 선호도 조사"
+      ]
+    },
+    {
+      "no": 103,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026년 광산구 SNS 채널 만족도 조사",
+      "prize": "배달앱 모바일쿠폰 1만원권 (100명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/FaJ2txDa0Ob",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/FaJ2txDa0Ob",
+        "title:2026년 광산구 SNS 채널 만족도 조사"
+      ]
+    },
+    {
+      "no": 104,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026년 양평군 군정홍보 선호도 및 실태조사",
+      "prize": "모바일 편의점 상품권 1만원권 (200명)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/AXwqcHBrOdW",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) sub1·sub2 선행(이름 다름) · 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/AXwqcHBrOdW",
+        "title:2026년 양평군 군정홍보 선호도 및 실태조사"
+      ]
+    },
+    {
+      "no": 105,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026년 농지은행 인지도 및 홍보 만족도 조사",
+      "prize": "모바일 쿠폰 1만원 (최대 300명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/7vukTIu6qqA",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 2페이지 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/7vukTIu6qqA",
+        "title:2026년 농지은행 인지도 및 홍보 만족도 조사"
+      ]
+    },
+    {
+      "no": 106,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026년 강북구 유튜브·SNS 만족도 조사",
+      "prize": "모바일 상품권 1만원권 (200명)",
+      "deadline": "2026-12-14",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/CYiHuJ1pbYW",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 3페이지 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/CYiHuJ1pbYW",
+        "title:2026년 강북구 유튜브·SNS 만족도 조사"
+      ]
+    },
+    {
+      "no": 107,
+      "appliedAt": "2026-12-11",
+      "platform": "구글폼",
+      "title": "2026년도 성평등가족부 대표 누리집 이용 만족도 조사",
+      "prize": "커피·제과상품권 1만원권 (300명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://forms.gle/qBqAYrDdLrEm7ANK9",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries·sub1·sub2 선행(이름 다름) · 응답 기록 확인",
+      "keys": [
+        "url:https://forms.gle/qBqAYrDdLrEm7ANK9",
+        "title:2026년도 성평등가족부 대표 누리집 이용 만족도 조사"
+      ]
+    },
+    {
+      "no": 108,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "[조세심판원] 2026년 우수심판례 대국민 투표 이벤트",
+      "prize": "네이버페이 1만원(100명)·교보문고 5만원(10명)",
+      "deadline": "2026-12-17",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/Ab8mFY6c0tH",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) sub1·sub2 선행(이름 다름) · 선정이유 100자 이상 작성, 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/Ab8mFY6c0tH",
+        "title:[조세심판원] 2026년 우수심판례 대국민 투표 이벤트"
+      ]
+    },
+    {
+      "no": 109,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "건강도시 릴레이 이벤트 마음건강 4행시 챌린지",
+      "prize": "건강 간식 기프티콘 (200명)",
+      "deadline": "2026-12-12",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/2nksVwSEKBu",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries·sub1 선행(이름 다름) · 4행시 작성, 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/2nksVwSEKBu",
+        "title:건강도시 릴레이 이벤트 마음건강 4행시 챌린지"
+      ]
+    },
+    {
+      "no": 110,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026년 국민체육진흥공단 SNS 만족도 조사",
+      "prize": "아이스 아메리카노 기프티콘 (100명)",
+      "deadline": "2026-12-11",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/9rzNXA8oObD",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/9rzNXA8oObD",
+        "title:2026년 국민체육진흥공단 SNS 만족도 조사"
+      ]
+    },
+    {
+      "no": 111,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2027년 백호돌이 캘린더 나눔 이벤트",
+      "prize": "2027년 백호돌이 달력 (100명)",
+      "deadline": "2026-12-17",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/9ltwdyDFt3U",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 배송지 입력, 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/9ltwdyDFt3U",
+        "title:2027년 백호돌이 캘린더 나눔 이벤트"
+      ]
+    },
+    {
+      "no": 112,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026 괴산군 SNS를 빛낸 최고의 콘텐츠를 뽑아라",
+      "prize": "모바일 기프티콘 5,000원 상당 (100명)",
+      "deadline": "2026-12-14",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/LHr6TKmacam",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries·sub2 선행(이름 다름) · 투표형 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/LHr6TKmacam",
+        "title:2026 괴산군 SNS를 빛낸 최고의 콘텐츠를 뽑아라"
+      ]
+    },
+    {
+      "no": 113,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026 서울역사박물관 SNS 만족도 조사 이벤트",
+      "prize": "기프티콘 추첨(당첨 인원 미공지)",
+      "deadline": "2026-12-14",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/IfCtMkjYoPs",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 2페이지 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/IfCtMkjYoPs",
+        "title:2026 서울역사박물관 SNS 만족도 조사 이벤트"
+      ]
+    },
+    {
+      "no": 114,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "국가유산돌봄 SNS 만족도조사 EVENT",
+      "prize": "교촌치킨 반마리(간장+레드) (15명)",
+      "deadline": "2026-12-22",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/IZ8cP0959uD",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 2페이지 폼 제출 확인",
+      "keys": [
+        "url:https://form.naver.com/response/IZ8cP0959uD",
+        "title:국가유산돌봄 SNS 만족도조사 EVENT"
+      ]
+    },
+    {
+      "no": 115,
+      "appliedAt": "2026-12-11",
+      "platform": "구글폼",
+      "title": "[TIME ETF] 연금 투자 고민, 연금 AGENT에게 털어놓기 이벤트",
+      "prize": "투썸플레이스 따뜻한 아메리카노R (200명)",
+      "deadline": "2026-12-15",
+      "deadlineTime": "",
+      "url": "https://forms.gle/jsUQuu1idkzYGz3A8",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "중복 재응모(사용자 지시 2026-12-11) my_entries 선행(이름 다름) · 응답 기록 확인",
+      "keys": [
+        "url:https://forms.gle/jsUQuu1idkzYGz3A8",
+        "title:[TIME ETF] 연금 투자 고민 이벤트"
       ]
     }
   ]
