@@ -1,19 +1,19 @@
 {
  "site": "경품 레이더",
- "generatedAt": "2026-12-11T08:37:13+09:00",
+ "generatedAt": "2026-12-11T10:51:44+09:00",
  "today": "2026-12-11",
- "count": 931,
+ "count": 889,
  "mode": "external",
  "sources": [
   {
    "id": "ddalkak",
    "name": "딸깍",
    "home": "https://ddalkak.work/",
-   "count": 183,
+   "count": 204,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-11T08:37:11+09:00",
-   "mergedCount": 162
+   "fetchedAt": "2026-12-11T10:51:42+09:00",
+   "mergedCount": 118
   },
   {
    "id": "hanpun",
@@ -22,8 +22,8 @@
    "count": 50,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-11T08:37:11+09:00",
-   "mergedCount": 30
+   "fetchedAt": "2026-12-11T10:51:42+09:00",
+   "mergedCount": 28
   },
   {
    "id": "yeokdaega",
@@ -32,7 +32,7 @@
    "count": 100,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-11T08:37:11+09:00",
+   "fetchedAt": "2026-12-11T10:51:42+09:00",
    "mergedCount": 73
   },
   {
@@ -42,18 +42,18 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://moapick24.com/llms-full.txt: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-11T08:37:11+09:00",
+   "fetchedAt": "2026-12-11T10:51:42+09:00",
    "mergedCount": 0
   },
   {
    "id": "rewardrank",
    "name": "리워드랭크",
    "home": "https://rewardrank.co.kr/events",
-   "count": 173,
+   "count": 174,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-11T08:37:11+09:00",
-   "mergedCount": 164
+   "fetchedAt": "2026-12-11T10:51:42+09:00",
+   "mergedCount": 166
   },
   {
    "id": "eventhouse",
@@ -62,7 +62,7 @@
    "count": 0,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-11T08:37:11+09:00",
+   "fetchedAt": "2026-12-11T10:51:42+09:00",
    "mergedCount": 0
   },
   {
@@ -72,7 +72,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://zzalzzalboard.xyz/api/events: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-11T08:37:11+09:00",
+   "fetchedAt": "2026-12-11T10:51:42+09:00",
    "mergedCount": 0
   },
   {
@@ -82,8 +82,8 @@
    "count": 80,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-11T08:37:11+09:00",
-   "mergedCount": 67
+   "fetchedAt": "2026-12-11T10:51:42+09:00",
+   "mergedCount": 66
   },
   {
    "id": "lalatap",
@@ -92,7 +92,7 @@
    "count": 12,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-11T08:37:11+09:00",
+   "fetchedAt": "2026-12-11T10:51:42+09:00",
    "mergedCount": 10
   },
   {
@@ -102,7 +102,7 @@
    "count": 120,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-11T08:37:11+09:00",
+   "fetchedAt": "2026-12-11T10:51:42+09:00",
    "mergedCount": 112
   },
   {
@@ -112,7 +112,7 @@
    "count": 271,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-11T08:37:11+09:00",
+   "fetchedAt": "2026-12-11T10:51:42+09:00",
    "mergedCount": 227
   },
   {
@@ -122,7 +122,7 @@
    "count": 46,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-11T08:37:11+09:00",
+   "fetchedAt": "2026-12-11T10:51:42+09:00",
    "mergedCount": 46
   },
   {
@@ -132,7 +132,7 @@
    "count": 30,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-11T08:37:11+09:00",
+   "fetchedAt": "2026-12-11T10:51:42+09:00",
    "mergedCount": 28
   },
   {
@@ -142,7 +142,7 @@
    "count": 22,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-11T08:37:11+09:00",
+   "fetchedAt": "2026-12-11T10:51:42+09:00",
    "mergedCount": 22
   },
   {
@@ -152,7 +152,7 @@
    "count": 31,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-11T08:37:11+09:00",
+   "fetchedAt": "2026-12-11T10:51:42+09:00",
    "mergedCount": 31
   },
   {
@@ -162,7 +162,7 @@
    "count": 22,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-11T08:37:11+09:00",
+   "fetchedAt": "2026-12-11T10:51:42+09:00",
    "mergedCount": 21
   },
   {
@@ -172,40 +172,40 @@
    "count": 77,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-11T08:37:11+09:00",
+   "fetchedAt": "2026-12-11T10:51:42+09:00",
    "mergedCount": 75
   }
  ],
  "counts": {
   "conditions": {
-   "direct": 327,
-   "login": 64,
-   "sns": 522,
+   "direct": 311,
+   "login": 57,
+   "sns": 504,
    "identity": 7,
-   "app": 5,
+   "app": 4,
    "purchase": 6
   },
   "platforms": {
-   "구글폼": 77,
-   "네이버폼": 128,
-   "자체사이트": 366,
-   "인스타그램": 155,
+   "구글폼": 58,
+   "네이버폼": 99,
+   "자체사이트": 369,
+   "인스타그램": 157,
    "유튜브": 24,
    "네이버블로그": 3,
    "페이스북": 1,
    "응모처 미확인": 169,
    "스모어폼": 3,
-   "카카오톡": 4,
+   "카카오톡": 5,
    "모아폼": 1
   },
   "sources": {
-   "ssalmeok": 67,
-   "ddalkak": 162,
-   "rewardrank": 164,
+   "ssalmeok": 66,
+   "ddalkak": 118,
+   "rewardrank": 166,
    "lalatap": 10,
    "eventro": 112,
    "yeokdaega": 73,
-   "hanpun": 30,
+   "hanpun": 28,
    "sayview": 46,
    "contestkorea": 21,
    "dinnerqueen": 28,
@@ -216,9 +216,9 @@
   }
  },
  "dropped": {
-  "noEntry": 7,
+  "noEntry": 71,
   "notice": 0,
-  "dupMerged": 237
+  "dupMerged": 234
  },
  "events": [
   {
@@ -329,7 +329,7 @@
    ],
    "sourceUrl": "https://ddalkak.work/events/gyeyang-sns-survey-2612",
    "estMinutes": 7,
-   "addedAt": "2026-12-10",
+   "addedAt": "2026-12-11",
    "announcedAt": "2026-12-31",
    "agentForbidden": false
   },
@@ -2274,6 +2274,54 @@
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "2026-12-15",
+   "agentForbidden": false
+  },
+  {
+   "id": "037ca38aab",
+   "key": "gform:1FAIpQLSdvjnRX7mTgZTkksIRCNFWa8KyFw5HFcRzFwDg-OmDwxPK9oA",
+   "title": "AI 기반 한류 빅데이터 대시보드 사용자 만족도 조사",
+   "host": "한국국제문화교류진흥원",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "배달의민족 1만원 상품권 (20명)",
+   "prizes": [
+    {
+     "name": "배달의민족 1만원 상품권",
+     "winners": 20
+    }
+   ],
+   "winners": 20,
+   "deadline": "2026-12-11",
+   "deadlineTime": "",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "google_form",
+   "platformLabel": "구글폼",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdvjnRX7mTgZTkksIRCNFWa8KyFw5HFcRzFwDg-OmDwxPK9oA/viewform",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "ddalkak"
+   ],
+   "sourceNames": [
+    "딸깍"
+   ],
+   "sourceUrl": "https://ddalkak.work/events/kofice-kwave-dashboard-survey-2612",
+   "estMinutes": 4,
+   "addedAt": "2026-12-11",
+   "announcedAt": "",
    "agentForbidden": false
   },
   {
@@ -5707,6 +5755,49 @@
    "agentForbidden": false
   },
   {
+   "id": "5abb0e6f1c",
+   "key": "gform:1FAIpQLSemSDzY1GFbo3J_rYDMMdRBLZ3jE5WOVeQMsaG8Js6JY516Cw",
+   "title": "2026 사이언스올 새해 인사말 어드벤트 EVENT",
+   "host": "한국과학창의재단 사이언스올",
+   "category": "quiz",
+   "categoryLabel": "퀴즈",
+   "prize": "경품 공지 참고",
+   "prizes": [],
+   "winners": 100,
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "google_form",
+   "platformLabel": "구글폼",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSemSDzY1GFbo3J_rYDMMdRBLZ3jE5WOVeQMsaG8Js6JY516Cw/viewform",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "ssalmeok"
+   ],
+   "sourceNames": [
+    "쌀먹냥"
+   ],
+   "sourceUrl": "https://ssalmeok.net/e/20261213-16bfe113ff/",
+   "estMinutes": null,
+   "addedAt": "2026-12-09",
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "709608d549",
    "key": "gform:1FAIpQLSeKubMiPyOxp5IuHZ34MgHrk9Ll3_OfPcGmegdemxCMGgWGNg",
    "title": "2026 하반기 국립해양박물관 SNS 만족도 설문조사 이벤트",
@@ -6198,51 +6289,6 @@
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "2026-12-17",
-   "agentForbidden": false
-  },
-  {
-   "id": "5abb0e6f1c",
-   "key": "gform:1FAIpQLSemSDzY1GFbo3J_rYDMMdRBLZ3jE5WOVeQMsaG8Js6JY516Cw",
-   "title": "사이언스올] 새해 인사말 퀴즈 [소요시간 : 30초]",
-   "host": "사이언스올",
-   "category": "quiz",
-   "categoryLabel": "퀴즈",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": 100,
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSemSDzY1GFbo3J_rYDMMdRBLZ3jE5WOVeQMsaG8Js6JY516Cw/viewform",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun",
-    "ssalmeok"
-   ],
-   "sourceNames": [
-    "한푼줍줍",
-    "쌀먹냥"
-   ],
-   "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSemSDzY1GFbo3J_rYDMMdRBLZ3jE5WOVeQMsaG8Js6JY516Cw/viewform",
-   "estMinutes": null,
-   "addedAt": "2026-12-09",
-   "announcedAt": "",
    "agentForbidden": false
   },
   {
@@ -7454,12 +7500,10 @@
    "entryUrl": "https://history.seoul.go.kr/bbsctt/view.do?bbscttSn=2612090001&key=2210200045",
    "entryLabel": "공식 페이지에서 응모",
    "sources": [
-    "rewardrank",
-    "hanpun"
+    "rewardrank"
    ],
    "sourceNames": [
-    "리워드랭크",
-    "한푼줍줍"
+    "리워드랭크"
    ],
    "sourceUrl": "https://rewardrank.co.kr/events/event-4bcc2ea3a97821183369f5e8",
    "estMinutes": null,
@@ -7952,54 +7996,6 @@
    "sourceUrl": "https://rewardrank.co.kr/events/event-b7c48e7780d459e7abb7bbd9",
    "estMinutes": null,
    "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "0a04e695d5",
-   "key": "naverform:drwX9JSan0",
-   "title": "KOPIS 월간공연전산망 만족도 조사",
-   "host": "예술경영지원센터",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "투썸플레이스 아메리카노(R) 기프티콘 (30명)",
-   "prizes": [
-    {
-     "name": "투썸플레이스 아메리카노(R) 기프티콘",
-     "winners": 30
-    }
-   ],
-   "winners": 30,
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/drwX9JSan0",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/kopis-monthly-survey-2612",
-   "estMinutes": 3,
-   "addedAt": "2026-12-09",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -11696,6 +11692,56 @@
    "agentForbidden": false
   },
   {
+   "id": "087d0e8ce9",
+   "key": "gform:1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ",
+   "title": "2026년 화물차 최고속도제한 스티커 대국민 인식도 조사",
+   "host": "한국교통안전공단",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "커피 쿠폰 (100명)",
+   "prizes": [
+    {
+     "name": "커피 쿠폰",
+     "winners": 100
+    }
+   ],
+   "winners": 100,
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "condition": "login",
+   "conditionLabel": "로그인 필요",
+   "platform": "google_form",
+   "platformLabel": "구글폼",
+   "requires": {
+    "login": true,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ/viewform",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "ddalkak",
+    "ssalmeok"
+   ],
+   "sourceNames": [
+    "딸깍",
+    "쌀먹냥"
+   ],
+   "sourceUrl": "https://ddalkak.work/events/kotsa-truck-speed-sticker-survey-2612",
+   "estMinutes": 3,
+   "addedAt": "2026-12-11",
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "6e8570275b",
    "key": "naverform:LhDQNa5W9xi",
    "title": "규제합리화랑 친구되기 블로그 이웃 추가 이벤트",
@@ -13581,49 +13627,6 @@
    "agentForbidden": false
   },
   {
-   "id": "087d0e8ce9",
-   "key": "gform:1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ",
-   "title": "2026년 화물차 최고속도제한 스티커 대국민 인식도 조사",
-   "host": "한국교통안전공단",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-14",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ/viewform",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ssalmeok"
-   ],
-   "sourceNames": [
-    "쌀먹냥"
-   ],
-   "sourceUrl": "https://ssalmeok.net/e/20261214-98bff93e4e/",
-   "estMinutes": null,
-   "addedAt": "2026-12-10",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "8848972217",
    "key": "url:thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113440",
    "title": "2027 SNU ANCHOR 소형 자율드론 미션 챌린지",
@@ -14076,49 +14079,6 @@
     "올콘"
    ],
    "sourceUrl": "https://www.all-con.co.kr/view/contest/545625",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "7bdf71ab00",
-   "key": "url:my-adot.onelink.me/MAbS/openrunevent_share",
-   "title": "에이닷 all 오픈 런 예약",
-   "host": "에이닷",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-14",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "own_site",
-   "platformLabel": "자체사이트",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://my-adot.onelink.me/MAbS/openrunevent_share",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://my-adot.onelink.me/MAbS/openrunevent_share",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -18561,18 +18521,66 @@
    "sources": [
     "ddalkak",
     "rewardrank",
-    "ssalmeok",
     "thinkcontest"
    ],
    "sourceNames": [
     "딸깍",
     "리워드랭크",
-    "쌀먹냥",
     "씽굿"
    ],
    "sourceUrl": "https://ddalkak.work/events/moip-policy-k-cheer-2612",
    "estMinutes": 7,
    "addedAt": "2026-12-10",
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "982a451317",
+   "key": "url:docs.google.com/forms/u/0/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/formResponse",
+   "title": "2026년도 사학연금 홍보성과측정 종합 설문조사",
+   "host": "사학연금공단",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "투썸플레이스 아이스 아메리카노 R 모바일 기프티콘 (300명)",
+   "prizes": [
+    {
+     "name": "투썸플레이스 아이스 아메리카노 R 모바일 기프티콘",
+     "winners": 300
+    }
+   ],
+   "winners": 300,
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "condition": "login",
+   "conditionLabel": "로그인 필요",
+   "platform": "google_form",
+   "platformLabel": "구글폼",
+   "requires": {
+    "login": true,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://docs.google.com/forms/u/0/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/formResponse",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "ddalkak",
+    "hanpun"
+   ],
+   "sourceNames": [
+    "딸깍",
+    "한푼줍줍"
+   ],
+   "sourceUrl": "https://docs.google.com/forms/u/0/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/formResponse",
+   "estMinutes": null,
+   "addedAt": "2026-12-11",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -18920,12 +18928,17 @@
   {
    "id": "8d0d70d971",
    "key": "url:modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=19a743dfccbb4e379b49ee225d36f56a",
-   "title": "現경영가치체계 진단을 위한 2차 국민설문",
-   "host": "국민체육진흥공단",
-   "category": "vote",
-   "categoryLabel": "투표",
-   "prize": "경품 공지 참고",
-   "prizes": [],
+   "title": "KSPO 경영가치체계 진단을 위한 2차 국민설문",
+   "host": "서울올림픽기념국민체육진흥공단",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "5,000원 상당 커피쿠폰 (200명)",
+   "prizes": [
+    {
+     "name": "5,000원 상당 커피쿠폰",
+     "winners": 200
+    }
+   ],
    "winners": 200,
    "deadline": "2026-12-16",
    "deadlineTime": "",
@@ -18949,14 +18962,16 @@
    "entryUrl": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=19a743dfccbb4e379b49ee225d36f56a",
    "entryLabel": "바로 응모",
    "sources": [
+    "ddalkak",
     "ssalmeok"
    ],
    "sourceNames": [
+    "딸깍",
     "쌀먹냥"
    ],
    "sourceUrl": "https://ssalmeok.net/e/20261216-2804f9295d/",
-   "estMinutes": null,
-   "addedAt": "2026-12-03",
+   "estMinutes": 3,
+   "addedAt": "2026-12-11",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -19113,6 +19128,56 @@
    "sourceUrl": "https://ddalkak.work/events/mois-goodprice-survey-2611",
    "estMinutes": 5,
    "addedAt": "2026-11-26",
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "33a4bc2531",
+   "key": "naverform:GhwLDjRGJCO",
+   "title": "2026 대구 동구 SNS 만족도 조사",
+   "host": "대구광역시 동구",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "네이버페이 기프티콘 5천원 90명 추첨",
+   "prizes": [
+    {
+     "name": "네이버페이 기프티콘 5천원 90명 추첨",
+     "winners": 90
+    }
+   ],
+   "winners": 100,
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "naver_form",
+   "platformLabel": "네이버폼",
+   "requires": {
+    "login": true,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "누구나",
+   "region": "대구",
+   "subregion": "동",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://form.naver.com/response/GhwLDjRGJCO",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "ddalkak",
+    "rewardrank"
+   ],
+   "sourceNames": [
+    "딸깍",
+    "리워드랭크"
+   ],
+   "sourceUrl": "https://ddalkak.work/events/dgdonggu-sns-survey-2612",
+   "estMinutes": null,
+   "addedAt": "2026-12-11",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -19700,54 +19765,6 @@
    "agentForbidden": false
   },
   {
-   "id": "f39516f92d",
-   "key": "naverform:3fhWonkR07V",
-   "title": "한국건설기술연구원 구독자가 뽑은 올해의 영상 이벤트",
-   "host": "한국건설기술연구원",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "네이버페이 포인트 5,000원권 (60명)",
-   "prizes": [
-    {
-     "name": "네이버페이 포인트 5,000원권",
-     "winners": 60
-    }
-   ],
-   "winners": 60,
-   "deadline": "2026-12-16",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": true,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/3fhWonkR07V",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/kict-youtube-video-of-year-2612",
-   "estMinutes": 10,
-   "addedAt": "2026-12-10",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "2358e9f963",
    "key": "url:modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=89edcef0c92c4cbda910063920487e2f",
    "title": "AI디지털배움터 웹드라마 퀴즈",
@@ -19846,6 +19863,54 @@
    "agentForbidden": false
   },
   {
+   "id": "ae38478efd",
+   "key": "gform:1FAIpQLSepWVP2pp28ewURFFATHQcGavi7hbooYWSwwS_U29jJQtJbAQ",
+   "title": "2026 산업연구원 홈페이지 제2차 만족도 조사",
+   "host": "산업연구원",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "음료권 모바일쿠폰 (50명)",
+   "prizes": [
+    {
+     "name": "음료권 모바일쿠폰",
+     "winners": 50
+    }
+   ],
+   "winners": 50,
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "condition": "login",
+   "conditionLabel": "로그인 필요",
+   "platform": "google_form",
+   "platformLabel": "구글폼",
+   "requires": {
+    "login": true,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSepWVP2pp28ewURFFATHQcGavi7hbooYWSwwS_U29jJQtJbAQ/viewform",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "ddalkak"
+   ],
+   "sourceNames": [
+    "딸깍"
+   ],
+   "sourceUrl": "https://ddalkak.work/events/kiet-homepage-survey-2nd-2612",
+   "estMinutes": null,
+   "addedAt": "2026-12-11",
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "493884a854",
    "key": "naverform:22WvoQk3zt6",
    "title": "2027년 부천시 신년화두 사자성어 설문조사",
@@ -19896,54 +19961,6 @@
    "agentForbidden": false
   },
   {
-   "id": "0fe1e53a83",
-   "key": "gform:1FAIpQLSf59nsrwS3zM0jsOS3yC0nv_NlesOIm7UyyBeDVFW0MRqehCQ",
-   "title": "농어업·농어촌특별위원회 2026 SNS 만족도 조사 이벤트",
-   "host": "농어업·농어촌특별위원회",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "커피 기프티콘 1만원권 (50명)",
-   "prizes": [
-    {
-     "name": "커피 기프티콘 1만원권",
-     "winners": 50
-    }
-   ],
-   "winners": 50,
-   "deadline": "2026-12-16",
-   "deadlineTime": "",
-   "condition": "login",
-   "conditionLabel": "로그인 필요",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": true,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSf59nsrwS3zM0jsOS3yC0nv_NlesOIm7UyyBeDVFW0MRqehCQ/viewform",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/pcafrp-sns-satisfaction-survey-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-10",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "9f174ac363",
    "key": "url:m.site.naver.com/2mnE3",
    "title": "인천교통공사 굿즈 공모전 온라인 시민투표",
@@ -19988,6 +20005,54 @@
    "sourceUrl": "https://rewardrank.co.kr/events/event-e11e4c4f0be54d7e07932c54",
    "estMinutes": null,
    "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "6d9f64d52a",
+   "key": "naverform:22k6TgGYdoI",
+   "title": "충청북도의회 고마움을 전하는 연말 우체통 이벤트",
+   "host": "충청북도의회",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "커피쿠폰 (50명)",
+   "prizes": [
+    {
+     "name": "커피쿠폰",
+     "winners": 50
+    }
+   ],
+   "winners": 50,
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "naver_form",
+   "platformLabel": "네이버폼",
+   "requires": {
+    "login": true,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://form.naver.com/response/22k6TgGYdoI",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "ddalkak"
+   ],
+   "sourceNames": [
+    "딸깍"
+   ],
+   "sourceUrl": "https://ddalkak.work/events/cbcouncil-yearend-mailbox-2612",
+   "estMinutes": null,
+   "addedAt": "2026-12-11",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -20132,6 +20197,54 @@
    "sourceUrl": "https://freeticket.co.kr/deal/%ED%95%B4%EB%82%A8-%EA%B3%A0%ED%96%A5%EC%82%AC%EB%9E%91%ED%8C%80-%EB%A9%94%EA%B0%80%EC%BB%A4%ED%94%BC-5000%EC%9B%90-%EC%83%81%ED%92%88%EA%B6%8C-202612/",
    "estMinutes": 10,
    "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "0a245bc2d8",
+   "key": "naverform:9Y0TRGFW1Oo",
+   "title": "대전 서구 2027 새해소원 댓글 이벤트",
+   "host": "대전광역시 서구",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "빽다방 카페라떼 (35명)",
+   "prizes": [
+    {
+     "name": "빽다방 카페라떼",
+     "winners": 35
+    }
+   ],
+   "winners": 35,
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "naver_form",
+   "platformLabel": "네이버폼",
+   "requires": {
+    "login": true,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "대전",
+   "subregion": "서",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://form.naver.com/response/9Y0TRGFW1Oo",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "ddalkak"
+   ],
+   "sourceNames": [
+    "딸깍"
+   ],
+   "sourceUrl": "https://ddalkak.work/events/djseogu-newyear-wish-comment-2612",
+   "estMinutes": null,
+   "addedAt": "2026-12-11",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -20564,6 +20677,102 @@
    "sourceUrl": "https://freeticket.co.kr/deal/%ED%94%8C%EB%A1%9C%EB%A6%AC%EB%8B%A4-%EC%9E%90%EB%AA%BD%EC%A3%BC%EC%8A%A4-floridagf_kr-%ED%94%8C%EB%A1%9C%EB%A6%AC%EB%8B%A4-%EC%9E%90%EB%AA%BD%EC%A3%BC%EC%8A%A4-202612/",
    "estMinutes": 5,
    "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "6f5d1b1d20",
+   "key": "gform:1FAIpQLSdMVJjlp_LhDM9YZ2QwlV8ZTEezyU-qUX2Eek6PlbqhJ-7nsA",
+   "title": "2026 네이버웹툰 고등최강자전 수상작 공개 유튜브 응원 댓글 이벤트",
+   "host": "한국만화영상진흥원",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "아메리카노 커피 쿠폰 (20명)",
+   "prizes": [
+    {
+     "name": "아메리카노 커피 쿠폰",
+     "winners": 20
+    }
+   ],
+   "winners": 20,
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "google_form",
+   "platformLabel": "구글폼",
+   "requires": {
+    "login": true,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdMVJjlp_LhDM9YZ2QwlV8ZTEezyU-qUX2Eek6PlbqhJ-7nsA/viewform",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "ddalkak"
+   ],
+   "sourceNames": [
+    "딸깍"
+   ],
+   "sourceUrl": "https://ddalkak.work/events/komacon-webtoon-award-comment-2612",
+   "estMinutes": null,
+   "addedAt": "2026-12-11",
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "1c23d7de2f",
+   "key": "naverform:6TpymO1BQ4Y",
+   "title": "대전교육 홍보영상 댓글달기 이벤트",
+   "host": "대전광역시교육청",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "공차 블랙 밀크티+펄 L (20명)",
+   "prizes": [
+    {
+     "name": "공차 블랙 밀크티+펄 L",
+     "winners": 20
+    }
+   ],
+   "winners": 20,
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "naver_form",
+   "platformLabel": "네이버폼",
+   "requires": {
+    "login": true,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "대전",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://form.naver.com/response/6TpymO1BQ4Y",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "ddalkak"
+   ],
+   "sourceNames": [
+    "딸깍"
+   ],
+   "sourceUrl": "https://ddalkak.work/events/dje-pr-video-comment-2612",
+   "estMinutes": null,
+   "addedAt": "2026-12-11",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -21188,54 +21397,6 @@
    "sourceUrl": "https://freeticket.co.kr/deal/%EB%B3%B8%EC%85%89-%EB%B3%B8%EC%85%89-%EC%96%B4%EC%9B%8C%EC%A6%88-%EC%88%98%EC%83%81-%EC%A0%9C%ED%92%88-5%EC%A2%85-202612/",
    "estMinutes": 5,
    "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "da2765362e",
-   "key": "gform:1FAIpQLSfV1haRempnoo3J0KoejDvK6Tm0IzgmSLI4WcF9olbKWJr_ww",
-   "title": "울산광역시의회 2026년 SNS 만족도 조사 이벤트",
-   "host": "울산광역시의회",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "올리브영 1만원권 (5명)",
-   "prizes": [
-    {
-     "name": "올리브영 1만원권",
-     "winners": 5
-    }
-   ],
-   "winners": 5,
-   "deadline": "2026-12-16",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": true,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfV1haRempnoo3J0KoejDvK6Tm0IzgmSLI4WcF9olbKWJr_ww/viewform",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/ulsan-council-sns-satisfaction-survey-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-10",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -21945,49 +22106,6 @@
    "agentForbidden": false
   },
   {
-   "id": "982a451317",
-   "key": "url:docs.google.com/forms/u/0/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/formResponse",
-   "title": "사학연금 홍보성과측정 종합 설문조사",
-   "host": "사학연금공단",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-16",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/u/0/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/formResponse",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://docs.google.com/forms/u/0/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/formResponse",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "768cdbe696",
    "key": "title:소정의상품",
    "title": "소정의 상품 (추첨)",
@@ -22176,66 +22294,6 @@
    "sourceUrl": "https://forms.gle/H2HsF2KXPA2Kn7Z8A",
    "estMinutes": null,
    "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "531920d9b3",
-   "key": "gform:1FAIpQLScLztr4URwK2rsCo-l7n1FreX-KGXjp5kkZ9JuEHxq1Vy3gUg",
-   "title": "에너지정책소통센터·에너지뉴스클리핑(E2U) 퀴즈 이벤트",
-   "host": "한국에너지정보문화재단",
-   "category": "quiz",
-   "categoryLabel": "퀴즈",
-   "prize": "맥북 네오 256GB (1등) (1명) / 에어팟 프로 3세대 (2등) (2명) / 올리브영 3만원권 (3등) (10명) 외 1종",
-   "prizes": [
-    {
-     "name": "맥북 네오 256GB (1등)",
-     "winners": 1
-    },
-    {
-     "name": "에어팟 프로 3세대 (2등)",
-     "winners": 2
-    },
-    {
-     "name": "올리브영 3만원권 (3등)",
-     "winners": 10
-    },
-    {
-     "name": "메가커피 아메리카노(HOT) (4등)",
-     "winners": 300
-    }
-   ],
-   "winners": 313,
-   "deadline": "2026-12-17",
-   "deadlineTime": "",
-   "condition": "login",
-   "conditionLabel": "로그인 필요",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": true,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLScLztr4URwK2rsCo-l7n1FreX-KGXjp5kkZ9JuEHxq1Vy3gUg/viewform",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/energyinfo-e2u-quiz-survey-2611",
-   "estMinutes": 15,
-   "addedAt": "2026-11-28",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -22434,62 +22492,6 @@
    "agentForbidden": false
   },
   {
-   "id": "ff2c381c8f",
-   "key": "naverform:Ab8mFY6c0tH",
-   "title": "조세심판원 2026년 우수심판례 대국민 투표 이벤트",
-   "host": "조세심판원",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "50만원 상당 상품권 (우수작 선정) (1명) / 교보문고 기프트카드 5만원권 (10명) / 네이버페이 1만원권 (100명)",
-   "prizes": [
-    {
-     "name": "50만원 상당 상품권 (우수작 선정)",
-     "winners": 1
-    },
-    {
-     "name": "교보문고 기프트카드 5만원권",
-     "winners": 10
-    },
-    {
-     "name": "네이버페이 1만원권",
-     "winners": 100
-    }
-   ],
-   "winners": 111,
-   "deadline": "2026-12-17",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/Ab8mFY6c0tH",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/tt-best-tax-ruling-vote-2612",
-   "estMinutes": 10,
-   "addedAt": "2026-12-10",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "baf9e5e9d3",
    "key": "insta:Dgd6r8dhfT7",
    "title": "올해 가장 빛났던 순간 댓글로 메가커피 받자 이벤트!!",
@@ -22535,54 +22537,6 @@
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "2026-12-18",
-   "agentForbidden": false
-  },
-  {
-   "id": "3dea2e0926",
-   "key": "naverform:1VCSGtcymOf",
-   "title": "하남시 연말 이벤트 2026년 올해 가장 반짝였던 순간은?",
-   "host": "하남시",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "메가커피 기프티콘 2,000원권 (80명)",
-   "prizes": [
-    {
-     "name": "메가커피 기프티콘 2,000원권",
-     "winners": 80
-    }
-   ],
-   "winners": 80,
-   "deadline": "2026-12-17",
-   "deadlineTime": "12:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": true,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "경기",
-   "subregion": "하남",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/1VCSGtcymOf",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/hanam-year-end-comment-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-04",
-   "announcedAt": "",
    "agentForbidden": false
   },
   {
@@ -22682,32 +22636,28 @@
    "agentForbidden": false
   },
   {
-   "id": "9ec357c329",
-   "key": "naverform:9SDuEtCHWji",
-   "title": "동작구 SNS 이벤트 동작구도 인플루언서가 되고싶어",
-   "host": "동작구",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "CU 모바일 상품권 5,000원권 (45명) / 투썸플레이스 모바일 금액권 5,000원권 (15명)",
+   "id": "be53c92d8f",
+   "key": "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg",
+   "title": "SNS 구독 인증하고 쿠팡이츠 상품권 받자 이벤트!!",
+   "host": "제주시",
+   "category": "event",
+   "categoryLabel": "참여",
+   "prize": "쿠팡이츠 모바일 상품권 3만원 (50명)",
    "prizes": [
     {
-     "name": "CU 모바일 상품권 5,000원권",
-     "winners": 45
-    },
-    {
-     "name": "투썸플레이스 모바일 금액권 5,000원권",
-     "winners": 15
+     "name": "쿠팡이츠 모바일 상품권 3만원",
+     "winners": 50
     }
    ],
-   "winners": 60,
+   "winners": 50,
    "deadline": "2026-12-17",
    "deadlineTime": "",
    "condition": "sns",
    "conditionLabel": "SNS·팔로우 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
+   "platform": "google_form",
+   "platformLabel": "구글폼",
    "requires": {
-    "login": true,
+    "login": false,
     "sns": true,
     "identity": false,
     "app": false,
@@ -22715,22 +22665,22 @@
     "purchase": false
    },
    "eligibility": "",
-   "region": "서울",
-   "subregion": "동작",
+   "region": "제주",
+   "subregion": "제주",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://form.naver.com/response/9SDuEtCHWji",
+   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg/viewform?usp=send_form",
    "entryLabel": "바로 응모",
    "sources": [
-    "ddalkak"
+    "eventro"
    ],
    "sourceNames": [
-    "딸깍"
+    "이벤트로"
    ],
-   "sourceUrl": "https://ddalkak.work/events/dongjak-sns-influencer-survey-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-10",
-   "announcedAt": "",
+   "sourceUrl": "https://www.instagram.com/p/DgoyXgINm5_/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "2026-12-18",
    "agentForbidden": false
   },
   {
@@ -22827,56 +22777,6 @@
    "estMinutes": 5,
    "addedAt": null,
    "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "be53c92d8f",
-   "key": "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg",
-   "title": "제주시 공식 SNS 구독 이벤트",
-   "host": "제주시",
-   "category": "follow",
-   "categoryLabel": "팔로우",
-   "prize": "쿠팡이츠 3만원 모바일 상품권 (50명)",
-   "prizes": [
-    {
-     "name": "쿠팡이츠 3만원 모바일 상품권",
-     "winners": 50
-    }
-   ],
-   "winners": 50,
-   "deadline": "2026-12-17",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": true,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "제주",
-   "subregion": "제주",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg/viewform",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak",
-    "eventro"
-   ],
-   "sourceNames": [
-    "딸깍",
-    "이벤트로"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/jejusi-sns-subscribe-event-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-10",
-   "announcedAt": "2026-12-18",
    "agentForbidden": false
   },
   {
@@ -23308,54 +23208,6 @@
    "sourceUrl": "https://rewardrank.co.kr/events/event-58084240bd2c84bc26d7c688",
    "estMinutes": null,
    "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "16268f979f",
-   "key": "naverform:10N4yb7DHoq",
-   "title": "KERI 네이버 블로그·네이버 클립 구독 인증 이벤트",
-   "host": "한국전기연구원",
-   "category": "follow",
-   "categoryLabel": "팔로우",
-   "prize": "메가커피 달콤한 하루 세트 모바일쿠폰 (20명)",
-   "prizes": [
-    {
-     "name": "메가커피 달콤한 하루 세트 모바일쿠폰",
-     "winners": 20
-    }
-   ],
-   "winners": 20,
-   "deadline": "2026-12-17",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": true,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/10N4yb7DHoq",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/keri-blog-clip-follow-2612",
-   "estMinutes": 4,
-   "addedAt": "2026-12-01",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -25414,54 +25266,6 @@
    "agentForbidden": false
   },
   {
-   "id": "239cc0e1ff",
-   "key": "naverform:4iDGHlVvZXx",
-   "title": "KISTI 과학향기 유튜브 구독&좋아요 이벤트",
-   "host": "한국과학기술정보연구원",
-   "category": "follow",
-   "categoryLabel": "팔로우",
-   "prize": "커피 기프티콘 3,000원 (300명)",
-   "prizes": [
-    {
-     "name": "커피 기프티콘 3,000원",
-     "winners": 300
-    }
-   ],
-   "winners": 300,
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": true,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/4iDGHlVvZXx",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/kisti-sciencescent-youtube-2612",
-   "estMinutes": 3,
-   "addedAt": "2026-12-06",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "aad58d2cd9",
    "key": "naverform:A6zFJ0uUTg3",
    "title": "2026 대한민국 펀드대상 올해의 혁신ETF 수상 기념 퀴즈 이벤트",
@@ -25501,54 +25305,6 @@
    "sourceUrl": "https://ssalmeok.net/e/20261218-971bd4a7fb/",
    "estMinutes": null,
    "addedAt": "2026-12-02",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "8999c524f4",
-   "key": "naverform:AXwqcHBrOdW",
-   "title": "2026년 양평군 군정홍보 선호도 및 실태조사",
-   "host": "양평군",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "모바일 편의점 상품권 1만원권 (200명)",
-   "prizes": [
-    {
-     "name": "모바일 편의점 상품권 1만원권",
-     "winners": 200
-    }
-   ],
-   "winners": 200,
-   "deadline": "2026-12-18",
-   "deadlineTime": "23:30",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "경기",
-   "subregion": "양평",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/AXwqcHBrOdW",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/yangpyeong-pr-preference-survey-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-10",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -25939,62 +25695,6 @@
    "agentForbidden": false
   },
   {
-   "id": "74b9e56721",
-   "key": "naverform:8K10AYdT4q",
-   "title": "2026년 KINAC 뉴스레터 서비스 경험 및 만족도 설문조사",
-   "host": "한국원자력통제기술원",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "BHC치킨 모바일금액권 3만원 (10명) / 교보문고 기프트카드 2만원 (10명) / 네이버페이 기프트카드 1만원 (50명)",
-   "prizes": [
-    {
-     "name": "BHC치킨 모바일금액권 3만원",
-     "winners": 10
-    },
-    {
-     "name": "교보문고 기프트카드 2만원",
-     "winners": 10
-    },
-    {
-     "name": "네이버페이 기프트카드 1만원",
-     "winners": 50
-    }
-   ],
-   "winners": 70,
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "KINAC 뉴스레터 독자",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/8K10AYdT4q",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/kinac-newsletter-survey-2611",
-   "estMinutes": 5,
-   "addedAt": "2026-11-29",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "3a866416f1",
    "key": "naverform:6qGIb7YvhKN",
    "title": "2026 한국상하수도협회 하반기 SNS 채널 이용자 만족도 조사 EVENT",
@@ -26230,66 +25930,6 @@
    "agentForbidden": false
   },
   {
-   "id": "b8b9aba037",
-   "key": "gform:1FAIpQLSc9ZUU_oybEpyjd9piolJzAEGS6Vpkz4jyxYz8ckgGVm1-hEQ",
-   "title": "경북교육청 곧 마무리될 2026년, 한 마디 전하기 이벤트",
-   "host": "경상북도교육청",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "배스킨라빈스 하프갤론 (10명) / BHC 치킨 뿌링클 + 치즈볼 + 콜라 (10명) / 도미노피자 필라델피아 치즈 스테이크 L (10명) 외 1종",
-   "prizes": [
-    {
-     "name": "배스킨라빈스 하프갤론",
-     "winners": 10
-    },
-    {
-     "name": "BHC 치킨 뿌링클 + 치즈볼 + 콜라",
-     "winners": 10
-    },
-    {
-     "name": "도미노피자 필라델피아 치즈 스테이크 L",
-     "winners": 10
-    },
-    {
-     "name": "BBQ치킨 황금올리브 + 치즈볼 + 콜라",
-     "winners": 10
-    }
-   ],
-   "winners": 40,
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": true,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "경북",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSc9ZUU_oybEpyjd9piolJzAEGS6Vpkz4jyxYz8ckgGVm1-hEQ/viewform",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/gbe-year-end-thanks-comment-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-10",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "fa37bbfeb8",
    "key": "insta:DgcGgODn8lG",
    "title": "우리 동네 덕분에 연말 감사 댓글",
@@ -26434,102 +26074,6 @@
    "agentForbidden": false
   },
   {
-   "id": "cb3947ce7e",
-   "key": "gform:1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg",
-   "title": "질병관리청 이달의 건강소식 퀴즈 이벤트 (항생제 내성 예방 방법)",
-   "host": "질병관리청",
-   "category": "quiz",
-   "categoryLabel": "퀴즈",
-   "prize": "카페 기프티콘 (30명)",
-   "prizes": [
-    {
-     "name": "카페 기프티콘",
-     "winners": 30
-    }
-   ],
-   "winners": 30,
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": true,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg/viewform",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/kdca-antibiotic-quiz-2611",
-   "estMinutes": 3,
-   "addedAt": "2026-11-28",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "59c3b65721",
-   "key": "naverform:IthhlrWOaVg",
-   "title": "한국식품안전관리인증원 구독자 2만 명 달성 축하 댓글 이벤트",
-   "host": "한국식품안전관리인증원",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "네이버페이 포인트 쿠폰 1만원권 (30명)",
-   "prizes": [
-    {
-     "name": "네이버페이 포인트 쿠폰 1만원권",
-     "winners": 30
-    }
-   ],
-   "winners": 30,
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": true,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/IthhlrWOaVg",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/haccp-20k-comment-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-10",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "0fb32140ea",
    "key": "title:큐원알룰로스본품트라이얼키트",
    "title": "큐원 알룰로스 본품·트라이얼 키트",
@@ -26574,106 +26118,6 @@
    "sourceUrl": "https://freeticket.co.kr/deal/%ED%81%90%EC%9B%90-%EC%95%8C%EB%A3%B0%EB%A1%9C%EC%8A%A4-%ED%81%90%EC%9B%90-%EC%95%8C%EB%A3%B0%EB%A1%9C%EC%8A%A4-%EB%B3%B8%ED%92%88%ED%8A%B8%EB%9D%BC%EC%9D%B4%EC%96%BC-%ED%82%A4%ED%8A%B8-202612/",
    "estMinutes": 3,
    "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "3289d6bc4b",
-   "key": "naverform:2WbLtvqk7P7",
-   "title": "대한결핵협회 공식 SNS 구독 이벤트",
-   "host": "대한결핵협회",
-   "category": "follow",
-   "categoryLabel": "팔로우",
-   "prize": "배달의민족 3만원권 (3명) / 메가MGC커피 아이스아메리카노 (20명)",
-   "prizes": [
-    {
-     "name": "배달의민족 3만원권",
-     "winners": 3
-    },
-    {
-     "name": "메가MGC커피 아이스아메리카노",
-     "winners": 20
-    }
-   ],
-   "winners": 23,
-   "deadline": "2026-12-18",
-   "deadlineTime": "23:30",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": true,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "만 14세 이상",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/2WbLtvqk7P7",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/knta-sns-follow-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-10",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "73a0b906d8",
-   "key": "naverform:KNGJGVBy05Z",
-   "title": "대구상수도사업본부 겨울철 동파방지 OX퀴즈 이벤트",
-   "host": "대구광역시상수도사업본부",
-   "category": "quiz",
-   "categoryLabel": "퀴즈",
-   "prize": "투썸플레이스 아이스 아메리카노 R (20명)",
-   "prizes": [
-    {
-     "name": "투썸플레이스 아이스 아메리카노 R",
-     "winners": 20
-    }
-   ],
-   "winners": 20,
-   "deadline": "2026-12-18",
-   "deadlineTime": "23:30",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/KNGJGVBy05Z",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/daeguwater-freeze-ox-quiz-2612",
-   "estMinutes": 3,
-   "addedAt": "2026-12-10",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -26726,8 +26170,8 @@
    "agentForbidden": false
   },
   {
-   "id": "1f2c89cb2f",
-   "key": "gform:1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg",
+   "id": "aca3874662",
+   "key": "gshort:6CZtzFapZyGz9J2F9",
    "title": "KOFICE NOW 12월호 퀴즈 이벤트",
    "host": "한국국제문화교류진흥원",
    "category": "quiz",
@@ -26763,8 +26207,8 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg/viewform",
-   "entryLabel": "바로 응모",
+   "entryUrl": "https://forms.gle/6CZtzFapZyGz9J2F9",
+   "entryLabel": "공식 페이지에서 응모",
    "sources": [
     "ddalkak",
     "rewardrank"
@@ -26773,57 +26217,9 @@
     "딸깍",
     "리워드랭크"
    ],
-   "sourceUrl": "https://ddalkak.work/events/kofice-now-december-quiz-2612",
+   "sourceUrl": "https://rewardrank.co.kr/events/event-c096040290061105c6aa9e4b",
    "estMinutes": 5,
    "addedAt": "2026-12-05",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "ebbad45c22",
-   "key": "naverform:8VjvuZsDBwH",
-   "title": "전남광주통합특별시 크리스마스 댓글 이벤트 산타에게 받고 싶은 전남광주 선물은",
-   "host": "전남광주통합특별시",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "투썸플레이스 떠먹는 스초생&아메리카노 (15명)",
-   "prizes": [
-    {
-     "name": "투썸플레이스 떠먹는 스초생&아메리카노",
-     "winners": 15
-    }
-   ],
-   "winners": 15,
-   "deadline": "2026-12-18",
-   "deadlineTime": "23:30",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": true,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/8VjvuZsDBwH",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/jngj-christmas-gift-comment-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-10",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -26922,102 +26318,6 @@
    "sourceUrl": "https://rewardrank.co.kr/events/event-9b0c1802dde91dfb04f06b95",
    "estMinutes": null,
    "addedAt": "2026-12-05",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "9fd31b1fb5",
-   "key": "gform:1FAIpQLSdslTmMomUYuDd_lVWEMIOeq-iuv4aUPaFwplO4efNTvPWQmg",
-   "title": "2026년 부동산 빅데이터 플랫폼 데이터 수요조사",
-   "host": "한국부동산원",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "더 그란 핸드 타월 2P 기프트 세트 (10명)",
-   "prizes": [
-    {
-     "name": "더 그란 핸드 타월 2P 기프트 세트",
-     "winners": 10
-    }
-   ],
-   "winners": 10,
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "condition": "login",
-   "conditionLabel": "로그인 필요",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": true,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdslTmMomUYuDd_lVWEMIOeq-iuv4aUPaFwplO4efNTvPWQmg/viewform",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/kab-data-demand-survey-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-10",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "05859bfb05",
-   "key": "gform:1FAIpQLSdiiirqDN6pZWzR1GgYs45-ZAZhrHs_MBltV1nOJLurQgsi6Q",
-   "title": "2026년 부동산 빅데이터 플랫폼 이용자 만족도 조사",
-   "host": "한국부동산원",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "더 그란 핸드 타월 2P 기프트 세트 (10명)",
-   "prizes": [
-    {
-     "name": "더 그란 핸드 타월 2P 기프트 세트",
-     "winners": 10
-    }
-   ],
-   "winners": 10,
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "condition": "login",
-   "conditionLabel": "로그인 필요",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": true,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdiiirqDN6pZWzR1GgYs45-ZAZhrHs_MBltV1nOJLurQgsi6Q/viewform",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/kab-platform-satisfaction-survey-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-10",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -27262,54 +26562,6 @@
    "agentForbidden": false
   },
   {
-   "id": "d629113163",
-   "key": "gform:1FAIpQLSeHh5yNCw_xxuiw2MmbQ1ATjAsjLOcsoMd_7tWxmbJVgi9FXg",
-   "title": "한국국제문화교류진흥원 KOFICE 홈페이지 만족도 조사 이벤트",
-   "host": "한국국제문화교류진흥원",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "배달의민족 모바일 상품권 1만원권 (10명)",
-   "prizes": [
-    {
-     "name": "배달의민족 모바일 상품권 1만원권",
-     "winners": 10
-    }
-   ],
-   "winners": 10,
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeHh5yNCw_xxuiw2MmbQ1ATjAsjLOcsoMd_7tWxmbJVgi9FXg/viewform",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/kofice-homepage-satisfaction-survey-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-10",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "bc98299df2",
    "key": "title:클로스랩26fw신규캡",
    "title": "클로스랩 26FW 신규 캡",
@@ -27450,54 +26702,6 @@
    "sourceUrl": "https://freeticket.co.kr/deal/%EA%B5%AC%EC%8A%A4%ED%86%B5-%EA%B5%AC%EC%8A%A4%ED%86%B5-%EC%A3%BC%EA%BE%B8%EB%AF%B8%EB%B3%B6%EC%9D%8C-3%ED%8C%A9-202612/",
    "estMinutes": 10,
    "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "34684c009c",
-   "key": "naverform:Jzts7iAoZgG",
-   "title": "그린매거진 12월호 초성퀴즈 EVENT",
-   "host": "농촌진흥청",
-   "category": "quiz",
-   "categoryLabel": "퀴즈",
-   "prize": "지내들영농조합법인 삼색 보리쌀 (5명)",
-   "prizes": [
-    {
-     "name": "지내들영농조합법인 삼색 보리쌀",
-     "winners": 5
-    }
-   ],
-   "winners": 5,
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/Jzts7iAoZgG",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/rda-greenmagazine-initial-quiz-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-06",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -27829,102 +27033,6 @@
    "sourceUrl": "https://www.all-con.co.kr/view/contest/545905",
    "estMinutes": null,
    "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "916a81b5c4",
-   "key": "gform:1FAIpQLSdsPr3N-skkq-64WDJVfOge8tA1IdxIdg_Q8fd4P-4QOkok-g",
-   "title": "2026 인천광역시교육청 SNS 채널 만족도 설문조사 이벤트",
-   "host": "인천광역시교육청",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "투썸플레이스 아메리카노 R 2잔",
-   "prizes": [
-    {
-     "name": "투썸플레이스 아메리카노 R 2잔",
-     "winners": null
-    }
-   ],
-   "winners": null,
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": true,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "인천",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdsPr3N-skkq-64WDJVfOge8tA1IdxIdg_Q8fd4P-4QOkok-g/viewform",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/ice-sns-channel-satisfaction-survey-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-10",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "1d6a93a32c",
-   "key": "naverform:85YnVNpouhk",
-   "title": "2026년 12월호 서초구 통계 퀴즈",
-   "host": "서초여성가족플라자 잠원센터",
-   "category": "quiz",
-   "categoryLabel": "퀴즈",
-   "prize": "커피 기프티콘",
-   "prizes": [
-    {
-     "name": "커피 기프티콘",
-     "winners": null
-    }
-   ],
-   "winners": null,
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/85YnVNpouhk",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/seocho-stat-ox-quiz-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-02",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -28881,54 +27989,6 @@
    "agentForbidden": false
   },
   {
-   "id": "25c2e5cc50",
-   "key": "naverform:1LECB8YvJHR",
-   "title": "충무로프렌즈 출시 기념 순신의 동작에 한마디 이벤트",
-   "host": "서울 중구청",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "투썸플레이스 아메리카노 기프티콘 (500명)",
-   "prizes": [
-    {
-     "name": "투썸플레이스 아메리카노 기프티콘",
-     "winners": 500
-    }
-   ],
-   "winners": 500,
-   "deadline": "2026-12-20",
-   "deadlineTime": "23:30",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "서울",
-   "subregion": "중",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/1LECB8YvJHR",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/junggu-sunsin-speech-bubble-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-02",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "24c0b69d7c",
    "key": "insta:DgewUAij1ND",
    "title": "아르떼365 회원가입 이벤트",
@@ -28973,58 +28033,6 @@
    "sourceUrl": "https://rewardrank.co.kr/events/event-3d351e212df08c7a8972878b",
    "estMinutes": null,
    "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "794ea8b8ed",
-   "key": "naverform:CUle9X7sxYG",
-   "title": "2026년 스마트 양평톡톡 만족도 조사",
-   "host": "양평군",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "네이버페이 포인트 쿠폰 3만원권 (30명) / 네이버페이 포인트 쿠폰 1만원권 (300명)",
-   "prizes": [
-    {
-     "name": "네이버페이 포인트 쿠폰 3만원권",
-     "winners": 30
-    },
-    {
-     "name": "네이버페이 포인트 쿠폰 1만원권",
-     "winners": 300
-    }
-   ],
-   "winners": 330,
-   "deadline": "2026-12-20",
-   "deadlineTime": "23:30",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "경기",
-   "subregion": "양평",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/CUle9X7sxYG",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/yangpyeong-smart-talktalk-survey-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-10",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -29077,8 +28085,8 @@
    "agentForbidden": false
   },
   {
-   "id": "b652a24e00",
-   "key": "gform:1FAIpQLSer5svNIxdIAvZyer8WhShEMBpy9j-CVBhc3_HZT8nu2ARFPA",
+   "id": "922d8b40e4",
+   "key": "url:naver.me/F7FYHV2c",
    "title": "2026년 순천시 SNS 공식채널 만족도 조사",
    "host": "순천시",
    "category": "survey",
@@ -29095,8 +28103,8 @@
    "deadlineTime": "23:59",
    "condition": "sns",
    "conditionLabel": "SNS·팔로우 필요",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
+   "platform": "own_site",
+   "platformLabel": "자체사이트",
    "requires": {
     "login": true,
     "sns": true,
@@ -29110,8 +28118,8 @@
    "subregion": "순천",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSer5svNIxdIAvZyer8WhShEMBpy9j-CVBhc3_HZT8nu2ARFPA/viewform",
-   "entryLabel": "바로 응모",
+   "entryUrl": "https://naver.me/F7FYHV2c",
+   "entryLabel": "공식 페이지에서 응모",
    "sources": [
     "ddalkak",
     "rewardrank",
@@ -29122,63 +28130,15 @@
     "리워드랭크",
     "이벤트로"
    ],
-   "sourceUrl": "https://ddalkak.work/events/suncheon-sns-satisfaction-survey-2612",
+   "sourceUrl": "https://rewardrank.co.kr/events/event-4d4d6e414d87b3ed6d6a0c7c",
    "estMinutes": 5,
    "addedAt": "2026-12-10",
    "announcedAt": "2026-12-30",
    "agentForbidden": false
   },
   {
-   "id": "7408786aa3",
-   "key": "gform:1FAIpQLSfNtWBB9RGEKd4HG-scDu-awIzF4eTYD3gbS4E_3q1vt_x0Iw",
-   "title": "경상남도교육청 SNS 게시글 속 키워드를 찾아라 이벤트",
-   "host": "경상남도교육청",
-   "category": "quiz",
-   "categoryLabel": "퀴즈",
-   "prize": "네이버페이 1만원권 (240명)",
-   "prizes": [
-    {
-     "name": "네이버페이 1만원권",
-     "winners": 240
-    }
-   ],
-   "winners": 240,
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": true,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "경남",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfNtWBB9RGEKd4HG-scDu-awIzF4eTYD3gbS4E_3q1vt_x0Iw/viewform",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/gne-sns-keyword-hunt-2612",
-   "estMinutes": 20,
-   "addedAt": "2026-12-10",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "c3c3e5d478",
-   "key": "gform:1FAIpQLScymP474Mewh2QPIGJerLE5OsRhD6fYbAzqVHb9S65ccHvEmg",
+   "id": "443428dd35",
+   "key": "gshort:AYVrmojXWCR1jXyDA",
    "title": "2026 한국교통안전공단 SNS 만족도 조사 이벤트",
    "host": "한국교통안전공단",
    "category": "survey",
@@ -29210,8 +28170,8 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLScymP474Mewh2QPIGJerLE5OsRhD6fYbAzqVHb9S65ccHvEmg/viewform",
-   "entryLabel": "바로 응모",
+   "entryUrl": "https://forms.gle/AYVrmojXWCR1jXyDA",
+   "entryLabel": "공식 페이지에서 응모",
    "sources": [
     "ddalkak",
     "rewardrank",
@@ -29222,15 +28182,15 @@
     "리워드랭크",
     "오늘역대가"
    ],
-   "sourceUrl": "https://ddalkak.work/events/ts-sns-survey-2612",
+   "sourceUrl": "https://rewardrank.co.kr/events/event-6c5c3965449caee2ba22f2a2",
    "estMinutes": 5,
    "addedAt": "2026-12-03",
    "announcedAt": "",
    "agentForbidden": false
   },
   {
-   "id": "9e2efc7114",
-   "key": "naverform:DuZ8xVwlfPP",
+   "id": "305a8a9258",
+   "key": "url:link.naver.com/bridge?dst=naversearchapp%3A%2F%2Finappbrowser%3Furl%3Dhttps%253A%252F%252Fform.naver.com%252Fresponse%252FDuZ8xVwlfPP%26version%3D10%26sourceReferer%3Dshare&url=https%3A%2F%2Fform.naver.com%2Fresponse%2FDuZ8xVwlfPP",
    "title": "사천시 맛집·대표음식 발굴 설문조사",
    "host": "사천시",
    "category": "survey",
@@ -29247,8 +28207,8 @@
    "deadlineTime": "23:30",
    "condition": "login",
    "conditionLabel": "로그인 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
+   "platform": "own_site",
+   "platformLabel": "자체사이트",
    "requires": {
     "login": true,
     "sns": false,
@@ -29262,7 +28222,7 @@
    "subregion": "사천",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://form.naver.com/response/DuZ8xVwlfPP",
+   "entryUrl": "https://link.naver.com/bridge?url=https%3A%2F%2Fform.naver.com%2Fresponse%2FDuZ8xVwlfPP&dst=naversearchapp%3A%2F%2Finappbrowser%3Furl%3Dhttps%253A%252F%252Fform.naver.com%252Fresponse%252FDuZ8xVwlfPP%26version%3D10%26sourceReferer%3Dshare",
    "entryLabel": "바로 응모",
    "sources": [
     "ddalkak",
@@ -29272,104 +28232,8 @@
     "딸깍",
     "쌀먹냥"
    ],
-   "sourceUrl": "https://ddalkak.work/events/sacheon-food-survey-2611",
+   "sourceUrl": "https://ssalmeok.net/e/20261220-1338c2a1e0/",
    "estMinutes": 7,
-   "addedAt": "2026-11-24",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "76300e6467",
-   "key": "naverform:LAkb7Ymy3v9",
-   "title": "2026 중구 소식지 중구광장 구민 만족도 조사",
-   "host": "서울 중구청",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "이디야 커피 모바일 쿠폰 (100명)",
-   "prizes": [
-    {
-     "name": "이디야 커피 모바일 쿠폰",
-     "winners": 100
-    }
-   ],
-   "winners": 100,
-   "deadline": "2026-12-20",
-   "deadlineTime": "23:30",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "서울",
-   "subregion": "중",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/LAkb7Ymy3v9",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/junggu-gwangjang-survey-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-03",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "311bb06263",
-   "key": "gform:1u1DMUGeT0IahIqojxt0N7Nxww7zmHhAjxa_I-yA5xv8",
-   "title": "2027년 평택보건소 지역주민 건강요구도 조사",
-   "host": "평택시",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "모바일쿠폰 (2,000원 상당 커피쿠폰) (100명)",
-   "prizes": [
-    {
-     "name": "모바일쿠폰 (2,000원 상당 커피쿠폰)",
-     "winners": 100
-    }
-   ],
-   "winners": 100,
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "평택 남·서부 시민",
-   "region": "경기",
-   "subregion": "평택",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/1u1DMUGeT0IahIqojxt0N7Nxww7zmHhAjxa_I-yA5xv8",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/pyeongtaek-health-needs-survey-2611",
-   "estMinutes": 6,
    "addedAt": "2026-11-24",
    "announcedAt": "",
    "agentForbidden": false
@@ -29416,54 +28280,6 @@
    "sourceUrl": "https://answer.moaform.com/answers/W7wo72?utm_content=link_in_bio&fbclid=PAb21jcAWHXwpleHRuA2FlbQMxMDAAcGRvZgJzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAactRQBgH_yh1H85oD8mlzEmvXDa4oSrhUoWSnZRGIG_1JM0i9gsq5AH2yI-kg_aem_0Xf6kuHYS0H_1NBrAoGyNw",
    "estMinutes": null,
    "addedAt": "2026-12-10",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "c58628c33d",
-   "key": "naverform:98xE7pKoAb0",
-   "title": "반도체 메가클러스터 SNS 이벤트 (반도체, 궁금해요?)",
-   "host": "전남광주통합특별시",
-   "category": "follow",
-   "categoryLabel": "팔로우",
-   "prize": "디지털 온누리상품권 3만원 (100명)",
-   "prizes": [
-    {
-     "name": "디지털 온누리상품권 3만원",
-     "winners": 100
-    }
-   ],
-   "winners": 100,
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": true,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/98xE7pKoAb0",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/jngj-semiconductor-question-2611",
-   "estMinutes": 7,
-   "addedAt": "2026-11-28",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -29564,54 +28380,6 @@
    "agentForbidden": false
   },
   {
-   "id": "89772bb3b5",
-   "key": "gform:1FAIpQLSfOK3KCcOA4CrcqjstrrdHYOn8gr8D-jnPvUq9zc7ZPSPqm3g",
-   "title": "한국교직원공제회 이호선의 쉼표 EP.3 퀴즈 이벤트",
-   "host": "한국교직원공제회",
-   "category": "quiz",
-   "categoryLabel": "퀴즈",
-   "prize": "네이버페이 모바일 상품권 1만원권 (100명)",
-   "prizes": [
-    {
-     "name": "네이버페이 모바일 상품권 1만원권",
-     "winners": 100
-    }
-   ],
-   "winners": 100,
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": true,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "한국교직원공제회 회원",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfOK3KCcOA4CrcqjstrrdHYOn8gr8D-jnPvUq9zc7ZPSPqm3g/viewform",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/ktcu-rest-ep3-quiz-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-10",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "07c68779cc",
    "key": "naverform:KRqtEgoJqgw",
    "title": "의회 슬로건 퀴즈 풀고 다이소 1만원 받자 이벤트!!",
@@ -29657,54 +28425,6 @@
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "2026-12-23",
-   "agentForbidden": false
-  },
-  {
-   "id": "1153cdf678",
-   "key": "gform:1FAIpQLSeVzWqwR_9O8xfRAh4SFOA7FMWEg2QGO7jH2JaQkglrbQtlsA",
-   "title": "2026 한국농어촌공사 SNS 만족도 조사 이벤트",
-   "host": "한국농어촌공사",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "네이버페이 포인트 1만원 (70명)",
-   "prizes": [
-    {
-     "name": "네이버페이 포인트 1만원",
-     "winners": 70
-    }
-   ],
-   "winners": 70,
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": true,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeVzWqwR_9O8xfRAh4SFOA7FMWEg2QGO7jH2JaQkglrbQtlsA/viewform",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/krc-sns-survey-2612",
-   "estMinutes": 10,
-   "addedAt": "2026-12-02",
-   "announcedAt": "",
    "agentForbidden": false
   },
   {
@@ -29804,54 +28524,6 @@
    "agentForbidden": false
   },
   {
-   "id": "4b1807ed7b",
-   "key": "naverform:DfognnHyBRC",
-   "title": "충남평생교육진흥원 2026년 고객·민원서비스 만족도 조사 이벤트",
-   "host": "충남평생교육진흥원",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "컴포즈커피 아메리카노 (60명)",
-   "prizes": [
-    {
-     "name": "컴포즈커피 아메리카노",
-     "winners": 60
-    }
-   ],
-   "winners": 60,
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": true,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/DfognnHyBRC",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/cile-civil-service-satisfaction-survey-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-10",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "887e62bf91",
    "key": "insta:Dgg3ODkB0NP",
    "title": "크리스마스 댓글 남기고 커피 1만원 받자 이벤트!!",
@@ -29944,54 +28616,6 @@
    "sourceUrl": "https://rewardrank.co.kr/events/event-9472416c096ca5bbc0e54e71",
    "estMinutes": null,
    "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "6c0d4e653d",
-   "key": "naverform:ILvbAn4zlZu",
-   "title": "교통약자 배려문화 및 임산부 배려석 설문조사",
-   "host": "서울교통공사",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "올리브영 모바일 상품권 5,000원권 (50명)",
-   "prizes": [
-    {
-     "name": "올리브영 모바일 상품권 5,000원권",
-     "winners": 50
-    }
-   ],
-   "winners": 50,
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "서울 지하철 이용 고객",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/ILvbAn4zlZu",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/seoulmetro-priority-seat-survey-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-06",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -30092,110 +28716,6 @@
    "agentForbidden": false
   },
   {
-   "id": "b127b7bd5a",
-   "key": "naverform:IA1tV0IbRxU",
-   "title": "정원문화힐링센터 누리집 둘러보기 인증 이벤트",
-   "host": "서울특별시",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "네이버페이 5,000원권 (50명)",
-   "prizes": [
-    {
-     "name": "네이버페이 5,000원권",
-     "winners": 50
-    }
-   ],
-   "winners": 50,
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "condition": "login",
-   "conditionLabel": "로그인 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": true,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "서울",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/IA1tV0IbRxU",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/seoul-garden-healing-center-web-event-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-10",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "1e9e76d8de",
-   "key": "naverform:16Lc6DKwgBD",
-   "title": "강원특별자치도 2027 도민 목소리 청취 이벤트",
-   "host": "강원특별자치도",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "강원더몰 상품권 3만원권 (22명) / 강원더몰 상품권 1만원권 (15명) / 치킨 세트 (4명)",
-   "prizes": [
-    {
-     "name": "강원더몰 상품권 3만원권",
-     "winners": 22
-    },
-    {
-     "name": "강원더몰 상품권 1만원권",
-     "winners": 15
-    },
-    {
-     "name": "치킨 세트",
-     "winners": 4
-    }
-   ],
-   "winners": 41,
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "강원",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/16Lc6DKwgBD",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/gangwon-2027-citizen-voice-survey-2612",
-   "estMinutes": 10,
-   "addedAt": "2026-12-10",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "748423c800",
    "key": "title:모바일커피쿠폰",
    "title": "모바일 커피쿠폰",
@@ -30246,12 +28766,17 @@
   {
    "id": "541088a2b6",
    "key": "url:modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=a8d4cb77f0d147daa1d104cc8f253916",
-   "title": "우체국쇼핑 40주년 SNS 이벤트ㅣ 축하파티의 비밀퀴즈",
-   "host": "12/20(일)",
-   "category": "vote",
-   "categoryLabel": "투표",
-   "prize": "경품 공지 참고",
-   "prizes": [],
+   "title": "우체국쇼핑 40주년 SNS 이벤트 축하파티의 비밀퀴즈",
+   "host": "한국우편사업진흥원",
+   "category": "quiz",
+   "categoryLabel": "퀴즈",
+   "prize": "답례 온라인상품권 3,000원 (40명)",
+   "prizes": [
+    {
+     "name": "답례 온라인상품권 3,000원",
+     "winners": 40
+    }
+   ],
    "winners": 40,
    "deadline": "2026-12-20",
    "deadlineTime": "",
@@ -30275,14 +28800,16 @@
    "entryUrl": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=a8d4cb77f0d147daa1d104cc8f253916",
    "entryLabel": "바로 응모",
    "sources": [
+    "ddalkak",
     "ssalmeok"
    ],
    "sourceNames": [
+    "딸깍",
     "쌀먹냥"
    ],
    "sourceUrl": "https://ssalmeok.net/e/20261220-b9eab40ab4/",
    "estMinutes": null,
-   "addedAt": "2026-12-08",
+   "addedAt": "2026-12-11",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -30339,8 +28866,8 @@
    "agentForbidden": false
   },
   {
-   "id": "0dbb82e7ce",
-   "key": "gform:1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg",
+   "id": "71120031d6",
+   "key": "gshort:MuyzeYMAJNfoFamU7",
    "title": "2026 한국잡월드 누리집 만족도조사",
    "host": "한국잡월드",
    "category": "survey",
@@ -30372,8 +28899,8 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg/viewform",
-   "entryLabel": "바로 응모",
+   "entryUrl": "https://forms.gle/MuyzeYMAJNfoFamU7",
+   "entryLabel": "공식 페이지에서 응모",
    "sources": [
     "ddalkak",
     "rewardrank"
@@ -30382,15 +28909,15 @@
     "딸깍",
     "리워드랭크"
    ],
-   "sourceUrl": "https://ddalkak.work/events/koreajobworld-homepage-satisfaction-survey-2612",
+   "sourceUrl": "https://rewardrank.co.kr/events/event-df3dabea1dec022767a6107d",
    "estMinutes": 5,
    "addedAt": "2026-12-10",
    "announcedAt": "",
    "agentForbidden": false
   },
   {
-   "id": "45a4dbe099",
-   "key": "gform:1FAIpQLSeMBgDiXapr_UheYsy4BzOdHQGJguPL8YE1UpOKM2yMhv_A1w",
+   "id": "3761a50b29",
+   "key": "insta:DguGsh6GCqI",
    "title": "2026년 LH SNS, 어땠나요? 댓글 이벤트",
    "host": "한국토지주택공사",
    "category": "comment",
@@ -30407,8 +28934,8 @@
    "deadlineTime": "",
    "condition": "sns",
    "conditionLabel": "SNS·팔로우 필요",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
    "requires": {
     "login": true,
     "sns": true,
@@ -30422,8 +28949,8 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeMBgDiXapr_UheYsy4BzOdHQGJguPL8YE1UpOKM2yMhv_A1w/viewform",
-   "entryLabel": "바로 응모",
+   "entryUrl": "https://www.instagram.com/p/DguGsh6GCqI",
+   "entryLabel": "공식 페이지에서 응모",
    "sources": [
     "ddalkak",
     "rewardrank"
@@ -30432,56 +28959,8 @@
     "딸깍",
     "리워드랭크"
    ],
-   "sourceUrl": "https://ddalkak.work/events/lh-sns-review-comment-2612",
+   "sourceUrl": "https://rewardrank.co.kr/events/event-08c41082f414ecf4965bb96a",
    "estMinutes": 5,
-   "addedAt": "2026-12-10",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "4fe2e2e24a",
-   "key": "gform:1FAIpQLSeP_dOaWanOy7Ns6hKaxZxhIgoKNzD4Hb4GvBU6YevzqC4HIQ",
-   "title": "성남시의회 크리스마스 특별전 광장 속 이로운을 찾아라",
-   "host": "성남시의회",
-   "category": "quiz",
-   "categoryLabel": "퀴즈",
-   "prize": "투썸플레이스 두바이 초콜릿 생크림 케이크 미니 (30명)",
-   "prizes": [
-    {
-     "name": "투썸플레이스 두바이 초콜릿 생크림 케이크 미니",
-     "winners": 30
-    }
-   ],
-   "winners": 30,
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": true,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "성남시민",
-   "region": "경기",
-   "subregion": "성남",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeP_dOaWanOy7Ns6hKaxZxhIgoKNzD4Hb4GvBU6YevzqC4HIQ/viewform",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/sncouncil-christmas-iroun-quiz-2612",
-   "estMinutes": 10,
    "addedAt": "2026-12-10",
    "announcedAt": "",
    "agentForbidden": false
@@ -30779,14 +29258,14 @@
   {
    "id": "6ef55e53c2",
    "key": "gform:1FAIpQLSfX4FNvtAyKgEM5gDc0krXVV7zHXprb2lKu7w2qHGAZ46cIhg",
-   "title": "청송군 온통청송 소문내기 이벤트",
+   "title": "청송 홍보단 모집 소문내고 커피 받자 이벤트!!",
    "host": "청송군",
    "category": "follow",
    "categoryLabel": "팔로우",
-   "prize": "커피 기프티콘 5,000원권 (20명)",
+   "prize": "커피 기프티콘 5천원권 (20명)",
    "prizes": [
     {
-     "name": "커피 기프티콘 5,000원권",
+     "name": "커피 기프티콘 5천원권",
      "winners": 20
     }
    ],
@@ -30798,7 +29277,7 @@
    "platform": "google_form",
    "platformLabel": "구글폼",
    "requires": {
-    "login": true,
+    "login": false,
     "sns": true,
     "identity": false,
     "app": false,
@@ -30810,72 +29289,18 @@
    "subregion": "청송",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfX4FNvtAyKgEM5gDc0krXVV7zHXprb2lKu7w2qHGAZ46cIhg/viewform",
+   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfX4FNvtAyKgEM5gDc0krXVV7zHXprb2lKu7w2qHGAZ46cIhg/viewform?usp=send_form",
    "entryLabel": "바로 응모",
    "sources": [
-    "ddalkak",
     "eventro"
    ],
    "sourceNames": [
-    "딸깍",
     "이벤트로"
    ],
-   "sourceUrl": "https://ddalkak.work/events/cheongsong-ontong-share-event-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-10",
+   "sourceUrl": "https://www.instagram.com/p/DgobGnWpYfV/",
+   "estMinutes": null,
+   "addedAt": null,
    "announcedAt": "2026-12-22",
-   "agentForbidden": false
-  },
-  {
-   "id": "f8ce9ec875",
-   "key": "naverform:EcllPrDWowB",
-   "title": "구즉마을지원센터 블로그 댓글달기 이벤트",
-   "host": "구즉마을지원센터",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "파리바게뜨 상품권 2만원권 (5명) / 스타벅스 상품권 1만원권 (14명)",
-   "prizes": [
-    {
-     "name": "파리바게뜨 상품권 2만원권",
-     "winners": 5
-    },
-    {
-     "name": "스타벅스 상품권 1만원권",
-     "winners": 14
-    }
-   ],
-   "winners": 19,
-   "deadline": "2026-12-20",
-   "deadlineTime": "23:30",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/EcllPrDWowB",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/gujeuk-blog-comment-2612",
-   "estMinutes": 10,
-   "addedAt": "2026-12-10",
-   "announcedAt": "",
    "agentForbidden": false
   },
   {
@@ -30972,54 +29397,6 @@
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "2026-12-21",
-   "agentForbidden": false
-  },
-  {
-   "id": "09c29bab06",
-   "key": "gform:1FAIpQLSc51Z5hKoo-V91X-IIIMLtzxcB3a8NHiPCa_t75WMttOJDPHA",
-   "title": "김포문화재단 소곳소곳 김포 플랫폼 만족도 조사",
-   "host": "김포문화재단",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "1만원 상당 모바일 교환권 (10명)",
-   "prizes": [
-    {
-     "name": "1만원 상당 모바일 교환권",
-     "winners": 10
-    }
-   ],
-   "winners": 10,
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "소곳소곳 김포 플랫폼 이용자",
-   "region": "경기",
-   "subregion": "김포",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSc51Z5hKoo-V91X-IIIMLtzxcB3a8NHiPCa_t75WMttOJDPHA/viewform",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/gcf-sogot-platform-satisfaction-survey-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-10",
-   "announcedAt": "",
    "agentForbidden": false
   },
   {
@@ -31350,54 +29727,6 @@
    "sourceUrl": "https://www.all-con.co.kr/view/contest/545059",
    "estMinutes": null,
    "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "e16d9cf411",
-   "key": "naverform:5HP56RXqhUO",
-   "title": "2026 국립박물관문화재단 뉴스레터 만족도 조사",
-   "host": "국립박물관문화재단",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "기프티콘 품목 공지에 없음",
-   "prizes": [
-    {
-     "name": "기프티콘 품목 공지에 없음",
-     "winners": null
-    }
-   ],
-   "winners": null,
-   "deadline": "2026-12-20",
-   "deadlineTime": "23:30",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/5HP56RXqhUO",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/nmf-newsletter-survey-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-04",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -31866,54 +30195,6 @@
    "agentForbidden": false
   },
   {
-   "id": "dd594f72f7",
-   "key": "naverform:6bPFs7yGQOI",
-   "title": "대덕라이프 2026년 12월호 십자말풀이 이벤트",
-   "host": "대덕구",
-   "category": "quiz",
-   "categoryLabel": "퀴즈",
-   "prize": "기프티콘 품목 공지에 없음",
-   "prizes": [
-    {
-     "name": "기프티콘 품목 공지에 없음",
-     "winners": null
-    }
-   ],
-   "winners": null,
-   "deadline": "2026-12-20",
-   "deadlineTime": "23:30",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "대전",
-   "subregion": "대덕",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/6bPFs7yGQOI",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/daedeok-life-crossword-2612",
-   "estMinutes": 10,
-   "addedAt": "2026-12-02",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "a0d068e36c",
    "key": "url:all-con.co.kr/view/contest/545730",
    "title": "매일경제 매경 AladdinX AI 창업경진대회",
@@ -31951,6 +30232,49 @@
     "올콘"
    ],
    "sourceUrl": "https://www.all-con.co.kr/view/contest/545730",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "a2a34ab1df",
+   "key": "insta:DgyVB3xzuVE",
+   "title": "멕시카나 치킨 투표(인스타 팔로우+댓)",
+   "host": "",
+   "category": "vote",
+   "categoryLabel": "투표",
+   "prize": "경품 공지 참고",
+   "prizes": [],
+   "winners": null,
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DgyVB3xzuVE/?evlk=cWFyNWM5cXZ5amVq",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun"
+   ],
+   "sourceNames": [
+    "한푼줍줍"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DgyVB3xzuVE/?evlk=cWFyNWM5cXZ5amVq",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -32709,54 +31033,6 @@
    "agentForbidden": false
   },
   {
-   "id": "f1fecf724b",
-   "key": "naverform:E9WZ4GYvUh1",
-   "title": "셰프의 DNA 남원편 더블 이벤트",
-   "host": "남원시",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "네이버페이 포인트 2만원 모바일쿠폰 (100명)",
-   "prizes": [
-    {
-     "name": "네이버페이 포인트 2만원 모바일쿠폰",
-     "winners": 100
-    }
-   ],
-   "winners": 100,
-   "deadline": "2026-12-21",
-   "deadlineTime": "23:30",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": true,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "전북",
-   "subregion": "남원",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/E9WZ4GYvUh1",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/namwon-chef-dna-comment-2612",
-   "estMinutes": 6,
-   "addedAt": "2026-12-01",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "31c985f20f",
    "key": "title:엑스포성인입장권2매등경품",
    "title": "엑스포 성인 입장권 2매 등 경품",
@@ -33189,58 +31465,10 @@
    "agentForbidden": false
   },
   {
-   "id": "57f74a073e",
-   "key": "naverform:Fd2FDggBwBK",
-   "title": "인천도시공사 공삼클로스가 크리스마스 선물 쏜다 구독 이벤트",
-   "host": "인천도시공사",
-   "category": "follow",
-   "categoryLabel": "팔로우",
-   "prize": "파리바게뜨 티라미수 케이크 (30명)",
-   "prizes": [
-    {
-     "name": "파리바게뜨 티라미수 케이크",
-     "winners": 30
-    }
-   ],
-   "winners": 30,
-   "deadline": "2026-12-21",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": true,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/Fd2FDggBwBK",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/ih-christmas-subscribe-event-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-10",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "2266fdacae",
    "key": "gform:1FAIpQLSfFcv42jkpT_1tfNNpvexH_jhwuLymR94bBZ_iGCf9ujWDrNg",
-   "title": "대구교육청 QUIZ EVENT AI 평가 플랫폼 이름 맞히기",
-   "host": "대구광역시교육청",
+   "title": "AI 평가플랫폼 이름 맞히고 딸기케이크 받자 이벤트!!",
+   "host": "대구광역시 교육청",
    "category": "quiz",
    "categoryLabel": "퀴즈",
    "prize": "생딸기 듬뿍 프레지에 케이크 (25명)",
@@ -33258,7 +31486,7 @@
    "platform": "google_form",
    "platformLabel": "구글폼",
    "requires": {
-    "login": true,
+    "login": false,
     "sns": true,
     "identity": false,
     "app": false,
@@ -33270,19 +31498,17 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfFcv42jkpT_1tfNNpvexH_jhwuLymR94bBZ_iGCf9ujWDrNg/viewform",
+   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfFcv42jkpT_1tfNNpvexH_jhwuLymR94bBZ_iGCf9ujWDrNg/viewform?usp=send_form",
    "entryLabel": "바로 응모",
    "sources": [
-    "ddalkak",
     "eventro"
    ],
    "sourceNames": [
-    "딸깍",
     "이벤트로"
    ],
-   "sourceUrl": "https://ddalkak.work/events/dge-ai-platform-quiz-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-10",
+   "sourceUrl": "https://www.instagram.com/p/DgrZ7Egnybm/",
+   "estMinutes": null,
+   "addedAt": null,
    "announcedAt": "2026-12-24",
    "agentForbidden": false
   },
@@ -34244,54 +32470,6 @@
    "agentForbidden": false
   },
   {
-   "id": "31b4dbc3d9",
-   "key": "gform:1FAIpQLSfZU0N-5wJMGhBwvSsiHBTXvq81TSuWVTFRfmBJthK_C80Xow",
-   "title": "2026년 시흥시민 역량진단 & 평생학습 수요조사",
-   "host": "시흥시평생교육원",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "메가커피 아메리카노 HOT (200명)",
-   "prizes": [
-    {
-     "name": "메가커피 아메리카노 HOT",
-     "winners": 200
-    }
-   ],
-   "winners": 200,
-   "deadline": "2026-12-22",
-   "deadlineTime": "",
-   "condition": "login",
-   "conditionLabel": "로그인 필요",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": true,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "시흥시에 거주하거나 근무지를 둔 20세 이상",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfZU0N-5wJMGhBwvSsiHBTXvq81TSuWVTFRfmBJthK_C80Xow/viewform",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/siheung-lifelong-learning-survey-2612",
-   "estMinutes": 10,
-   "addedAt": "2026-12-07",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "23dbae803e",
    "key": "url:ktplaza.co.kr/event/2026-12-renewal-quiz/",
    "title": "KT플라자 리뉴얼 기념 온라인 퀴즈",
@@ -34432,54 +32610,6 @@
    "sourceUrl": "https://yeokdaega.pages.dev/events/",
    "estMinutes": null,
    "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "5b098018c7",
-   "key": "gform:1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg",
-   "title": "용인문화재단 2026 5대사업을 뽑아주세요 이벤트",
-   "host": "용인문화재단",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "이디야 밀크티 (50명)",
-   "prizes": [
-    {
-     "name": "이디야 밀크티",
-     "winners": 50
-    }
-   ],
-   "winners": 50,
-   "deadline": "2026-12-22",
-   "deadlineTime": "",
-   "condition": "login",
-   "conditionLabel": "로그인 필요",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": true,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg/viewform",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/yicf-top5-projects-vote-2612",
-   "estMinutes": 2,
-   "addedAt": "2026-12-10",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -35491,54 +33621,6 @@
    "agentForbidden": false
   },
   {
-   "id": "5a46186c64",
-   "key": "url:aitestbed.kr/orchestra-event",
-   "title": "[한국지능정보사회진흥원 ..] 바이브코딩 체험하고 아이폰 아이패드 받자",
-   "host": "한국지능정보사회진흥원 모두의 AI 실험실",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "아이폰 18 PRO 256GB 외 3종 (103명)",
-   "prizes": [
-    {
-     "name": "아이폰 18 PRO 256GB 외 3종 (103명)",
-     "winners": 103
-    }
-   ],
-   "winners": 103,
-   "deadline": "2026-12-23",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "own_site",
-   "platformLabel": "자체사이트",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://aitestbed.kr/orchestra-event",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://aitestbed.kr/orchestra-event",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "8c3b1ef0d6",
    "key": "title:밀양얼음골사과5kg등농특산물",
    "title": "밀양얼음골사과 5kg 등 농특산물",
@@ -35727,54 +33809,6 @@
    "sourceUrl": "https://freeticket.co.kr/deal/%EC%9C%84%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4-%EC%8A%A4%EC%B4%88%EC%83%9D-%ED%99%80%EC%BC%80%EC%9D%B4%ED%81%AC%EA%B0%A4%EB%9F%AD%EC%8B%9C-%EB%B2%84%EC%A6%884-%ED%94%84%EB%A1%9C-202612/",
    "estMinutes": 5,
    "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "0cf8fd9447",
-   "key": "naverform:DHOpz862wgG",
-   "title": "HUG 나의 333 안전계약 아카데미 이벤트",
-   "host": "주택도시보증공사",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "네이버페이 포인트 1만원권 (50명)",
-   "prizes": [
-    {
-     "name": "네이버페이 포인트 1만원권",
-     "winners": 50
-    }
-   ],
-   "winners": 50,
-   "deadline": "2026-12-23",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": true,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/DHOpz862wgG",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/hug-333-safe-contract-academy-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-10",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -36069,6 +34103,49 @@
    "agentForbidden": false
   },
   {
+   "id": "b8a6096c76",
+   "key": "naverform:4xuXAnzHhCB",
+   "title": "4분기 정책소통 혁신사례 대국민 심사",
+   "host": "12/23(수)",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "경품 공지 참고",
+   "prizes": [],
+   "winners": null,
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "condition": "login",
+   "conditionLabel": "로그인 필요",
+   "platform": "naver_form",
+   "platformLabel": "네이버폼",
+   "requires": {
+    "login": true,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://form.naver.com/response/4xuXAnzHhCB",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "ssalmeok"
+   ],
+   "sourceNames": [
+    "쌀먹냥"
+   ],
+   "sourceUrl": "https://ssalmeok.net/e/20261223-329f723abb/",
+   "estMinutes": null,
+   "addedAt": "2026-12-10",
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "4aedc07c72",
    "key": "url:incheon.go.kr/build/BU070101/view?nttNo=2046398",
    "title": "「인천시 공공디자인 시민 설문조사 」 참여 안내",
@@ -36301,54 +34378,6 @@
    "agentForbidden": false
   },
   {
-   "id": "a8898bc1ee",
-   "key": "naverform:KAE44iVO1pG",
-   "title": "부산시보 2026년 12월호 숨은그림 찾기 이벤트",
-   "host": "부산광역시",
-   "category": "quiz",
-   "categoryLabel": "퀴즈",
-   "prize": "1만원 상당 모바일 문화상품권 (30명)",
-   "prizes": [
-    {
-     "name": "1만원 상당 모바일 문화상품권",
-     "winners": 30
-    }
-   ],
-   "winners": 30,
-   "deadline": "2026-12-24",
-   "deadlineTime": "18:00",
-   "condition": "login",
-   "conditionLabel": "로그인 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": true,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "부산",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/KAE44iVO1pG",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/busan-sibo-hidden-picture-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-03",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "10045af3f4",
    "key": "title:알피쿨k25등경품",
    "title": "알피쿨 K25 등 경품",
@@ -36537,6 +34566,49 @@
     "올콘"
    ],
    "sourceUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113491",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "5e7f2a7003",
+   "key": "url:epeople.go.kr/api/thk/qstnr/selectQstnrThinkBoxDetail.npaid?ideaRegNo=1AE-2612-0000385",
+   "title": "2026년 국민권익위원회 국민참여 정책평가",
+   "host": "국민권익위원회",
+   "category": "other",
+   "categoryLabel": "기타",
+   "prize": "경품 공지 참고",
+   "prizes": [],
+   "winners": null,
+   "deadline": "2026-12-24",
+   "deadlineTime": "23:59",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "own_site",
+   "platformLabel": "자체사이트",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.epeople.go.kr/api/thk/qstnr/selectQstnrThinkBoxDetail.npaid?ideaRegNo=1AE-2612-0000385",
+   "entryLabel": "공식 페이지에서 응모",
+   "sources": [
+    "rewardrank"
+   ],
+   "sourceNames": [
+    "리워드랭크"
+   ],
+   "sourceUrl": "https://rewardrank.co.kr/events/auto-event-42dec7fdd24732ecb8dfc04b",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -37624,8 +35696,8 @@
    "agentForbidden": false
   },
   {
-   "id": "dd5efe7c08",
-   "key": "naverform:7uIlDMP1bRi",
+   "id": "ccb410fb26",
+   "key": "url:pf.kakao.com/_lxmgyxl",
    "title": "서울시교육청 카카오톡 채널 친구 인증 이벤트",
    "host": "서울특별시교육청",
    "category": "follow",
@@ -37642,8 +35714,8 @@
    "deadlineTime": "23:30",
    "condition": "sns",
    "conditionLabel": "SNS·팔로우 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
+   "platform": "kakao",
+   "platformLabel": "카카오톡",
    "requires": {
     "login": true,
     "sns": true,
@@ -37657,69 +35729,19 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://form.naver.com/response/7uIlDMP1bRi",
-   "entryLabel": "바로 응모",
+   "entryUrl": "https://pf.kakao.com/_lxmgyxl",
+   "entryLabel": "공식 페이지에서 응모",
    "sources": [
     "ddalkak",
-    "rewardrank",
-    "eventro"
+    "rewardrank"
    ],
    "sourceNames": [
     "딸깍",
-    "리워드랭크",
-    "이벤트로"
+    "리워드랭크"
    ],
-   "sourceUrl": "https://ddalkak.work/events/sen-kakao-channel-friend-event-2612",
+   "sourceUrl": "https://rewardrank.co.kr/events/event-4ebb23f60b436a09a9fe9103",
    "estMinutes": 3,
    "addedAt": "2026-12-10",
-   "announcedAt": "2026-12-30",
-   "agentForbidden": false
-  },
-  {
-   "id": "20eb5d636a",
-   "key": "gform:1FAIpQLSc4W8iYXcbij8izhxG8L5-0h-XW7RFtKa7B46x8ls_D6RIzKg",
-   "title": "2026년 연수문화재단 고객 만족도 조사",
-   "host": "연수문화재단",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "야외용 폴딩 매트 또는 다이어리 (50명)",
-   "prizes": [
-    {
-     "name": "야외용 폴딩 매트 또는 다이어리",
-     "winners": 50
-    }
-   ],
-   "winners": 50,
-   "deadline": "2026-12-27",
-   "deadlineTime": "",
-   "condition": "login",
-   "conditionLabel": "로그인 필요",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": true,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "2026년 연수문화재단 서비스를 이용한 고객",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSc4W8iYXcbij8izhxG8L5-0h-XW7RFtKa7B46x8ls_D6RIzKg/viewform",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/ysfac-customer-survey-2612",
-   "estMinutes": 10,
-   "addedAt": "2026-12-06",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -38051,6 +36073,54 @@
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "dd5efe7c08",
+   "key": "naverform:7uIlDMP1bRi",
+   "title": "서울교육ON 댓글로 카톡 선물하기 상품권 받자 이벤트!!",
+   "host": "서울특별시 교육청",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "카카오톡 선물하기 5천원권 (100명)",
+   "prizes": [
+    {
+     "name": "카카오톡 선물하기 5천원권",
+     "winners": 100
+    }
+   ],
+   "winners": 100,
+   "deadline": "2026-12-28",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "naver_form",
+   "platformLabel": "네이버폼",
+   "requires": {
+    "login": true,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "서울",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://form.naver.com/response/7uIlDMP1bRi",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eventro"
+   ],
+   "sourceNames": [
+    "이벤트로"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DgqvMpnj47S/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "2026-12-30",
    "agentForbidden": false
   },
   {
@@ -38477,54 +36547,6 @@
    "sourceUrl": "https://freeticket.co.kr/deal/%EC%98%A4%EC%84%9C%EC%BD%94%EB%A6%AC%EC%95%84-%EB%AA%A8%EB%B0%94%EC%9D%BC-%EC%83%81%ED%92%88%EA%B6%8C-202612/",
    "estMinutes": 5,
    "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "5d14d183ba",
-   "key": "gform:1FAIpQLSdQsv6d9dNvU-VexVFSGiOFOBjZbZNhQ22_qOSyT078tm_MyA",
-   "title": "원주시 1인가구 생활 실태와 정책 수요 조사",
-   "host": "원주시",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "기프티콘 품목 공지에 없음",
-   "prizes": [
-    {
-     "name": "기프티콘 품목 공지에 없음",
-     "winners": null
-    }
-   ],
-   "winners": null,
-   "deadline": "2026-12-28",
-   "deadlineTime": "",
-   "condition": "login",
-   "conditionLabel": "로그인 필요",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": true,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "원주시에 거주하는 만 19세 이상 1인 가구",
-   "region": "강원",
-   "subregion": "원주",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdQsv6d9dNvU-VexVFSGiOFOBjZbZNhQ22_qOSyT078tm_MyA/viewform",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/wonju-single-household-survey-2612",
-   "estMinutes": 20,
-   "addedAt": "2026-12-10",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -39050,70 +37072,6 @@
    "agentForbidden": false
   },
   {
-   "id": "d32c6b0ed4",
-   "key": "naverform:5NtdiPctgTo",
-   "title": "코레일유통 통합 100일 고객감사 댓글 이벤트",
-   "host": "코레일유통",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "스토리웨이플러스 300,000P (통합100일 최우수상) (1명) / 스토리웨이플러스 100,000P (우수 경험상) (5명) / 스토리웨이플러스 50,000P (100일 응원상) (30명) 외 2종",
-   "prizes": [
-    {
-     "name": "스토리웨이플러스 300,000P (통합100일 최우수상)",
-     "winners": 1
-    },
-    {
-     "name": "스토리웨이플러스 100,000P (우수 경험상)",
-     "winners": 5
-    },
-    {
-     "name": "스토리웨이플러스 50,000P (100일 응원상)",
-     "winners": 30
-    },
-    {
-     "name": "스토리웨이플러스 20,000P (함께상)",
-     "winners": 85
-    },
-    {
-     "name": "스토리웨이플러스 10,000P (참여상)",
-     "winners": 100
-    }
-   ],
-   "winners": 221,
-   "deadline": "2026-12-31",
-   "deadlineTime": "23:30",
-   "condition": "app",
-   "conditionLabel": "앱 설치 필요",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": true,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "코레일유통 전 직원, 스토리웨이 점주 및 매장 근무자 제외",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/5NtdiPctgTo",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/korailretail-100days-comment-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-02",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "398f047fcd",
    "key": "url:campaign.daum-kg.net/2028g20incheon/index_new.html",
    "title": "2028 G20 정상회의 인천 유치 응원 서명",
@@ -39158,62 +37116,6 @@
    "sourceUrl": "https://yeokdaega.pages.dev/events/",
    "estMinutes": null,
    "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "6646118795",
-   "key": "naverform:ELzF1DEjgGU",
-   "title": "국가정상화 프로젝트 캠페인 만족도 조사 설문 이벤트",
-   "host": "대한민국 정부",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "장보기 상품권 1만원 상당 (5명) / 문화 상품권 5,000원 상당 (20명) / 편의점 이용권 2,000원 상당 (175명)",
-   "prizes": [
-    {
-     "name": "장보기 상품권 1만원 상당",
-     "winners": 5
-    },
-    {
-     "name": "문화 상품권 5,000원 상당",
-     "winners": 20
-    },
-    {
-     "name": "편의점 이용권 2,000원 상당",
-     "winners": 175
-    }
-   ],
-   "winners": 200,
-   "deadline": "2026-12-31",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://form.naver.com/response/ELzF1DEjgGU",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak"
-   ],
-   "sourceNames": [
-    "딸깍"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/gov-normalization-campaign-survey-2612",
-   "estMinutes": 10,
-   "addedAt": "2026-12-10",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -39487,7 +37389,7 @@
    "trialType": "",
    "tags": [],
    "entryUrl": "https://form.naver.com/response/7cxngKkRZ1y",
-   "entryLabel": "바로 응모",
+   "entryLabel": "공식 페이지에서 응모",
    "sources": [
     "ddalkak",
     "rewardrank"
@@ -39496,59 +37398,9 @@
     "딸깍",
     "리워드랭크"
    ],
-   "sourceUrl": "https://ddalkak.work/events/yeosu-life-culture-center-survey-2612",
+   "sourceUrl": "https://rewardrank.co.kr/events/event-bba026368790800bf6d19df3",
    "estMinutes": 5,
    "addedAt": "2026-12-10",
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "dccf784924",
-   "key": "gform:1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg",
-   "title": "TS매거진 겨울호 오늘도 무사고 안전수칙 퀴즈 이벤트",
-   "host": "한국교통안전연구소",
-   "category": "quiz",
-   "categoryLabel": "퀴즈",
-   "prize": "TS 여행용 파우치 (50명)",
-   "prizes": [
-    {
-     "name": "TS 여행용 파우치",
-     "winners": 50
-    }
-   ],
-   "winners": 50,
-   "deadline": "2026-12-31",
-   "deadlineTime": "",
-   "condition": "login",
-   "conditionLabel": "로그인 필요",
-   "platform": "google_form",
-   "platformLabel": "구글폼",
-   "requires": {
-    "login": true,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg/viewform",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "ddalkak",
-    "ssalmeok"
-   ],
-   "sourceNames": [
-    "딸깍",
-    "쌀먹냥"
-   ],
-   "sourceUrl": "https://ddalkak.work/events/ts-magazine-safety-rule-quiz-2612",
-   "estMinutes": 5,
-   "addedAt": "2026-12-02",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -40399,6 +38251,49 @@
     "오늘역대가"
    ],
    "sourceUrl": "https://yeokdaega.pages.dev/events/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "da9ea6239f",
+   "key": "url:evt.kiwoom.com/e/m/wm/event/evtUserEC260126View",
+   "title": "[키움증권] 너만의 애널리스트를 뽑아줘 네페1천원(선착순1만명)",
+   "host": "키움증권",
+   "category": "other",
+   "categoryLabel": "기타",
+   "prize": "경품 공지 참고",
+   "prizes": [],
+   "winners": null,
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "own_site",
+   "platformLabel": "자체사이트",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://evt.kiwoom.com/e/m/wm/event/evtUserEC260126View",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun"
+   ],
+   "sourceNames": [
+    "한푼줍줍"
+   ],
+   "sourceUrl": "https://evt.kiwoom.com/e/m/wm/event/evtUserEC260126View",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -42585,8 +40480,8 @@
    "agentForbidden": false
   },
   {
-   "id": "6f67a9b25d",
-   "key": "naverform:1I1QjQVzdER",
+   "id": "6798db578e",
+   "key": "url:naver.me/xhPp6ZQZ",
    "title": "올 겨울, 나에게 필요한 부산처방은 이벤트",
    "host": "부산관광공사",
    "category": "survey",
@@ -42603,8 +40498,8 @@
    "deadlineTime": "",
    "condition": "direct",
    "conditionLabel": "바로 참여",
-   "platform": "naver_form",
-   "platformLabel": "네이버폼",
+   "platform": "own_site",
+   "platformLabel": "자체사이트",
    "requires": {
     "login": false,
     "sns": false,
@@ -42618,8 +40513,8 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://form.naver.com/response/1I1QjQVzdER",
-   "entryLabel": "바로 응모",
+   "entryUrl": "https://naver.me/xhPp6ZQZ",
+   "entryLabel": "공식 페이지에서 응모",
    "sources": [
     "ddalkak",
     "rewardrank"
@@ -42628,7 +40523,7 @@
     "딸깍",
     "리워드랭크"
    ],
-   "sourceUrl": "https://ddalkak.work/events/visitbusan-warm-up-prescription-2612",
+   "sourceUrl": "https://rewardrank.co.kr/events/event-34edfc15276b04820b0c04c9",
    "estMinutes": 5,
    "addedAt": "2026-12-03",
    "announcedAt": "",

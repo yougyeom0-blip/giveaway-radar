@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-11T08:37:13+09:00",
+ "generatedAt": "2026-12-11T10:51:44+09:00",
  "today": "2026-12-11",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 325,
+ "count": 335,
  "summary": {
-  "total": 325,
+  "total": 335,
   "won": 1,
   "lost": 8,
-  "wait": 316,
+  "wait": 326,
   "withAnnounce": 88,
   "announcePassed": 12
  },
@@ -728,6 +728,176 @@
   }
  },
  "entries": [
+  {
+   "no": 335,
+   "appliedAt": "2026-12-11",
+   "platform": "인스타그램+구글폼",
+   "title": "[EVENT] LH 초성퀴즈 EVENT (정답 모듈러주택)",
+   "prize": "네이버페이 포인트 5천원 (30명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc7zc8gH2QgrcMS0ZZ9d5IQL-J7wdmTzdIjgbBr-JVIXPq7vg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@with_lh_official 팔로우 + 게시물(DggeXP7D3Q0) 정답 댓글, 캡처 2장 업로드 → \"응답이 기록되었습니다\"",
+   "keys": [
+    "gform:1FAIpQLSc7zc8gH2QgrcMS0ZZ9d5IQL-J7wdmTzdIjgbBr-JVIXPq7vg",
+    "title:lh초성퀴즈"
+   ]
+  },
+  {
+   "no": 334,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "2026년 부동산 빅데이터 플랫폼 데이터 수요조사",
+   "prize": "더 그란 핸드 타월 2P 기프트 세트 (10명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdslTmMomUYuDd_lVWEMIOeq-iuv4aUPaFwplO4efNTvPWQmg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구글폼 4페이지 수요조사(개인사업자·경남 진주) → \"응답이 기록되었습니다\"",
+   "keys": [
+    "gform:1FAIpQLSdslTmMomUYuDd_lVWEMIOeq-iuv4aUPaFwplO4efNTvPWQmg",
+    "title:부동산빅데이터플랫폼데이터수요조사"
+   ]
+  },
+  {
+   "no": 333,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "2026년 한국국제문화교류진흥원(KOFICE) 홈페이지 이용자 만족도 조사",
+   "prize": "배달의민족 모바일 상품권 1만원 (10명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeHh5yNCw_xxuiw2MmbQ1ATjAsjLOcsoMd_7tWxmbJVgi9FXg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구글폼 5페이지(30대·남성·자영업) → \"응답이 기록되었습니다\"",
+   "keys": [
+    "gform:1FAIpQLSeHh5yNCw_xxuiw2MmbQ1ATjAsjLOcsoMd_7tWxmbJVgi9FXg",
+    "title:한국국제문화교류진흥원홈페이지이용자만족도조사"
+   ]
+  },
+  {
+   "no": 332,
+   "appliedAt": "2026-12-11",
+   "platform": "자체사이트",
+   "title": "2026년 국민권익위원회 대표 홈페이지 이용자 만족도 조사",
+   "prize": "모바일 상품권 5,000원 (50명 추첨)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.acrc.go.kr/survey/surveyVote.es?qsnId=202600006",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "무로그인 자체 설문 12문항 + 개인정보 동의(응모자/***-****-****) → \"설문조사에 참여해주셔서 감사합니다\"",
+   "keys": [
+    "url:acrc.go.kr/survey/surveyVote.es?qsnId=202600006",
+    "title:국민권익위원회대표홈페이지이용자만족도조사"
+   ]
+  },
+  {
+   "no": 331,
+   "appliedAt": "2026-12-11",
+   "platform": "인스타+유튜브+구글폼",
+   "title": "대구교육청 QUIZ EVENT (AI 평가 플랫폼 이름 맞히기)",
+   "prize": "생딸기 듬뿍 프레지에 케이크 (25명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfFcv42jkpT_1tfNNpvexH_jhwuLymR94bBZ_iGCf9ujWDrNg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@dgeduon 유튜브 구독 + 인스타 팔로우, 정답 DEPTH, 캡처 2장 업로드",
+   "keys": [
+    "gform:1FAIpQLSfFcv42jkpT_1tfNNpvexH_jhwuLymR94bBZ_iGCf9ujWDrNg",
+    "title:대구교육청quiz"
+   ]
+  },
+  {
+   "no": 330,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "2026 용인문화재단 5대사업을 뽑아주세요 이벤트",
+   "prize": "이디야 밀크티 (50명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "무로그인 3문항(응모자/***-****-****) → \"응답이 기록되었습니다\"",
+   "keys": [
+    "gform:1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg",
+    "title:용인문화재단5대사업을뽑아주세요"
+   ]
+  },
+  {
+   "no": 329,
+   "appliedAt": "2026-12-11",
+   "platform": "인스타그램+구글폼",
+   "title": "[EVENT] 2026년 LH SNS, 어땠나요?",
+   "prize": "네이버페이 포인트 1만원 (30명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeMBgDiXapr_UheYsy4BzOdHQGJguPL8YE1UpOKM2yMhv_A1w/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@with_lh_official 팔로우 + 이벤트 게시물 댓글(DguGsh6GCqI), 댓글·팔로우 캡처 2장 업로드",
+   "keys": [
+    "gform:1FAIpQLSeMBgDiXapr_UheYsy4BzOdHQGJguPL8YE1UpOKM2yMhv_A1w",
+    "title:lhsns어땠나요"
+   ]
+  },
+  {
+   "no": 328,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "2026년 순천시 SNS 공식채널 만족도 조사",
+   "prize": "네이버페이 포인트 1만원 (250명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSer5svNIxdIAvZyer8WhShEMBpy9j-CVBhc3_HZT8nu2ARFPA/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@suncheonsi 팔로우 상태 확인 후 6페이지 설문(30대·경남 진주·인스타) → \"응답이 기록되었습니다\"",
+   "keys": [
+    "gform:1FAIpQLSer5svNIxdIAvZyer8WhShEMBpy9j-CVBhc3_HZT8nu2ARFPA",
+    "title:순천시sns공식채널만족도조사"
+   ]
+  },
+  {
+   "no": 327,
+   "appliedAt": "2026-12-11",
+   "platform": "인스타그램+구글폼",
+   "title": "[질병관리청] 이달의 건강소식 퀴즈 이벤트(11월) - 항생제 내성 예방 방법",
+   "prize": "카페 기프티콘 (30명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "인스타 @koreadca 팔로우·좋아요 + 정답 4번 댓글([계정 비공개]) → 폼 제출",
+   "keys": [
+    "gform:1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg",
+    "title:이달의건강소식퀴즈항생제내성예방방법"
+   ]
+  },
+  {
+   "no": 326,
+   "appliedAt": "2026-12-11",
+   "platform": "유튜브+구글폼",
+   "title": "저작권TV 「웹툰 계약의 정석」 시청 댓글 이벤트",
+   "prize": "네이버페이 1만원(10명)·5천원(20명)·투썸 아메리카노(30명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSez5kHb8CYaO9zsH1Hv-OOuss7P4-4Ufnos18QlJmfb6bg8gQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "유튜브 @koreacopyright 구독 + EP.02 정답 댓글(@jangbagunirob) 캡처 1장 업로드 → \"응답이 기록되었습니다\"",
+   "keys": [
+    "gform:1FAIpQLSez5kHb8CYaO9zsH1Hv-OOuss7P4-4Ufnos18QlJmfb6bg8gQ",
+    "title:저작권tv시청댓글"
+   ]
+  },
   {
    "no": 325,
    "appliedAt": "2026-12-11",
