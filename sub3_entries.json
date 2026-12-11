@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-12T08:20:00+09:00",
+  "generatedAt": "2026-12-12T09:15:00+09:00",
   "today": "2026-12-12",
   "source": "서브폰 3 장부",
-  "count": 137,
+  "count": 143,
   "summary": {
-    "total": 137,
+    "total": 143,
     "won": 0,
     "lost": 0,
-    "wait": 137,
-    "withAnnounce": 71,
+    "wait": 143,
+    "withAnnounce": 73,
     "announcePassed": 1
   },
   "byKey": {
@@ -435,6 +435,54 @@
     "title:NH농협카드 아시아오픈마라톤 권화운 댓글 이벤트": {
       "result": "대기",
       "announcedAt": "2026-12-31"
+    },
+    "url:https://docs.google.com/forms/d/e/1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw/viewform": {
+      "result": "대기",
+      "announcedAt": "2026-12-28"
+    },
+    "title:[TIME ETF] 연금 투자 고민, 연금 AGENT에게 털어놓기 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-28"
+    },
+    "url:https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:착한가격업소 및 홈페이지 이용자 만족도 설문조사": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:https://docs.google.com/forms/d/e/1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ/viewform": {
+      "result": "대기",
+      "announcedAt": "2026-12-18"
+    },
+    "title:2026 지역N문화 만족도 조사 이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-18"
+    },
+    "url:https://docs.google.com/forms/d/e/1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA/viewform": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:2026 문화예술 홍보 서포터즈 「문화G기」 시민 만족도 조사": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:https://docs.google.com/forms/d/e/1FAIpQLSfJ_7k5ts7-hKTH0ez1r80A7jqwLo3A17dk6-BA_B57Gh-CWQ/viewform": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:2026년 경기도농수산진흥원 홍보 효과 설문조사": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:https://docs.google.com/forms/d/e/1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA/viewform": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:풍수해·지진재해보험 OX 퀴즈": {
+      "result": "대기",
+      "announcedAt": ""
     }
   },
   "entries": [
@@ -2746,6 +2794,108 @@
         "title:캐릭터 세 번째 생일 축하 댓글"
       ],
       "no": 138
+    },
+    {
+      "no": 139,
+      "appliedAt": "2026-12-12",
+      "platform": "구글폼",
+      "title": "[TIME ETF] 연금 투자 고민, 연금 AGENT에게 털어놓기 이벤트",
+      "prize": "투썸플레이스 아메리카노 (200명)",
+      "deadline": "2026-12-15",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-28",
+      "note": "응답 기록 확인. 당첨 발표 12-28",
+      "keys": [
+        "url:https://docs.google.com/forms/d/e/1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw/viewform",
+        "title:[TIME ETF] 연금 투자 고민, 연금 AGENT에게 털어놓기 이벤트"
+      ]
+    },
+    {
+      "no": 140,
+      "appliedAt": "2026-12-12",
+      "platform": "구글폼",
+      "title": "착한가격업소 및 홈페이지 이용자 만족도 설문조사",
+      "prize": "모바일 아이스크림 1만원(3명)·편의점 5천원 등 (103명)",
+      "deadline": "2026-12-16",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "응답 기록 확인. my 선행(이름 다름)",
+      "keys": [
+        "url:https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform",
+        "title:착한가격업소 및 홈페이지 이용자 만족도 설문조사"
+      ]
+    },
+    {
+      "no": 141,
+      "appliedAt": "2026-12-12",
+      "platform": "구글폼",
+      "title": "2026 지역N문화 만족도 조사 이벤트",
+      "prize": "경품 공지 참고 (110명 추첨)",
+      "deadline": "2026-12-16",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-18",
+      "note": "응답 확인. 발표 12-18. my 선행(이름 다름)",
+      "keys": [
+        "url:https://docs.google.com/forms/d/e/1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ/viewform",
+        "title:2026 지역N문화 만족도 조사 이벤트"
+      ]
+    },
+    {
+      "no": 142,
+      "appliedAt": "2026-12-12",
+      "platform": "구글폼",
+      "title": "2026 문화예술 홍보 서포터즈 「문화G기」 시민 만족도 조사",
+      "prize": "스타벅스 커피쿠폰 1만원 (40명)",
+      "deadline": "2026-12-15",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "폼 제출 확인. my·sub2 선행(이름 다름)",
+      "keys": [
+        "url:https://docs.google.com/forms/d/e/1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA/viewform",
+        "title:2026 문화예술 홍보 서포터즈 「문화G기」 시민 만족도 조사"
+      ]
+    },
+    {
+      "no": 143,
+      "appliedAt": "2026-12-12",
+      "platform": "구글폼",
+      "title": "2026년 경기도농수산진흥원 홍보 효과 설문조사",
+      "prize": "모바일 아이스 아메리카노 교환권 (50명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfJ_7k5ts7-hKTH0ez1r80A7jqwLo3A17dk6-BA_B57Gh-CWQ/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "응답 기록 확인. my·sub2 선행(이름 다름)",
+      "keys": [
+        "url:https://docs.google.com/forms/d/e/1FAIpQLSfJ_7k5ts7-hKTH0ez1r80A7jqwLo3A17dk6-BA_B57Gh-CWQ/viewform",
+        "title:2026년 경기도농수산진흥원 홍보 효과 설문조사"
+      ]
+    },
+    {
+      "no": 144,
+      "appliedAt": "2026-12-12",
+      "platform": "구글폼",
+      "title": "풍수해·지진재해보험 OX 퀴즈",
+      "prize": "편의점 모바일상품권 5,000원 상당 (1,000명)",
+      "deadline": "2026-12-12",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "폼 제출 확인(OX 5문항)",
+      "keys": [
+        "url:https://docs.google.com/forms/d/e/1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA/viewform",
+        "title:풍수해·지진재해보험 OX 퀴즈"
+      ]
     }
   ]
 }
