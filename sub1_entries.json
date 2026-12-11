@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-11T09:25:00+09:00",
+ "generatedAt": "2026-12-11T11:40:00+09:00",
  "today": "2026-12-11",
  "source": "서브폰 1 장부",
- "count": 49,
+ "count": 52,
  "summary": {
-  "total": 49,
+  "total": 52,
   "won": 0,
   "lost": 0,
-  "wait": 49,
+  "wait": 52,
   "withAnnounce": 12,
   "announcePassed": 0
  },
@@ -449,6 +449,18 @@
    "announcedAt": ""
   },
   "title:2026 올해 10대 뉴스 투표": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:CUle9X7sxYG": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:AXwqcHBrOdW": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -1297,6 +1309,57 @@
    "keys": [
     "url:10news.kofst.or.kr/vote/vote.asp",
     "title:2026 올해 10대 뉴스 투표"
+   ]
+  },
+  {
+   "no": 50,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "2026년 스마트 양평톡톡 만족도 조사",
+   "prize": "네이버페이 포인트 쿠폰 3만원권(30명)·1만원권(300명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "23:30",
+   "url": "https://form.naver.com/response/CUle9X7sxYG",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "12단계 만족도 설문(가입경로·이용기능·만족도·개선점·주관식 1건) 제출 확인. 인적사항은 휴대전화·성별·연령대만 입력",
+   "keys": [
+    "naverform:CUle9X7sxYG",
+    "title:2026년 스마트 양평톡톡 만족도 조사"
+   ]
+  },
+  {
+   "no": 51,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "2026년 양평군 군정홍보 선호도 및 실태조사",
+   "prize": "모바일 편의점 상품권 1만원권 (200명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "23:30",
+   "url": "https://form.naver.com/response/AXwqcHBrOdW",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "13문항 단일 페이지 설문 제출 확인. 거주지역은 '양평군 외' 선택, 연락처·개인정보 동의 포함",
+   "keys": [
+    "naverform:AXwqcHBrOdW",
+    "title:2026년 양평군 군정홍보 선호도 및 실태조사"
+   ]
+  },
+  {
+   "no": 52,
+   "appliedAt": "2026-12-11",
+   "platform": "구글폼",
+   "title": "용인문화재단 2026 5대사업을 뽑아주세요 이벤트",
+   "prize": "이디야 밀크티 (50명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "우수사업 1개 선택 + 성함·연락처·동의 제출, '응답이 기록되었습니다' 확인",
+   "keys": [
+    "gform:1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg",
+    "title:용인문화재단 2026 5대사업을 뽑아주세요 이벤트"
    ]
   }
  ]
