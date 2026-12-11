@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-11T13:20:00+09:00",
+  "generatedAt": "2026-12-11T12:10:00+09:00",
   "today": "2026-12-11",
   "source": "서브폰 3 장부",
-  "count": 87,
+  "count": 89,
   "summary": {
-    "total": 87,
+    "total": 89,
     "won": 0,
     "lost": 0,
-    "wait": 87,
+    "wait": 89,
     "withAnnounce": 43,
-    "announcePassed": 1
+    "announcePassed": 0
   },
   "byKey": {
     "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366": {
@@ -1785,6 +1785,40 @@
         "insta:DgtqtsRktqo",
         "insta:DgZsbAekvE8",
         "title:경남청년 12월 소통왕 댓글 이벤트"
+      ]
+    },
+    {
+      "no": 88,
+      "appliedAt": "2026-12-11",
+      "platform": "네이버폼",
+      "title": "2026년 스마트 양평톡톡 만족도 조사",
+      "prize": "메가MGC커피 아메리카노(레이더 표기 50명 추첨, 폼 안내 우수 답변 30명×3만원 상당)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/CUle9X7sxYG",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "네이버 로그인 없이 열린 응답 폼. 12단계 설문 제출 확인('답변이 제출되었습니다')",
+      "keys": [
+        "naverform:CUle9X7sxYG",
+        "title:스마트 양평톡톡 만족도 조사"
+      ]
+    },
+    {
+      "no": 89,
+      "appliedAt": "2026-12-11",
+      "platform": "자체웹폼",
+      "title": "2026년 국립수산과학원 홈페이지 이용자 만족도 설문조사",
+      "prize": "모바일 상품권 35명 추첨",
+      "deadline": "2026-12-11",
+      "deadlineTime": "18:00",
+      "url": "https://www.nifs.go.kr/qestnar/actionQestnarAgree.do?QUSTNR_ID=00007",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "개인정보 동의 후 자체 설문 제출 확인(감사 인사 alert)",
+      "keys": [
+        "url:https://www.nifs.go.kr/qestnar/actionQestnarAgree.do?QUSTNR_ID=00007",
+        "title:국립수산과학원 홈페이지 이용자 만족도"
       ]
     }
   ]
