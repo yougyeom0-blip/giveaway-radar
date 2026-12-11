@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-12T08:52:33+09:00",
+ "generatedAt": "2026-12-12T08:56:01+09:00",
  "today": "2026-12-12",
  "source": "서브폰 2 장부",
- "count": 274,
+ "count": 276,
  "summary": {
-  "total": 274,
+  "total": 276,
   "won": 0,
   "lost": 0,
-  "wait": 274,
+  "wait": 276,
   "withAnnounce": 143,
   "announcePassed": 0
  },
@@ -592,7 +592,12 @@
   "url:form.naver.com/response/faj2txda0ob": 273,
   "title:2026 광산구 SNS 만족도 설문조사": 273,
   "url:form.naver.com/response/8dzf4fc3ry0": 274,
-  "title:<모두의 카드> 정책 홍보 캠페인 설문조사": 274
+  "title:<모두의 카드> 정책 홍보 캠페인 설문조사": 274,
+  "url:form.naver.com/response/azvrgpv7cus": 275,
+  "title:2026년 국립환경과학원 대표홈페이지 서비스 만족도 조사": 275,
+  "gform:1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw": 276,
+  "url:docs.google.com/forms/d/e/1faipqlsewj_rj9cl99qrxvo-ehwi9ywjkbfdzjiz1pygr7zoro3awuw/viewform": 276,
+  "title:[TIME ETF] 연금 투자 고민, 연금 AGENT에게 털어놓기 이벤트": 276
  },
  "entries": [
   {
@@ -5297,6 +5302,41 @@
    "keys": [
     "url:form.naver.com/response/8dzf4fc3ry0",
     "title:<모두의 카드> 정책 홍보 캠페인 설문조사"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 275,
+   "appliedAt": "2026-12-12",
+   "title": "2026년 국립환경과학원 대표홈페이지 서비스 만족도 조사",
+   "prize": "기프티콘 50명 (당첨자는 누리집 공지에서 휴대전화번호 추가 입력)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "18:00",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/AzVRgpv7cus",
+   "announcedAt": "2026-12-14",
+   "note": "6페이지 만족도 설문 제출('답변이 제출되었습니다'), 닉네임 '마리오5712' 등록 — 발표는 12/14~20 누리집 공지, 당첨 시 번호 추가 입력 필요",
+   "keys": [
+    "url:form.naver.com/response/azvrgpv7cus",
+    "title:2026년 국립환경과학원 대표홈페이지 서비스 만족도 조사"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 276,
+   "appliedAt": "2026-12-12",
+   "title": "[TIME ETF] 연금 투자 고민, 연금 AGENT에게 털어놓기 이벤트",
+   "prize": "투썸플레이스 따뜻한 아메리카노R (200명 추첨)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "23:59",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw/viewform",
+   "announcedAt": "2026-12-28",
+   "note": "연금 고민 2개 선택·궁금한 점 작성 후 제출('응답이 기록되었습니다'), 발표 12/28 TIME ETF 홈페이지 공지",
+   "keys": [
+    "gform:1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw",
+    "url:docs.google.com/forms/d/e/1faipqlsewj_rj9cl99qrxvo-ehwi9ywjkbfdzjiz1pygr7zoro3awuw/viewform",
+    "title:[TIME ETF] 연금 투자 고민, 연금 AGENT에게 털어놓기 이벤트"
    ],
    "result": "대기"
   }
