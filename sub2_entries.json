@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-11T15:40:00+09:00",
+ "generatedAt": "2026-12-11T16:10:00+09:00",
  "today": "2026-12-11",
  "source": "서브폰 2 장부",
- "count": 235,
+ "count": 247,
  "summary": {
-  "total": 235,
+  "total": 247,
   "won": 0,
   "lost": 0,
-  "wait": 235,
+  "wait": 247,
   "withAnnounce": 126,
   "announcePassed": 0
  },
@@ -507,7 +507,31 @@
   "youtube:Vp8AM8TC8bw": 1,
   "youtube:f5osc_oO9Zs": 1,
   "youtube:kr-0xLZgb1w": 1,
-  "youtube:rLfB9GEWLJw": 1
+  "youtube:rLfB9GEWLJw": 1,
+  "url:docs.google.com/forms/u/0/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/formResponse": 1,
+  "title:2026년도 사학연금 홍보성과측정 종합 설문조사": 1,
+  "gform:1FAIpQLSdv4lQdy8oG8yG-vuWF4fk31CH6qLUVD8LUVFgVdosA3YqXag": 1,
+  "title:부평것들 유튜브 구독·응원 댓글 이벤트": 1,
+  "gform:1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg": 1,
+  "title:TS매거진 겨울호 오늘도 무사고 안전수칙 퀴즈 이벤트": 1,
+  "url:npswebzine.kr/html/vol206/event-03.php": 1,
+  "title:2026년 하반기호 OX 퀴즈": 1,
+  "url:npswebzine.kr/html/vol206/event-02.php": 1,
+  "title:2026년 하반기호 초성 퀴즈": 1,
+  "url:seocho.go.kr/site/seocho/ex/poll/PollUserFForm.do?plIdx=PL00000250&searchType=S": 1,
+  "title:서초구 소식지 12월호 새해 소원 보내기": 1,
+  "url:korad.or.kr/korad/board/view.do?board_idx=1332752&manage_idx=22&menu_idx=54": 1,
+  "title:한국원자력환경공단 누리집 만족도 조사": 1,
+  "url:naver.me/FhuOGYYt": 1,
+  "title:2차 국가어항 인식도 설문조사": 1,
+  "url:campaign.daum-kg.net/shineyouth/": 1,
+  "title:교육부 공익캠페인 「청년의 오늘이 더 빛날 수 있도록」 이벤트": 1,
+  "url:incheon.go.kr/IC010101/view?nttNo=2046398": 1,
+  "title:인천시 공공디자인 시민 설문조사": 1,
+  "naverform:ILvbAn4zlZu": 1,
+  "title:교통약자 배려문화 및 임산부 배려석 설문조사": 1,
+  "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg": 1,
+  "title:SNS 구독 인증하고 쿠팡이츠 상품권 받자 이벤트!!": 1
  },
  "entries": [
   {
@@ -4544,6 +4568,210 @@
    "appliedAt": "2026-12-11",
    "result": "대기",
    "deadlineTime": ""
+  },
+  {
+   "no": 236,
+   "appliedAt": "2026-12-11",
+   "title": "2026년도 사학연금 홍보성과측정 종합 설문조사",
+   "prize": "투썸플레이스 아이스 아메리카노 R 모바일 기프티콘 (300명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구글폼 7페이지 제출 완료 화면(응답 기록) 확인",
+   "keys": [
+    "url:docs.google.com/forms/u/0/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/formResponse",
+    "title:2026년도 사학연금 홍보성과측정 종합 설문조사"
+   ]
+  },
+  {
+   "no": 237,
+   "appliedAt": "2026-12-11",
+   "title": "부평것들 유튜브 구독·응원 댓글 이벤트",
+   "prize": "네이버페이 포인트 2만원 (10명) / 네이버페이 포인트 1만원 (20명) / 투썸플레이스 아이스 아메리카노 R (60명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdv4lQdy8oG8yG-vuWF4fk31CH6qLUVD8LUVFgVdosA3YqXag/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "유튜브 @bp_us 구독중 확인 + 부평공원VS굴포천 영상에 @gamethreesang 댓글 작성, 캡처 업로드 제출(응답 기록)",
+   "keys": [
+    "gform:1FAIpQLSdv4lQdy8oG8yG-vuWF4fk31CH6qLUVD8LUVFgVdosA3YqXag",
+    "title:부평것들 유튜브 구독·응원 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 238,
+   "appliedAt": "2026-12-11",
+   "title": "TS매거진 겨울호 오늘도 무사고 안전수칙 퀴즈 이벤트",
+   "prize": "TS 여행용 파우치 (50명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "6대 안전수칙 퀴즈(과속·횡단·몸비·휴식·벨트·점검) 제출(응답 기록)",
+   "keys": [
+    "gform:1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg",
+    "title:TS매거진 겨울호 오늘도 무사고 안전수칙 퀴즈 이벤트"
+   ]
+  },
+  {
+   "no": 239,
+   "appliedAt": "2026-12-11",
+   "title": "2026년 하반기호 OX 퀴즈",
+   "prize": "편의점 기프티콘 (15명)",
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/GPydxAZDVPH",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "OX 3문항 모두 O, 제출 완료 화면 확인",
+   "keys": [
+    "url:npswebzine.kr/html/vol206/event-03.php",
+    "title:2026년 하반기호 OX 퀴즈"
+   ]
+  },
+  {
+   "no": 240,
+   "appliedAt": "2026-12-11",
+   "title": "2026년 하반기호 초성 퀴즈",
+   "prize": "경품 공지 참고",
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/85CTF0wqK8r",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "정답 \"치매안심 재산관리 서비스\", 제출 완료 화면 확인",
+   "keys": [
+    "url:npswebzine.kr/html/vol206/event-02.php",
+    "title:2026년 하반기호 초성 퀴즈"
+   ]
+  },
+  {
+   "no": 241,
+   "appliedAt": "2026-12-11",
+   "title": "서초구 소식지 12월호 새해 소원 보내기",
+   "prize": "모바일 상품권 2만원 상당 (27명 추첨)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "23:59",
+   "platform": "자체사이트",
+   "url": "https://www.seocho.go.kr/site/seocho/ex/poll/PollUserFForm.do?plIdx=PL00000250&searchType=S",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "주민설문 저장 후 \"정상 처리 되었습니다\" 확인",
+   "keys": [
+    "url:seocho.go.kr/site/seocho/ex/poll/PollUserFForm.do?plIdx=PL00000250&searchType=S",
+    "title:서초구 소식지 12월호 새해 소원 보내기"
+   ]
+  },
+  {
+   "no": 242,
+   "appliedAt": "2026-12-11",
+   "title": "한국원자력환경공단 누리집 만족도 조사",
+   "prize": "투썸플레이스 아메리카노 기프티콘 (100명 추첨)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/F4WAPuqiNFq",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "3페이지 설문 제출 완료 확인",
+   "keys": [
+    "url:korad.or.kr/korad/board/view.do?board_idx=1332752&manage_idx=22&menu_idx=54",
+    "title:한국원자력환경공단 누리집 만족도 조사"
+   ]
+  },
+  {
+   "no": 243,
+   "appliedAt": "2026-12-11",
+   "title": "2차 국가어항 인식도 설문조사",
+   "prize": "모바일 커피쿠폰 (35명 추첨)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "18:00",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/4NCnNLpiDSS",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "2페이지 설문 제출 완료 확인",
+   "keys": [
+    "url:naver.me/FhuOGYYt",
+    "title:2차 국가어항 인식도 설문조사"
+   ]
+  },
+  {
+   "no": 244,
+   "appliedAt": "2026-12-11",
+   "title": "교육부 공익캠페인 「청년의 오늘이 더 빛날 수 있도록」 이벤트",
+   "prize": "경품 공지 참고",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://campaign.daum-kg.net/shineyouth/",
+   "result": "대기",
+   "announcedAt": "2026-12-31",
+   "note": "청년정책 확인 후 참여, \"정상적으로 접수 되었습니다\" 확인",
+   "keys": [
+    "url:campaign.daum-kg.net/shineyouth/",
+    "title:교육부 공익캠페인 「청년의 오늘이 더 빛날 수 있도록」 이벤트"
+   ]
+  },
+  {
+   "no": 245,
+   "appliedAt": "2026-12-11",
+   "title": "인천시 공공디자인 시민 설문조사",
+   "prize": "커피 쿠폰 5,000원 상당 (100명 추첨)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/DV4mC0KzNFe",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "6페이지 설문 제출 완료 확인",
+   "keys": [
+    "url:incheon.go.kr/IC010101/view?nttNo=2046398",
+    "title:인천시 공공디자인 시민 설문조사"
+   ]
+  },
+  {
+   "no": 246,
+   "appliedAt": "2026-12-11",
+   "title": "교통약자 배려문화 및 임산부 배려석 설문조사",
+   "prize": "올리브영 모바일 상품권 5,000원권 (50명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/ILvbAn4zlZu",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "5페이지 설문 제출, \"답변이 제출되었습니다\" 확인",
+   "keys": [
+    "naverform:ILvbAn4zlZu",
+    "title:교통약자 배려문화 및 임산부 배려석 설문조사"
+   ]
+  },
+  {
+   "no": 247,
+   "appliedAt": "2026-12-11",
+   "title": "SNS 구독 인증하고 쿠팡이츠 상품권 받자 이벤트!!",
+   "prize": "쿠팡이츠 모바일 상품권 3만원 (50명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "제주시 공식 인스타 @wowjejusi 신규 팔로우·유튜브 @wowjejusi 신규 구독, 캡처 2장 업로드 제출(응답 기록)",
+   "keys": [
+    "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg",
+    "title:SNS 구독 인증하고 쿠팡이츠 상품권 받자 이벤트!!"
+   ]
   }
  ]
 }
