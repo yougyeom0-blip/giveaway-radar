@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-11T09:43:00+09:00",
+  "generatedAt": "2026-12-11T12:45:00+09:00",
   "today": "2026-12-11",
   "source": "서브폰 3 장부",
-  "count": 84,
+  "count": 86,
   "summary": {
-    "total": 84,
+    "total": 86,
     "won": 0,
     "lost": 0,
-    "wait": 84,
-    "withAnnounce": 40,
+    "wait": 86,
+    "withAnnounce": 42,
     "announcePassed": 1
   },
   "byKey": {
@@ -1734,6 +1734,40 @@
         "title:대덕라이프 십자말풀이"
       ],
       "result": "대기"
+    },
+    {
+      "no": 85,
+      "appliedAt": "2026-12-11",
+      "platform": "인스타그램",
+      "title": "전통시장육성재단 청년상인 응원댓글 이벤트",
+      "prize": "투썸플레이스 오벌 티라미수 쁘띠 (50명)",
+      "deadline": "2026-12-21",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgoXKjnE-TC/",
+      "result": "대기",
+      "announcedAt": "2027-01-04",
+      "note": "인스타 @matzipnote1 팔로우·좋아요·응원 댓글 완료(댓글 980→981), 폼 없음",
+      "keys": [
+        "insta:DgoXKjnE-TC",
+        "title:청년상인 응원댓글 이벤트"
+      ]
+    },
+    {
+      "no": 86,
+      "appliedAt": "2026-12-11",
+      "platform": "인스타그램",
+      "title": "뿌뿌 크리스마스 선물 이벤트",
+      "prize": "뿌뿌 클리커 (10명)",
+      "deadline": "2026-12-14",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgqwFP0CFcD/",
+      "result": "대기",
+      "announcedAt": "2026-12-15",
+      "note": "인스타 @matzipnote1 팔로우·좋아요·댓글('뿌뿌') 완료 — 게시물에 내 댓글 표시 확인, 폼 없음",
+      "keys": [
+        "insta:DgqwFP0CFcD",
+        "title:뿌뿌 크리스마스 선물 이벤트"
+      ]
     }
   ]
 }
