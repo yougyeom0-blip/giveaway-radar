@@ -2,14 +2,14 @@
  "generatedAt": "2026-12-11T11:50:00+09:00",
  "today": "2026-12-11",
  "source": "서브폰 3 장부",
- "count": 92,
+ "count": 93,
  "summary": {
-  "total": 92,
+  "total": 93,
   "won": 0,
   "lost": 0,
-  "wait": 92,
+  "wait": 93,
   "withAnnounce": 46,
-  "announcePassed": 0
+  "announcePassed": 1
  },
  "byKey": {
   "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366": {
@@ -1870,6 +1870,25 @@
    "keys": [
     "naverform:1I1QjQVzdER",
     "title:[비짓부산] 올 겨울, 나에게 필요한 부산처방은? 이벤트"
+   ]
+  },
+  {
+   "no": 94,
+   "appliedAt": "2026-12-11",
+   "platform": "네이버폼",
+   "title": "한국마사회 12월 건전ON 영상 댓글 이벤트",
+   "prize": "배달의민족 5만원(8명)·BBQ 치킨(32명)·스타벅스 아메리카노(64명), 총 104명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://naver.me/Fc6Of0YP",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "유튜브 수상작 2편([1번] 경마장 법도, [2번] 건전경마 ON 레이스)에 감상평·응원 댓글 게시 후 네이버폼 제출 확인('답변이 제출되었습니다'). 폼은 로그인 없이 열림. 당첨은 12월 말 개별 연락.",
+   "keys": [
+    "url:naver.me/Fc6Of0YP",
+    "youtube:2NJ3XNLea40",
+    "youtube:8_kivAEuTaU",
+    "title:한국마사회 12월 건전ON 영상 댓글 이벤트"
    ]
   }
  ]
