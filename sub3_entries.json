@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-11T12:45:00+09:00",
+  "generatedAt": "2026-12-11T13:30:00+09:00",
   "today": "2026-12-11",
   "source": "서브폰 3 장부",
-  "count": 116,
+  "count": 118,
   "summary": {
-    "total": 116,
+    "total": 118,
     "won": 0,
     "lost": 0,
-    "wait": 116,
-    "withAnnounce": 53,
+    "wait": 118,
+    "withAnnounce": 55,
     "announcePassed": 1
   },
   "byKey": {
@@ -341,6 +341,14 @@
       "announcedAt": "2026-12-23"
     },
     "youtube:MN7auLcJBds": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "youtube:tU3swmm48Og": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "youtube:HSFX_P2geEo": {
       "result": "대기",
       "announcedAt": "2026-12-23"
     }
@@ -2291,6 +2299,42 @@
         "youtube:MN7auLcJBds",
         "gform:1FAIpQLScA2v3-H2CpNCklpr2abxPHWzNfaI7cXjb5FMgcu17af_yDhA",
         "title:인천광역시의회 도시건설위원회 댓글 이벤트"
+      ]
+    },
+    {
+      "no": 118,
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "인천광역시의회 교육위원회 댓글 이벤트 — 한 아이의 오늘은 어떤 내일이 될까요?",
+      "prize": "크리스피크림 도넛 오리지널글레이즈드 세트(3명)·메가커피 HOT 아메리카노(20명)",
+      "deadline": "2026-12-21",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=tU3swmm48Og",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "구독·좋아요 후 정답 '배움' 감상 댓글, 구글폼 제출 확인",
+      "keys": [
+        "youtube:tU3swmm48Og",
+        "gform:1FAIpQLSezrWRzMWiOJlL1028IrykwuchciRkLipHhKfU-nSdJ_1F2uw",
+        "title:인천광역시의회 교육위원회 댓글 이벤트"
+      ]
+    },
+    {
+      "no": 119,
+      "appliedAt": "2026-12-11",
+      "platform": "유튜브",
+      "title": "인천광역시의회 환경교통위원회 댓글 이벤트 — 더 빠른 도시와 더 푸른 도시",
+      "prize": "배달의민족 모바일상품권 1만원(3명)·메가커피 HOT 아메리카노(20명)",
+      "deadline": "2026-12-21",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=HSFX_P2geEo",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "구독·좋아요 후 정답 '내일' 감상 댓글, 구글폼 제출 확인",
+      "keys": [
+        "youtube:HSFX_P2geEo",
+        "gform:1FAIpQLSfBtAD-FsUDFuBVIrRMJsAisj3cnTQWTijaFQieVQv3bn7iFw",
+        "title:인천광역시의회 환경교통위원회 댓글 이벤트"
       ]
     }
   ]
