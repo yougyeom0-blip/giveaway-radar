@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-11T17:20:00+09:00",
+ "generatedAt": "2026-12-11T21:00:00+09:00",
  "today": "2026-12-11",
  "source": "서브폰 2 장부",
- "count": 254,
+ "count": 259,
  "summary": {
-  "total": 254,
+  "total": 259,
   "won": 0,
   "lost": 0,
-  "wait": 254,
+  "wait": 259,
   "withAnnounce": 134,
   "announcePassed": 0
  },
@@ -545,7 +545,17 @@
   "url:https://www.instagram.com/p/DgqxhlkB7Lf/": 253,
   "title:2027년예산속숨은낱말을찾아라": 253,
   "url:https://www.instagram.com/p/DggtU9IjWR5/": 254,
-  "title:희망길벗로고찾기퀴즈이벤트": 254
+  "title:희망길벗로고찾기퀴즈이벤트": 254,
+  "insta:DgYqkUNE-EP": 255,
+  "title:중고제 과거시험 퀴즈 & 소문내기 이벤트": 255,
+  "insta:DgPN-05vQ5t": 256,
+  "title:이달의 건강소식 항생제 내성 예방 퀴즈": 256,
+  "insta:DguDfq3NhQX": 257,
+  "title:[행복얼라이언스]행복두끼챌린지 카드 뒤집기 이벤트, 올리브영 모바일쿠폰!": 257,
+  "insta:Dgo8c1iPsyH": 258,
+  "title:공공디자인 채널 만족도 조사하고 커피 받자 이벤트!!": 258,
+  "insta:Dgi8Xd1kjl4": 259,
+  "title:『문화+서울』 독자 설문조사 (기간 연장)": 259
  },
  "entries": [
   {
@@ -4904,6 +4914,91 @@
    "keys": [
     "url:https://www.instagram.com/p/DggtU9IjWR5/",
     "title:희망길벗로고찾기퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 255,
+   "appliedAt": "2026-12-11",
+   "title": "중고제 과거시험 퀴즈 & 소문내기 이벤트",
+   "prize": "스타벅스 e카드 1만원 (250명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgYqkUNE-EP",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "정답 댓글(1번3·2번1·3번 김창룡)은 12-06에 이미 게시돼 있어 확인 후, 팔로우·좋아요·정답 댓글 캡처 업로드 구글폼 제출 완료(응답 기록 확인). 발표 12월 셋째 주 개별 문자",
+   "keys": [
+    "insta:DgYqkUNE-EP",
+    "title:중고제 과거시험 퀴즈 & 소문내기 이벤트"
+   ]
+  },
+  {
+   "no": 256,
+   "appliedAt": "2026-12-11",
+   "title": "이달의 건강소식 항생제 내성 예방 퀴즈",
+   "prize": "카페 기프티콘 (30명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgPN-05vQ5t",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "@koreadca 팔로우·좋아요·정답 4번 댓글 @bigcutyj 게시, 구글폼 제출 완료(응답 기록 확인). 발표 12/23 질병관리청 블로그",
+   "keys": [
+    "insta:DgPN-05vQ5t",
+    "title:이달의 건강소식 항생제 내성 예방 퀴즈"
+   ]
+  },
+  {
+   "no": 257,
+   "appliedAt": "2026-12-11",
+   "title": "[행복얼라이언스] 행복상자 점검하기 1탄",
+   "prize": "올리브영 모바일쿠폰 5천원 (10명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DguDfq3NhQX/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "영상에서 도장 없는 선물 확인(2번=기초화장품 상품컷, 6·8번은 점검완료 도장) → 2·11·13번 댓글 @bigcutyj 게시, 좋아요. 당첨자 개별 DM",
+   "keys": [
+    "insta:DguDfq3NhQX",
+    "title:[행복얼라이언스]행복두끼챌린지 카드 뒤집기 이벤트, 올리브영 모바일쿠폰!"
+   ]
+  },
+  {
+   "no": 258,
+   "appliedAt": "2026-12-11",
+   "title": "공공디자인 채널 만족도 조사하고 커피 받자 이벤트",
+   "prize": "메가MGC커피 HOT 아메리카노 (200명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgo8c1iPsyH/",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "프로필 링크트리→구글폼 3페이지 만족도 제출(응답 기록 확인), @kcdf_publicdesign 팔로우·참여 완료 댓글 게시",
+   "keys": [
+    "insta:Dgo8c1iPsyH",
+    "title:공공디자인 채널 만족도 조사하고 커피 받자 이벤트!!"
+   ]
+  },
+  {
+   "no": 259,
+   "appliedAt": "2026-12-11",
+   "title": "『문화+서울』 독자 설문조사 (기간 연장)",
+   "prize": "올리브영 기프트카드 5천원 (111명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgi8Xd1kjl4",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "프로필 링크 구글폼 5페이지 설문 제출(응답 기록 확인), @monthly_sfac 팔로우·좋아요·참여완료 댓글 게시. 발표 12/23 개별 연락",
+   "keys": [
+    "insta:Dgi8Xd1kjl4",
+    "title:『문화+서울』 독자 설문조사 (기간 연장)"
    ]
   }
  ]
