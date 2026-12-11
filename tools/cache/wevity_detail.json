@@ -231,6 +231,30 @@
 "prize": "총 1천만원이하 · 1등 150만원",
 "who": "대학생"
 },
+"112809": {
+"at": "2026-12-12T08:04:40+09:00",
+"deadline": "2026-12-20",
+"home": "https://cramong.com/challenge/contest_list.php?boardid=contest&mode=view&idx=123",
+"host": "끄라몽",
+"prize": "총 1천만원이하 · 1등 50만원",
+"who": "일반인, 대학생, 기타"
+},
+"112810": {
+"at": "2026-12-12T08:04:40+09:00",
+"deadline": "2026-12-20",
+"home": "https://bageljam-campus.bagelcode.ai/snu-2027",
+"host": "베이글코드",
+"prize": "총 3천만원~1천만원 · 1등 500만원",
+"who": "기타"
+},
+"112811": {
+"at": "2026-12-12T08:04:40+09:00",
+"deadline": "2027-01-10",
+"home": "https://cafe.daum.net/bookparan2015/ko3X/43",
+"host": "계간 파란",
+"prize": "총 1천만원이하 · 1등 300만원",
+"who": "제한없음, 기타"
+},
 "112815": {
 "at": "2026-12-10T17:13:21+09:00",
 "deadline": "2026-12-20",
@@ -253,5 +277,12 @@
 "home": "https://www.eggdino.site/",
 "host": "계란공룡",
 "who": "일반인, 대학생, 청소년"
+},
+"112850": {
+"at": "2026-12-12T08:04:40+09:00",
+"deadline": "2027-02-18",
+"home": "https://blog.naver.com/gutenberg_/224512537808",
+"host": "구텐베르크",
+"who": "제한없음"
 }
 }

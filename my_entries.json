@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-11T16:05:15+09:00",
- "today": "2026-12-11",
+ "generatedAt": "2026-12-12T08:07:22+09:00",
+ "today": "2026-12-12",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
@@ -11,7 +11,7 @@
   "lost": 8,
   "wait": 345,
   "withAnnounce": 101,
-  "announcePassed": 12
+  "announcePassed": 28
  },
  "byKey": {
   "naverform:ABc3sS8FLAG": {
