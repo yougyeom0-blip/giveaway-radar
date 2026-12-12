@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T14:30:00+09:00",
+ "generatedAt": "2026-12-12T15:40:00+09:00",
  "today": "2026-12-12",
- "source": "서브폰 1 장부 186",
- "count": 192,
+ "source": "서브폰 1 장부 202",
+ "count": 202,
  "summary": {
-  "total": 192,
+  "total": 202,
   "won": 0,
   "lost": 0,
-  "wait": 192,
-  "withAnnounce": 105,
+  "wait": 202,
+  "withAnnounce": 115,
   "announcePassed": 0
  },
  "byKey": {
@@ -389,7 +389,18 @@
   "dinnerqueen:1685490": {
    "result": "대기",
    "announcedAt": "2026-12-14"
-  }
+  },
+  "url:srv.sthp.kr/survey/20260453/": 193,
+  "title:인천항만공사 홈페이지 이용자 만족도 조사": 193,
+  "url:srv.sthp.kr/survey/20260454/": 194,
+  "url:srv.sthp.kr/survey/20260455/": 195,
+  "url:srv.sthp.kr/survey/20260456/": 196,
+  "gform:1FAIpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q": 197,
+  "gform:1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ": 198,
+  "gform:1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ": 199,
+  "gform:1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ": 200,
+  "gform:1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ": 201,
+  "gform:1FAIpQLSeKubMiPyOxp5IuHZ34MgHrk9Ll3_OfPcGmegdemxCMGgWGNg": 202
  },
  "entries": [
   {
@@ -3575,6 +3586,167 @@
    "keys": [
     "insta:Df6f3hrkR19",
     "gform:1FAIpQLSeo82craizMOCtQS21Vx37ewcH2zdgXcuqIfHuTItg6TfPUgw"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 193,
+   "appliedAt": "2026-12-12",
+   "platform": "자체사이트",
+   "title": "인천항만공사 홈페이지 이용자 만족도 조사 (대표 홈페이지)",
+   "prize": "스타벅스 커피 기프티콘 (웹서비스 4개 통합 200명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://srv.sthp.kr/survey/20260453/",
+   "announcedAt": "2026-12-17",
+   "note": "30문항 1문항/페이지 설문 응답 완료(만족도 최고점·개선의견 기재), 개인정보 동의 후 성명·연락처 제출, 감사합니다 페이지 확인. 12.17 일괄 발송",
+   "keys": [
+    "url:srv.sthp.kr/survey/20260453/",
+    "title:인천항만공사 홈페이지 이용자 만족도 조사"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 194,
+   "appliedAt": "2026-12-12",
+   "platform": "자체사이트",
+   "title": "인천항만공사 여객터미널 홈페이지 이용자 만족도 조사",
+   "prize": "스타벅스 커피 기프티콘 (4개 통합 200명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://srv.sthp.kr/survey/20260454/",
+   "announcedAt": "2026-12-17",
+   "note": "동일 조사 시리즈(여객터미널). 30문항 응답·개인정보 동의·성명/연락처 제출, 감사합니다 페이지 확인",
+   "keys": [
+    "url:srv.sthp.kr/survey/20260454/"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 195,
+   "appliedAt": "2026-12-12",
+   "platform": "자체사이트",
+   "title": "인천항만공사 iCON 홈페이지 이용자 만족도 조사",
+   "prize": "스타벅스 커피 기프티콘 (4개 통합 200명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://srv.sthp.kr/survey/20260455/",
+   "announcedAt": "2026-12-17",
+   "note": "동일 조사 시리즈(iCON). 30문항 응답·개인정보 동의·성명/연락처 제출, 감사합니다 페이지 확인",
+   "keys": [
+    "url:srv.sthp.kr/survey/20260455/"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 196,
+   "appliedAt": "2026-12-12",
+   "platform": "자체사이트",
+   "title": "인천항만공사 SMART포털 홈페이지 이용자 만족도 조사",
+   "prize": "스타벅스 커피 기프티콘 (4개 통합 200명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://srv.sthp.kr/survey/20260456/",
+   "announcedAt": "2026-12-17",
+   "note": "동일 조사 시리즈(SMART포털). 30문항 응답·개인정보 동의·성명/연락처 제출, 감사합니다 페이지 확인. 중복 당첨은 제외",
+   "keys": [
+    "url:srv.sthp.kr/survey/20260456/"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 197,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "2026년 정부대표 SNS 디지털 소통 온라인 조사",
+   "prize": "디지털 온누리상품권 3만원(50명)·커피 교환권(450명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q/viewform",
+   "announcedAt": "2026-12-17",
+   "note": "6페이지 구글폼 응답(성별·연령·거주지 경남·정책소통 평가 전반 긍정·매체 이용실태), 성명·휴대전화·동의 제출, '응답이 기록되었습니다' 확인",
+   "keys": [
+    "gform:1FAIpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 198,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "2026 관광지식정보시스템 만족체감도 조사 이벤트",
+   "prize": "올리브영 모바일 상품권 1만원권 (100명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ/viewform",
+   "announcedAt": "2026-12-18",
+   "note": "만족도·SNS 채널 평가, 국민여행조사·외래관광객조사·관광산업조사는 '이용 경험 없음'으로 응답, 성명·연락처·동의 제출 확인",
+   "keys": [
+    "gform:1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 199,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "착한가격업소 및 홈페이지 이용자 만족도 설문조사",
+   "prize": "모바일 아이스크림 상품권 1만원(3명)·편의점 상품권 5,000원(100명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform",
+   "announcedAt": "",
+   "note": "착한가격업소·홈페이지 이용 만족도 4페이지 응답(전반 만족), 개선의견 2건 기재, 성명·휴대전화 제출 확인",
+   "keys": [
+    "gform:1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 200,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "2026 지역N문화 만족도 조사 이벤트",
+   "prize": "이디야 HOT 아메리카노 100명·카카오 선물하기 3만원권 10명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ/viewform",
+   "announcedAt": "2026-12-18",
+   "note": "5페이지 응답(방문·만족도·콘텐츠·이벤트 경험), 개선의견·성명·휴대전화 제출, 제출 완료 페이지 확인",
+   "keys": [
+    "gform:1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 201,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "2026년 화물차 최고속도제한 스티커 대국민 인식도 조사",
+   "prize": "커피 쿠폰 (100명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ/viewform",
+   "announcedAt": "",
+   "note": "1페이지 12문항 응답(운전경험·인식·정책 찬성), 찬성 이유 기재, 개인정보 동의·휴대전화 제출 확인",
+   "keys": [
+    "gform:1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 202,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "2026 하반기 국립해양박물관 SNS 만족도 설문조사 이벤트",
+   "prize": "투썸플레이스 커피 쿠폰 (100명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeKubMiPyOxp5IuHZ34MgHrk9Ll3_OfPcGmegdemxCMGgWGNg/viewform",
+   "announcedAt": "",
+   "note": "15문항 응답(SNS 이용·소통·방문 의향), 접하고 싶은 내용 기재, 성명·연락처·동의 제출. 팔로우·이웃 인증은 폼에서 요구하지 않음",
+   "keys": [
+    "gform:1FAIpQLSeKubMiPyOxp5IuHZ34MgHrk9Ll3_OfPcGmegdemxCMGgWGNg"
    ],
    "result": "대기"
   }
