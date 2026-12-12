@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-12T09:27:15+09:00",
+  "generatedAt": "2026-12-12T10:40:00+09:00",
   "today": "2026-12-12",
   "source": "서브폰 3 장부",
-  "count": 146,
+  "count": 150,
   "summary": {
-    "total": 146,
+    "total": 150,
     "won": 0,
     "lost": 0,
-    "wait": 146,
-    "withAnnounce": 74,
+    "wait": 150,
+    "withAnnounce": 76,
     "announcePassed": 1
   },
   "byKey": {
@@ -2970,6 +2970,74 @@
       "keys": [
         "naverform:Bk9LZClM5EE",
         "title:2026 경남청년 온라인 채널 만족도 조사"
+      ]
+    },
+    {
+      "no": 148,
+      "appliedAt": "2026-12-12",
+      "platform": "유튜브",
+      "title": "제2회 KOBC 오션 아카데미 하이라이트 영상 댓글 이벤트",
+      "prize": "투썸플레이스 떠먹는 스초생 (30명)",
+      "deadline": "2026-12-16",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=0jBK42uGF-w",
+      "result": "대기",
+      "announcedAt": "2026-12-24",
+      "note": "공시혁 채널로 구독·좋아요·댓글 완료(#KOBC #오션아카데미). 인스타그램 구독 조건은 미이행",
+      "keys": [
+        "youtube:0jBK42uGF-w",
+        "title:제2회 KOBC 오션 아카데미 하이라이트 영상 댓글 이벤트"
+      ]
+    },
+    {
+      "no": 149,
+      "appliedAt": "2026-12-12",
+      "platform": "유튜브",
+      "title": "서울우리소리박물관 민요프로젝트V 하이라이트 최애 장면 댓글 이벤트",
+      "prize": "치킨 세트 (30명 추첨)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=sjOfsKna_VQ",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "좋아요·재생시간+감상평 댓글 완료(0:38 장면)",
+      "keys": [
+        "youtube:sjOfsKna_VQ",
+        "title:서울우리소리박물관 민요프로젝트V 하이라이트 최애 장면 댓글 이벤트"
+      ]
+    },
+    {
+      "no": 150,
+      "appliedAt": "2026-12-12",
+      "platform": "유튜브",
+      "title": "모비템 유튜브 12월 댓글 이벤트 (모비GO ep.11-2)",
+      "prize": "네이버페이 포인트 1만원권 (10명)",
+      "deadline": "2026-12-31",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=eyBMer5CncU",
+      "result": "대기",
+      "announcedAt": "2027-01-08",
+      "note": "구독·시청소감 댓글 완료",
+      "keys": [
+        "youtube:eyBMer5CncU",
+        "title:모비템 유튜브 12월 댓글 이벤트"
+      ]
+    },
+    {
+      "no": 151,
+      "appliedAt": "2026-12-12",
+      "platform": "네이버폼",
+      "title": "북항 재개발사업 국민체감도 설문조사",
+      "prize": "커피 쿠폰 (50명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/4Jz7MccI3Pr",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "네이버폼 \"답변이 제출되었습니다\" 확인. 로그인 없이 열림",
+      "keys": [
+        "url:https://form.naver.com/response/4Jz7MccI3Pr",
+        "title:북항 재개발사업 국민체감도 설문조사"
       ]
     }
   ]
