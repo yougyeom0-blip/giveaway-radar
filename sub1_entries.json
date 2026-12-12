@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T22:05:00+09:00",
+ "generatedAt": "2026-12-12T13:05:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부",
- "count": 105,
+ "count": 112,
  "summary": {
-  "total": 105,
+  "total": 112,
   "won": 0,
   "lost": 0,
-  "wait": 105,
-  "withAnnounce": 40,
+  "wait": 112,
+  "withAnnounce": 47,
   "announcePassed": 0
  },
  "byKey": {
@@ -209,7 +209,14 @@
   "sayview:9c7c3297": 102,
   "sayview:27745c2a": 103,
   "sayview:686e65de": 104,
-  "sayview:c3a9e067": 105
+  "sayview:c3a9e067": 105,
+  "dinnerqueen:1684435": 106,
+  "dinnerqueen:1684847": 107,
+  "dinnerqueen:1695619": 108,
+  "dinnerqueen:1695497": 109,
+  "dinnerqueen:1695486": 110,
+  "dinnerqueen:1695508": 111,
+  "dinnerqueen:1695957": 112
  },
  "entries": [
   {
@@ -1985,6 +1992,118 @@
     "sayview:c3a9e067"
    ],
    "no": 105
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[해바라기식품] 부산황금복돼지빵 40차",
+   "prize": "부산황금복돼지빵 1박스(6개입)",
+   "deadline": "2027-01-05",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1684435",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 800자↑·사진 15장+·영상 1개·스폰서 배너 필수 · 모집 30명/신청 235 · 신청마감 2026-12-20",
+   "keys": [
+    "dinnerqueen:1684435"
+   ],
+   "no": 106
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[요기고기] 예스미트 돼지목뼈 19차",
+   "prize": "예스미트 미국산 돼지목뼈 5KG 1개",
+   "deadline": "2027-01-05",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1684847",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 리뷰(사진 15장+·영상 1개·배너·링크) · 모집 40명/신청 176 · 신청마감 2026-12-20",
+   "keys": [
+    "dinnerqueen:1684847"
+   ],
+   "no": 107
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[도쿄장작] 국내산 한돈 칼집 목살 돼지갈비 0차",
+   "prize": "국내산 한돈 칼집 목살 돼지갈비 300g",
+   "deadline": "2027-01-02",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1695619",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 리뷰(사진 15장+·영상 1개·배너·링크) · 모집 10명/신청 631 · 신청마감 2026-12-17",
+   "keys": [
+    "dinnerqueen:1695619"
+   ],
+   "no": 108
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[헬스헬퍼] 맥스컷 다이어트 허리업 26차",
+   "prize": "맥스컷 다이어트 허리업 10포 1개",
+   "deadline": "2027-01-02",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1695497",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 800자↑·사진 15장+·영상 1개·키워드 5~7회·인체적용시험 문구 · 모집 100명/신청 257",
+   "keys": [
+    "dinnerqueen:1695497"
+   ],
+   "no": 109
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[헬스헬퍼] 맥스컷 프로 크롬 8차",
+   "prize": "맥스컷 프로 크롬 120캡슐 1개",
+   "deadline": "2027-01-02",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1695486",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 800자↑·사진 15장+·영상 1개·키워드·인체적용시험 문구 · 모집 100명/신청 233",
+   "keys": [
+    "dinnerqueen:1695486"
+   ],
+   "no": 110
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[헬스헬퍼] 맥스컷 다이글로메라 27차",
+   "prize": "맥스컷 다이글로메라 20정 1개",
+   "deadline": "2027-01-02",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1695508",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 800자↑·사진 15장+·영상 1개·키워드·인체적용시험 결과면 사진 · 모집 50명/신청 204",
+   "keys": [
+    "dinnerqueen:1695508"
+   ],
+   "no": 111
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[송영신목장] 헤이밀크 + 플레인 요거트 세트 2차",
+   "prize": "A2 저지 헤이밀크 + A2 저지 플레인 요거트 세트(3만원 상당)",
+   "deadline": "2027-01-02",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1695957",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 800자↑·사진 15장+·영상 1개·필수 문구·정기구독 링크 · 모집 1명/신청 492",
+   "keys": [
+    "dinnerqueen:1695957"
+   ],
+   "no": 112
   }
  ]
 }
