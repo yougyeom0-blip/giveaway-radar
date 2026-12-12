@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T14:10:01+09:00",
+ "generatedAt": "2026-12-12T15:05:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 2 장부",
- "count": 423,
+ "count": 427,
  "summary": {
-  "total": 419,
+  "total": 427,
   "won": 0,
   "lost": 0,
-  "wait": 419,
-  "withAnnounce": 254,
+  "wait": 427,
+  "withAnnounce": 258,
   "announcePassed": 0
  },
  "byKey": {
@@ -1055,7 +1055,19 @@
   "title:웹툰수상작응원댓글남기고커피쿠폰받자이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-18"
-  }
+  },
+  "gform:1FAIpQLSd4QqOP6kZAEKI_tKUwgZHywtkIpprrbYY1tU9H-Dc7XLrTbg": 424,
+  "url:https://docs.google.com/forms/d/e/1faipqlsd4qqop6kzaeki_tkuwgzhywtkipprrbyy1tu9h-dc7xlrtbg/viewform": 424,
+  "title:용산구1인가구지원센터2026년1인가구요구도조사": 424,
+  "naverform:A6zFJ0uUTg3": 425,
+  "url:https://form.naver.com/response/a6zfj0uutg3": 425,
+  "title:2026대한민국펀드대상올해의혁신etf수상기념퀴즈이벤트": 425,
+  "naverform:8KdmBcTRjYg": 426,
+  "url:https://form.naver.com/response/8kdmbctrjyg": 426,
+  "title:국민추천제홍보문구만들기이벤트": 426,
+  "naverform:AfJ4VwFUBhq": 427,
+  "url:https://form.naver.com/response/afj4vwfubhq": 427,
+  "title:국가해양환경온라인교육센터플랫폼이용만족도및교육과정설문조사이벤트": 427
  },
  "entries": [
   {
@@ -8438,6 +8450,78 @@
    "keys": [
     "url:docs.google.com/forms/d/e/1FAIpQLSc9ZUU_oybEpyjd9piolJzAEGS6Vpkz4jyxYz8ckgGVm1-hEQ/viewform",
     "title:경북교육청 12월 감사 메시지 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 424,
+   "appliedAt": "2026-12-12",
+   "title": "용산구 1인가구지원센터 2026년 1인가구 요구도 조사",
+   "prize": "기프티콘 품목 공지 없음 (50명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd4QqOP6kZAEKI_tKUwgZHywtkIpprrbYY1tU9H-Dc7XLrTbg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "8개 섹션 설문 제출 완료(응답 기록 확인). 거주지역 용산구·1인가구 기준으로 응답",
+   "keys": [
+    "gform:1FAIpQLSd4QqOP6kZAEKI_tKUwgZHywtkIpprrbYY1tU9H-Dc7XLrTbg",
+    "url:https://docs.google.com/forms/d/e/1faipqlsd4qqop6kzaeki_tkuwgzhywtkipprrbyy1tu9h-dc7xlrtbg/viewform",
+    "title:용산구1인가구지원센터2026년1인가구요구도조사"
+   ]
+  },
+  {
+   "no": 425,
+   "appliedAt": "2026-12-12",
+   "title": "2026 대한민국 펀드대상 올해의 혁신ETF 수상 기념 퀴즈 이벤트",
+   "prize": "경품 공지 참고 (200명 추첨)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/A6zFJ0uUTg3",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "비로그인 공개 폼으로 제출 완료(제출되었습니다 확인). 퀴즈 ①(1Q 미국메디컬AI ETF / 1Q 코스닥150채권혼합50액티브 ETF)",
+   "keys": [
+    "naverform:A6zFJ0uUTg3",
+    "url:https://form.naver.com/response/a6zfj0uutg3",
+    "title:2026대한민국펀드대상올해의혁신etf수상기념퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 426,
+   "appliedAt": "2026-12-12",
+   "title": "국민추천제 홍보문구 만들기 이벤트",
+   "prize": "커피 쿠폰 1만원(165명 추첨)·최우수 10만원(2점)·우수 5만원(3점) 상당",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/8KdmBcTRjYg",
+   "result": "대기",
+   "announcedAt": "2027-01-08",
+   "note": "비로그인 공개 폼 제출 완료. 대표문구·부가문구·작성사유 3항목 작성",
+   "keys": [
+    "naverform:8KdmBcTRjYg",
+    "url:https://form.naver.com/response/8kdmbctrjyg",
+    "title:국민추천제홍보문구만들기이벤트"
+   ]
+  },
+  {
+   "no": 427,
+   "appliedAt": "2026-12-12",
+   "title": "국가해양환경 온라인 교육센터 이용만족도 및 교육과정 설문조사",
+   "prize": "경품 공지 참고 (100명)",
+   "deadline": "2026-12-29",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/AfJ4VwFUBhq",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "25문항 설문 제출 완료(제출되었습니다 확인). 경상남도·30대·사무직 기준 응답",
+   "keys": [
+    "naverform:AfJ4VwFUBhq",
+    "url:https://form.naver.com/response/afj4vwfubhq",
+    "title:국가해양환경온라인교육센터플랫폼이용만족도및교육과정설문조사이벤트"
    ]
   }
  ]
