@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T17:50:00+09:00",
+ "generatedAt": "2026-12-12T18:11:30+09:00",
  "today": "2026-12-12",
  "source": "경품응모_장부.csv",
  "private": false,
@@ -8,12 +8,24 @@
  "summary": {
   "total": 397,
   "won": 1,
-  "lost": 8,
-  "wait": 388,
-  "withAnnounce": 112,
-  "announcePassed": 28
+  "lost": 11,
+  "wait": 385,
+  "withAnnounce": 113,
+  "announcePassed": 25
  },
  "byKey": {
+  "insta:Dgqxh9-IOEC": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "url:instagram.com/p/Dgqxh9-IOEC": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:국립수산물품질관리원국산천일염찾기": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
   "insta:Dgw0mluH-IP": {
    "result": "대기",
    "announcedAt": "2026-12-31"
@@ -99,6 +111,10 @@
    "announcedAt": "2026-12-16"
   },
   "title:경상북도개발공사콘텐츠추천댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:DgY1xcPmNBa": {
    "result": "대기",
    "announcedAt": "2026-12-16"
   },
@@ -530,10 +546,6 @@
    "result": "대기",
    "announcedAt": "2026-12-15"
   },
-  "insta:DgY1xcPmNBa": {
-   "result": "대기",
-   "announcedAt": "2026-12-16"
-  },
   "naverform:EE1e4WI3qrd": {
    "result": "대기",
    "announcedAt": "2026-12-22"
@@ -599,11 +611,11 @@
    "announcedAt": "2026-12-11"
   },
   "url:korea.kr/etc/byulbyulList.do?issue=JFKcPFHcDGJ000": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-11"
   },
   "title:정책브리핑뉴스레터만족도조사": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-11"
   },
   "gform:1FAIpQLSeGBZGkCRytK_76udn4L0m5HGAqDyJiBosX7MOfMxz59hvTGQ": {
@@ -891,11 +903,11 @@
    "announcedAt": "2026-12-04"
   },
   "naverform:HjXHxmEm395": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-11"
   },
   "title:부천시2026부천시10대뉴스투표": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-11"
   },
   "naverform:LKPj13cdjyv": {
@@ -915,11 +927,11 @@
    "announcedAt": "2026-12-11"
   },
   "naverform:5FBR9fHJY0E": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-11"
   },
   "title:부천시시정홍보인지도설문조사": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-11"
   },
   "naverform:JjrD6W0OeUR": {
@@ -929,66 +941,6 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
-  },
-  "insta:Dgqxh9-IOEC": {
-   "result": "대기",
-   "announcedAt": "2026-12-16"
-  },
-  "url:instagram.com/p/Dgqxh9-IOEC": {
-   "result": "대기",
-   "announcedAt": "2026-12-16"
-  },
-  "title:국립수산물품질관리원국산천일염찾기": {
-   "result": "대기",
-   "announcedAt": "2026-12-16"
-  },
-  "insta:DgELa8TDwZp": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:instagram.com/p/DgELa8TDwZp": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:서울시평생학습종합포털BEST강좌추천": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSfRegD0NUPMOozq1e7BH1_ihryzr7OEFlf8hBNxQU_qDzO8WQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:docs.google.com/forms/d/e/1FAIpQLSfRegD0NUPMOozq1e7BH1_ihryzr7OEFlf8hBNxQU_qDzO8WQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:새마을운동중앙회공식SNS만족도설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:docs.google.com/forms/d/e/1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:남원IC명칭변경시민의견수렴": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLScd-Q_1BJffJ058ey7tcuOZix8VOCuq-JB87OQN3c_7ONnDvA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:docs.google.com/forms/d/e/1FAIpQLScd-Q_1BJffJ058ey7tcuOZix8VOCuq-JB87OQN3c_7ONnDvA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:송파구청SNS이용자설문조사": {
-   "result": "대기",
-   "announcedAt": ""
   }
  },
  "entries": [
@@ -1590,7 +1542,7 @@
    "url": "https://mvoting.seoul.go.kr/99953",
    "result": "대기",
    "announcedAt": "",
-   "note": "02-120 문자 인증(5자리 코드) · 전화번호 010-****-****만 입력(이름·지역란 없음) · 남성·30대 · 3표: 노들섬 수변문화공간 조성·외로움 없는 서울·한강 드론라이트쇼 · \"투표에 참여해주셔서 감사합니다\" 확인, 투표수 4,482→4,484 (12/12 11:02)",
+   "note": "02-120 문자 인증(5자리 코드) · 전화번호 010-5855-5709만 입력(이름·지역란 없음) · 남성·30대 · 3표: 노들섬 수변문화공간 조성·외로움 없는 서울·한강 드론라이트쇼 · \"투표에 참여해주셔서 감사합니다\" 확인, 투표수 4,482→4,484 (12/12 11:02)",
    "keys": [
     "url:mvoting.seoul.go.kr/99953",
     "title:올해가장큰행복을안겨준서울의정책은"
@@ -1729,7 +1681,8 @@
    "note": "인스타 @gbdc_hauri 기존 팔로잉 확인 → 팔로우 화면 캡처 업로드 → 12/03 이벤트 게시물에 @[계정 비공개] 댓글 게시(08:18) → 콘텐츠 제안·응모자/***-****-****·동의 → \"응답이 기록되었습니다\" 확인(08:15) · 발표 12/16",
    "keys": [
     "gform:1FAIpQLSf9WJjVuW31LN8M54z3vcOGtf0HyQFA3eu3wZH898FRE210Fw",
-    "title:경상북도개발공사콘텐츠추천댓글"
+    "title:경상북도개발공사콘텐츠추천댓글",
+    "insta:DgY1xcPmNBa"
    ]
   },
   {
@@ -2737,8 +2690,7 @@
    "note": "네이버폼 무로그인 10문항. 거주동 기타(경상남도 진주시)·거주형태 원룸, 남/1987~1996. 제출 완료(21:56)",
    "keys": [
     "naverform:6f6gFOGSHuS",
-    "title:하반기구독자만족도조사",
-    "naverform:2EqopXiE4Hg"
+    "title:하반기구독자만족도조사"
    ]
   },
   {
@@ -3029,7 +2981,8 @@
    "note": "12문항 만족도(다음 페이지에서 개인정보 동의+휴대전화) 무로그인 제출. '응답이 기록되었습니다' 확인(18:34)",
    "keys": [
     "gform:1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA",
-    "title:축산물품질평가원홍보만족도조사"
+    "title:축산물품질평가원홍보만족도조사",
+    "title:홍보만족도조사"
    ]
   },
   {
@@ -3281,7 +3234,7 @@
    "url": "https://sayview.co.kr/campaigns/787b4597-4c12-4583-8508-b3ec17246ce6",
    "result": "대기",
    "announcedAt": "2027-01-04",
-   "note": "체험단·배송형·후기기한 2027/1/4 (발표 12/15·구글폼 후기·포토리뷰 시 카페 5천원권)",
+   "note": "체험단·배송형·후기기한 2027/1/4 (발표 12/15·구글폼 후기·포토리뷰 시 카페 5천원권) · 12/12 세이뷰 '선정 0건(신청완료)'",
    "keys": [
     "url:sayview.co.kr/campaigns/787b4597-4c12-4583-8508-b3ec17246ce6",
     "title:pdrnegf"
@@ -3298,7 +3251,7 @@
    "url": "https://sayview.co.kr/campaigns/c82f3d4b-3d81-4e3a-b6cb-5535c736bc12",
    "result": "대기",
    "announcedAt": "2026-12-27",
-   "note": "체험단·배송형·후기기한 12/27 (발표 12/14·유튜브 쇼츠 선택·배송비 무료)",
+   "note": "체험단·배송형·후기기한 12/27 (발표 12/14·유튜브 쇼츠 선택·배송비 무료) · 12/12 세이뷰 '선정 0건(신청완료)'",
    "keys": [
     "url:sayview.co.kr/campaigns/c82f3d4b-3d81-4e3a-b6cb-5535c736bc12",
     "title:황치즈찹쌀누룽지24g30개숏폼체험단"
@@ -3315,7 +3268,7 @@
    "url": "https://sayview.co.kr/campaigns/47d0a949-8f1c-48c3-848f-09456670091d",
    "result": "대기",
    "announcedAt": "2026-12-28",
-   "note": "체험단·배송형·후기기한 12/28 (발표 12/12·유튜브 쇼츠)",
+   "note": "체험단·배송형·후기기한 12/28 (발표 12/12·유튜브 쇼츠) · 12/12 세이뷰 '선정 0건(신청완료)' — 발표일(12/12) 당일 결과 없음",
    "keys": [
     "url:sayview.co.kr/campaigns/47d0a949-8f1c-48c3-848f-09456670091d",
     "title:아노드국내산헤링본진동방지패드유튜브쇼츠체험단"
@@ -3332,7 +3285,7 @@
    "url": "https://sayview.co.kr/campaigns/c4dfbe57-ef0b-4de0-a0fc-3e28f5b56ac2",
    "result": "대기",
    "announcedAt": "2026-12-23",
-   "note": "체험단·배송형·후기기한 12/23 (발표 12/13·네이버 블로그)",
+   "note": "체험단·배송형·후기기한 12/23 (발표 12/13·네이버 블로그) · 12/12 세이뷰 '선정 0건(신청완료)'",
    "keys": [
     "url:sayview.co.kr/campaigns/c4dfbe57-ef0b-4de0-a0fc-3e28f5b56ac2",
     "title:더미스랩브라이트포텐셜크림100ml"
@@ -3349,7 +3302,7 @@
    "url": "https://sayview.co.kr/campaigns/0fc4ad6b-8011-446e-8860-1a21a338b1f6",
    "result": "대기",
    "announcedAt": "2026-12-27",
-   "note": "체험단·배송형·후기기한 12/27 (발표 12/11·유튜브 쇼츠)",
+   "note": "체험단·배송형·후기기한 12/27 (발표 12/11·유튜브 쇼츠) · 12/12 세이뷰 '선정 0건(신청완료)' — 광고주 선정 지연, 12/14까지 결과 없으면 자동 취소",
    "keys": [
     "url:sayview.co.kr/campaigns/0fc4ad6b-8011-446e-8860-1a21a338b1f6",
     "title:아노드50mm와이드캐리어벨트유튜브쇼츠체험단"
@@ -3366,7 +3319,7 @@
    "url": "https://sayview.co.kr/campaigns/686e65de-4de3-43dd-8ef6-654e4039cd1c",
    "result": "대기",
    "announcedAt": "2026-12-31",
-   "note": "체험단·배송형·후기기한 12/31 (발표 12/18·인스타 릴스 30초·원고 사전 확인)",
+   "note": "체험단·배송형·후기기한 12/31 (발표 12/18·인스타 릴스 30초·원고 사전 확인) · 12/12 세이뷰 '선정 0건(신청완료)'",
    "keys": [
     "url:sayview.co.kr/campaigns/686e65de-4de3-43dd-8ef6-654e4039cd1c",
     "title:프리미엄노르웨이고등어살5팩"
@@ -3383,7 +3336,7 @@
    "url": "https://sayview.co.kr/campaigns/10de3f9c-08ef-430e-be9b-acecb2c56014",
    "result": "대기",
    "announcedAt": "2026-12-22",
-   "note": "체험단·배송형·후기기한 12/22 (발표 12/14·네이버 블로그 1,500자+사진·영상 15개)",
+   "note": "체험단·배송형·후기기한 12/22 (발표 12/14·네이버 블로그 1,500자+사진·영상 15개) · 12/12 세이뷰 '선정 0건(신청완료)'",
    "keys": [
     "url:sayview.co.kr/campaigns/10de3f9c-08ef-430e-be9b-acecb2c56014",
     "title:닥터덴트레이원샷가글"
@@ -3808,7 +3761,7 @@
    "url": "https://www.instagram.com/p/DgeVAljCQwp/",
    "result": "대기",
    "announcedAt": "2026-12-11",
-   "note": "@greatbooks_kr 팔로우+좋아요+2026 아쉬움·2027 다짐 댓글([계정 비공개] 명의, 17:05). 별도 폼 없음(친구 태그는 선택) → 댓글 게시 확인. 발표 12/11",
+   "note": "@greatbooks_kr 팔로우+좋아요+2026 아쉬움·2027 다짐 댓글([계정 비공개] 명의, 17:05). 별도 폼 없음(친구 태그는 선택) → 댓글 게시 확인. 발표 12/11 · 12/12 확인, 인스타 댓글 발표 확인 못함",
    "keys": [
     "insta:DgeVAljCQwp",
     "title:그레이트북스마음대청소댓글"
@@ -4445,7 +4398,9 @@
    "note": "전인교육 등 정책방향 확인·클릭 후 참여, 응모자·***-****-****, '이벤트 참여 완료되었습니다' 확인(11:30)",
    "keys": [
     "url:campaign.daum-kg.net/edu4all/",
-    "title:서울시교육청공익캠페인35대정책방향으로변화용기있는점프"
+    "title:서울시교육청공익캠페인35대정책방향으로변화용기있는점프",
+    "title:서울시교육청공익캠페인1서울교육비전집중탐사",
+    "title:서울시교육청공익캠페인2서울교육지표관측짝꿍대공개"
    ]
   },
   {
@@ -4496,9 +4451,7 @@
    "note": "빈칸 '기본'·'협력' 정답 제출, 응모자·***-****-****, '이벤트 참여 완료되었습니다' 확인(11:17)",
    "keys": [
     "url:campaign.daum-kg.net/edu4all/",
-    "title:서울시교육청공익캠페인1서울교육비전집중탐사",
-    "title:서울시교육청공익캠페인35대정책방향으로변화용기있는점프",
-    "title:서울시교육청공익캠페인2서울교육지표관측짝꿍대공개"
+    "title:서울시교육청공익캠페인1서울교육비전집중탐사"
    ]
   },
   {
@@ -4614,7 +4567,7 @@
    "url": "https://form.naver.com/response/GLHFNUmwDKv",
    "result": "대기",
    "announcedAt": "2026-12-11",
-   "note": "정답 '항공우주 산업지구'(AI융복합·스마트에너지Ⅰ·Ⅱ·미래형자동차가 실제 4개 지구), 응모자·***-****-****, 개인정보·제3자 동의, '답변이 제출되었습니다' 확인(22:45) · 발표예정 12/11",
+   "note": "정답 '항공우주 산업지구'(AI융복합·스마트에너지Ⅰ·Ⅱ·미래형자동차가 실제 4개 지구), 응모자·***-****-****, 개인정보·제3자 동의, '답변이 제출되었습니다' 확인(22:45) · 발표예정 12/11 · 12/12 확인, JGFEZ 블로그에 발표 게시물 없음(개별 안내)",
    "keys": [
     "naverform:GLHFNUmwDKv",
     "title:전남광주경제자유구역산업지구퀴즈"
@@ -4651,8 +4604,7 @@
    "note": "정답 과속·횡단·몸비·휴식·벨트·점검, 개인정보 동의 '예', 응모자·[계정 비공개]@naver.com, '응답이 기록되었습니다' 확인(22:30)",
    "keys": [
     "gshort:yDAiMHbCshFxU3416",
-    "title:겨울호오늘도무사고안전수칙퀴즈",
-    "gform:1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg"
+    "title:겨울호오늘도무사고안전수칙퀴즈"
    ]
   },
   {
@@ -4703,7 +4655,8 @@
    "note": "퍼즐 4조각(청년·돌봄·에너지·주거) 완성, 이름·연락처·개인정보 동의, '이벤트 참여 완료되었습니다' 확인",
    "keys": [
     "url:campaign.daum-kg.net/2026sse/",
-    "title:쉽게배우는사회연대경제공익캠페인퍼즐"
+    "title:쉽게배우는사회연대경제공익캠페인퍼즐",
+    "title:쉽게배우는사회연대경제공익캠페인능력고사"
    ]
   },
   {
@@ -4720,8 +4673,7 @@
    "note": "5문항 100점 만점(정답 ④·②·③·①·②), 이름·연락처·개인정보 동의, '이벤트 참여 완료되었습니다' 확인. 같은 캠페인 타입테스트는 카카오 공유(로그인) 필요로 미참여",
    "keys": [
     "url:campaign.daum-kg.net/2026sse/",
-    "title:쉽게배우는사회연대경제공익캠페인능력고사",
-    "title:쉽게배우는사회연대경제공익캠페인퍼즐"
+    "title:쉽게배우는사회연대경제공익캠페인능력고사"
    ]
   },
   {
@@ -4888,7 +4840,7 @@
    "url": "https://forms.gle/i7d7yaxJtBTdpyTJ7",
    "result": "대기",
    "announcedAt": "2026-12-11",
-   "note": "일반시민·남·30대·경남 진주, 5점척도 4점(역문항 2점), 응모자·***-****-****, 제출 처리됨(formResponse 응답 페이지로 이동) · 발표예정 12/11(센터 홈페이지)",
+   "note": "일반시민·남·30대·경남 진주, 5점척도 4점(역문항 2점), 응모자·***-****-****, 제출 처리됨(formResponse 응답 페이지로 이동) · 발표예정 12/11(센터 홈페이지) · 12/12 확인, 센터 '당첨자 발표' 게시판 최신 11/27 — 발표 게시물 없음",
    "keys": [
     "gshort:i7d7yaxJtBTdpyTJ7",
     "title:광주광역정신건강복지센터홈페이지만족도조사"
@@ -4903,9 +4855,9 @@
    "deadline": "2026-12-06",
    "deadlineTime": "",
    "url": "https://www.korea.kr/etc/byulbyulList.do?issue=JFKcPFHcDGJ000",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-11",
-   "note": "5문항(이벤트·국정소식·지원금·정책변경·읽기편의성·시각콘텐츠)+의견, 응모자·***-****-****·[계정 비공개]@naver.com, 제출 후 응모 폼이 닫히고 확인 처리됨 · 발표예정 12/11(정책브리핑 공지)",
+   "note": "발표예정 12/11(정책브리핑 공지) · 12/9 korea.kr 공지 명단 290명(5만원 10·2만원 80·커피 200) 전수 대조 — 5709 없음",
    "keys": [
     "url:korea.kr/etc/byulbyulList.do?issue=JFKcPFHcDGJ000",
     "title:정책브리핑뉴스레터만족도조사"
@@ -5071,14 +5023,15 @@
    "title": "2026년 하반기 <N콘텐츠> 구독자 만족도 조사(한국콘텐츠진흥원)",
    "prize": "올리브영 모바일 상품권 1만원 30명",
    "deadline": "2026-12-06",
-   "deadlineTime": "",
+   "deadlineTime": "23:30",
    "url": "https://form.naver.com/response/2EqopXiE4Hg",
    "result": "대기",
    "announcedAt": "",
    "note": "웹진으로 접함·41·42호 모두 읽음·만족도 5항목 9점·의견 3건 작성·일반 구독자·경품 참여·응모자 ***-****-****, '답변이 제출되었습니다' 확인(17:20) · 발표일 미공지(KOCCA 매거진 페이지 공지 예상)",
    "keys": [
     "naverform:2EqopXiE4Hg",
-    "title:하반기구독자만족도조사"
+    "title:하반기구독자만족도조사",
+    "naverform:6f6gFOGSHuS"
    ]
   },
   {
@@ -5416,7 +5369,7 @@
    "url": "https://form.naver.com/response/EcOrGRIOgUB",
    "result": "대기",
    "announcedAt": "2026-12-11",
-   "note": "발표예정 12/11(댓글 발표·개별 발송)",
+   "note": "발표예정 12/11(댓글 발표·개별 발송) · 12/12 확인, 경기도박물관 인스타 댓글 발표 확인 못함",
    "keys": [
     "naverform:EcOrGRIOgUB",
     "title:경기도박물관온라인홍보만족도조사"
@@ -5485,7 +5438,7 @@
    "url": "https://docs.google.com/forms/d/1BxmpDXwsSrOq4WCfYMgn-6R1e6c7kE7f7T9TMTLTxt4/viewform",
    "result": "대기",
    "announcedAt": "2026-12-11",
-   "note": "기억 콘텐츠 없음·만족도 모름·보고싶은 콘텐츠 2개·인스타 아이디 [계정 비공개], 응답이 기록되었습니다 확인(20:12) · 발표예정 12/11(인스타 스토리·개별 DM)",
+   "note": "기억 콘텐츠 없음·만족도 모름·보고싶은 콘텐츠 2개·인스타 아이디 [계정 비공개], 응답이 기록되었습니다 확인(20:12) · 발표예정 12/11(인스타 스토리·개별 DM) · 12/12 확인, 공개 명단 없는 스토리·DM 발표",
    "keys": [
     "gform:1BxmpDXwsSrOq4WCfYMgn-6R1e6c7kE7f7T9TMTLTxt4",
     "title:부산콘서트홀인스타그램만족도조사"
@@ -5825,7 +5778,7 @@
    "url": "https://form.naver.com/response/Ah2ud8Bb8C3",
    "result": "대기",
    "announcedAt": "2026-12-09",
-   "note": "경영성과 20개 중 5개 선택·응모자·연락처 입력, '답변이 제출되었습니다' 확인(11:05) · 발표예정 12/9 · 12/10 확인, 인천교통공사 발표 게시물 미확인",
+   "note": "경영성과 20개 중 5개 선택·응모자·연락처 입력, '답변이 제출되었습니다' 확인(11:05) · 발표예정 12/9 · 12/10 확인, 인천교통공사 발표 게시물 미확인 · 12/12 확인, 인천교통공사 공지에 BEST10 발표 게시물 없음",
    "keys": [
     "naverform:Ah2ud8Bb8C3",
     "title:인천교통공사경영성과best10선호도조사"
@@ -6288,8 +6241,7 @@
    "note": "12문항·10점 척도·휴대전화 입력, 응답 기록 확인",
    "keys": [
     "gform:1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA",
-    "title:홍보만족도조사",
-    "title:축산물품질평가원홍보만족도조사"
+    "title:홍보만족도조사"
    ]
   },
   {
@@ -6695,7 +6647,7 @@
    "url": "https://form.naver.com/response/KcfvdpYpFID",
    "result": "대기",
    "announcedAt": "2026-12-09",
-   "note": "한 페이지 9문항·인스타그램 ID 기재·현장 사진/공유 인증은 미참여 · 발표예정 12/9 · 12/10 확인, 발표는 식약처 인스타그램 명단(접근 불가)",
+   "note": "한 페이지 9문항·인스타그램 ID 기재·현장 사진/공유 인증은 미참여 · 발표예정 12/9 · 12/10 확인, 발표는 식약처 인스타그램 명단(접근 불가) · 12/12 확인, 식약처 인스타 접근은 되나 발표 게시물 미확인",
    "keys": [
     "naverform:KcfvdpYpFID",
     "title:식약처튼튼먹거리매장설문온라인"
@@ -6763,7 +6715,7 @@
    "url": "https://form.naver.com/response/C3QCOSoHbGx",
    "result": "대기",
    "announcedAt": "2026-12-10",
-   "note": "김천시 블로그 이웃인증 캡처·틀린그림 5곳 설명·주소 입력 · 발표예정 12/10 · 12/10 확인, 발표는 김천시 인스타그램 명단(접근 불가)",
+   "note": "김천시 블로그 이웃인증 캡처·틀린그림 5곳 설명·주소 입력 · 발표예정 12/10 · 12/10 확인, 발표는 김천시 인스타그램 명단(접근 불가) · 12/12 확인, 김천시 인스타 접근은 되나 발표 게시물 미확인",
    "keys": [
     "naverform:C3QCOSoHbGx",
     "title:오삼이네가족과함께하는틀린그림찾기"
@@ -6780,7 +6732,7 @@
    "url": "https://form.naver.com/response/3xmDyb8CL5p",
    "result": "대기",
    "announcedAt": "2026-12-09",
-   "note": "15페이지·세종시 외 지역 응답 · 발표예정 12/9 · 12/10 확인, 발표는 세종교육청 인스타그램 명단(접근 불가)",
+   "note": "15페이지·세종시 외 지역 응답 · 발표예정 12/9 · 12/10 확인, 발표는 세종교육청 인스타그램 명단(접근 불가) · 12/12 확인, 세종시교육청 인스타 접근은 되나 발표 게시물 미확인",
    "keys": [
     "naverform:3xmDyb8CL5p",
     "title:하반기세종교육홍보만족도설문조사"
@@ -6814,7 +6766,7 @@
    "url": "https://nkinfo.unikorea.go.kr/nkp/main/portalMain.do",
    "result": "대기",
    "announcedAt": "2026-12-11",
-   "note": "팝업 설문·8+7문항·처음 방문 응답 · 발표예정 12/11(개별 안내)",
+   "note": "팝업 설문·8+7문항·처음 방문 응답 · 발표예정 12/11(개별 안내) · 12/12 확인, 개별 발표(공개 명단 없음)",
    "keys": [
     "url:nkinfo.unikorea.go.kr/nkp/main/portalMain.do",
     "title:북한정보포털설문조사"
@@ -6899,7 +6851,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeO4PTjpcqGa30n44hELRmYbi2cw2m9y-cMpUDLK-H_0dGIkQ/viewform",
    "result": "대기",
    "announcedAt": "2026-12-11",
-   "note": "서술형 1문항 · 결과발표 12/11 · 당첨자 개별 연락",
+   "note": "서술형 1문항 · 결과발표 12/11 · 당첨자 개별 연락 · 12/12 확인, 개별 연락(공개 명단 없음)",
    "keys": [
     "gform:1FAIpQLSeO4PTjpcqGa30n44hELRmYbi2cw2m9y-cMpUDLK-H_0dGIkQ",
     "title:부산광역시시민열린마루홈페이지이용불편사항및개선건의"
@@ -6968,7 +6920,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLScy__RdBkofOvQXu7dWYijsGpsb2RsAlIbEXMWH6C7rQj3kjw/viewform",
    "result": "대기",
    "announcedAt": "2026-12-09",
-   "note": "원픽 [롱폼]광한루 국보 지정 투표·당첨 시 인터뷰 영상 촬영 동의 · 발표예정 12/9 · 12/10 확인, 남원시 발표 게시물 미확인",
+   "note": "원픽 [롱폼]광한루 국보 지정 투표·당첨 시 인터뷰 영상 촬영 동의 · 발표예정 12/9 · 12/10 확인, 남원시 발표 게시물 미확인 · 12/12 확인, 남원시 카카오채널에 유튜브 콘텐츠 대전 발표 게시물 없음",
    "keys": [
     "gform:1FAIpQLScy__RdBkofOvQXu7dWYijsGpsb2RsAlIbEXMWH6C7rQj3kjw",
     "title:남원시유튜브콘텐츠대전투표"
@@ -7019,7 +6971,7 @@
    "url": "https://form.naver.com/response/IzvcZwhQzUl",
    "result": "대기",
    "announcedAt": "2026-12-04",
-   "note": "10문제 퀴즈·배송지 입력·품종해설서 근거로 정답 작성 · 12/4경 당첨자 발표 게시 확인 · 명단(응모자) 대조 필요",
+   "note": "10문제 퀴즈·배송지 입력·품종해설서 근거로 정답 작성 · 12/4경 당첨자 발표 게시 확인 · 명단(응모자) 대조 필요 · 12/12 확인, 상주시 SNS에 '당첨자 발표'·'추가 당첨자 발표' 게시물 존재(명단 이미지) — 본문 대조 미완",
    "keys": [
     "naverform:IzvcZwhQzUl",
     "title:제2회상주쌀학력고사미소진품탐구영역"
@@ -7121,7 +7073,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeSEZ5P9appPgSrOdpBFNJfhe1HeHqOL8slIze6d1bluAshMA/viewform",
    "result": "대기",
    "announcedAt": "2026-12-11",
-   "note": "5페이지 · 별도 발표 없이 12/11 경품 발송(개별)",
+   "note": "5페이지 · 별도 발표 없이 12/11 경품 발송(개별) · 12/12 확인, 개별 발송(공개 명단 없음)",
    "keys": [
     "gform:1FAIpQLSeSEZ5P9appPgSrOdpBFNJfhe1HeHqOL8slIze6d1bluAshMA",
     "title:부천문화재단홍보채널만족도조사"
@@ -7223,7 +7175,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSd4LMJm1UhaoGEOT1J1NcxtWZKHQwBj0FHIHZljujNxkJgoVQ/viewform",
    "result": "대기",
    "announcedAt": "2026-12-11",
-   "note": "4페이지 · 발표예정 12/11(홈페이지 명단 공개 예상)",
+   "note": "4페이지 · 발표예정 12/11(홈페이지 명단 공개 예상) · 12/12 확인, 행안부 '알립니다'에 2026 하반기 당첨자 공지 아직 없음",
    "keys": [
     "gform:1FAIpQLSd4LMJm1UhaoGEOT1J1NcxtWZKHQwBj0FHIHZljujNxkJgoVQ",
     "title:행정안전부대표홈페이지이용자만족도조사"
@@ -7325,7 +7277,7 @@
    "url": "https://form.naver.com/response/DXtX9R1h4St",
    "result": "대기",
    "announcedAt": "2026-12-11",
-   "note": "6페이지 · 발표예정 12/11",
+   "note": "6페이지 · 발표예정 12/11 · 12/12 확인, 봉공이 인스타 피드에 발표 게시물 미확인",
    "keys": [
     "naverform:DXtX9R1h4St",
     "title:경기도캐릭터봉공이하반기만족도설문조사"
@@ -7342,7 +7294,7 @@
    "url": "https://form.naver.com/response/3BkHKBlbUGe",
    "result": "대기",
    "announcedAt": "2026-12-11",
-   "note": "7페이지 27문항 · 발표예정 12/11(개별 안내)",
+   "note": "7페이지 27문항 · 발표예정 12/11(개별 안내) · 12/12 확인, 개별 발표(공개 명단 없음)",
    "keys": [
     "naverform:3BkHKBlbUGe",
     "title:설문조사"
@@ -7529,7 +7481,7 @@
    "url": "https://form.naver.com/response/IcUVM1aRcvf",
    "result": "대기",
    "announcedAt": "2026-12-11",
-   "note": "발표예정 12/11",
+   "note": "발표예정 12/11 · 12/12 확인, 서산시청 공지·서산시 인스타 피드에 명단 게시물 없음",
    "keys": [
     "naverform:IcUVM1aRcvf",
     "title:서산시sns채널만족도설문조사"
@@ -7563,7 +7515,7 @@
    "url": "https://form.naver.com/response/KGJgBefl2Eg",
    "result": "대기",
    "announcedAt": "",
-   "note": "퀴즈 · 발표회 뒤 7일 내 개별 발송(12/11까지)",
+   "note": "퀴즈 · 발표회 뒤 7일 내 개별 발송(12/11까지) · 12/12 확인, 개별 발송(공개 명단 없음)",
    "keys": [
     "naverform:KGJgBefl2Eg",
     "title:용산자치이음페스타우승팀맞히기"
@@ -7595,9 +7547,9 @@
    "deadline": "2026-12-04",
    "deadlineTime": "",
    "url": "https://form.naver.com/response/HjXHxmEm395",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-11",
-   "note": "발표예정 12/11",
+   "note": "발표예정 12/11 · 12/11 부천시 카카오채널 발표 50명 명단(끝4자리) 전수 대조 — 5709·이*호 없음",
    "keys": [
     "naverform:HjXHxmEm395",
     "title:부천시2026부천시10대뉴스투표"
@@ -7682,7 +7634,7 @@
    "url": "https://form.naver.com/response/A8BaJ0ZZlk4",
    "result": "대기",
    "announcedAt": "2026-12-11",
-   "note": "발표예정 12/11(개별 발표)",
+   "note": "발표예정 12/11(개별 발표) · 12/12 확인, 개별 발표(공개 명단 없음)",
    "keys": [
     "naverform:A8BaJ0ZZlk4",
     "title:한국출판문화산업진흥원2026독자만족도조사"
@@ -7697,9 +7649,9 @@
    "deadline": "2026-12-06",
    "deadlineTime": "",
    "url": "https://form.naver.com/response/5FBR9fHJY0E",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-11",
-   "note": "발표예정 12/11",
+   "note": "발표예정 12/11 · 12/11 부천시 카카오채널 발표 명단 30명(끝4자리·이*은 형식) 전수 대조 — 5709·이*호 없음",
    "keys": [
     "naverform:5FBR9fHJY0E",
     "title:부천시시정홍보인지도설문조사"
