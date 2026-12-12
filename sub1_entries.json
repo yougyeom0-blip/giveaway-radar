@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T14:40:00+09:00",
+ "generatedAt": "2026-12-12T15:20:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부",
- "count": 165,
+ "count": 166,
  "summary": {
-  "total": 165,
+  "total": 166,
   "won": 0,
   "lost": 0,
-  "wait": 165,
-  "withAnnounce": 84,
+  "wait": 166,
+  "withAnnounce": 85,
   "announcePassed": 0
  },
  "byKey": {
@@ -301,6 +301,14 @@
   "insta:DgqxiTFgnDm": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "insta:DgwDUt8k6la": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "naverform:EVOQBr2nXuE": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
   }
  },
  "entries": [
@@ -3051,6 +3059,23 @@
     "insta:DgqxiTFgnDm"
    ],
    "result": "대기"
+  },
+  {
+   "no": 166,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "제3회 남해 보물초 시금치축제 댓글 이벤트",
+   "prize": "모바일 상품권 1만원 (100명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgwDUt8k6la/",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "남해군 인스타 팔로우·재료 선택 댓글(③ 남해 한우불고기) 작성 후 네이버폼(참여채널 인스타·팔로우/댓글 캡처 2장·이름·ID·연락처·동의) 제출, \"답변이 제출되었습니다\" 확인",
+   "keys": [
+    "insta:DgwDUt8k6la",
+    "naverform:EVOQBr2nXuE"
+   ]
   }
  ]
 }
