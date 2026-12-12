@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T14:58:28+09:00",
+ "generatedAt": "2026-12-12T15:45:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 3 장부",
- "count": 179,
+ "count": 187,
  "summary": {
-  "total": 179,
+  "total": 187,
   "won": 0,
   "lost": 0,
-  "wait": 179,
-  "withAnnounce": 89,
+  "wait": 187,
+  "withAnnounce": 104,
   "announcePassed": 1
  },
  "byKey": {
@@ -637,7 +637,71 @@
   "insta:DgosW4tvJQb": 179,
   "title:온리원키즈겨울간식": 179,
   "insta:DgYv9GiISWn": 180,
-  "title:큐미르연말마음배달부": 180
+  "title:큐미르연말마음배달부": 180,
+  "url:youtube.com/watch?v=argnl-42VUY": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "title:스테파니미초바크리스마스선물이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "url:youtube.com/watch?v=rbgXbJwO_is": {
+   "result": "대기",
+   "announcedAt": "2026-12-13"
+  },
+  "title:완쓰캠핑벤딕트아크원에어텐트": {
+   "result": "대기",
+   "announcedAt": "2026-12-13"
+  },
+  "url:youtube.com/watch?v=8LdI5zGu8Pw": {
+   "result": "대기",
+   "announcedAt": "2026-12-13"
+  },
+  "title:부자되는심플라이프미도리다이어리": {
+   "result": "대기",
+   "announcedAt": "2026-12-13"
+  },
+  "url:youtube.com/watch?v=JJDYRxgvGsA": {
+   "result": "대기",
+   "announcedAt": "2026-12-13"
+  },
+  "title:김쥬디치이카와2027탁상캘린더": {
+   "result": "대기",
+   "announcedAt": "2026-12-13"
+  },
+  "url:youtube.com/watch?v=PgvbPMuwnVI": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:방황아재스노우보드보드복무료나눔": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=TpWEUO0avSM": {
+   "result": "대기",
+   "announcedAt": "2026-12-13"
+  },
+  "title:뽀꾸씽크웨이토체프V3CP나눔이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-13"
+  },
+  "url:youtube.com/watch?v=p6d-K8EE-fM": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:요코짱도쿄가챠브이로그4탄구독자이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "url:youtube.com/watch?v=cg68DIB-Rzw": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:청년문화예술패스알리고치킨받자이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  }
  },
  "entries": [
   {
@@ -3660,6 +3724,142 @@
    "keys": [
     "insta:DgYv9GiISWn",
     "title:큐미르연말마음배달부"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 181,
+   "appliedAt": "2026-12-12",
+   "platform": "유튜브",
+   "title": "[스테파니 미초바] 독일식 크리스마스 쿠키와 와인 (🎁 크리스마스 선물 이벤트)",
+   "prize": "아우구스티누스 바더 더 리치 크림 (3명)",
+   "deadline": "2026-12-12",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=argnl-42VUY",
+   "announcedAt": "2026-12-14",
+   "note": "c레인 — 설명 원문: 영상 좋아요 후 댓글에 '올해 크리스마스 계획+내년에 보고 싶은 콘텐츠'. 좋아요(357→358) 확인, 댓글 등록 확인(@공시혁-u8v, 0초 전). 구독은 요구 아님(권유만). 발표는 유튜브 커뮤니티.",
+   "keys": [
+    "url:youtube.com/watch?v=argnl-42VUY",
+    "title:스테파니미초바크리스마스선물이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 182,
+   "appliedAt": "2026-12-12",
+   "platform": "유튜브",
+   "title": "[완쓰캠핑] 벤딕트 아크원 에어텐트 구독자 이벤트",
+   "prize": "벤딕트 엑시스 무선 에어펌프 1명 · 일산화탄소 경보기 2명",
+   "deadline": "2026-12-12",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=rbgXbJwO_is",
+   "announcedAt": "2026-12-13",
+   "note": "c레인 — 설명 원문: '2027년 완쓰캠핑에게 바라는 점' 댓글. 좋아요(227→228) 확인, 댓글 등록 확인(@공시혁-u8v, 0초 전). 마감 12/12 자정, 발표 12/13 저녁.",
+   "keys": [
+    "url:youtube.com/watch?v=rbgXbJwO_is",
+    "title:완쓰캠핑벤딕트아크원에어텐트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 183,
+   "appliedAt": "2026-12-12",
+   "platform": "유튜브",
+   "title": "[부자되는 심플라이프] 2027 목표 댓글 이벤트 (미도리 다이어리)",
+   "prize": "미도리 다이어리 (1명)",
+   "deadline": "2026-12-12",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=8LdI5zGu8Pw",
+   "announcedAt": "2026-12-13",
+   "note": "c레인 — 설명 원문: 댓글에 '2027년 이루고 싶은 목표'. 좋아요(93→94) 확인, 댓글 등록 확인(@공시혁-u8v, 0초 전). 발표 12/13 이 댓글 답글.",
+   "keys": [
+    "url:youtube.com/watch?v=8LdI5zGu8Pw",
+    "title:부자되는심플라이프미도리다이어리"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 184,
+   "appliedAt": "2026-12-12",
+   "platform": "유튜브",
+   "title": "[김쥬디] 치이카와 2027 탁상 캘린더 선물 이벤트",
+   "prize": "치이카와 2027 탁상 캘린더 (1명)",
+   "deadline": "2026-12-12",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=JJDYRxgvGsA",
+   "announcedAt": "2026-12-13",
+   "note": "c레인 — 설명 원문: 영상 좋아요+고정 댓글 질문(최애 치이카와 친구와 이유)에 댓글. 좋아요(127→128) 확인, 댓글 등록 확인(@공시혁-u8v, 0초 전). 발표 12/13 고정 댓글.",
+   "keys": [
+    "url:youtube.com/watch?v=JJDYRxgvGsA",
+    "title:김쥬디치이카와2027탁상캘린더"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 185,
+   "appliedAt": "2026-12-12",
+   "platform": "유튜브",
+   "title": "[방황아재] 스노우보드 보드복·기모후드 무료나눔 구독자 이벤트",
+   "prize": "스노우보드 보드복 1벌 + 기모후드티 1장",
+   "deadline": "2026-12-12",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=PgvbPMuwnVI",
+   "announcedAt": "",
+   "note": "c레인 — 설명 원문: 채널 구독+좋아요+댓글(원하는 품목+덕담). 구독·좋아요(103→104)·댓글 등록 확인(@공시혁-u8v, 0초 전). 마감 12/12 밤 12시, 발표일 미공지.",
+   "keys": [
+    "url:youtube.com/watch?v=PgvbPMuwnVI",
+    "title:방황아재스노우보드보드복무료나눔"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 186,
+   "appliedAt": "2026-12-12",
+   "platform": "유튜브",
+   "title": "[뽀꾸 PokooKey] 씽크웨이 토체프 V3 CP 나눔이벤트",
+   "prize": "씽크웨이 토체프 V3 CP 1대 (색상 랜덤)",
+   "deadline": "2026-12-12",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=TpWEUO0avSM",
+   "announcedAt": "2026-12-13",
+   "note": "c레인 — 설명 원문: 채널 구독+영상 좋아요+자유 댓글. 구독자만 댓글 가능('구독자로 댓글 쓰기'). 구독·좋아요(510→511)·댓글 등록 확인(@공시혁-u8v, 0초 전). 발표 12/13 커뮤니티.",
+   "keys": [
+    "url:youtube.com/watch?v=TpWEUO0avSM",
+    "title:뽀꾸씽크웨이토체프V3CP나눔이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 187,
+   "appliedAt": "2026-12-12",
+   "platform": "유튜브",
+   "title": "[요코짱한국일기] 도쿄 가챠 브이로그 4탄 구독자 이벤트",
+   "prize": "하츠네 미쿠 피규어 / 츠유리 카나오 피규어 / 먼작귀 굿즈 세트",
+   "deadline": "2026-12-12",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=p6d-K8EE-fM",
+   "announcedAt": "2026-12-17",
+   "note": "c레인 — 설명 원문: 구독+좋아요+댓글에 [원하는 선물 번호]+[영상 후기]. 3번(먼작귀 굿즈 세트) 선택. 구독·좋아요(201→202)·댓글 등록 확인(@공시혁-u8v, 0초 전). 당첨 시 구독·좋아요 캡처 인증 요구(발표 12/17 이 댓글 답글).",
+   "keys": [
+    "url:youtube.com/watch?v=p6d-K8EE-fM",
+    "title:요코짱도쿄가챠브이로그4탄구독자이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 188,
+   "appliedAt": "2026-12-12",
+   "platform": "유튜브",
+   "title": "[대한민국 정부] 청년문화예술패스 알리고 치킨 받자 이벤트",
+   "prize": "치킨 상품권 50명 · 문화상품권 2만원권 100명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=cg68DIB-Rzw",
+   "announcedAt": "2026-12-21",
+   "note": "c레인 — 설명 원문: 주변에 알리고 활용 팁을 댓글로. 좋아요(1,343→1,344) 확인, 댓글 등록 확인(@공시혁-u8v, 0초 전). 공시혁은 이 채널을 이미 구독 중. sub2가 @gamethreesang로 먼저 응모(이름 다름).",
+   "keys": [
+    "url:youtube.com/watch?v=cg68DIB-Rzw",
+    "title:청년문화예술패스알리고치킨받자이벤트"
    ],
    "result": "대기"
   }
