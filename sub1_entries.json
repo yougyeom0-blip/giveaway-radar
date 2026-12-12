@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T17:10:00+09:00",
- "today": "2026-12-12",
+ "generatedAt": "2026-12-13T08:41:57+09:00",
+ "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 276,
+ "count": 281,
  "summary": {
-  "total": 276,
+  "total": 281,
   "won": 0,
   "lost": 0,
-  "wait": 276,
-  "withAnnounce": 147,
+  "wait": 281,
+  "withAnnounce": 151,
   "announcePassed": 0
  },
  "byKey": {
@@ -403,7 +403,21 @@
   "gform:1FAIpQLSfN2tAtm92J3FiK-Dj-xrGA1m7_EWcILapfRQ5cq_qEBfxECw": 1,
   "instagram:Dgy_bZ8PVKw": 1,
   "naverform:59F83MHYdFq": 1,
-  "youtube:pobakr": 1
+  "youtube:pobakr": 1,
+  "yt:VY6IFvBQ0Ts": 2,
+  "url:youtube.com/watch?v=VY6IFvBQ0Ts": 2,
+  "title:NH콕뱅크X오상욱감상평": 2,
+  "yt:rwVW2w7QMDg": 2,
+  "url:youtube.com/watch?v=rwVW2w7QMDg": 2,
+  "title:질병관리청장보이는라디오승관오네요": 2,
+  "insta:Dgy7dkhgEo6": 2,
+  "url:instagram.com/p/Dgy7dkhgEo6": 2,
+  "yt:XH0MNv7fbhg": 2,
+  "url:youtube.com/watch?v=XH0MNv7fbhg": 2,
+  "title:써마지FLX나를위해": 2,
+  "yt:RZy7YPyXxdw": 2,
+  "url:youtube.com/watch?v=RZy7YPyXxdw": 2,
+  "title:워크맨훠궈먹고알바": 2
  },
  "entries": [
   {
@@ -4962,6 +4976,95 @@
    "keys": [
     "naverform:59F83MHYdFq",
     "youtube:pobakr"
+   ]
+  },
+  {
+   "no": 277,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[NH콕뱅크 X 오상욱] 나에게 콕 맞는 금융,NH콕뱅크 (일상편 30s)",
+   "prize": "투썸플레이스 모바일 금액권 1만원권 (500명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=VY6IFvBQ0Ts",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "농협상호금융(@NH_SANGHO) 구독중 확인(구독 채널 목록)+영상 좋아요+감상평 댓글 게시(@가가후). 발표는 유튜브 커뮤니티 공지",
+   "keys": [
+    "yt:VY6IFvBQ0Ts",
+    "url:youtube.com/watch?v=VY6IFvBQ0Ts",
+    "title:NH콕뱅크X오상욱감상평"
+   ]
+  },
+  {
+   "no": 278,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[LIVE] 승관 오네요 ON-AIR 6회 — 질병관리청장 보이는 라디오 새해 덕담 이벤트",
+   "prize": "네이버페이 포인트 1만원 (100명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=rwVW2w7QMDg",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "질병관리청 아프지마TV 구독+좋아요+새해 덕담 댓글 게시(@가가후)",
+   "keys": [
+    "yt:rwVW2w7QMDg",
+    "url:youtube.com/watch?v=rwVW2w7QMDg",
+    "title:질병관리청장보이는라디오승관오네요"
+   ]
+  },
+  {
+   "no": 279,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "<공군 화보집 발간 기념 SNS 이벤트> 최애 전투기·애칭 댓글",
+   "prize": "공군 전투임무기 화보집 (50명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "16:00",
+   "url": "https://www.instagram.com/p/Dgy7dkhgEo6/",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "@rokaf_official 팔로우+게시글 좋아요+'FA-50 파이팅이글' 애칭 댓글 게시(@jamesgyeom). 당첨은 12-14 DM 개별 연락",
+   "keys": [
+    "insta:Dgy7dkhgEo6",
+    "url:instagram.com/p/Dgy7dkhgEo6"
+   ]
+  },
+  {
+   "no": 280,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "2026 나를 위해, 써마지FLX [Full] — 영상 감상평 댓글 이벤트",
+   "prize": "투썸플레이스 떠먹는 아박+아메리카노 R (300명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=XH0MNv7fbhg",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "써마지FLX 채널 구독+영상 좋아요+감상평 댓글 게시(@가가후)",
+   "keys": [
+    "yt:XH0MNv7fbhg",
+    "url:youtube.com/watch?v=XH0MNv7fbhg",
+    "title:써마지FLX나를위해"
+   ]
+  },
+  {
+   "no": 281,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[훠궈먹고 X 워크맨] 훠궈집 알바 편 — 퀴즈·신메뉴 댓글 이벤트",
+   "prize": "훠궈먹GO 2인 식사권 (50명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=RZy7YPyXxdw",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "워크맨-Workman 구독중+영상 좋아요+퀴즈 정답(마라 꿔바로우·로제 마라샹궈)과 신메뉴 댓글 게시(@가가후)",
+   "keys": [
+    "yt:RZy7YPyXxdw",
+    "url:youtube.com/watch?v=RZy7YPyXxdw",
+    "title:워크맨훠궈먹고알바"
    ]
   }
  ]
