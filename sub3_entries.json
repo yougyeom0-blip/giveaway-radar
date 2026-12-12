@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-13T05:13:00+09:00",
+ "generatedAt": "2026-12-13T04:52:57+09:00",
  "today": "2026-12-13",
  "source": "서브폰 3 장부",
- "count": 189,
+ "count": 191,
  "summary": {
-  "total": 189,
+  "total": 191,
   "won": 0,
   "lost": 0,
-  "wait": 189,
-  "withAnnounce": 105,
+  "wait": 191,
+  "withAnnounce": 106,
   "announcePassed": 1
  },
  "byKey": {
@@ -3899,6 +3899,40 @@
    "keys": [
     "naverform:32V4aoW4jX8",
     "title:한국장애인개발원 인지도 설문조사"
+   ]
+  },
+  {
+   "no": 191,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "2026 YGPA 어워즈 올해의 베스트 콘텐츠 댓글 이벤트(여수광양항만공사)",
+   "prize": "투썸플레이스 뉴욕 치즈 피스 (30명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/post/UgkxF8V4sVXRZ4dJhAh0_Hgp-am-Qv6dCAjg",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "공시혁 채널로 구독·게시물 좋아요·댓글(후보 ③ 여수엑스포여객선터미널 + 응원 메시지) 게시 확인. 폼 없음",
+   "keys": [
+    "url:youtube.com/post/UgkxF8V4sVXRZ4dJhAh0_Hgp-am-Qv6dCAjg",
+    "title:2026YGPA어워즈올해의베스트콘텐츠댓글이벤트"
+   ]
+  },
+  {
+   "no": 192,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "대한민국정부 국가정상화 프로젝트 〈우리 아빠는〉 영상 댓글 이벤트",
+   "prize": "장보기·문화·커피 상품권 (115명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=puGIoK3RWOw",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "공시혁 채널로 기구독 확인·좋아요·감상 댓글 게시(0초 전 확인). sub1·sub2 선행(이름 다름)",
+   "keys": [
+    "yt:puGIoK3RWOw",
+    "title:대한민국정부국가정상화프로젝트우리아빠는영상댓글이벤트"
    ]
   }
  ]
