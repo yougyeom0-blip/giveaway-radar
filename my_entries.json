@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T11:41:11+09:00",
+ "generatedAt": "2026-12-12T12:07:50+09:00",
  "today": "2026-12-12",
  "source": "경품응모_장부.csv",
  "private": false,
@@ -10,7 +10,7 @@
   "won": 1,
   "lost": 8,
   "wait": 360,
-  "withAnnounce": 104,
+  "withAnnounce": 105,
   "announcePassed": 28
  },
  "byKey": {
@@ -139,6 +139,10 @@
    "announcedAt": "2026-12-18"
   },
   "title:알파cd효소워터보리차맛": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "gshort:2SkwRvRa6yZtLYPQA": {
    "result": "대기",
    "announcedAt": "2026-12-18"
   },
@@ -1763,11 +1767,12 @@
    "deadlineTime": "",
    "url": "https://forms.gle/2SkwRvRa6yZtLYPQA",
    "result": "대기",
-   "announcedAt": "",
+   "announcedAt": "2026-12-18",
    "note": "인스타 @wowjejusi 팔로우 + 유튜브 @wowjejusi 구독 후 인증샷 2장 업로드. 인스타 [계정 비공개]·유튜브 @장바구니털이범·응모자·***-****-**** → \"응답이 기록되었습니다\" 확인(03:07)",
    "keys": [
     "gshort:2SkwRvRa6yZtLYPQA",
-    "title:제주시공식sns채널구독"
+    "title:제주시공식sns채널구독",
+    "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg"
    ]
   },
   {
@@ -2379,7 +2384,8 @@
    "note": "12문항 만족도(다음 페이지에서 개인정보 동의+휴대전화) 무로그인 제출. '응답이 기록되었습니다' 확인(18:34)",
    "keys": [
     "gform:1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA",
-    "title:축산물품질평가원홍보만족도조사"
+    "title:축산물품질평가원홍보만족도조사",
+    "title:홍보만족도조사"
    ]
   },
   {
@@ -3842,7 +3848,8 @@
    "note": "빈칸 '기본'·'협력' 정답 제출, 응모자·***-****-****, '이벤트 참여 완료되었습니다' 확인(11:17)",
    "keys": [
     "url:campaign.daum-kg.net/edu4all/",
-    "title:서울시교육청공익캠페인1서울교육비전집중탐사"
+    "title:서울시교육청공익캠페인1서울교육비전집중탐사",
+    "title:서울시교육청공익캠페인2서울교육지표관측짝꿍대공개"
    ]
   },
   {
@@ -4063,7 +4070,8 @@
    "note": "5문항 100점 만점(정답 ④·②·③·①·②), 이름·연락처·개인정보 동의, '이벤트 참여 완료되었습니다' 확인. 같은 캠페인 타입테스트는 카카오 공유(로그인) 필요로 미참여",
    "keys": [
     "url:campaign.daum-kg.net/2026sse/",
-    "title:쉽게배우는사회연대경제공익캠페인능력고사"
+    "title:쉽게배우는사회연대경제공익캠페인능력고사",
+    "title:쉽게배우는사회연대경제공익캠페인퍼즐"
    ]
   },
   {
@@ -4642,7 +4650,8 @@
    "note": "13문항·월1회 이상 이용·전 항목 '그렇다'·30대 남성·민간기업 임직원·응모자·***-****-****, 응답 기록 확인(08:21)",
    "keys": [
     "gform:1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ",
-    "title:도성평등가족부대표누리집이용만족도조사"
+    "title:도성평등가족부대표누리집이용만족도조사",
+    "gshort:qBqAYrDdLrEm7ANK9"
    ]
   },
   {
@@ -4659,7 +4668,8 @@
    "note": "6대 안전수칙 빈칸(과속·횡단·스몸비·휴식·벨트·점검)·응모자·[계정 비공개]@gmail.com, 제출 완료 확인(08:15)",
    "keys": [
     "gform:1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg",
-    "title:겨울호오늘도무사고안전수칙퀴즈"
+    "title:겨울호오늘도무사고안전수칙퀴즈",
+    "gshort:yDAiMHbCshFxU3416"
    ]
   },
   {
@@ -5543,8 +5553,7 @@
    "note": "13문항·휴대전화 뒷8자리 입력, 응답 기록 확인",
    "keys": [
     "gshort:qBqAYrDdLrEm7ANK9",
-    "title:도성평등가족부대표누리집이용만족도조사",
-    "gform:1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ"
+    "title:도성평등가족부대표누리집이용만족도조사"
    ]
   },
   {
@@ -5629,8 +5638,7 @@
    "note": "12문항·10점 척도·휴대전화 입력, 응답 기록 확인",
    "keys": [
     "gform:1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA",
-    "title:홍보만족도조사",
-    "title:축산물품질평가원홍보만족도조사"
+    "title:홍보만족도조사"
    ]
   },
   {
@@ -5980,14 +5988,15 @@
    "title": "노원구 건강도시 '마음건강' 4행시 챌린지",
    "prize": "건강 간식 기프티콘 (200명)",
    "deadline": "2026-12-12",
-   "deadlineTime": "",
+   "deadlineTime": "23:59",
    "url": "https://form.naver.com/response/2nksVwSEKBu",
    "result": "대기",
    "announcedAt": "",
    "note": "4행시 작성·1인 1회·서울시 외 지역 거주 응답",
    "keys": [
     "naverform:2nksVwSEKBu",
-    "title:노원구건강도시마음건강4행시챌린지"
+    "title:노원구건강도시마음건강4행시챌린지",
+    "title:건강도시릴레이마음건강4행시챌린지"
    ]
   },
   {
