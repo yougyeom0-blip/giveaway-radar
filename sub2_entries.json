@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-12T10:33:14+09:00",
+ "generatedAt": "2026-12-12T11:22:48+09:00",
  "today": "2026-12-12",
  "source": "서브폰 2 장부",
- "count": 284,
+ "count": 287,
  "summary": {
-  "total": 284,
+  "total": 287,
   "won": 0,
   "lost": 0,
-  "wait": 284,
+  "wait": 287,
   "withAnnounce": 153,
   "announcePassed": 0
  },
@@ -621,7 +621,16 @@
   "title:2026한국문화예술위원회아르코sns채널만족도설문조사": 1,
   "url:https://srv.sthp.kr/survey/20260453/": 1,
   "url:https://www.icpa.or.kr/article/view.do": 1,
-  "title:인천항만공사홈페이지이용자만족도조사2026년대국민웹서비스고객만족도설문": 1
+  "title:인천항만공사홈페이지이용자만족도조사2026년대국민웹서비스고객만족도설문": 1,
+  "url:https://docs.google.com/forms/d/e/1faiQlScnrvaqq-wjelfeJ53YPrQrDQRKMIWcBOvY_xCvhhvHOEQauw/viewform": 1,
+  "title:대구마을공동체지원센터95호달팽이독자퀴즈": 1,
+  "title:95호달팽이독자퀴즈": 1,
+  "url:https://forms.gle/aCybAv8jn5D94Zos7": 1,
+  "url:https://docs.google.com/forms/d/e/1faiQlSczZ-rsDWkVpACYHp8Cic_Y3is32XCq7D8zaDaFP7rAUsDgcQ/viewform": 1,
+  "title:서울사료총서최애도서찾기투표이벤트": 1,
+  "url:https://www.yangcheon.go.kr/site/yangcheon/ex/poll/polluserfform.do": 1,
+  "url:https://yangcheon.go.kr/site/yangcheon/ex/poll/polllistf.do": 1,
+  "title:2026년양천구를빛낸10대뉴스를뽑아주세요": 1
  },
  "entries": [
   {
@@ -5505,6 +5514,60 @@
     "url:https://srv.sthp.kr/survey/20260453/",
     "url:https://www.icpa.or.kr/article/view.do",
     "title:인천항만공사홈페이지이용자만족도조사2026년대국민웹서비스고객만족도설문"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 285,
+   "appliedAt": "2026-12-12",
+   "title": "[대구마을공동체지원센터] 95호 달팽이 독자 퀴즈",
+   "prize": "커피 쿠폰 (추첨)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScnrvaqq-wjelfeJ53YPrQrDQRKMIWcBOvY_xCvhhvHOEQauw/viewform",
+   "announcedAt": "",
+   "note": "달팽이 웹진 95호 독자 퀴즈 1문항(정답 '2026 성동구 도시재생지 탐방') + 경로·구독 이유·바라는 주제·개인정보 동의·성별·연령·이름·연락처 제출('응답이 기록되었습니다' 확인) 2026-12-12",
+   "keys": [
+    "url:https://docs.google.com/forms/d/e/1faiQlScnrvaqq-wjelfeJ53YPrQrDQRKMIWcBOvY_xCvhhvHOEQauw/viewform",
+    "title:대구마을공동체지원센터95호달팽이독자퀴즈",
+    "title:95호달팽이독자퀴즈"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 286,
+   "appliedAt": "2026-12-12",
+   "title": "서울사료총서, 최애 도서 찾기! 투표 이벤트 (서울역사편찬원)",
+   "prize": "고양이 사쉐(방향제) 50명 추첨",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://forms.gle/aCybAv8jn5D94Zos7",
+   "announcedAt": "",
+   "note": "공지 이미지 내 폼 링크(forms.gle/aCybAv8jn5D94Zos7)로 투표 — 제3권 '궁궐지' 선택, 성명·연락처·개인정보 및 제3자 제공 동의 제출('응답이 기록되었습니다') 2026-12-12",
+   "keys": [
+    "url:https://forms.gle/aCybAv8jn5D94Zos7",
+    "url:https://docs.google.com/forms/d/e/1faiQlSczZ-rsDWkVpACYHp8Cic_Y3is32XCq7D8zaDaFP7rAUsDgcQ/viewform",
+    "title:서울사료총서최애도서찾기투표이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 287,
+   "appliedAt": "2026-12-12",
+   "title": "2026년 양천구를 빛낸 10대 뉴스를 뽑아주세요",
+   "prize": "경품 공지 참고",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://www.yangcheon.go.kr/site/yangcheon/ex/poll/PollUserFForm.do",
+   "announcedAt": "",
+   "note": "양천소통광장 설문 참여 — 사업 5건 선택, 휴대폰·성명·성별·연령·거주동(기타) 입력, '정상 처리 되었습니다' 확인 2026-12-12 (양천구 누리집은 로그인 없이 참여 가능, 양천퀴즈는 회원 전용으로 제외)",
+   "keys": [
+    "url:https://www.yangcheon.go.kr/site/yangcheon/ex/poll/polluserfform.do",
+    "url:https://yangcheon.go.kr/site/yangcheon/ex/poll/polllistf.do",
+    "title:2026년양천구를빛낸10대뉴스를뽑아주세요"
    ],
    "result": "대기"
   }
