@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-13T01:10:00+09:00",
+ "generatedAt": "2026-12-13T01:20:00+09:00",
  "today": "2026-12-13",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 468,
+ "count": 469,
  "summary": {
-  "total": 468,
+  "total": 469,
   "won": 1,
   "lost": 11,
-  "wait": 456,
+  "wait": 457,
   "withAnnounce": 147,
   "announcePassed": 25
  },
@@ -1179,9 +1179,30 @@
   "title:투다리신메뉴초성퀴즈이벤트": 472,
   "insta:DgZOls8IF2-": 473,
   "url:instagram.com/p/DgZOls8IF2-": 473,
-  "title:사람인2026나의하이라이트자랑대회": 473
+  "title:사람인2026나의하이라이트자랑대회": 473,
+  "insta:DgY9sRoi-eu": 474,
+  "url:instagram.com/p/DgY9sRoi-eu": 474,
+  "title:비짓세종2026나만의연말명소댓글이벤트": 474
  },
  "entries": [
+  {
+   "no": 474,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[비짓세종] 2026 나만의 연말 명소 댓글 이벤트",
+   "prize": "투썸플레이스 1만원(10명)·네이버페이 1만원(10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgY9sRoi-eu/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@visitsejong_official 팔로우+좋아요(1663→1664)+국립세종수목원 명소 댓글(1751→1752)",
+   "keys": [
+    "insta:DgY9sRoi-eu",
+    "url:instagram.com/p/DgY9sRoi-eu",
+    "title:비짓세종2026나만의연말명소댓글이벤트"
+   ]
+  },
   {
    "no": 473,
    "appliedAt": "2026-12-13",
