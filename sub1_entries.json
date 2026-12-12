@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T13:15:00+09:00",
+ "generatedAt": "2026-12-12T13:30:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부",
- "count": 113,
+ "count": 115,
  "summary": {
-  "total": 113,
+  "total": 115,
   "won": 0,
   "lost": 0,
-  "wait": 113,
-  "withAnnounce": 48,
+  "wait": 115,
+  "withAnnounce": 50,
   "announcePassed": 0
  },
  "byKey": {
@@ -217,7 +217,9 @@
   "dinnerqueen:1695486": 111,
   "dinnerqueen:1695508": 112,
   "dinnerqueen:1695957": 113,
-  "dinnerqueen:1695519": 106
+  "dinnerqueen:1695519": 106,
+  "dinnerqueen:1697010": 114,
+  "dinnerqueen:1695323": 115
  },
  "entries": [
   {
@@ -2121,6 +2123,38 @@
     "dinnerqueen:1695957"
    ],
    "no": 113
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[행복딸기농장] 딸기 0차",
+   "prize": "행복딸기농장 설향딸기 42구(750g·20,500원 상당)",
+   "deadline": "2027-01-02",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1697010",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그(사진 15장+·영상·배너·링크) · 모집 10명/신청 581 · 신청마감 2026-12-17",
+   "keys": [
+    "dinnerqueen:1697010"
+   ],
+   "no": 114
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[조은보담] 호박팥차 액상차 8차",
+   "prize": "호박팥차 액상차 15포",
+   "deadline": "2027-01-02",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1695323",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 800자↑·사진 15장+·영상 1개·필수키워드·금지표현 주의 · 모집 20명/신청 335",
+   "keys": [
+    "dinnerqueen:1695323"
+   ],
+   "no": 115
   }
  ]
 }
