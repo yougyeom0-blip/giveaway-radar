@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T13:45:00+09:00",
+ "generatedAt": "2026-12-12T22:05:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부",
- "count": 93,
+ "count": 105,
  "summary": {
-  "total": 93,
+  "total": 105,
   "won": 0,
   "lost": 0,
-  "wait": 93,
-  "withAnnounce": 28,
+  "wait": 105,
+  "withAnnounce": 40,
   "announcePassed": 0
  },
  "byKey": {
@@ -197,7 +197,19 @@
   "insta:DgpSaNtEg0k": 90,
   "nform:HZZM5lBWiuI": 91,
   "nform:I983lwREuRe": 92,
-  "yt:puGIoK3RWOw": 93
+  "yt:puGIoK3RWOw": 93,
+  "sayview:10de3f9c": 94,
+  "sayview:c4dfbe57": 95,
+  "sayview:c82f3d4b": 96,
+  "sayview:787b4597": 97,
+  "sayview:d3caed88": 98,
+  "sayview:0b0e3f9c": 99,
+  "sayview:2d63e6af": 100,
+  "sayview:29627b78": 101,
+  "sayview:9c7c3297": 102,
+  "sayview:27745c2a": 103,
+  "sayview:686e65de": 104,
+  "sayview:c3a9e067": 105
  },
  "entries": [
   {
@@ -1781,6 +1793,198 @@
     "yt:puGIoK3RWOw"
    ],
    "no": 93
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "세이뷰 체험단",
+   "title": "닥터 덴트레이 원샷 가글 (배송형)",
+   "prize": "2만원 상당 원샷 가글 1병",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://sayview.co.kr/campaigns/10de3f9c-08ef-430e-be9b-acecb2c56014",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "선정되면 바로 참여 확정 · 블로그 1,500자·사진 15장+·사용 영상, 하관/입 주변 노출, AI 제작 사진·영상 금지(직접 촬영)",
+   "keys": [
+    "sayview:10de3f9c"
+   ],
+   "no": 94
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "세이뷰 체험단",
+   "title": "더미스랩 브라이트 포텐셜 크림 100ml (배송형)",
+   "prize": "브라이트 포텐셜 크림 100ml (판매가 55,000원)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "url": "https://sayview.co.kr/campaigns/c4dfbe57-ef0b-4de0-a0fc-3e28f5b56ac2",
+   "result": "대기",
+   "announcedAt": "2026-12-13",
+   "note": "선정되면 바로 참여 확정 · 블로그 후기(사진 5장 중심)",
+   "keys": [
+    "sayview:c4dfbe57"
+   ],
+   "no": 95
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "세이뷰 체험단",
+   "title": "황치즈 찹쌀누룽지 24g×30개 숏폼 체험단 (배송형)",
+   "prize": "황치즈군고구마맛 24g×30개 (12,900원 상당)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://sayview.co.kr/campaigns/c82f3d4b-3d81-4e3a-b6cb-5535c736bc12",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "선정되면 바로 참여 확정 · 인스타 릴스 세로 영상 선택",
+   "keys": [
+    "sayview:c82f3d4b"
+   ],
+   "no": 96
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "세이뷰 체험단",
+   "title": "PDRN·EGF·EXOSOME 트리플 마스크팩 5매입 (배송형)",
+   "prize": "본품 1박스(5매) + 포토리뷰 조건 충족 시 카페 모바일상품권 5,000원",
+   "deadline": "2027-01-04",
+   "deadlineTime": "",
+   "url": "https://sayview.co.kr/campaigns/787b4597-4c12-4583-8508-b3ec17246ce6",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "선정되면 바로 참여 확정 · 구글폼 양식 제출형(블로그 의무 없음), 100자 이상 후기",
+   "keys": [
+    "sayview:787b4597"
+   ],
+   "no": 97
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "세이뷰 체험단",
+   "title": "블랙서 A008 브레이드 레더 벨트 (배송형)",
+   "prize": "브레이드 레더 벨트 1개 (35,000원 상당)",
+   "deadline": "2027-01-08",
+   "deadlineTime": "",
+   "url": "https://sayview.co.kr/campaigns/d3caed88-4e96-41f6-97f8-61ee66575089",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "선정되면 바로 참여 확정 · 블로그 1,000자·사진 5장+·착용 사진, 6개월 유지",
+   "keys": [
+    "sayview:d3caed88"
+   ],
+   "no": 98
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "세이뷰 체험단",
+   "title": "블랙서 A011 빈티지 라운드 벨트 (배송형)",
+   "prize": "빈티지 라운드 벨트 1개 (22,000원 상당)",
+   "deadline": "2027-01-08",
+   "deadlineTime": "",
+   "url": "https://sayview.co.kr/campaigns/0b0e3f9c-2c18-43da-9b6d-913f996ecf82",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "선정되면 바로 참여 확정 · 블로그 1,000자·사진 5장+·착용 사진, 6개월 유지",
+   "keys": [
+    "sayview:0b0e3f9c"
+   ],
+   "no": 99
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "세이뷰 체험단",
+   "title": "블랙서 A005 레오파드 슬림 벨트 (배송형)",
+   "prize": "레오파드 슬림 벨트 1개 (18,000원 상당)",
+   "deadline": "2027-01-08",
+   "deadlineTime": "",
+   "url": "https://sayview.co.kr/campaigns/2d63e6af-d661-4252-b948-d8b59d278b82",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "선정되면 바로 참여 확정 · 블로그 1,000자·사진 5장+·착용 사진, 6개월 유지",
+   "keys": [
+    "sayview:2d63e6af"
+   ],
+   "no": 100
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "세이뷰 체험단",
+   "title": "블랙서 A003 아일렛 스터드 벨트 (배송형)",
+   "prize": "아일렛 스터드 벨트 1개 (22,000원 상당)",
+   "deadline": "2027-01-08",
+   "deadlineTime": "",
+   "url": "https://sayview.co.kr/campaigns/29627b78-3782-47e1-9a2a-11d271fc0d49",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "선정되면 바로 참여 확정 · 블로그 1,000자·사진 5장+·착용 사진, 6개월 유지",
+   "keys": [
+    "sayview:29627b78"
+   ],
+   "no": 101
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "세이뷰 체험단",
+   "title": "블랙서 A002 베이직 앤틱 라운드 벨트 (배송형)",
+   "prize": "베이직 앤틱 라운드 벨트 1개 (18,000원 상당)",
+   "deadline": "2027-01-08",
+   "deadlineTime": "",
+   "url": "https://sayview.co.kr/campaigns/9c7c3297-03f1-4cf6-9cab-c256ea9038a3",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "선정되면 바로 참여 확정 · 블로그 1,000자·사진 5장+·착용 사진, 6개월 유지",
+   "keys": [
+    "sayview:9c7c3297"
+   ],
+   "no": 102
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "세이뷰 체험단",
+   "title": "주문제작 캔버스 액자 (배송형)",
+   "prize": "40,000원 상당 맞춤 제작 캔버스아트 액자 1점",
+   "deadline": "2027-01-04",
+   "deadlineTime": "",
+   "url": "https://sayview.co.kr/campaigns/27745c2a-ee6b-4258-8a72-98c06e5aca2a",
+   "result": "대기",
+   "announcedAt": "2026-12-19",
+   "note": "선정되면 바로 참여 확정 · 블로그 1,000자·사진 5장+, 재참여 가능 · 당첨 시 넣을 사진 필요",
+   "keys": [
+    "sayview:27745c2a"
+   ],
+   "no": 103
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "세이뷰 체험단",
+   "title": "프리미엄 노르웨이 고등어살 5팩 (배송형)",
+   "prize": "노르웨이 고등어 160g×5팩 (20,900원 상당)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://sayview.co.kr/campaigns/686e65de-4de3-43dd-8ef6-654e4039cd1c",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "선정되면 바로 참여 확정 · 인스타 릴스 30초+ 세로 영상, 원고 사전 확인",
+   "keys": [
+    "sayview:686e65de"
+   ],
+   "no": 104
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "세이뷰 체험단",
+   "title": "전자책 체험단 (온라인·앱)",
+   "prize": "전자책 PDF 281P·엑셀 파일(다운로드형)",
+   "deadline": "2026-12-26",
+   "deadlineTime": "",
+   "url": "https://sayview.co.kr/campaigns/c3a9e067-6918-493d-a8a3-0e7feb7ad259",
+   "result": "대기",
+   "announcedAt": "2026-12-13",
+   "note": "선정되면 바로 참여 확정 · 블로그 1,000자·사진 5장+, 구매 링크 포함",
+   "keys": [
+    "sayview:c3a9e067"
+   ],
+   "no": 105
   }
  ]
 }
