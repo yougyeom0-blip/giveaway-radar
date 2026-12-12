@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 485,
+ "count": 486,
  "summary": {
-  "total": 485,
+  "total": 486,
   "won": 1,
   "lost": 11,
-  "wait": 473,
+  "wait": 474,
   "withAnnounce": 147,
   "announcePassed": 25
  },
@@ -1338,9 +1338,39 @@
   "title:현대모비스모비템12월영상시청소감댓글이벤트": {
    "result": "대기",
    "announcedAt": "2027-01-08"
+  },
+  "yt:7N-Y9rr2R-Q": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "url:youtube.com/watch?v=7N-Y9rr2R-Q": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:IBK기업은행KFOODUNIVERSEEP5김치편최애김치댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
   }
  },
  "entries": [
+  {
+   "no": 491,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[IBK기업은행] K-FOOD UNIVERSE EP.5 김치 편 최애 김치 댓글 이벤트",
+   "prize": "메가MGC커피 아메리카노 10명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=7N-Y9rr2R-Q",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "신규 구독+최애 김치(백김치) 이유 댓글 게시(@jangbagunirob 0초 전)",
+   "keys": [
+    "yt:7N-Y9rr2R-Q",
+    "url:youtube.com/watch?v=7N-Y9rr2R-Q",
+    "title:IBK기업은행KFOODUNIVERSEEP5김치편최애김치댓글이벤트"
+   ]
+  },
   {
    "no": 479,
    "appliedAt": "2026-12-13",
