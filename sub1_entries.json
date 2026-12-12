@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T15:20:00+09:00",
+ "generatedAt": "2026-12-12T14:30:00+09:00",
  "today": "2026-12-12",
- "source": "서브폰 1 장부",
- "count": 166,
+ "source": "서브폰 1 장부 186",
+ "count": 186,
  "summary": {
-  "total": 166,
+  "total": 186,
   "won": 0,
   "lost": 0,
-  "wait": 166,
-  "withAnnounce": 85,
+  "wait": 186,
+  "withAnnounce": 105,
   "announcePassed": 0
  },
  "byKey": {
@@ -309,6 +309,86 @@
   "naverform:EVOQBr2nXuE": {
    "result": "대기",
    "announcedAt": "2026-12-22"
+  },
+  "dinnerqueen:1688635": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "dinnerqueen:1685401": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "dinnerqueen:1685604": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "dinnerqueen:1685410": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "dinnerqueen:1660401": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "dinnerqueen:1684905": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "dinnerqueen:1688695": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "dinnerqueen:1688659": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "dinnerqueen:1693728": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "dinnerqueen:1671999": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "dinnerqueen:1685184": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "dinnerqueen:1685715": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "dinnerqueen:1688763": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "dinnerqueen:1681983": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "dinnerqueen:1688613": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "dinnerqueen:1684975": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "dinnerqueen:1685582": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "dinnerqueen:1693779": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "dinnerqueen:1685512": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "dinnerqueen:1685490": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
   }
  },
  "entries": [
@@ -3075,6 +3155,326 @@
    "keys": [
     "insta:DgwDUt8k6la",
     "naverform:EVOQBr2nXuE"
+   ]
+  },
+  {
+   "no": 167,
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[하미우-HiMiWoo] 한우 투뿔 실속모듬세트 0차",
+   "prize": "한우 투뿔 실속모듬 500g (89,000원 상당)",
+   "deadline": "2026-12-30",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1688635",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 리뷰(사진 15장+·영상 1개·배너·링크·800자↑·키워드) · 모집 10명/신청 1,774 · 신청마감 2026-12-14",
+   "keys": [
+    "dinnerqueen:1688635"
+   ]
+  },
+  {
+   "no": 168,
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[신다신] 신다신 오징어순대 0차",
+   "prize": "60년전통 속초 신다신 오징어순대 2마리",
+   "deadline": "2026-12-29",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1685401",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 리뷰(사진 15장+·영상 1개·배너·링크·800자↑·키워드) · 모집 10명/신청 1,463 · 신청마감 2026-12-13",
+   "keys": [
+    "dinnerqueen:1685401"
+   ]
+  },
+  {
+   "no": 169,
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[끝장만두] 김치콘치즈만두 0차",
+   "prize": "김치콘치즈만두 20개",
+   "deadline": "2026-12-29",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1685604",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 리뷰(사진 15장+·영상 1개·배너·링크·800자↑·키워드) · 모집 10명/신청 1,377 · 신청마감 2026-12-13",
+   "keys": [
+    "dinnerqueen:1685604"
+   ]
+  },
+  {
+   "no": 170,
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[가장맛있는만두] 가장맛있는만두 4종 0차",
+   "prize": "가장맛있는만두 4종(숯불고기·매운고추·진한김치·매운김치)",
+   "deadline": "2026-12-29",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1685410",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 리뷰(사진 15장+·영상 1개·배너·링크·800자↑·키워드) · 모집 10명/신청 1,324 · 신청마감 2026-12-13",
+   "keys": [
+    "dinnerqueen:1685410"
+   ]
+  },
+  {
+   "no": 171,
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[남도수산] 전복 3차",
+   "prize": "활전복 22~25미 내외 1kg(회·구이용)",
+   "deadline": "2026-12-29",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1660401",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 리뷰(사진 15장+·영상 1개·배너·링크·800자↑·키워드) · 모집 10명/신청 1,301 · 신청마감 2026-12-13",
+   "keys": [
+    "dinnerqueen:1660401"
+   ]
+  },
+  {
+   "no": 172,
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[한끼쉐이크] 포켓밀 단백질쉐이크 1차",
+   "prize": "한끼쉐이크 포켓밀 3종×3팩(총 9팩)",
+   "deadline": "2026-12-29",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1684905",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 리뷰(사진 15장+·영상 1개·배너·링크·800자↑·키워드) · 모집 20명/신청 1,162 · 신청마감 2026-12-13",
+   "keys": [
+    "dinnerqueen:1684905"
+   ]
+  },
+  {
+   "no": 173,
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[달구지한우] 한우 1++ 등심 0차",
+   "prize": "한우 1++ 등심 200g",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1688695",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 리뷰(사진 15장+·영상 1개·배너·링크·800자↑·키워드) · 모집 10명/신청 1,153 · 신청마감 2026-12-15",
+   "keys": [
+    "dinnerqueen:1688695"
+   ]
+  },
+  {
+   "no": 174,
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[호도원 호두과자] 호두과자 1차",
+   "prize": "천안 호두과자 선물세트 80알(30,000원)",
+   "deadline": "2026-12-30",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1688659",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 리뷰(사진 15장+·영상 1개·배너·링크·800자↑·키워드) · 모집 10명/신청 1,125 · 신청마감 2026-12-14",
+   "keys": [
+    "dinnerqueen:1688659"
+   ]
+  },
+  {
+   "no": 175,
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[농업회사법인(주)한빛] 설향딸기 0차",
+   "prize": "설향딸기 500g×1박스",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1693728",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 리뷰(사진 15장+·영상 1개·배너·링크·800자↑·키워드) · 모집 10명/신청 1,021 · 신청마감 2026-12-15",
+   "keys": [
+    "dinnerqueen:1693728"
+   ]
+  },
+  {
+   "no": 176,
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[푸드올로지] 콜레올로지 컷 다이어트 유산균 20차",
+   "prize": "콜레올로지 컷 다이어트 유산균 1box",
+   "deadline": "2026-12-29",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1671999",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 리뷰(사진 15장+·영상 1개·배너·링크·800자↑·키워드) · 모집 30명/신청 1,044 · 신청마감 2026-12-13",
+   "keys": [
+    "dinnerqueen:1671999"
+   ]
+  },
+  {
+   "no": 177,
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[부산집] 추어탕 밀키트 3팩 2차",
+   "prize": "추어탕 밀키트 3팩 체험권",
+   "deadline": "2026-12-30",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1685184",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 리뷰(사진 15장+·영상 1개·배너·링크·800자↑·키워드) · 모집 10명/신청 990 · 신청마감 2026-12-14",
+   "keys": [
+    "dinnerqueen:1685184"
+   ]
+  },
+  {
+   "no": 178,
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[꾸로토마토] 완숙 토마토 0차",
+   "prize": "무농약 완숙 토마토 5kg(38,000원)",
+   "deadline": "2026-12-30",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1685715",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 리뷰(사진 15장+·영상 1개·배너·링크·800자↑·키워드) · 모집 10명/신청 986 · 신청마감 2026-12-14",
+   "keys": [
+    "dinnerqueen:1685715"
+   ]
+  },
+  {
+   "no": 179,
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[부자호두] 호두과자 0차",
+   "prize": "수제 호두과자 팥 24알(23,000원)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1688763",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 리뷰(사진 15장+·영상 1개·배너·링크·800자↑·키워드) · 모집 10명/신청 910 · 신청마감 2026-12-15",
+   "keys": [
+    "dinnerqueen:1688763"
+   ]
+  },
+  {
+   "no": 180,
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[대전F&B] 산타마을 맥주 세트 11차",
+   "prize": "산타마을 수제맥주 500ml 4종+김스낵+마그넷오프너",
+   "deadline": "2026-12-30",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1681983",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 리뷰(사진 15장+·영상 1개·배너·링크·800자↑·키워드) · 모집 10명/신청 891 · 신청마감 2026-12-14",
+   "keys": [
+    "dinnerqueen:1681983"
+   ]
+  },
+  {
+   "no": 181,
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[공방호두] 호두파이 0차",
+   "prize": "수제 호두파이 한판(29,500원)",
+   "deadline": "2026-12-30",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1688613",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 리뷰(사진 15장+·영상 1개·배너·링크·800자↑·키워드) · 모집 10명/신청 872 · 신청마감 2026-12-14",
+   "keys": [
+    "dinnerqueen:1688613"
+   ]
+  },
+  {
+   "no": 182,
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[페렐로코리아] 엑스트라버진 올리브오일 15차",
+   "prize": "올리브 350g+엑스트라버진 올리브오일 250ml(2종 중 랜덤)",
+   "deadline": "2026-12-29",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1684975",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 리뷰(사진 15장+·영상 1개·배너·링크·800자↑·키워드) · 모집 10명/신청 805 · 신청마감 2026-12-13",
+   "keys": [
+    "dinnerqueen:1684975"
+   ]
+  },
+  {
+   "no": 183,
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[고집식품] 영주 한우 사골 곰탕 5차",
+   "prize": "영주 한우 사골 곰탕 500g×2팩",
+   "deadline": "2026-12-30",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1685582",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 리뷰(사진 15장+·영상 1개·배너·링크·800자↑·키워드) · 모집 10명/신청 802 · 신청마감 2026-12-14",
+   "keys": [
+    "dinnerqueen:1685582"
+   ]
+  },
+  {
+   "no": 184,
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[바인 스토어] 설향딸기 0차",
+   "prize": "설향딸기 500g 1팩",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1693779",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 리뷰(사진 15장+·영상 1개·배너·링크·800자↑·키워드) · 모집 10명/신청 763 · 신청마감 2026-12-15",
+   "keys": [
+    "dinnerqueen:1693779"
+   ]
+  },
+  {
+   "no": 185,
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[오늘의 햇푸드-해햇] 완숙 토마토 0차",
+   "prize": "국내산 완숙 찰 토마토 중과(12,900원)",
+   "deadline": "2026-12-29",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1685512",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 리뷰(사진 15장+·영상 1개·배너·링크·800자↑·키워드) · 모집 10명/신청 753 · 신청마감 2026-12-13",
+   "keys": [
+    "dinnerqueen:1685512"
+   ]
+  },
+  {
+   "no": 186,
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[새빛농장] 완숙 찰토마토 0차",
+   "prize": "유럽종 완숙 찰토마토 2.5kg(12,900원)",
+   "deadline": "2026-12-29",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1685490",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 리뷰(사진 15장+·영상 1개·배너·링크·800자↑·키워드) · 모집 10명/신청 724 · 신청마감 2026-12-13",
+   "keys": [
+    "dinnerqueen:1685490"
    ]
   }
  ]
