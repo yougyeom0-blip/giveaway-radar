@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T15:05:00+09:00",
+ "generatedAt": "2026-12-12T14:10:01+09:00",
  "today": "2026-12-12",
  "source": "서브폰 2 장부",
- "count": 415,
+ "count": 419,
  "summary": {
-  "total": 415,
+  "total": 419,
   "won": 0,
   "lost": 0,
-  "wait": 415,
-  "withAnnounce": 253,
+  "wait": 419,
+  "withAnnounce": 254,
   "announcePassed": 0
  },
  "byKey": {
@@ -1015,7 +1015,47 @@
   "title:크리스마스어드벤트캘린더": 414,
   "insta:DgrhlmAoZFo": 415,
   "url:www.instagram.com/p/dgrhlmaozfo": 415,
-  "title:아웃백여의도IFC몰점SPECIALGOODS": 415
+  "title:아웃백여의도IFC몰점SPECIALGOODS": 415,
+  "gform:Gxx5YJZ2kZ6cgCncA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:forms.gle/Gxx5YJZ2kZ6cgCncA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:[사이언스올]2026사이언스올새해인사말어드벤트EVENT": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:D1AUxGjLdeP": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:form.naver.com/response/D1AUxGjLdeP": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:청소년활동온라인참여이벤트(12월)": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:yangcheon.go.kr/site/yangcheon/ex/poll/PollListF.do": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "ytpost:UgkxOoZ3XXPJuJ7EEVm5sfmmHoQndys9giIh": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "url:youtube.com/post/UgkxOoZ3XXPJuJ7EEVm5sfmmHoQndys9giIh": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:웹툰수상작응원댓글남기고커피쿠폰받자이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  }
  },
  "entries": [
   {
@@ -8259,6 +8299,77 @@
     "insta:DgrhlmAoZFo",
     "url:www.instagram.com/p/dgrhlmaozfo",
     "title:아웃백여의도IFC몰점SPECIALGOODS"
+   ]
+  },
+  {
+   "no": 416,
+   "appliedAt": "2026-12-12",
+   "title": "[사이언스올] 2026 사이언스올 새해 인사말 어드벤트 EVENT",
+   "prize": "투썸플레이스 떠먹는 아박+아메리카노R 기프티콘 (100명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://forms.gle/Gxx5YJZ2kZ6cgCncA",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구글폼 제출 완료 - 응답이 기록되었습니다(2026-12-12)",
+   "keys": [
+    "gform:Gxx5YJZ2kZ6cgCncA",
+    "url:forms.gle/Gxx5YJZ2kZ6cgCncA",
+    "title:[사이언스올]2026사이언스올새해인사말어드벤트EVENT"
+   ]
+  },
+  {
+   "no": 417,
+   "appliedAt": "2026-12-12",
+   "title": "청소년활동 온라인 참여 이벤트(12월)",
+   "prize": "편의점 상품권 5,000원 (20명 추첨)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/D1AUxGjLdeP",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼 비로그인 제출 완료 - 답변이 제출되었습니다(2026-12-12)",
+   "keys": [
+    "naverform:D1AUxGjLdeP",
+    "url:form.naver.com/response/D1AUxGjLdeP",
+    "title:청소년활동온라인참여이벤트(12월)"
+   ]
+  },
+  {
+   "no": 418,
+   "appliedAt": "2026-12-12",
+   "title": "2026년 양천구를 빛낸 10대 뉴스를 뽑아주세요",
+   "prize": "모바일 상품권 (200명 무작위)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://yangcheon.go.kr/site/yangcheon/ex/poll/PollListF.do",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "양천구 설문 제출 완료 - 정상 처리 되었습니다(2026-12-12)",
+   "keys": [
+    "url:yangcheon.go.kr/site/yangcheon/ex/poll/PollListF.do",
+    "title:2026년양천구를빛낸10대뉴스를뽑아주세요"
+   ]
+  },
+  {
+   "no": 419,
+   "appliedAt": "2026-12-12",
+   "title": "웹툰 수상작 응원댓글 남기고 커피쿠폰 받자 이벤트",
+   "prize": "아메리카노 커피 쿠폰 (20명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/post/UgkxOoZ3XXPJuJ7EEVm5sfmmHoQndys9giIh",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "유튜브 커뮤니티 게시물에 응원 댓글(게임세상) + 구글폼 제출 완료(2026-12-12)",
+   "keys": [
+    "ytpost:UgkxOoZ3XXPJuJ7EEVm5sfmmHoQndys9giIh",
+    "url:youtube.com/post/UgkxOoZ3XXPJuJ7EEVm5sfmmHoQndys9giIh",
+    "title:웹툰수상작응원댓글남기고커피쿠폰받자이벤트"
    ]
   }
  ]
