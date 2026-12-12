@@ -8,7 +8,7 @@
     "won": 0,
     "lost": 0,
     "wait": 232,
-    "withAnnounce": 130,
+    "withAnnounce": 128,
     "announcePassed": 0
   },
   "byKey": {
@@ -4160,8 +4160,8 @@
       "deadlineTime": "",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform",
       "result": "대기",
-      "announcedAt": "2026-12-16",
-      "note": "유튜브(NATV 국회방송) 구독 유지 상태에서 Shorts 이벤트 게시물(KFPNSkuFnIk)에 응원 댓글 작성(@가가후), 구독·댓글 인증샷 2장 제출. TIP2로 국회방송 인스타그램(@natv_korea) 팔로우 인증샷도 함께 제출. '응답이 기록되었습니다' 확인",
+      "announcedAt": "",
+      "note": "유튜브(NATV 국회방송) 구독 유지 상태에서 Shorts 이벤트 게시물(KFPNSkuFnIk)에 응원 댓글 작성(@가가후), 구독·댓글 인증샷 2장 제출. TIP2로 국회방송 인스타그램(@natv_korea) 팔로우 인증샷도 함께 제출. '응답이 기록되었습니다' 확인 (당첨자 발표일 원문 미확인)",
       "keys": [
         "gform:1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA",
         "url:youtube.com/shorts/KFPNSkuFnIk"
@@ -4194,8 +4194,8 @@
       "deadlineTime": "",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSd0HvHgwRu3baZ2mjM_emIQsKfBFpQwhcIdKWqokzTOAxkkAg/viewform",
       "result": "대기",
-      "announcedAt": "2026-12-22",
-      "note": "인스타(@seouldementia) 기존 팔로우 확인, 이벤트 게시물(Dfoba55A7Ne)에 '응모완료' 댓글 작성(@jamesgyeom). 퀴즈 ①치매안심 위탁자금 서비스 정답, 성별·연령·만족도 5점·의향 5점·인식변화 4점·주관식 작성, 휴대폰·동의 후 '응답이 기록되었습니다' 확인",
+      "announcedAt": "",
+      "note": "인스타(@seouldementia) 기존 팔로우 확인, 이벤트 게시물(Dfoba55A7Ne)에 '응모완료' 댓글 작성(@jamesgyeom). 퀴즈 ①치매안심 위탁자금 서비스 정답, 성별·연령·만족도 5점·의향 5점·인식변화 4점·주관식 작성, 휴대폰·동의 후 '응답이 기록되었습니다' 확인 (당첨자 발표일 원문 미확인)",
       "keys": [
         "gform:1FAIpQLSd0HvHgwRu3baZ2mjM_emIQsKfBFpQwhcIdKWqokzTOAxkkAg",
         "insta:Dfoba55A7Ne"
