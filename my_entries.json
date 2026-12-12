@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 486,
+ "count": 490,
  "summary": {
-  "total": 486,
+  "total": 490,
   "won": 1,
   "lost": 11,
-  "wait": 474,
+  "wait": 478,
   "withAnnounce": 147,
   "announcePassed": 25
  },
@@ -1353,6 +1353,78 @@
   }
  },
  "entries": [
+  {
+   "no": 492,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[하츠] 하츠가 차린 선물 한 상 (유튜브 구독 이벤트)",
+   "prize": "하츠 포미바 스팀청소기 3명·하츠 빈앤홈 커피머신 3명·신세계상품권 5천원권 94명 (총 100명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "23:59",
+   "url": "https://www.youtube.com/watch?v=QLeHhbxQnGs",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "신규 구독(구독중)+채널 구독중 화면 캡처 업로드 후 구글폼 제출 완료(@jangbagunirob)",
+   "keys": [
+    "yt:QLeHhbxQnGs",
+    "url:youtube.com/watch?v=QLeHhbxQnGs",
+    "title:하츠하츠가차린선물한상하츠유튜브구독이벤트"
+   ]
+  },
+  {
+   "no": 493,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[시흥시] 2026 시흥 해로·토로 크리스마스 팔로우 이벤트",
+   "prize": "메가커피 루돌프 치아바타 썰매 세트 (70명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgwltFyj9NL/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@siheungcity 신규 팔로우+게시물 5개 좋아요(1907→1908 외 4건)+명단 등록 완료 댓글(1741→1742, @yougyeom0)",
+   "keys": [
+    "ig:DgwltFyj9NL",
+    "url:instagram.com/p/DgwltFyj9NL",
+    "title:시흥시2026시흥해로토로크리스마스팔로우이벤트"
+   ]
+  },
+  {
+   "no": 494,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[NH농협상호금융] NH지갑참견 EP.02 월급날 기다려지는 이유 댓글 이벤트",
+   "prize": "투썸플레이스 아메리카노 R (100명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=M6s9-oB1Tqo",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "신규 구독+좋아요(731→732)+댓글 게시(@jangbagunirob 0초 전)",
+   "keys": [
+    "yt:M6s9-oB1Tqo",
+    "url:youtube.com/watch?v=M6s9-oB1Tqo",
+    "title:NH농협상호금융NH지갑참견EP02월급날기다려지는이유댓글이벤트"
+   ]
+  },
+  {
+   "no": 495,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[교보문고] 교보 낭독 시리즈 『레베카』 시청 소감 이벤트",
+   "prize": "뮤지컬 〈레베카〉 S석 관람권 (10명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=MdpKv1Ubxq4",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "신규 구독(구독중)+좋아요(438→439)+감상 댓글 게시(@jangbagunirob 0초 전)",
+   "keys": [
+    "yt:MdpKv1Ubxq4",
+    "url:youtube.com/watch?v=MdpKv1Ubxq4",
+    "title:교보문고교보낭독시리즈레베카시청소감이벤트"
+   ]
+  },
   {
    "no": 491,
    "appliedAt": "2026-12-13",
