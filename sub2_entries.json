@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13T05:35:00+09:00",
+ "generatedAt": "2026-12-13T06:15:00+09:00",
  "today": "2026-12-13",
  "source": "서브폰 2 장부",
- "count": 465,
+ "count": 473,
  "summary": {
   "total": 465,
   "won": 0,
@@ -1119,7 +1119,23 @@
   "url:www.youtube.com/watch?v=riiRT4_cXTk": 1,
   "title:평창그린톡톡6행시이벤트": 1,
   "url:www.youtube.com/watch?v=ovm0kY4mDGM": 1,
-  "title:2027기후부예산어디에쓰일까돈기부여ep2예산편감상평": 1
+  "title:2027기후부예산어디에쓰일까돈기부여ep2예산편감상평": 1,
+  "url:www.youtube.com/watch?v=Sl2gUrQaTY0": 466,
+  "title:몽슈x두근두근타운겨울업데이트굿즈이벤트": 466,
+  "url:www.youtube.com/watch?v=WI_Ieknmqo8": 467,
+  "title:채리어10만구독자기념구독자선물이벤트": 467,
+  "url:www.youtube.com/watch?v=zaIf2RiLZok": 468,
+  "title:용산공원용플루언서2편댓글이벤트": 468,
+  "url:www.youtube.com/post/Ugkx6WdnY4iTUOqwkwpr0pmtFQfsnNZHcjVl": 469,
+  "title:중소벤처기업부재도전온더블럭1화댓글이벤트": 469,
+  "url:www.youtube.com/watch?v=yOGg-SE6SDU": 470,
+  "title:넴지mnemholidaylookbook구독자이벤트": 470,
+  "url:www.youtube.com/watch?v=6jwgctvqdfE": 471,
+  "title:코숏메틱그루민12월올영세일추천템이벤트": 471,
+  "url:www.youtube.com/watch?v=llsnLbvbupY": 472,
+  "title:북치bookchivarovm108he유니버스구독자이벤트": 472,
+  "url:www.youtube.com/watch?v=0lLJDB7AeLs": 473,
+  "title:자울스튜디오velvetairva2a무료나눔구독자이벤트": 473
  },
  "entries": [
   {
@@ -9219,6 +9235,142 @@
    "keys": [
     "url:www.youtube.com/watch?v=ovm0kY4mDGM",
     "title:2027기후부예산어디에쓰일까돈기부여ep2예산편감상평"
+   ]
+  },
+  {
+   "no": 466,
+   "appliedAt": "2026-12-13",
+   "title": "몽슈X두근두근타운 겨울 업데이트 굿즈 이벤트",
+   "prize": "두근두근타운 굿즈(양산+인형세트 등) 총 7명",
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=Sl2gUrQaTY0",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "구독+좋아요+댓글 게시(@gamethreesang) + 구글폼(forms.gle/SAXemzdkEF1TKqyt8) 제출 확인. 굿즈 희망: 블랑코 인형+고양이 가챠(2명)",
+   "keys": [
+    "url:www.youtube.com/watch?v=Sl2gUrQaTY0",
+    "title:몽슈x두근두근타운겨울업데이트굿즈이벤트"
+   ]
+  },
+  {
+   "no": 467,
+   "appliedAt": "2026-12-13",
+   "title": "채리어 10만 구독자 기념 구독자 선물 이벤트",
+   "prize": "밤켈 캐리어 2명 + 백팩 2명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=WI_Ieknmqo8",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "축하+밤켈 캐리어 키워드 포함 댓글 게시(@gamethreesang) + 구글폼(forms.gle/5LYopHXpgW4c7L6s8) 제출 확인",
+   "keys": [
+    "url:www.youtube.com/watch?v=WI_Ieknmqo8",
+    "title:채리어10만구독자기념구독자선물이벤트"
+   ]
+  },
+  {
+   "no": 468,
+   "appliedAt": "2026-12-13",
+   "title": "용산공원 용플루언서 2편 댓글 이벤트",
+   "prize": "네이버페이 포인트 5천원권 (20명)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=zaIf2RiLZok",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "빙하기 가고 싶은 공간·이유 댓글 게시 확인(@gamethreesang). 폼 없음",
+   "keys": [
+    "url:www.youtube.com/watch?v=zaIf2RiLZok",
+    "title:용산공원용플루언서2편댓글이벤트"
+   ]
+  },
+  {
+   "no": 469,
+   "appliedAt": "2026-12-13",
+   "title": "중소벤처기업부 「재도전 온더블럭」1화 댓글 이벤트",
+   "prize": "투썸플레이스 아메리카노 기프티콘 (20명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/post/Ugkx6WdnY4iTUOqwkwpr0pmtFQfsnNZHcjVl",
+   "result": "대기",
+   "announcedAt": "2026-12-30",
+   "note": "재도전 사연 댓글 게시(@gamethreesang) + 구글폼(forms.gle/h9AKbCi1mTTUYcps8)에 구독·댓글 인증샷 첨부 제출 확인",
+   "keys": [
+    "url:www.youtube.com/post/Ugkx6WdnY4iTUOqwkwpr0pmtFQfsnNZHcjVl",
+    "title:중소벤처기업부재도전온더블럭1화댓글이벤트"
+   ]
+  },
+  {
+   "no": 470,
+   "appliedAt": "2026-12-13",
+   "title": "넴지 MNEM HOLIDAY LOOKBOOK 구독자 이벤트",
+   "prize": "이오담 ROSE FUR CHOKER",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=yOGg-SE6SDU",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독+좋아요+감상평 댓글 게시 확인(@gamethreesang). 폼 없음",
+   "keys": [
+    "url:www.youtube.com/watch?v=yOGg-SE6SDU",
+    "title:넴지mnemholidaylookbook구독자이벤트"
+   ]
+  },
+  {
+   "no": 471,
+   "appliedAt": "2026-12-13",
+   "title": "코숏메틱 그루민 12월 올영세일 추천템 이벤트",
+   "prize": "영상 속 랜덤 제품 (3명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=6jwgctvqdfE",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독자 이벤트, 감상평 댓글 게시 확인(@gamethreesang). 폼 없음",
+   "keys": [
+    "url:www.youtube.com/watch?v=6jwgctvqdfE",
+    "title:코숏메틱그루민12월올영세일추천템이벤트"
+   ]
+  },
+  {
+   "no": 472,
+   "appliedAt": "2026-12-13",
+   "title": "북치 bookchi VARO VM108 HE 유니버스 구독자 이벤트",
+   "prize": "VARO VM108 HE 유니버스 키보드 1대",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=llsnLbvbupY",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "[VARO좋아요] 포함 감상평 댓글 게시 확인(@gamethreesang). 폼 없음",
+   "keys": [
+    "url:www.youtube.com/watch?v=llsnLbvbupY",
+    "title:북치bookchivarovm108he유니버스구독자이벤트"
+   ]
+  },
+  {
+   "no": 473,
+   "appliedAt": "2026-12-13",
+   "title": "자울 스튜디오 VelvetAir VA-2A 무료 나눔 구독자 이벤트",
+   "prize": "VelvetAir VA-2A 플러그인",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=0lLJDB7AeLs",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "감상평 댓글 게시 확인(@gamethreesang). 폼 없음",
+   "keys": [
+    "url:www.youtube.com/watch?v=0lLJDB7AeLs",
+    "title:자울스튜디오velvetairva2a무료나눔구독자이벤트"
    ]
   }
  ]
