@@ -2,13 +2,13 @@
  "generatedAt": "2026-12-12T15:05:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 2 장부",
- "count": 427,
+ "count": 428,
  "summary": {
-  "total": 427,
+  "total": 428,
   "won": 0,
   "lost": 0,
-  "wait": 427,
-  "withAnnounce": 258,
+  "wait": 428,
+  "withAnnounce": 259,
   "announcePassed": 0
  },
  "byKey": {
@@ -1067,7 +1067,8 @@
   "title:국민추천제홍보문구만들기이벤트": 426,
   "naverform:AfJ4VwFUBhq": 427,
   "url:https://form.naver.com/response/afj4vwfubhq": 427,
-  "title:국가해양환경온라인교육센터플랫폼이용만족도및교육과정설문조사이벤트": 427
+  "title:국가해양환경온라인교육센터플랫폼이용만족도및교육과정설문조사이벤트": 427,
+  "title:2026년장애통계데이터포털이용자만족도및의견조사": 428
  },
  "entries": [
   {
@@ -8522,6 +8523,22 @@
     "naverform:AfJ4VwFUBhq",
     "url:https://form.naver.com/response/afj4vwfubhq",
     "title:국가해양환경온라인교육센터플랫폼이용만족도및교육과정설문조사이벤트"
+   ]
+  },
+  {
+   "no": 428,
+   "appliedAt": "2026-12-12",
+   "title": "장애통계데이터포털 이용자 만족도 및 의견 조사 (한국장애인개발원)",
+   "prize": "모바일 상품권 100명 추첨",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/7",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "전체 문항 응답 후 제출 완료(설문응답 정상 처리 알림 확인). 당첨자 개별 문자 발송 안내",
+   "keys": [
+    "title:2026년장애통계데이터포털이용자만족도및의견조사"
    ]
   }
  ]
