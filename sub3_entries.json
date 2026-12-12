@@ -2,13 +2,13 @@
  "generatedAt": "2026-12-12T12:45:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 3 장부",
- "count": 160,
+ "count": 166,
  "summary": {
-  "total": 160,
+  "total": 166,
   "won": 0,
   "lost": 0,
-  "wait": 160,
-  "withAnnounce": 80,
+  "wait": 166,
+  "withAnnounce": 84,
   "announcePassed": 1
  },
  "byKey": {
@@ -571,6 +571,54 @@
    "announcedAt": ""
   },
   "title:AI정부서비스매칭테스트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgwrK9sBeDe": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:벨킨친구태그무선충전기": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "insta:DfY9l01hCrQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "title:백조씽크깜뽀르테친구태그": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "insta:Dgv3a3-Io1H": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:KCC스위첸고마운사람태그": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:Df3uksFvHWi": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:기후약속소문내기": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "insta:DgY5DVMkgY3": {
+   "result": "대기",
+   "announcedAt": "2027-01-04"
+  },
+  "title:삼성물산취준생응원태그": {
+   "result": "대기",
+   "announcedAt": "2027-01-04"
+  },
+  "insta:DgduHfjpNg5": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:한성기업홈파티밸런스게임": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -3275,6 +3323,108 @@
     "smore:8Uy2HmTFsA",
     "title:AI정부서비스매칭테스트"
    ]
+  },
+  {
+   "no": 162,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "벨킨 코리아 '친구에게 알리고 무선충전기 타자' 이벤트",
+   "prize": "WIZ052 Qi2 25W 3in1 무선충전기 / BPD012 보조배터리 (총 8명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgwrK9sBeDe/",
+   "announcedAt": "2026-12-21",
+   "note": "캡션 확인: @belkinkr 팔로우 + 게시물 좋아요 + 댓글에 친구 태그(1명 이상) + (@belkinkr·@belkin 태그). 광고를 봤다는 경험 서술은 하지 않고 선물 고민 맥락으로 댓글. 팔로우(팔로잉 확인), 좋아요(283→284), 댓글 등록 '지금' 확인(144→145). 태그 @jamesgyeom @bigcutyj",
+   "keys": [
+    "insta:DgwrK9sBeDe",
+    "title:벨킨친구태그무선충전기"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 163,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "백조씽크 깜뽀르테 친구 태그 이벤트",
+   "prize": "투썸플레이스 1만원권 (50명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DfY9l01hCrQ/",
+   "announcedAt": "2026-12-23",
+   "note": "캡션 확인: 친구 태그 + 기대평 댓글(팔로우 조건 없음). 팔로우 없이 댓글만 등록 '지금' 확인(1063→1064). 태그 @juho_jang91 @jubi0514",
+   "keys": [
+    "insta:DfY9l01hCrQ",
+    "title:백조씽크깜뽀르테친구태그"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 164,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "KCC 스위첸 '고마운 사람 태그하고 배라쿠폰' 이벤트",
+   "prize": "배스킨라빈스 기프티콘 / 식음료 기프티콘 (인원 미공지)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgv3a3-Io1H/",
+   "announcedAt": "",
+   "note": "캡션 확인: @switzen_zip 팔로우 + 좋아요 + 2026년 고마운 사람 태그 + 한마디. 팔로우(팔로잉 확인), 좋아요, 댓글 등록 확인. 태그 @yougyeom0 @mychoinki_88",
+   "keys": [
+    "insta:Dgv3a3-Io1H",
+    "title:KCC스위첸고마운사람태그"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 165,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "기후에너지환경부 기후약속 '소문내기' 댓글 이벤트",
+   "prize": "편의점 모바일상품권 5천원권 (30명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Df3uksFvHWi/",
+   "announcedAt": "2026-12-17",
+   "note": "캡션 확인: 본 게시글에 나만의 기후행동 실천 약속 댓글 + 함께 실천할 친구 태그. 참여기간 11.18~12.13, 발표 12.17. 팔로우 조건 없어 하지 않음. 좋아요, 댓글 등록 '지금' 확인(968→969). 태그 @jamesgyeom @bigcutyj",
+   "keys": [
+    "insta:Df3uksFvHWi",
+    "title:기후약속소문내기"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 166,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "삼성물산 상사부문 '취준생을 응원해' 친구 태그 이벤트",
+   "prize": "교보문고 1만원권 10쌍 (총 20명)",
+   "deadline": "2027-01-03",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgY5DVMkgY3/",
+   "announcedAt": "2027-01-04",
+   "note": "캡션 확인: 좋아요+댓글에 친구 태그와 응원 한마디, 나와 태그한 친구 모두 @samsungcnt.trading 팔로우 필요(태그된 친구 팔로우는 우리가 정할 수 없음). 팔로우, 좋아요(599→600), 댓글 등록 확인(284→285). 태그 @jubi0514",
+   "keys": [
+    "insta:DgY5DVMkgY3",
+    "title:삼성물산취준생응원태그"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 167,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "한성기업 연말 홈파티 밸런스게임 친구 태그 이벤트",
+   "prize": "콤비부어스트 파티 330g*2 + 맛있는 전골어묵 270g (총 30명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgduHfjpNg5/",
+   "announcedAt": "",
+   "note": "캡션 확인: @hansung1963 팔로우+좋아요, 소시지 플래터/어묵탕 중 PICK 댓글, 함께 홈파티 할 친구 태그. 팔로우(팔로잉 확인), 좋아요(1311→1312), 댓글 등록 확인(1151→1152). 태그 @juho_jang91. 발표는 12월 3~4째주 개별 DM(날짜 미공지). 1인 1가구.",
+   "keys": [
+    "insta:DgduHfjpNg5",
+    "title:한성기업홈파티밸런스게임"
+   ],
+   "result": "대기"
   }
  ]
 }
