@@ -8,7 +8,7 @@
   "won": 0,
   "lost": 0,
   "wait": 91,
-  "withAnnounce": 30,
+  "withAnnounce": 27,
   "announcePassed": 0
  },
  "byKey": {
@@ -1658,8 +1658,8 @@
    "deadline": "2026-12-20",
    "url": "https://www.instagram.com/p/DgqxFiCEgy5/",
    "result": "대기",
-   "announcedAt": "2026-12-22",
-   "note": "@froebel_edu 팔로우·게시물 좋아요·올해 잘한 일/새해 목표 댓글 작성(댓글 수 598→599 확인)",
+   "announcedAt": "",
+   "note": "@froebel_edu 팔로우·게시물 좋아요·올해 잘한 일/새해 목표 댓글 작성(댓글 수 598→599 확인) · 당첨자 발표일은 게시물에서 확인 못 함",
    "keys": [
     "insta:DgqxFiCEgy5"
    ],
@@ -1690,8 +1690,8 @@
    "deadlineTime": "23:59",
    "url": "https://forms.gle/jsUQuu1idkzYGz3A8",
    "result": "대기",
-   "announcedAt": "2026-12-28",
-   "note": "이름·연락처, 고민 유형 2개(종목 선택 막막함·장기 투자 부담), 궁금한 점 작성, 개인정보 동의 제출(\"응답이 기록되었습니다\" 확인)",
+   "announcedAt": "",
+   "note": "이름·연락처, 고민 유형 2개(종목 선택 막막함·장기 투자 부담), 궁금한 점 작성, 개인정보 동의 제출(\"응답이 기록되었습니다\" 확인) · 당첨자 발표일은 게시물에서 확인 못 함",
    "keys": [
     "gform:1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw",
     "url:timeetf.co.kr/board/board.php?bbsid=event&idx=5"
@@ -1707,8 +1707,8 @@
    "deadlineTime": "23:59",
    "url": "https://www.instagram.com/p/DgYqkUNE-EP/",
    "result": "대기",
-   "announcedAt": "2026-12-16",
-   "note": "@cnctf_official 팔로우·게시물 좋아요·퀴즈 정답 댓글(1번 3/2번 1/3번 김창룡) 기존 작성분 유지, 댓글·팔로우 캡처 첨부해 구글폼 제출(\"응답이 기록되었습니다\" 확인)",
+   "announcedAt": "",
+   "note": "@cnctf_official 팔로우·게시물 좋아요·퀴즈 정답 댓글(1번 3/2번 1/3번 김창룡) 기존 작성분 유지, 댓글·팔로우 캡처 첨부해 구글폼 제출(\"응답이 기록되었습니다\" 확인) · 당첨자 발표일은 게시물에서 확인 못 함",
    "keys": [
     "insta:DgYqkUNE-EP",
     "gform:1FAIpQLSeUjEWHjgZ9mgw8Zy11tWxgKiibSxTw4kj0JCN8HA_VuwdPdw"
