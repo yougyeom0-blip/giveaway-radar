@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 426,
+ "count": 428,
  "summary": {
-  "total": 426,
+  "total": 428,
   "won": 1,
   "lost": 11,
-  "wait": 414,
+  "wait": 416,
   "withAnnounce": 120,
   "announcePassed": 25
  },
@@ -1234,9 +1234,69 @@
   "title:해양수산부북극항로키워드댓글이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-21"
+  },
+  "insta:DgZSSkNn2S1": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "url:instagram.com/p/DgZSSkNn2S1": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:효성그룹겨울4택1댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "insta:DgYw2OCks7l": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "url:instagram.com/p/DgYw2OCks7l": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:프뢰벨큐비한국사출시키대평이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
   }
  },
  "entries": [
+  {
+   "no": 433,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "프뢰벨 <큐비 한국사> 출시 기대평 이벤트",
+   "prize": "카카오톡 선물하기 1만원권 (10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgYw2OCks7l/",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "기존 팔로잉 확인+좋아요(545→546)+기대평 댓글 (531→532)",
+   "keys": [
+    "insta:DgYw2OCks7l",
+    "url:instagram.com/p/DgYw2OCks7l",
+    "title:프뢰벨큐비한국사출시키대평이벤트"
+   ]
+  },
+  {
+   "no": 432,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "효성그룹 겨울 4택1 댓글 이벤트",
+   "prize": "배달의민족 1만원권(5명)·컴포즈커피 5천원권(10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgZSSkNn2S1/",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "@hyosung.group_official 팔로우+3번(겨울 니트) 이유 댓글+@mychoinki_88 태그 (1932→1933)",
+   "keys": [
+    "insta:DgZSSkNn2S1",
+    "url:instagram.com/p/DgZSSkNn2S1",
+    "title:효성그룹겨울4택1댓글이벤트"
+   ]
+  },
   {
    "no": 431,
    "appliedAt": "2026-12-12",
