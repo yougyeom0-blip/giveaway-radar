@@ -49,6 +49,15 @@
 * 트라이레픽(tryrepick.com)은 이용약관 제4조가 '회사의 사전 동의 없이 … 크롤링,
   자동화 수집'을 금지하고, 리뷰에브리띵(revieweverything.kr)은 약관 제8조·운영정책
   제2조가 사전 동의 없는 자동화 수집을 금지하므로 둘 다 소스에서 제외한다.
+* 모아픽(moapick24.com)은 2026-12-12부터 Cloudflare 가 이 실행 환경을 403 으로 막아
+  수집에 실패한다(브라우저로는 열림 — 국내 출발지). 되돌아오면 그대로 다시 돈다.
+* 뽐뿌(ppomppu.co.kr) 이벤트게시판은 robots.txt 가 /zboard/ 를 허용하지만 서버가
+  이 환경의 요청에 200 + 빈 본문(Content-Length: 0)만 돌려줘 수집할 수 없다
+  (첫 요청 302 → pp_ck 쿠키 → 이후 빈 응답). 실제 브라우저로는 정상 열람된다.
+* 슈퍼투데이(suto.co.kr)는 robots·푸터에서 수집을 금지하고 서버도 '접속 제한'으로
+  403 을 주므로 소스로 넣지 않는다.
+* 경품모아(mygiftmoa.com)는 Firebase(Firestore) 앱이라 공개 읽기는 되지만,
+  담긴 것은 자체 미니게임(rvent)·브랜드 이벤트 2건뿐이라 외부 응모 목록 소스가 아니다.
 """
 from __future__ import annotations
 
@@ -896,6 +905,10 @@ def clean_prize(raw: str) -> str:
 
 
 def src_moapick(today: date, fetch_pages: bool) -> list[Rec]:
+    # 2026-12-12 확인: moapick24.com 은 Cloudflare 가 이 실행 환경(미국 출발지)을
+    # 엣지에서 403 "Sorry, you have been blocked" 로 막는다. 브라우저(국내 출발지)로는
+    # llms-full.txt 가 열리므로 사이트 자체가 죽은 것은 아니지만, 헤더·리퍼러·쿠키를
+    # 바꿔도 서버 수집은 통하지 않아 소스는 실패로 남긴다(관리 화면에 실패로 표시됨).
     doc = http_get("https://moapick24.com/llms-full.txt", timeout=40)
     start = doc.find("## 5. 이벤트 전체 목록")
     body = doc[start:] if start >= 0 else doc
@@ -1006,6 +1019,15 @@ def src_eventhouse(today: date, fetch_pages: bool) -> list[Rec]:
     목록·경품·기간·응모방법은 공개지만, '응모 주소'(fgo.php)는 로그인으로 302 되므로
     공개 응모 링크를 줄 수 없다. 그래서 이 소스는 entry_url 없이 정보만 모으고,
     다른 소스와 제목이 겹치는 건에 경품·당첨인원·마감을 보강하는 데만 쓴다.
+
+    2026-12-12 확인: /site/index.php 가 /sites/index.php 로 302 되고 목록 마크업이
+    '<div class="list_row eh-news-row">' 로 바뀌어 위 정규식이 한 줄도 잡지 못한다(0건).
+    새 목록도 경품 칸이 '기프티콘' 같은 분류어만 남아 보강 가치가 낮고, 응모 링크
+    (fgo.php?fnum=…)는 여전히 /login/index.php 로 302 된다. 비회원(guest.php)도 403.
+    회원가입은 아이디·비밀번호·이름만 필수(휴대폰 본인인증·소셜 로그인 없음,
+    사이트가 가명 기재를 허용)이므로, 응모 링크까지 받으려면 계정을 만들어
+    로그인 세션으로 fgo.php 를 따라가는 방식이 필요하다(로그인 정보는 저장소에
+    남기면 안 되므로 vault 등 저장소 밖 보관이 전제).
     """
     out: list[Rec] = []
     cat_map = {"설문": "survey", "퀴즈": "quiz", "투표": "vote", "댓글": "comment",
