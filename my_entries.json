@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-12T12:40:00+09:00",
+ "generatedAt": "2026-12-12T13:35:00+09:00",
  "today": "2026-12-12",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 374,
+ "count": 382,
  "summary": {
-  "total": 374,
+  "total": 382,
   "won": 1,
   "lost": 8,
-  "wait": 365,
+  "wait": 373,
   "withAnnounce": 106,
   "announcePassed": 28
  },
@@ -921,6 +921,94 @@
   "title:식약처수입수산물위생약정쇼츠댓글이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-22"
+  },
+  "gform:1FAIpQLSemSDzY1GFbo3J_rYDMMdRBLZ3jE5WOVeQMsaG8Js6JY516Cw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:forms.gle/Gxx5YJZ2kZ6cgCncA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:사이언스올2026사이언스올새해인사말어드벤트event": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:forms.gle/y8seVd2prmHmaRTo9": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:지방시대위원회국민의견수렴설문조사이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:5KJcWLUo9M2": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026경영우수사례온라인시민투표": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:HZZM5lBWiuI": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026년청소년상상티t움퀴즈이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSeEYrrZ_2rwYu4po2arQzzebjNNelo8KTmN0jok4DdItQEhtg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:forms.gle/dHzG9Rn2CEpEG6dP7": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:파주출판문화정보산업단지기본계획수립및타당성조사설문조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:vKFNt9BtzK": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:naver.me/xCjJiGTp": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026년도전북온라인홍보채널만족도조사이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:ksure.or.kr/rh-kr/bbs/i-412/detail.do?ntt_sn=625141": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSd3CkHAF15cXCJpJHoiZnv_5OtU9_x4gH2U2SEu5aIR3cnFTg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:k-sight수출공급망지도오픈이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:F4WAPuqiNFq": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:korad.or.kr/korad/board/view.do?board_idx=1332752": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026년2차한국원자력환경공단누리집홈페이지만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -7296,6 +7384,148 @@
    "keys": [
     "naverform:JjrD6W0OeUR",
     "title:로봇랜드3백만번째고객감사"
+   ]
+  },
+  {
+   "no": 376,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "[사이언스올] 2026 사이언스올 새해 인사말 어드벤트 EVENT",
+   "prize": "[투썸플레이스] 떠먹는 아박+아메리카노R 기프티콘 (100명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSemSDzY1GFbo3J_rYDMMdRBLZ3jE5WOVeQMsaG8Js6JY516Cw/viewform",
+   "note": "구글폼 2페이지 — 개인정보 동의 후 퀴즈 ①별 ②무지개 선택 → 응답 기록(12:52)",
+   "keys": [
+    "gform:1FAIpQLSemSDzY1GFbo3J_rYDMMdRBLZ3jE5WOVeQMsaG8Js6JY516Cw",
+    "url:forms.gle/Gxx5YJZ2kZ6cgCncA",
+    "title:사이언스올2026사이언스올새해인사말어드벤트event"
+   ]
+  },
+  {
+   "no": 377,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "지방시대위원회 국민 의견 수렴 설문조사 이벤트",
+   "prize": "30만원 1명 / 10만원 3명 / 5만원 6명 / 네이버페이 5천원 10명 (12/20 마감)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw/viewform",
+   "note": "12페이지 — 남성·30대·부산울산경남·기타·일자리경제 / 주거·교통·일자리 의견 3건 작성 → 제출 완료(12:55)",
+   "keys": [
+    "gform:1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw",
+    "url:forms.gle/y8seVd2prmHmaRTo9",
+    "title:지방시대위원회국민의견수렴설문조사이벤트"
+   ]
+  },
+  {
+   "no": 378,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "2026 경영 우수사례 온라인 시민 투표 (대전시설관리공단)",
+   "prize": "모바일 기프티콘 (40명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://form.naver.com/response/5KJcWLUo9M2",
+   "note": "무로그인 네이버폼 — 우수사례 2건 선택 + 동의 → 제출(13:02)",
+   "keys": [
+    "naverform:5KJcWLUo9M2",
+    "title:2026경영우수사례온라인시민투표"
+   ]
+  },
+  {
+   "no": 379,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "2026년 청소년 상상티(T)움 퀴즈 이벤트",
+   "prize": "5,000원 상당 기프티콘 (40명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://form.naver.com/response/HZZM5lBWiuI",
+   "note": "무로그인 네이버폼 — 퀴즈 5문항(상상티움·Test·10개소·체험프로그램) + 인적사항 → 제출(13:05)",
+   "keys": [
+    "naverform:HZZM5lBWiuI",
+    "title:2026년청소년상상티t움퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 380,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "[파주출판문화정보산업단지 기본계획 수립 및 타당성조사] 설문조사",
+   "prize": "커피 쿠폰 선착순 (650명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeEYrrZ_2rwYu4po2arQzzebjNNelo8KTmN0jok4DdItQEhtg/viewform",
+   "note": "12페이지 설문 — 경남 진주 거주·일반 국민 응답 → 제출 완료(13:10)",
+   "keys": [
+    "gform:1FAIpQLSeEYrrZ_2rwYu4po2arQzzebjNNelo8KTmN0jok4DdItQEhtg",
+    "url:forms.gle/dHzG9Rn2CEpEG6dP7",
+    "title:파주출판문화정보산업단지기본계획수립및타당성조사설문조사"
+   ]
+  },
+  {
+   "no": 381,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "2026년도 전북 온라인 홍보 채널 만족도 조사 이벤트",
+   "prize": "투썸플레이스 1만원권 (100명 추첨)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://form.naver.com/response/vKFNt9BtzK",
+   "note": "무로그인 네이버폼 4페이지 — 채널 만족도·콘텐츠 선호 → 제출(13:16)",
+   "keys": [
+    "naverform:vKFNt9BtzK",
+    "url:naver.me/xCjJiGTp",
+    "title:2026년도전북온라인홍보채널만족도조사이벤트"
+   ]
+  },
+  {
+   "no": 382,
+   "appliedAt": "2026-12-12",
+   "platform": "자체사이트",
+   "title": "K-SIGHT '수출 공급망 지도' 오픈 이벤트 (한국무역보험공사)",
+   "prize": "커피 쿠폰 2만원 (50명 추첨)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-412/detail.do?ntt_sn=625141",
+   "note": "K-SIGHT 수출공급망지도에서 '화장품 제조업'→베트남 바이어 실제 조회 후 후기 폼 제출(13:24). 미션 수행형",
+   "keys": [
+    "url:ksure.or.kr/rh-kr/bbs/i-412/detail.do?ntt_sn=625141",
+    "gform:1FAIpQLSd3CkHAF15cXCJpJHoiZnv_5OtU9_x4gH2U2SEu5aIR3cnFTg",
+    "title:k-sight수출공급망지도오픈이벤트"
+   ]
+  },
+  {
+   "no": 383,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "2026년 2차 한국원자력환경공단 누리집(홈페이지) 만족도 조사",
+   "prize": "투썸플레이스 아메리카노 기프티콘 (100명 추첨)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://form.naver.com/response/F4WAPuqiNFq",
+   "note": "무로그인 네이버폼 3페이지 — 누리집 만족도 14문항 → 제출(13:29)",
+   "keys": [
+    "naverform:F4WAPuqiNFq",
+    "url:korad.or.kr/korad/board/view.do?board_idx=1332752",
+    "title:2026년2차한국원자력환경공단누리집홈페이지만족도조사"
    ]
   }
  ]
