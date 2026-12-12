@@ -2,13 +2,13 @@
  "generatedAt": "2026-12-12T13:40:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부",
- "count": 125,
+ "count": 146,
  "summary": {
-  "total": 125,
+  "total": 146,
   "won": 0,
   "lost": 0,
-  "wait": 125,
-  "withAnnounce": 50,
+  "wait": 146,
+  "withAnnounce": 71,
   "announcePassed": 0
  },
  "byKey": {
@@ -226,7 +226,28 @@
   "naverform:BFJcwyi3BmW": 119,
   "gform:1FAIpQLSfd1C9H_M4OdW8VG-vbbU8x9KqAgVFf-rjcPQkXvwAv7NmZwg": 120,
   "url:campaign.daum-kg.net/2026seoulnews/": 121,
-  "url:youtube.com/watch?v=8m-FPPKd8gg": 122
+  "url:youtube.com/watch?v=8m-FPPKd8gg": 122,
+  "dinnerqueen:1695126": 126,
+  "dinnerqueen:1697000": 127,
+  "dinnerqueen:1697017": 128,
+  "dinnerqueen:1697022": 129,
+  "dinnerqueen:1697025": 130,
+  "dinnerqueen:1683294": 131,
+  "dinnerqueen:1693864": 132,
+  "dinnerqueen:1693772": 133,
+  "dinnerqueen:1693765": 134,
+  "dinnerqueen:1693797": 135,
+  "dinnerqueen:1684962": 136,
+  "dinnerqueen:1681765": 137,
+  "dinnerqueen:1683307": 138,
+  "dinnerqueen:1695385": 139,
+  "dinnerqueen:1696890": 140,
+  "dinnerqueen:1696988": 141,
+  "dinnerqueen:1696689": 142,
+  "dinnerqueen:1696991": 143,
+  "dinnerqueen:1695523": 144,
+  "dinnerqueen:1695526": 145,
+  "dinnerqueen:1684842": 146
  },
  "entries": [
   {
@@ -2319,6 +2340,342 @@
     "nblog:kihfkorea/224512079766"
    ],
    "no": 125
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[스윗포유 남강농원] 딸기 0차",
+   "prize": "못난이꼬마딸기1kg / 1개",
+   "deadline": "2027-01-01",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1695126",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "블로그 리뷰(사진 15장+·영상 1개·스폰서 배너·필수 키워드, 180일 전체공개) · 모집 10명/신청 695 · 신청기간 26.12.10 – 26.12.16",
+   "keys": [
+    "dinnerqueen:1695126"
+   ],
+   "no": 126
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[감사랑] 영동 반건시 명절 선물세트 0차",
+   "prize": "1kg(16-20과) x 1개",
+   "deadline": "2027-01-02",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1697000",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "블로그 리뷰(사진 15장+·영상 1개·스폰서 배너·필수 키워드, 180일 전체공개) · 모집 10명/신청 520 · 신청기간 26.12.11 – 26.12.17",
+   "keys": [
+    "dinnerqueen:1697000"
+   ],
+   "no": 127
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[상주울음뚝곶감] 상주곶감 선물세트 0차",
+   "prize": "곶감 30~36과 1.2kg",
+   "deadline": "2027-01-02",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1697017",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "블로그 리뷰(사진 15장+·영상 1개·스폰서 배너·필수 키워드, 180일 전체공개) · 모집 10명/신청 477 · 신청기간 26.12.11 – 26.12.17",
+   "keys": [
+    "dinnerqueen:1697017"
+   ],
+   "no": 128
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[이지베지] 버섯 샤브샤브 밀키트 0차",
+   "prize": "1kg 1개 제공 <",
+   "deadline": "2027-01-02",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1697022",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "블로그 리뷰(사진 15장+·영상 1개·스폰서 배너·필수 키워드, 180일 전체공개) · 모집 10명/신청 395 · 신청기간 26.12.11 – 26.12.17",
+   "keys": [
+    "dinnerqueen:1697022"
+   ],
+   "no": 129
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[하몽드탐라-안젤로앤막스] 제주흑돼지 하몽 0차",
+   "prize": "제주흑돼지 하몽 40g",
+   "deadline": "2027-01-02",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1697025",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "블로그 리뷰(사진 15장+·영상 1개·스폰서 배너·필수 키워드, 180일 전체공개) · 모집 10명/신청 268 · 신청기간 26.12.11 – 26.12.17",
+   "keys": [
+    "dinnerqueen:1697025"
+   ],
+   "no": 130
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[미추추어탕] 추어탕 밀키트 8차",
+   "prize": "추어탕 밀키트 750g",
+   "deadline": "2027-01-02",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1683294",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "블로그 리뷰(사진 15장+·영상 1개·스폰서 배너·필수 키워드, 180일 전체공개) · 모집 10명/신청 431 · 신청기간 26.12.11 – 26.12.17",
+   "keys": [
+    "dinnerqueen:1683294"
+   ],
+   "no": 131
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[강원웨이브]오징어순대 0차",
+   "prize": "속초 중앙시장 오징어순대 2마리 300g 14,900원",
+   "deadline": "2027-01-01",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1693864",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "블로그 리뷰(사진 15장+·영상 1개·스폰서 배너·필수 키워드, 180일 전체공개) · 모집 10명/신청 985 · 신청기간 26.12.10 – 26.12.16",
+   "keys": [
+    "dinnerqueen:1693864"
+   ],
+   "no": 132
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[온샘] 바밤채소카레 30차",
+   "prize": "바밤채소카레 8개 (순한맛 4개, 매운맛 4개)",
+   "deadline": "2027-01-01",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1693772",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "블로그 리뷰(사진 15장+·영상 1개·스폰서 배너·필수 키워드, 180일 전체공개) · 모집 10명/신청 697 · 신청기간 26.12.10 – 26.12.16",
+   "keys": [
+    "dinnerqueen:1693772"
+   ],
+   "no": 133
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[이디야커피] 쌍화차 or 율무차 2차",
+   "prize": "쌍화차, 율무차 중 종류로만 랜덤 2PACK(20ea) 제공",
+   "deadline": "2027-01-01",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1693765",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "블로그 리뷰(사진 15장+·영상 1개·스폰서 배너·필수 키워드, 180일 전체공개) · 모집 30명/신청 585 · 신청기간 26.12.10 – 26.12.16",
+   "keys": [
+    "dinnerqueen:1693765"
+   ],
+   "no": 134
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[디앤피스피리츠] 하이랜드 파크 싱글몰트 위스키 54차",
+   "prize": "하이랜드 파크 12년 싱글몰트 위스키 700ml 40% 1병",
+   "deadline": "2027-01-01",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1693797",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "블로그 리뷰(사진 15장+·영상 1개·스폰서 배너·필수 키워드, 180일 전체공개) · 모집 10명/신청 589 · 신청기간 26.12.10 – 26.12.16",
+   "keys": [
+    "dinnerqueen:1693797"
+   ],
+   "no": 135
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[여수밤바다 F&B] 여수맥주+김스낵+오프너 13차",
+   "prize": "1) 여수밤바다 병맥주 세트 320mL 4종 1SET 2) 여수밤바다 김스낵 30g 1팩 *5종 중 랜덤 발송 3) 여수밤바다 마그넷오프너 65mm 1개 </div",
+   "deadline": "2027-01-02",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1684962",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "블로그 리뷰(사진 15장+·영상 1개·스폰서 배너·필수 키워드, 180일 전체공개) · 모집 10명/신청 285 · 신청기간 26.12.11 – 26.12.17",
+   "keys": [
+    "dinnerqueen:1684962"
+   ],
+   "no": 136
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[세다람쥐코리아] 마카다미아 22차",
+   "prize": "마카다미아 100g+160g (19,800원 상당)",
+   "deadline": "2027-01-01",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1681765",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "블로그 리뷰(사진 15장+·영상 1개·스폰서 배너·필수 키워드, 180일 전체공개) · 모집 20명/신청 472 · 신청기간 26.12.10 – 26.12.16",
+   "keys": [
+    "dinnerqueen:1681765"
+   ],
+   "no": 137
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[헬스헬퍼] 맥스컷 다이어트 핏 3.1 9차",
+   "prize": "맥스컷 다이어트 핏 3.1 (28포) 1개",
+   "deadline": "2027-01-02",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1683307",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "블로그 리뷰(사진 15장+·영상 1개·스폰서 배너·필수 키워드, 180일 전체공개) · 모집 50명/신청 292 · 신청기간 26.12.11 – 26.12.17",
+   "keys": [
+    "dinnerqueen:1683307"
+   ],
+   "no": 138
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[잘록] 비우다 스트롱 블루베리요거트맛 14차",
+   "prize": "잘록 비우다 스트롱 블루베리요거트맛 1박스 (6g × 20포)",
+   "deadline": "2027-01-02",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1695385",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "블로그 리뷰(사진 15장+·영상 1개·스폰서 배너·필수 키워드, 180일 전체공개) · 모집 10명/신청 243 · 신청기간 26.12.11 – 26.12.17",
+   "keys": [
+    "dinnerqueen:1695385"
+   ],
+   "no": 139
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[OBRU 오브루 그린루틴] 새싹보리 분말 스틱 0차",
+   "prize": "1개 (30포) 제공",
+   "deadline": "2027-01-02",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1696890",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "블로그 리뷰(사진 15장+·영상 1개·스폰서 배너·필수 키워드, 180일 전체공개) · 모집 10명/신청 245 · 신청기간 26.12.11 – 26.12.17",
+   "keys": [
+    "dinnerqueen:1696890"
+   ],
+   "no": 140
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[권선스파클] 생기석류 + 오미자감식초 농축베이스 0차",
+   "prize": "광야식품 500ml 생기석류 3개+오미자감식초 3개 농축베이스 500ml 21,510원 상당",
+   "deadline": "2027-01-02",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1696988",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "블로그 리뷰(사진 15장+·영상 1개·스폰서 배너·필수 키워드, 180일 전체공개) · 모집 10명/신청 251 · 신청기간 26.12.11 – 26.12.17",
+   "keys": [
+    "dinnerqueen:1696988"
+   ],
+   "no": 141
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[케이뉴트라] 데일리피니톨600 0차",
+   "prize": "20개 제공",
+   "deadline": "2027-01-02",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1696689",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "블로그 리뷰(사진 15장+·영상 1개·스폰서 배너·필수 키워드, 180일 전체공개) · 모집 10명/신청 197 · 신청기간 26.12.11 – 26.12.17",
+   "keys": [
+    "dinnerqueen:1696689"
+   ],
+   "no": 142
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[이레식품] 감식초  0차",
+   "prize": "감식초 900ml 14,800원 상당",
+   "deadline": "2027-01-02",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1696991",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "블로그 리뷰(사진 15장+·영상 1개·스폰서 배너·필수 키워드, 180일 전체공개) · 모집 10명/신청 183 · 신청기간 26.12.11 – 26.12.17",
+   "keys": [
+    "dinnerqueen:1696991"
+   ],
+   "no": 143
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[릴스][비타민마을] 알파CD 효소워터 보리차맛 5차",
+   "prize": "알파CD 효소워터 보리차맛 1박스",
+   "deadline": "2027-01-02",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1695523",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "인스타 릴스 리뷰(30~50초·직접 촬영/편집·자막 또는 나레이션·해시태그 #협찬 필수) · 모집 100명/신청 42 · 신청기간 26.12.11 – 26.12.17",
+   "keys": [
+    "dinnerqueen:1695523"
+   ],
+   "no": 144
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[릴스][비타민마을] 모노밀 올리브오일 & 대마종자유 1차",
+   "prize": "모노밀 올리브오일 & 대마종자유 2in1",
+   "deadline": "2027-01-02",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1695526",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "인스타 릴스 리뷰(30~50초·직접 촬영/편집·자막 또는 나레이션·해시태그 #협찬 필수) · 모집 200명/신청 75 · 신청기간 26.12.11 – 26.12.17",
+   "keys": [
+    "dinnerqueen:1695526"
+   ],
+   "no": 145
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
+   "title": "[릴스][요기고기] 예스미트 뼈없는 닭정육 17차",
+   "prize": "브라질산 뼈없는 닭정육, 2kg, 1팩",
+   "deadline": "2027-01-05",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1684842",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "인스타 릴스 리뷰(30~50초·직접 촬영/편집·자막 또는 나레이션·해시태그 #협찬 필수) · 모집 100명/신청 61 · 신청기간 26.12.12 – 26.12.20",
+   "keys": [
+    "dinnerqueen:1684842"
+   ],
+   "no": 146
   }
  ]
 }
