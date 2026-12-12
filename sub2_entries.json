@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-13T09:35:00+09:00",
+ "generatedAt": "2026-12-13T10:40:00+09:00",
  "today": "2026-12-13",
  "source": "서브폰 2 장부",
- "count": 490,
+ "count": 497,
  "summary": {
-  "total": 470,
+  "total": 477,
   "won": 0,
   "lost": 0,
-  "wait": 470,
-  "withAnnounce": 278,
+  "wait": 477,
+  "withAnnounce": 285,
   "announcePassed": 0
  },
  "byKey": {
@@ -423,7 +423,7 @@
   "gform:1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ": 1,
   "title:사학연금2026년도홍보성과측정종합설문조사": 1,
   "title:농어업·농어촌특별위원회2026sns만족도조사이벤트": 1,
-  "gform:1FAIpQLSfV1haRempnoo3J0KoejDvK6Tm0IzgmSLI4WcF9olbKWJr_ww": 1,
+  "gform:1FAIpQLSfV1haRempnoo3J0KoejDvK6Tm0IzgmSLI4WcF9olbKWJr_ww": 497,
   "title:울산광역시의회2026년sns만족도조사이벤트": 1,
   "gform:1FAIpQLSczZ-rsDWkVpACYHp8Cic_Y3is32XCq7D8zaDaFP7rAUsDgcQ": 1,
   "title:서울사료총서,최애도서찾기!투표이벤트": 1,
@@ -1168,7 +1168,21 @@
   "url:forms.gle/9fWQqPbSq4XvnoTz8": 489,
   "title:국가통합데이터플랫폼(원-윈도우)홈페이지만족도설문조사": 489,
   "url:www.grtc.co.kr/subway/poll/poll136": 490,
-  "title:2026년하반기홈페이지이용고객만족도조사": 490
+  "title:2026년하반기홈페이지이용고객만족도조사": 490,
+  "insta:DgooL8Tntjr": 491,
+  "title:followevent테르메덴": 491,
+  "insta:DgovEPED04F": 492,
+  "title:new퍼플박스출시이벤트": 492,
+  "insta:DgohnScP101": 493,
+  "title:겉옷은정했는데안에는뭘입지": 493,
+  "insta:DgbatsNErjR": 494,
+  "title:2026cdp기후변화대응2년연속리더십a획득": 494,
+  "insta:DgoJRBsh-GA": 495,
+  "title:틴티드미네랄데이스크린선크림": 495,
+  "insta:DgZ-5CWyVpI": 496,
+  "title:더스크베리출시초성퀴즈이벤트": 496,
+  "insta:Dgo1ziQD6aj": 497,
+  "title:2026울산광역시의회sns여러분들의의견을들려주세요": 497
  },
  "entries": [
   {
@@ -9693,6 +9707,126 @@
    "keys": [
     "url:www.grtc.co.kr/subway/poll/poll136",
     "title:2026년하반기홈페이지이용고객만족도조사"
+   ]
+  },
+  {
+   "no": 491,
+   "appliedAt": "2026-12-13",
+   "title": "FOLLOW EVENT | 테르메덴",
+   "prize": "파리바게뜨 실키롤케익 (10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgooL8Tntjr/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "좋아요+댓글 게시 확인(댓글 819→820). 팔로우 버튼은 누르지 않음(sub2 원칙). 댓글: 올해 고마운 사람 이야기, 문체 차별화",
+   "keys": [
+    "insta:DgooL8Tntjr",
+    "title:followevent테르메덴"
+   ]
+  },
+  {
+   "no": 492,
+   "appliedAt": "2026-12-13",
+   "title": "NEW 퍼플 박스 출시 이벤트",
+   "prize": "NEW 퍼플 박스 1개 (사이즈 랜덤)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgovEPED04F/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "좋아요+댓글 게시 확인(댓글 410→411). 개선 포인트 선택형 → 2번 21L 사이즈 고름. 팔로우 클릭 없음",
+   "keys": [
+    "insta:DgovEPED04F",
+    "title:new퍼플박스출시이벤트"
+   ]
+  },
+  {
+   "no": 493,
+   "appliedAt": "2026-12-13",
+   "title": "겉옷은 정했는데, 안에는 뭘 입지?",
+   "prize": "추첨 3명 캐시블렌드 플레인 스웨터",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgohnScP101/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "좋아요+댓글(③ 폴로 스웨터) 게시 확인(댓글 404→405). 폴햄 @polham_official 팔로우 요건은 클릭 없이 댓글만",
+   "keys": [
+    "insta:DgohnScP101",
+    "title:겉옷은정했는데안에는뭘입지"
+   ]
+  },
+  {
+   "no": 494,
+   "appliedAt": "2026-12-13",
+   "title": "2026 CDP 기후변화 대응 2년 연속 리더십 A 획득",
+   "prize": "스탠리 퀜처 H2.0 플로우스테이트 텀블러 591ml (2명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgbatsNErjR/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "좋아요+축하·응원 댓글(물류 단계 탄소 공개 제안) 게시 확인(댓글 472→473). 창신 팔로우 요건은 클릭 없음",
+   "keys": [
+    "insta:DgbatsNErjR",
+    "title:2026cdp기후변화대응2년연속리더십a획득"
+   ]
+  },
+  {
+   "no": 495,
+   "appliedAt": "2026-12-13",
+   "title": "틴티드 미네랄 데이스크린 선크림",
+   "prize": "조선미녀 시딩키트 1종 (랜덤) 18명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgoJRBsh-GA/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "좋아요+'올해 가장 잘한 일' 댓글 게시 확인(댓글 606→607). @beautyofjoseon_kr 팔로우 요건은 클릭 없음",
+   "keys": [
+    "insta:DgoJRBsh-GA",
+    "title:틴티드미네랄데이스크린선크림"
+   ]
+  },
+  {
+   "no": 496,
+   "appliedAt": "2026-12-13",
+   "title": "더스크베리 출시 초성 퀴즈 이벤트",
+   "prize": "원오브뎀 컬러 핏 립밤 더스크베리 (총 10명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgZ-5CWyVpI/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "초성 ㄷㅅㅋㅂㄹ → 정답 '더스크베리' 댓글 게시 확인(댓글 311→312, 좋아요 248→249). 팔로우 클릭 없음",
+   "keys": [
+    "insta:DgZ-5CWyVpI",
+    "title:더스크베리출시초성퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 497,
+   "appliedAt": "2026-12-13",
+   "title": "2026 울산광역시의회 SNS 여러분들의 의견을 들려주세요",
+   "prize": "올리브영 1만원 권 (5명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfV1haRempnoo3J0KoejDvK6Tm0IzgmSLI4WcF9olbKWJr_ww/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "인스타 @ulsan_council 팔로잉 상태(추가 클릭 없음). 구글폼 18문항 제출('응답이 기록되었습니다' 확인). 주관식은 카드뉴스 만족·채널 업로드 속도 개선 제안 3문장, 경남/30대/남",
+   "keys": [
+    "gform:1FAIpQLSfV1haRempnoo3J0KoejDvK6Tm0IzgmSLI4WcF9olbKWJr_ww",
+    "insta:Dgo1ziQD6aj",
+    "title:2026울산광역시의회sns여러분들의의견을들려주세요"
    ]
   }
  ]
