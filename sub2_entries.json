@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-12T11:41:30+09:00",
+ "generatedAt": "2026-12-12T11:44:17+09:00",
  "today": "2026-12-12",
  "source": "서브폰 2 장부",
- "count": 293,
+ "count": 294,
  "summary": {
-  "total": 293,
+  "total": 294,
   "won": 0,
   "lost": 0,
-  "wait": 293,
+  "wait": 294,
   "withAnnounce": 155,
   "announcePassed": 0
  },
@@ -647,7 +647,10 @@
   "title:지방시대위원회국민의견수렴설문조사이벤트": 292,
   "gform:1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA": 293,
   "url:https://docs.google.com/forms/d/e/1faipqlsfbu5zyvqtdu1umh9byqrknjwbyyjouuhhq6mm-q6pmef2qoa/viewform": 293,
-  "title:2026남원ic명칭변경시민의견수렴이벤트": 293
+  "title:2026남원ic명칭변경시민의견수렴이벤트": 293,
+  "gform:1FAIpQLScd-Q_1BJffJ058ey7tcuOZix8VOCuq-JB87OQN3c_7ONnDvA": 294,
+  "url:https://docs.google.com/forms/d/e/1faipqlscd-q_1bjffj058ey7tcuozix8vocuq-jb87oqn3c_7onndva/viewform": 294,
+  "title:2026송파구청sns이용자설문조사": 294
  },
  "entries": [
   {
@@ -5694,6 +5697,24 @@
    ],
    "result": "대기",
    "no": 293
+  },
+  {
+   "no": 294,
+   "appliedAt": "2026-12-12",
+   "title": "2026 송파구청 SNS 이용자 설문조사",
+   "prize": "경품 공지 참고(기프티콘 추첨)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScd-Q_1BJffJ058ey7tcuOZix8VOCuq-JB87OQN3c_7ONnDvA/viewform",
+   "announcedAt": "",
+   "note": "송파TV 유튜브 구독 후 '구독중' 화면 캡처 업로드, SNS 이용 실태·만족도 13문항 응답(유튜브·주2~3회·숏폼 선호), 12번 주관식 개선 의견 작성, 인적사항은 '기타: 경상남도 김해시 거주, 송파TV 구독자'로 사실대로 기재, '응답이 기록되었습니다' 확인 2026-12-12",
+   "keys": [
+    "gform:1FAIpQLScd-Q_1BJffJ058ey7tcuOZix8VOCuq-JB87OQN3c_7ONnDvA",
+    "url:https://docs.google.com/forms/d/e/1faipqlscd-q_1bjffj058ey7tcuozix8vocuq-jb87oqn3c_7onndva/viewform",
+    "title:2026송파구청sns이용자설문조사"
+   ],
+   "result": "대기"
   }
  ]
 }
