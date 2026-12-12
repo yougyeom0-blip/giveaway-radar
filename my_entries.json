@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 424,
+ "count": 426,
  "summary": {
-  "total": 424,
+  "total": 426,
   "won": 1,
   "lost": 11,
-  "wait": 412,
+  "wait": 414,
   "withAnnounce": 120,
   "announcePassed": 25
  },
@@ -1210,9 +1210,69 @@
   "title:차이커뮤니케이션specialgoods후드집업나도이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-15"
+  },
+  "insta:DghR38vH7M4": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "url:instagram.com/p/DghR38vH7M4": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:뚜비ddubi크리스마스사다리타기이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "insta:DgzW-Z4vfFv": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "url:instagram.com/p/DgzW-Z4vfFv": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:해양수산부북극항로키워드댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
   }
  },
  "entries": [
+  {
+   "no": 431,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "해양수산부 북극항로 키워드 댓글 이벤트",
+   "prize": "네이버페이 포인트 1만원 (20명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgzW-Z4vfFv/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "@korea_mof 팔로우+정답 '북극항로 시범운항 성공' 댓글 (1774→1775)",
+   "keys": [
+    "insta:DgzW-Z4vfFv",
+    "url:instagram.com/p/DgzW-Z4vfFv",
+    "title:해양수산부북극항로키워드댓글이벤트"
+   ]
+  },
+  {
+   "no": 430,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "뚜비 DDUBI 크리스마스 사다리타기 이벤트",
+   "prize": "투썸 떠먹는 화이트 스초생(35명)·피자헛 오리지널M+콜라(5명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DghR38vH7M4/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "@hi_ddubi 팔로우+5번 선택 댓글+@jubi0514 태그 (2082→2083)",
+   "keys": [
+    "insta:DghR38vH7M4",
+    "url:instagram.com/p/DghR38vH7M4",
+    "title:뚜비ddubi크리스마스사다리타기이벤트"
+   ]
+  },
   {
    "no": 429,
    "appliedAt": "2026-12-12",
