@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-12T11:36:46+09:00",
+ "generatedAt": "2026-12-12T11:41:11+09:00",
  "today": "2026-12-12",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 370,
+ "count": 369,
  "summary": {
-  "total": 370,
+  "total": 369,
   "won": 1,
   "lost": 8,
-  "wait": 361,
+  "wait": 360,
   "withAnnounce": 104,
   "announcePassed": 28
  },
@@ -849,54 +849,6 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
-  },
-  "gform:1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:착한가격업소및홈페이지이용자만족도설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSey_btM-DP7u3s5T0sfP2WvnsE_k23tN0fKtJIqnqCCLwKI8w": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국화학연구원인스타그램팔로워1만명돌파기념설문": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSeNU3uyOKrCkFaWP3m3P2Lcp-LyYr3UX9VkFI-3aINRTYuDQg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:2026년한전KPSSNS사보만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLScM9EE1PHr4RK0G4CoLMYOTqqZKCiHoZS2PPvw-p1_r7OBqew": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국건강가정진흥원12월유튜브구독이벤트": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSepWVP2pp28ewURFFATHQcGavi7hbooYWSwwS_U29jJQtJbAQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:2026산업연구원홈페이지제2차만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:survey.panel.co.kr/rSurvey.asp": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:2026년무역구제제도및홈페이지만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
   }
  },
  "entries": [
@@ -923,7 +875,7 @@
    "prize": "음료권 모바일쿠폰 (50명)",
    "deadline": "2026-12-16",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSepWVP2pp28ewURFFATHQcGavi7hbooYWSwwS_U29jJQtJbAQ/viewform",
-   "note": "11문항 만족도 → 제출 완료(11:25). 뉴스레터 희망란은 이메일 형식 필수라 yougyeom0@gmail.com 기재",
+   "note": "11문항 만족도 → 제출 완료(11:25). 뉴스레터 희망란은 이메일 형식 필수라 [계정 비공개]@gmail.com 기재",
    "keys": [
     "gform:1FAIpQLSepWVP2pp28ewURFFATHQcGavi7hbooYWSwwS_U29jJQtJbAQ",
     "title:2026산업연구원홈페이지제2차만족도조사"
@@ -984,23 +936,6 @@
    "deadlineTime": "",
    "result": "대기",
    "announcedAt": ""
-  },
-  {
-   "no": 365,
-   "appliedAt": "2026-12-12",
-   "platform": "구글폼",
-   "title": "착한가격업소 및 홈페이지 이용자 만족도 설문조사(행정안전부)",
-   "prize": "모바일 아이스크림 상품권 1만원(3명)·편의점 상품권 (총 103명)",
-   "deadline": "2026-12-16",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "착한가격업소 이용 경험 문항(1년 1~2회)·홈페이지 만족도 5p → '설문에 참여해 주셔서 감사합니다' 완료(11:38)",
-   "keys": [
-    "gform:1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ",
-    "title:착한가격업소및홈페이지이용자만족도설문조사"
-   ]
   },
   {
    "no": 364,
@@ -3311,7 +3246,8 @@
    "note": "@gbdc_hauri 팔로우 + 게시물 댓글(공공임대·주거지원 카드뉴스 제안) + 프로필 링크의 구글폼(docs.google.com/forms/d/e/1FAIpQLSf9WJjVuW31…)에 팔로우 캡처 업로드·응모자·***-****-****·동의 → \"응답이 기록되었습니다\" 확인(16:30). 발표 12/16",
    "keys": [
     "insta:DgY1xcPmNBa",
-    "title:경상북도개발공사콘텐츠추천댓글"
+    "title:경상북도개발공사콘텐츠추천댓글",
+    "gform:1FAIpQLSf9WJjVuW31LN8M54z3vcOGtf0HyQFA3eu3wZH898FRE210Fw"
    ]
   },
   {
@@ -4477,14 +4413,15 @@
    "title": "2026년 하반기 <N콘텐츠> 구독자 만족도 조사(한국콘텐츠진흥원)",
    "prize": "올리브영 모바일 상품권 1만원 30명",
    "deadline": "2026-12-06",
-   "deadlineTime": "",
+   "deadlineTime": "23:30",
    "url": "https://form.naver.com/response/2EqopXiE4Hg",
    "result": "대기",
    "announcedAt": "",
    "note": "웹진으로 접함·41·42호 모두 읽음·만족도 5항목 9점·의견 3건 작성·일반 구독자·경품 참여·응모자 ***-****-****, '답변이 제출되었습니다' 확인(17:20) · 발표일 미공지(KOCCA 매거진 페이지 공지 예상)",
    "keys": [
     "naverform:2EqopXiE4Hg",
-    "title:하반기구독자만족도조사"
+    "title:하반기구독자만족도조사",
+    "naverform:6f6gFOGSHuS"
    ]
   },
   {
@@ -5606,7 +5543,8 @@
    "note": "13문항·휴대전화 뒷8자리 입력, 응답 기록 확인",
    "keys": [
     "gshort:qBqAYrDdLrEm7ANK9",
-    "title:도성평등가족부대표누리집이용만족도조사"
+    "title:도성평등가족부대표누리집이용만족도조사",
+    "gform:1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ"
    ]
   },
   {
@@ -5691,7 +5629,8 @@
    "note": "12문항·10점 척도·휴대전화 입력, 응답 기록 확인",
    "keys": [
     "gform:1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA",
-    "title:홍보만족도조사"
+    "title:홍보만족도조사",
+    "title:축산물품질평가원홍보만족도조사"
    ]
   },
   {

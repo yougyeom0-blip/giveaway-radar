@@ -1,6 +1,6 @@
 {
  "site": "경품 레이더",
- "generatedAt": "2026-12-12T11:33:21+09:00",
+ "generatedAt": "2026-12-12T11:41:12+09:00",
  "today": "2026-12-12",
  "count": 1601,
  "mode": "external",
@@ -12,7 +12,7 @@
    "count": 225,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T11:33:18+09:00",
+   "fetchedAt": "2026-12-12T11:41:09+09:00",
    "mergedCount": 117
   },
   {
@@ -22,7 +22,7 @@
    "count": 50,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T11:33:18+09:00",
+   "fetchedAt": "2026-12-12T11:41:09+09:00",
    "mergedCount": 37
   },
   {
@@ -32,7 +32,7 @@
    "count": 102,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T11:33:18+09:00",
+   "fetchedAt": "2026-12-12T11:41:09+09:00",
    "mergedCount": 74
   },
   {
@@ -42,7 +42,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://moapick24.com/llms-full.txt: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-12T11:33:18+09:00",
+   "fetchedAt": "2026-12-12T11:41:09+09:00",
    "mergedCount": 0
   },
   {
@@ -52,7 +52,7 @@
    "count": 674,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T11:33:18+09:00",
+   "fetchedAt": "2026-12-12T11:41:09+09:00",
    "mergedCount": 639
   },
   {
@@ -62,7 +62,7 @@
    "count": 50,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T11:33:18+09:00",
+   "fetchedAt": "2026-12-12T11:41:09+09:00",
    "mergedCount": 35
   },
   {
@@ -72,7 +72,7 @@
    "count": 174,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T11:33:18+09:00",
+   "fetchedAt": "2026-12-12T11:41:09+09:00",
    "mergedCount": 154
   },
   {
@@ -82,7 +82,7 @@
    "count": 199,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T11:33:18+09:00",
+   "fetchedAt": "2026-12-12T11:41:09+09:00",
    "mergedCount": 193
   },
   {
@@ -92,7 +92,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://zzalzzalboard.xyz/api/events: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-12T11:33:18+09:00",
+   "fetchedAt": "2026-12-12T11:41:09+09:00",
    "mergedCount": 0
   },
   {
@@ -102,7 +102,7 @@
    "count": 128,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T11:33:18+09:00",
+   "fetchedAt": "2026-12-12T11:41:09+09:00",
    "mergedCount": 100
   },
   {
@@ -112,7 +112,7 @@
    "count": 12,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T11:33:18+09:00",
+   "fetchedAt": "2026-12-12T11:41:09+09:00",
    "mergedCount": 10
   },
   {
@@ -122,7 +122,7 @@
    "count": 104,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T11:33:18+09:00",
+   "fetchedAt": "2026-12-12T11:41:09+09:00",
    "mergedCount": 91
   },
   {
@@ -132,7 +132,7 @@
    "count": 271,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T11:33:18+09:00",
+   "fetchedAt": "2026-12-12T11:41:09+09:00",
    "mergedCount": 224
   },
   {
@@ -142,7 +142,7 @@
    "count": 48,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T11:33:18+09:00",
+   "fetchedAt": "2026-12-12T11:41:09+09:00",
    "mergedCount": 48
   },
   {
@@ -152,7 +152,7 @@
    "count": 30,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T11:33:18+09:00",
+   "fetchedAt": "2026-12-12T11:41:09+09:00",
    "mergedCount": 26
   },
   {
@@ -162,7 +162,7 @@
    "count": 22,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T11:33:18+09:00",
+   "fetchedAt": "2026-12-12T11:41:09+09:00",
    "mergedCount": 22
   },
   {
@@ -172,7 +172,7 @@
    "count": 32,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T11:33:18+09:00",
+   "fetchedAt": "2026-12-12T11:41:09+09:00",
    "mergedCount": 32
   },
   {
@@ -182,7 +182,7 @@
    "count": 24,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T11:33:18+09:00",
+   "fetchedAt": "2026-12-12T11:41:09+09:00",
    "mergedCount": 23
   },
   {
@@ -192,7 +192,7 @@
    "count": 83,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T11:33:18+09:00",
+   "fetchedAt": "2026-12-12T11:41:09+09:00",
    "mergedCount": 81
   }
  ],
@@ -3003,8 +3003,8 @@
    "agentForbidden": false
   },
   {
-   "id": "259106c263",
-   "key": "url:accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fdocs.google.com%2Fforms%2Fd%2Fe%2F1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA%2Fviewform&dsh=S757545977%3A1797042686837417&flowEntry=ServiceLogin&flowName=WebLiteSignIn&followup=https%3A%2F%2Fdocs.google.com%2Fforms%2Fd%2Fe%2F1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA%2Fviewform&ltmpl=forms&osid=1&passive=1209600&service=wise",
+   "id": "2ffc00d629",
+   "key": "url:accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fdocs.google.com%2Fforms%2Fd%2Fe%2F1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA%2Fviewform&dsh=S422950655%3A1797043139856025&flowEntry=ServiceLogin&flowName=WebLiteSignIn&followup=https%3A%2F%2Fdocs.google.com%2Fforms%2Fd%2Fe%2F1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA%2Fviewform&ltmpl=forms&osid=1&passive=1209600&service=wise",
    "title": "국회방송 ⌜연말 감사 댓글 이벤트⌟ 🎄",
    "host": "국회방송",
    "category": "comment",
@@ -3036,7 +3036,7 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform&followup=https://docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform&ltmpl=forms&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S757545977:1797042686837417",
+   "entryUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform&followup=https://docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform&ltmpl=forms&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S422950655:1797043139856025",
    "entryLabel": "바로 응모",
    "sources": [
     "ssalmeok",
