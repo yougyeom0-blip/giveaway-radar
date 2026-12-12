@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T15:40:00+09:00",
+ "generatedAt": "2026-12-12T15:35:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부 202",
- "count": 202,
+ "count": 213,
  "summary": {
-  "total": 202,
+  "total": 213,
   "won": 0,
   "lost": 0,
-  "wait": 202,
-  "withAnnounce": 115,
+  "wait": 213,
+  "withAnnounce": 116,
   "announcePassed": 0
  },
  "byKey": {
@@ -400,7 +400,18 @@
   "gform:1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ": 199,
   "gform:1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ": 200,
   "gform:1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ": 201,
-  "gform:1FAIpQLSeKubMiPyOxp5IuHZ34MgHrk9Ll3_OfPcGmegdemxCMGgWGNg": 202
+  "gform:1FAIpQLSeKubMiPyOxp5IuHZ34MgHrk9Ll3_OfPcGmegdemxCMGgWGNg": 202,
+  "gform:1FAIpQLSdSwewX-QML0Vh_s2QHPknZFxi-Uoh3WKBz1mtAG6DOh28IuA": 1,
+  "gform:1FAEpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q": 1,
+  "naverform:8dZF4fC3RY0": 1,
+  "naverform:AzVRgpv7cus": 1,
+  "naverform:E81AltezcIg": 1,
+  "naverform:FaJ2txDa0Ob": 1,
+  "gform:1FAIpQLSfJ_7k5ts7-hKTH0ez1r80A7jqwLo3A17dk6-BA_B57Gh-CWQ": 1,
+  "gform:1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA": 1,
+  "naverform:1zoq55zrvGV": 1,
+  "naverform:LHr6TKmacam": 1,
+  "naverform:Bk9LZClM5EE": 1
  },
  "entries": [
   {
@@ -3749,6 +3760,182 @@
     "gform:1FAIpQLSeKubMiPyOxp5IuHZ34MgHrk9Ll3_OfPcGmegdemxCMGgWGNg"
    ],
    "result": "대기"
+  },
+  {
+   "no": 203,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "2026년 충남문화포털 이용자 만족도 조사",
+   "prize": "투썸플레이스 아메리카노 R 기프티콘 (460명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://forms.gle/1GY2c93x1FhA7T7d6",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "5페이지 설문(방문횟수·이용목적·만족도 5점·개선의견) 제출 완료, '응답이 기록되었습니다' 확인",
+   "keys": [
+    "gform:1FAIpQLSdSwewX-QML0Vh_s2QHPknZFxi-Uoh3WKBz1mtAG6DOh28IuA"
+   ]
+  },
+  {
+   "no": 204,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "2026 정부 디지털 소통 활동 온라인 평가",
+   "prize": "디지털 온누리상품권 3만원(50명)·커피 교환권(450명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "정부 디지털 소통 평가 5개 영역+인구통계 12문항 제출 완료, '응답이 기록되었습니다' 확인",
+   "keys": [
+    "gform:1FAEpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q"
+   ]
+  },
+  {
+   "no": 205,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "<모두의 카드> 정책 홍보 캠페인 설문조사",
+   "prize": "백화점 상품권 3만원권(5명)·치킨 교환권(10명) 등",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/8dZF4fC3RY0",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "35문항(정책 인지도·영상 만족도·주관식 4개·성별/연령/거주지 경상남도) 제출 완료, '답변이 제출되었습니다' 확인",
+   "keys": [
+    "naverform:8dZF4fC3RY0"
+   ]
+  },
+  {
+   "no": 206,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "2026년 국립환경과학원 대표홈페이지 서비스 만족도 조사",
+   "prize": "소정의 상품 (50명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/AzVRgpv7cus",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "4페이지·17문항 7점 척도(6점) + 이용자 유형·연령·닉네임 제출 완료, '답변이 제출되었습니다' 확인",
+   "keys": [
+    "naverform:AzVRgpv7cus"
+   ]
+  },
+  {
+   "no": 207,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "2026년 시민이 뽑은 안양시 10대 뉴스 투표",
+   "prize": "메가커피 모바일 기프티콘 (50명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/E81AltezcIg",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "10대 뉴스 10개 선정 투표 + 성별/연령/거주지(기타 경남 진주시)/개인정보 동의 제출 완료, '답변이 제출되었습니다' 확인",
+   "keys": [
+    "naverform:E81AltezcIg"
+   ]
+  },
+  {
+   "no": 208,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "2026년 광산구 SNS 채널 만족도 조사",
+   "prize": "배달앱 모바일쿠폰 1만원 (100명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/FaJ2txDa0Ob",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "21문항(채널 이용·만족도·개선점) + 주관식 + 개인정보 제출 완료, '답변이 제출되었습니다' 확인",
+   "keys": [
+    "naverform:FaJ2txDa0Ob"
+   ]
+  },
+  {
+   "no": 209,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "2026년 경기도농수산진흥원 홍보 효과 설문조사",
+   "prize": "모바일 아이스 아메리카노 교환권 (총 50명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfJ_7k5ts7-hKTH0ez1r80A7jqwLo3A17dk6-BA_B57Gh-CWQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "20문항 단일 페이지 제출 완료, '응답이 기록되었습니다' 확인",
+   "keys": [
+    "gform:1FAIpQLSfJ_7k5ts7-hKTH0ez1r80A7jqwLo3A17dk6-BA_B57Gh-CWQ"
+   ]
+  },
+  {
+   "no": 210,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "[영상물등급위원회] SNS 이용자 만족도 조사 이벤트",
+   "prize": "커피 기프티콘 등 (35명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "3페이지(채널 이용·만족도·개선의견·인적사항, 인스타 ID jamesgyeom) 제출 완료, '응답이 기록되었습니다' 확인",
+   "keys": [
+    "gform:1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA"
+   ]
+  },
+  {
+   "no": 211,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "함께 만드는 계양 관광, 계양구 관광 활성화 설문 이벤트",
+   "prize": "커피 쿠폰 등 (300명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/1zoq55zrvGV",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "8페이지 설문 + 관광 퀴즈 6문제(계양아라온·아라마루 전망대·아라천 디자인큐브·진달래·계양산 장미원·계양산성박물관) 정답 제출 완료, '답변이 제출되었습니다' 확인",
+   "keys": [
+    "naverform:1zoq55zrvGV"
+   ]
+  },
+  {
+   "no": 212,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "2026 괴산군 SNS를 빛낸 최고의 콘텐츠를 뽑아라!",
+   "prize": "괴산군 농특산물 등 (100명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/LHr6TKmacam",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "'체리(국내산) 봉인해제' 콘텐츠 투표 + 성함·연락처·SNS(인스타 jamesgyeom)·동의 제출 완료, '답변이 제출되었습니다' 확인",
+   "keys": [
+    "naverform:LHr6TKmacam"
+   ]
+  },
+  {
+   "no": 213,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "2026 경남청년 온라인 채널 만족도 조사",
+   "prize": "올리브영 5,000원권 (100명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/Bk9LZClM5EE",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "22문항(성별·나이 35~39·진주시·회사원·SNS 2~3시간·채널 구독·만족도 5점·주관식 3개) 제출 완료, '답변이 제출되었습니다' 확인",
+   "keys": [
+    "naverform:Bk9LZClM5EE"
+   ]
   }
  ]
 }
