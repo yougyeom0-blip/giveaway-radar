@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-12T11:19:20+09:00",
+ "generatedAt": "2026-12-12T11:32:32+09:00",
  "today": "2026-12-12",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 364,
+ "count": 369,
  "summary": {
-  "total": 364,
+  "total": 369,
   "won": 1,
   "lost": 8,
-  "wait": 355,
+  "wait": 360,
   "withAnnounce": 104,
   "announcePassed": 28
  },
@@ -849,9 +849,134 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
+  },
+  "gform:1FAIpQLSey_btM-DP7u3s5T0sfP2WvnsE_k23tN0fKtJIqnqCCLwKI8w": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:한국화학연구원인스타그램팔로워1만명돌파기념설문": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSeNU3uyOKrCkFaWP3m3P2Lcp-LyYr3UX9VkFI-3aINRTYuDQg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026년한전KPSSNS사보만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLScM9EE1PHr4RK0G4CoLMYOTqqZKCiHoZS2PPvw-p1_r7OBqew": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:한국건강가정진흥원12월유튜브구독이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSepWVP2pp28ewURFFATHQcGavi7hbooYWSwwS_U29jJQtJbAQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026산업연구원홈페이지제2차만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:survey.panel.co.kr/rSurvey.asp": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026년무역구제제도및홈페이지만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
+  {
+   "platform": "자체사이트",
+   "title": "2026년 무역구제제도 및 홈페이지 만족도 조사(산업통상부 무역위원회)",
+   "prize": "모바일 상품권 10,000원 상당 (150명 추첨)",
+   "deadline": "2026-12-18",
+   "url": "https://www.ktc.go.kr/noticeView.do?bbsId=313&menuId=23",
+   "note": "survey.panel.co.kr 링크 설문(무로그인) 무역위 홈페이지 15문항 → '설문에 모두 응답해 주셔서 감사합니다' 완료(12:1x)",
+   "keys": [
+    "url:survey.panel.co.kr/rSurvey.asp",
+    "title:2026년무역구제제도및홈페이지만족도조사"
+   ],
+   "no": 369,
+   "appliedAt": "2026-12-12",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026 산업연구원 홈페이지 제2차 만족도 조사",
+   "prize": "음료권 모바일쿠폰 (50명)",
+   "deadline": "2026-12-16",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSepWVP2pp28ewURFFATHQcGavi7hbooYWSwwS_U29jJQtJbAQ/viewform",
+   "note": "11문항 만족도(첫 방문·웹서핑 경유) → 제출 완료(11:56). 뉴스레터 희망란은 형식상 이메일 필요해 yougyeom0@gmail.com 기재",
+   "keys": [
+    "gform:1FAIpQLSepWVP2pp28ewURFFATHQcGavi7hbooYWSwwS_U29jJQtJbAQ",
+    "title:2026산업연구원홈페이지제2차만족도조사"
+   ],
+   "no": 368,
+   "appliedAt": "2026-12-12",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "한국건강가정진흥원 12월 유튜브 구독 이벤트",
+   "prize": "컴포즈커피 5,000원 기프티콘 (50명)",
+   "deadline": "2026-12-13",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScM9EE1PHr4RK0G4CoLMYOTqqZKCiHoZS2PPvw-p1_r7OBqew/viewform",
+   "note": "유튜브 @kihfkorea 신규 구독(구독중 캡처 업로드) · 커뮤니티 게시물에 @btshighest4449 댓글 기존 게시분 확인 → 응모 제출(11:41)",
+   "keys": [
+    "gform:1FAIpQLScM9EE1PHr4RK0G4CoLMYOTqqZKCiHoZS2PPvw-p1_r7OBqew",
+    "title:한국건강가정진흥원12월유튜브구독이벤트"
+   ],
+   "no": 367,
+   "appliedAt": "2026-12-12",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026년 한전KPS SNS&사보 만족도조사",
+   "prize": "네이버페이 1만원(10명)·5천원(30명) 추첨",
+   "deadline": "2026-12-13",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeNU3uyOKrCkFaWP3m3P2Lcp-LyYr3UX9VkFI-3aINRTYuDQg/viewform",
+   "note": "@kpstoryroom 신규 팔로우 → 프로필 링크트리 설문 6p → 응답 기록됨(11:32)",
+   "keys": [
+    "gform:1FAIpQLSeNU3uyOKrCkFaWP3m3P2Lcp-LyYr3UX9VkFI-3aINRTYuDQg",
+    "title:2026년한전KPSSNS사보만족도조사"
+   ],
+   "no": 366,
+   "appliedAt": "2026-12-12",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "한국화학연구원 인스타그램 팔로워 1만 명 돌파 기념 만족도·선호도 조사",
+   "prize": "올리브영 1만원권 (30명)",
+   "deadline": "2026-12-13",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSey_btM-DP7u3s5T0sfP2WvnsE_k23tN0fKtJIqnqCCLwKI8w/viewform",
+   "note": "인스타 @chemielove 팔로잉 + 유튜브 @KRICT 구독 화면을 위아래로 붙인 인증샷 1장 업로드 → 응답 기록됨(11:09)",
+   "keys": [
+    "gform:1FAIpQLSey_btM-DP7u3s5T0sfP2WvnsE_k23tN0fKtJIqnqCCLwKI8w",
+    "title:한국화학연구원인스타그램팔로워1만명돌파기념설문"
+   ],
+   "no": 365,
+   "appliedAt": "2026-12-12",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
   {
    "no": 364,
    "appliedAt": "2026-12-12",
