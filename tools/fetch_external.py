@@ -17,7 +17,9 @@
   lalatap     https://event.lalatap.kr/ai.json      (AI 용으로 공개한 JSON, url 이 실제 응모 링크)
   eventro     https://eventro.kr/                   (페이지에 심긴 EVENTS 배열, out[] 이 실제 응모 폼)
   freeticket  https://freeticket.co.kr/              (목록 카드의 경품·자격·마감, 응모는 프리티켓 상세 경유)
-  moapick     https://moapick24.com/llms-full.txt   (전체 목록 표, 응모는 모아픽 상세 페이지 경유)
+  moapick     https://moapick24.com/llms-full.txt   (전체 목록 표, 응모는 모아픽 상세 페이지 경유 — 2026-12부터 Cloudflare 차단)
+  moadeuk     https://moadeuk.com/giveaways          (Next.js, sitemap 상세 페이지의 '응모하러 가기' = 실제 응모 링크)
+  eventskr    https://events.kr/?page=N              (목록 16쪽 + 상세의 본문 링크가 실제 응모 링크)
   eventhouse  https://www.eventhouse.kr/site/       (정보 보강 전용 — 응모 링크는 로그인 필요)
 
 체험단(공개 목록)
@@ -84,6 +86,8 @@ SOURCES = {
     "eventro":    {"name": "이벤트로",    "home": "https://eventro.kr/"},
     "freeticket": {"name": "프리티켓",    "home": "https://freeticket.co.kr/"},
     "moapick":    {"name": "모아픽",      "home": "https://moapick24.com/"},
+    "moadeuk":    {"name": "모아득",      "home": "https://moadeuk.com/giveaways"},
+    "eventskr":   {"name": "이벤트코리아", "home": "https://events.kr/"},
     "eventhouse": {"name": "이벤트하우스", "home": "https://www.eventhouse.kr/site/"},
     "sayview":    {"name": "세이뷰",      "home": "https://sayview.co.kr/campaigns"},
     "dinnerqueen": {"name": "디너의여왕", "home": "https://dinnerqueen.net/taste"},
@@ -94,12 +98,12 @@ SOURCES = {
 }
 # 응모 URL 을 그대로 쓸 수 있는 순서(원본 → 집계 사이트)
 ENTRY_RANK = ["ddalkak", "rewardrank", "yeokdaega", "hanpun", "zzalzzal", "ssalmeok",
-              "lalatap", "eventro", "freeticket", "moapick", "eventhouse",
+              "lalatap", "eventro", "freeticket", "moadeuk", "eventskr", "moapick", "eventhouse",
               "sayview", "dinnerqueen", "wevity", "thinkcontest", "contestkorea", "allcon"]
 # 집계 사이트 도메인 — 이 URL 은 '응모 폼'이 아니므로 중복 판정 키로 쓰지 않는다
 AGGREGATOR_HOSTS = {
     "ddalkak.work", "rewardrank.co.kr", "yeokdaega.pages.dev", "hanpun.xyz",
-    "moapick24.com", "eventhouse.kr", "suto.co.kr",
+    "moapick24.com", "eventhouse.kr", "suto.co.kr", "moadeuk.com", "events.kr",
     "zzalzzalboard.xyz", "ssalmeok.net", "event.lalatap.kr", "lalatap.kr",
     "eventro.kr", "freeticket.co.kr",
 }
@@ -2185,11 +2189,358 @@ def src_allcon(today: date, fetch_pages: bool) -> list[Rec]:
     return out
 
 
+# ──────────────────────────────────────────────────────────────
+# 모아득 (moadeuk.com) — 공개 목록 + 상세 페이지
+# ──────────────────────────────────────────────────────────────
+# 모아득은 Next.js 앱이라 첫 목록 화면에 20건만 그리고 나머지는 /api/giveaways/list 로
+# 더 불러온다. robots.txt 가 /api/ 를 금지하므로 API 는 쓰지 않고, 공개된 sitemap.xml 의
+# 상세 주소(/giveaways/auto-…)를 따라가 상세 페이지에서 응모 정보를 읽는다.
+# 상세 페이지는 거의 바뀌지 않으므로 cache/moadeuk_pages.json 에 파싱 결과를 남겨
+# 다음 실행부터는 새 주소만 받는다. 응모하러 가기 버튼의 href 가 주최사 실제 응모 링크다.
+MOADEUK_CACHE = TOOLS / "cache" / "moadeuk_pages.json"
+MOADEUK_TTL_DAYS = 10
+
+MOADEUK_CATEGORY = {
+    "간단 응모": "event", "설문·투표": "survey",
+    "작품 공모전": "contest", "방문·구매·기타": "other",
+}
+
+
+def moadeuk_category(tag: str, text: str) -> str:
+    """모아득 목록의 유형 배지 → 레이더 분류. 배지가 없으면 참여 방식 문구로 추정."""
+    if tag in MOADEUK_CATEGORY:
+        return MOADEUK_CATEGORY[tag]
+    t = text or ""
+    if re.search(r"투표", t):
+        return "vote"
+    if re.search(r"퀴즈|퍼즐|정답\s*맞히|넌센스", t):
+        return "quiz"
+    if re.search(r"설문|만족도\s*조사|서베이|알림\s*받기", t):
+        return "survey"
+    if re.search(r"콘테스트|contest", t, re.I):
+        return "contest"
+    if re.search(r"공모전|공모|작품\s*공모|릴스|영상\s*공모", t):
+        return "contest"
+    if re.search(r"체험단|서포터즈|기자단|테스터", t):
+        return "trial"
+    if re.search(r"앱테크|출석\s*체크|걷기|리워드\s*앱", t):
+        return "apptech"
+    return "event"
+
+
+def moadeuk_parse_detail(url: str, h: str, tag: str = "") -> dict | None:
+    """모아득 상세 페이지 1장 → 캐시에 넣을 레코드."""
+    body = re.sub(r"<svg.*?</svg>", " ", h, flags=re.S)
+    facts: dict[str, str] = {}
+    for dt, dd in re.findall(r"<dt>(.*?)</dt>\s*<dd>(.*?)</dd>", body, re.S):
+        key = clean_text(dt, 20)
+        if key and key not in facts:
+            facts[key] = clean_text(dd, 300)
+
+    m = re.search(r"<h1>(.*?)</h1>", body, re.S)
+    title = clean_text(m.group(1), 160) if m else ""
+    if not title:
+        m = re.search(r'<meta property="og:title" content="([^"]+)"', h)
+        title = clean_text(m.group(1), 160) if m else ""
+    if not title:
+        return None
+
+    host = facts.get("주최사", "") or facts.get("주최", "")
+    prize = ""
+    mp = re.search(r'class="_91Ikpa_prize">(.*?)</p>', body, re.S)
+    if mp:
+        prize = clean_text(mp.group(1), 140)
+    period = facts.get("응모기간", "")
+    tail = period.split("~")[-1] if "~" in period else period
+    deadline, dtime = parse_date(tail, today_hint(period))
+    how = facts.get("참여 방식", "")
+    winners = winners_of(facts.get("총 당첨자 수", "")) or winners_of(prize)
+    announce, _ = parse_date(facts.get("당첨자 발표일", ""), today_hint(period)) if facts.get("당첨자 발표일") else (None, "")
+
+    entry = ""
+    me = re.search(r'class="_91Ikpa_primary"[^>]*href="([^"]+)"', h)
+    if me:
+        entry = html.unescape(me.group(1)).strip()
+    else:
+        me = re.search(r'href="(https?://[^"]+)"[^>]*>\s*응모하러 가기', h)
+        if me:
+            entry = html.unescape(me.group(1)).strip()
+    if entry and "moadeuk.com" in entry:
+        entry = ""
+
+    return {
+        "title": title,
+        "host": host,
+        "category": moadeuk_category(tag, " ".join([title, prize, how])),
+        "prize": prize,
+        "winners": winners,
+        "deadline": deadline,
+        "deadlineTime": dtime,
+        "entry": entry,
+        "how": clean_text(how, 200),
+        "announcedAt": announce or "",
+        "period": clean_text(period, 60),
+    }
+
+
+def today_hint(text: str) -> date:
+    """연도가 안 적힌 날짜를 읽을 때 쓸 기준일(연도가 적혀 있으면 상관없다)."""
+    return datetime.now(KST).date()
+
+
+def src_moadeuk(today: date, fetch_pages: bool) -> list[Rec]:
+    if not fetch_pages:
+        return []
+    urls: list[str] = []
+    seen: set[str] = set()
+    sm = http_get("https://moadeuk.com/sitemap.xml", timeout=45)
+    for u in re.findall(r"<loc>(https://moadeuk\.com/giveaways/auto-[^<]+)</loc>", sm):
+        if u not in seen:
+            seen.add(u)
+            urls.append(u)
+    tags: dict[str, str] = {}
+    try:
+        lst = http_get("https://moadeuk.com/giveaways", timeout=35)
+        for art in re.findall(r'<article class="IjjphG_event">(.*?)</article>', lst, re.S):
+            mu = re.search(r'href="(/giveaways/auto-[^"]+)"', art)
+            mt = re.search(r'class="IjjphG_tag[^"]*">(.*?)</span>', art, re.S)
+            if mu:
+                u = "https://moadeuk.com" + html.unescape(mu.group(1))
+                if mt:
+                    tags[u] = clean_text(mt.group(1), 20)
+                if u not in seen:
+                    seen.add(u)
+                    urls.append(u)
+    except Exception:  # noqa: BLE001 — 목록 페이지는 보강용, 실패해도 sitemap 으로 진행
+        pass
+
+    cache: dict[str, dict] = {}
+    if MOADEUK_CACHE.exists():
+        try:
+            cache = json.loads(MOADEUK_CACHE.read_text("utf-8"))
+        except Exception:  # noqa: BLE001
+            cache = {}
+
+    fresh_after = (datetime.now(KST).date() - timedelta(days=MOADEUK_TTL_DAYS)).isoformat()
+    todo = [u for u in urls
+            if u not in cache or not (cache[u].get("rec") or {}).get("title")
+            or (cache[u].get("at") or "") < fresh_after]
+
+    def one(u: str) -> tuple[str, dict | None]:
+        try:
+            time.sleep(0.12)
+            rec = moadeuk_parse_detail(u, http_get(u, timeout=25, retries=1), tags.get(u, ""))
+            return u, rec
+        except Exception:  # noqa: BLE001 — 한 장 실패는 다음 실행에서 다시
+            return u, None
+
+    if todo:
+        with ThreadPoolExecutor(max_workers=6) as ex:
+            for u, rec in ex.map(one, todo):
+                if rec:
+                    cache[u] = {"at": datetime.now(KST).date().isoformat(), "rec": rec}
+
+    # sitemap 에서 사라진(1년 넘은) 주소는 캐시에서도 정리한다
+    live = set(urls)
+    cache = {u: v for u, v in cache.items() if u in live or (v.get("rec") or {}).get("deadline", "") >= today.isoformat()}
+    MOADEUK_CACHE.parent.mkdir(parents=True, exist_ok=True)
+    MOADEUK_CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True), "utf-8")
+
+    out: list[Rec] = []
+    for u in urls:
+        rec = (cache.get(u) or {}).get("rec") or {}
+        if not rec.get("title"):
+            continue
+        prize = rec.get("prize", "")
+        w = rec.get("winners")
+        req = infer_requires(" ".join([rec.get("how", ""), rec.get("title", "")]),
+                             detect_platform(rec.get("entry", ""), rec.get("title", "")))
+        out.append(Rec(
+            source="moadeuk",
+            title=rec["title"],
+            entry_url=rec.get("entry") or None,
+            host=rec.get("host", ""),
+            category=rec.get("category", "event"),
+            deadline=rec.get("deadline"),
+            deadline_time=rec.get("deadlineTime", ""),
+            prizes=[{"name": clean_prize(prize), "winners": w}] if clean_prize(prize) else [],
+            winners=w,
+            requires=req,
+            source_url=u,
+            source_id=u.rsplit("/", 1)[-1],
+            announced_at=rec.get("announcedAt", ""),
+            note=rec.get("how", ""),
+        ))
+    return out
+
+
+# ──────────────────────────────────────────────────────────────
+# 이벤트 코리아 (events.kr) — 공개 목록 16쪽 + 상세 페이지
+# ──────────────────────────────────────────────────────────────
+# robots.txt 가 / 만 막고 목록·상세는 허용한다. 목록(/?page=N)에 유형·주최·경품·마감이,
+# 상세(event.php?id=N)에 기간·당첨자·발표일과 본문 안의 실제 응모 링크가 있다.
+EVENTSKR_CACHE = TOOLS / "cache" / "eventskr_pages.json"
+EVENTSKR_CATEGORY = {
+    "공모전": "contest", "공유/초대": "follow", "단순응모": "event", "사전신청": "event",
+    "설문/투표": "survey", "세미나": "event", "소문내기": "follow", "인증샷": "comment",
+    "작문/댓글": "comment", "체험단/테스터": "trial", "퀴즈응모": "quiz", "회원가입": "event",
+}
+
+
+def eventskr_date(raw: str, today: date) -> tuple[str | None, str]:
+    """'12/15', '2026.12.15', '2026년 12월 15일' 표기를 날짜로."""
+    s = raw or ""
+    m = re.search(r"(\d{4})[-./년]\s*(\d{1,2})[-./월]\s*(\d{1,2})", s)
+    if m:
+        return parse_date(f"{m.group(1)}.{m.group(2)}.{m.group(3)}", today)
+    m = re.search(r"(\d{1,2})/(\d{1,2})", s)
+    if m:
+        mo, d = int(m.group(1)), int(m.group(2))
+        try:
+            day = date(today.year, mo, d)
+        except ValueError:
+            return None, ""
+        if day < today - timedelta(days=120):
+            try:
+                day = date(today.year + 1, mo, d)
+            except ValueError:
+                return None, ""
+        return day.isoformat(), ""
+    return parse_date(s, today)
+
+
+def eventskr_entry(h: str, eid: str = "") -> str:
+    """상세의 '응모 페이지로 이동'(event_outlink.php) 목적지 → 본문 링크 순으로 고른다."""
+    if eid and re.search(rf'event_outlink\.php\?id={eid}', h):
+        real = resolve_redirect(f"https://events.kr/event_outlink.php?id={eid}",
+                                base="https://events.kr", hops=3)
+        if real and "events.kr" not in real:
+            return real
+    links = [html.unescape(x) for x in re.findall(r'href="(https?://[^"]+)"', h)]
+    keep = []
+    for u in links:
+        host = urllib.parse.urlparse(u).netloc.lower()
+        if not host or "events.kr" in host or host in {"webworks.co.kr", "www.webworks.co.kr"}:
+            continue
+        if any(k in host for k in ("jsdelivr", "googleapis", "gstatic", "google.com", "bootstrap")):
+            continue
+        keep.append(u)
+    for u in keep:
+        if FORM_RE.match(u) or "naver.me" in u:
+            return u
+    pref = ("form.", "docs.google", "smore", "moaform", "naver.me", "instagram.com", "youtube.com",
+            "blog.naver", "facebook.com", "kakao")
+    for k in pref:
+        for u in keep:
+            if k in u:
+                return u
+    return keep[0] if keep else ""
+
+
+def src_eventskr(today: date, fetch_pages: bool) -> list[Rec]:
+    cards: dict[str, dict] = {}
+    for page_no in range(1, 26):
+        page = http_get(f"https://events.kr/?page={page_no}", timeout=35)
+        rows = re.findall(r'<tr class="event-list-row">(.*?)</tr>', page, re.S)
+        if not rows:
+            break
+        new = 0
+        for row in rows:
+            mi = re.search(r'event\.php\?id=(\d+)', row)
+            if not mi:
+                continue
+            eid = mi.group(1)
+            if eid in cards:
+                continue
+            new += 1
+            mc = re.search(r'class="category-badge">\s*(.*?)\s*</span>', row, re.S)
+            mh = re.search(r'class="text-muted event-host">(.*?)</span>', row, re.S)
+            mt = re.search(r'class="event-title-text"[^>]*>(.*?)</strong>', row, re.S)
+            mp = re.search(r'title="([^"]{4,400})"', row, re.S)
+            md = re.search(r'마감:\s*([0-9./년월일 ]+)', row)
+            cards[eid] = {
+                "id": eid,
+                "category": clean_text(mc.group(1), 20) if mc else "",
+                "host": clean_text(mh.group(1), 60).strip("[] ") if mh else "",
+                "title": clean_text(mt.group(1), 160) if mt else "",
+                "prize": clean_text(mp.group(1), 200) if mp else "",
+                "deadline_raw": clean_text(md.group(1), 30) if md else "",
+            }
+        if not new:
+            break
+
+    cache: dict[str, dict] = {}
+    if EVENTSKR_CACHE.exists():
+        try:
+            cache = json.loads(EVENTSKR_CACHE.read_text("utf-8"))
+        except Exception:  # noqa: BLE001
+            cache = {}
+
+    todo = [eid for eid in cards if eid not in cache]
+
+    def one(eid: str) -> tuple[str, dict]:
+        try:
+            time.sleep(0.1)
+            h = http_get(f"https://events.kr/event.php?id={eid}", timeout=25, retries=1)
+            facts = {clean_text(dt, 12): clean_text(dd, 200) for dt, dd in
+                     re.findall(r"<dt>\s*(?:<i[^>]*></i>)?\s*([^<]{1,12})\s*</dt>\s*<dd[^>]*>(.*?)</dd>", h, re.S)}
+            body = re.sub(r"<svg.*?</svg>", " ", h, flags=re.S)
+            mi = re.search(r"<h1[^>]*>(.*?)</h1>", body, re.S)
+            return eid, {
+                "entry": eventskr_entry(h, eid),
+                "title": clean_text(mi.group(1), 160) if mi else "",
+                "host": facts.get("주최", ""),
+                "winners": winners_of(facts.get("당첨자", "")),
+                "announcedAt": (eventskr_date(facts.get("발표일", ""), today)[0] or "") if facts.get("발표일") else "",
+            }
+        except Exception:  # noqa: BLE001
+            return eid, {}
+
+    if fetch_pages and todo:
+        with ThreadPoolExecutor(max_workers=6) as ex:
+            for eid, info in ex.map(one, todo):
+                if info:
+                    cache[eid] = info
+        EVENTSKR_CACHE.parent.mkdir(parents=True, exist_ok=True)
+        EVENTSKR_CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True), "utf-8")
+
+    out: list[Rec] = []
+    for eid, c in cards.items():
+        if c["category"] == "세미나":  # 유료 교육·설명회 안내는 경품 응모가 아니다
+            continue
+        info = cache.get(eid) or {}
+        title = c["title"] or info.get("title", "")
+        if not title:
+            continue
+        entry = info.get("entry", "")
+        deadline, dtime = eventskr_date(c["deadline_raw"], today)
+        prize = c["prize"]
+        w = info.get("winners") or winners_of(prize)
+        out.append(Rec(
+            source="eventskr",
+            title=title,
+            entry_url=entry or None,
+            host=c["host"] or info.get("host", ""),
+            category=EVENTSKR_CATEGORY.get(c["category"], "event"),
+            deadline=deadline,
+            deadline_time=dtime,
+            prizes=[{"name": clean_prize(prize), "winners": w}] if clean_prize(prize) else [],
+            winners=w,
+            requires=infer_requires(" ".join([title, prize]), detect_platform(entry, title)),
+            source_url=f"https://events.kr/event.php?id={eid}",
+            source_id=eid,
+            announced_at=info.get("announcedAt", ""),
+        ))
+    return out
+
+
 SOURCE_FUNCS = {
     "ddalkak": src_ddalkak,
     "hanpun": src_hanpun,
     "yeokdaega": src_yeokdaega,
     "moapick": src_moapick,
+    "moadeuk": src_moadeuk,
+    "eventskr": src_eventskr,
     "rewardrank": src_rewardrank,
     "eventhouse": src_eventhouse,
     "zzalzzal": src_zzalzzal,
