@@ -1,74 +1,78 @@
 {
- "generatedAt": "2026-12-12T16:05:00+09:00",
+ "generatedAt": "2026-12-12T16:06:50+09:00",
  "today": "2026-12-12",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 396,
+ "count": 392,
  "summary": {
-  "total": 396,
+  "total": 392,
   "won": 1,
   "lost": 8,
-  "wait": 387,
-  "withAnnounce": 111,
+  "wait": 383,
+  "withAnnounce": 110,
   "announcePassed": 28
  },
  "byKey": {
-  "gform:1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA": {
+  "insta:Dgw0mluH-IP": {
    "result": "대기",
-   "announcedAt": ""
+   "announcedAt": "2026-12-31"
   },
-  "url:docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform": {
+  "url:instagram.com/p/Dgw0mluH-IP": {
    "result": "대기",
-   "announcedAt": ""
+   "announcedAt": "2026-12-31"
   },
-  "url:youtube.com/shorts/KFPNSkuFnIk": {
+  "title:신한금융따뜻한발걸음솔선수범러": {
    "result": "대기",
-   "announcedAt": ""
+   "announcedAt": "2026-12-31"
   },
-  "title:국회방송⌜연말감사댓글이벤트⌟": {
+  "insta:Dgq52CysB2j": {
    "result": "대기",
-   "announcedAt": ""
+   "announcedAt": "2026-12-14"
   },
-  "gform:1FAIpQLSczZ-rsDWkVpACYHp8Cic_Y3is32XCq7D8zaDaFP7rAUsDgcQ": {
+  "url:instagram.com/p/Dgq52CysB2j": {
    "result": "대기",
-   "announcedAt": ""
+   "announcedAt": "2026-12-14"
   },
-  "url:forms.gle/aCybAv8jn5D94Zos7": {
+  "title:매드포갈릭연말파티메뉴댓글": {
    "result": "대기",
-   "announcedAt": ""
+   "announcedAt": "2026-12-14"
   },
-  "title:서울사료총서최애도서찾기투표이벤트": {
+  "insta:Df3uksFvHWi": {
    "result": "대기",
-   "announcedAt": ""
+   "announcedAt": "2026-12-17"
   },
-  "url:imap.incheon.go.kr/sgp/ias/publicSrvy/start": {
+  "url:instagram.com/p/Df3uksFvHWi": {
    "result": "대기",
-   "announcedAt": ""
+   "announcedAt": "2026-12-17"
   },
-  "url:imap.incheon.go.kr/sgp/ias/publicSrvy/participate": {
+  "title:기후에너지환경부기후약속소문내기": {
    "result": "대기",
-   "announcedAt": ""
+   "announcedAt": "2026-12-17"
   },
-  "url:www.incheon.go.kr/IC010101/view": {
+  "insta:DfY9l01hCrQ": {
    "result": "대기",
-   "announcedAt": ""
+   "announcedAt": "2026-12-23"
   },
-  "title:인천공간정보포털아이맵imap이용만족도조사": {
+  "url:instagram.com/p/DfY9l01hCrQ": {
    "result": "대기",
-   "announcedAt": ""
+   "announcedAt": "2026-12-23"
   },
-  "gform:1FAIpQLSfnnm6YGn6hEOTNnGLLZa4gnDoiA_Zys2KrEWjdNi9Vl0jGXQ": {
+  "title:백조씽크깜뽀르테팝업소문내기이벤트": {
    "result": "대기",
-   "announcedAt": ""
+   "announcedAt": "2026-12-23"
   },
-  "url:forms.gle/pDXA2mYBFgygbQSy8": {
+  "gform:1FAIpQLSfH1YVxIwTbEhfyWWR_k4Gh5xkxGtcKhYjxsqY1ynpicGAxIg": {
    "result": "대기",
-   "announcedAt": ""
+   "announcedAt": "2026-12-17"
   },
-  "title:노바요가면스판긴팔요가복제품제공체험단": {
+  "url:instagram.com/p/Dgge8Cnj1aH": {
    "result": "대기",
-   "announcedAt": ""
+   "announcedAt": "2026-12-17"
+  },
+  "title:경기상상캠퍼스만족도조사이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
   },
   "gform:1FAIpQLSfrumMtReljgD4VmFF-7S0APoPVxOVcVWTyRk_-O1bQH5QijQ": {
    "result": "대기",
@@ -82,78 +86,6 @@
    "result": "대기",
    "announcedAt": "2026-12-22"
   },
-  "url:survey.panel.co.kr/rSurvey.asp": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:2026년무역구제제도및홈페이지만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSepWVP2pp28ewURFFATHQcGavi7hbooYWSwwS_U29jJQtJbAQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:2026산업연구원홈페이지제2차만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLScM9EE1PHr4RK0G4CoLMYOTqqZKCiHoZS2PPvw-p1_r7OBqew": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국건강가정진흥원12월유튜브구독이벤트": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSeNU3uyOKrCkFaWP3m3P2Lcp-LyYr3UX9VkFI-3aINRTYuDQg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:2026년한전KPSSNS사보만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSey_btM-DP7u3s5T0sfP2WvnsE_k23tN0fKtJIqnqCCLwKI8w": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국화학연구원인스타그램팔로워1만명돌파기념설문": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:mvoting.seoul.go.kr/99953": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:올해가장큰행복을안겨준서울의정책은": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:mvoting.seoul.go.kr/99948": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:주민이직접뽑는": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:nabo.go.kr/board/file/down.do?fid=33319749": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:예산춘추84호독자퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:GDesoNMFXyw": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:발명특허웹진vol499ox퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "gform:1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw": {
    "result": "대기",
    "announcedAt": "2026-12-28"
@@ -162,35 +94,15 @@
    "result": "대기",
    "announcedAt": "2026-12-28"
   },
-  "gform:1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:부산항10대성과대국민투표": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:J6X1JvxcA6": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국문화예술교육진흥원대표누리집만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSd0HvHgwRu3baZ2mjM_emIQsKfBFpQwhcIdKWqokzTOAxkkAg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:서울특별시광역치매센터치매인식가치바꾸기": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "gform:1FAIpQLSf9WJjVuW31LN8M54z3vcOGtf0HyQFA3eu3wZH898FRE210Fw": {
    "result": "대기",
    "announcedAt": "2026-12-16"
   },
   "title:경상북도개발공사콘텐츠추천댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:DgY1xcPmNBa": {
    "result": "대기",
    "announcedAt": "2026-12-16"
   },
@@ -201,14 +113,6 @@
   "title:풍수해지진재해보험ox퀴즈": {
    "result": "대기",
    "announcedAt": "2026-12-18"
-  },
-  "naverform:8MZlEGd4mAN": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국마사회12월건전on영상댓글": {
-   "result": "대기",
-   "announcedAt": ""
   },
   "naverform:ABc3sS8FLAG": {
    "result": "대기",
@@ -231,6 +135,10 @@
    "announcedAt": "2026-12-18"
   },
   "title:제주시공식sns채널구독": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "gshort:2SkwRvRa6yZtLYPQA": {
    "result": "대기",
    "announcedAt": "2026-12-18"
   },
@@ -314,454 +222,6 @@
    "result": "대기",
    "announcedAt": "2026-12-18"
   },
-  "url:daegu.go.kr/front/quiz/responseQuiz.do?round=382": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:대구광역시금주의퀴즈제382회": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSec4CTTt5q8onjor__kqrpEfRxAGuwsQy72a3lrbOaYg2m9Pw": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:창원문화재단문화누리12월호시민마당오픈북퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:smore.im/quiz/8Uy2HmTFsA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:내일상을바꿔줄나만의ai정부서비스매칭테스트": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:smore.im/quiz/8VVNx5CyYO": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:ai민주정부ox퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:쌀력고사듣기평가": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSc7zc8gH2QgrcMS0ZZ9d5IQL-J7wdmTzdIjgbBr-JVIXPq7vg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:lh초성퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSdslTmMomUYuDd_lVWEMIOeq-iuv4aUPaFwplO4efNTvPWQmg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:부동산빅데이터플랫폼데이터수요조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSeHh5yNCw_xxuiw2MmbQ1ATjAsjLOcsoMd_7tWxmbJVgi9FXg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국국제문화교류진흥원홈페이지이용자만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:acrc.go.kr/survey/surveyVote.es?qsnId=202600006": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:국민권익위원회대표홈페이지이용자만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSfFcv42jkpT_1tfNNpvexH_jhwuLymR94bBZ_iGCf9ujWDrNg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:대구교육청quiz": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:용인문화재단5대사업을뽑아주세요": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSeMBgDiXapr_UheYsy4BzOdHQGJguPL8YE1UpOKM2yMhv_A1w": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:lhsns어땠나요": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSer5svNIxdIAvZyer8WhShEMBpy9j-CVBhc3_HZT8nu2ARFPA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:순천시sns공식채널만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:이달의건강소식퀴즈항생제내성예방방법": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSez5kHb8CYaO9zsH1Hv-OOuss7P4-4Ufnos18QlJmfb6bg8gQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:저작권tv시청댓글": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gshort:hxi8hH7ctBaMjdt89": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:서울미래인재재단비전선포식영상시청댓글": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:DgZnM_Gqwjf": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:대한민국은공연중공연어워즈올해최고의공연추천댓글": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSdv4lQdy8oG8yG-vuWF4fk31CH6qLUVD8LUVFgVdosA3YqXag": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:부평것들유튜브구독응원댓글": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gshort:qjojbmWcYwmk6pV79": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:백호돌이x마선호스트릿피지컬파이트댓글": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gshort:DqwMaRTvgfAZNLmAA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:배우한선화와함께한kspo신규tv광고퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gshort:UdoSFZBguDD7MvLv7": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국화학연구원인스타팔로워1만명돌파기념만족도선호도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gshort:rGPpW3qQiQbRuf4G8": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:중고제과거시험바로알기퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:DghT9gcoxvz": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:독도sns만족도조사하고메가커피받자": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:DgORLKNk47u": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:대덕구연말덕담댓글": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gshort:2SkwRvRa6yZtLYPQA": {
-   "result": "대기",
-   "announcedAt": "2026-12-18"
-  },
-  "gform:1FAIpQLSeUNkD9gO7vkCCFcJJbGZzTHwIXVNhwfmJSOCSdnb4iTPGQEw": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:2026한국관광100선스탬프투어만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:imap.incheon.go.kr/sgp/ias/publicSrvy/start?srvySn=8": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:인천시공간정보포털아이맵이용만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSc8goGBeKU0Do0lSobbFzdbzOATMFvZ33Hljf4N_ypTdrP1rg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:국립부산과학관sns만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSccDGBOyE_NB8Q4V3oL9c6XjnbDOzvliuI6ATa-hlvgTyZcYA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:민주평통sns채널만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:관광지식정보시스템만족체감도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:HrPu3fyxJx1": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:이력제품찾아보기": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:DggU1npBefn": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:멕시카나3만팔로워달성응원": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:DghQ2RhxBUu": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:용인시자원봉사센터sns구독": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:youtube.com/watch?v=rLfB9GEWLJw": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:영업비밀ep2구독댓글": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:youtube.com/watch?v=f5osc_oO9Zs": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:2화겨울운전댓글": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:youtube.com/watch?v=UHJ1UxEl6o4": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:자연을걷고전북을만나다전북삼천리길영상댓글": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:sns이용자만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSe4YsZx4wVsySdKvSNSplz4WDAitpbYPmt8EKlzOns1dnO_PQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:서시공어워드시민투표": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:DghBgwMEie9": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:gkl사회공헌재단sns콘텐츠어워즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:youtube.com/watch?v=p46VH0qbnJs": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:고립은둔청년인식개선교육영상댓글": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:DggqyCPSiJ1": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:수성구겨울명소추천": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:IZ8cP0959uD": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:국가유산돌봄sns만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:85YnVNpouhk": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:12월호서초구통계퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:6f6gFOGSHuS": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:하반기구독자만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:1LJxIad1bNR": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:12월이달의수산물초성퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:5mpbpaJkcKV": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국에너지재단공식인스타그램만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:2nksVwSEKBu": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:건강도시릴레이마음건강4행시챌린지": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:KW7mvLRJEp2": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:4차만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:70X87Gtiutk": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:양산시시설관리공단홍보만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:2kNFGjHnGkM": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:koicasns설문조사하고크리스마스선물받기": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:Cl5CfilmSpw": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:국가인권위원회이주인권12월초성퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:mvoting.seoul.go.kr/mvoting/voting/hotissue/selectHotissue.do?vote_no=99947": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:ai악용위험에대한시민의견설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:사학연금도홍보성과측정종합설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:I3sSDaSrDyj": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:용인시청소년미래재단이용고객만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:대구시금주의퀴즈제382회": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:화물차최고속도제한스티커대국민인식도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:Bk9LZClM5EE": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:경남청년온라인채널만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "url:youtube.com/watch?v=HiCV9bDG4KU": {
    "result": "대기",
    "announcedAt": "2026-12-15"
@@ -769,34 +229,6 @@
   "title:제철대첩파이널구독댓글": {
    "result": "대기",
    "announcedAt": "2026-12-15"
-  },
-  "gform:1FAIpQLSdDJ6G5o4CTGMZ3v6LUwUJxy-j00aia53tZBYPU5GaBe29pqg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국장학재단유튜브구독": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gshort:KynkpxTWBVYBaqUN9": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:영천시공식유튜브초성퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:축산물품질평가원홍보만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:홍보만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
   },
   "insta:DgY3vtWD2ZP": {
    "result": "대기",
@@ -974,14 +406,6 @@
    "result": "대기",
    "announcedAt": "2026-12-17"
   },
-  "url:youtube.com/watch?v=sjOfsKna_VQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:민요프로젝트v하이라이트뮤직비디오최애장면": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "url:youtube.com/watch?v=zjDCpLwfqQA": {
    "result": "대기",
    "announcedAt": "2026-12-22"
@@ -990,30 +414,6 @@
    "result": "대기",
    "announcedAt": "2026-12-22"
   },
-  "gform:1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:광주환경공단웹진함께green광주고객만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSc7ycD1Yb1zHnl5GuYbiW6KVL06mAX2SVZ4D70yUKJUD-80Gw": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:강화군관광sns만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국잡월드누리집만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "gform:1FAIpQLSd2ab50veCTuf3-8SYUBzAz1A49ffgzQn5HGDUxULo2ZoqAMQ": {
    "result": "대기",
    "announcedAt": "2026-12-18"
@@ -1021,18 +421,6 @@
   "title:노원구새해소망댓글": {
    "result": "대기",
    "announcedAt": "2026-12-18"
-  },
-  "naverform:CYiHuJ1pbYW": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:강북구유튜브sns만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:DgtVm8YjuIt": {
-   "result": "대기",
-   "announcedAt": ""
   },
   "url:youtube.com/watch?v=lYzKUSZGiaQ": {
    "result": "대기",
@@ -1058,14 +446,6 @@
    "result": "대기",
    "announcedAt": "2026-12-17"
   },
-  "gform:1FAIpQLSede_dOXMyn_NELsRn5-8FT99TarHtXduF2R9kIE7zJpedouw": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:odakorea홈페이지사용자만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "gform:1FAIpQLScymP474Mewh2QPIGJerLE5OsRhD6fYbAzqVHb9S65ccHvEmg": {
    "result": "대기",
    "announcedAt": "2026-12-30"
@@ -1076,19 +456,11 @@
   },
   "smore:N4a71Hipc8": {
    "result": "대기",
-   "announcedAt": ""
+   "announcedAt": "2026-12-18"
   },
   "title:아르코sns이용자만족도조사": {
    "result": "대기",
    "announcedAt": "2026-12-18"
-  },
-  "insta:Dgo8c1iPsyH": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:공공디자인인스타그램채널만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
   },
   "insta:Dgi8Xd1kjl4": {
    "result": "대기",
@@ -1105,14 +477,6 @@
   "title:한국도로공사2026연말결산댓글": {
    "result": "대기",
    "announcedAt": "2026-12-24"
-  },
-  "gform:1FAIpQLSfVcVA6Yd4877LqaArsSL-1pgCQaSXeMXyQk-kcSy-UgGfLXQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:사이언스올이용만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
   },
   "insta:DgfZuVAE_Zv": {
    "result": "대기",
@@ -1146,14 +510,6 @@
    "result": "대기",
    "announcedAt": "2026-12-18"
   },
-  "insta:Dgg7tKkI4ik": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:중앙육아종합지원센터빈틈을잇는한마디댓글": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "insta:DgeVAljCQwp": {
    "result": "대기",
    "announcedAt": "2026-12-11"
@@ -1161,22 +517,6 @@
   "title:그레이트북스마음대청소댓글": {
    "result": "대기",
    "announcedAt": "2026-12-11"
-  },
-  "gform:1FAIpQLSeDl_hIC9DCHxzFqlGv19vJM89mvcWLiQ96UTYsRHRW3eQw6g": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:연구개발특구진흥재단옥외광고만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:DgbZA-4v-rl": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한솔교육노피곰400호점오픈축하": {
-   "result": "대기",
-   "announcedAt": ""
   },
   "insta:DgY7eg1mkmk": {
    "result": "대기",
@@ -1193,26 +533,6 @@
   "title:lg헬로비전과자드립": {
    "result": "대기",
    "announcedAt": "2026-12-15"
-  },
-  "insta:DgY1xcPmNBa": {
-   "result": "대기",
-   "announcedAt": "2026-12-16"
-  },
-  "gform:1FAIpQLSemSDzY1GFbo3J_rYDMMdRBLZ3jE5WOVeQMsaG8Js6JY516Cw": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:사이언스올새해인사말어드벤트": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:LHr6TKmacam": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:괴산군sns를빛낸최고의콘텐츠를뽑아라": {
-   "result": "대기",
-   "announcedAt": ""
   },
   "naverform:EE1e4WI3qrd": {
    "result": "대기",
@@ -1238,22 +558,6 @@
    "result": "대기",
    "announcedAt": "2026-12-16"
   },
-  "gshort:MniwhQf654SNimp49": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:무역보험빅데이터플랫폼수출공급망지도오픈바이어찾기미션후기": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:naver.me/FyArQCoP": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국장애인개발원인지도설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "url:aceetf.co.kr/cs/notice/7544": {
    "result": "대기",
    "announcedAt": "2027-01-07"
@@ -1261,262 +565,6 @@
   "title:ace미국aitop6plus초성퀴즈": {
    "result": "대기",
    "announcedAt": "2027-01-07"
-  },
-  "url:play.dpromotion.io/play/CACGBCACAJDJCCFJDFEF": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:kiwoom미국반도체top10커버드콜etf신규상장기념": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:F4WAPuqiNFq": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:2차한국원자력환경공단누리집만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:beyondapartment.kr/events/xi-292": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:미래의나의일상을부탁해": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:A6zFJ0uUTg3": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:대한민국펀드대상올해의혁신etf수상기념퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:campaign.daum-kg.net/2026seoulnews/": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:서울시10대뉴스투표올해가장큰행복을안겨준서울시정책은": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:koroad.or.kr/common/survey.do?surveyId=5641905b-da02-4468-9de8-1135b433972a": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국도로교통공단대표홈페이지고객만족도설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:JP2bBVAwEOb": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:하반기올림픽스포츠센터홍보효과성설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSdSmX9eHoLFW3jpsXh-FmdxbjTkoFxG1-JEUsgvIoTUC90HnA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:ddpx동대문슈퍼패스시민및사만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:E0yiMdrUazm": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:소식지만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:12월재정퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:166호독자의회속숨은공간찾기퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:wonju.go.kr/media/insertQuizJoin.do?key=771&quizNo=130": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:행복원주12월제564호퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_06.html": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:강남라이프12월가로세로퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSebkfHZ0LBfUFfdbgPGJCgOKxMQyjkelrEjsurqVpAWXiHe9Q": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:광업인의날기념도전광업골든벨퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:5ICuoJLc9MS": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:장애인과일터12월초성퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:Cdtyap5QwEM": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:국립중앙도서관오늘의도서관12월호읽으면보이는퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:reb.or.kr/r-one/portal/etc/event/insertBulletinPage.do": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:부동산테크리뉴얼오픈옥에티찾기": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:reb.or.kr/r-one/portal/etc/event01/insertBulletinPage.do": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:부동산테크리뉴얼오픈시세퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:EP3khT2pyL2": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:제4회광산뮤직on페스티벌시민의견수렴": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:AfJ4VwFUBhq": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:이용만족도및교육과정설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:finance.opentest.kr/": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:재정경제부정책mvp국민투표": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:4eB7DF26rdL": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:인천국제공항공사사회공헌전략설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:BSVsqyqZKSG": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:대국민장애인복지서비스제도인지조사및챗코디이용만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:campaign.daum-kg.net/edu4all/": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:서울시교육청공익캠페인35대정책방향으로변화용기있는점프": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:서울시교육청공익캠페인2서울교육지표관측짝꿍대공개": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:8KdmBcTRjYg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:인사혁신처국민추천제홍보문구만들기": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:서울시교육청공익캠페인1서울교육비전집중탐사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:campaign.daum-kg.net/shineyouth/": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:교육부공익캠페인": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLScBc-RLUVVxFAZGqHG4j0mhwkf5S2mqt_Rfpha9KyCdDxMiCA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국환경산업기술원홈페이지사용자만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSezSrkWX05lXBRENU0jhDHtH0EI2_Fd6VKkWL2CXh8b8IoJNw": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:ddp재난안전의식설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:form.kosac.re.kr/survey/8dCb3n7CVqqABjyCmIMI": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:사이언스타임즈하반기만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSelgkKeE4tgUemZhrG3aRu1jTIUzNJEiPspacwK266hLOOhlA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:kspo핵심가치유형테스트인증": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:mediastat.or.kr/kor/event/EventPage.html": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:방송통계포털12월ox퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
   },
   "naverform:GLHFNUmwDKv": {
    "result": "대기",
@@ -1526,104 +574,12 @@
    "result": "대기",
    "announcedAt": "2026-12-11"
   },
-  "url:ksurv.kr/akM3PT09Nj4": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:울산교육홍보계획수립설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gshort:yDAiMHbCshFxU3416": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:겨울호오늘도무사고안전수칙퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "gform:1FAIpQLSdRU2zI-J_gTAd8MNm5bCkJk0s0yTpBveQVACR6OkeRqwpEdQ": {
    "result": "당첨",
    "announcedAt": ""
   },
   "title:대구문해교육영상시청퀴즈": {
    "result": "당첨",
-   "announcedAt": ""
-  },
-  "naverform:ILvbAn4zlZu": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:교통약자배려문화및임산부배려석설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:campaign.daum-kg.net/2026sse/": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:쉽게배우는사회연대경제공익캠페인퍼즐": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:쉽게배우는사회연대경제공익캠페인능력고사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:IfCtMkjYoPs": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:서울역사박물관sns만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:8eeUlhBk3Cg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국콘텐츠진흥원매거진42호독자콘텐츠keep퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSflLZvX-zXHQs82d3N-oK6VuMgBxwcaDO9LFK77fenVpWHbWA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:건설현장워크웨어이미지및선호도설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:AzVRgpv7cus": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:국립환경과학원대표홈페이지서비스만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:9fhzYxV8Bel": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:종로문화재단홍보채널만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:JeNoRB6NWod": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:포천시10대뉴스선정및시민의견수렴설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSfH1PkGquNBOi_cWx1k-RRiFE4jkcziLsPtVZB3obO4FR5K_Q": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:kind2026sns채널인지도및만족도조사": {
-   "result": "대기",
    "announcedAt": ""
   },
   "gform:1FAIpQLSf1jmtKj1Wc9oQEaH7D9hZSQggSFbSbJL8XJ3bNtSJpQ7jFpA": {
@@ -1633,14 +589,6 @@
   "title:청년상인홍보설문조사": {
    "result": "대기",
    "announcedAt": "2026-12-21"
-  },
-  "naverform:HTDnxyJHDKg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:국립농업박물관누리집콘텐츠만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
   },
   "gshort:i7d7yaxJtBTdpyTJ7": {
    "result": "대기",
@@ -1666,138 +614,6 @@
    "result": "대기",
    "announcedAt": "2026-12-07"
   },
-  "naverform:KhJCd9vinJP": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:korad혁신적극행정우수사례선정국민공감투표": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:7vukTIu6qqA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:농지은행인지도및홍보만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:happyedu.moe.go.kr/happy/bbs/selectBoardList.do?bbsId=BBSMSTR_000000005200": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:행복한교육겨울호": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:BEXRHxynKkL": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:학교폭력예방교육지원센터홈페이지이용자만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:d1xj9jnsghsoar.cloudfront.net/?addr=1": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:울산문화관광재단고객만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gshort:Cpe4AwimesDYkiww7": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국문학번역원하반기대표웹사이트만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:BHYVR6InSQX": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:1q200커버드콜액티브etf신규상장퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:itour.incheon.go.kr/tourinfo/evnt/detail.do": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:인천투어bestcontentawards투표": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:2EqopXiE4Hg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSextsK-IyWnNwUEPnyl4WN-xvSpbR5g2QPeaGyZHaxthWstCg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:서비스이용자만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:seocho.go.kr/site/seocho/ex/poll/PollUserFForm.do?plIdx=PL00000250": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:서초구소식지12월호붉은양의해맞이새해소원을보내주세요": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "smore:6iFu48xpf8": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:인천문화재단sns만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:9ltwdyDFt3U": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:백호돌이캘린더나눔": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:Fm50qOHJpy8": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:1112월호독자설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:9rzNXA8oObD": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:국민체육진흥공단sns만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:E07Gy1p5sBE": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:광명시10대뉴스선정설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:EJiIF4QygiX": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:강북구캐릭터선호도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "gform:1FAIpQLSfEzlZFCkiqzl-9BRS-QgPaFkbbHxMcVbRbDKQxnnoXvSMxkA": {
    "result": "대기",
    "announcedAt": "2026-12-09"
@@ -1805,54 +621,6 @@
   "title:경북나드리경북웰니스관광지투표": {
    "result": "대기",
    "announcedAt": "2026-12-09"
-  },
-  "naverform:I8FsE3urxic": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:방송미디어통신위원회대국민정책홍보만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSdC73Tk37MLqLg8rzRpfczkxsrH6jMKc0woN59C28Cp_PZe2Q": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:서울교통공사sns만족도설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:FaJ2txDa0Ob": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:광산구sns채널만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:도성평등가족부대표누리집이용만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gshort:qBqAYrDdLrEm7ANK9": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSeVzWqwR_9O8xfRAh4SFOA7FMWEg2QGO7jH2JaQkglrbQtlsA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국농어촌공사만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
   },
   "gform:1FAIpQLScybR0BC5lEz3HercTjxOp2A3drq7p2Rz-41JSafvozcJkpEQ": {
    "result": "대기",
@@ -1862,14 +630,6 @@
    "result": "대기",
    "announcedAt": "2026-12-15"
   },
-  "naverform:A29CK5tnD46": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국석유공사2026하반기소셜미디어만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "url:tame-learning-b2c.notion.site/2b662a870dc5827ea83f81901eca953d": {
    "result": "대기",
    "announcedAt": "2026-12-15"
@@ -1877,14 +637,6 @@
   "title:과천도시공사제61호독자설문": {
    "result": "대기",
    "announcedAt": "2026-12-15"
-  },
-  "url:gsic.sports.or.kr/SurveyPop8.do": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:국제스포츠정보센터홈페이지만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
   },
   "naverform:EcOrGRIOgUB": {
    "result": "대기",
@@ -1902,18 +654,6 @@
    "result": "대기",
    "announcedAt": "2026-12-09"
   },
-  "url:ms.esurvey.kr/?ACCESS_KEY=c27664990a1843868383": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국관광공사한국관광콘텐츠랩만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:아르코2026sns채널만족도설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "gform:1BxmpDXwsSrOq4WCfYMgn-6R1e6c7kE7f7T9TMTLTxt4": {
    "result": "대기",
    "announcedAt": "2026-12-11"
@@ -1921,158 +661,6 @@
   "title:부산콘서트홀인스타그램만족도조사": {
    "result": "대기",
    "announcedAt": "2026-12-11"
-  },
-  "gform:1FAIpQLSdM8EjawjpTTzbOoucPScbBcX1c6E_eLGr7fcuuhzNUYfwYWA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:부산환경공단sns만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:1gnns4hoQ4I": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:바다온누리집이용자만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:seocho.go.kr/site/seocho/ex/poll/PollUserFForm.do?plIdx=PL00000248&searchType=V": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:서초구민이직접뽑는2026서초10대뉴스투표": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:srv.sthp.kr/survey/20260456/": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:인천항만공사smart포털홈페이지이용자만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:srv.sthp.kr/survey/20260455/": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:icon인천항컨테이너통합정보홈페이지이용자만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:srv.sthp.kr/survey/20260454/": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:인천항여객터미널홈페이지이용자만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:ATYFIGQHErI": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:인천관광공사sns채널만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:grtc.co.kr/subway/poll/poll123": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:광주교통공사혁신esg우수사례시민투표": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gshort:jsUQuu1idkzYGz3A8": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:연금투자고민털어놓기": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSfd1C9H_M4OdW8VG-vbbU8x9KqAgVFf-rjcPQkXvwAv7NmZwg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:소방청공식sns채널만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:gsis.kwdi.re.kr/gsis/kr/event/EventView.html": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:12월성인지통계퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gshort:1GY2c93x1FhA7T7d6": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:충남문화포털이용자만족도조사및경품": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:grtc.co.kr/subway/poll/poll121": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:광주교통공사홍보이미지만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:AOMyFsxvyFC": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:소통채널만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:kbedu.or.kr/event/2026/juvenile-support/index.html": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:교보교육재단소년보호기관교직원응원": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSccD3pQpPl3l1LI9dmz2PqVYJAx2V4KRJvZaRqbdhv3u4c85A": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:sns채널만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:5HP56RXqhUO": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:도국립박물관문화재단뉴스레터만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:JNGZ0eABOxH": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:통영대표명품수산물설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:2mRgatOeG76": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:월급방위대직장인생계비경감대국민의견수렴": {
-   "result": "대기",
-   "announcedAt": ""
   },
   "naverform:Ah2ud8Bb8C3": {
    "result": "대기",
@@ -2082,30 +670,6 @@
    "result": "대기",
    "announcedAt": "2026-12-09"
   },
-  "naverform:1zoq55zrvGV": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:함께만드는계양관광계양구관광활성화설문": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:ggtourstat26.vercel.app/": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:경기도주요관광지방문객실태조사통계이용자만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLScBEDkNPaODFaKE76k8ktqj9S1LxhEJpdUBxA-8K-RaD6ERKw": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:구독자와함께하는계양퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "gform:1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ": {
    "result": "대기",
    "announcedAt": "2026-12-18"
@@ -2113,62 +677,6 @@
   "title:지역n문화만족도조사": {
    "result": "대기",
    "announcedAt": "2026-12-18"
-  },
-  "gform:1FAIpQLSc_EVUUFb5pUhrKFkz6pKbv0g1Dg4h7_xz_7MHA2tVs5-0TJA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:안성시sns만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:문화예술홍보서포터즈문화g기시민만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSfJ_7k5ts7-hKTH0ez1r80A7jqwLo3A17dk6-BA_B57Gh-CWQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:경기도농수산진흥원홍보효과설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSeKubMiPyOxp5IuHZ34MgHrk9Ll3_OfPcGmegdemxCMGgWGNg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:하반기국립해양박물관sns만족도설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:techfocus.kr/quiz.php": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:kiat테크포커스독자퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:techfocus.kr/event.php": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:kiat테크포커스3주년케박사찾기": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:koddi.or.kr/stat/html/user/nosr/evnt/notySrvcEvnt.do": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:장애통계데이터포털방문자통계퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
   },
   "url:simpan.go.kr/eas/aa/ai/700/srvyDetail.do?cmnMenuCd=E11010000": {
    "result": "대기",
@@ -2178,54 +686,6 @@
    "result": "대기",
    "announcedAt": "2026-12-21"
   },
-  "naverform:6bPFs7yGQOI": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:대덕라이프12월호십자말풀이정답입력": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:10news.kofst.or.kr/vote/vote.asp": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국과학기술단체총연합회올해의10대과학기술뉴스대국민투표": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gshort:5Ri7LCz8bWa1sXuPA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:사이언스올하반기이용만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:1I1QjQVzdER": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:부산관광공사올겨울나에게필요한부산처방은": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:LAkb7Ymy3v9": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:서울중구소식지중구광장구민만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:E81AltezcIg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:안양시시민이뽑은10대뉴스투표": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "naverform:E2wbUS1KLIg": {
    "result": "미당첨",
    "announcedAt": "2026-12-09"
@@ -2234,22 +694,6 @@
    "result": "미당첨",
    "announcedAt": "2026-12-09"
   },
-  "url:onlinepage.co.kr/2026_gknu_medical/": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:국립경국대학교의과대학신설기념퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:4NCnNLpiDSS": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국어촌어항공단2차국가어항인식도설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "url:campaign.daum-kg.net/seoulconawards/m/": {
    "result": "미당첨",
    "announcedAt": "2026-12-10"
@@ -2257,22 +701,6 @@
   "title:서울인플루언서어워즈온라인투표": {
    "result": "미당첨",
    "announcedAt": "2026-12-10"
-  },
-  "naverform:70yOcgoA4jy": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:용인시산업진흥원sns채널이용만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSeIkD3V5T-uprDkvXF4M7tv5VPWASAT0B4fRRKrvSNQu6Vg5A": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한류조사연구아카이브만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
   },
   "naverform:5MMH1FvzOGV": {
    "result": "대기",
@@ -2290,38 +718,6 @@
    "result": "대기",
    "announcedAt": "2026-12-18"
   },
-  "url:survey.metrix.co.kr/?2026kha=": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:국가유산진흥원홈페이지만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:yangcheon.go.kr/site/yangcheon/ex/poll/PollUserFForm.do?plIdx=PL00000282": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:양천구를빛낸10대뉴스투표": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:ko.research.net/r/kigepe": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국양성평등교육진흥원기관인지도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:8KRJmKtk7Gs": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:대구교통공사경영성과설명회시민설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "naverform:5U6LWtyM3FB": {
    "result": "미당첨",
    "announcedAt": "2026-12-04"
@@ -2329,46 +725,6 @@
   "title:제8차미세먼지계절관리제ox퀴즈온라인캠페인": {
    "result": "미당첨",
    "announcedAt": "2026-12-04"
-  },
-  "naverform:85CTF0wqK8r": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:하반기호초성퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:GPydxAZDVPH": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:하반기호ox퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:icouncil.go.kr/main/vote/voteApplyForm.do?vote_seq=100": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:166호독자설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:dongnae.go.kr/index.dongnae?menuCd=DOM_000000104001009000": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:동래고을365호얼쑤동래퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:srv.sthp.kr/survey/20260453/": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:인천항만공사홈페이지이용자만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
   },
   "url:nl.go.kr/NL/contents/N41000000000.do?schM=surveyreg&svIdx=840": {
    "result": "대기",
@@ -2378,34 +734,6 @@
    "result": "대기",
    "announcedAt": "2026-12-14"
   },
-  "gform:1FAIpQLScyvtUWOXQ1YVjg51hS_zcQsNPcY4qfOjbtvz--jeI3TIpAGw": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:웹진이음11월호독자만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:yeonje.go.kr/inews/quiz.do?mId=0904000000": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:연제퀴즈371호": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:campaign.daum-kg.net/2028g20incheon/m/index.html": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:g20정상회의인천유치지지온라인서명운동": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:이력제품찾아보자": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "gform:1FAIpQLSeM8DDa4i2cHnB2QhA3wVifKKDNmqvDYbYu-khyR07gHUhJkg": {
    "result": "미당첨",
    "announcedAt": "2026-12-09"
@@ -2414,42 +742,6 @@
    "result": "미당첨",
    "announcedAt": "2026-12-09"
   },
-  "naverform:5vKIywg3bm3": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:우리안양소식지내가안양을좋아하는이유": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLScgJ9IwRxTUjYTOd2WMw6xgLeEi7FQ_nbO6hMIrnJ2qQ3IGIQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:인능말평이용자만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:노원구건강도시마음건강4행시챌린지": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:ko.surveymonkey.com/r/FBVJMMZ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:해양환경공단esg경영보고서이해관계자중대성평가설문": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSeI9VmsqLyBbfOeIclJYj9YMd3171PO9ydl9Czb-jukfJ1PMg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:강원문화재단고객만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "naverform:KcfvdpYpFID": {
    "result": "대기",
    "announcedAt": "2026-12-09"
@@ -2457,30 +749,6 @@
   "title:식약처튼튼먹거리매장설문온라인": {
    "result": "대기",
    "announcedAt": "2026-12-09"
-  },
-  "naverform:CpaIiWRnHsP": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:withyourperspective웹진독자의견설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:8qkHhwrrub0": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:도영상물등급위원회누리집만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:BGZCjyRpt12": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:대한체육회sns만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
   },
   "naverform:C3QCOSoHbGx": {
    "result": "대기",
@@ -2498,14 +766,6 @@
    "result": "대기",
    "announcedAt": "2026-12-09"
   },
-  "naverform:BuCvGfxfsuU": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:세계에이즈의날기념hivaids바로알기ox퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "url:nkinfo.unikorea.go.kr/nkp/main/portalMain.do": {
    "result": "대기",
    "announcedAt": "2026-12-11"
@@ -2522,14 +782,6 @@
    "result": "미당첨",
    "announcedAt": "2026-12-09"
   },
-  "gform:1FAIpQLSeEOuRN0GddX2fwkKROFBnFigcS8GnYTW9OPWW-R_-Z_OrejA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:레드플래그체크": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "gform:1FAIpQLSeO4PTjpcqGa30n44hELRmYbi2cw2m9y-cMpUDLK-H_0dGIkQ": {
    "result": "대기",
    "announcedAt": "2026-12-11"
@@ -2537,22 +789,6 @@
   "title:부산광역시시민열린마루홈페이지이용불편사항및개선건의": {
    "result": "대기",
    "announcedAt": "2026-12-11"
-  },
-  "gform:1FAIpQLSeEYrrZ_2rwYu4po2arQzzebjNNelo8KTmN0jok4DdItQEhtg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:파주출판문화정보산업단지기본계획수립및타당성조사설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:8T65R1qZePQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:제주도청블로그이용자만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
   },
   "naverform:8GSFb75C5a4": {
    "result": "대기",
@@ -2570,22 +806,6 @@
    "result": "대기",
    "announcedAt": "2026-12-09"
   },
-  "gform:1FAIpQLScLztr4URwK2rsCo-l7n1FreX-KGXjp5kkZ9JuEHxq1Vy3gUg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국에너지정보문화재단웹사이트및에너지뉴스클리핑홍보캠페인": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:drought.go.kr/menu/surv/satisfactionSurv.do": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:국가가뭄정보포털사용자만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "naverform:IzvcZwhQzUl": {
    "result": "대기",
    "announcedAt": "2026-12-04"
@@ -2593,22 +813,6 @@
   "title:제2회상주쌀학력고사미소진품탐구영역": {
    "result": "대기",
    "announcedAt": "2026-12-04"
-  },
-  "gform:1FAIpQLSd_fgtsrYBugFx_6LCUPbJC8DE3i-WX2bbDijKh8LiPGMl2Yg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:국가한의임상정보포털만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:Cn7ZKWhyDs7": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:경남경찰청치안정책설문조사": {
-   "result": "대기",
-   "announcedAt": ""
   },
   "naverform:1sj76eYNSTI": {
    "result": "미당첨",
@@ -2618,22 +822,6 @@
    "result": "미당첨",
    "announcedAt": "2026-12-10"
   },
-  "naverform:GCp2zo64P7F": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국우표포털만족도설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:FK6PWxCVmrW": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:분리배출올바로알기sns퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "gform:1FAIpQLSeSEZ5P9appPgSrOdpBFNJfhe1HeHqOL8slIze6d1bluAshMA": {
    "result": "대기",
    "announcedAt": "2026-12-11"
@@ -2641,46 +829,6 @@
   "title:부천문화재단홍보채널만족도조사": {
    "result": "대기",
    "announcedAt": "2026-12-11"
-  },
-  "naverform:4Jz7MccI3Pr": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:북항재개발사업국민체감도설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:착한가격업소및홈페이지이용자만족도설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLScJqGT9Hc6rmeytNYhnNzbhvRteo7ZLYCi1i1grbMR_aVtEnQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:중앙응급의료센터sns이용및만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSdqTqo_GQz4CADQnh5cR4pBUVwlP1kuKjAthe4sMtpVUo36VQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:적극행정우수사례투표": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:정부디지털소통활동온라인평가": {
-   "result": "대기",
-   "announcedAt": ""
   },
   "gform:1FAIpQLSd4LMJm1UhaoGEOT1J1NcxtWZKHQwBj0FHIHZljujNxkJgoVQ": {
    "result": "대기",
@@ -2690,14 +838,6 @@
    "result": "대기",
    "announcedAt": "2026-12-11"
   },
-  "gform:1FAIpQLSel7roBtESLIoULmKIqtI5iM0g_ksk2Wxjdwi1lLxu4xZg79A": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:인천문화재단뉴스레터파도파도만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "gform:1FAIpQLSchyNmm3unFSa-UKpqI-FUVRIRX0MtBX9K7m7SU8JcWxctVFw": {
    "result": "미당첨",
    "announcedAt": "2026-12-09"
@@ -2705,30 +845,6 @@
   "title:경기관광플랫폼이용만족도조사": {
    "result": "미당첨",
    "announcedAt": "2026-12-09"
-  },
-  "url:wonju.go.kr/survey/survey_write/IspOuJaR": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:원주시누리집만족도설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:1LECB8YvJHR": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:순신의동작에한마디": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:FYXN7zlh7su": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:서울시공식블로그만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
   },
   "naverform:DXtX9R1h4St": {
    "result": "대기",
@@ -2746,22 +862,6 @@
    "result": "대기",
    "announcedAt": "2026-12-11"
   },
-  "naverform:40fhsz2VPHw": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:야간관광테마관운영만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:JsbhhcPWUcK": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:신청주의개선정책브랜드명칭": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "naverform:H6zEUYRuyH8": {
    "result": "대기",
    "announcedAt": "2026-12-04"
@@ -2770,62 +870,6 @@
    "result": "대기",
    "announcedAt": "2026-12-04"
   },
-  "naverform:4DA5ieRG7qo": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:at중장기경영전략2차설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:3XsDNzAHpAe": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:강서구sns만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:8K10AYdT4q": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:kinac뉴스레터서비스경험및만족도설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:1tZa592W8al": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:구정소식지희망북구독자만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:8dZF4fC3RY0": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:정책홍보캠페인설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:FJiuGBYjWI0": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:대구오페라하우스sns만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:9V12TYkBCm7": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:국립현대미술관뮤클리2026설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "naverform:IcUVM1aRcvf": {
    "result": "대기",
    "announcedAt": "2026-12-11"
@@ -2833,22 +877,6 @@
   "title:서산시sns채널만족도설문조사": {
    "result": "대기",
    "announcedAt": "2026-12-11"
-  },
-  "naverform:edgP9GciY9": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:통합건강증진사업건강요구도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:KGJgBefl2Eg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:용산자치이음페스타우승팀맞히기": {
-   "result": "대기",
-   "announcedAt": ""
   },
   "naverform:IhgdAYMLMr5": {
    "result": "대기",
@@ -2866,22 +894,6 @@
    "result": "대기",
    "announcedAt": "2026-12-11"
   },
-  "naverform:A9ez79gXKd2": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:질병관리청": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:K03kpNT3INE": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:경기아트센터2026sns채널이용자만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "naverform:LKPj13cdjyv": {
    "result": "미당첨",
    "announcedAt": "2026-12-09"
@@ -2889,14 +901,6 @@
   "title:남양주시2026연말정산": {
    "result": "미당첨",
    "announcedAt": "2026-12-09"
-  },
-  "naverform:Iqcm5Jzk4bb": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:고용노동부": {
-   "result": "대기",
-   "announcedAt": ""
   },
   "naverform:A8BaJ0ZZlk4": {
    "result": "대기",
@@ -2914,38 +918,6 @@
    "result": "대기",
    "announcedAt": "2026-12-11"
   },
-  "naverform:JgeRG3yWp0v": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:의정부시공식sns채널만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:437vkgwWY3G": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:중앙사회서비스원2026대표홈페이지이용자만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:LdacHg2nAVq": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:광진구시설관리공단뉴미디어만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:3dbwHAAQTjJ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:장성군세계유산필암서원프로그램만족도선호도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
   "naverform:JjrD6W0OeUR": {
    "result": "대기",
    "announcedAt": "2026-12-04"
@@ -2953,299 +925,364 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
-  },
-  "url:forms.gle/Gxx5YJZ2kZ6cgCncA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:사이언스올2026사이언스올새해인사말어드벤트event": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:forms.gle/y8seVd2prmHmaRTo9": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:지방시대위원회국민의견수렴설문조사이벤트": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:5KJcWLUo9M2": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:2026경영우수사례온라인시민투표": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:HZZM5lBWiuI": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:2026년청소년상상티t움퀴즈이벤트": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:forms.gle/dHzG9Rn2CEpEG6dP7": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:vKFNt9BtzK": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:naver.me/xCjJiGTp": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:2026년도전북온라인홍보채널만족도조사이벤트": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:ksure.or.kr/rh-kr/bbs/i-412/detail.do?ntt_sn=625141": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSd3CkHAF15cXCJpJHoiZnv_5OtU9_x4gH2U2SEu5aIR3cnFTg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:k-sight수출공급망지도오픈이벤트": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:korad.or.kr/korad/board/view.do?board_idx=1332752": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:2026년2차한국원자력환경공단누리집홈페이지만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLScnrvaqq-wjelfeJ53YPrQrDQRKMIWcBOvY_xCvhhvHOEQauw": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:daegumaeul.org/content/04center_news/01_01.php?s_ho=95": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:달팽이웹진95호독자퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLScBOqnf3_QVhTB2RW36tQBqfKd-B5JpHhim1wuhuO6pfYnFVQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:webzine.jpdc.co.kr/html/vol73/sub04_01.php": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:삼다소담웹진73호구독": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:tour.jb.go.kr/usr/tourhelper/newsletter/reject/apply.do": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:투어전북전북뉴스레터구독": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSfH1YVxIwTbEhfyWWR_k4Gh5xkxGtcKhYjxsqY1ynpicGAxIg": {
-   "result": "대기",
-   "announcedAt": "2026-12-17"
-  },
-  "url:instagram.com/p/Dgge8Cnj1aH": {
-   "result": "대기",
-   "announcedAt": "2026-12-17"
-  },
-  "title:경기상상캠퍼스만족도조사이벤트": {
-   "result": "대기",
-   "announcedAt": "2026-12-17"
-  },
-  "insta:DfY9l01hCrQ": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "url:instagram.com/p/DfY9l01hCrQ": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "title:백조씽크깜뽀르테팝업소문내기이벤트": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "insta:Df3uksFvHWi": {
-   "result": "대기",
-   "announcedAt": "2026-12-17"
-  },
-  "url:instagram.com/p/Df3uksFvHWi": {
-   "result": "대기",
-   "announcedAt": "2026-12-17"
-  },
-  "title:기후에너지환경부기후약속소문내기": {
-   "result": "대기",
-   "announcedAt": "2026-12-17"
-  },
-  "insta:Dgv3a3-Io1H": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:instagram.com/p/Dgv3a3-Io1H": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:KCC스위첸고마운사람태그": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:DgwrK9sBeDe": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:instagram.com/p/DgwrK9sBeDe": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:벨킨홀리데이친구에게알리기": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:DgY5DVMkgY3": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:instagram.com/p/DgY5DVMkgY3": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:삼성물산취준생친구응원": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:DgduHfjpNg5": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:instagram.com/p/DgduHfjpNg5": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한성기업연말홈파티밸런스게임": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:Dgg60aYj02g": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:instagram.com/p/Dgg60aYj02g": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:인천신용보증재단친구와함께팔로우댓글": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:Dgt3bljmCaE": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:instagram.com/p/Dgt3bljmCaE": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:복지멤버십도전복지골든벨": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:Dgq52CysB2j": {
-   "result": "대기",
-   "announcedAt": "2026-12-14"
-  },
-  "url:instagram.com/p/Dgq52CysB2j": {
-   "result": "대기",
-   "announcedAt": "2026-12-14"
-  },
-  "title:매드포갈릭연말파티메뉴댓글": {
-   "result": "대기",
-   "announcedAt": "2026-12-14"
-  },
-  "insta:Dgw0mluH-IP": {
-   "result": "대기",
-   "announcedAt": "2026-12-31"
-  },
-  "url:instagram.com/p/Dgw0mluH-IP": {
-   "result": "대기",
-   "announcedAt": "2026-12-31"
-  },
-  "title:신한금융따뜻한발걸음솔선수범러": {
-   "result": "대기",
-   "announcedAt": "2026-12-31"
   }
  },
  "entries": [
   {
-   "no": 371,
+   "no": 397,
    "appliedAt": "2026-12-12",
-   "platform": "구글폼",
-   "title": "국회방송 ⌜연말 감사 댓글 이벤트⌟",
-   "prize": "Apple 2026 에어팟 5 (5명), BBQ 황금올리브치킨+콜라1.25L 모바일쿠폰 (130명), 스타벅스 카페 아메리카노T (150명)",
-   "deadline": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "신한금융그룹 따뜻한 발걸음 EVENT 1 내 주변 솔선수범러 찾기",
+   "prize": "스타벅스 카페 아메리카노T 2잔 (5명)",
+   "deadline": "2026-12-23",
    "deadlineTime": "",
    "result": "대기",
-   "announcedAt": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform",
-   "note": "유튜브 @NATV_korea 신규 구독(구독중 캡처)+이벤트 Shorts에 @jangbagunirob 댓글 → 인증샷 2장 업로드 → 응답 기록(11:58)",
+   "announcedAt": "2026-12-31",
+   "url": "https://www.instagram.com/p/Dgw0mluH-IP/",
+   "note": "친구 태그형(EVENT 1). 팔로우+좋아요+일상을 따뜻하게 해준 고마운 친구 태그와 마음 댓글. 팔로잉·좋아요 285→286·댓글 196→197 확인, 태그 @jamesgyeom @jubi0514",
    "keys": [
-    "gform:1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA",
-    "url:docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform",
-    "url:youtube.com/shorts/KFPNSkuFnIk",
-    "title:국회방송⌜연말감사댓글이벤트⌟"
+    "insta:Dgw0mluH-IP",
+    "url:instagram.com/p/Dgw0mluH-IP",
+    "title:신한금융따뜻한발걸음솔선수범러"
    ]
   },
   {
-   "no": 372,
+   "no": 396,
    "appliedAt": "2026-12-12",
-   "platform": "구글폼",
-   "title": "서울사료총서, 최애 도서 찾기! 투표 이벤트 (서울역사편찬원)",
-   "prize": "고양이 사쉐(방향제) 50명 추첨",
-   "deadline": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "매드포갈릭 연말파티 메뉴 댓글 이벤트",
+   "prize": "매드갈릭 골고루 세트 2인 또는 미트 더블 세트 2인",
+   "deadline": "2026-12-12",
    "deadlineTime": "",
    "result": "대기",
-   "announcedAt": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSczZ-rsDWkVpACYHp8Cic_Y3is32XCq7D8zaDaFP7rAUsDgcQ/viewform",
-   "note": "제11권 국역 경성발달사 선택 + 개인정보 동의 2건 → 응답 기록(12:02)",
+   "announcedAt": "2026-12-14",
+   "url": "https://www.instagram.com/p/Dgq52CysB2j/",
+   "note": "친구 태그형. 팔로우+연말 모임에 시킬 메뉴 번호 댓글+같이 갈 친구 태그. 팔로잉·댓글 977→978 확인, 태그 @juho_jang91 @mychoinki_88",
    "keys": [
-    "gform:1FAIpQLSczZ-rsDWkVpACYHp8Cic_Y3is32XCq7D8zaDaFP7rAUsDgcQ",
-    "url:forms.gle/aCybAv8jn5D94Zos7",
-    "title:서울사료총서최애도서찾기투표이벤트"
+    "insta:Dgq52CysB2j",
+    "url:instagram.com/p/Dgq52CysB2j",
+    "title:매드포갈릭연말파티메뉴댓글"
    ]
   },
   {
-   "no": 373,
+   "no": 395,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "복지멤버십 도전 복지 골든벨 댓글 이벤트",
+   "prize": "투썸플레이스 아메리카노 (40명 추첨)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://www.instagram.com/p/Dgt3bljmCaE",
+   "note": "퀴즈 댓글형(친구 태그 병기). 정답 1번 1 / 2번 O / 3번 O + 함께 풀 친구 태그, @ssiskorea 팔로우. 댓글 노출 확인(881), 태그 @juho_jang91 @mychoinki_88",
+   "keys": [
+    "insta:Dgt3bljmCaE",
+    "url:instagram.com/p/Dgt3bljmCaE",
+    "title:복지멤버십도전복지골든벨"
+   ]
+  },
+  {
+   "no": 394,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "인천신용보증재단 친구와 함께하는 팔로우+댓글 이벤트",
+   "prize": "투썸플레이스 1만원권 모바일쿠폰 (9명)",
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://www.instagram.com/p/Dgg60aYj02g/",
+   "note": "친구 태그형. 팔로우+친구 태그+\"팔로우완료\" 댓글. 팔로잉·댓글 1033→1034 화면 노출 확인, 태그 @juho_jang91 @mychoinki_88",
+   "keys": [
+    "insta:Dgg60aYj02g",
+    "url:instagram.com/p/Dgg60aYj02g",
+    "title:인천신용보증재단친구와함께팔로우댓글"
+   ]
+  },
+  {
+   "no": 393,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "한성기업 연말 홈파티 밸런스게임 친구 태그 이벤트",
+   "prize": "콤비부어스트 파티 330g*2 + 맛있는 전골어묵 270g (30명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://www.instagram.com/p/DgduHfjpNg5/",
+   "note": "친구 태그형. 팔로우+좋아요+홈파티 메뉴 선택 댓글+함께 홈파티 할 친구 태그. 팔로잉·좋아요 1312→1313·댓글 1152→1153 확인, 태그 @juho_jang91 @mychoinki_88",
+   "keys": [
+    "insta:DgduHfjpNg5",
+    "url:instagram.com/p/DgduHfjpNg5",
+    "title:한성기업연말홈파티밸런스게임"
+   ]
+  },
+  {
+   "no": 392,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "삼성물산 상사부문 취준생 친구 응원 이벤트",
+   "prize": "교보문고 1만원권 (20명·10쌍)",
+   "deadline": "2027-01-03",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://www.instagram.com/p/DgY5DVMkgY3",
+   "note": "친구 태그형. 좋아요+댓글에 친구 태그와 응원 한마디(나와 태그된 친구 모두 @samsungcnt.trading 팔로우 필요 — 태그 계정 팔로우는 미이행). 팔로잉·좋아요·댓글 286→287 확인, 태그 @jubi0514 @_somisomi",
+   "keys": [
+    "insta:DgY5DVMkgY3",
+    "url:instagram.com/p/DgY5DVMkgY3",
+    "title:삼성물산취준생친구응원"
+   ]
+  },
+  {
+   "no": 391,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "벨킨 코리아 홀리데이 광고 친구에게 알리기 이벤트",
+   "prize": "벨킨 Qi2 25W 3in1 무선충전기 WIZ052 / 벨킨 1000원 상당 (9명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://www.instagram.com/p/DgwrK9sBeDe",
+   "note": "친구 태그형. 팔로우+좋아요+댓글에 친구 태그(+@belkinkr·@belkin 멘션). 팔로잉·좋아요 289→290·댓글 147→148 확인, 태그 @mychoinki_88 @_somisomi",
+   "keys": [
+    "insta:DgwrK9sBeDe",
+    "url:instagram.com/p/DgwrK9sBeDe",
+    "title:벨킨홀리데이친구에게알리기"
+   ]
+  },
+  {
+   "no": 390,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "KCC 스위첸 '고마운 사람 태그하고 배라쿠폰' 이벤트",
+   "prize": "배스킨라빈스 기프티콘·식음료 기프티콘 (수량 미표기)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://www.instagram.com/p/Dgv3a3-Io1H/",
+   "note": "친구 태그형. 팔로우+좋아요+2026년 고마운 사람 태그+한마디. 팔로잉·좋아요·댓글 276→277 확인, 태그 @jamesgyeom @jubi0514",
+   "keys": [
+    "insta:Dgv3a3-Io1H",
+    "url:instagram.com/p/Dgv3a3-Io1H",
+    "title:KCC스위첸고마운사람태그"
+   ]
+  },
+  {
+   "no": 389,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "기후에너지환경부 기후약속 소문내기 댓글 이벤트",
+   "prize": "편의점 상품권 5천원권 (30명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "url": "https://www.instagram.com/p/Df3uksFvHWi",
+   "note": "친구 태그형. 나만의 기후행동 실천 약속+함께 실천할 친구 태그 댓글(팔로우 조건 없음). 댓글 971→972 확인, 태그 @jubi0514 @_somisomi",
+   "keys": [
+    "insta:Df3uksFvHWi",
+    "url:instagram.com/p/Df3uksFvHWi",
+    "title:기후에너지환경부기후약속소문내기"
+   ]
+  },
+  {
+   "no": 388,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "[백조씽크] 깜뽀르테 팝업 소문내기 이벤트",
+   "prize": "투썸플레이스 1만원권 (50명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "url": "https://www.instagram.com/p/DfY9l01hCrQ/",
+   "note": "친구 태그형. 캡션 확인: 본 게시글 댓글에 함께 소식 나눌 사람 태그+기대평(팔로우 조건 없음). 댓글 1073→1074 확인, 태그 @mychoinki_88 @_somisomi",
+   "keys": [
+    "insta:DfY9l01hCrQ",
+    "url:instagram.com/p/DfY9l01hCrQ",
+    "title:백조씽크깜뽀르테팝업소문내기이벤트"
+   ]
+  },
+  {
+   "no": 387,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "2026 경기상상캠퍼스 만족도 조사 이벤트",
+   "prize": "다이소 모바일 금액권 5,000원 (100명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfH1YVxIwTbEhfyWWR_k4Gh5xkxGtcKhYjxsqY1ynpicGAxIg/viewform",
+   "note": "인스타 @sscampus.kr 팔로우·좋아요·응원 댓글 남기고 만족도 조사 제출(15:20). 당첨 연락은 인스타 DM(@[계정 비공개])",
+   "keys": [
+    "gform:1FAIpQLSfH1YVxIwTbEhfyWWR_k4Gh5xkxGtcKhYjxsqY1ynpicGAxIg",
+    "url:instagram.com/p/Dgge8Cnj1aH",
+    "title:경기상상캠퍼스만족도조사이벤트"
+   ]
+  },
+  {
+   "no": 386,
    "appliedAt": "2026-12-12",
    "platform": "자체사이트",
-   "title": "인천 공간정보 포털 아이맵(I-MAP) 이용 만족도 조사",
-   "prize": "커피 쿠폰 5,000원권 (50명 추첨)",
-   "deadline": "2026-12-13",
+   "title": "[투어전북] 전북 뉴스레터 구독 이벤트",
+   "prize": "네이버페이 포인트 5천원권 (50명 추첨)",
+   "deadline": "2026-12-18",
    "deadlineTime": "",
    "result": "대기",
    "announcedAt": "",
-   "url": "https://imap.incheon.go.kr/sgp/ias/publicSrvy/start?srvySn=8",
-   "note": "남/30대 → 설문 11문항 + 개인정보 동의 → 설문조사 제출 완료 화면(12:12)",
+   "url": "https://tour.jb.go.kr/board/view.do?boardId=BBS_0000001&dataSid=52338&menuCd=DOM_000000111005000000",
+   "note": "전북 뉴스레터 수신신청 완료(14:33)",
    "keys": [
-    "url:imap.incheon.go.kr/sgp/ias/publicSrvy/start",
-    "url:imap.incheon.go.kr/sgp/ias/publicSrvy/participate",
-    "url:www.incheon.go.kr/IC010101/view",
-    "title:인천공간정보포털아이맵imap이용만족도조사"
+    "url:tour.jb.go.kr/usr/tourhelper/newsletter/reject/apply.do",
+    "title:투어전북전북뉴스레터구독"
+   ]
+  },
+  {
+   "no": 385,
+   "appliedAt": "2026-12-12",
+   "platform": "자체사이트",
+   "title": "제주개발공사 <삼다소담> 웹진 73호 구독 이벤트",
+   "prize": "네이버페이 5만원 1명·3만원 2명·3천원 10명 (13명 추첨)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://webzine.jpdc.co.kr/html/vol73/sub04_01.php",
+   "note": "웹진 뉴스레터 구독신청 완료 후 구글폼 제출(14:24)",
+   "keys": [
+    "gform:1FAIpQLScBOqnf3_QVhTB2RW36tQBqfKd-B5JpHhim1wuhuO6pfYnFVQ",
+    "url:webzine.jpdc.co.kr/html/vol73/sub04_01.php",
+    "title:삼다소담웹진73호구독"
+   ]
+  },
+  {
+   "no": 384,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "[대구마을센터] 달팽이 웹진 95호 독자퀴즈 이벤트",
+   "prize": "커피 쿠폰 (당첨 25명 추첨)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScnrvaqq-wjelfeJ53YPrQrDQRKMIWcBOvY_xCvhhvHOEQauw/viewform",
+   "note": "웹진 95호 실제 확인 후 '성동구 도시재생지 탐방'을 정답으로 제출(14:20)",
+   "keys": [
+    "gform:1FAIpQLScnrvaqq-wjelfeJ53YPrQrDQRKMIWcBOvY_xCvhhvHOEQauw",
+    "url:daegumaeul.org/content/04center_news/01_01.php?s_ho=95",
+    "title:달팽이웹진95호독자퀴즈"
+   ]
+  },
+  {
+   "no": 382,
+   "appliedAt": "2026-12-12",
+   "platform": "자체사이트",
+   "title": "K-SIGHT '수출 공급망 지도' 오픈 이벤트 (한국무역보험공사)",
+   "prize": "커피 쿠폰 2만원 (50명 추첨)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-412/detail.do?ntt_sn=625141",
+   "note": "K-SIGHT 수출공급망지도에서 '화장품 제조업'→베트남 바이어 실제 조회 후 후기 폼 제출(13:24). 미션 수행형",
+   "keys": [
+    "url:ksure.or.kr/rh-kr/bbs/i-412/detail.do?ntt_sn=625141",
+    "gform:1FAIpQLSd3CkHAF15cXCJpJHoiZnv_5OtU9_x4gH2U2SEu5aIR3cnFTg",
+    "title:k-sight수출공급망지도오픈이벤트"
+   ]
+  },
+  {
+   "no": 381,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "2026년도 전북 온라인 홍보 채널 만족도 조사 이벤트",
+   "prize": "투썸플레이스 1만원권 (100명 추첨)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://form.naver.com/response/vKFNt9BtzK",
+   "note": "무로그인 네이버폼 4페이지 — 채널 만족도·콘텐츠 선호 → 제출(13:16)",
+   "keys": [
+    "naverform:vKFNt9BtzK",
+    "url:naver.me/xCjJiGTp",
+    "title:2026년도전북온라인홍보채널만족도조사이벤트"
+   ]
+  },
+  {
+   "no": 379,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "2026년 청소년 상상티(T)움 퀴즈 이벤트",
+   "prize": "5,000원 상당 기프티콘 (40명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://form.naver.com/response/HZZM5lBWiuI",
+   "note": "무로그인 네이버폼 — 퀴즈 5문항(상상티움·Test·10개소·체험프로그램) + 인적사항 → 제출(13:05)",
+   "keys": [
+    "naverform:HZZM5lBWiuI",
+    "title:2026년청소년상상티t움퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 378,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "2026 경영 우수사례 온라인 시민 투표 (대전시설관리공단)",
+   "prize": "모바일 기프티콘 (40명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://form.naver.com/response/5KJcWLUo9M2",
+   "note": "무로그인 네이버폼 — 우수사례 2건 선택 + 동의 → 제출(13:02)",
+   "keys": [
+    "naverform:5KJcWLUo9M2",
+    "title:2026경영우수사례온라인시민투표"
+   ]
+  },
+  {
+   "no": 377,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "지방시대위원회 국민 의견 수렴 설문조사 이벤트",
+   "prize": "30만원 1명 / 10만원 3명 / 5만원 6명 / 네이버페이 5천원 10명 (12/20 마감)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw/viewform",
+   "note": "12페이지 — 남성·30대·부산울산경남·기타·일자리경제 / 주거·교통·일자리 의견 3건 작성 → 제출 완료(12:55)",
+   "keys": [
+    "gform:1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw",
+    "url:forms.gle/y8seVd2prmHmaRTo9",
+    "title:지방시대위원회국민의견수렴설문조사이벤트"
+   ]
+  },
+  {
+   "no": 375,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "식약처 수입수산물 위생약정 쇼츠 댓글 이벤트",
+   "prize": "올리브영 상품권 1만원권(100명), 다이소 상품권 1만원권(50명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfrumMtReljgD4VmFF-7S0APoPVxOVcVWTyRk_-O1bQH5QijQ/viewform",
+   "note": "@MFDS 신규 구독+좋아요, 연어 쇼츠에 @jangbagunirob 댓글 → 폼에 닉네임 [비공개] 원문 기재 → 응답 기록(12:31)",
+   "keys": [
+    "gform:1FAIpQLSfrumMtReljgD4VmFF-7S0APoPVxOVcVWTyRk_-O1bQH5QijQ",
+    "url:youtube.com/shorts/uCDkl4GXpqk",
+    "title:식약처수입수산물위생약정쇼츠댓글이벤트"
    ]
   },
   {
@@ -3267,21 +1304,40 @@
    ]
   },
   {
-   "no": 375,
+   "no": 372,
    "appliedAt": "2026-12-12",
    "platform": "구글폼",
-   "title": "식약처 수입수산물 위생약정 쇼츠 댓글 이벤트",
-   "prize": "올리브영 상품권 1만원권(100명), 다이소 상품권 1만원권(50명)",
-   "deadline": "2026-12-18",
+   "title": "서울사료총서, 최애 도서 찾기! 투표 이벤트 (서울역사편찬원)",
+   "prize": "고양이 사쉐(방향제) 50명 추첨",
+   "deadline": "2026-12-13",
    "deadlineTime": "",
    "result": "대기",
-   "announcedAt": "2026-12-22",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfrumMtReljgD4VmFF-7S0APoPVxOVcVWTyRk_-O1bQH5QijQ/viewform",
-   "note": "@MFDS 신규 구독+좋아요, 연어 쇼츠에 @jangbagunirob 댓글 → 폼에 닉네임·댓글 원문 기재 → 응답 기록(12:31)",
+   "announcedAt": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSczZ-rsDWkVpACYHp8Cic_Y3is32XCq7D8zaDaFP7rAUsDgcQ/viewform",
+   "note": "제11권 국역 경성발달사 선택 + 개인정보 동의 2건 → 응답 기록(12:02)",
    "keys": [
-    "gform:1FAIpQLSfrumMtReljgD4VmFF-7S0APoPVxOVcVWTyRk_-O1bQH5QijQ",
-    "url:youtube.com/shorts/uCDkl4GXpqk",
-    "title:식약처수입수산물위생약정쇼츠댓글이벤트"
+    "gform:1FAIpQLSczZ-rsDWkVpACYHp8Cic_Y3is32XCq7D8zaDaFP7rAUsDgcQ",
+    "url:forms.gle/aCybAv8jn5D94Zos7",
+    "title:서울사료총서최애도서찾기투표이벤트"
+   ]
+  },
+  {
+   "no": 371,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "국회방송 ⌜연말 감사 댓글 이벤트⌟",
+   "prize": "Apple 2026 에어팟 5 (5명), BBQ 황금올리브치킨+콜라1.25L 모바일쿠폰 (130명), 스타벅스 카페 아메리카노T (150명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform",
+   "note": "유튜브 @NATV_korea 신규 구독(구독중 캡처)+이벤트 Shorts에 @jangbagunirob 댓글 → 인증샷 2장 업로드 → 응답 기록(11:58)",
+   "keys": [
+    "gform:1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA",
+    "url:docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform",
+    "url:youtube.com/shorts/KFPNSkuFnIk",
+    "title:국회방송⌜연말감사댓글이벤트⌟"
    ]
   },
   {
@@ -3380,7 +1436,7 @@
    "url": "https://mvoting.seoul.go.kr/99953",
    "result": "대기",
    "announcedAt": "",
-   "note": "02-120 문자 인증(5자리 코드) · 전화번호 ***-****-****만 입력(이름·지역란 없음) · 남성·30대 · 3표: 노들섬 수변문화공간 조성·외로움 없는 서울·한강 드론라이트쇼 · \"투표에 참여해주셔서 감사합니다\" 확인, 투표수 4,482→4,484 (12/12 11:02)",
+   "note": "02-120 문자 인증(5자리 코드) · 전화번호 010-5855-5709만 입력(이름·지역란 없음) · 남성·30대 · 3표: 노들섬 수변문화공간 조성·외로움 없는 서울·한강 드론라이트쇼 · \"투표에 참여해주셔서 감사합니다\" 확인, 투표수 4,482→4,484 (12/12 11:02)",
    "keys": [
     "url:mvoting.seoul.go.kr/99953",
     "title:올해가장큰행복을안겨준서울의정책은"
@@ -3519,7 +1575,8 @@
    "note": "인스타 @gbdc_hauri 기존 팔로잉 확인 → 팔로우 화면 캡처 업로드 → 12/03 이벤트 게시물에 @[계정 비공개] 댓글 게시(08:18) → 콘텐츠 제안·응모자/***-****-****·동의 → \"응답이 기록되었습니다\" 확인(08:15) · 발표 12/16",
    "keys": [
     "gform:1FAIpQLSf9WJjVuW31LN8M54z3vcOGtf0HyQFA3eu3wZH898FRE210Fw",
-    "title:경상북도개발공사콘텐츠추천댓글"
+    "title:경상북도개발공사콘텐츠추천댓글",
+    "insta:DgY1xcPmNBa"
    ]
   },
   {
@@ -3604,7 +1661,8 @@
    "note": "인스타 @wowjejusi 기존 팔로우 확인 + 유튜브 @wowjejusi 구독(구독중) → 캡처 2장 업로드(forms.gle/2SkwRvRa6yZtLYPQA) · 인스타 [계정 비공개]·유튜브 @jangbagunirob·응모자·***-****-****·동의 → \"응답이 기록되었습니다\" 확인(14:12) · 발표 12/18",
    "keys": [
     "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg",
-    "title:제주시공식sns채널구독"
+    "title:제주시공식sns채널구독",
+    "gshort:2SkwRvRa6yZtLYPQA"
    ]
   },
   {
@@ -4195,12 +2253,11 @@
    "deadlineTime": "",
    "url": "https://forms.gle/2SkwRvRa6yZtLYPQA",
    "result": "대기",
-   "announcedAt": "2026-12-18",
+   "announcedAt": "",
    "note": "인스타 @wowjejusi 팔로우 + 유튜브 @wowjejusi 구독 후 인증샷 2장 업로드. 인스타 [계정 비공개]·유튜브 @장바구니털이범·응모자·***-****-**** → \"응답이 기록되었습니다\" 확인(03:07)",
    "keys": [
     "gshort:2SkwRvRa6yZtLYPQA",
-    "title:제주시공식sns채널구독",
-    "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg"
+    "title:제주시공식sns채널구독"
    ]
   },
   {
@@ -4234,7 +2291,11 @@
    "note": "남·30대, 12문항+휴대폰 ***-****-**** → \"설문조사에 참여해주셔서 감사합니다\" 완료화면 확인",
    "keys": [
     "url:imap.incheon.go.kr/sgp/ias/publicSrvy/start?srvySn=8",
-    "title:인천시공간정보포털아이맵이용만족도조사"
+    "title:인천시공간정보포털아이맵이용만족도조사",
+    "url:imap.incheon.go.kr/sgp/ias/publicSrvy/start",
+    "url:imap.incheon.go.kr/sgp/ias/publicSrvy/participate",
+    "url:www.incheon.go.kr/IC010101/view",
+    "title:인천공간정보포털아이맵imap이용만족도조사"
    ]
   },
   {
@@ -4710,7 +2771,8 @@
    "note": "정답 '인권', 거주지역 기타(경상남도 진주시). '신청하신 내용이 등록되었습니다' 확인(20:14)",
    "keys": [
     "url:daegu.go.kr/front/quiz/responseQuiz.do?round=382",
-    "title:대구시금주의퀴즈제382회"
+    "title:대구시금주의퀴즈제382회",
+    "title:대구광역시금주의퀴즈제382회"
    ]
   },
   {
@@ -4812,8 +2874,7 @@
    "note": "12문항 만족도(다음 페이지에서 개인정보 동의+휴대전화) 무로그인 제출. '응답이 기록되었습니다' 확인(18:34)",
    "keys": [
     "gform:1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA",
-    "title:축산물품질평가원홍보만족도조사",
-    "title:홍보만족도조사"
+    "title:축산물품질평가원홍보만족도조사"
    ]
   },
   {
@@ -5680,8 +3741,7 @@
    "note": "@gbdc_hauri 팔로우 + 게시물 댓글(공공임대·주거지원 카드뉴스 제안) + 프로필 링크의 구글폼(docs.google.com/forms/d/e/1FAIpQLSf9WJjVuW31…)에 팔로우 캡처 업로드·응모자·***-****-****·동의 → \"응답이 기록되었습니다\" 확인(16:30). 발표 12/16",
    "keys": [
     "insta:DgY1xcPmNBa",
-    "title:경상북도개발공사콘텐츠추천댓글",
-    "gform:1FAIpQLSf9WJjVuW31LN8M54z3vcOGtf0HyQFA3eu3wZH898FRE210Fw"
+    "title:경상북도개발공사콘텐츠추천댓글"
    ]
   },
   {
@@ -5698,7 +3758,9 @@
    "note": "퀴즈 2문항 정답 ①별 ②무지개(태양 같은 자체 발광 천체·비 갠 뒤 물방울 통과 현상), 응모자·***-****-****·개인정보 동의, \"응답이 기록되었습니다\" 확인(14:11). 특집 페이지는 빈 화면이어서 폼 안 퀴즈 페이지로 진행",
    "keys": [
     "gform:1FAIpQLSemSDzY1GFbo3J_rYDMMdRBLZ3jE5WOVeQMsaG8Js6JY516Cw",
-    "title:사이언스올새해인사말어드벤트"
+    "title:사이언스올새해인사말어드벤트",
+    "url:forms.gle/Gxx5YJZ2kZ6cgCncA",
+    "title:사이언스올2026사이언스올새해인사말어드벤트event"
    ]
   },
   {
@@ -5851,7 +3913,9 @@
    "note": "공지 QR(naver.me/58qKhGaL) · 설문대상 누리집 이용자 · 로그인 없이 열림. 10페이지 중 9문항(30대·월1회 이상·모바일·알림마당 공지사항 등)+자유의견, 응모자·***-****-****·동의 2건, \"답변이 제출되었습니다\" 확인(17:05)",
    "keys": [
     "naverform:F4WAPuqiNFq",
-    "title:2차한국원자력환경공단누리집만족도조사"
+    "title:2차한국원자력환경공단누리집만족도조사",
+    "url:korad.or.kr/korad/board/view.do?board_idx=1332752",
+    "title:2026년2차한국원자력환경공단누리집홈페이지만족도조사"
    ]
   },
   {
@@ -6277,6 +4341,7 @@
    "keys": [
     "url:campaign.daum-kg.net/edu4all/",
     "title:서울시교육청공익캠페인1서울교육비전집중탐사",
+    "title:서울시교육청공익캠페인35대정책방향으로변화용기있는점프",
     "title:서울시교육청공익캠페인2서울교육지표관측짝꿍대공개"
    ]
   },
@@ -8066,7 +6131,8 @@
    "note": "12문항·10점 척도·휴대전화 입력, 응답 기록 확인",
    "keys": [
     "gform:1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA",
-    "title:홍보만족도조사"
+    "title:홍보만족도조사",
+    "title:축산물품질평가원홍보만족도조사"
    ]
   },
   {
@@ -8696,7 +6762,8 @@
    "note": "6페이지·방문 경험 없음 기준 응답",
    "keys": [
     "gform:1FAIpQLSeEYrrZ_2rwYu4po2arQzzebjNNelo8KTmN0jok4DdItQEhtg",
-    "title:파주출판문화정보산업단지기본계획수립및타당성조사설문조사"
+    "title:파주출판문화정보산업단지기본계획수립및타당성조사설문조사",
+    "url:forms.gle/dHzG9Rn2CEpEG6dP7"
    ]
   },
   {
@@ -9564,399 +7631,6 @@
    "keys": [
     "naverform:JjrD6W0OeUR",
     "title:로봇랜드3백만번째고객감사"
-   ]
-  },
-  {
-   "no": 376,
-   "appliedAt": "2026-12-12",
-   "platform": "구글폼",
-   "title": "[사이언스올] 2026 사이언스올 새해 인사말 어드벤트 EVENT",
-   "prize": "[투썸플레이스] 떠먹는 아박+아메리카노R 기프티콘 (100명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "result": "대기",
-   "announcedAt": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSemSDzY1GFbo3J_rYDMMdRBLZ3jE5WOVeQMsaG8Js6JY516Cw/viewform",
-   "note": "구글폼 2페이지 — 개인정보 동의 후 퀴즈 ①별 ②무지개 선택 → 응답 기록(12:52)",
-   "keys": [
-    "gform:1FAIpQLSemSDzY1GFbo3J_rYDMMdRBLZ3jE5WOVeQMsaG8Js6JY516Cw",
-    "url:forms.gle/Gxx5YJZ2kZ6cgCncA",
-    "title:사이언스올2026사이언스올새해인사말어드벤트event"
-   ]
-  },
-  {
-   "no": 377,
-   "appliedAt": "2026-12-12",
-   "platform": "구글폼",
-   "title": "지방시대위원회 국민 의견 수렴 설문조사 이벤트",
-   "prize": "30만원 1명 / 10만원 3명 / 5만원 6명 / 네이버페이 5천원 10명 (12/20 마감)",
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "result": "대기",
-   "announcedAt": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw/viewform",
-   "note": "12페이지 — 남성·30대·부산울산경남·기타·일자리경제 / 주거·교통·일자리 의견 3건 작성 → 제출 완료(12:55)",
-   "keys": [
-    "gform:1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw",
-    "url:forms.gle/y8seVd2prmHmaRTo9",
-    "title:지방시대위원회국민의견수렴설문조사이벤트"
-   ]
-  },
-  {
-   "no": 378,
-   "appliedAt": "2026-12-12",
-   "platform": "네이버폼",
-   "title": "2026 경영 우수사례 온라인 시민 투표 (대전시설관리공단)",
-   "prize": "모바일 기프티콘 (40명)",
-   "deadline": "2026-12-16",
-   "deadlineTime": "",
-   "result": "대기",
-   "announcedAt": "",
-   "url": "https://form.naver.com/response/5KJcWLUo9M2",
-   "note": "무로그인 네이버폼 — 우수사례 2건 선택 + 동의 → 제출(13:02)",
-   "keys": [
-    "naverform:5KJcWLUo9M2",
-    "title:2026경영우수사례온라인시민투표"
-   ]
-  },
-  {
-   "no": 379,
-   "appliedAt": "2026-12-12",
-   "platform": "네이버폼",
-   "title": "2026년 청소년 상상티(T)움 퀴즈 이벤트",
-   "prize": "5,000원 상당 기프티콘 (40명)",
-   "deadline": "2026-12-16",
-   "deadlineTime": "",
-   "result": "대기",
-   "announcedAt": "",
-   "url": "https://form.naver.com/response/HZZM5lBWiuI",
-   "note": "무로그인 네이버폼 — 퀴즈 5문항(상상티움·Test·10개소·체험프로그램) + 인적사항 → 제출(13:05)",
-   "keys": [
-    "naverform:HZZM5lBWiuI",
-    "title:2026년청소년상상티t움퀴즈이벤트"
-   ]
-  },
-  {
-   "no": 380,
-   "appliedAt": "2026-12-12",
-   "platform": "구글폼",
-   "title": "[파주출판문화정보산업단지 기본계획 수립 및 타당성조사] 설문조사",
-   "prize": "커피 쿠폰 선착순 (650명)",
-   "deadline": "2026-12-31",
-   "deadlineTime": "",
-   "result": "대기",
-   "announcedAt": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeEYrrZ_2rwYu4po2arQzzebjNNelo8KTmN0jok4DdItQEhtg/viewform",
-   "note": "12페이지 설문 — 경남 진주 거주·일반 국민 응답 → 제출 완료(13:10)",
-   "keys": [
-    "gform:1FAIpQLSeEYrrZ_2rwYu4po2arQzzebjNNelo8KTmN0jok4DdItQEhtg",
-    "url:forms.gle/dHzG9Rn2CEpEG6dP7",
-    "title:파주출판문화정보산업단지기본계획수립및타당성조사설문조사"
-   ]
-  },
-  {
-   "no": 381,
-   "appliedAt": "2026-12-12",
-   "platform": "네이버폼",
-   "title": "2026년도 전북 온라인 홍보 채널 만족도 조사 이벤트",
-   "prize": "투썸플레이스 1만원권 (100명 추첨)",
-   "deadline": "2026-12-16",
-   "deadlineTime": "",
-   "result": "대기",
-   "announcedAt": "",
-   "url": "https://form.naver.com/response/vKFNt9BtzK",
-   "note": "무로그인 네이버폼 4페이지 — 채널 만족도·콘텐츠 선호 → 제출(13:16)",
-   "keys": [
-    "naverform:vKFNt9BtzK",
-    "url:naver.me/xCjJiGTp",
-    "title:2026년도전북온라인홍보채널만족도조사이벤트"
-   ]
-  },
-  {
-   "no": 382,
-   "appliedAt": "2026-12-12",
-   "platform": "자체사이트",
-   "title": "K-SIGHT '수출 공급망 지도' 오픈 이벤트 (한국무역보험공사)",
-   "prize": "커피 쿠폰 2만원 (50명 추첨)",
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "result": "대기",
-   "announcedAt": "",
-   "url": "https://www.ksure.or.kr/rh-kr/bbs/i-412/detail.do?ntt_sn=625141",
-   "note": "K-SIGHT 수출공급망지도에서 '화장품 제조업'→베트남 바이어 실제 조회 후 후기 폼 제출(13:24). 미션 수행형",
-   "keys": [
-    "url:ksure.or.kr/rh-kr/bbs/i-412/detail.do?ntt_sn=625141",
-    "gform:1FAIpQLSd3CkHAF15cXCJpJHoiZnv_5OtU9_x4gH2U2SEu5aIR3cnFTg",
-    "title:k-sight수출공급망지도오픈이벤트"
-   ]
-  },
-  {
-   "no": 383,
-   "appliedAt": "2026-12-12",
-   "platform": "네이버폼",
-   "title": "2026년 2차 한국원자력환경공단 누리집(홈페이지) 만족도 조사",
-   "prize": "투썸플레이스 아메리카노 기프티콘 (100명 추첨)",
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "result": "대기",
-   "announcedAt": "",
-   "url": "https://form.naver.com/response/F4WAPuqiNFq",
-   "note": "무로그인 네이버폼 3페이지 — 누리집 만족도 14문항 → 제출(13:29)",
-   "keys": [
-    "naverform:F4WAPuqiNFq",
-    "url:korad.or.kr/korad/board/view.do?board_idx=1332752",
-    "title:2026년2차한국원자력환경공단누리집홈페이지만족도조사"
-   ]
-  },
-  {
-   "no": 384,
-   "appliedAt": "2026-12-12",
-   "platform": "구글폼",
-   "title": "[대구마을센터] 달팽이 웹진 95호 독자퀴즈 이벤트",
-   "prize": "커피 쿠폰 (당첨 25명 추첨)",
-   "deadline": "2026-12-16",
-   "deadlineTime": "",
-   "result": "대기",
-   "announcedAt": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLScnrvaqq-wjelfeJ53YPrQrDQRKMIWcBOvY_xCvhhvHOEQauw/viewform",
-   "note": "웹진 95호 실제 확인 후 '성동구 도시재생지 탐방'을 정답으로 제출(14:20)",
-   "keys": [
-    "gform:1FAIpQLScnrvaqq-wjelfeJ53YPrQrDQRKMIWcBOvY_xCvhhvHOEQauw",
-    "url:daegumaeul.org/content/04center_news/01_01.php?s_ho=95",
-    "title:달팽이웹진95호독자퀴즈"
-   ]
-  },
-  {
-   "no": 385,
-   "appliedAt": "2026-12-12",
-   "platform": "자체사이트",
-   "title": "제주개발공사 <삼다소담> 웹진 73호 구독 이벤트",
-   "prize": "네이버페이 5만원 1명·3만원 2명·3천원 10명 (13명 추첨)",
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "result": "대기",
-   "announcedAt": "",
-   "url": "https://webzine.jpdc.co.kr/html/vol73/sub04_01.php",
-   "note": "웹진 뉴스레터 구독신청 완료 후 구글폼 제출(14:24)",
-   "keys": [
-    "gform:1FAIpQLScBOqnf3_QVhTB2RW36tQBqfKd-B5JpHhim1wuhuO6pfYnFVQ",
-    "url:webzine.jpdc.co.kr/html/vol73/sub04_01.php",
-    "title:삼다소담웹진73호구독"
-   ]
-  },
-  {
-   "no": 386,
-   "appliedAt": "2026-12-12",
-   "platform": "자체사이트",
-   "title": "[투어전북] 전북 뉴스레터 구독 이벤트",
-   "prize": "네이버페이 포인트 5천원권 (50명 추첨)",
-   "deadline": "2026-12-18",
-   "deadlineTime": "",
-   "result": "대기",
-   "announcedAt": "",
-   "url": "https://tour.jb.go.kr/board/view.do?boardId=BBS_0000001&dataSid=52338&menuCd=DOM_000000111005000000",
-   "note": "전북 뉴스레터 수신신청 완료(14:33)",
-   "keys": [
-    "url:tour.jb.go.kr/usr/tourhelper/newsletter/reject/apply.do",
-    "title:투어전북전북뉴스레터구독"
-   ]
-  },
-  {
-   "no": 387,
-   "appliedAt": "2026-12-12",
-   "platform": "구글폼",
-   "title": "2026 경기상상캠퍼스 만족도 조사 이벤트",
-   "prize": "다이소 모바일 금액권 5,000원 (100명 추첨)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "result": "대기",
-   "announcedAt": "2026-12-17",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfH1YVxIwTbEhfyWWR_k4Gh5xkxGtcKhYjxsqY1ynpicGAxIg/viewform",
-   "note": "인스타 @sscampus.kr 팔로우·좋아요·응원 댓글 남기고 만족도 조사 제출(15:20). 당첨 연락은 인스타 DM(@yougyeom0)",
-   "keys": [
-    "gform:1FAIpQLSfH1YVxIwTbEhfyWWR_k4Gh5xkxGtcKhYjxsqY1ynpicGAxIg",
-    "url:instagram.com/p/Dgge8Cnj1aH",
-    "title:경기상상캠퍼스만족도조사이벤트"
-   ]
-  },
-  {
-   "no": 388,
-   "appliedAt": "2026-12-12",
-   "platform": "인스타그램",
-   "title": "[백조씽크] 깜뽀르테 팝업 소문내기 이벤트",
-   "prize": "투썸플레이스 1만원권 (50명 추첨)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "result": "대기",
-   "announcedAt": "2026-12-23",
-   "url": "https://www.instagram.com/p/DfY9l01hCrQ/",
-   "note": "친구 태그형. 캡션 확인: 본 게시글 댓글에 함께 소식 나눌 사람 태그+기대평(팔로우 조건 없음). 댓글 1073→1074 확인, 태그 @mychoinki_88 @_somisomi",
-   "keys": [
-    "insta:DfY9l01hCrQ",
-    "url:instagram.com/p/DfY9l01hCrQ",
-    "title:백조씽크깜뽀르테팝업소문내기이벤트"
-   ]
-  },
-  {
-   "no": 389,
-   "appliedAt": "2026-12-12",
-   "platform": "인스타그램",
-   "title": "기후에너지환경부 기후약속 소문내기 댓글 이벤트",
-   "prize": "편의점 상품권 5천원권 (30명 추첨)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "",
-   "result": "대기",
-   "announcedAt": "2026-12-17",
-   "url": "https://www.instagram.com/p/Df3uksFvHWi",
-   "note": "친구 태그형. 나만의 기후행동 실천 약속+함께 실천할 친구 태그 댓글(팔로우 조건 없음). 댓글 971→972 확인, 태그 @jubi0514 @_somisomi",
-   "keys": [
-    "insta:Df3uksFvHWi",
-    "url:instagram.com/p/Df3uksFvHWi",
-    "title:기후에너지환경부기후약속소문내기"
-   ]
-  },
-  {
-   "no": 390,
-   "appliedAt": "2026-12-12",
-   "platform": "인스타그램",
-   "title": "KCC 스위첸 '고마운 사람 태그하고 배라쿠폰' 이벤트",
-   "prize": "배스킨라빈스 기프티콘·식음료 기프티콘 (수량 미표기)",
-   "deadline": "2026-12-31",
-   "deadlineTime": "",
-   "result": "대기",
-   "announcedAt": "",
-   "url": "https://www.instagram.com/p/Dgv3a3-Io1H/",
-   "note": "친구 태그형. 팔로우+좋아요+2026년 고마운 사람 태그+한마디. 팔로잉·좋아요·댓글 276→277 확인, 태그 @jamesgyeom @jubi0514",
-   "keys": [
-    "insta:Dgv3a3-Io1H",
-    "url:instagram.com/p/Dgv3a3-Io1H",
-    "title:KCC스위첸고마운사람태그"
-   ]
-  },
-  {
-   "no": 391,
-   "appliedAt": "2026-12-12",
-   "platform": "인스타그램",
-   "title": "벨킨 코리아 홀리데이 광고 친구에게 알리기 이벤트",
-   "prize": "벨킨 Qi2 25W 3in1 무선충전기 WIZ052 / 벨킨 1000원 상당 (9명)",
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "result": "대기",
-   "announcedAt": "",
-   "url": "https://www.instagram.com/p/DgwrK9sBeDe",
-   "note": "친구 태그형. 팔로우+좋아요+댓글에 친구 태그(+@belkinkr·@belkin 멘션). 팔로잉·좋아요 289→290·댓글 147→148 확인, 태그 @mychoinki_88 @_somisomi",
-   "keys": [
-    "insta:DgwrK9sBeDe",
-    "url:instagram.com/p/DgwrK9sBeDe",
-    "title:벨킨홀리데이친구에게알리기"
-   ]
-  },
-  {
-   "no": 392,
-   "appliedAt": "2026-12-12",
-   "platform": "인스타그램",
-   "title": "삼성물산 상사부문 취준생 친구 응원 이벤트",
-   "prize": "교보문고 1만원권 (20명·10쌍)",
-   "deadline": "2027-01-03",
-   "deadlineTime": "",
-   "result": "대기",
-   "announcedAt": "",
-   "url": "https://www.instagram.com/p/DgY5DVMkgY3",
-   "note": "친구 태그형. 좋아요+댓글에 친구 태그와 응원 한마디(나와 태그된 친구 모두 @samsungcnt.trading 팔로우 필요 — 태그 계정 팔로우는 미이행). 팔로잉·좋아요·댓글 286→287 확인, 태그 @jubi0514 @_somisomi",
-   "keys": [
-    "insta:DgY5DVMkgY3",
-    "url:instagram.com/p/DgY5DVMkgY3",
-    "title:삼성물산취준생친구응원"
-   ]
-  },
-  {
-   "no": 393,
-   "appliedAt": "2026-12-12",
-   "platform": "인스타그램",
-   "title": "한성기업 연말 홈파티 밸런스게임 친구 태그 이벤트",
-   "prize": "콤비부어스트 파티 330g*2 + 맛있는 전골어묵 270g (30명)",
-   "deadline": "2026-12-16",
-   "deadlineTime": "",
-   "result": "대기",
-   "announcedAt": "",
-   "url": "https://www.instagram.com/p/DgduHfjpNg5/",
-   "note": "친구 태그형. 팔로우+좋아요+홈파티 메뉴 선택 댓글+함께 홈파티 할 친구 태그. 팔로잉·좋아요 1312→1313·댓글 1152→1153 확인, 태그 @juho_jang91 @mychoinki_88",
-   "keys": [
-    "insta:DgduHfjpNg5",
-    "url:instagram.com/p/DgduHfjpNg5",
-    "title:한성기업연말홈파티밸런스게임"
-   ]
-  },
-  {
-   "no": 394,
-   "appliedAt": "2026-12-12",
-   "platform": "인스타그램",
-   "title": "인천신용보증재단 친구와 함께하는 팔로우+댓글 이벤트",
-   "prize": "투썸플레이스 1만원권 모바일쿠폰 (9명)",
-   "deadline": "2026-12-25",
-   "deadlineTime": "",
-   "result": "대기",
-   "announcedAt": "",
-   "url": "https://www.instagram.com/p/Dgg60aYj02g/",
-   "note": "친구 태그형. 팔로우+친구 태그+\"팔로우완료\" 댓글. 팔로잉·댓글 1033→1034 화면 노출 확인, 태그 @juho_jang91 @mychoinki_88",
-   "keys": [
-    "insta:Dgg60aYj02g",
-    "url:instagram.com/p/Dgg60aYj02g",
-    "title:인천신용보증재단친구와함께팔로우댓글"
-   ]
-  },
-  {
-   "no": 395,
-   "appliedAt": "2026-12-12",
-   "platform": "인스타그램",
-   "title": "복지멤버십 도전 복지 골든벨 댓글 이벤트",
-   "prize": "투썸플레이스 아메리카노 (40명 추첨)",
-   "deadline": "2026-12-22",
-   "deadlineTime": "",
-   "result": "대기",
-   "announcedAt": "",
-   "url": "https://www.instagram.com/p/Dgt3bljmCaE",
-   "note": "퀴즈 댓글형(친구 태그 병기). 정답 1번 1 / 2번 O / 3번 O + 함께 풀 친구 태그, @ssiskorea 팔로우. 댓글 노출 확인(881), 태그 @juho_jang91 @mychoinki_88",
-   "keys": [
-    "insta:Dgt3bljmCaE",
-    "url:instagram.com/p/Dgt3bljmCaE",
-    "title:복지멤버십도전복지골든벨"
-   ]
-  },
-  {
-   "no": 396,
-   "appliedAt": "2026-12-12",
-   "platform": "인스타그램",
-   "title": "매드포갈릭 연말파티 메뉴 댓글 이벤트",
-   "prize": "매드갈릭 골고루 세트 2인 또는 미트 더블 세트 2인",
-   "deadline": "2026-12-12",
-   "deadlineTime": "",
-   "result": "대기",
-   "announcedAt": "2026-12-14",
-   "url": "https://www.instagram.com/p/Dgq52CysB2j/",
-   "note": "친구 태그형. 팔로우+연말 모임에 시킬 메뉴 번호 댓글+같이 갈 친구 태그. 팔로잉·댓글 977→978 확인, 태그 @juho_jang91 @mychoinki_88",
-   "keys": [
-    "insta:Dgq52CysB2j",
-    "url:instagram.com/p/Dgq52CysB2j",
-    "title:매드포갈릭연말파티메뉴댓글"
-   ]
-  },
-  {
-   "no": 397,
-   "appliedAt": "2026-12-12",
-   "platform": "인스타그램",
-   "title": "신한금융그룹 따뜻한 발걸음 EVENT 1 내 주변 솔선수범러 찾기",
-   "prize": "스타벅스 카페 아메리카노T 2잔 (5명)",
-   "deadline": "2026-12-23",
-   "deadlineTime": "",
-   "result": "대기",
-   "announcedAt": "2026-12-31",
-   "url": "https://www.instagram.com/p/Dgw0mluH-IP/",
-   "note": "친구 태그형(EVENT 1). 팔로우+좋아요+일상을 따뜻하게 해준 고마운 친구 태그와 마음 댓글. 팔로잉·좋아요 285→286·댓글 196→197 확인, 태그 @jamesgyeom @jubi0514",
-   "keys": [
-    "insta:Dgw0mluH-IP",
-    "url:instagram.com/p/Dgw0mluH-IP",
-    "title:신한금융따뜻한발걸음솔선수범러"
    ]
   }
  ]
