@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T04:46:54+09:00",
+ "generatedAt": "2026-12-13T04:48:10+09:00",
  "today": "2026-12-13",
  "source": "서브폰 2 장부",
- "count": 454,
+ "count": 455,
  "summary": {
-  "total": 454,
+  "total": 455,
   "won": 0,
   "lost": 0,
-  "wait": 454,
+  "wait": 455,
   "withAnnounce": 277,
   "announcePassed": 0
  },
@@ -1098,7 +1098,9 @@
   "url:www.youtube.com/watch?v=77QSycTlw_g": 453,
   "title:인포멘터리10화ai가알려주는대로살면건강해질까정답시청소감이벤트": 453,
   "url:www.youtube.com/watch?v=XQDdF7K4ux0": 454,
-  "title:안녕하세요최화정이에요국민남매최화정김호영편댓글이벤트": 454
+  "title:안녕하세요최화정이에요국민남매최화정김호영편댓글이벤트": 454,
+  "url:www.youtube.com/watch?v=uFeGm4heYm8": 455,
+  "title:코코바로코스트코할인정보12월8일편구독자이벤트퀴즈": 455
  },
  "entries": [
   {
@@ -9011,6 +9013,23 @@
    "keys": [
     "url:www.youtube.com/watch?v=XQDdF7K4ux0",
     "title:안녕하세요최화정이에요국민남매최화정김호영편댓글이벤트"
+   ]
+  },
+  {
+   "no": 455,
+   "appliedAt": "2026-12-13",
+   "title": "[코코바로] 코스트코 할인정보 12월8일 편 구독자 이벤트(퀴즈)",
+   "prize": "네이버페이 5,000원 (10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=uFeGm4heYm8",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독+좋아요+퀴즈 정답(동원 번데기 280G X 6 1,500원 할인) 댓글 게시 확인(@gamethreesang, 12/13)",
+   "keys": [
+    "url:www.youtube.com/watch?v=uFeGm4heYm8",
+    "title:코코바로코스트코할인정보12월8일편구독자이벤트퀴즈"
    ]
   }
  ]
