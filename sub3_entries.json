@@ -2,13 +2,13 @@
  "generatedAt": "2026-12-13T08:24:54+09:00",
  "today": "2026-12-13",
  "source": "서브폰 3 장부",
- "count": 195,
+ "count": 198,
  "summary": {
-  "total": 195,
+  "total": 198,
   "won": 0,
   "lost": 0,
-  "wait": 195,
-  "withAnnounce": 107,
+  "wait": 198,
+  "withAnnounce": 110,
   "announcePassed": 5
  },
  "byKey": {
@@ -705,7 +705,13 @@
   "naverform:32V4aoW4jX8": {
    "result": "대기",
    "announcedAt": ""
-  }
+  },
+  "url:youtube.com/watch?v=fG1Xx87NFkM": 197,
+  "yt:fG1Xx87NFkM": 197,
+  "url:youtube.com/watch?v=pOHrSo6qHqQ": 198,
+  "yt:pOHrSo6qHqQ": 198,
+  "url:youtube.com/watch?v=1xHypdmyGBM": 199,
+  "yt:1xHypdmyGBM": 199
  },
  "entries": [
   {
@@ -4001,6 +4007,57 @@
    "note": "로그인 없이 자체 응모 폼 제출, 제출 후 '응모해주셔서 감사합니다.' 표시. 개인정보·뉴스레터 동의 두 칸 모두 필수라 체크.",
    "keys": [
     "url:beyondapartment.kr/events/xi-292"
+   ]
+  },
+  {
+   "no": 197,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[COWAY] 코웨이 연말 이벤트 — 연말 선물로 받고 싶은 코웨이 가전 댓글",
+   "prize": "노블 공기청정기 플러스 70㎡(1명), CGV 영화관람권 1인 2매(50명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=fG1Xx87NFkM",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "공시혁 채널로 구독+좋아요+댓글 등록 확인(0초 전 노출). 구글폼(forms.gle/Rba9qPQiQnPo4HFz8)은 구독 인증 이미지 업로드가 필수라 미제출 — 폼 목록 §149. 미완.",
+   "keys": [
+    "url:youtube.com/watch?v=fG1Xx87NFkM",
+    "yt:fG1Xx87NFkM"
+   ]
+  },
+  {
+   "no": 198,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[원광대병원tv] 2027 건강기원 희망트리 소망 댓글 이벤트",
+   "prize": "1만 원 상당 커피 기프티콘 (50명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=pOHrSo6qHqQ",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "공시혁 채널로 구독+좋아요+새해 소망 댓글 등록 확인(0초 전 노출). 폼 없음 → 완료.",
+   "keys": [
+    "url:youtube.com/watch?v=pOHrSo6qHqQ",
+    "yt:pOHrSo6qHqQ"
+   ]
+  },
+  {
+   "no": 199,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[한국산업은행] 응답하라 KDB <패션·뷰티> 2부 — 5글자 해시태그 댓글 이벤트",
+   "prize": "투썸플레이스 아이스 아메리카노 R (20명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=1xHypdmyGBM",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "공시혁 채널로 구독+좋아요+#소재의정직 5글자 댓글 등록 확인(0초 전 노출). 구글폼(forms.gle/wUNPdWdaRftZpbz16)은 댓글·구독 캡처 업로드 필수라 미제출 — 폼 목록 §150. 미완.",
+   "keys": [
+    "url:youtube.com/watch?v=1xHypdmyGBM",
+    "yt:1xHypdmyGBM"
    ]
   }
  ]
