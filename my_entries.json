@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 429,
+ "count": 430,
  "summary": {
-  "total": 429,
+  "total": 430,
   "won": 1,
   "lost": 11,
-  "wait": 417,
+  "wait": 418,
   "withAnnounce": 120,
   "announcePassed": 25
  },
@@ -1270,9 +1270,39 @@
   "title:해태제과허니버터칩청양트러플맛소문내기": {
    "result": "대기",
    "announcedAt": "2026-12-15"
+  },
+  "insta:DggkgOEEg9P": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "url:instagram.com/p/DggkgOEEg9P": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:아워홈몰베스트리뷰댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
   }
  },
  "entries": [
+  {
+   "no": 435,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "아워홈몰 베스트 리뷰 댓글 이벤트 (찐 리뷰 모음)",
+   "prize": "아워홈몰 베스트셀러 패키지 랜덤 (10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DggkgOEEg9P/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@ourhome.delicious 팔로우+찬또배기 도가니 육개장 선택 댓글 (1280→1281). 좋아요 미실시",
+   "keys": [
+    "insta:DggkgOEEg9P",
+    "url:instagram.com/p/DggkgOEEg9P",
+    "title:아워홈몰베스트리뷰댓글이벤트"
+   ]
+  },
   {
    "no": 434,
    "appliedAt": "2026-12-12",
