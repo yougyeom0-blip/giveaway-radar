@@ -4,13 +4,13 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 409,
+ "count": 413,
  "summary": {
-  "total": 409,
+  "total": 413,
   "won": 1,
   "lost": 11,
-  "wait": 397,
-  "withAnnounce": 116,
+  "wait": 401,
+  "withAnnounce": 120,
   "announcePassed": 25
  },
  "byKey": {
@@ -1069,7 +1069,16 @@
   "title:coway코웨이팔로워감사이벤트연말선물댓글": {
    "result": "대기",
    "announcedAt": "2026-12-17"
-  }
+  },
+  "insta:DgEGKL2Hcou": 415,
+  "title:2·28민주운동기념사업회이모지퀴즈": 415,
+  "insta:DgwoNc4P_zL": 416,
+  "title:또래오래캐릭터네이밍": 416,
+  "insta:DgzGGbSEg_0": 417,
+  "title:경남청년12월소통왕": 417,
+  "insta:DgZg5DAkrpZ": 418,
+  "insta:Dgw25qBSAHT": 418,
+  "title:경상남도연말감사12월": 418
  },
  "entries": [
   {
@@ -8080,6 +8089,75 @@
    "keys": [
     "naverform:JjrD6W0OeUR",
     "title:로봇랜드3백만번째고객감사"
+   ]
+  },
+  {
+   "no": 415,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "2·28민주운동기념사업회 이모지 퀴즈 이벤트",
+   "prize": "GS25 모바일 상품권 3천원권 (35명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgEGKL2Hcou/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@228minju 팔로우 + 좋아요(1515→1516) + 정답 '민주주의' 댓글 게시(댓글 1940→1941, 친구 태그 2명 포함) · 23:52 확인",
+   "keys": [
+    "insta:DgEGKL2Hcou",
+    "title:2·28민주운동기념사업회이모지퀴즈"
+   ]
+  },
+  {
+   "no": 416,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "또래오래 캐릭터 네이밍 이벤트 (오곡이 사원증)",
+   "prize": "또래오래 자사앱 금액권 5만원(3명)·올리브영 모바일 5천원(50명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgwoNc4P_zL/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@toreore_official 팔로우 + 캐릭터 이름 3개(화끈이·겹겹이·포근이) 댓글 게시(1038→1039, 친구 태그 2명)",
+   "keys": [
+    "insta:DgwoNc4P_zL",
+    "title:또래오래캐릭터네이밍"
+   ]
+  },
+  {
+   "no": 417,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "경남청년 12월 소통왕 댓글 이벤트",
+   "prize": "배달의민족 상품권 5,000원 (40명 추첨)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/gsnd_youth/p/DgzGGbSEg_0/",
+   "result": "대기",
+   "announcedAt": "2027-01-05",
+   "note": "@gsnd_youth 기존 팔로잉 확인 → 12/10 '경남 겨울 체험 명소 7곳' 게시물에 댓글 게시(34→35)",
+   "keys": [
+    "insta:DgzGGbSEg_0",
+    "title:경남청년12월소통왕"
+   ]
+  },
+  {
+   "no": 418,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "경상남도 연말 감사 12월 댓글 이벤트",
+   "prize": "도미노피자 필라델피아 치즈스테이크 M+콜라(1명)·메가MGC커피 고구마라떼(10명)",
+   "deadline": "2026-12-28",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgZg5DAkrpZ/",
+   "result": "대기",
+   "announcedAt": "2026-12-29",
+   "note": "@gsnd_korea 신규 팔로우 + 이벤트 게시물 좋아요(672→673) + 12월 게시물(제5차 국가철도망 릴스, 12/10)에 친구 태그 댓글 게시(66→67). 이벤트 게시물 댓글은 집계 제외라 12월 일반 게시물에 남김",
+   "keys": [
+    "insta:DgZg5DAkrpZ",
+    "insta:Dgw25qBSAHT",
+    "title:경상남도연말감사12월"
    ]
   }
  ]
