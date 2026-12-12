@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T16:10:00+09:00",
- "today": "2026-12-12",
+ "generatedAt": "2026-12-13T04:32:06+09:00",
+ "today": "2026-12-13",
  "source": "서브폰 2 장부",
- "count": 441,
+ "count": 447,
  "summary": {
-  "total": 441,
+  "total": 447,
   "won": 0,
   "lost": 0,
-  "wait": 441,
-  "withAnnounce": 270,
+  "wait": 447,
+  "withAnnounce": 276,
   "announcePassed": 0
  },
  "byKey": {
@@ -8786,6 +8786,108 @@
    "keys": [
     "title:하이원리조트event강원fc따라캄보디아까지프놈펜에울려퍼진원정응원",
     "url:https://www.youtube.com/watch?v=asvgqngy9wg"
+   ]
+  },
+  {
+   "no": 442,
+   "appliedAt": "2026-12-13",
+   "title": "[deemd 딤디] 혼자사는 강한 여자의 일주일ㅣ김장김치 수육삶고 무밥만들기 (책 선물 이벤트)",
+   "prize": "위픽x딤디 도서 5권 중 1권 랜덤",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=T8cAWwYCsgM",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "구독+좋아요+댓글 게시(@gamethreesang). 고정댓글 안내대로 응모폼 forms.gle/d1TDr8QAztjhe4Y26 제출 필요",
+   "keys": [
+    "url:www.youtube.com/watch?v=T8cAWwYCsgM",
+    "title:deemd딤디혼자사는강한여자의일주일김장김치수육삶고무밥만들기책선물이벤트"
+   ]
+  },
+  {
+   "no": 443,
+   "appliedAt": "2026-12-13",
+   "title": "[youmji 염지] 2026 총결산 코덕 20년차 최애템 (염지 X 리오셀라 기대평 이벤트)",
+   "prize": "리오셀라 제품 본품 1개 (10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=UBTrXzBIU64",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "좋아요+기대평 댓글 게시(@gamethreesang). 구글폼 forms.gle/7DqPFmqb8awSargh6 제출 필요",
+   "keys": [
+    "url:www.youtube.com/watch?v=UBTrXzBIU64",
+    "title:youmji염지2026총결산코덕20년차최애템염지x리오셀라기대평이벤트"
+   ]
+  },
+  {
+   "no": 444,
+   "appliedAt": "2026-12-13",
+   "title": "[딘라알] 읽고 온 김에 EP.23 『신 수수께끼 풀이는 저녁 식사 후에』 댓글 이벤트",
+   "prize": "도서 『신 수수께끼 풀이는 저녁 식사 후에』 1·2권 (3명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=cYcTl7vpbZ4",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "좋아요+감상 댓글 게시(@gamethreesang). 고정댓글 구글폼 forms.gle/fFNyCpw1hifvoJ7x6 제출 필요",
+   "keys": [
+    "url:www.youtube.com/watch?v=cYcTl7vpbZ4",
+    "title:딘라알읽고온김에ep23신수수께끼풀이는저녁식사후에댓글이벤트"
+   ]
+  },
+  {
+   "no": 445,
+   "appliedAt": "2026-12-13",
+   "title": "[인벤] 2026 인벤 게임 어워드 구독자 이벤트 — 당신이 직접 선정하는 올해의 게임",
+   "prize": "스팀 월렛 기프티콘 5만원권 (20명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "23:59",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=yZihVwCfrE4",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "구독+좋아요+댓글 게시(@gamethreesang). 고정댓글 구글폼 forms.gle/DUU24kYnxs9Y3JFcA 제출 필요",
+   "keys": [
+    "url:www.youtube.com/watch?v=yZihVwCfrE4",
+    "title:인벤2026인벤게임어워드구독자이벤트당신이직접선정하는올해의게임"
+   ]
+  },
+  {
+   "no": 446,
+   "appliedAt": "2026-12-13",
+   "title": "[한국건강가정진흥원] 한가원 유튜브 구독하고 연말 선물 받아가세요 (커뮤니티 게시물)",
+   "prize": "컴포즈커피 5,000원 기프티콘 (50명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/post/UgkxQ_GzmUxQfdXMWPZExjfdaY2cZpYd-2aL",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "구독+게시물 좋아요+댓글('구독, 구글폼 작성 완료!') 게시 확인(@gamethreesang, 12/12 작성분). 구글폼 응모는 구독화면 캡처 첨부 필요",
+   "keys": [
+    "url:www.youtube.com/post/UgkxQ_GzmUxQfdXMWPZExjfdaY2cZpYd-2aL",
+    "title:한국건강가정진흥원한가원유튜브구독하고연말선물받아가세요커뮤니티게시물"
+   ]
+  },
+  {
+   "no": 447,
+   "appliedAt": "2026-12-13",
+   "title": "[링케] 겨울 선물 5종 세트 증정 구독자이벤트 (#event)",
+   "prize": "링케 겨울 선물 5종 세트 (30명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=lhWfhFPvHa4",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "구독+좋아요+원픽 댓글 게시(@gamethreesang). 고정댓글 Q&A 구글폼 forms.gle/V4n1yKLFwDbkd4Kh6 제출 필요",
+   "keys": [
+    "url:www.youtube.com/watch?v=lhWfhFPvHa4",
+    "title:링케겨울선물5종세트증정구독자이벤트event"
    ]
   }
  ]
