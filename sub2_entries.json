@@ -2,13 +2,13 @@
  "generatedAt": "2026-12-12T16:10:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 2 장부",
- "count": 438,
+ "count": 439,
  "summary": {
-  "total": 438,
+  "total": 439,
   "won": 0,
   "lost": 0,
-  "wait": 438,
-  "withAnnounce": 268,
+  "wait": 439,
+  "withAnnounce": 269,
   "announcePassed": 0
  },
  "byKey": {
@@ -1088,7 +1088,9 @@
   "title:깨모ggemo30대마지막연말바로예뻐지기신공구독자연말이벤트": 437,
   "url:https://www.youtube.com/watch?v=vbko3qihwhu": 437,
   "title:banaxtv이벤트이보다가벼울수없다진짜1년다쓸수있는전동릴카이젠z100b": 438,
-  "url:https://www.youtube.com/watch?v=c-vq_puleae": 438
+  "url:https://www.youtube.com/watch?v=c-vq_puleae": 438,
+  "title:용산구청1214이벤트중용산설화ep1108계단의흔적": 439,
+  "url:https://www.youtube.com/watch?v=477vmy5jzpo": 439
  },
  "entries": [
   {
@@ -8729,6 +8731,23 @@
    "keys": [
     "title:banaxtv이벤트이보다가벼울수없다진짜1년다쓸수있는전동릴카이젠z100b",
     "url:https://www.youtube.com/watch?v=c-vq_puleae"
+   ]
+  },
+  {
+   "no": 439,
+   "appliedAt": "2026-12-12",
+   "title": "[용산구청] [~12/14 이벤트중] 용산설화 EP.1 108계단의 흔적",
+   "prize": "CJ 기프트카드 4만원권 3명·쿠팡 5천원권 30명·용산동행 담요 25명",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=477VmY5jZpo",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "영상 좋아요+보험약속('나의 겨울 길 약속') 댓글 게시(@gamethreesang), 채널 구독중. 발표 12/21 커뮤니티 공지",
+   "keys": [
+    "title:용산구청1214이벤트중용산설화ep1108계단의흔적",
+    "url:https://www.youtube.com/watch?v=477vmy5jzpo"
    ]
   }
  ]
