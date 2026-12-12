@@ -9,13 +9,15 @@ NAME="장바구니털이범"
 EMAIL="yougyeom0-blip@users.noreply.github.com"
 
 if [[ "${1:-}" == "--ledger" ]]; then
-  python3 tools/fetch_external.py      # events.json · applied.json · my_entries.json
+  # 이벤트하우스 로그인 비밀번호는 vault 의 명명된 비밀값(EVENTHOUSE_PASSWORD)에서 온다.
+  # 저장소에는 값이 없고, 실행할 때만 환경변수로 넘어간다.
+  EVENTHOUSE_PASSWORD="$EVENTHOUSE_PASSWORD" python3 tools/fetch_external.py      # events.json · applied.json · my_entries.json
 else
-  python3 tools/fetch_external.py --no-ledger
+  EVENTHOUSE_PASSWORD="$EVENTHOUSE_PASSWORD" python3 tools/fetch_external.py --no-ledger
 fi
 
 CHANGED=0
-for f in events.json applied.json my_entries.json tools/cache/moapick_platform.json; do
+for f in events.json applied.json my_entries.json tools/cache/moapick_platform.json tools/cache/eventhouse_pages.json; do
   [[ -f "$f" ]] && ! git diff --quiet -- "$f" && CHANGED=1
 done
 

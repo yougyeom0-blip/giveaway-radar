@@ -65,7 +65,9 @@ import argparse
 import csv
 import hashlib
 import html
+import http.cookiejar
 import json
+import os
 import re
 import sys
 import time
@@ -1013,82 +1015,221 @@ def src_rewardrank(today: date, fetch_pages: bool) -> list[Rec]:
     return out
 
 
-def src_eventhouse(today: date, fetch_pages: bool) -> list[Rec]:
-    """이벤트하우스 — 정보 보강용.
+# 이벤트하우스(eventhouse.kr) — 2026-12-12 새 레이아웃(/sites/) + 회원 로그인
+# ------------------------------------------------------------------
+# 목록(/sites/index.php?p=N)은 비회원에게도 열리지만, 응모 주소(fgo.php?fnum=…&go=2)는
+# /login/index.php 로 302 되어 실제 주최사 링크를 알 수 없다. 그래서 2026-12-12 에
+# 계정(leejinho526)을 만들어 로그인 세션으로 fgo.php 의 302 목적지를 따라간다.
+# 비밀번호는 저장소에 두지 않는다 — vault 의 명명된 비밀값 EVENTHOUSE_PASSWORD 를
+# 환경변수로만 읽고, 없으면 예전처럼 정보만(entry_url 없이) 모은다.
+EVENTHOUSE_CACHE = TOOLS / "cache" / "eventhouse_pages.json"
+EVENTHOUSE_USER = "leejinho526"
+EVENTHOUSE_MAX_PAGES = 5          # 목록 한 쪽에 40건
+EVENTHOUSE_ENTRY_CAP = 160        # 한 실행에서 새로 풀어 볼 응모 링크 수
+EVENTHOUSE_CAT = {
+    "댓글/단문": "comment", "설문/투표": "survey", "퀴즈/퍼즐": "quiz", "퀴즈": "quiz",
+    "투표": "vote", "소문내기": "follow", "팔로우": "follow", "단순응모": "event",
+    "체험단": "trial", "앱테크": "apptech", "공모전": "contest", "출석": "apptech",
+}
 
-    목록·경품·기간·응모방법은 공개지만, '응모 주소'(fgo.php)는 로그인으로 302 되므로
-    공개 응모 링크를 줄 수 없다. 그래서 이 소스는 entry_url 없이 정보만 모으고,
-    다른 소스와 제목이 겹치는 건에 경품·당첨인원·마감을 보강하는 데만 쓴다.
 
-    2026-12-12 확인: /site/index.php 가 /sites/index.php 로 302 되고 목록 마크업이
-    '<div class="list_row eh-news-row">' 로 바뀌어 위 정규식이 한 줄도 잡지 못한다(0건).
-    새 목록도 경품 칸이 '기프티콘' 같은 분류어만 남아 보강 가치가 낮고, 응모 링크
-    (fgo.php?fnum=…)는 여전히 /login/index.php 로 302 된다. 비회원(guest.php)도 403.
-    회원가입은 아이디·비밀번호·이름만 필수(휴대폰 본인인증·소셜 로그인 없음,
-    사이트가 가명 기재를 허용)이므로, 응모 링크까지 받으려면 계정을 만들어
-    로그인 세션으로 fgo.php 를 따라가는 방식이 필요하다(로그인 정보는 저장소에
-    남기면 안 되므로 vault 등 저장소 밖 보관이 전제).
-    """
-    out: list[Rec] = []
-    cat_map = {"설문": "survey", "퀴즈": "quiz", "투표": "vote", "댓글": "comment",
-               "체험단": "trial", "앱테크": "apptech", "팔로우": "follow"}
-    for page_no in (1, 2, 3):
-        url = "https://www.eventhouse.kr/site/index.php" + ("" if page_no == 1 else f"?p={page_no}")
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):  # noqa: D401
+        return None
+
+
+def eventhouse_date(raw: str, today: date) -> tuple[str | None, str]:
+    """'12.18 (D-6)' 처럼 연도가 빠진 마감일을 올해(지났으면 내년)로 읽는다."""
+    m = re.search(r"(\d{4})[-./년]\s*(\d{1,2})[-./월]\s*(\d{1,2})", raw or "")
+    if m:
+        return parse_date(f"{m.group(1)}.{m.group(2)}.{m.group(3)}", today)
+    m = re.search(r"(\d{1,2})\s*[./]\s*(\d{1,2})", raw or "")
+    if not m:
+        return None, ""
+    mo, d = int(m.group(1)), int(m.group(2))
+    for year in (today.year, today.year + 1):
         try:
-            page = http_get(url, timeout=30)
-        except Exception:
+            day = date(year, mo, d)
+        except ValueError:
+            return None, ""
+        if day >= today - timedelta(days=20):
+            return day.isoformat(), ""
+    return None, ""
+
+
+def eventhouse_login() -> tuple[object, object] | None:
+    """아이디·비밀번호로 로그인해 (쿠키 jar, opener) 를 돌려준다. 실패하면 None."""
+    pw = os.environ.get("EVENTHOUSE_PASSWORD") or ""
+    if not pw:
+        return None
+    jar = http.cookiejar.CookieJar()
+    opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
+    head = {"User-Agent": UA, "Accept-Language": "ko-KR,ko;q=0.9"}
+    try:
+        opener.open(urllib.request.Request("https://www.eventhouse.kr/login/index.php",
+                                           headers=head), timeout=20).read()
+        body = urllib.parse.urlencode({"user_name": EVENTHOUSE_USER, "user_password": pw,
+                                       "gourl": "", "login": "로그인"}).encode()
+        opener.open(urllib.request.Request(
+            "https://www.eventhouse.kr/login/index.php", data=body,
+            headers={**head, "Content-Type": "application/x-www-form-urlencoded",
+                     "Referer": "https://www.eventhouse.kr/login/index.php"}), timeout=20).read()
+    except Exception:  # noqa: BLE001
+        return None
+    if not any(c.name == "login_autoid" for c in jar):
+        return None
+    return jar, opener
+
+
+def eventhouse_entry(jar, fnum: str, go: int = 2) -> str:
+    """fgo.php 의 302 목적지(주최사 실제 응모 주소)를 읽는다. 못 읽으면 빈 문자열."""
+    url = f"https://www.eventhouse.kr/sites/fgo.php?fnum={fnum}&go={go}"
+    opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar), _NoRedirect)
+    try:
+        with opener.open(urllib.request.Request(url, headers={
+                "User-Agent": UA, "Referer": "https://www.eventhouse.kr/sites/"}), timeout=15) as res:
+            return ""
+    except urllib.error.HTTPError as exc:
+        loc = exc.headers.get("Location") if exc.headers else ""
+        if exc.code in (301, 302, 303, 307, 308) and loc:
+            target = urllib.parse.urljoin(url, loc)
+            if "eventhouse.kr/login" in target or "/login/" in target:
+                return ""
+            return target
+        return ""
+    except Exception:  # noqa: BLE001
+        return ""
+
+
+def eventhouse_parse_rows(page: str) -> list[dict]:
+    """목록 한 쪽 → 이벤트 행 목록(안쪽 상세 블록의 경품·기간까지 함께 읽는다)."""
+    parts = re.split(r"(?=<div class='list_row)", page)
+    rows: list[dict] = []
+    for seg in parts:
+        mf = re.search(r"data-eh-inline-no='(\d+)'", seg)
+        if not mf:
+            continue
+        fnum = mf.group(1)
+        subj = re.search(r"<div class='list_subject'.*?</div>", seg, re.S)
+        subj_html = subj.group(0) if subj else ""
+        host_m = re.search(r"<span class='eh-company-desktop'>\s*\[\s*<strong>(.*?)</strong>\s*\]", subj_html, re.S)
+        host = clean_text(host_m.group(1), 60) if host_m else ""
+        title_html = re.sub(r"<span class='eh-company[^>]*>.*?</span>", " ", subj_html, flags=re.S)
+        title_html = re.sub(r"<img[^>]*>", " ", title_html)
+        title_html = re.sub(r"<sup[^>]*>.*?</sup>", " ", title_html, flags=re.S)
+        title = clean_text(title_html, 200)
+        title = re.sub(r"^\s*(\[[^\]]*\]\s*)?", "", title) if not title.startswith("[") else title
+        win_m = re.search(r"title='당첨자수'>\s*([0-9,]+)", seg)
+        winners = int(win_m.group(1).replace(",", "")) if win_m else None
+        cat_m = re.search(r"<div class='list_cates'>\s*(.*?)\s*</div>", seg, re.S)
+        cat_raw = clean_text(cat_m.group(1), 20) if cat_m else ""
+        gift_m = re.findall(r"class='eh-gift-name'>(.*?)</span>", seg, re.S)
+        gift_short = re.search(r"<div class='list_gift'>(.*?)</div>", seg, re.S)
+        prize = clean_prize(" / ".join(clean_text(g, 60) for g in gift_m)) if gift_m else \
+            (clean_prize(gift_short.group(1)) if gift_short else "")
+        gift_kind = re.search(r"<span class='eh-method-label-title'>([^<]{1,20})</span>\s*</div>\s*<div class='td_r td_g eh-gift-full'", seg)
+        if prize and gift_kind and gift_kind.group(1) and gift_kind.group(1) not in prize:
+            prize = f"{gift_kind.group(1)} {prize}"
+        dead_m = re.search(r"<span>마감일</span><i></i><strong>([^<]+)</strong>", seg)
+        if not dead_m:
+            dead_m = re.search(r"<span class='eh-list-dday-normal'>([^<]+)</span>", seg)
+        ann_m = re.search(r"<span>발표일</span><i></i><strong>([^<]+)</strong>", seg)
+        form = re.search(r"href='\./fgo\.php\?fnum=([0-9a-f-]+)&amp;go=4'", seg)
+        entry_link = re.search(r'href="\./fgo\.php\?fnum=([0-9a-f-]+)&amp;go=2"', seg) or \
+            re.search(r"href='\./fgo\.php\?fnum=([0-9a-f-]+)&amp;go=2'", seg)
+        rows.append({
+            "fnum": fnum,
+            "fnum_key": entry_link.group(1) if entry_link else "",
+            "form_key": form.group(1) if form else "",
+            "host": host,
+            "title": title,
+            "winners": winners,
+            "cat": cat_raw,
+            "prize": prize,
+            "deadline_raw": clean_text(dead_m.group(1), 20) if dead_m else "",
+            "announce_raw": clean_text(ann_m.group(1), 20) if ann_m else "",
+        })
+    return rows
+
+
+def src_eventhouse(today: date, fetch_pages: bool) -> list[Rec]:
+    """이벤트하우스 — 로그인하면 fgo.php 의 실제 응모 링크까지, 없으면 정보만."""
+    cache: dict[str, dict] = {}
+    if EVENTHOUSE_CACHE.exists():
+        try:
+            cache = json.loads(EVENTHOUSE_CACHE.read_text("utf-8"))
+        except Exception:  # noqa: BLE001
+            cache = {}
+
+    rows: list[dict] = []
+    seen: set[str] = set()
+    for page_no in range(1, EVENTHOUSE_MAX_PAGES + 1):
+        # view=1 은 진행경품 목록(최근 등록 순). 281쪽까지 있지만 새로 올라온 200건만 본다.
+        url = "https://www.eventhouse.kr/sites/index.php?view=1&p=1&page=" + str(page_no)
+        try:
+            page = http_get(url, timeout=45, retries=1)
+        except Exception:  # noqa: BLE001
             break
-        rows = re.findall(r"<div class='list_row'(.*?)<div class='list_row'", page, re.S)
-        if not rows:
+        got = eventhouse_parse_rows(page)
+        fresh = [r for r in got if r["fnum"] not in seen]
+        if not fresh:
             break
-        for r in rows:
-            subj = re.search(r"<div class='list_subject'[^>]*>(.*?)</div>", r, re.S)
-            if not subj:
-                continue
-            raw_title = clean_text(subj.group(1), 200)
-            raw_title = re.sub(r"\s*N\s*\d*\s*$", "", raw_title).strip()
-            host_m = re.search(r"\[([^\]]{1,40})\]", raw_title)
-            host = clean_text(host_m.group(1), 60) if host_m else ""
-            title = clean_text(re.sub(r"^\[[^\]]*\]\s*", "", raw_title), 160)
-            if not title:
-                continue
-            cat_raw = (re.search(r"<div class='list_cates'>(.*?)</div>", r, re.S) or [None, ""])[1]
-            cat_text = clean_text(cat_raw, 20)
-            cat = cat_map.get(cat_text.split("/")[0].strip(), "other")
-            period = re.search(r"응모기간</div>\s*<div class='td_rd'>(.*?)</div>", r, re.S)
-            deadline, dtime = None, ""
-            if period:
-                ptxt = clean_text(period.group(1), 80)
-                dates = re.findall(r"(\d{4}-\d{2}-\d{2})", ptxt)
-                if len(dates) >= 2:
-                    deadline, dtime = parse_date(ptxt.split(dates[0], 1)[1], today)
-                else:
-                    deadline, dtime = parse_date(ptxt, today)
-            gift = re.search(r"경품내역</div>\s*<div class='td_r\s+td_g'>(.*?)</div>", r, re.S)
-            prize = clean_prize(gift.group(1)) if gift else ""
-            win_m = re.search(r"title='당첨자수'[^>]*>\s*([\d,]+)", r)
-            winners = int(win_m.group(1).replace(",", "")) if win_m else winners_of(prize)
-            how = re.search(r"응모방법</div>\s*<div class='td_rd'[^>]*>(.*?)</div>", r, re.S)
-            cond_text = clean_text(how.group(1), 200) if how else ""
-            platform = detect_platform("", title, cond_text)
-            req = infer_requires(cond_text, platform)
-            req["login"] = True  # 이벤트하우스 응모 페이지 자체가 로그인을 요구한다
-            if not deadline:
-                continue
-            out.append(Rec(
-                source="eventhouse",
-                title=title,
-                entry_url=None,
-                host=host,
-                category=cat,
-                deadline=deadline,
-                deadline_time=dtime,
-                prizes=[{"name": prize, "winners": winners}] if prize else [],
-                winners=winners,
-                requires=req,
-                source_url="https://www.eventhouse.kr/site/",
-                note=cond_text[:120],
-            ))
+        for r in fresh:
+            seen.add(r["fnum"])
+            rows.append(r)
+        # 이 쪽이 전부 마감 지난 이벤트면 더 넘기지 않는다
+        if got and all(eventhouse_date(r["deadline_raw"], today)[0] and
+                       eventhouse_date(r["deadline_raw"], today)[0] < today.isoformat()
+                       for r in got):
+            break
+
+    session = eventhouse_login() if fetch_pages else None
+    if session:
+        jar, _ = session
+        todo = [r for r in rows
+                if not (cache.get(r["fnum"]) or {}).get("entry")
+                and (eventhouse_date(r["deadline_raw"], today)[0] or "") >= today.isoformat()]
+        todo.sort(key=lambda r: eventhouse_date(r["deadline_raw"], today)[0] or "9999")
+        for r in todo[:EVENTHOUSE_ENTRY_CAP]:
+            time.sleep(0.1)
+            entry = eventhouse_entry(jar, r["fnum_key"] or r["fnum"], 2)
+            platform_form = eventhouse_entry(jar, r["form_key"], 4) if not entry and r["form_key"] else ""
+            if entry or platform_form:
+                cache[r["fnum"]] = {"entry": entry, "form": platform_form,
+                                    "at": datetime.now(KST).date().isoformat()}
+        EVENTHOUSE_CACHE.parent.mkdir(parents=True, exist_ok=True)
+        EVENTHOUSE_CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True), "utf-8")
+
+    out: list[Rec] = []
+    for r in rows:
+        if not r["title"]:
+            continue
+        deadline, dtime = eventhouse_date(r["deadline_raw"], today)
+        if not deadline:
+            continue
+        info = cache.get(r["fnum"]) or {}
+        entry = info.get("entry") or ""
+        form = info.get("form") or ""
+        platform = detect_platform(entry or form, r["title"], r["prize"])
+        req = infer_requires(f"{r['title']} {r['prize']}", platform)
+        announce, _ = eventhouse_date(r["announce_raw"], today)
+        out.append(Rec(
+            source="eventhouse",
+            title=r["title"],
+            entry_url=entry or None,
+            host=r["host"],
+            category=EVENTHOUSE_CAT.get(r["cat"], "other"),
+            deadline=deadline,
+            deadline_time=dtime,
+            prizes=[{"name": r["prize"], "winners": r["winners"]}] if r["prize"] else [],
+            winners=r["winners"],
+            requires=req,
+            platform_hint=platform if platform != "unknown" else "",
+            source_url=f"https://www.eventhouse.kr/sites/index.php?p=1#d{r['fnum']}",
+            source_id=r["fnum"],
+            announced_at=announce or "",
+            note=clean_text(f"{r['cat']} · {r['prize']}", 120),
+        ))
     return out
 
 
