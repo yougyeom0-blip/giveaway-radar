@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-12T16:23:00+09:00",
+ "generatedAt": "2026-12-12T16:35:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부 228",
- "count": 250,
+ "count": 254,
  "summary": {
-  "total": 250,
+  "total": 254,
   "won": 0,
   "lost": 0,
-  "wait": 250,
+  "wait": 254,
   "withAnnounce": 133,
   "announcePassed": 0
  },
@@ -375,7 +375,14 @@
   "naverform:A6zFJ0uUTg3": 247,
   "naverform:AfJ4VwFUBhq": 248,
   "naverform:8K10AYdT4q": 249,
-  "naverform:EPXz0AP1fwI": 250
+  "naverform:EPXz0AP1fwI": 250,
+  "insta:DgoxHF3Iz7J": 1,
+  "naverform:Bc6SJUPCnjy": 1,
+  "insta:DgoLEQ3vrNv": 1,
+  "naverform:7KDcextqjS9": 1,
+  "insta:DgquL7SE5md": 1,
+  "naverform:8SCK7vVyvz": 1,
+  "insta:Dgra_rWP1Nf": 1
  },
  "entries": [
   {
@@ -3120,7 +3127,7 @@
    "deadlineTime": "",
    "url": "https://www.instagram.com/p/DgqxiTFgnDm/",
    "announcedAt": "",
-   "note": "확인 시점에 이미 jamesgyeom 댓글(친구 태그 포함)이 게시돼 있어 추가 작업 없이 중복 방지용으로 기록",
+   "note": "확인 시점에 이미 내 인스타 계정 댓글(친구 태그 포함)이 게시돼 있어 추가 작업 없이 중복 방지용으로 기록",
    "keys": [
     "insta:DgqxiTFgnDm"
    ],
@@ -3848,7 +3855,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA/viewform",
    "result": "대기",
    "announcedAt": "",
-   "note": "3페이지(채널 이용·만족도·개선의견·인적사항, 인스타 ID jamesgyeom) 제출 완료, '응답이 기록되었습니다' 확인",
+   "note": "3페이지(채널 이용·만족도·개선의견·인적사항, 인스타 ID 내 인스타 계정) 제출 완료, '응답이 기록되었습니다' 확인",
    "keys": [
     "gform:1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA"
    ]
@@ -3880,7 +3887,7 @@
    "url": "https://form.naver.com/response/LHr6TKmacam",
    "result": "대기",
    "announcedAt": "",
-   "note": "'체리(국내산) 봉인해제' 콘텐츠 투표 + 성함·연락처·SNS(인스타 jamesgyeom)·동의 제출 완료, '답변이 제출되었습니다' 확인",
+   "note": "'체리(국내산) 봉인해제' 콘텐츠 투표 + 성함·연락처·SNS(인스타 내 인스타 계정)·동의 제출 완료, '답변이 제출되었습니다' 확인",
    "keys": [
     "naverform:LHr6TKmacam"
    ]
@@ -3993,7 +4000,7 @@
    "deadlineTime": "",
    "url": "https://www.instagram.com/p/DgYpFrXBHCa/",
    "announcedAt": "",
-   "note": "기존 @jamesgyeom 댓글 확인(중복 댓글 금지) + 팔로잉 확인 + 좋아요 / 네이버폼은 '이미 참여한 설문입니다'로 기응모 확인",
+   "note": "기존 내 인스타 계정 댓글 확인(중복 댓글 금지) + 팔로잉 확인 + 좋아요 / 네이버폼은 '이미 참여한 설문입니다'로 기응모 확인",
    "keys": [
     "insta:DgYpFrXBHCa",
     "naverform:9NhZvifduUk"
@@ -4010,7 +4017,7 @@
    "deadlineTime": "",
    "url": "https://www.instagram.com/p/DgZT-P3Pi5x/",
    "announcedAt": "",
-   "note": "기존 @jamesgyeom 댓글 2건 확인(중복 금지), 팔로잉·좋아요 확인 / 네이버폼(팔로우 인증샷 첨부) 미제출 → 보완 필요",
+   "note": "기존 내 인스타 계정 댓글 2건 확인(중복 금지), 팔로잉·좋아요 확인 / 네이버폼(팔로우 인증샷 첨부) 미제출 → 보완 필요",
    "keys": [
     "insta:DgZT-P3Pi5x"
    ],
@@ -4187,7 +4194,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc7zc8gH2QgrcMS0ZZ9d5IQL-J7wdmTzdIjgbBr-JVIXPq7vg/viewform",
    "result": "대기",
    "announcedAt": "2026-12-16",
-   "note": "LH 인스타(@with_lh_official) 이미 팔로우 상태 확인, 초성퀴즈 게시물(DggeXP7D3Q0)에 정답 '모듈러주택' 댓글 작성(@jamesgyeom). 댓글·팔로우 인증샷 2장 첨부 제출, '응답이 기록되었습니다' 확인",
+   "note": "LH 인스타(@with_lh_official) 이미 팔로우 상태 확인, 초성퀴즈 게시물(DggeXP7D3Q0)에 정답 '모듈러주택' 댓글 작성(내 인스타 계정). 댓글·팔로우 인증샷 2장 첨부 제출, '응답이 기록되었습니다' 확인",
    "keys": [
     "gform:1FAIpQLSc7zc8gH2QgrcMS0ZZ9d5IQL-J7wdmTzdIjgbBr-JVIXPq7vg",
     "insta:DggeXP7D3Q0"
@@ -4204,7 +4211,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSd0HvHgwRu3baZ2mjM_emIQsKfBFpQwhcIdKWqokzTOAxkkAg/viewform",
    "result": "대기",
    "announcedAt": "",
-   "note": "인스타(@seouldementia) 기존 팔로우 확인, 이벤트 게시물(Dfoba55A7Ne)에 '응모완료' 댓글 작성(@jamesgyeom). 퀴즈 ①치매안심 위탁자금 서비스 정답, 성별·연령·만족도 5점·의향 5점·인식변화 4점·주관식 작성, 휴대폰·동의 후 '응답이 기록되었습니다' 확인 (당첨자 발표일 원문 미확인)",
+   "note": "인스타(@seouldementia) 기존 팔로우 확인, 이벤트 게시물(Dfoba55A7Ne)에 '응모완료' 댓글 작성(내 인스타 계정). 퀴즈 ①치매안심 위탁자금 서비스 정답, 성별·연령·만족도 5점·의향 5점·인식변화 4점·주관식 작성, 휴대폰·동의 후 '응답이 기록되었습니다' 확인 (당첨자 발표일 원문 미확인)",
    "keys": [
     "gform:1FAIpQLSd0HvHgwRu3baZ2mjM_emIQsKfBFpQwhcIdKWqokzTOAxkkAg",
     "insta:Dfoba55A7Ne"
@@ -4373,7 +4380,7 @@
    "url": "https://www.instagram.com/p/DgYhdAOCTwL/",
    "announcedAt": "2027-01-03",
    "result": "대기",
-   "note": "좋아요 + 정답 '외이염' 댓글 게시(@mychoinki_88 @gongsihyeog3 태그). 상단 고정 게시물에 응모(공식 안내는 별도 '이벤트 게시물'을 지목하나 해당 게시물에서도 2,400여 명이 동일 방식으로 참여 중). 계정 팔로우 버튼 반영이 화면에서 확인되지 않아 팔로우 상태 미확인",
+   "note": "좋아요 + 정답 '외이염' 댓글 게시(@mychoinki_88 @gongsihyeog3 태그). 상단 고정 게시물에 응모(공식 안내는 별도 '이벤트 게시물'을 지목하나 해당 게시물에서도 2,400여 명이 동일 방식으로 참여 중). 팔로우 재확인(12-12 16:18) 프로필에 '팔로잉' 표시로 반영 확인 — 팔로우·좋아요·댓글 모두 완료",
    "keys": [
     "insta:DgYhdAOCTwL"
    ]
@@ -4504,6 +4511,73 @@
    "note": "다짐 문구·연락처 제출 완료. 참여조건인 인스타그램 팔로우·좋아요·공유는 이 세션에서 확인하지 못함",
    "keys": [
     "naverform:EPXz0AP1fwI"
+   ]
+  },
+  {
+   "no": 251,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "2026 KORAD 콘텐츠 어워드 이벤트",
+   "prize": "공차 딸기 듬뿍 밀크티 모바일 쿠폰 (40명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgoxHF3Iz7J/",
+   "announcedAt": "",
+   "result": "대기",
+   "note": "인스타 @yeskorad 신규 팔로우 + 이벤트 게시물(DgoxHF3Iz7J) 좋아요·댓글 + 연도 게시물 3개(DgyqB_mn3lw·Dgt4pl-DAz6·Dgoxcgbo1sn) 좋아요·댓글·캡처 → 네이버폼(form.naver.com/response/Bc6SJUPCnjy) 이름·연락처·닉네임 입력, 팔로우 캡처1+댓글 캡처4 첨부 제출('답변이 제출되었습니다')",
+   "keys": [
+    "insta:DgoxHF3Iz7J",
+    "naverform:Bc6SJUPCnjy"
+   ]
+  },
+  {
+   "no": 252,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "수원 군공항 이전 연말 SNS 팔로우 이벤트",
+   "prize": "BHC 황올반+양념반 치킨 (25명)·배스킨라빈스 파인트 (25명)·컴포즈 커피 (25명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgoLEQ3vrNv/",
+   "announcedAt": "2026-12-17",
+   "result": "대기",
+   "note": "신규 팔로우·좋아요 + 응원 댓글 게시 → 네이버폼(form.naver.com/response/7KDcextqjS9) 인스타 체크·계정 아이디·이름·연락처·댓글 캡처 첨부 제출('제출되었습니다')",
+   "keys": [
+    "insta:DgoLEQ3vrNv",
+    "naverform:7KDcextqjS9"
+   ]
+  },
+  {
+   "no": 253,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "국립일제강제동원역사관 2026년 연말맞이 SNS 감사 이벤트",
+   "prize": "BBQ 황올반+양념반 (25명)·배스킨라빈스 1만원 (25명)·컴포즈커피 (25명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgquL7SE5md/",
+   "announcedAt": "",
+   "result": "대기",
+   "note": "기존 팔로잉 확인, 구독 인증 화면 캡처 → 네이버폼(form.naver.com/response/8SCK7vVyvz) 동의·이름·연락처·인스타 체크·캡처 첨부 제출('제출되었습니다')",
+   "keys": [
+    "insta:DgquL7SE5md",
+    "naverform:8SCK7vVyvz"
+   ]
+  },
+  {
+   "no": 254,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "2026 충북 여행 어워즈 이벤트 (들락날락 충북)",
+   "prize": "네이버페이 10,000원권 (50명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgra_rWP1Nf/",
+   "announcedAt": "2026-12-16",
+   "result": "대기",
+   "note": "기존 팔로잉·좋아요 + '단양 도담삼봉' 댓글 게시 / 온라인 폼이 카카오채널(pf.kakao.com/_xoEiSG) 경유라 링크 미확보 → 폼 미제출(댓글 캡처 재촬영 필요)",
+   "keys": [
+    "insta:Dgra_rWP1Nf"
    ]
   }
  ]
