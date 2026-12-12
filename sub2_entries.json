@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T06:40:00+09:00",
+ "generatedAt": "2026-12-13T09:35:00+09:00",
  "today": "2026-12-13",
  "source": "서브폰 2 장부",
- "count": 485,
+ "count": 490,
  "summary": {
-  "total": 465,
+  "total": 470,
   "won": 0,
   "lost": 0,
-  "wait": 465,
+  "wait": 470,
   "withAnnounce": 278,
   "announcePassed": 0
  },
@@ -1158,7 +1158,17 @@
   "title:아니슈ahhniisuu두번째손세차브이로그구독자이벤트": 483,
   "url:survey.panel.co.kr/156658": 484,
   "title:무역위원회홈페이지만족도설문조사": 484,
-  "url:forms.gle/y8seVd2prmHmaRTo9": 485
+  "url:forms.gle/y8seVd2prmHmaRTo9": 485,
+  "url:www.youtube.com/watch?v=Rp9uj4UxhaY": 486,
+  "title:[ts멤버십클럽][12월이벤트]lg코드제로로봇청소기,쉬는날온전한내시간을즐길수있게여유시간을선물드릴게요": 486,
+  "url:www.youtube.com/watch?v=lh-0dL86Kzg": 487,
+  "title:[오늘의형태][구독자이벤트]기본기탄탄그이상의풀배열키보드!앱코a108k추천하는3가지이유": 487,
+  "url:www.youtube.com/watch?v=ucjVuNmDsNs": 488,
+  "title:(이벤트)시인은책에어떤밑줄을그을까?유희경시인과함께하는연말카페독서리드윗미:오늘부터1권": 488,
+  "url:forms.gle/9fWQqPbSq4XvnoTz8": 489,
+  "title:국가통합데이터플랫폼(원-윈도우)홈페이지만족도설문조사": 489,
+  "url:www.grtc.co.kr/subway/poll/poll136": 490,
+  "title:2026년하반기홈페이지이용고객만족도조사": 490
  },
  "entries": [
   {
@@ -9598,6 +9608,91 @@
    "keys": [
     "url:forms.gle/y8seVd2prmHmaRTo9",
     "title:지방시대위원회국민의견수렴설문조사이벤트"
+   ]
+  },
+  {
+   "no": 486,
+   "appliedAt": "2026-12-13",
+   "title": "[TS 멤버십 클럽] [12월 이벤트] LG 코드제로 로봇청소기, 쉬는 날 온전한 내 시간을 즐길 수 있게 여유시간을 선물 드릴게요",
+   "prize": "LG 코드제로 로봇청소기 및 에어팟 맥스",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=Rp9uj4UxhaY",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "기존 구독 상태 확인 후 좋아요(127)+'코드제로 받고 싶은 이유' 댓글 게시(@gamethreesang 확인). 먼지통 자동비움·물걸레 건조 시간 표시 개선 의견 포함",
+   "keys": [
+    "url:www.youtube.com/watch?v=Rp9uj4UxhaY",
+    "title:[ts멤버십클럽][12월이벤트]lg코드제로로봇청소기,쉬는날온전한내시간을즐길수있게여유시간을선물드릴게요"
+   ]
+  },
+  {
+   "no": 487,
+   "appliedAt": "2026-12-13",
+   "title": "[오늘의 형태] [구독자이벤트] 기본기 탄탄 그 이상의 풀배열 키보드! 앱코 A108K 추천하는 3가지 이유",
+   "prize": "앱코 A108K 맘모스축 말차 그린 1명",
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=lh-0dL86Kzg",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독·좋아요(342)+머리말 [또록또록] 달고 감상 댓글 게시(0초 전 확인). 키캡 리무버 동봉 여부 안내 요청 포함",
+   "keys": [
+    "url:www.youtube.com/watch?v=lh-0dL86Kzg",
+    "title:[오늘의형태][구독자이벤트]기본기탄탄그이상의풀배열키보드!앱코a108k추천하는3가지이유"
+   ]
+  },
+  {
+   "no": 488,
+   "appliedAt": "2026-12-13",
+   "title": "(이벤트)시인은 책에 어떤 밑줄을 그을까? 유희경 시인과 함께하는 연말 카페 독서 리드윗미 : 오늘부터 1권",
+   "prize": "포스코 the less 드립백 세트(20명)·유희경 시인 도서 2권 세트(5명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=ucjVuNmDsNs",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독·좋아요(하이프)+'올해 읽은 책' 댓글 게시(@gamethreesang 0초 전 확인). 『여행의 이유』 소감과 여백 메모 계획",
+   "keys": [
+    "url:www.youtube.com/watch?v=ucjVuNmDsNs",
+    "title:(이벤트)시인은책에어떤밑줄을그을까?유희경시인과함께하는연말카페독서리드윗미:오늘부터1권"
+   ]
+  },
+  {
+   "no": 489,
+   "appliedAt": "2026-12-13",
+   "title": "국가통합데이터플랫폼(원-윈도우) 홈페이지 만족도 설문조사",
+   "prize": "모바일 상품권 5천원 100명 추첨",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScRb7gTeoVK-5d10OwS96I7W-TPrBMXVC0_FqEi05XZP7iPaQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "원-윈도우 배너→구글폼 6페이지 제출('참여해주셔서 감사합니다' 화면 확인). 부울경·30대·직장인, 주관식 3건(갱신일 표시·모바일 열 고정 등)",
+   "keys": [
+    "url:docs.google.com/forms/d/e/1FAIpQLScRb7gTeoVK-5d10OwS96I7W-TPrBMXVC0_FqEi05XZP7iPaQ/viewform",
+    "title:국가통합데이터플랫폼(원-윈도우)홈페이지만족도설문조사"
+   ]
+  },
+  {
+   "no": 490,
+   "appliedAt": "2026-12-13",
+   "title": "2026년 하반기 홈페이지 이용 고객 만족도 조사",
+   "prize": "커피 모바일 상품권(원문 미기재, 40명 내외)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "자체설문",
+   "url": "https://www.grtc.co.kr/subway/poll/poll136",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "광주교통공사 설문 poll136 제출 완료 화면('설문조사를 완료하였습니다') 확인. 다만 19문항 중 11번째에서 페이지가 완료 처리되어 일부 문항이 미응답일 수 있음",
+   "keys": [
+    "url:www.grtc.co.kr/subway/poll/poll136",
+    "title:2026년하반기홈페이지이용고객만족도조사"
    ]
   }
  ]
