@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 428,
+ "count": 429,
  "summary": {
-  "total": 428,
+  "total": 429,
   "won": 1,
   "lost": 11,
-  "wait": 416,
+  "wait": 417,
   "withAnnounce": 120,
   "announcePassed": 25
  },
@@ -1258,9 +1258,39 @@
   "title:프뢰벨큐비한국사출시키대평이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-17"
+  },
+  "insta:DghRJaVM-ci": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "url:instagram.com/p/DghRJaVM-ci": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "title:해태제과허니버터칩청양트러플맛소문내기": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
   }
  },
  "entries": [
+  {
+   "no": 434,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "해태제과 허니버터칩 청양트러플맛 소문내기(SEOUL NIGHT) 이벤트",
+   "prize": "허니버터칩 청양트러플맛 1box (10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DghRJaVM-ci/",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "좋아요(882→883)+친구 태그·신상 소식 댓글 @mychoinki_88 (951→952)",
+   "keys": [
+    "insta:DghRJaVM-ci",
+    "url:instagram.com/p/DghRJaVM-ci",
+    "title:해태제과허니버터칩청양트러플맛소문내기"
+   ]
+  },
   {
    "no": 433,
    "appliedAt": "2026-12-12",
