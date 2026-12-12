@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T13:40:00+09:00",
+ "generatedAt": "2026-12-12T14:05:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 2 장부",
- "count": 381,
+ "count": 385,
  "summary": {
-  "total": 381,
+  "total": 385,
   "won": 0,
   "lost": 0,
-  "wait": 381,
-  "withAnnounce": 224,
+  "wait": 385,
+  "withAnnounce": 227,
   "announcePassed": 0
  },
  "byKey": {
@@ -853,7 +853,19 @@
   "url:www.instagram.com/p/dgoojyheijf": 378,
   "url:www.instagram.com/p/dgoplzphybs": 379,
   "url:www.instagram.com/p/dgrhl4lomsh": 380,
-  "url:www.instagram.com/p/dgpcjrdpffn": 381
+  "url:www.instagram.com/p/dgpcjrdpffn": 381,
+  "insta:DgrvXgTHLFr": 382,
+  "url:www.instagram.com/p/dgrvxgthlfr": 382,
+  "title:펩시코리아나를위한시간에펩시한캔더하기": 382,
+  "insta:DgroidZGKtb": 383,
+  "url:www.instagram.com/p/dgroidzgktb": 383,
+  "title:리챔리챔한캔나눠먹기이벤트": 383,
+  "insta:DgglOujGuPN": 384,
+  "url:www.instagram.com/p/dggloujgupn": 384,
+  "title:스카비올It'sMeYourChristmasGift(2027신제품아이디어)": 384,
+  "insta:DgtaRrMIebU": 385,
+  "url:www.instagram.com/reel/dgtarrmiebu": 385,
+  "title:스카비올COMINGSOON머릿결이모지3개이벤트": 385
  },
  "entries": [
   {
@@ -7485,6 +7497,78 @@
     "insta:DgpCJRDPfFN",
     "url:www.instagram.com/p/dgpcjrdpffn",
     "title:맘스터치TheRE:RE:TURN할라피뇨싸이버거"
+   ]
+  },
+  {
+   "no": 382,
+   "appliedAt": "2026-12-12",
+   "title": "펩시코리아 나를 위한 시간에 펩시 한 캔 더하기",
+   "prize": "펩시 프리바이오틱 24개입 1박스(5명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgrvXgTHLFr/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@pepsi_korea 신규 팔로우+좋아요+댓글 게시(378→379)",
+   "keys": [
+    "insta:DgrvXgTHLFr",
+    "url:www.instagram.com/p/dgrvxgthlfr",
+    "title:펩시코리아나를위한시간에펩시한캔더하기"
+   ]
+  },
+  {
+   "no": 383,
+   "appliedAt": "2026-12-12",
+   "title": "리챔 리챔 한 캔 나눠먹기 이벤트",
+   "prize": "리챔 제주마늘 번들(10명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgroidZGKtb/",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "@richam.official 기팔로잉+좋아요+댓글 게시(397→398)",
+   "keys": [
+    "insta:DgroidZGKtb",
+    "url:www.instagram.com/p/dgroidzgktb",
+    "title:리챔리챔한캔나눠먹기이벤트"
+   ]
+  },
+  {
+   "no": 384,
+   "appliedAt": "2026-12-12",
+   "title": "스카비올 It's Me Your Christmas Gift(2027 신제품 아이디어)",
+   "prize": "스카비올 캡슐샴푸 500ml(20명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgglOujGuPN/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "@scabioll 신규 팔로우+좋아요+댓글 게시(524→525)",
+   "keys": [
+    "insta:DgglOujGuPN",
+    "url:www.instagram.com/p/dggloujgupn",
+    "title:스카비올It'sMeYourChristmasGift(2027신제품아이디어)"
+   ]
+  },
+  {
+   "no": 385,
+   "appliedAt": "2026-12-12",
+   "title": "스카비올 COMING SOON 머릿결 이모지 3개 이벤트",
+   "prize": "스카비올 신제품 150ml(5명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/reel/DgtaRrMIebU/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "@scabioll 기팔로잉+좋아요+🍂💨🫠 댓글 게시(150→151)",
+   "keys": [
+    "insta:DgtaRrMIebU",
+    "url:www.instagram.com/reel/dgtarrmiebu",
+    "title:스카비올COMINGSOON머릿결이모지3개이벤트"
    ]
   }
  ]
