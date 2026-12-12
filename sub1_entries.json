@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-12T15:41:04+09:00",
+  "generatedAt": "2026-12-12T15:44:38+09:00",
   "today": "2026-12-12",
   "source": "서브폰 1 장부 228",
-  "count": 232,
+  "count": 233,
   "summary": {
-    "total": 232,
+    "total": 233,
     "won": 0,
     "lost": 0,
-    "wait": 232,
-    "withAnnounce": 128,
+    "wait": 233,
+    "withAnnounce": 129,
     "announcePassed": 0
   },
   "byKey": {
@@ -366,7 +366,9 @@
     "gform:1FAIpQLSc7zc8gH2QgrcMS0ZZ9d5IQL-J7wdmTzdIjgbBr-JVIXPq7vg": 231,
     "insta:DggeXP7D3Q0": 231,
     "gform:1FAIpQLSd0HvHgwRu3baZ2mjM_emIQsKfBFpQwhcIdKWqokzTOAxkkAg": 232,
-    "insta:Dfoba55A7Ne": 232
+    "insta:Dfoba55A7Ne": 232,
+    "gform:1FAIpQLSey_btM-DP7u3s5T0sfP2WvnsE_k23tN0fKtJIqnqCCLwKI8w": 233,
+    "insta:DgegldXhTFE": 233
   },
   "entries": [
     {
@@ -4201,6 +4203,23 @@
         "insta:Dfoba55A7Ne"
       ],
       "no": 232
+    },
+    {
+      "appliedAt": "2026-12-12",
+      "platform": "구글폼",
+      "title": "한국화학연구원 인스타그램 팔로워 1만 명 돌파 기념 만족도·선호도 조사",
+      "prize": "올리브영 1만원권 (30명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSey_btM-DP7u3s5T0sfP2WvnsE_k23tN0fKtJIqnqCCLwKI8w/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-17",
+      "note": "인스타(@chemielove) 기존 팔로우 + 유튜브(한국화학연구원 KRICT) 구독 상태를 한 장으로 합친 인증샷 첨부, 8문항(경로 이벤트·툰·일상화학·퀴즈 선호·저장 이유·이벤트/퀴즈 소통·주관식 2개) 제출, '응답이 기록되었습니다' 확인",
+      "keys": [
+        "gform:1FAIpQLSey_btM-DP7u3s5T0sfP2WvnsE_k23tN0fKtJIqnqCCLwKI8w",
+        "insta:DgegldXhTFE"
+      ],
+      "no": 233
     }
   ]
 }
