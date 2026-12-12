@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-12T20:07:52+09:00",
+ "generatedAt": "2026-12-12T23:55:00+09:00",
  "today": "2026-12-12",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 405,
+ "count": 409,
  "summary": {
-  "total": 405,
+  "total": 409,
   "won": 1,
   "lost": 11,
-  "wait": 393,
-  "withAnnounce": 112,
+  "wait": 397,
+  "withAnnounce": 116,
   "announcePassed": 25
  },
  "byKey": {
@@ -1033,114 +1033,130 @@
   "title:프뢰벨완주축하댓글이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-22"
+  },
+  "insta:DgEv_xTj8LQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:instagram.com/p/DgEv_xTj8LQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:산업통상부수출퍼즐맞혀갤럭시버즈받아가자이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=cg68DIB-Rzw": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:대한민국정부청년문화예술패스알리고치킨받자이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "url:youtube.com/watch?v=pOHrSo6qHqQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:원광대병원tv2027건강기원희망트리에소원을들려주세요": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=fG1Xx87NFkM": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:coway코웨이팔로워감사이벤트연말선물댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
   }
  },
  "entries": [
   {
-   "no": 403,
+   "no": 414,
    "appliedAt": "2026-12-12",
-   "platform": "인스타그램",
-   "title": "소비자의 날 기념! CCM 초성퀴즈 이벤트",
-   "prize": "치킨·음료 (총 30명)",
+   "platform": "유튜브",
+   "title": "[COWAY] 코웨이 팔로워 감사 이벤트 (연말 선물 댓글)",
+   "prize": "노블 공기청정기 플러스 70㎡(1명)·CGV 영화관람권 1인 2매(50명)",
    "deadline": "2026-12-13",
    "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgYjMueCsGT/",
+   "url": "https://www.youtube.com/watch?v=fG1Xx87NFkM",
    "result": "대기",
-   "announcedAt": "",
-   "note": "JB 공식 인스타 팔로우+좋아요+정답(소비자중심경영) 댓글 게시 확인 · 발표 미공지",
+   "announcedAt": "2026-12-17",
+   "note": "COWAY 채널 신규 구독+좋아요+연말 위시템 댓글 게시(@jangbagunirob) 후 구글폼에 구독 인증샷·계정명·인적사항 제출 완료",
    "keys": [
-    "insta:DgYjMueCsGT",
-    "url:instagram.com/p/DgYjMueCsGT",
-    "title:소비자의날기념CCM초성퀴즈"
+    "url:youtube.com/watch?v=fG1Xx87NFkM",
+    "title:coway코웨이팔로워감사이벤트연말선물댓글"
    ]
   },
   {
-   "no": 404,
+   "no": 413,
    "appliedAt": "2026-12-12",
-   "platform": "인스타그램",
-   "title": "퀴즈 맞추고 커피 마시자! (사내연애 가능할지도? EP.2 OX 퀴즈)",
-   "prize": "커피 기프티콘 (15명)",
-   "deadline": "2026-12-17",
+   "platform": "유튜브",
+   "title": "[원광대병원tv] 2027 건강기원 희망트리에 소원을 들려주세요",
+   "prize": "1만원 상당 커피 기프티콘 (50명)",
+   "deadline": "2026-12-13",
    "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DggoqavumRp/",
+   "url": "https://www.youtube.com/watch?v=pOHrSo6qHqQ",
    "result": "대기",
    "announcedAt": "",
-   "note": "조달청 S2B 팔로우+좋아요+정답 O 댓글 게시 확인",
+   "note": "새해 소망 댓글 게시(@jangbagunirob)",
    "keys": [
-    "insta:DggoqavumRp",
-    "url:instagram.com/p/DggoqavumRp",
-    "title:사내연애가능할지도EP2OX퀴즈"
+    "url:youtube.com/watch?v=pOHrSo6qHqQ",
+    "title:원광대병원tv2027건강기원희망트리에소원을들려주세요"
    ]
   },
   {
-   "no": 405,
+   "no": 412,
+   "appliedAt": "2026-12-12",
+   "platform": "유튜브",
+   "title": "[대한민국 정부] 청년문화예술패스 알리고 치킨 받자 이벤트",
+   "prize": "치킨 상품권(50명)·문화상품권 2만원권(100명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=cg68DIB-Rzw",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "영상에 청년문화예술패스 알리기 댓글 게시(@jangbagunirob)",
+   "keys": [
+    "url:youtube.com/watch?v=cg68DIB-Rzw",
+    "title:대한민국정부청년문화예술패스알리고치킨받자이벤트"
+   ]
+  },
+  {
+   "no": 411,
    "appliedAt": "2026-12-12",
    "platform": "인스타그램",
-   "title": "멕시카나 치킨 투표(인스타 팔로우+댓글)",
-   "prize": "치킨 e쿠폰 (100명)",
+   "title": "산업통상부 수출 퍼즐 맞혀 갤럭시버즈 받아가자 이벤트",
+   "prize": "갤럭시 버즈4 프로(3명)·신세계 모바일 상품권 10만원권(25명) 등 총 100명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgEv_xTj8LQ/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "정답 2번 + 수출 1조 달러 축하 댓글 게시(@yougyeom0, 친구 태그 포함). 댓글 수 5601→5602 확인",
+   "keys": [
+    "insta:DgEv_xTj8LQ",
+    "url:instagram.com/p/DgEv_xTj8LQ",
+    "title:산업통상부수출퍼즐맞혀갤럭시버즈받아가자이벤트"
+   ]
+  },
+  {
+   "no": 410,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "프뢰벨 2026 완주 축하 댓글 이벤트(올해 잘한 일·새해 목표)",
+   "prize": "2027 탁상달력(200명)·키링 인형&에코백(15명)·투썸 스초생(3명)",
    "deadline": "2026-12-20",
    "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgyVB3xzuVE/",
+   "url": "https://www.instagram.com/p/DgqxFiCEgy5",
    "result": "대기",
-   "announcedAt": "",
-   "note": "팔로우(기존)+좋아요+치필링 투표 댓글 게시 확인",
+   "announcedAt": "2026-12-22",
+   "note": "팔로우+좋아요+올해 성취·새해 목표 댓글 게시 확인",
    "keys": [
-    "insta:DgyVB3xzuVE",
-    "url:instagram.com/p/DgyVB3xzuVE",
-    "title:멕시카나치킨투표"
-   ]
-  },
-  {
-   "no": 406,
-   "appliedAt": "2026-12-12",
-   "platform": "인스타그램",
-   "title": "12월 가스안전 퀴즈 EVENT (보일러 안전관리)",
-   "prize": "경품 공지 (40명)",
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgZiOvHBu63/",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "해양에너지 팔로우+좋아요+정답 3번 댓글 게시 확인",
-   "keys": [
-    "insta:DgZiOvHBu63",
-    "url:instagram.com/p/DgZiOvHBu63",
-    "title:12월가스안전퀴즈보일러안전관리"
-   ]
-  },
-  {
-   "no": 407,
-   "appliedAt": "2026-12-12",
-   "platform": "인스타그램",
-   "title": "수산부산물 영상 퀴즈 이벤트",
-   "prize": "커피 5,000원권 (48명)",
-   "deadline": "2026-12-22",
-   "deadlineTime": "23:59",
-   "url": "https://www.instagram.com/p/DgromY4kUTk/",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "팔로우+좋아요+2문항 정답(빨대·수산부산물) 댓글 게시 확인",
-   "keys": [
-    "insta:DgromY4kUTk",
-    "url:instagram.com/p/DgromY4kUTk",
-    "title:수산부산물영상퀴즈"
-   ]
-  },
-  {
-   "no": 408,
-   "appliedAt": "2026-12-12",
-   "platform": "자체사이트",
-   "title": "월간 <서울의회> vol.290 독자 이벤트 가로세로 낱말퀴즈",
-   "prize": "투썸 떠먹는 아박+아메리카노 (10명)",
-   "deadline": "2026-12-30",
-   "deadlineTime": "",
-   "url": "https://webzine.smc.seoul.kr/2026/12/event.html",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "가로 시민·상생협력·책임의정 / 세로 알파쉽·기초의원·도시경쟁력 입력 후 '참여 완료' 알림 확인",
-   "keys": [
-    "url:webzine.smc.seoul.kr/2026/12/event.html",
-    "title:월간서울의회독자이벤트가로세로낱말퀴즈"
+    "insta:DgqxFiCEgy5",
+    "url:instagram.com/p/DgqxFiCEgy5",
+    "title:프뢰벨완주축하댓글이벤트"
    ]
   },
   {
@@ -1162,21 +1178,110 @@
    ]
   },
   {
-   "no": 410,
+   "no": 408,
+   "appliedAt": "2026-12-12",
+   "platform": "자체사이트",
+   "title": "월간 <서울의회> vol.290 독자 이벤트 가로세로 낱말퀴즈",
+   "prize": "투썸 떠먹는 아박+아메리카노 (10명)",
+   "deadline": "2026-12-30",
+   "deadlineTime": "",
+   "url": "https://webzine.smc.seoul.kr/2026/12/event.html",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "가로 시민·상생협력·책임의정 / 세로 알파쉽·기초의원·도시경쟁력 입력 후 '참여 완료' 알림 확인",
+   "keys": [
+    "url:webzine.smc.seoul.kr/2026/12/event.html",
+    "title:월간서울의회독자이벤트가로세로낱말퀴즈"
+   ]
+  },
+  {
+   "no": 407,
    "appliedAt": "2026-12-12",
    "platform": "인스타그램",
-   "title": "프뢰벨 2026 완주 축하 댓글 이벤트(올해 잘한 일·새해 목표)",
-   "prize": "2027 탁상달력(200명)·키링 인형&에코백(15명)·투썸 스초생(3명)",
+   "title": "수산부산물 영상 퀴즈 이벤트",
+   "prize": "커피 5,000원권 (48명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "23:59",
+   "url": "https://www.instagram.com/p/DgromY4kUTk/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우+좋아요+2문항 정답(빨대·수산부산물) 댓글 게시 확인",
+   "keys": [
+    "insta:DgromY4kUTk",
+    "url:instagram.com/p/DgromY4kUTk",
+    "title:수산부산물영상퀴즈"
+   ]
+  },
+  {
+   "no": 406,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "12월 가스안전 퀴즈 EVENT (보일러 안전관리)",
+   "prize": "경품 공지 (40명)",
    "deadline": "2026-12-20",
    "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DgqxFiCEgy5",
+   "url": "https://www.instagram.com/p/DgZiOvHBu63/",
    "result": "대기",
-   "announcedAt": "2026-12-22",
-   "note": "팔로우+좋아요+올해 성취·새해 목표 댓글 게시 확인",
+   "announcedAt": "",
+   "note": "해양에너지 팔로우+좋아요+정답 3번 댓글 게시 확인",
    "keys": [
-    "insta:DgqxFiCEgy5",
-    "url:instagram.com/p/DgqxFiCEgy5",
-    "title:프뢰벨완주축하댓글이벤트"
+    "insta:DgZiOvHBu63",
+    "url:instagram.com/p/DgZiOvHBu63",
+    "title:12월가스안전퀴즈보일러안전관리"
+   ]
+  },
+  {
+   "no": 405,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "멕시카나 치킨 투표(인스타 팔로우+댓글)",
+   "prize": "치킨 e쿠폰 (100명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgyVB3xzuVE/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우(기존)+좋아요+치필링 투표 댓글 게시 확인",
+   "keys": [
+    "insta:DgyVB3xzuVE",
+    "url:instagram.com/p/DgyVB3xzuVE",
+    "title:멕시카나치킨투표"
+   ]
+  },
+  {
+   "no": 404,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "퀴즈 맞추고 커피 마시자! (사내연애 가능할지도? EP.2 OX 퀴즈)",
+   "prize": "커피 기프티콘 (15명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DggoqavumRp/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "조달청 S2B 팔로우+좋아요+정답 O 댓글 게시 확인",
+   "keys": [
+    "insta:DggoqavumRp",
+    "url:instagram.com/p/DggoqavumRp",
+    "title:사내연애가능할지도EP2OX퀴즈"
+   ]
+  },
+  {
+   "no": 403,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "소비자의 날 기념! CCM 초성퀴즈 이벤트",
+   "prize": "치킨·음료 (총 30명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgYjMueCsGT/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "JB 공식 인스타 팔로우+좋아요+정답(소비자중심경영) 댓글 게시 확인 · 발표 미공지",
+   "keys": [
+    "insta:DgYjMueCsGT",
+    "url:instagram.com/p/DgYjMueCsGT",
+    "title:소비자의날기념CCM초성퀴즈"
    ]
   },
   {
