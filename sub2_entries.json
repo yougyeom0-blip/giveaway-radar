@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-12T11:44:17+09:00",
+ "generatedAt": "2026-12-12T13:05:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 2 장부",
- "count": 294,
+ "count": 303,
  "summary": {
-  "total": 294,
+  "total": 303,
   "won": 0,
   "lost": 0,
-  "wait": 294,
+  "wait": 303,
   "withAnnounce": 155,
   "announcePassed": 0
  },
@@ -650,7 +650,35 @@
   "title:2026남원ic명칭변경시민의견수렴이벤트": 293,
   "gform:1FAIpQLScd-Q_1BJffJ058ey7tcuOZix8VOCuq-JB87OQN3c_7ONnDvA": 294,
   "url:https://docs.google.com/forms/d/e/1faipqlscd-q_1bjffj058ey7tcuozix8vocuq-jb87oqn3c_7onndva/viewform": 294,
-  "title:2026송파구청sns이용자설문조사": 294
+  "title:2026송파구청sns이용자설문조사": 294,
+  "url:timeetf.co.kr/board/board.php?bbsid=event&idx=5": 295,
+  "url:https://timeetf.co.kr/board/board.php?bbsid=event&idx=5": 295,
+  "title:time액티브etf연금고민설문하고투썸커피받자이벤트": 295,
+  "title:time액티브etf연금고민설문하고투썸커피받자": 295,
+  "url:youtube.com/watch?v=cg68DIB-Rzw": 296,
+  "url:https://www.youtube.com/watch?v=cg68dib-rzw": 296,
+  "title:대한민국정부청년문화예술패스알리고치킨받자이벤트": 296,
+  "title:청년문화예술패스알리고치킨받자이벤트": 296,
+  "url:youtube.com/watch?v=fG1Xx87NFkM": 297,
+  "url:https://www.youtube.com/watch?v=fg1xx87nfkm": 297,
+  "title:coway코웨이가준비한연말선물이도착했습니다코웨이연말이벤트": 297,
+  "title:코웨이연말이벤트": 297,
+  "url:bsnamgu.go.kr/board/view.namgu?boardId=BBS_0000059&dataSid=714966&menuCd=DOM_000000906001000000&startPage=1": 298,
+  "url:https://www.bsnamgu.go.kr/board/view.namgu?boardid=bbs_0000059&menucd=dom_000000906001000000&startpage=1&datasid=714966": 298,
+  "title:2026통합건강증진사업주민건강요구도설문": 298,
+  "naverform:1zoq55zrvGV": 299,
+  "url:https://form.naver.com/response/1zoq55zrvgv": 299,
+  "title:함께만드는계양관광설문이벤트": 299,
+  "naverform:E81AltezcIg": 300,
+  "url:https://form.naver.com/response/e81altezcig": 300,
+  "title:2026년시민이뽑은안양시10대뉴스투표": 300,
+  "naverform:5KJcWLUo9M2": 301,
+  "url:https://form.naver.com/response/5kjcwluo9m2": 301,
+  "title:2026경영우수사례온라인시민투표": 301,
+  "title:2026년청소년상상티움퀴즈이벤트": 302,
+  "naverform:CpaIiWRnHsP": 303,
+  "url:https://form.naver.com/response/cpaiiwrnhsp": 303,
+  "title:2026년withyourperspective독자의견설문조사": 303
  },
  "entries": [
   {
@@ -5715,6 +5743,169 @@
     "title:2026송파구청sns이용자설문조사"
    ],
    "result": "대기"
+  },
+  {
+   "no": 295,
+   "appliedAt": "2026-12-12",
+   "title": "[ TIME 액티브 ETF ] 연금 고민 설문하고 투썸커피 받자 이벤트!!",
+   "prize": "투썸플레이스 따뜻한 아메리카노R-200명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://timeetf.co.kr/board/board.php?bbsid=event&idx=5",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구글폼(forms.gle/jsUQuu1idkzYGz3A8) 연금 고민 2개 선택+질문 작성, '응답이 기록되었습니다' 확인 2026-12-12",
+   "keys": [
+    "url:timeetf.co.kr/board/board.php?bbsid=event&idx=5",
+    "url:https://timeetf.co.kr/board/board.php?bbsid=event&idx=5",
+    "title:time액티브etf연금고민설문하고투썸커피받자이벤트",
+    "title:time액티브etf연금고민설문하고투썸커피받자"
+   ]
+  },
+  {
+   "no": 296,
+   "appliedAt": "2026-12-12",
+   "title": "[대한민국 정부] 청년문화예술패스 알리고 치킨 받자 이벤트",
+   "prize": "치킨 상품권-50명 · 문화상품권 2만원권-100명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=cg68DIB-Rzw",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "유튜브 영상 댓글로 활용 팁 게시(@gamethreesang, '1초 전' 확인) 2026-12-12",
+   "keys": [
+    "url:youtube.com/watch?v=cg68DIB-Rzw",
+    "url:https://www.youtube.com/watch?v=cg68dib-rzw",
+    "title:대한민국정부청년문화예술패스알리고치킨받자이벤트",
+    "title:청년문화예술패스알리고치킨받자이벤트"
+   ]
+  },
+  {
+   "no": 297,
+   "appliedAt": "2026-12-12",
+   "title": "[COWAY] 코웨이 연말 이벤트",
+   "prize": "노블 공기청정기 플러스(1명), CGV 영화관람권 1인 2매(50명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=fG1Xx87NFkM",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "유튜브 좋아요+구독+댓글(공기청정기 기대평) 게시 확인 2026-12-12",
+   "keys": [
+    "url:youtube.com/watch?v=fG1Xx87NFkM",
+    "url:https://www.youtube.com/watch?v=fg1xx87nfkm",
+    "title:coway코웨이가준비한연말선물이도착했습니다코웨이연말이벤트",
+    "title:코웨이연말이벤트"
+   ]
+  },
+  {
+   "no": 298,
+   "appliedAt": "2026-12-12",
+   "title": "2026 통합건강증진사업 주민 건강 요구도 설문(부산 남구 보건소)",
+   "prize": "모바일 쿠폰 5,000원 상당 (200명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://www.bsnamgu.go.kr/board/view.namgu?boardId=BBS_0000059&menuCd=DOM_000000906001000000&startPage=1&dataSid=714966",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼(77HVnh6mJ9d) 5페이지 설문 — 남구 대연동·30대·사무직, '답변이 제출되었습니다' 확인 2026-12-12",
+   "keys": [
+    "url:bsnamgu.go.kr/board/view.namgu?boardId=BBS_0000059&dataSid=714966&menuCd=DOM_000000906001000000&startPage=1",
+    "url:https://www.bsnamgu.go.kr/board/view.namgu?boardid=bbs_0000059&menucd=dom_000000906001000000&startpage=1&datasid=714966",
+    "title:2026통합건강증진사업주민건강요구도설문"
+   ]
+  },
+  {
+   "no": 299,
+   "appliedAt": "2026-12-12",
+   "title": "함께 만드는 계양 관광 설문 이벤트(계양구)",
+   "prize": "네이버페이 1만원 모바일 상품권 (100명) / 투썸 아메리카노 커피 쿠폰 (200명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/1zoq55zrvGV",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼(1zoq55zrvGV) 8페이지 — 거주지 '기타: 경상남도 김해시', 관광지 퀴즈 6문항, 제출 확인 2026-12-12",
+   "keys": [
+    "naverform:1zoq55zrvGV",
+    "url:https://form.naver.com/response/1zoq55zrvgv",
+    "title:함께만드는계양관광설문이벤트"
+   ]
+  },
+  {
+   "no": 300,
+   "appliedAt": "2026-12-12",
+   "title": "2026년 시민이 뽑은 안양시 10대 뉴스",
+   "prize": "메가커피 모바일 기프티콘 (50명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/E81AltezcIg",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼(E81AltezcIg) — 뉴스 10개 선택, 거주지 '기타: 경상남도 김해시', 제출 확인 2026-12-12",
+   "keys": [
+    "naverform:E81AltezcIg",
+    "url:https://form.naver.com/response/e81altezcig",
+    "title:2026년시민이뽑은안양시10대뉴스투표"
+   ]
+  },
+  {
+   "no": 301,
+   "appliedAt": "2026-12-12",
+   "title": "2026 경영 우수사례(Best Practice) 온라인 시민 투표(대전시설관리공단)",
+   "prize": "모바일 기프티콘 (40명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/5KJcWLUo9M2",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼(5KJcWLUo9M2) — 우수사례 2건 선택, 제출 확인 2026-12-12",
+   "keys": [
+    "naverform:5KJcWLUo9M2",
+    "url:https://form.naver.com/response/5kjcwluo9m2",
+    "title:2026경영우수사례온라인시민투표"
+   ]
+  },
+  {
+   "no": 302,
+   "appliedAt": "2026-12-12",
+   "title": "2026년 청소년 상상티(T)움 퀴즈 이벤트",
+   "prize": "",
+   "deadline": "",
+   "deadlineTime": "",
+   "platform": "",
+   "url": "",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼(HZZM5lBWiuI) — 5문항 퀴즈, 제출 확인 2026-12-12",
+   "keys": [
+    "title:2026년청소년상상티움퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 303,
+   "appliedAt": "2026-12-12",
+   "title": "2026년 WITH YOUR PERSPECTIVE 독자 의견 설문조사(전쟁기념관)",
+   "prize": "50,000원 상당 (10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/CpaIiWRnHsP",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼(CpaIiWRnHsP) — 14문항 의견 설문, '답변이 제출되었습니다' 확인 2026-12-12",
+   "keys": [
+    "naverform:CpaIiWRnHsP",
+    "url:https://form.naver.com/response/cpaiiwrnhsp",
+    "title:2026년withyourperspective독자의견설문조사"
+   ]
   }
  ]
 }
