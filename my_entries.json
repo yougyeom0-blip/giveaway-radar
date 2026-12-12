@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-12T16:06:50+09:00",
+ "generatedAt": "2026-12-12T17:50:00+09:00",
  "today": "2026-12-12",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 392,
+ "count": 397,
  "summary": {
-  "total": 392,
+  "total": 397,
   "won": 1,
   "lost": 8,
-  "wait": 383,
-  "withAnnounce": 110,
+  "wait": 388,
+  "withAnnounce": 112,
   "announcePassed": 28
  },
  "byKey": {
@@ -102,10 +102,6 @@
    "result": "대기",
    "announcedAt": "2026-12-16"
   },
-  "insta:DgY1xcPmNBa": {
-   "result": "대기",
-   "announcedAt": "2026-12-16"
-  },
   "gform:1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA": {
    "result": "대기",
    "announcedAt": "2026-12-18"
@@ -135,10 +131,6 @@
    "announcedAt": "2026-12-18"
   },
   "title:제주시공식sns채널구독": {
-   "result": "대기",
-   "announcedAt": "2026-12-18"
-  },
-  "gshort:2SkwRvRa6yZtLYPQA": {
    "result": "대기",
    "announcedAt": "2026-12-18"
   },
@@ -219,6 +211,10 @@
    "announcedAt": "2026-12-18"
   },
   "title:알파cd효소워터보리차맛": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "gshort:2SkwRvRa6yZtLYPQA": {
    "result": "대기",
    "announcedAt": "2026-12-18"
   },
@@ -534,6 +530,10 @@
    "result": "대기",
    "announcedAt": "2026-12-15"
   },
+  "insta:DgY1xcPmNBa": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
   "naverform:EE1e4WI3qrd": {
    "result": "대기",
    "announcedAt": "2026-12-22"
@@ -653,6 +653,10 @@
   "title:경북나드리2026경북웰니스힐링관광지투표": {
    "result": "대기",
    "announcedAt": "2026-12-09"
+  },
+  "title:아르코2026sns채널만족도설문조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
   },
   "gform:1BxmpDXwsSrOq4WCfYMgn-6R1e6c7kE7f7T9TMTLTxt4": {
    "result": "대기",
@@ -925,9 +929,159 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
+  },
+  "insta:Dgqxh9-IOEC": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "url:instagram.com/p/Dgqxh9-IOEC": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:국립수산물품질관리원국산천일염찾기": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:DgELa8TDwZp": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:instagram.com/p/DgELa8TDwZp": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:서울시평생학습종합포털BEST강좌추천": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSfRegD0NUPMOozq1e7BH1_ihryzr7OEFlf8hBNxQU_qDzO8WQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:docs.google.com/forms/d/e/1FAIpQLSfRegD0NUPMOozq1e7BH1_ihryzr7OEFlf8hBNxQU_qDzO8WQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:새마을운동중앙회공식SNS만족도설문조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:docs.google.com/forms/d/e/1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:남원IC명칭변경시민의견수렴": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLScd-Q_1BJffJ058ey7tcuOZix8VOCuq-JB87OQN3c_7ONnDvA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:docs.google.com/forms/d/e/1FAIpQLScd-Q_1BJffJ058ey7tcuOZix8VOCuq-JB87OQN3c_7ONnDvA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:송파구청SNS이용자설문조사": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
+  {
+   "no": 402,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "국립수산물품질관리원 국산 천일염 찾기 댓글 이벤트",
+   "prize": "배달의민족 상품권 (50명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "url": "https://www.instagram.com/p/Dgqxh9-IOEC/",
+   "note": "@nfqs.mof 팔로우+좋아요+정답(1번) 댓글. 댓글 2768→2769 등록 확인",
+   "keys": [
+    "insta:Dgqxh9-IOEC",
+    "url:instagram.com/p/Dgqxh9-IOEC",
+    "title:국립수산물품질관리원국산천일염찾기"
+   ]
+  },
+  {
+   "no": 401,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "서울시평생학습종합포털 BEST 강좌 추천 이벤트",
+   "prize": "올리브영 모바일 상품권 5천원권 (200명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://www.instagram.com/p/DgELa8TDwZp/",
+   "note": "신규 팔로워 조건 → 팔로우 후 '요즘 일잘러의 도구들' 강좌 추천 댓글 게시 확인",
+   "keys": [
+    "insta:DgELa8TDwZp",
+    "url:instagram.com/p/DgELa8TDwZp",
+    "title:서울시평생학습종합포털BEST강좌추천"
+   ]
+  },
+  {
+   "no": 400,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "2026 새마을운동중앙회 공식 SNS 만족도 설문조사",
+   "prize": "투썸 스초생(5명)·올리브영 5천원권(20명)·투썸 아메리카노(25명) 총 50명",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfRegD0NUPMOozq1e7BH1_ihryzr7OEFlf8hBNxQU_qDzO8WQ/viewform",
+   "note": "13페이지 SNS 만족도 설문 제출 완료",
+   "keys": [
+    "gform:1FAIpQLSfRegD0NUPMOozq1e7BH1_ihryzr7OEFlf8hBNxQU_qDzO8WQ",
+    "url:docs.google.com/forms/d/e/1FAIpQLSfRegD0NUPMOozq1e7BH1_ihryzr7OEFlf8hBNxQU_qDzO8WQ",
+    "title:새마을운동중앙회공식SNS만족도설문조사"
+   ]
+  },
+  {
+   "no": 399,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "2026 남원 IC 명칭 변경 시민 의견 수렴 이벤트",
+   "prize": "다이소 5천원권(55명)·메가커피 아메리카노(10명 외) 총 155명",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA/viewform",
+   "note": "찬성 의견·기대효과 2개 선택 후 제출. 타지역 거주자도 '지역명만 기재' 허용 → 진주시로 정직 기재",
+   "keys": [
+    "gform:1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA",
+    "url:docs.google.com/forms/d/e/1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA",
+    "title:남원IC명칭변경시민의견수렴"
+   ]
+  },
+  {
+   "no": 398,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "2026 송파구청 SNS 이용자 설문조사",
+   "prize": "문화상품권 1만원권(100명)·메가커피 5천원권(100명) 총 200명",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScd-Q_1BJffJ058ey7tcuOZix8VOCuq-JB87OQN3c_7ONnDvA/viewform",
+   "note": "송파TV(@SongpaguOffice) 유튜브 신규 구독 후 구독중 화면 캡처 첨부, 13문항 설문+인적사항 제출",
+   "keys": [
+    "gform:1FAIpQLScd-Q_1BJffJ058ey7tcuOZix8VOCuq-JB87OQN3c_7ONnDvA",
+    "url:docs.google.com/forms/d/e/1FAIpQLScd-Q_1BJffJ058ey7tcuOZix8VOCuq-JB87OQN3c_7ONnDvA",
+    "title:송파구청SNS이용자설문조사"
+   ]
+  },
   {
    "no": 397,
    "appliedAt": "2026-12-12",
@@ -1436,7 +1590,7 @@
    "url": "https://mvoting.seoul.go.kr/99953",
    "result": "대기",
    "announcedAt": "",
-   "note": "02-120 문자 인증(5자리 코드) · 전화번호 010-5855-5709만 입력(이름·지역란 없음) · 남성·30대 · 3표: 노들섬 수변문화공간 조성·외로움 없는 서울·한강 드론라이트쇼 · \"투표에 참여해주셔서 감사합니다\" 확인, 투표수 4,482→4,484 (12/12 11:02)",
+   "note": "02-120 문자 인증(5자리 코드) · 전화번호 010-****-****만 입력(이름·지역란 없음) · 남성·30대 · 3표: 노들섬 수변문화공간 조성·외로움 없는 서울·한강 드론라이트쇼 · \"투표에 참여해주셔서 감사합니다\" 확인, 투표수 4,482→4,484 (12/12 11:02)",
    "keys": [
     "url:mvoting.seoul.go.kr/99953",
     "title:올해가장큰행복을안겨준서울의정책은"
@@ -1575,8 +1729,7 @@
    "note": "인스타 @gbdc_hauri 기존 팔로잉 확인 → 팔로우 화면 캡처 업로드 → 12/03 이벤트 게시물에 @[계정 비공개] 댓글 게시(08:18) → 콘텐츠 제안·응모자/***-****-****·동의 → \"응답이 기록되었습니다\" 확인(08:15) · 발표 12/16",
    "keys": [
     "gform:1FAIpQLSf9WJjVuW31LN8M54z3vcOGtf0HyQFA3eu3wZH898FRE210Fw",
-    "title:경상북도개발공사콘텐츠추천댓글",
-    "insta:DgY1xcPmNBa"
+    "title:경상북도개발공사콘텐츠추천댓글"
    ]
   },
   {
@@ -1661,8 +1814,7 @@
    "note": "인스타 @wowjejusi 기존 팔로우 확인 + 유튜브 @wowjejusi 구독(구독중) → 캡처 2장 업로드(forms.gle/2SkwRvRa6yZtLYPQA) · 인스타 [계정 비공개]·유튜브 @jangbagunirob·응모자·***-****-****·동의 → \"응답이 기록되었습니다\" 확인(14:12) · 발표 12/18",
    "keys": [
     "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg",
-    "title:제주시공식sns채널구독",
-    "gshort:2SkwRvRa6yZtLYPQA"
+    "title:제주시공식sns채널구독"
    ]
   },
   {
@@ -2253,11 +2405,12 @@
    "deadlineTime": "",
    "url": "https://forms.gle/2SkwRvRa6yZtLYPQA",
    "result": "대기",
-   "announcedAt": "",
+   "announcedAt": "2026-12-18",
    "note": "인스타 @wowjejusi 팔로우 + 유튜브 @wowjejusi 구독 후 인증샷 2장 업로드. 인스타 [계정 비공개]·유튜브 @장바구니털이범·응모자·***-****-**** → \"응답이 기록되었습니다\" 확인(03:07)",
    "keys": [
     "gshort:2SkwRvRa6yZtLYPQA",
-    "title:제주시공식sns채널구독"
+    "title:제주시공식sns채널구독",
+    "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg"
    ]
   },
   {
@@ -2584,7 +2737,8 @@
    "note": "네이버폼 무로그인 10문항. 거주동 기타(경상남도 진주시)·거주형태 원룸, 남/1987~1996. 제출 완료(21:56)",
    "keys": [
     "naverform:6f6gFOGSHuS",
-    "title:하반기구독자만족도조사"
+    "title:하반기구독자만족도조사",
+    "naverform:2EqopXiE4Hg"
    ]
   },
   {
@@ -2635,7 +2789,8 @@
    "note": "naver.me/5xgfXtCh→네이버폼 무로그인. 마/음/건/강 4행시 작성(사용자 명의 창작), 서울시 외 다른 지역 거주 선택, 남/30대. 제출 완료(21:54)",
    "keys": [
     "naverform:2nksVwSEKBu",
-    "title:건강도시릴레이마음건강4행시챌린지"
+    "title:건강도시릴레이마음건강4행시챌린지",
+    "title:노원구건강도시마음건강4행시챌린지"
    ]
   },
   {
@@ -3741,7 +3896,8 @@
    "note": "@gbdc_hauri 팔로우 + 게시물 댓글(공공임대·주거지원 카드뉴스 제안) + 프로필 링크의 구글폼(docs.google.com/forms/d/e/1FAIpQLSf9WJjVuW31…)에 팔로우 캡처 업로드·응모자·***-****-****·동의 → \"응답이 기록되었습니다\" 확인(16:30). 발표 12/16",
    "keys": [
     "insta:DgY1xcPmNBa",
-    "title:경상북도개발공사콘텐츠추천댓글"
+    "title:경상북도개발공사콘텐츠추천댓글",
+    "gform:1FAIpQLSf9WJjVuW31LN8M54z3vcOGtf0HyQFA3eu3wZH898FRE210Fw"
    ]
   },
   {
@@ -4495,7 +4651,8 @@
    "note": "정답 과속·횡단·몸비·휴식·벨트·점검, 개인정보 동의 '예', 응모자·[계정 비공개]@naver.com, '응답이 기록되었습니다' 확인(22:30)",
    "keys": [
     "gshort:yDAiMHbCshFxU3416",
-    "title:겨울호오늘도무사고안전수칙퀴즈"
+    "title:겨울호오늘도무사고안전수칙퀴즈",
+    "gform:1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg"
    ]
   },
   {
@@ -4914,15 +5071,14 @@
    "title": "2026년 하반기 <N콘텐츠> 구독자 만족도 조사(한국콘텐츠진흥원)",
    "prize": "올리브영 모바일 상품권 1만원 30명",
    "deadline": "2026-12-06",
-   "deadlineTime": "23:30",
+   "deadlineTime": "",
    "url": "https://form.naver.com/response/2EqopXiE4Hg",
    "result": "대기",
    "announcedAt": "",
    "note": "웹진으로 접함·41·42호 모두 읽음·만족도 5항목 9점·의견 3건 작성·일반 구독자·경품 참여·응모자 ***-****-****, '답변이 제출되었습니다' 확인(17:20) · 발표일 미공지(KOCCA 매거진 페이지 공지 예상)",
    "keys": [
     "naverform:2EqopXiE4Hg",
-    "title:하반기구독자만족도조사",
-    "naverform:6f6gFOGSHuS"
+    "title:하반기구독자만족도조사"
    ]
   },
   {
@@ -5143,8 +5299,7 @@
    "note": "13문항·월1회 이상 이용·전 항목 '그렇다'·30대 남성·민간기업 임직원·응모자·***-****-****, 응답 기록 확인(08:21)",
    "keys": [
     "gform:1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ",
-    "title:도성평등가족부대표누리집이용만족도조사",
-    "gshort:qBqAYrDdLrEm7ANK9"
+    "title:도성평등가족부대표누리집이용만족도조사"
    ]
   },
   {
@@ -5311,11 +5466,12 @@
    "deadlineTime": "",
    "url": "https://smore.im/form/N4a71Hipc8",
    "result": "대기",
-   "announcedAt": "",
+   "announcedAt": "2026-12-18",
    "note": "33페이지 설문·아르코 인스타그램 채널·5점척도 보통·행사소식 관심·남·30대·경남·응모자·***-****-****·개인정보 및 3자 제공 동의, 설문 참여 감사 화면 확인(23:07)",
    "keys": [
     "smore:N4a71Hipc8",
-    "title:아르코2026sns채널만족도설문조사"
+    "title:아르코2026sns채널만족도설문조사",
+    "title:아르코sns이용자만족도조사"
    ]
   },
   {
@@ -6046,7 +6202,8 @@
    "note": "13문항·휴대전화 뒷8자리 입력, 응답 기록 확인",
    "keys": [
     "gshort:qBqAYrDdLrEm7ANK9",
-    "title:도성평등가족부대표누리집이용만족도조사"
+    "title:도성평등가족부대표누리집이용만족도조사",
+    "gform:1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ"
    ]
   },
   {
@@ -6421,7 +6578,8 @@
    "note": "정답 ①948012220271031(힌트 이력번호)·이름/연락처",
    "keys": [
     "naverform:HrPu3fyxJx1",
-    "title:이력제품찾아보자"
+    "title:이력제품찾아보자",
+    "title:이력제품찾아보기"
    ]
   },
   {
@@ -6482,15 +6640,14 @@
    "title": "노원구 건강도시 '마음건강' 4행시 챌린지",
    "prize": "건강 간식 기프티콘 (200명)",
    "deadline": "2026-12-12",
-   "deadlineTime": "23:59",
+   "deadlineTime": "",
    "url": "https://form.naver.com/response/2nksVwSEKBu",
    "result": "대기",
    "announcedAt": "",
    "note": "4행시 작성·1인 1회·서울시 외 지역 거주 응답",
    "keys": [
     "naverform:2nksVwSEKBu",
-    "title:노원구건강도시마음건강4행시챌린지",
-    "title:건강도시릴레이마음건강4행시챌린지"
+    "title:노원구건강도시마음건강4행시챌린지"
    ]
   },
   {
