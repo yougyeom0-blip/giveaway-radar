@@ -2,13 +2,13 @@
  "generatedAt": "2026-12-12T16:10:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 2 장부",
- "count": 439,
+ "count": 440,
  "summary": {
-  "total": 439,
+  "total": 440,
   "won": 0,
   "lost": 0,
-  "wait": 439,
-  "withAnnounce": 269,
+  "wait": 440,
+  "withAnnounce": 270,
   "announcePassed": 0
  },
  "byKey": {
@@ -1090,7 +1090,9 @@
   "title:banaxtv이벤트이보다가벼울수없다진짜1년다쓸수있는전동릴카이젠z100b": 438,
   "url:https://www.youtube.com/watch?v=c-vq_puleae": 438,
   "title:용산구청1214이벤트중용산설화ep1108계단의흔적": 439,
-  "url:https://www.youtube.com/watch?v=477vmy5jzpo": 439
+  "url:https://www.youtube.com/watch?v=477vmy5jzpo": 439,
+  "title:미차bro무한높이확장가능한폴딩카트빈슨메시프폴딩카트상세리뷰구독자이벤트": 440,
+  "url:https://www.youtube.com/watch?v=b-hbzxid2ha": 440
  },
  "entries": [
   {
@@ -8748,6 +8750,23 @@
    "keys": [
     "title:용산구청1214이벤트중용산설화ep1108계단의흔적",
     "url:https://www.youtube.com/watch?v=477vmy5jzpo"
+   ]
+  },
+  {
+   "no": 440,
+   "appliedAt": "2026-12-12",
+   "title": "[미차Bro] 무한 높이 확장 가능한 폴딩 카트! 빈슨메시프 폴딩카트 상세리뷰(구독자 이벤트)",
+   "prize": "듀랄루민 백패킹체어 2개(2명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=b-hBzxId2hA",
+   "result": "대기",
+   "announcedAt": "2026-12-19",
+   "note": "좋아요+감상평 댓글 게시(@gamethreesang), 채널 구독중(구독 필수 조건 충족). 발표 12/19 커뮤니티",
+   "keys": [
+    "title:미차bro무한높이확장가능한폴딩카트빈슨메시프폴딩카트상세리뷰구독자이벤트",
+    "url:https://www.youtube.com/watch?v=b-hbzxid2ha"
    ]
   }
  ]
