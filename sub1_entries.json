@@ -2,12 +2,12 @@
  "generatedAt": "2026-12-12T14:30:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부 186",
- "count": 190,
+ "count": 192,
  "summary": {
-  "total": 190,
+  "total": 192,
   "won": 0,
   "lost": 0,
-  "wait": 190,
+  "wait": 192,
   "withAnnounce": 105,
   "announcePassed": 0
  },
@@ -3542,6 +3542,39 @@
    "keys": [
     "insta:Dgv5PChn1F7",
     "naverform:DEPwrnAmG82"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 191,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "레스틸렌 × 차주영 캠페인 영상 감상평 댓글 이벤트",
+   "prize": "할리스 아메리카노 기프티콘 (100명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgXrVKhzxE5/",
+   "announcedAt": "2026-12-23",
+   "note": "@restylanekorea 팔로우·좋아요·감상평 댓글(친구 태그 1명 포함) 게시 확인(댓글 1503). 당첨은 개별 DM.",
+   "keys": [
+    "insta:DgXrVKhzxE5"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 192,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "한국호야렌즈 인스타 팔로우 이벤트",
+   "prize": "아웃백 10만원권 10명·스타벅스 아메리카노 100명 (총 110명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Df6f3hrkR19/",
+   "announcedAt": "2026-12-23",
+   "note": "@hoyalenskorea 팔로우(기존)·좋아요·댓글 게시 후 구글폼(forms.gle/TyKqXcDnCNguUNny7)에 인스타ID·성함·연락처 제출, \"응답이 기록되었습니다\" 확인",
+   "keys": [
+    "insta:Df6f3hrkR19",
+    "gform:1FAIpQLSeo82craizMOCtQS21Vx37ewcH2zdgXcuqIfHuTItg6TfPUgw"
    ],
    "result": "대기"
   }
