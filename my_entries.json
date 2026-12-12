@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 473,
+ "count": 485,
  "summary": {
-  "total": 473,
+  "total": 485,
   "won": 1,
   "lost": 11,
-  "wait": 461,
+  "wait": 473,
   "withAnnounce": 147,
   "announcePassed": 25
  },
@@ -1194,9 +1194,369 @@
   "title:KT2026겨울간식대항전댓글이벤트": 477,
   "insta:DgosW4tvJQb": 478,
   "url:instagram.com/p/DgosW4tvJQb": 478,
-  "title:비상교육온리원키즈겨울간식댓글이벤트": 478
+  "title:비상교육온리원키즈겨울간식댓글이벤트": 478,
+  "yt:RgK-I1qpIG8": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "url:youtube.com/watch?v=RgK-I1qpIG8": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:하나TV하나증권브이챗ep1투자정보통합검색퀴즈이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "yt:77QSycTlw_g": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=77QSycTlw_g": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:인포멘터리이노엔AI건강관리시청소감이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:wxULC8M7RcU": {
+   "result": "대기",
+   "announcedAt": "2026-12-19"
+  },
+  "url:youtube.com/watch?v=wxULC8M7RcU": {
+   "result": "대기",
+   "announcedAt": "2026-12-19"
+  },
+  "title:유튜브바이블스쿨새해통독과가정예배사연이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-19"
+  },
+  "yt:zgDf7yCFQ4M": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=zgDf7yCFQ4M": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:KAIST팟KAI스트EP10플라스틱분리배출감상평이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:jB4GDSd_piI": {
+   "result": "대기",
+   "announcedAt": "2027-01-04"
+  },
+  "url:youtube.com/watch?v=jB4GDSd_piI": {
+   "result": "대기",
+   "announcedAt": "2027-01-04"
+  },
+  "title:프로미TVDB손해보험연말홈파티안전OX퀴즈이벤트": {
+   "result": "대기",
+   "announcedAt": "2027-01-04"
+  },
+  "insta:DgrGTPLiFLZ": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "url:instagram.com/p/DgrGTPLiFLZ": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:맥심TOP올해의TOP찾기이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "insta:DgYv9GiISWn": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "url:instagram.com/p/DgYv9GiISWn": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:큐미르2026연말마음배달부이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:DgwejCVAJVB": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "url:instagram.com/p/DgwejCVAJVB": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:행안부골목골목초성퀴즈이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "insta:DgYpG5dBFz3": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:instagram.com/p/DgYpG5dBFz3": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:부산서구Goodbye2026Hello2027소원적기이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:ASvgQnGy9Wg": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "url:youtube.com/watch?v=ASvgQnGy9Wg": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "title:하이원리조트강원FC원정응원한줄응원이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "yt:MYbjUJJXp-Q": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "url:youtube.com/watch?v=MYbjUJJXp-Q": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "title:계룡건설해볼계룡엘리프성성호수공원특화옵션투어이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "yt:eyBMer5CncU": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  },
+  "url:youtube.com/watch?v=eyBMer5CncU": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  },
+  "title:현대모비스모비템12월영상시청소감댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  }
  },
  "entries": [
+  {
+   "no": 479,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[하나TV·하나증권] 브이챗 ep.1 투자정보 통합 검색 퀴즈 이벤트",
+   "prize": "메가커피 아이스아메리카노 10명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=RgK-I1qpIG8",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "좋아요(467→468)+정답 '통합' 댓글 게시(@jangbagunirob 확인)",
+   "keys": [
+    "yt:RgK-I1qpIG8",
+    "url:youtube.com/watch?v=RgK-I1qpIG8",
+    "title:하나TV하나증권브이챗ep1투자정보통합검색퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 480,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[인포멘터리·CH.이노엔] AI 건강관리 시청 소감 이벤트",
+   "prize": "GS25 5천원권 10명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=77QSycTlw_g",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "신규 구독+좋아요(230→231)+정답·시청소감 댓글 게시",
+   "keys": [
+    "yt:77QSycTlw_g",
+    "url:youtube.com/watch?v=77QSycTlw_g",
+    "title:인포멘터리이노엔AI건강관리시청소감이벤트"
+   ]
+  },
+  {
+   "no": 481,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[유튜브바이블스쿨] 새해 통독과 가정예배 사연 이벤트",
+   "prize": "성경365 통독 달력 5명·필사노트 5명",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=wxULC8M7RcU",
+   "result": "대기",
+   "announcedAt": "2026-12-19",
+   "note": "달력 사연 댓글 게시(@jangbagunirob 확인)",
+   "keys": [
+    "yt:wxULC8M7RcU",
+    "url:youtube.com/watch?v=wxULC8M7RcU",
+    "title:유튜브바이블스쿨새해통독과가정예배사연이벤트"
+   ]
+  },
+  {
+   "no": 482,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[KAIST] 팟KAI스트 EP.10 플라스틱 분리배출 감상평 이벤트",
+   "prize": "베스킨라빈스 싱글킹 10명",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=zgDf7yCFQ4M",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "신규 구독+좋아요(328→329)+감상 댓글 게시",
+   "keys": [
+    "yt:zgDf7yCFQ4M",
+    "url:youtube.com/watch?v=zgDf7yCFQ4M",
+    "title:KAIST팟KAI스트EP10플라스틱분리배출감상평이벤트"
+   ]
+  },
+  {
+   "no": 483,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[프로미TV-DB손해보험] 연말 홈파티 안전 OX 퀴즈 이벤트",
+   "prize": "네이버페이 1만원권 10명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=jB4GDSd_piI",
+   "result": "대기",
+   "announcedAt": "2027-01-04",
+   "note": "신규 구독(알림 맞춤설정)+정답 'X' 댓글 게시",
+   "keys": [
+    "yt:jB4GDSd_piI",
+    "url:youtube.com/watch?v=jB4GDSd_piI",
+    "title:프로미TVDB손해보험연말홈파티안전OX퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 484,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[맥심 T.O.P] 올해의 T.O.P 찾기 이벤트",
+   "prize": "맥심 T.O.P 스위트 아메리카노 275ml 1box 20명",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrGTPLiFLZ/",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "@maxim_t.o.p 신규 팔로우+좋아요(2498→2499)+'새벽 러닝 T.O.P' 댓글(@jubi0514 태그)",
+   "keys": [
+    "insta:DgrGTPLiFLZ",
+    "url:instagram.com/p/DgrGTPLiFLZ",
+    "title:맥심TOP올해의TOP찾기이벤트"
+   ]
+  },
+  {
+   "no": 485,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[큐미르] 2026 연말 마음 배달부 이벤트",
+   "prize": "투썸 스초생+아메리카노 R 2잔 20명",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgYv9GiISWn/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@qmir.official 신규 팔로우+좋아요(1338→1339)+고마운 친구 댓글(@jubi0514 태그)",
+   "keys": [
+    "insta:DgYv9GiISWn",
+    "url:instagram.com/p/DgYv9GiISWn",
+    "title:큐미르2026연말마음배달부이벤트"
+   ]
+  },
+  {
+   "no": 486,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[행안부] 골목골목 초성퀴즈 이벤트 (@withyou3542)",
+   "prize": "디지털 상품권 1만원 30명",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgwejCVAJVB/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "좋아요(1760→1761)+정답 '지역사랑상품권' 댓글(1866→1867)",
+   "keys": [
+    "insta:DgwejCVAJVB",
+    "url:instagram.com/p/DgwejCVAJVB",
+    "title:행안부골목골목초성퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 487,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[부산서구] Good bye 2026! 2027 소원 적기 이벤트",
+   "prize": "맥도날드 1만원권 30명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgYpG5dBFz3/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@bsseogu·@cheon.mani 신규 팔로우+새해 소원 댓글(2014→2015)",
+   "keys": [
+    "insta:DgYpG5dBFz3",
+    "url:instagram.com/p/DgYpG5dBFz3",
+    "title:부산서구Goodbye2026Hello2027소원적기이벤트"
+   ]
+  },
+  {
+   "no": 488,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[하이원리조트] 강원FC 원정 응원 한 줄 응원 이벤트",
+   "prize": "롯데리아 1만원권",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=ASvgQnGy9Wg",
+   "result": "대기",
+   "announcedAt": "2026-12-30",
+   "note": "선수단 응원 댓글 게시(@jangbagunirob 확인)",
+   "keys": [
+    "yt:ASvgQnGy9Wg",
+    "url:youtube.com/watch?v=ASvgQnGy9Wg",
+    "title:하이원리조트강원FC원정응원한줄응원이벤트"
+   ]
+  },
+  {
+   "no": 489,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[계룡건설 해볼계룡] 엘리프 성성호수공원 특화옵션 투어 이벤트",
+   "prize": "투썸 스초생 3명·배민 1만 5명·이디야 10명",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=MYbjUJJXp-Q",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "신규 구독+베스트 옵션(복도 케어룸) 이유 댓글 게시",
+   "keys": [
+    "yt:MYbjUJJXp-Q",
+    "url:youtube.com/watch?v=MYbjUJJXp-Q",
+    "title:계룡건설해볼계룡엘리프성성호수공원특화옵션투어이벤트"
+   ]
+  },
+  {
+   "no": 490,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[현대모비스 모비템] 12월 영상 시청소감 댓글 이벤트",
+   "prize": "네이버페이 1만원권 10명",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=eyBMer5CncU",
+   "result": "대기",
+   "announcedAt": "2027-01-08",
+   "note": "신규 구독+시청소감 댓글 게시",
+   "keys": [
+    "yt:eyBMer5CncU",
+    "url:youtube.com/watch?v=eyBMer5CncU",
+    "title:현대모비스모비템12월영상시청소감댓글이벤트"
+   ]
+  },
   {
    "no": 478,
    "appliedAt": "2026-12-13",
