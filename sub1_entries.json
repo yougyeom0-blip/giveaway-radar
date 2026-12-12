@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T13:05:00+09:00",
+ "generatedAt": "2026-12-12T13:15:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부",
- "count": 112,
+ "count": 113,
  "summary": {
-  "total": 112,
+  "total": 113,
   "won": 0,
   "lost": 0,
-  "wait": 112,
-  "withAnnounce": 47,
+  "wait": 113,
+  "withAnnounce": 48,
   "announcePassed": 0
  },
  "byKey": {
@@ -210,13 +210,14 @@
   "sayview:27745c2a": 103,
   "sayview:686e65de": 104,
   "sayview:c3a9e067": 105,
-  "dinnerqueen:1684435": 106,
-  "dinnerqueen:1684847": 107,
-  "dinnerqueen:1695619": 108,
-  "dinnerqueen:1695497": 109,
-  "dinnerqueen:1695486": 110,
-  "dinnerqueen:1695508": 111,
-  "dinnerqueen:1695957": 112
+  "dinnerqueen:1684435": 107,
+  "dinnerqueen:1684847": 108,
+  "dinnerqueen:1695619": 109,
+  "dinnerqueen:1695497": 110,
+  "dinnerqueen:1695486": 111,
+  "dinnerqueen:1695508": 112,
+  "dinnerqueen:1695957": 113,
+  "dinnerqueen:1695519": 106
  },
  "entries": [
   {
@@ -1996,6 +1997,22 @@
   {
    "appliedAt": "2026-12-12",
    "platform": "디너의여왕 체험단",
+   "title": "[사옹원] 김전+육전 세트 56차",
+   "prize": "사옹원 김전+육전 세트 (들기름 김전 1kg 등)",
+   "deadline": "2027-01-02",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1695519",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "선정 시 후기 필수(180일 전체공개) · 블로그 리뷰(사진 15장+·영상 1개·배너·링크) · 모집 54명/신청 653 · 신청마감 2026-12-17",
+   "keys": [
+    "dinnerqueen:1695519"
+   ],
+   "no": 106
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "디너의여왕 체험단",
    "title": "[해바라기식품] 부산황금복돼지빵 40차",
    "prize": "부산황금복돼지빵 1박스(6개입)",
    "deadline": "2027-01-05",
@@ -2007,7 +2024,7 @@
    "keys": [
     "dinnerqueen:1684435"
    ],
-   "no": 106
+   "no": 107
   },
   {
    "appliedAt": "2026-12-12",
@@ -2023,7 +2040,7 @@
    "keys": [
     "dinnerqueen:1684847"
    ],
-   "no": 107
+   "no": 108
   },
   {
    "appliedAt": "2026-12-12",
@@ -2039,7 +2056,7 @@
    "keys": [
     "dinnerqueen:1695619"
    ],
-   "no": 108
+   "no": 109
   },
   {
    "appliedAt": "2026-12-12",
@@ -2055,7 +2072,7 @@
    "keys": [
     "dinnerqueen:1695497"
    ],
-   "no": 109
+   "no": 110
   },
   {
    "appliedAt": "2026-12-12",
@@ -2071,7 +2088,7 @@
    "keys": [
     "dinnerqueen:1695486"
    ],
-   "no": 110
+   "no": 111
   },
   {
    "appliedAt": "2026-12-12",
@@ -2087,7 +2104,7 @@
    "keys": [
     "dinnerqueen:1695508"
    ],
-   "no": 111
+   "no": 112
   },
   {
    "appliedAt": "2026-12-12",
@@ -2103,7 +2120,7 @@
    "keys": [
     "dinnerqueen:1695957"
    ],
-   "no": 112
+   "no": 113
   }
  ]
 }
