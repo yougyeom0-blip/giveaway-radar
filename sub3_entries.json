@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T12:50:00+09:00",
+ "generatedAt": "2026-12-12T12:45:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 3 장부",
- "count": 155,
+ "count": 156,
  "summary": {
-  "total": 155,
+  "total": 156,
   "won": 0,
   "lost": 0,
-  "wait": 155,
-  "withAnnounce": 79,
+  "wait": 156,
+  "withAnnounce": 80,
   "announcePassed": 1
  },
  "byKey": {
@@ -539,6 +539,14 @@
   "title:한랭질환예방수칙댓글": {
    "result": "대기",
    "announcedAt": "2026-12-16"
+  },
+  "url:koddi.or.kr/stat/html/user/nosr/evnt/notySrvcEvnt.do": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "title:11월 장애통계데이터포털 방문자 참여 이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
   }
  },
  "entries": [
@@ -3155,6 +3163,23 @@
    "keys": [
     "insta:DgXACDviGC0",
     "title:한랭질환예방수칙댓글"
+   ]
+  },
+  {
+   "no": 157,
+   "appliedAt": "2026-12-12",
+   "platform": "자체홈페이지",
+   "title": "11월 장애통계데이터포털 방문자 참여 이벤트 (통계 퀴즈)",
+   "prize": "모바일 상품권(기프티콘) 5,000원 상당 (70명 추첨)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://koddi.or.kr/stat/html/user/nosr/evnt/notySrvcEvnt.do",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "통계 퀴즈 5문항 제출, '정상적으로 등록되었습니다.' 확인. 정답 근거: ①웹접근성 기능 아닌 것=화면돋보기(사이트 편의도구에 없음) ②2026 장애인삶 패널조사=9차(개발원 보도자료 2026-05-22) ③2024 장애인 암검진 수검률=46.4%(장애인 건강보건통계) ④다수 변수 다운로드=파일별(공지 53 본문). 로그인 없이 제출.",
+   "keys": [
+    "url:koddi.or.kr/stat/html/user/nosr/evnt/notySrvcEvnt.do",
+    "title:11월 장애통계데이터포털 방문자 참여 이벤트"
    ]
   }
  ]
