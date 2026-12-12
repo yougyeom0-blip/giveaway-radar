@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-12T09:55:00+09:00",
+  "generatedAt": "2026-12-12T09:27:15+09:00",
   "today": "2026-12-12",
   "source": "서브폰 3 장부",
-  "count": 145,
+  "count": 146,
   "summary": {
-    "total": 145,
+    "total": 146,
     "won": 0,
     "lost": 0,
-    "wait": 145,
-    "withAnnounce": 73,
+    "wait": 146,
+    "withAnnounce": 74,
     "announcePassed": 1
   },
   "byKey": {
@@ -499,6 +499,14 @@
     "title:따뜻한 서울 지하철 「교통약자 배려문화 및 임산부 배려석」 설문조사": {
       "result": "대기",
       "announcedAt": ""
+    },
+    "naverform:Bk9LZClM5EE": {
+      "result": "대기",
+      "announcedAt": "2026-12-18"
+    },
+    "title:2026 경남청년 온라인 채널 만족도 조사": {
+      "result": "대기",
+      "announcedAt": "2026-12-18"
     }
   },
   "entries": [
@@ -2945,6 +2953,23 @@
       "keys": [
         "url:https://form.naver.com/response/ILvbAn4zlZu",
         "title:따뜻한 서울 지하철 「교통약자 배려문화 및 임산부 배려석」 설문조사"
+      ]
+    },
+    {
+      "no": 147,
+      "appliedAt": "2026-12-12",
+      "platform": "네이버폼",
+      "title": "2026 경남청년 온라인 채널 만족도 조사",
+      "prize": "올리브영 상품권 5,000원권 (100명 추첨)",
+      "deadline": "2026-12-15",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/Bk9LZClM5EE",
+      "result": "대기",
+      "announcedAt": "2026-12-18",
+      "note": "폼 제출 확인 · 로그인 없이 열림 · 경남 거주 대상",
+      "keys": [
+        "naverform:Bk9LZClM5EE",
+        "title:2026 경남청년 온라인 채널 만족도 조사"
       ]
     }
   ]
