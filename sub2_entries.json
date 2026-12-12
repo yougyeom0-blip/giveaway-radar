@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T11:22:48+09:00",
+ "generatedAt": "2026-12-12T11:27:54+09:00",
  "today": "2026-12-12",
  "source": "서브폰 2 장부",
- "count": 287,
+ "count": 289,
  "summary": {
-  "total": 287,
+  "total": 289,
   "won": 0,
   "lost": 0,
-  "wait": 287,
-  "withAnnounce": 153,
+  "wait": 289,
+  "withAnnounce": 154,
   "announcePassed": 0
  },
  "byKey": {
@@ -630,7 +630,13 @@
   "title:서울사료총서최애도서찾기투표이벤트": 1,
   "url:https://www.yangcheon.go.kr/site/yangcheon/ex/poll/polluserfform.do": 1,
   "url:https://yangcheon.go.kr/site/yangcheon/ex/poll/polllistf.do": 1,
-  "title:2026년양천구를빛낸10대뉴스를뽑아주세요": 1
+  "title:2026년양천구를빛낸10대뉴스를뽑아주세요": 1,
+  "url:https://happyedu.moe.go.kr/happy/bbs/selectboardlist.do?bbsid=bbsmstr_000000005200": 1,
+  "url:https://happyedu.moe.go.kr/happy/happyeventpopup.do": 1,
+  "title:행복한교육2026년겨울호이벤트": 1,
+  "url:https://imap.incheon.go.kr/sgp/ias/publicsrvy/participate?srvysn=8": 1,
+  "url:https://imap.incheon.go.kr/sgp/ias/publicsrvy/start?srvysn=8": 1,
+  "title:인천공간정보포털아이맵i-map서비스이용만족도조사": 1
  },
  "entries": [
   {
@@ -5568,6 +5574,42 @@
     "url:https://www.yangcheon.go.kr/site/yangcheon/ex/poll/polluserfform.do",
     "url:https://yangcheon.go.kr/site/yangcheon/ex/poll/polllistf.do",
     "title:2026년양천구를빛낸10대뉴스를뽑아주세요"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 288,
+   "appliedAt": "2026-12-12",
+   "title": "행복한교육 2026년 겨울호 이벤트 (빈칸 퀴즈)",
+   "prize": "모바일 상품권(금액·인원 미표기)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://happyedu.moe.go.kr/happy/bbs/selectBoardList.do?bbsId=BBSMSTR_000000005200",
+   "announcedAt": "",
+   "note": "겨울호 빈칸 퀴즈 정답 '행복한'(특집 4-1 제주 1학생 1스포츠 글) 제출 — 이벤트 참여 팝업에서 이름·연락처·개인정보 동의 후 '이벤트가 참여되었습니다' 확인 2026-12-12",
+   "keys": [
+    "url:https://happyedu.moe.go.kr/happy/bbs/selectboardlist.do?bbsid=bbsmstr_000000005200",
+    "url:https://happyedu.moe.go.kr/happy/happyeventpopup.do",
+    "title:행복한교육2026년겨울호이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 289,
+   "appliedAt": "2026-12-12",
+   "title": "인천 공간정보 포털 아이맵(I-MAP) 서비스 이용 만족도 조사",
+   "prize": "커피 쿠폰 5,000원권 50명 추첨 (12/15 개별 통보)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://imap.incheon.go.kr/sgp/ias/publicSrvy/participate?srvySn=8",
+   "announcedAt": "2026-12-15",
+   "note": "아이맵 팝업 '설문조사 참여하기' → 성별 남·30대, 12문항(직업 기타 '회사원', 주 이용목적 2D지도·부동산정보) 응답·휴대폰 번호 제출, '설문조사 완료' 화면 확인 2026-12-12",
+   "keys": [
+    "url:https://imap.incheon.go.kr/sgp/ias/publicsrvy/participate?srvysn=8",
+    "url:https://imap.incheon.go.kr/sgp/ias/publicsrvy/start?srvysn=8",
+    "title:인천공간정보포털아이맵i-map서비스이용만족도조사"
    ],
    "result": "대기"
   }
