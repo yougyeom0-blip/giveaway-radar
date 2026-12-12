@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-12T13:05:27+09:00",
+ "generatedAt": "2026-12-12T13:06:22+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부",
- "count": 121,
+ "count": 122,
  "summary": {
-  "total": 121,
+  "total": 122,
   "won": 0,
   "lost": 0,
-  "wait": 121,
+  "wait": 122,
   "withAnnounce": 50,
   "announcePassed": 0
  },
@@ -225,7 +225,8 @@
   "gform:1FAIpQLSc4DkNqIKbv7nPe9DoGMwyIepnmATT_07VcVqYIBWVwk-zYhw": 118,
   "naverform:BFJcwyi3BmW": 119,
   "gform:1FAIpQLSfd1C9H_M4OdW8VG-vbbU8x9KqAgVFf-rjcPQkXvwAv7NmZwg": 120,
-  "url:campaign.daum-kg.net/2026seoulnews/": 121
+  "url:campaign.daum-kg.net/2026seoulnews/": 121,
+  "url:youtube.com/watch?v=8m-FPPKd8gg": 122
  },
  "entries": [
   {
@@ -2257,6 +2258,22 @@
     "url:campaign.daum-kg.net/2026seoulnews/"
    ],
    "no": 121
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "유튜브",
+   "title": "NH농협카드 아시아오픈마라톤 × 권화운 댓글 이벤트 (영상 시청 소감 댓글 남기고 아메리카노 받자 이벤트)",
+   "prize": "스타벅스 아이스 아메리카노 기프티콘 (100명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=8m-FPPKd8gg",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "NH농협카드 채널(기존 구독중)·영상 좋아요·달리는 이유 소감 댓글 작성(@가가후, 게시 확인)",
+   "keys": [
+    "url:youtube.com/watch?v=8m-FPPKd8gg"
+   ],
+   "no": 122
   }
  ]
 }
