@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-13T04:32:06+09:00",
+ "generatedAt": "2026-12-13T04:34:22+09:00",
  "today": "2026-12-13",
  "source": "서브폰 2 장부",
- "count": 447,
+ "count": 448,
  "summary": {
-  "total": 447,
+  "total": 448,
   "won": 0,
   "lost": 0,
-  "wait": 447,
-  "withAnnounce": 275,
+  "wait": 448,
+  "withAnnounce": 276,
   "announcePassed": 0
  },
  "byKey": {
@@ -8878,6 +8878,23 @@
    "keys": [
     "url:www.youtube.com/watch?v=lhWfhFPvHa4",
     "title:링케겨울선물5종세트증정구독자이벤트event"
+   ]
+  },
+  {
+   "no": 448,
+   "appliedAt": "2026-12-13",
+   "title": "[한국산업은행 KDB] 응답하라 KDB Ep.06 (K-패션·뷰티 편 2부) 5글자 댓글 이벤트",
+   "prize": "투썸플레이스 아이스 아메리카노 R (20명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=1xHypdmyGBM",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "구독+좋아요 완료(12/13). '#감각의완성' 5글자 해시태그 댓글은 12/12 작성 확인(@gamethreesang). 구글폼 forms.gle/wUNPdWdaRftZpbz16 참여 인증 제출 필요",
+   "keys": [
+    "url:www.youtube.com/watch?v=1xHypdmyGBM",
+    "title:한국산업은행kdb응답하라kdbep06k패션뷰티편2부5글자댓글이벤트"
    ]
   }
  ]
