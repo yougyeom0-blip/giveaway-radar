@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T08:56:01+09:00",
+ "generatedAt": "2026-12-12T09:16:09+09:00",
  "today": "2026-12-12",
  "source": "서브폰 2 장부",
- "count": 276,
+ "count": 282,
  "summary": {
-  "total": 276,
+  "total": 282,
   "won": 0,
   "lost": 0,
-  "wait": 276,
-  "withAnnounce": 143,
+  "wait": 282,
+  "withAnnounce": 151,
   "announcePassed": 0
  },
  "byKey": {
@@ -597,7 +597,25 @@
   "title:2026년 국립환경과학원 대표홈페이지 서비스 만족도 조사": 275,
   "gform:1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw": 276,
   "url:docs.google.com/forms/d/e/1faipqlsewj_rj9cl99qrxvo-ehwi9ywjkbfdzjiz1pygr7zoro3awuw/viewform": 276,
-  "title:[TIME ETF] 연금 투자 고민, 연금 AGENT에게 털어놓기 이벤트": 276
+  "title:[TIME ETF] 연금 투자 고민, 연금 AGENT에게 털어놓기 이벤트": 276,
+  "gform:1FAIpQLSd0HvHgwRu3baZ2mjM_emIQsKfBFpQwhcIdKWqokzTOAxkkAg": 1,
+  "url:docs.google.com/forms/d/e/1faipqlsd0hvhgwru3baz2mjm_emiqskfbfpqwhcidkwqokztoaxkkag/viewform": 1,
+  "title:2026년 치매 인식개선, 치매 정보 신뢰도 설문조사": 1,
+  "gform:1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ": 1,
+  "url:docs.google.com/forms/d/e/1faipqlsc99edua6frdl_caspd-u_s2aanci6pkcrewkimxsikvtxfaq/viewform": 1,
+  "title:착한가격업소 및 홈페이지 이용자 만족도 설문조사": 1,
+  "insta:DgYjMueCsGT": 1,
+  "url:instagram.com/p/dgyjmuecsgt/": 1,
+  "title:소비자의 날 기념! CCM 초성퀴즈 이벤트": 1,
+  "insta:DgZiOvHBu63": 1,
+  "url:instagram.com/p/dgziovhbu63/": 1,
+  "title:12월 가스안전 퀴즈 EVENT (보일러 안전관리)": 1,
+  "insta:DggoqavumRp": 1,
+  "url:instagram.com/p/dggoqavumrp/": 1,
+  "title:퀴즈 맞추고 커피 마시자! (사내연애 가능할지도? EP.2 OX 퀴즈)": 1,
+  "insta:DgqxhlkB7Lf": 1,
+  "url:instagram.com/p/dgqxhlkb7lf": 1,
+  "title:2027년 예산 속 숨은 낱말을 찾아라": 1
  },
  "entries": [
   {
@@ -5337,6 +5355,114 @@
     "gform:1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw",
     "url:docs.google.com/forms/d/e/1faipqlsewj_rj9cl99qrxvo-ehwi9ywjkbfdzjiz1pygr7zoro3awuw/viewform",
     "title:[TIME ETF] 연금 투자 고민, 연금 AGENT에게 털어놓기 이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 277,
+   "appliedAt": "2026-12-12",
+   "title": "2026년 치매 인식개선, 치매 정보 신뢰도 설문조사",
+   "prize": "경품 공지 참고 (100명 추첨)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd0HvHgwRu3baZ2mjM_emIQsKfBFpQwhcIdKWqokzTOAxkkAg/viewform",
+   "announcedAt": "",
+   "note": "구글폼 3페이지 제출('응답이 기록되었습니다'). SNS 구독·댓글 체크, 퀴즈 ④치매안심 재산관리 서비스",
+   "keys": [
+    "gform:1FAIpQLSd0HvHgwRu3baZ2mjM_emIQsKfBFpQwhcIdKWqokzTOAxkkAg",
+    "url:docs.google.com/forms/d/e/1faipqlsd0hvhgwru3baz2mjm_emiqskfbfpqwhcidkwqokztoaxkkag/viewform",
+    "title:2026년 치매 인식개선, 치매 정보 신뢰도 설문조사"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 278,
+   "appliedAt": "2026-12-12",
+   "title": "착한가격업소 및 홈페이지 이용자 만족도 설문조사",
+   "prize": "모바일 아이스크림 상품권 1만원(3명)/편의점 상품권 5,000원(100명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ/viewform",
+   "announcedAt": "",
+   "note": "구글폼 5페이지 제출('응답이 기록되었습니다')",
+   "keys": [
+    "gform:1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ",
+    "url:docs.google.com/forms/d/e/1faipqlsc99edua6frdl_caspd-u_s2aanci6pkcrewkimxsikvtxfaq/viewform",
+    "title:착한가격업소 및 홈페이지 이용자 만족도 설문조사"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 279,
+   "appliedAt": "2026-12-12",
+   "title": "소비자의 날 기념! CCM 초성퀴즈 이벤트",
+   "prize": "경품 공지 참고 (30명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgYjMueCsGT/",
+   "announcedAt": "",
+   "note": "인스타 @jb.corporation 팔로우+좋아요+댓글 게시(정답 '소비자중심경영')",
+   "keys": [
+    "insta:DgYjMueCsGT",
+    "url:instagram.com/p/dgyjmuecsgt/",
+    "title:소비자의 날 기념! CCM 초성퀴즈 이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 280,
+   "appliedAt": "2026-12-12",
+   "title": "12월 가스안전 퀴즈 EVENT (보일러 안전관리)",
+   "prize": "배달의민족 1만원(20명)·투썸 아메리카노(20명) 추첨",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgZiOvHBu63/",
+   "announcedAt": "2026-12-24",
+   "note": "인스타 @hyenergy_official 팔로우+좋아요+댓글 게시(정답 3번), 발표 12/24",
+   "keys": [
+    "insta:DgZiOvHBu63",
+    "url:instagram.com/p/dgziovhbu63/",
+    "title:12월 가스안전 퀴즈 EVENT (보일러 안전관리)"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 281,
+   "appliedAt": "2026-12-12",
+   "title": "퀴즈 맞추고 커피 마시자! (사내연애 가능할지도? EP.2 OX 퀴즈)",
+   "prize": "경품 공지 참고 (15명 추첨)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DggoqavumRp/",
+   "announcedAt": "",
+   "note": "인스타 @withs2b 팔로우+댓글 게시(정답 O)",
+   "keys": [
+    "insta:DggoqavumRp",
+    "url:instagram.com/p/dggoqavumrp/",
+    "title:퀴즈 맞추고 커피 마시자! (사내연애 가능할지도? EP.2 OX 퀴즈)"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 282,
+   "appliedAt": "2026-12-12",
+   "title": "2027년 예산 속 숨은 낱말을 찾아라",
+   "prize": "커피 쿠폰 10명 추첨",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgqxhlkB7Lf",
+   "announcedAt": "2026-12-16",
+   "note": "인스타 @moef_kr 댓글 게시(낱말 5개: 국부펀드·전략투자·수출금융·공급망·융자기금), 발표 12/16",
+   "keys": [
+    "insta:DgqxhlkB7Lf",
+    "url:instagram.com/p/dgqxhlkb7lf",
+    "title:2027년 예산 속 숨은 낱말을 찾아라"
    ],
    "result": "대기"
   }
