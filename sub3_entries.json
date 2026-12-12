@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-12T15:20:00+09:00",
+ "generatedAt": "2026-12-12T14:58:28+09:00",
  "today": "2026-12-12",
  "source": "서브폰 3 장부",
- "count": 171,
+ "count": 179,
  "summary": {
-  "total": 171,
+  "total": 179,
   "won": 0,
   "lost": 0,
-  "wait": 171,
+  "wait": 179,
   "withAnnounce": 89,
   "announcePassed": 1
  },
@@ -621,7 +621,23 @@
   "title:한성기업홈파티밸런스게임": {
    "result": "대기",
    "announcedAt": ""
-  }
+  },
+  "insta:DgrqaJqkmLe": 173,
+  "title:자담이의깜짝선물": 173,
+  "insta:DgrhlcYqZn_": 174,
+  "title:맥심원두1kg": 174,
+  "insta:DgrhrIDD0Ko": 175,
+  "title:플로리다오렌지주스퀴즈": 175,
+  "insta:DgrnOeLn-M0": 176,
+  "title:스포츠인권청렴우체통": 176,
+  "insta:DghVTgOP7gO": 177,
+  "title:부산남구여섯글자퀴즈": 177,
+  "insta:DgrGTPLiFLZ": 178,
+  "title:맥심TOP올해의TOP": 178,
+  "insta:DgosW4tvJQb": 179,
+  "title:온리원키즈겨울간식": 179,
+  "insta:DgYv9GiISWn": 180,
+  "title:큐미르연말마음배달부": 180
  },
  "entries": [
   {
@@ -3508,6 +3524,142 @@
    "keys": [
     "insta:DgXrVKhzxE5",
     "title:레스틸렌차주영캠페인"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 173,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "자담치킨 '자담이의 깜짝 선물' 이벤트",
+   "prize": "자담이 인형 키링 (100명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrqaJqkmLe/",
+   "announcedAt": "2026-12-15",
+   "note": "insta:B레인 — 캡션 확인: @jadamchicken_official 팔로우+게시물 좋아요+[자담] 2행시 댓글(#동물복지 #자담치킨). 폼·캡처 없음. 팔로우(팔로잉 확인), 좋아요, 댓글 등록 '지금' 확인(513→514). 2행시는 키링·동물복지 치킨 맥락으로만 씀(경험 서술 없음). sub2 312 선행.",
+   "keys": [
+    "insta:DgrqaJqkmLe",
+    "title:자담이의깜짝선물"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 174,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "맥심 원두커피 '맛보고 싶은 원두 적고 1kg 받자'",
+   "prize": "맥심 시그니처 블렌드 1kg (50명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrhlcYqZn_/",
+   "announcedAt": "2026-12-16",
+   "note": "insta:B레인 — 캡션 확인: @maxim.docent 팔로우+좋아요+원두 종류/원두가 필요한 곳/머신 3가지 댓글. 폼 없음. 팔로우(팔로잉 확인), 좋아요, 댓글 등록 확인(468→469). 머신은 '드립으로 내려 마실 계획'으로 적어 보유 사실을 단정하지 않음. sub2 307 선행.",
+   "keys": [
+    "insta:DgrhlcYqZn_",
+    "title:맥심원두1kg"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 175,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "플로리다 오렌지주스 퀴즈 이벤트",
+   "prize": "플로리다 오렌지주스 (50명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrhrIDD0Ko/",
+   "announcedAt": "2026-12-15",
+   "note": "insta:B레인 — 캡션 확인: @floridaoj_kr 팔로우+좋아요+퀴즈 정답·힌트 댓글+친구 태그. 정답 '마그네슘'(캡션 힌트 ㅁㄱㄴㅅ). 팔로우·좋아요, 댓글 등록 확인(781→782). 태그 @yougyeom0 @mychoinki_88",
+   "keys": [
+    "insta:DgrhrIDD0Ko",
+    "title:플로리다오렌지주스퀴즈"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 176,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "대한체육회 '스포츠인권 청렴 우체통' 응원 댓글 이벤트",
+   "prize": "떠먹는 스트로베리 초콜릿 생크림+아메리카노 R (25명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrnOeLn-M0/",
+   "announcedAt": "2026-12-16",
+   "note": "insta:B레인 — 캡션 확인: @ksoc_official 팔로우+좋아요+응원 한마디 댓글. 폼·캡처 없음. 팔로우(팔로잉 확인), 좋아요(1408→1409), 응원 댓글 등록 확인. 경험 서술 없는 응원 문장.",
+   "keys": [
+    "insta:DgrnOeLn-M0",
+    "title:스포츠인권청렴우체통"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 177,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "부산 남구 '대한민국을 잇는 여섯 글자' 빈칸 퀴즈",
+   "prize": "커피+디저트 상품권 (30명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DghVTgOP7gO/",
+   "announcedAt": "2026-12-15",
+   "note": "insta:B레인 — 캡션 확인: @busannnamgu 팔로우(필수)+빈칸 퀴즈 정답 댓글. 정답 '코리아둘레길'. 팔로우(팔로잉 확인), 댓글 등록 확인(2417→2418). 좋아요 조건 없어 누르지 않음. sub2 388 선행.",
+   "keys": [
+    "insta:DghVTgOP7gO",
+    "title:부산남구여섯글자퀴즈"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 178,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "맥심 T.O.P '올해의 T.O.P를 찾습니다'",
+   "prize": "맥심 T.O.P 스위트 아메리카노 275ml 1박스 (20명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrGTPLiFLZ/",
+   "announcedAt": "2026-12-17",
+   "note": "insta:B레인 — 캡션 확인: @maxim_t.o.p 팔로우+좋아요+'올해 나는 어떤 분야의 T.O.P' 댓글+친구 태그. 팔로우(팔로잉 확인), 좋아요, 댓글 등록 확인(1027→1028). 답은 우리 계정이 실제로 하는 '동네 맛집 지도 정리'로 적음. 태그 @jamesgyeom @bigcutyj. sub2 396 선행.",
+   "keys": [
+    "insta:DgrGTPLiFLZ",
+    "title:맥심TOP올해의TOP"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 179,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "비상교육 온리원 키즈 '겨울 간식' 댓글 이벤트",
+   "prize": "GS25 모바일 5천원 (20명)+네이버페이 1만원 (1명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgosW4tvJQb/",
+   "announcedAt": "2026-12-17",
+   "note": "insta:B레인 — 캡션 확인: @visang_only1kids 팔로우+겨울 간식 댓글(주변인 태그는 확률 UP). 폼 없음. 팔로우(팔로잉 확인), 댓글 등록 확인(865→866). 태그 @jubi0514. sub2 308 선행.",
+   "keys": [
+    "insta:DgosW4tvJQb",
+    "title:온리원키즈겨울간식"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 180,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "큐미르 '2026 연말 마음 배달부' 친구 태그 이벤트",
+   "prize": "투썸 떠먹는 스트로베리 초콜릿 생크림+아메리카노 R 2잔 (20명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgYv9GiISWn/",
+   "announcedAt": "2026-12-16",
+   "note": "insta:B레인 — 캡션 확인: @qmir.official 팔로우+게시물 좋아요+올해 가장 고마웠던 친구 태그 댓글. 비공개 계정 제한. 팔로우(팔로잉 확인), 좋아요(1253→1254), 댓글 등록 확인(1309→1310). 태그 @juho_jang91",
+   "keys": [
+    "insta:DgYv9GiISWn",
+    "title:큐미르연말마음배달부"
    ],
    "result": "대기"
   }
