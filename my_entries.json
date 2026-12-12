@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-13T01:40:00+09:00",
+ "generatedAt": "2026-12-13T02:30:00+09:00",
  "today": "2026-12-13",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 450,
+ "count": 454,
  "summary": {
-  "total": 450,
+  "total": 454,
   "won": 1,
   "lost": 11,
-  "wait": 438,
-  "withAnnounce": 144,
+  "wait": 442,
+  "withAnnounce": 147,
   "announcePassed": 25
  },
  "byKey": {
@@ -1140,6 +1140,78 @@
   }
  },
  "entries": [
+  {
+   "no": 459,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "자생한방병원 보니 '보니야' 팔로우 이벤트",
+   "prize": "맘스터치 후라이드 빅싸이순살(40명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgYvmHyy3oF/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@jaseng.bony 신규 팔로우+'보니야' 응원 댓글(762→763)",
+   "keys": [
+    "insta:DgYvmHyy3oF",
+    "url:instagram.com/p/DgYvmHyy3oF",
+    "title:자생한방병원보니'보니야'팔로우이벤트"
+   ]
+  },
+  {
+   "no": 458,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "대왕님표 여주쌀 '메리 크리스마쌀!' 댓글 이벤트",
+   "prize": "여주쌀 3kg+적호대왕 인형키링(5명)·1kg+인형키링(15명)·1kg+아크릴키링(20명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DggeYXeBGHC/",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "@daewangnimpyo 기존 팔로잉 확인+'메리 크리스마쌀!' 댓글(630→631)",
+   "keys": [
+    "insta:DggeYXeBGHC",
+    "url:instagram.com/p/DggeYXeBGHC",
+    "title:대왕님표여주쌀'메리크리스마쌀!'댓글이벤트"
+   ]
+  },
+  {
+   "no": 457,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "[서울시민대학] 올 한 해 서로에게 건네는 응원 한마디",
+   "prize": "메가MGC커피 핫초코 기프티콘(30명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DghOcFahLmo/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "@seoulopencityuniversity 신규 팔로우+좋아요+응원 한마디 댓글(2038→2039)",
+   "keys": [
+    "insta:DghOcFahLmo",
+    "url:instagram.com/p/DghOcFahLmo",
+    "title:[서울시민대학]올한해서로에게건네는응원한마디"
+   ]
+  },
+  {
+   "no": 456,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "[대한민국 정부] 청년문화예술패스 활용 꿀팁 댓글 이벤트",
+   "prize": "치킨세트 교환권(50명)·문화상품권 2만원권(100명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgEql0YhLs-/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "@gov_korea 이벤트 게시물에 활용 팁·06·07년생 알리기 댓글(1957→1958). 팔로우 요건 없음",
+   "keys": [
+    "insta:DgEql0YhLs-",
+    "url:instagram.com/p/DgEql0YhLs-",
+    "title:[대한민국정부]청년문화예술패스활용꿀팁댓글이벤"
+   ]
+  },
   {
    "no": 455,
    "appliedAt": "2026-12-12",
