@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-12T16:05:00+09:00",
+ "generatedAt": "2026-12-12T16:25:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부 202",
- "count": 214,
+ "count": 215,
  "summary": {
-  "total": 214,
+  "total": 215,
   "won": 0,
   "lost": 0,
-  "wait": 214,
+  "wait": 215,
   "withAnnounce": 117,
   "announcePassed": 0
  },
@@ -412,7 +412,8 @@
   "naverform:1zoq55zrvGV": 1,
   "naverform:LHr6TKmacam": 1,
   "naverform:Bk9LZClM5EE": 1,
-  "gform:1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q": 1
+  "gform:1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q": 1,
+  "url:imap.incheon.go.kr/sgp/ias/publicSrvy/start": 1
  },
  "entries": [
   {
@@ -3952,6 +3953,22 @@
    "note": "10대 성과 15개 후보 중 3개(물동량 기록·AI 물류서비스·북항재개발) 선정 투표 + 휴대폰번호 제출 완료, '응답이 기록되었습니다' 확인",
    "keys": [
     "gform:1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q"
+   ]
+  },
+  {
+   "no": 215,
+   "appliedAt": "2026-12-12",
+   "platform": "자체사이트",
+   "title": "인천 공간정보 포털 아이맵(I-MAP) 이용 만족도 조사",
+   "prize": "모바일 커피 쿠폰 (50명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://imap.incheon.go.kr/sgp/ias/publicSrvy/start?srvySn=8",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "성별·연령 입력 후 12문항(직업·이용빈도·목적·만족도·개선항목·주관식 2) + 휴대폰 동의 제출 완료, '설문조사 완료' 화면 확인",
+   "keys": [
+    "url:imap.incheon.go.kr/sgp/ias/publicSrvy/start"
    ]
   }
  ]
