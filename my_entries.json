@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-12T13:35:00+09:00",
+ "generatedAt": "2026-12-12T15:40:00+09:00",
  "today": "2026-12-12",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 382,
+ "count": 385,
  "summary": {
-  "total": 382,
+  "total": 385,
   "won": 1,
   "lost": 8,
-  "wait": 373,
+  "wait": 376,
   "withAnnounce": 106,
   "announcePassed": 28
  },
@@ -1007,6 +1007,38 @@
    "announcedAt": ""
   },
   "title:2026년2차한국원자력환경공단누리집홈페이지만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLScnrvaqq-wjelfeJ53YPrQrDQRKMIWcBOvY_xCvhhvHOEQauw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:daegumaeul.org/content/04center_news/01_01.php?s_ho=95": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:달팽이웹진95호독자퀴즈": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLScBOqnf3_QVhTB2RW36tQBqfKd-B5JpHhim1wuhuO6pfYnFVQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:webzine.jpdc.co.kr/html/vol73/sub04_01.php": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:삼다소담웹진73호구독": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:tour.jb.go.kr/usr/tourhelper/newsletter/reject/apply.do": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:투어전북전북뉴스레터구독": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -7526,6 +7558,59 @@
     "naverform:F4WAPuqiNFq",
     "url:korad.or.kr/korad/board/view.do?board_idx=1332752",
     "title:2026년2차한국원자력환경공단누리집홈페이지만족도조사"
+   ]
+  },
+  {
+   "no": 384,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "[대구마을센터] 달팽이 웹진 95호 독자퀴즈 이벤트",
+   "prize": "커피 쿠폰 (당첨 25명 추첨)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScnrvaqq-wjelfeJ53YPrQrDQRKMIWcBOvY_xCvhhvHOEQauw/viewform",
+   "note": "웹진 95호 실제 확인 후 '성동구 도시재생지 탐방'을 정답으로 제출(14:20)",
+   "keys": [
+    "gform:1FAIpQLScnrvaqq-wjelfeJ53YPrQrDQRKMIWcBOvY_xCvhhvHOEQauw",
+    "url:daegumaeul.org/content/04center_news/01_01.php?s_ho=95",
+    "title:달팽이웹진95호독자퀴즈"
+   ]
+  },
+  {
+   "no": 385,
+   "appliedAt": "2026-12-12",
+   "platform": "자체사이트",
+   "title": "제주개발공사 <삼다소담> 웹진 73호 구독 이벤트",
+   "prize": "네이버페이 5만원 1명·3만원 2명·3천원 10명 (13명 추첨)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://webzine.jpdc.co.kr/html/vol73/sub04_01.php",
+   "note": "웹진 뉴스레터 구독신청 완료 후 구글폼 제출(14:24)",
+   "keys": [
+    "gform:1FAIpQLScBOqnf3_QVhTB2RW36tQBqfKd-B5JpHhim1wuhuO6pfYnFVQ",
+    "url:webzine.jpdc.co.kr/html/vol73/sub04_01.php",
+    "title:삼다소담웹진73호구독"
+   ]
+  },
+  {
+   "no": 386,
+   "appliedAt": "2026-12-12",
+   "platform": "자체사이트",
+   "title": "[투어전북] 전북 뉴스레터 구독 이벤트",
+   "prize": "네이버페이 포인트 5천원권 (50명 추첨)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://tour.jb.go.kr/board/view.do?boardId=BBS_0000001&dataSid=52338&menuCd=DOM_000000111005000000",
+   "note": "전북 뉴스레터 수신신청 완료(14:33)",
+   "keys": [
+    "url:tour.jb.go.kr/usr/tourhelper/newsletter/reject/apply.do",
+    "title:투어전북전북뉴스레터구독"
    ]
   }
  ]
