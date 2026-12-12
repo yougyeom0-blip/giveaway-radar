@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-12T13:23:51+09:00",
+ "generatedAt": "2026-12-12T13:30:38+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부",
- "count": 156,
+ "count": 161,
  "summary": {
-  "total": 156,
+  "total": 161,
   "won": 0,
   "lost": 0,
-  "wait": 156,
+  "wait": 161,
   "withAnnounce": 81,
   "announcePassed": 0
  },
@@ -267,7 +267,17 @@
   "insta:DghVC-Wynm5": 155,
   "url:instagram.com/p/DghVC-Wynm5": 155,
   "insta:Dgw5ABhExuF": 156,
-  "url:instagram.com/p/Dgw5ABhExuF": 156
+  "url:instagram.com/p/Dgw5ABhExuF": 156,
+  "url:func.seoul.go.kr/survey/surveyMain.do?surveyNo=361": 157,
+  "title:서울시 누리집(홈페이지) 이용에 대한 만족도 조사": 157,
+  "naverform:5EPzKOKYNv9": 158,
+  "url:form.naver.com/response/5EPzKOKYNv9": 158,
+  "naverform:vKFNt9BtzK": 159,
+  "url:form.naver.com/response/vKFNt9BtzK": 159,
+  "naverform:85YnVNpouhk": 160,
+  "url:form.naver.com/response/85YnVNpouhk": 160,
+  "gform:1FAIpQLSfnnm6YGn6hEOTNnGLLZa4gnDoiA_Zys2KrEWjdNi9Vl0jGXQ": 161,
+  "gshort:pDXA2mYBFgygbQSy8": 161
  },
  "entries": [
   {
@@ -2866,6 +2876,91 @@
     "url:instagram.com/p/Dgw5ABhExuF"
    ],
    "no": 156
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "자체사이트",
+   "title": "서울시 누리집(홈페이지) 이용에 대한 만족도 조사",
+   "prize": "5,000원 상당 상품권 (205명)",
+   "deadline": "2026-12-12",
+   "deadlineTime": "",
+   "url": "https://func.seoul.go.kr/survey/surveyMain.do?surveyNo=361",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "만족도 설문 20문항 + 개인정보 동의 제출 완료(insertSurveyProc.do SUCCESS)",
+   "keys": [
+    "url:func.seoul.go.kr/survey/surveyMain.do?surveyNo=361",
+    "title:서울시 누리집(홈페이지) 이용에 대한 만족도 조사"
+   ],
+   "no": 157
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "시흥도시공사 제7회 혁신·ESG 아이디어 공모전 시민 선호도 투표",
+   "prize": "추첨 10명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/5EPzKOKYNv9",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "아이디어 10건 리커트 척도 투표 + 이름/연락처 제출 완료(네이버폼 API success:true)",
+   "keys": [
+    "naverform:5EPzKOKYNv9",
+    "url:form.naver.com/response/5EPzKOKYNv9"
+   ],
+   "no": 158
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "2026년도 전북 온라인 홍보 채널 만족도 조사 이벤트",
+   "prize": "추첨 100명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/vKFNt9BtzK",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "채널 만족도 설문 15문항 + 이름/연락처 제출 완료(네이버폼 API success:true)",
+   "keys": [
+    "naverform:vKFNt9BtzK",
+    "url:form.naver.com/response/vKFNt9BtzK"
+   ],
+   "no": 159
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "2026년 12월호 서초구 통계 퀴즈",
+   "prize": "추첨 27명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/85YnVNpouhk",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "OX 2문항 + 이름/연락처 제출 완료(네이버폼 API success:true)",
+   "keys": [
+    "naverform:85YnVNpouhk",
+    "url:form.naver.com/response/85YnVNpouhk"
+   ],
+   "no": 160
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "노바요가 면스판 긴팔 요가복 제품제공 체험단",
+   "prize": "요가복 제품 제공(체험단)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfnnm6YGn6hEOTNnGLLZa4gnDoiA_Zys2KrEWjdNi9Vl0jGXQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "배송형 체험단 신청(색상 차콜/L) · 선정 시 블로그·스마트스토어 후기 작성 조건 있음",
+   "keys": [
+    "gform:1FAIpQLSfnnm6YGn6hEOTNnGLLZa4gnDoiA_Zys2KrEWjdNi9Vl0jGXQ",
+    "gshort:pDXA2mYBFgygbQSy8"
+   ],
+   "no": 161
   }
  ]
 }
