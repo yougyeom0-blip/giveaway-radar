@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-13T01:40:00+09:00",
+ "generatedAt": "2026-12-13T03:40:00+09:00",
  "today": "2026-12-13",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 490,
+ "count": 498,
  "summary": {
-  "total": 490,
+  "total": 498,
   "won": 1,
   "lost": 11,
-  "wait": 478,
+  "wait": 486,
   "withAnnounce": 147,
   "announcePassed": 25
  },
@@ -1350,9 +1350,249 @@
   "title:IBK기업은행KFOODUNIVERSEEP5김치편최애김치댓글이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-21"
+  },
+  "yt:34qm-l75xKg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=34qm-l75xKg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:청년재단친구10명보다찐친1명인간관계정리댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:dLdAljCS4fE": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "url:youtube.com/watch?v=dLdAljCS4fE": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:신한라이프눈부신한상EP12따뜻하게바꾼장면댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "yt:tGHdGJSvezg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=tGHdGJSvezg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:이마트시식하고가세요2EP3나만의음식조합레시피": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:Dgroc1NQvDG": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "url:instagram.com/p/Dgroc1NQvDG": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "title:더블에이겨울타월키링활용법이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "insta:DguBq7nPdOG": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "url:instagram.com/p/DguBq7nPdOG": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "title:하이원리조트2027다이어리캘린더연말댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "insta:Dgwxq40loJT": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "url:instagram.com/p/Dgwxq40loJT": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "title:올림픽공원스포츠센터2026운동결산2027다짐": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "insta:DggbAjjE01S": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "url:instagram.com/p/DggbAjjE01S": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:서울라이트DDP2026겨울미디어파사드기대평이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "yt:omN1zWdp7p0": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=omN1zWdp7p0": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:제로서울다우소다회용기배달영상댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
+  {
+   "no": 503,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[청년재단] 친구 10명보다 찐친 1명? 2030 인간관계 정리 댓글 이벤트",
+   "prize": "메가커피 메가리카노 기프티콘 (3명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=34qm-l75xKg",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독 유지+좋아요(411→412)+선택·이유 댓글 게시",
+   "keys": [
+    "yt:34qm-l75xKg",
+    "url:youtube.com/watch?v=34qm-l75xKg",
+    "title:청년재단친구10명보다찐친1명인간관계정리댓글이벤트"
+   ]
+  },
+  {
+   "no": 502,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[신한라이프] 눈부신 한상 EP.12 올해 나를 따뜻하게 바꾼 장면",
+   "prize": "배달의민족 1만원권 (10명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=dLdAljCS4fE",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "구독 유지+좋아요(619→620)+장면 소개 댓글 게시",
+   "keys": [
+    "yt:dLdAljCS4fE",
+    "url:youtube.com/watch?v=dLdAljCS4fE",
+    "title:신한라이프눈부신한상EP12따뜻하게바꾼장면댓글이벤트"
+   ]
+  },
+  {
+   "no": 501,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[이마트] 시식하고 가세요2 EP.3 나만의 음식 조합 레시피",
+   "prize": "이마티콘 3만원권 (10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=tGHdGJSvezg",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독 유지+좋아요(2377→2378)+음식 조합 댓글 게시",
+   "keys": [
+    "yt:tGHdGJSvezg",
+    "url:youtube.com/watch?v=tGHdGJSvezg",
+    "title:이마트시식하고가세요2EP3나만의음식조합레시피"
+   ]
+  },
+  {
+   "no": 500,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[더블에이] 겨울 타월 키링 활용법 이벤트",
+   "prize": "더블에이 미니 타월 키링 (30명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgroc1NQvDG/",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "신규 팔로우+활용법 댓글 게시",
+   "keys": [
+    "insta:Dgroc1NQvDG",
+    "url:instagram.com/p/Dgroc1NQvDG",
+    "title:더블에이겨울타월키링활용법이벤트"
+   ]
+  },
+  {
+   "no": 499,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[하이원리조트] 2027 다이어리·캘린더 연말 댓글 이벤트",
+   "prize": "하이원 2027 다이어리·캘린더 세트 (30명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DguBq7nPdOG/",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "신규 팔로우+좋아요(390→391)+칭찬 순간·내년 계획 댓글",
+   "keys": [
+    "insta:DguBq7nPdOG",
+    "url:instagram.com/p/DguBq7nPdOG",
+    "title:하이원리조트2027다이어리캘린더연말댓글이벤트"
+   ]
+  },
+  {
+   "no": 498,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[올림픽공원스포츠센터] 2026 운동 결산·2027 운동 다짐",
+   "prize": "치킨 교환권 (40명)",
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgwxq40loJT/",
+   "result": "대기",
+   "announcedAt": "2026-12-29",
+   "note": "신규 팔로우+좋아요(636→637)+결산·다짐 댓글",
+   "keys": [
+    "insta:Dgwxq40loJT",
+    "url:instagram.com/p/Dgwxq40loJT",
+    "title:올림픽공원스포츠센터2026운동결산2027다짐"
+   ]
+  },
+  {
+   "no": 497,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[서울라이트 DDP] 2026 겨울 미디어파사드 기대평 이벤트",
+   "prize": "커피 쿠폰 (50명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DggbAjjE01S/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "좋아요(599→600)+작품 기대평 댓글, @ddp_seoul 신규 팔로우(@seoullight_ddp 기존)",
+   "keys": [
+    "insta:DggbAjjE01S",
+    "url:instagram.com/p/DggbAjjE01S",
+    "title:서울라이트DDP2026겨울미디어파사드기대평이벤트"
+   ]
+  },
+  {
+   "no": 496,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[제로서울 X 다우소] 다회용기 배달 영상 댓글 이벤트",
+   "prize": "배달의민족 1만원권 (50명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=omN1zWdp7p0",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "소감 댓글 게시 → 댓글 인증샷 구글폼(forms.gle/reCYQmemxpTgPkTC6) 제출 완료(성함·연락처)",
+   "keys": [
+    "yt:omN1zWdp7p0",
+    "url:youtube.com/watch?v=omN1zWdp7p0",
+    "title:제로서울다우소다회용기배달영상댓글이벤트"
+   ]
+  },
   {
    "no": 492,
    "appliedAt": "2026-12-13",
