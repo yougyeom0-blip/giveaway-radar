@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T13:21:56+09:00",
+ "generatedAt": "2026-12-12T13:23:51+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부",
- "count": 154,
+ "count": 156,
  "summary": {
-  "total": 154,
+  "total": 156,
   "won": 0,
   "lost": 0,
-  "wait": 154,
-  "withAnnounce": 79,
+  "wait": 156,
+  "withAnnounce": 81,
   "announcePassed": 0
  },
  "byKey": {
@@ -263,7 +263,11 @@
   "insta:Df9DyRwktBY": 153,
   "url:instagram.com/p/Df9DyRwktBY": 153,
   "url:youtube.com/watch?v=M6s9-oB1Tqo": 154,
-  "youtube:M6s9-oB1Tqo": 154
+  "youtube:M6s9-oB1Tqo": 154,
+  "insta:DghVC-Wynm5": 155,
+  "url:instagram.com/p/DghVC-Wynm5": 155,
+  "insta:Dgw5ABhExuF": 156,
+  "url:instagram.com/p/Dgw5ABhExuF": 156
  },
  "entries": [
   {
@@ -2828,6 +2832,40 @@
     "youtube:M6s9-oB1Tqo"
    ],
    "no": 154
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "[워킷안전화] 2026 연말 감사 이벤트 (사연 댓글)",
+   "prize": "워킷안전화(10명)·올리브영 1만원권(10명)·메가커피 아메리카노(50명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DghVC-Wynm5/",
+   "result": "대기",
+   "announcedAt": "2026-12-30",
+   "note": "팔로우+좋아요+사연 댓글 완료",
+   "keys": [
+    "insta:DghVC-Wynm5",
+    "url:instagram.com/p/DghVC-Wynm5"
+   ],
+   "no": 155
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "[오뚜기] 2027 컵라면 바닥 응원문구 공모전",
+   "prize": "블루투스 헤드폰+진라면 세트(6명)·진라면 컵면 세트(88명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgw5ABhExuF/",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "8자 이내 응원문구 댓글 완료('오늘도 수고했어'+건네고 싶은 사람) · 좋아요 완료. 팔로워 투표 12/21~25",
+   "keys": [
+    "insta:Dgw5ABhExuF",
+    "url:instagram.com/p/Dgw5ABhExuF"
+   ],
+   "no": 156
   }
  ]
 }
