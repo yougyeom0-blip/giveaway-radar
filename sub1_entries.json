@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T10:00:00+09:00",
+ "generatedAt": "2026-12-12T12:00:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부",
- "count": 71,
+ "count": 75,
  "summary": {
-  "total": 71,
+  "total": 75,
   "won": 0,
   "lost": 0,
-  "wait": 71,
-  "withAnnounce": 12,
+  "wait": 75,
+  "withAnnounce": 16,
   "announcePassed": 0
  },
  "byKey": {
@@ -607,6 +607,34 @@
   "title:2차 국가어항 인식도 설문조사": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "nform:DgLCmTAuklw": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "url:naver.me/FSvkYNiK": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "nform:AwvifdJ9qM": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "nform:8QAXJNRhvyO": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "url:naver.me/xuFR1LoX": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "nform:ElugCUTMKRW": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:DgoMuYMmV4k": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
   }
  },
  "entries": [
@@ -1617,7 +1645,7 @@
    "prize": "메가MGC커피 아메리카노 (50명 추첨)",
    "deadline": "2026-12-20",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSer5svNIxdIAvZyer8WhShEMBpy9j-CVBhc3_HZT8nu2ARFPA/viewform",
-   "note": "6페이지 25문항 응답, 인스타 @jamesgyeom 아이디 기재, 제출 완료",
+   "note": "6페이지 25문항 응답, 인스타 아이디 기재, 제출 완료",
    "keys": [
     "gform:1FAIpQLSer5svNIxdIAvZyer8WhShEMBpy9j-CVBhc3_HZT8nu2ARFPA"
    ],
@@ -1700,7 +1728,7 @@
    "deadline": "2026-12-15",
    "deadlineTime": "",
    "url": "https://form.naver.com/response/LhDQNa5W9xi",
-   "note": "국무조정실 규제합리화 블로그(koreareg) 이웃 추가 후 '이웃추가 완료' 캡처 업로드, 참여계정 wkdghals2 기재, 제출 완료('답변이 제출되었습니다')",
+   "note": "국무조정실 규제합리화 블로그(koreareg) 이웃 추가 후 '이웃추가 완료' 캡처 업로드, 참여 계정 아이디 기재, 제출 완료('답변이 제출되었습니다')",
    "keys": [
     "naverform:LhDQNa5W9xi",
     "title:규제합리화랑 친구되기 블로그 이웃 추가 이벤트"
@@ -1825,6 +1853,73 @@
    "note": "해양수산부·한국어촌어항공단 인식·방문의향 설문 17문항 제출 완료",
    "keys": [
     "title:2차 국가어항 인식도 설문조사"
+   ]
+  },
+  {
+   "no": 72,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "KT플라자 리뉴얼 기념 온라인 퀴즈 이벤트",
+   "prize": "올리브영 모바일 상품권 1만원권 (100명 추첨)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/DgLCmTAuklw",
+   "result": "대기",
+   "announcedAt": "2026-12-29",
+   "note": "퀴즈 정답(통화내역 열람) 제출 + 참여 채널 인증(네이버 블로그 이웃추가 완료 캡처) 첨부, '답변이 제출되었습니다' 확인",
+   "keys": [
+    "nform:DgLCmTAuklw"
+   ]
+  },
+  {
+   "no": 73,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "2027 간절곶 해맞이 '소원을 말해봐' 댓글 이벤트 (인스타그램 부문)",
+   "prize": "편의점 기프티콘 1만원권 (인스타 100명·유튜브 100명 각각 추첨)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "18:00",
+   "url": "https://form.naver.com/response/AwvifdJ9qM",
+   "result": "대기",
+   "announcedAt": "2026-12-30",
+   "note": "울주군 공식 릴스 좋아요·소원 댓글 작성 후 계정 아이디와 댓글 캡처 첨부, '답변이 제출되었습니다' 확인",
+   "keys": [
+    "url:naver.me/FSvkYNiK",
+    "nform:AwvifdJ9qM"
+   ]
+  },
+  {
+   "no": 74,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "2026년 「젠더와 진로특강」 의사 편 영상 댓글 이벤트",
+   "prize": "CU 편의점 모바일 상품권 1만원권 (155명 추첨)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/8QAXJNRhvyO",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "구읏TV 영상(N7Bxcnb6Zig)에 100자 이상 감상 댓글 작성, 댓글 캡처 첨부 제출 · '답변이 제출되었습니다' 확인",
+   "keys": [
+    "nform:8QAXJNRhvyO",
+    "url:naver.me/xuFR1LoX"
+   ]
+  },
+  {
+   "no": 75,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "아듀 2026! 남양주시의회 연말 덕담 이벤트",
+   "prize": "신세계 상품권 2만원권 (58명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:30",
+   "url": "https://form.naver.com/response/ElugCUTMKRW",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "남양주시의회 인스타그램 팔로우·게시물 덕담 댓글 작성 후 댓글·팔로우 인증샷 2장 첨부, '답변이 제출되었습니다' 확인",
+   "keys": [
+    "nform:ElugCUTMKRW",
+    "insta:DgoMuYMmV4k"
    ]
   }
  ]
