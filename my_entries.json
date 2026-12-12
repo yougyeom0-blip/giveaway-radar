@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-13T00:05:43+09:00",
+ "generatedAt": "2026-12-13T01:40:00+09:00",
  "today": "2026-12-13",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 430,
+ "count": 450,
  "summary": {
-  "total": 430,
+  "total": 450,
   "won": 1,
   "lost": 11,
-  "wait": 418,
-  "withAnnounce": 131,
+  "wait": 438,
+  "withAnnounce": 144,
   "announcePassed": 25
  },
  "byKey": {
@@ -1140,6 +1140,360 @@
   }
  },
  "entries": [
+  {
+   "no": 455,
+   "appliedAt": "2026-12-12",
+   "platform": "유튜브",
+   "title": "[성남TV] SN스케이프 7 '성남 가을, 멈춰서 바라봐요' 댓글 이벤트",
+   "prize": "올리브영 상품권 3만원권(3명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=ee2nQlOXquY",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독+좋아요(237→238)+감상 댓글 게시(551→552)",
+   "keys": [
+    "url:www.youtube.com/watch?v=ee2nQlOXquY",
+    "title:[성남TV]SN스케이프7'성남가을,멈춰서바라"
+   ]
+  },
+  {
+   "no": 454,
+   "appliedAt": "2026-12-12",
+   "platform": "유튜브",
+   "title": "[용산구청] 용산설화 EP.1 108계단의 흔적 댓글 이벤트",
+   "prize": "CJ 기프트카드 4만원권(3명)·쿠팡 5천원권(30명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=477VmY5jZpo",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독+좋아요(1083→1084)+'나의 겨울 길 약속' 댓글 게시",
+   "keys": [
+    "url:www.youtube.com/watch?v=477VmY5jZpo",
+    "title:[용산구청]용산설화EP.1108계단의흔적댓글"
+   ]
+  },
+  {
+   "no": 453,
+   "appliedAt": "2026-12-12",
+   "platform": "유튜브",
+   "title": "[대한민국정부] 국가정상화 프로젝트 '우리 아빠는' 영상 댓글 이벤트",
+   "prize": "장보기상품권 3만원 상당(5명)·문화상품권 1만원(10명)·커피상품권",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://youtu.be/puGIoK3RWOw",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "기구독 확인+영상 댓글 게시(@jangbagunirob)",
+   "keys": [
+    "url:youtu.be/puGIoK3RWOw",
+    "title:[대한민국정부]국가정상화프로젝트'우리아빠는'"
+   ]
+  },
+  {
+   "no": 452,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "[비짓부산] '올 겨울, 나에게 필요한 부산처방은?' 이벤트",
+   "prize": "부산 온기 꾸러미(부기 굿즈) 400세트",
+   "deadline": "2027-01-04",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/1I1QjQVzdER",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "처방 '따뜻한 온천'+신세계 스파랜드 선택, 주소검색으로 진주 주소 입력 후 제출",
+   "keys": [
+    "url:form.naver.com/response/1I1QjQVzdER",
+    "title:[비짓부산]'올겨울,나에게필요한부산처방은?'"
+   ]
+  },
+  {
+   "no": 451,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "2026 광산구 SNS 채널 만족도 조사",
+   "prize": "모바일 상품권(100명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/FaJ2txDa0Ob",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "21문항 완주 제출(인스타그램 구독 항목). 무로그인 제출 확인",
+   "keys": [
+    "url:form.naver.com/response/FaJ2txDa0Ob",
+    "title:2026광산구SNS채널만족도조사"
+   ]
+  },
+  {
+   "no": 450,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "2026년 강북구 유튜브·SNS 만족도 조사",
+   "prize": "온누리상품권 1만원(200명 추첨)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/CYiHuJ1pbYW",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "3단계 22문항 완주 제출(설문 추가 참여로 진입). 무로그인 제출 가능",
+   "keys": [
+    "url:form.naver.com/response/CYiHuJ1pbYW",
+    "title:2026년강북구유튜브·SNS만족도조사"
+   ]
+  },
+  {
+   "no": 449,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "유엔기념공원 '당신의 이름으로 헌화합니다' 이벤트",
+   "prize": "배스킨라빈스 모바일 상품권 3만원권(28명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgYzf4SI6e4/",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "@unmck.official 팔로우+좋아요+지정 문구 '당신이 있었기에 오늘의 우리가 있습니다' 댓글(2993→2994)",
+   "keys": [
+    "insta:DgYzf4SI6e4",
+    "url:instagram.com/p/DgYzf4SI6e4",
+    "title:유엔기념공원'당신의이름으로헌화합니다'이벤트"
+   ]
+  },
+  {
+   "no": 448,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "백소정 X 오뚜기 열이냐 백이냐 라멘 취향 투표",
+   "prize": "백소정 모바일 식사권 3만원권(10명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgwSah2hW9l/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "@baeksojeong_official 팔로우+좋아요+백라멘 선택 이유 댓글(257→258). @mychoinki_88 태그",
+   "keys": [
+    "insta:DgwSah2hW9l",
+    "url:instagram.com/p/DgwSah2hW9l",
+    "title:백소정X오뚜기열이냐백이냐라멘취향투표"
+   ]
+  },
+  {
+   "no": 447,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "JDC 12월 영리더스포럼 퀴즈 이벤트",
+   "prize": "편의점 기프티콘 5천원권(10명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgY3Lfnvq_k/",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "@jdcenter_official 팔로우+좋아요+정답 ①영리더스포럼 댓글(1566→1567)",
+   "keys": [
+    "insta:DgY3Lfnvq_k",
+    "url:instagram.com/p/DgY3Lfnvq_k",
+    "title:JDC12월영리더스포럼퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 446,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "원앙 HQJ 싱크볼 스텔라 허니콤 엠보 퀴즈",
+   "prize": "네이버페이 1만원권(10명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrhlNdm97m/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "@wonangsink 팔로우+좋아요+정답 '육각형' 댓글(861→862). @mychoinki_88 태그",
+   "keys": [
+    "insta:DgrhlNdm97m",
+    "url:instagram.com/p/DgrhlNdm97m",
+    "title:원앙HQJ싱크볼스텔라허니콤엠보퀴즈"
+   ]
+  },
+  {
+   "no": 445,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "제주렌트카 본사 착한 초성퀴즈 이벤트",
+   "prize": "네이버페이 5,000포인트(10명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgbbeIEj1jz/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "@jejurentcar 팔로우+좋아요+정답 '식수위생사업' 댓글(1139→1140). @jubi0514 태그",
+   "keys": [
+    "insta:DgbbeIEj1jz",
+    "url:instagram.com/p/DgbbeIEj1jz",
+    "title:제주렌트카본사착한초성퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 444,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "하츠몰 패밀리세일 댓글 이벤트",
+   "prize": "올리브영 5천원권(10명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgroU2Kkh5x/",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "@haatzmall 팔로우+좋아요+구매하고 싶은 상품(가습기) 댓글(422→423)",
+   "keys": [
+    "insta:DgroU2Kkh5x",
+    "url:instagram.com/p/DgroU2Kkh5x",
+    "title:하츠몰패밀리세일댓글이벤트"
+   ]
+  },
+  {
+   "no": 443,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "광동 헛개차이 댓글 이벤트 (연말 숙취)",
+   "prize": "광동 헛개차 GS25 기프티콘(100명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgoPBuMHzWS/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "@kwangdong_official 팔로우+좋아요+헛개차이 알려줄 친구 태그·이유 댓글(428→429). @bigcutyj 태그",
+   "keys": [
+    "insta:DgoPBuMHzWS",
+    "url:instagram.com/p/DgoPBuMHzWS",
+    "title:광동헛개차이댓글이벤트(연말숙취)"
+   ]
+  },
+  {
+   "no": 442,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "리챔 한 캔 나눠먹기 이벤트",
+   "prize": "리챔 제주마늘 번들(10명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgroidZGKtb/",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "@richam.official 팔로우+좋아요+반 나눠 먹을 방법 댓글(418→419). @juho_jang91 태그",
+   "keys": [
+    "insta:DgroidZGKtb",
+    "url:instagram.com/p/DgroidZGKtb",
+    "title:리챔한캔나눠먹기이벤트"
+   ]
+  },
+  {
+   "no": 441,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "신라면세점 신라가 먼저 발견한 브랜드 뷰티 이벤트",
+   "prize": "프라나롬 아로마오일 30ml(10명)·키에라 콜라겐 마스크(2명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgq_RMIme5W/",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "@shilladutyfree 팔로우+좋아요+프라나롬 기대평 댓글(346→347). @mychoinki_88 태그",
+   "keys": [
+    "insta:Dgq_RMIme5W",
+    "url:instagram.com/p/Dgq_RMIme5W",
+    "title:신라면세점신라가먼저발견한브랜드뷰티이벤트"
+   ]
+  },
+  {
+   "no": 440,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "CU 생초코모찌·생초코말차모찌 친구 태그 이벤트",
+   "prize": "CU 모바일상품권 5천원권(10명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgoXVpuPQCE/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "@cu_official 팔로우+함께 나눠먹을 친구 태그 댓글(757→758). @jubi0514 태그",
+   "keys": [
+    "insta:DgoXVpuPQCE",
+    "url:instagram.com/p/DgoXVpuPQCE",
+    "title:CU생초코모찌·생초코말차모찌친구태그이벤트"
+   ]
+  },
+  {
+   "no": 439,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "파파존스 Coming Soon EVENT (신메뉴 기대평)",
+   "prize": "신메뉴 피자 L 무료 쿠폰(10명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgrhl4loMSh/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@papajohnskr 팔로우+좋아요+스테이크·치즈·크루아상 크러스트 기대평 댓글(917→918). @jamesgyeom 태그",
+   "keys": [
+    "insta:Dgrhl4loMSh",
+    "url:instagram.com/p/Dgrhl4loMSh",
+    "title:파파존스ComingSoonEVENT(신메뉴기"
+   ]
+  },
+  {
+   "no": 438,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "면사랑 반할 만한 면 EVENT (파스타 조합)",
+   "prize": "냉동 파스타 소스 3입+파스타면(10명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrblRME3-4/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "@noodlelovers.com_ 팔로우+좋아요+까르보나라×딸리아뗄레 조합 댓글(519→520). @juho_jang91 태그",
+   "keys": [
+    "insta:DgrblRME3-4",
+    "url:instagram.com/p/DgrblRME3-4",
+    "title:면사랑반할만한면EVENT(파스타조합)"
+   ]
+  },
+  {
+   "no": 437,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "캐치 홀리데이 기프트박스 맛보기 이벤트",
+   "prize": "캐치 피딩 액세서리 랜덤 증정(10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrOc_OFoZ0/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@catchy_kr 팔로우+가지고 싶은 이유식 필수템 댓글(202→203). @mychoinki_88 태그",
+   "keys": [
+    "insta:DgrOc_OFoZ0",
+    "url:instagram.com/p/DgrOc_OFoZ0",
+    "title:캐치홀리데이기프트박스맛보기이벤트"
+   ]
+  },
+  {
+   "no": 436,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "씨크 씨티(Sitty) 4 in 1 하이체어 SPECIAL EVENT",
+   "prize": "신세계 상품권 5만원(5명)·사계절 텐셀 모달 블랭킷 베이지(10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgg2zrJEr2w/",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "@seecbaby_kor 팔로우+좋아요(639→640)+3번 슬림 폴딩 특장점 댓글(631→632). @jubi0514 태그",
+   "keys": [
+    "insta:Dgg2zrJEr2w",
+    "url:instagram.com/p/Dgg2zrJEr2w",
+    "title:씨크씨티(Sitty)4in1하이체어SPECI"
+   ]
+  },
   {
    "no": 435,
    "appliedAt": "2026-12-12",
@@ -2325,7 +2679,7 @@
    "url": "https://mvoting.seoul.go.kr/99953",
    "result": "대기",
    "announcedAt": "",
-   "note": "02-120 문자 인증(5자리 코드) · 전화번호 010-5855-5709만 입력(이름·지역란 없음) · 남성·30대 · 3표: 노들섬 수변문화공간 조성·외로움 없는 서울·한강 드론라이트쇼 · \"투표에 참여해주셔서 감사합니다\" 확인, 투표수 4,482→4,484 (12/12 11:02)",
+   "note": "02-120 문자 인증(5자리 코드) · 전화번호만 입력(이름·지역란 없음) · 남성·30대 · 3표: 노들섬 수변문화공간 조성·외로움 없는 서울·한강 드론라이트쇼 · \"투표에 참여해주셔서 감사합니다\" 확인, 투표수 4,482→4,484 (12/12 11:02)",
    "keys": [
     "url:mvoting.seoul.go.kr/99953",
     "title:올해가장큰행복을안겨준서울의정책은"
