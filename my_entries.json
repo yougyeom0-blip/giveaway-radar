@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-13T02:00:00+09:00",
+ "generatedAt": "2026-12-13T01:10:00+09:00",
  "today": "2026-12-13",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 462,
+ "count": 468,
  "summary": {
-  "total": 462,
+  "total": 468,
   "won": 1,
   "lost": 11,
-  "wait": 450,
+  "wait": 456,
   "withAnnounce": 147,
   "announcePassed": 25
  },
@@ -1161,9 +1161,135 @@
   "title:대한체육회12월스포츠인권청렴우체통": 466,
   "insta:Dgg51a7hRQb": 467,
   "url:instagram.com/p/Dgg51a7hRQb": 467,
-  "title:맘앤톡완공이산타에게소원빌기": 467
+  "title:맘앤톡완공이산타에게소원빌기": 467,
+  "insta:DgwC5kFj6Xg": 468,
+  "url:instagram.com/p/DgwC5kFj6Xg": 468,
+  "title:쉐보레2026나만의주행거리댓글이벤트": 468,
+  "insta:DghVC-Wynm5": 469,
+  "url:instagram.com/p/DghVC-Wynm5": 469,
+  "title:워킷안전화2026연말감사이벤트": 469,
+  "insta:DghOe0VkuqZ": 470,
+  "url:instagram.com/p/DghOe0VkuqZ": 470,
+  "title:청와대사랑채2026연말이벤트최애콘텐츠": 470,
+  "insta:DgXACDviGC0": 471,
+  "url:instagram.com/p/DgXACDviGC0": 471,
+  "title:질병관리청아프지마전래동화의좋은형제한랭질환": 471,
+  "insta:DgwSL3MSrNg": 472,
+  "url:instagram.com/p/DgwSL3MSrNg": 472,
+  "title:투다리신메뉴초성퀴즈이벤트": 472,
+  "insta:DgZOls8IF2-": 473,
+  "url:instagram.com/p/DgZOls8IF2-": 473,
+  "title:사람인2026나의하이라이트자랑대회": 473
  },
  "entries": [
+  {
+   "no": 473,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[사람인] 2026 나의 하이라이트 자랑 대회",
+   "prize": "하이라이트 지원금 30만원·올리브영 3만(10명)·투썸 스초생(25명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgZOls8IF2-/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@saramin_official 팔로우+좋아요+커리어 하이라이트 댓글(878→879)",
+   "keys": [
+    "insta:DgZOls8IF2-",
+    "url:instagram.com/p/DgZOls8IF2-",
+    "title:사람인2026나의하이라이트자랑대회"
+   ]
+  },
+  {
+   "no": 472,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[투다리] 신메뉴 초성 퀴즈 이벤트",
+   "prize": "배민 투다리 5만(3명)·3만(5명)·아크릴키링(20명)·김치우동 파우치(20명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgwSL3MSrNg/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "@tudari_official 정답 알곤이볶음 댓글(1193→1194)",
+   "keys": [
+    "insta:DgwSL3MSrNg",
+    "url:instagram.com/p/DgwSL3MSrNg",
+    "title:투다리신메뉴초성퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 471,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[질병관리청] 아프지마 전래동화 의좋은 형제 한랭질환 예방수칙 댓글",
+   "prize": "GS25 모바일상품권 5천원(20명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgXACDviGC0/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@koreadca 기존 팔로잉+예방수칙(음주 후 얇은 복장 금지·핫팩/모자) 댓글(1117→1118)",
+   "keys": [
+    "insta:DgXACDviGC0",
+    "url:instagram.com/p/DgXACDviGC0",
+    "title:질병관리청아프지마전래동화의좋은형제한랭질환"
+   ]
+  },
+  {
+   "no": 470,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[청와대 사랑채] 2026 연말 이벤트 최애 콘텐츠",
+   "prize": "총 30명 웨스틴 조선 런치/디너 코스·갓잔·동자석 후크",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DghOe0VkuqZ/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@sarangchae_fullofcolors 팔로우+좋아요+03번(찬란한 초대 수요공연) 이유 댓글(552→553)",
+   "keys": [
+    "insta:DghOe0VkuqZ",
+    "url:instagram.com/p/DghOe0VkuqZ",
+    "title:청와대사랑채2026연말이벤트최애콘텐츠"
+   ]
+  },
+  {
+   "no": 469,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[워킷안전화] 2026 연말 감사 이벤트",
+   "prize": "워킷안전화(10명)·올리브영 1만(10명)·메가커피 아메(50명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DghVC-Wynm5/",
+   "result": "대기",
+   "announcedAt": "2026-12-30",
+   "note": "@worket_official 팔로우+좋아요+현장 사연 댓글(409→410)",
+   "keys": [
+    "insta:DghVC-Wynm5",
+    "url:instagram.com/p/DghVC-Wynm5",
+    "title:워킷안전화2026연말감사이벤트"
+   ]
+  },
+  {
+   "no": 468,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[쉐보레] 2026 나만의 주행거리 댓글 이벤트",
+   "prize": "투썸플레이스 3만원 상품권(150명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgwC5kFj6Xg/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@chevroletkr 팔로우+주행거리 표현 댓글(1410→1411, @jubi0514 멘션)",
+   "keys": [
+    "insta:DgwC5kFj6Xg",
+    "url:instagram.com/p/DgwC5kFj6Xg",
+    "title:쉐보레2026나만의주행거리댓글이벤트"
+   ]
+  },
   {
    "no": 467,
    "appliedAt": "2026-12-13",
