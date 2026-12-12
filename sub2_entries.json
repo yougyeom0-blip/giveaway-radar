@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T13:30:00+09:00",
+ "generatedAt": "2026-12-12T13:05:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 2 장부",
- "count": 333,
+ "count": 336,
  "summary": {
-  "total": 333,
+  "total": 336,
   "won": 0,
   "lost": 0,
-  "wait": 333,
-  "withAnnounce": 182,
+  "wait": 336,
+  "withAnnounce": 185,
   "announcePassed": 0
  },
  "byKey": {
@@ -769,7 +769,16 @@
   "10살의산타소원댓글로싸이플렉스버거받자이벤트": 1,
   "insta:Dgg2X5nAQ2I": 1,
   "url:instagram.com/p/dgg2x5naq2i": 1,
-  "메리크리스마스hoho🎅다들산타배송로그보고댓글남겨줘": 1
+  "메리크리스마스hoho🎅다들산타배송로그보고댓글남겨줘": 1,
+  "insta:DgnIbbtE0dx": 1,
+  "url:www.instagram.com/p/dgnibbte0dx": 1,
+  "올해도수고한나에게한마디": 1,
+  "insta:Dgwxq40loJT": 1,
+  "url:www.instagram.com/p/dgwxq40lojt": 1,
+  "올해운동결산과새해운동다짐남기고치킨타자이벤트": 1,
+  "insta:DgwrkuEOqMz": 1,
+  "url:www.instagram.com/p/dgwrkueoqmz": 1,
+  "2026년가장기억에남는순간댓글": 1
  },
  "entries": [
   {
@@ -6537,6 +6546,60 @@
     "insta:Dgg2X5nAQ2I",
     "url:instagram.com/p/dgg2x5naq2i",
     "메리크리스마스hoho🎅다들산타배송로그보고댓글남겨줘"
+   ]
+  },
+  {
+   "no": 334,
+   "appliedAt": "2026-12-12",
+   "title": "올해도 수고한 나에게 한마디",
+   "prize": "1등(5명): 현대백화점 상품권·배달의민족 상품권·올리브영 상품권 중 1종(각 5만원권) 특별상(25명): 아이엠에그 액란 키트",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgnIbbtE0dx/",
+   "result": "대기",
+   "announcedAt": "2026-12-31",
+   "note": "@iam_egg 팔로우+올해 수고한 나에게 한마디 댓글 게시(1443→1444) 2026-12-12",
+   "keys": [
+    "insta:DgnIbbtE0dx",
+    "url:www.instagram.com/p/dgnibbte0dx",
+    "올해도수고한나에게한마디"
+   ]
+  },
+  {
+   "no": 335,
+   "appliedAt": "2026-12-12",
+   "title": "올해 운동결산과 새해 운동다짐 남기고 치킨 타자 이벤트",
+   "prize": "상품권 치킨 교환권 (40명)",
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgwxq40loJT",
+   "result": "대기",
+   "announcedAt": "2026-12-29",
+   "note": "@olpark_sc 팔로우+2026 운동결산·2027 다짐 댓글 게시(634→635) 2026-12-12",
+   "keys": [
+    "insta:Dgwxq40loJT",
+    "url:www.instagram.com/p/dgwxq40lojt",
+    "올해운동결산과새해운동다짐남기고치킨타자이벤트"
+   ]
+  },
+  {
+   "no": 336,
+   "appliedAt": "2026-12-12",
+   "title": "2026년 가장 기억에 남는 순간 댓글",
+   "prize": "케이크 기프티콘(5인)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgwrkuEOqMz/",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "@hansae_fashionworldwide 팔로우+좋아요+기억에 남는 순간 댓글 게시(328→329) 2026-12-12",
+   "keys": [
+    "insta:DgwrkuEOqMz",
+    "url:www.instagram.com/p/dgwrkueoqmz",
+    "2026년가장기억에남는순간댓글"
    ]
   }
  ]
