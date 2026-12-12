@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T12:00:00+09:00",
+ "generatedAt": "2026-12-12T12:45:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부",
- "count": 75,
+ "count": 84,
  "summary": {
-  "total": 75,
+  "total": 84,
   "won": 0,
   "lost": 0,
-  "wait": 75,
-  "withAnnounce": 16,
+  "wait": 84,
+  "withAnnounce": 25,
   "announcePassed": 0
  },
  "byKey": {
@@ -635,6 +635,70 @@
   "insta:DgoMuYMmV4k": {
    "result": "대기",
    "announcedAt": "2026-12-16"
+  },
+  "insta:DdQVPuKvHxb": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "nform:7yjL4b302SY": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:DgeQ8u2j6dX": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "nform:ERCNFlitoyR": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:DgwAPCcj18A": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "gform:1FAIpQLSd0YJEF2JgN-pDFwlbwKf7am40NmlIlpJymt89jIKYZLBTfuw": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "insta:DgwB4aTE2pI": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "gform:1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "insta:DgyVB3xzuVE": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "insta:DgwC5kFj6Xg": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "insta:Dgt4pvzjzR9": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "nform:IthhlrWOaVg": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "insta:DgtRPiruwiL": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "nform:6cAlSQB7P9E": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "insta:DgXCaNQE4nB": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "nform:E9WZ4GYvUh1": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
   }
  },
  "entries": [
@@ -1920,6 +1984,157 @@
    "keys": [
     "nform:ElugCUTMKRW",
     "insta:DgoMuYMmV4k"
+   ]
+  },
+  {
+   "no": 76,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "[키움증권] 인스타그램 빈칸 퀴즈 이벤트",
+   "prize": "BBQ 황금올리브 치킨 (300명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "url": "https://www.instagram.com/p/DdQVPuKvHxb/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "키움증권 인스타 팔로우·좋아요·빈칸 정답('키움증권') 댓글 작성 후 프로필 링크 네이버폼(성함·연락처) 제출, '답변이 제출되었습니다' 확인",
+   "keys": [
+    "insta:DdQVPuKvHxb",
+    "nform:7yjL4b302SY"
+   ]
+  },
+  {
+   "no": 77,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "국립광주과학관 '산타에게 소원을 빌어봐' 댓글 이벤트",
+   "prize": "투썸플레이스 생블루베리 요거트 생크림 10명·배달의민족 1만원권 50명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "url": "https://www.instagram.com/p/DgeQ8u2j6dX/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "국립광주과학관 인스타 팔로우·소원 댓글 작성 후 댓글·팔로우 인증 화면 2장 첨부해 네이버폼 제출, '답변이 제출되었습니다' 확인",
+   "keys": [
+    "insta:DgeQ8u2j6dX",
+    "nform:ERCNFlitoyR"
+   ]
+  },
+  {
+   "no": 78,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "공주시 SNS 이벤트 2026년 올해도 수고했어",
+   "prize": "투썸플레이스 떠먹는 화이트 스초생 (200명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "23:59",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd0YJEF2JgN-pDFwlbwKf7am40NmlIlpJymt89jIKYZLBTfuw/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "공주시 인스타 팔로우·연말 감사 댓글(친구 태그) 작성 후 팔로우 인증 캡처와 참여 채널을 구글폼에 제출, '응답이 기록되었습니다' 확인",
+   "keys": [
+    "insta:DgwAPCcj18A",
+    "gform:1FAIpQLSd0YJEF2JgN-pDFwlbwKf7am40NmlIlpJymt89jIKYZLBTfuw"
+   ]
+  },
+  {
+   "no": 79,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "2026년도 사학연금 홍보성과측정 종합 설문조사",
+   "prize": "기프티콘 (300명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "23:59",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "사학연금 인스타 이벤트 게시물의 구글폼 설문(6페이지) 전 문항 응답·제출 완료, '응답이 기록되었습니다' 확인",
+   "keys": [
+    "insta:DgwB4aTE2pI",
+    "gform:1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ"
+   ]
+  },
+  {
+   "no": 80,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "멕시카나 치킨 투표 이벤트(인스타 팔로우+댓글)",
+   "prize": "투표 1위 치킨 e쿠폰 (100명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgyVB3xzuVE/",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "멕시카나 인스타 팔로우·좋아요·치토스 치킨 투표 댓글 작성(별도 폼 없음)",
+   "keys": [
+    "insta:DgyVB3xzuVE"
+   ]
+  },
+  {
+   "no": 81,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "쉐보레 '올해의 주행거리' 댓글 이벤트",
+   "prize": "투썸플레이스 3만원 상품권 (150명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgwC5kFj6Xg/",
+   "result": "대기",
+   "announcedAt": "2026-12-31",
+   "note": "쉐보레 인스타 팔로우·좋아요·주행거리 댓글(친구 태그) 작성(별도 폼 없음)",
+   "keys": [
+    "insta:DgwC5kFj6Xg"
+   ]
+  },
+  {
+   "no": 82,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "한국식품안전관리인증원 SNS 2만명 돌파 축하 댓글 이벤트",
+   "prize": "컴포즈커피 아메리카노 (120명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgt4pvzjzR9/",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "인증원 인스타 팔로우·축하 댓글 작성 후 팔로우·댓글 캡처 2장과 인적사항을 네이버폼에 제출, '답변이 제출되었습니다' 확인",
+   "keys": [
+    "insta:Dgt4pvzjzR9",
+    "nform:IthhlrWOaVg"
+   ]
+  },
+  {
+   "no": 83,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "한국은행 BOK QUIZ 국제금융 통계 퀴즈",
+   "prize": "컴포즈커피 아이스 아메리카노 (100명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgtRPiruwiL/",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "한국은행 인스타 팔로우·정답('국제투자대조표') 댓글 작성 후 팔로우·댓글 캡처와 인적사항을 네이버폼에 제출, '답변이 제출되었습니다' 확인",
+   "keys": [
+    "insta:DgtRPiruwiL",
+    "nform:6cAlSQB7P9E"
+   ]
+  },
+  {
+   "no": 84,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "MBC〈셰프의 DNA〉남원 편 더블 이벤트",
+   "prize": "네이버페이 포인트 2만원 모바일쿠폰 (100명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "23:30",
+   "url": "https://www.instagram.com/p/DgXCaNQE4nB/",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "남원시 인스타 팔로우·좋아요·'반반' 아닌 맛/멋 추천 댓글 작성 후 댓글·팔로우 캡처와 인적사항을 네이버폼에 제출, '답변이 제출되었습니다' 확인",
+   "keys": [
+    "insta:DgXCaNQE4nB",
+    "nform:E9WZ4GYvUh1"
    ]
   }
  ]
