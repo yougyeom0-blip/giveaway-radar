@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T15:35:00+09:00",
+ "generatedAt": "2026-12-12T16:05:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부 202",
- "count": 213,
+ "count": 214,
  "summary": {
-  "total": 213,
+  "total": 214,
   "won": 0,
   "lost": 0,
-  "wait": 213,
-  "withAnnounce": 116,
+  "wait": 214,
+  "withAnnounce": 117,
   "announcePassed": 0
  },
  "byKey": {
@@ -411,7 +411,8 @@
   "gform:1FAIpQLSfD3EB3mo6olfvrqF_dnPic4mGRcDL8we3R9k7vTHNbhvwNmA": 1,
   "naverform:1zoq55zrvGV": 1,
   "naverform:LHr6TKmacam": 1,
-  "naverform:Bk9LZClM5EE": 1
+  "naverform:Bk9LZClM5EE": 1,
+  "gform:1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q": 1
  },
  "entries": [
   {
@@ -3935,6 +3936,22 @@
    "note": "22문항(성별·나이 35~39·진주시·회사원·SNS 2~3시간·채널 구독·만족도 5점·주관식 3개) 제출 완료, '답변이 제출되었습니다' 확인",
    "keys": [
     "naverform:Bk9LZClM5EE"
+   ]
+  },
+  {
+   "no": 214,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "2026년도 부산항 10대 성과 대국민 투표",
+   "prize": "커피 기프티콘 (100명 무작위 추첨)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "10대 성과 15개 후보 중 3개(물동량 기록·AI 물류서비스·북항재개발) 선정 투표 + 휴대폰번호 제출 완료, '응답이 기록되었습니다' 확인",
+   "keys": [
+    "gform:1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q"
    ]
   }
  ]
