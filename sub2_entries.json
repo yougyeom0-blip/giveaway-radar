@@ -8,14 +8,14 @@
   "won": 0,
   "lost": 0,
   "wait": 447,
-  "withAnnounce": 276,
+  "withAnnounce": 275,
   "announcePassed": 0
  },
  "byKey": {
   "url:surveyl.ink/answers/W7wjBw": 1,
   "title:김해시민 민생회복지원금 시민 만족도 설문": 1,
-  "url:koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/7": 74,
-  "title:장애통계데이터포털 이용자 만족도 및 의견 조사": 74,
+  "url:koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/7": 2,
+  "title:장애통계데이터포털 이용자 만족도 및 의견 조사": 2,
   "gform:1FAIpQLSd3CkHAF15cXCJpJHoiZnv_5OtU9_x4gH2U2SEu5aIR3cnFTg": 3,
   "title:K-SIGHT 수출 공급망 지도 오픈 이벤트": 3,
   "naverform:I3sSDaSrDyj": 4,
@@ -26,7 +26,7 @@
   "title:2026년 한국장애인개발원 인지도 설문조사 이벤트": 6,
   "naverform:F4WAPuqiNFq": 7,
   "title:2026년 2차 한국원자력환경공단 누리집 만족도 조사": 7,
-  "gform:1FAIpQLSf59nsrwS3zM0jsOS3yC0nv_NlesOIm7UyyBeDVFW0MRqehCQ": 189,
+  "gform:1FAIpQLSf59nsrwS3zM0jsOS3yC0nv_NlesOIm7UyyBeDVFW0MRqehCQ": 8,
   "title:2026 위원회 SNS 활동 만족도 조사": 8,
   "url:beyondapartment.kr/events/xi-292": 9,
   "title:미래의 나의 일상을 부탁해": 9,
@@ -58,7 +58,7 @@
   "title:수원문화재단 SNS 만족도조사": 22,
   "url:srv.sthp.kr/survey/20260453": 23,
   "title:인천항만공사 홈페이지 이용자 만족도 조사": 23,
-  "url:forms.gle/dHzG9Rn2CEpEG6dP7": 175,
+  "url:forms.gle/dHzG9Rn2CEpEG6dP7": 24,
   "title:파주출판문화정보산업단지 기본계획 수립 및 타당성조사 설문조사": 24,
   "url:koddi.or.kr/stat/html/user/nosr/evnt/notySrvcEvntDtl.do": 25,
   "title:11월 장애통계데이터포털 방문자 참여 이벤트": 25,
@@ -66,7 +66,7 @@
   "title:내 마음속 앵커 U 영상 PICK! 이벤트": 26,
   "gform:1FAIpQLSfbqPw9XJlOhpXXNoKs_ejgzqM82G3aee7FycG3wtXwU1_v0w": 27,
   "title:제24회 대한민국창작만화공모전 수상작 트레일러 응원댓글 이벤트": 27,
-  "naverform:2PdPV8BnFQs": 87,
+  "naverform:2PdPV8BnFQs": 28,
   "title:2027년 울산 북구 주민 건강요구도 설문조사": 28,
   "youtube:rLfB9GEWLJw": 29,
   "title:HSAD 구독하고 댓글로 네이버페이 받자 이벤트!!": 29,
@@ -150,9 +150,9 @@
   "title:[제주인놀다] 만족도 설문하고 선착순 CU 5천원권 챙기자": 68,
   "gform:1FAIpQLSeDl_hIC9DCHxzFqlGv19vJM89mvcWLiQ96UTYsRHRW3eQw6g": 69,
   "title:연구개발특구 옥외광고 만족도 조사 이벤트": 69,
-  "gform:1FAIpQLSeEYrrZ_2rwYu4po2arQzzebjNNelo8KTmN0jok4DdItQEhtg": 136,
+  "gform:1FAIpQLSeEYrrZ_2rwYu4po2arQzzebjNNelo8KTmN0jok4DdItQEhtg": 70,
   "title:파주출판문화정보산업단지 기본계획 수립 및 타당성조사 설문": 70,
-  "gform:1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg": 176,
+  "gform:1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg": 71,
   "title:한국잡월드 누리집 이용 만족도 조사": 71,
   "naverform:HrPu3fyxJx1": 72,
   "url:tfood.go.kr/tfweb/ncs/ncs104View.do": 72,
@@ -164,7 +164,7 @@
   "title:배우 한선화와 함께한 KSPO 신규 TV 광고 퀴즈 이벤트": 75,
   "gform:1FAIpQLSc7ycD1Yb1zHnl5GuYbiW6KVL06mAX2SVZ4D70yUKJUD-80Gw": 76,
   "title:강화군 관광 SNS 만족도 조사하고 아박 받자 이벤트!!": 76,
-  "gform:1FAIpQLSey63M2_WK3xpYy2INSADiB_aOueyCAXp6qQP0hLRZK7AB-jA": 127,
+  "gform:1FAIpQLSey63M2_WK3xpYy2INSADiB_aOueyCAXp6qQP0hLRZK7AB-jA": 77,
   "youtube:7e-HXmHBRrM": 77,
   "title:영천시 공식 유튜브 초성 퀴즈 이벤트": 77,
   "naverform:DiTjCMpRdfK": 78,
@@ -188,13 +188,13 @@
   "url:form.naver.com/response/22WvoQk3zt6": 84,
   "title:부천시2027년신년화두사자성어설문조사": 84,
   "naverform:70X87Gtiutk": 85,
-  "url:form.naver.com/response/70X87Gtiutk": 197,
+  "url:form.naver.com/response/70X87Gtiutk": 85,
   "title:2026년양산시시설관리공단홍보만족도조사실시": 85,
   "naverform:9pzLvWzoTK9": 86,
   "url:form.naver.com/response/9pzLvWzoTK9": 86,
   "title:2026년도계양구공식SNS만족도조사": 86,
-  "url:form.naver.com/response/2PdPV8BnFQs": 196,
-  "title:2027년통합건강증진사업계획수립을위한주민건강요구도설문조사": 196,
+  "url:form.naver.com/response/2PdPV8BnFQs": 87,
+  "title:2027년통합건강증진사업계획수립을위한주민건강요구도설문조사": 87,
   "naverform:DgLCmTAuklw": 88,
   "url:form.naver.com/response/DgLCmTAuklw": 88,
   "title:새로워진KT플라자숨은정답을찾아보세요": 88,
@@ -235,7 +235,7 @@
   "naverform:GwU6sGLussh": 103,
   "url:form.naver.com/response/GwU6sGLussh": 103,
   "title:대전동구sns만족도조사이벤트": 103,
-  "gform:1FAIpQLScymP474Mewh2QPIGJerLE5OsRhD6fYbAzqVHb9S65ccHvEmg": 194,
+  "gform:1FAIpQLScymP474Mewh2QPIGJerLE5OsRhD6fYbAzqVHb9S65ccHvEmg": 104,
   "title:2026한국교통안전공단sns만족도조사이벤트": 104,
   "naverform:HIEL5ludKJ0": 105,
   "url:form.naver.com/response/HIEL5ludKJ0": 105,
@@ -343,7 +343,7 @@
   "title:부동산테크 리뉴얼 오픈 이벤트 (시세 퀴즈)": 153,
   "gform:1FAIpQLSflLZvX-zXHQs82d3N-oK6VuMgBxwcaDO9LFK77fenVpWHbWA": 154,
   "title:(대국민) 건설현장 워크웨어(작업복) 이미지 및 선호도 설문조사": 154,
-  "url:daegu.go.kr/front/quiz/responseQuiz.do?round=382": 219,
+  "url:daegu.go.kr/front/quiz/responseQuiz.do?round=382": 155,
   "title:대구광역시 금주의 퀴즈 제382회": 155,
   "naverform:LHr6TKmacam": 156,
   "title:2026 괴산군 SNS를 빛낸 최고의 콘텐츠를 뽑아라!": 156,
@@ -1016,46 +1016,24 @@
   "insta:DgrhlmAoZFo": 415,
   "url:www.instagram.com/p/dgrhlmaozfo": 415,
   "title:아웃백여의도IFC몰점SPECIALGOODS": 415,
-  "gform:Gxx5YJZ2kZ6cgCncA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:forms.gle/Gxx5YJZ2kZ6cgCncA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:[사이언스올]2026사이언스올새해인사말어드벤트EVENT": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:D1AUxGjLdeP": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:form.naver.com/response/D1AUxGjLdeP": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:청소년활동온라인참여이벤트(12월)": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:yangcheon.go.kr/site/yangcheon/ex/poll/PollListF.do": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "ytpost:UgkxOoZ3XXPJuJ7EEVm5sfmmHoQndys9giIh": {
-   "result": "대기",
-   "announcedAt": "2026-12-18"
-  },
-  "url:youtube.com/post/UgkxOoZ3XXPJuJ7EEVm5sfmmHoQndys9giIh": {
-   "result": "대기",
-   "announcedAt": "2026-12-18"
-  },
-  "title:웹툰수상작응원댓글남기고커피쿠폰받자이벤트": {
-   "result": "대기",
-   "announcedAt": "2026-12-18"
-  },
+  "gform:Gxx5YJZ2kZ6cgCncA": 416,
+  "url:forms.gle/Gxx5YJZ2kZ6cgCncA": 416,
+  "title:[사이언스올]2026사이언스올새해인사말어드벤트EVENT": 416,
+  "naverform:D1AUxGjLdeP": 417,
+  "url:form.naver.com/response/D1AUxGjLdeP": 417,
+  "title:청소년활동온라인참여이벤트(12월)": 417,
+  "url:yangcheon.go.kr/site/yangcheon/ex/poll/PollListF.do": 418,
+  "ytpost:UgkxOoZ3XXPJuJ7EEVm5sfmmHoQndys9giIh": 419,
+  "url:youtube.com/post/UgkxOoZ3XXPJuJ7EEVm5sfmmHoQndys9giIh": 419,
+  "title:웹툰수상작응원댓글남기고커피쿠폰받자이벤트": 419,
+  "url:docs.google.com/forms/d/e/1FAIpQLSenj3tv6ST9xGaSvSRsT2aM8CppUUsBK3bExwdVxkxuGcZ1yw/viewform": 420,
+  "title:한국교직원공제회 유튜브 정주행 이벤트": 420,
+  "url:docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform": 421,
+  "title:국회방송 ⌜연말 감사 댓글 이벤트⌟": 421,
+  "url:docs.google.com/forms/d/e/1FAIpQLSdMVJjlp_LhDM9YZ2QwlV8ZTEezyU-qUX2Eek6PlbqhJ-7nsA/viewform": 422,
+  "title:2026 네이버웹툰 고등최강자전 수상작 공개 댓글 이벤트": 422,
+  "url:docs.google.com/forms/d/e/1FAIpQLSc9ZUU_oybEpyjd9piolJzAEGS6Vpkz4jyxYz8ckgGVm1-hEQ/viewform": 423,
+  "title:경북교육청 12월 감사 메시지 댓글 이벤트": 423,
   "gform:1FAIpQLSd4QqOP6kZAEKI_tKUwgZHywtkIpprrbYY1tU9H-Dc7XLrTbg": 424,
   "url:https://docs.google.com/forms/d/e/1faipqlsd4qqop6kzaeki_tkuwgzhywtkipprrbyy1tu9h-dc7xlrtbg/viewform": 424,
   "title:용산구1인가구지원센터2026년1인가구요구도조사": 424,
@@ -1094,7 +1072,19 @@
   "title:미차bro무한높이확장가능한폴딩카트빈슨메시프폴딩카트상세리뷰구독자이벤트": 440,
   "url:https://www.youtube.com/watch?v=b-hbzxid2ha": 440,
   "title:하이원리조트event강원fc따라캄보디아까지프놈펜에울려퍼진원정응원": 441,
-  "url:https://www.youtube.com/watch?v=asvgqngy9wg": 441
+  "url:https://www.youtube.com/watch?v=asvgqngy9wg": 441,
+  "url:www.youtube.com/watch?v=T8cAWwYCsgM": 442,
+  "title:deemd딤디혼자사는강한여자의일주일김장김치수육삶고무밥만들기책선물이벤트": 442,
+  "url:www.youtube.com/watch?v=UBTrXzBIU64": 443,
+  "title:youmji염지2026총결산코덕20년차최애템염지x리오셀라기대평이벤트": 443,
+  "url:www.youtube.com/watch?v=cYcTl7vpbZ4": 444,
+  "title:딘라알읽고온김에ep23신수수께끼풀이는저녁식사후에댓글이벤트": 444,
+  "url:www.youtube.com/watch?v=yZihVwCfrE4": 445,
+  "title:인벤2026인벤게임어워드구독자이벤트당신이직접선정하는올해의게임": 445,
+  "url:www.youtube.com/post/UgkxQ_GzmUxQfdXMWPZExjfdaY2cZpYd-2aL": 446,
+  "title:한국건강가정진흥원한가원유튜브구독하고연말선물받아가세요커뮤니티게시물": 446,
+  "url:www.youtube.com/watch?v=lhWfhFPvHa4": 447,
+  "title:링케겨울선물5종세트증정구독자이벤트event": 447
  },
  "entries": [
   {
@@ -8798,8 +8788,8 @@
    "platform": "유튜브",
    "url": "https://www.youtube.com/watch?v=T8cAWwYCsgM",
    "result": "대기",
-   "announcedAt": "2026-12-15",
-   "note": "구독+좋아요+댓글 게시(@gamethreesang). 고정댓글 안내대로 응모폼 forms.gle/d1TDr8QAztjhe4Y26 제출 필요",
+   "announcedAt": "",
+   "note": "구독+좋아요+댓글 게시(@gamethreesang). 고정댓글 안내대로 응모폼 forms.gle/d1TDr8QAztjhe4Y26 제출 필요. 발표일 미기재(채널 커뮤니티 공지 확인 필요)",
    "keys": [
     "url:www.youtube.com/watch?v=T8cAWwYCsgM",
     "title:deemd딤디혼자사는강한여자의일주일김장김치수육삶고무밥만들기책선물이벤트"
