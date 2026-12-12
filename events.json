@@ -1,6 +1,6 @@
 {
  "site": "경품 레이더",
- "generatedAt": "2026-12-12T10:51:39+09:00",
+ "generatedAt": "2026-12-12T11:06:29+09:00",
  "today": "2026-12-12",
  "count": 881,
  "mode": "external",
@@ -12,7 +12,7 @@
    "count": 225,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T10:51:37+09:00",
+   "fetchedAt": "2026-12-12T11:06:27+09:00",
    "mergedCount": 110
   },
   {
@@ -22,7 +22,7 @@
    "count": 50,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T10:51:37+09:00",
+   "fetchedAt": "2026-12-12T11:06:27+09:00",
    "mergedCount": 37
   },
   {
@@ -32,7 +32,7 @@
    "count": 102,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T10:51:37+09:00",
+   "fetchedAt": "2026-12-12T11:06:27+09:00",
    "mergedCount": 74
   },
   {
@@ -42,7 +42,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://moapick24.com/llms-full.txt: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-12T10:51:37+09:00",
+   "fetchedAt": "2026-12-12T11:06:27+09:00",
    "mergedCount": 0
   },
   {
@@ -52,7 +52,7 @@
    "count": 156,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T10:51:37+09:00",
+   "fetchedAt": "2026-12-12T11:06:27+09:00",
    "mergedCount": 141
   },
   {
@@ -62,7 +62,7 @@
    "count": 0,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T10:51:37+09:00",
+   "fetchedAt": "2026-12-12T11:06:27+09:00",
    "mergedCount": 0
   },
   {
@@ -72,7 +72,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://zzalzzalboard.xyz/api/events: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-12T10:51:37+09:00",
+   "fetchedAt": "2026-12-12T11:06:27+09:00",
    "mergedCount": 0
   },
   {
@@ -82,7 +82,7 @@
    "count": 128,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T10:51:37+09:00",
+   "fetchedAt": "2026-12-12T11:06:27+09:00",
    "mergedCount": 100
   },
   {
@@ -92,7 +92,7 @@
    "count": 12,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T10:51:37+09:00",
+   "fetchedAt": "2026-12-12T11:06:27+09:00",
    "mergedCount": 10
   },
   {
@@ -102,7 +102,7 @@
    "count": 104,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T10:51:37+09:00",
+   "fetchedAt": "2026-12-12T11:06:27+09:00",
    "mergedCount": 94
   },
   {
@@ -112,7 +112,7 @@
    "count": 271,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T10:51:37+09:00",
+   "fetchedAt": "2026-12-12T11:06:27+09:00",
    "mergedCount": 224
   },
   {
@@ -122,7 +122,7 @@
    "count": 48,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T10:51:37+09:00",
+   "fetchedAt": "2026-12-12T11:06:27+09:00",
    "mergedCount": 48
   },
   {
@@ -132,7 +132,7 @@
    "count": 30,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T10:51:37+09:00",
+   "fetchedAt": "2026-12-12T11:06:27+09:00",
    "mergedCount": 26
   },
   {
@@ -142,7 +142,7 @@
    "count": 22,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T10:51:37+09:00",
+   "fetchedAt": "2026-12-12T11:06:27+09:00",
    "mergedCount": 22
   },
   {
@@ -152,7 +152,7 @@
    "count": 32,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T10:51:37+09:00",
+   "fetchedAt": "2026-12-12T11:06:27+09:00",
    "mergedCount": 32
   },
   {
@@ -162,7 +162,7 @@
    "count": 24,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T10:51:37+09:00",
+   "fetchedAt": "2026-12-12T11:06:27+09:00",
    "mergedCount": 23
   },
   {
@@ -172,15 +172,15 @@
    "count": 83,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-12T10:51:37+09:00",
+   "fetchedAt": "2026-12-12T11:06:27+09:00",
    "mergedCount": 81
   }
  ],
  "counts": {
   "conditions": {
-   "direct": 327,
+   "direct": 326,
    "login": 58,
-   "sns": 476,
+   "sns": 477,
    "identity": 9,
    "app": 4,
    "purchase": 7
@@ -7966,8 +7966,8 @@
    "agentForbidden": false
   },
   {
-   "id": "3539823a21",
-   "key": "url:accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fdocs.google.com%2Fforms%2Fd%2Fe%2F1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA%2Fviewform&dsh=S-1423285547%3A1797040185617702&flowEntry=ServiceLogin&flowName=WebLiteSignIn&followup=https%3A%2F%2Fdocs.google.com%2Fforms%2Fd%2Fe%2F1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA%2Fviewform&ltmpl=forms&osid=1&passive=1209600&service=wise",
+   "id": "5bfe09abfd",
+   "key": "url:accounts.google.com/v3/signin/identifier?continue=https%3A%2F%2Fdocs.google.com%2Fforms%2Fd%2Fe%2F1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA%2Fviewform&dsh=S755138242%3A1797041076104483&flowEntry=ServiceLogin&flowName=WebLiteSignIn&followup=https%3A%2F%2Fdocs.google.com%2Fforms%2Fd%2Fe%2F1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA%2Fviewform&ltmpl=forms&osid=1&passive=1209600&service=wise",
    "title": "국회방송 ⌜연말 감사 댓글 이벤트⌟ 🎄",
    "host": "국회방송",
    "category": "comment",
@@ -7994,7 +7994,7 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform&followup=https://docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform&ltmpl=forms&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1423285547:1797040185617702",
+   "entryUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform&followup=https://docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform&ltmpl=forms&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S755138242:1797041076104483",
    "entryLabel": "바로 응모",
    "sources": [
     "ssalmeok"
@@ -18323,13 +18323,13 @@
    "winners": null,
    "deadline": "2026-12-16",
    "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
    "platform": "own_site",
    "platformLabel": "자체사이트",
    "requires": {
     "login": false,
-    "sns": false,
+    "sns": true,
     "identity": false,
     "app": false,
     "captcha": false,
@@ -40899,7 +40899,7 @@
   {
    "id": "92c58baa3a",
    "key": "url:all-con.co.kr/view/contest/546033",
-   "title": "2027 WAKEONE the LAND NO - LIMIT 웨이크원 공개 오디션 N",
+   "title": "2027 WAKEONE the LAND NO - LIMIT 웨이크원 공개 오디션",
    "host": "웨이크원(WAKEONE…",
    "category": "contest",
    "categoryLabel": "공모전",
