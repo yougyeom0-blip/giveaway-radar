@@ -1,12 +1,11 @@
 {
- "generatedAt": "2026-12-12T08:25:58+09:00",
+ "generatedAt": "2026-12-12T10:51:38+09:00",
  "note": "경품응모_장부.csv 와 폼 ID/URL·제목이 일치하는 건. 프론트에서 '봇 응모됨' 배지로 표시한다.",
  "keys": [
   "gform:1FAIpQLSc7ycD1Yb1zHnl5GuYbiW6KVL06mAX2SVZ4D70yUKJUD-80Gw",
   "gform:1FAIpQLSc7zc8gH2QgrcMS0ZZ9d5IQL-J7wdmTzdIjgbBr-JVIXPq7vg",
   "gform:1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ",
   "gform:1FAIpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q",
-  "gform:1FAIpQLScLztr4URwK2rsCo-l7n1FreX-KGXjp5kkZ9JuEHxq1Vy3gUg",
   "gform:1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA",
   "gform:1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ",
   "gform:1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA",
@@ -85,6 +84,7 @@
   "url:happyedu.moe.go.kr/happy/bbs/selectBoardList.do?bbsId=BBSMSTR_000000005200",
   "url:icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=80",
   "url:mvoting.seoul.go.kr/mvoting/voting/hotissue/selectHotissue.do?vote_no=99947",
+  "url:nabo.go.kr/board/file/down.do?fid=33319749",
   "url:nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
   "url:onlinepage.co.kr/2026_gknu_medical/",
   "url:reb.or.kr/r-one/portal/etc/event01/insertBulletinPage.do",

@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-12T08:25:58+09:00",
+ "generatedAt": "2026-12-12T10:51:39+09:00",
  "today": "2026-12-12",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 361,
+ "count": 362,
  "summary": {
-  "total": 361,
+  "total": 362,
   "won": 1,
   "lost": 8,
-  "wait": 352,
+  "wait": 353,
   "withAnnounce": 104,
   "announcePassed": 28
  },
@@ -852,6 +852,23 @@
   }
  },
  "entries": [
+  {
+   "no": 362,
+   "appliedAt": "2026-12-12",
+   "platform": "국회예산정책처",
+   "title": "예산춘추 84호 독자 퀴즈 (재정퀴즈·초성퀴즈)",
+   "prize": "문화상품권 3만원권",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://nabo.go.kr/board/file/down.do?fid=33319749",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "이메일 접수(***@***) — 재정퀴즈 ①10조원 이상 ②6,000억원 ③2.7% · 초성퀴즈 세계잉여금 · 응모자/***-****-**** → Gmail 발송 완료(10:49, messageId 1a267f08036dba8c) · 문의 ***-****-****",
+   "keys": [
+    "url:nabo.go.kr/board/file/down.do?fid=33319749",
+    "title:예산춘추84호독자퀴즈"
+   ]
+  },
   {
    "no": 361,
    "appliedAt": "2026-12-12",
