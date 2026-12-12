@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-12T17:06:00+09:00",
+ "generatedAt": "2026-12-12T17:15:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부 228",
- "count": 255,
+ "count": 265,
  "summary": {
   "total": 255,
   "won": 0,
@@ -4595,6 +4595,168 @@
    "note": "신규 팔로우 + '참여완료' 댓글(친구 2명 태그) 게시 → 프로필 링크트리 폼(forms.gle/cuS8XASgUAn7BaRYA) 팔로우 '유'·인스타ID·성함·연락처·주소·우편번호·동의 제출('응답이 기록되었습니다')",
    "keys": [
     "insta:Dgv3f6nHzmO"
+   ]
+  },
+  {
+   "no": 256,
+   "appliedAt": "2026-12-12",
+   "platform": "유튜브",
+   "title": "[COWAY] 코웨이 연말 이벤트",
+   "prize": "노블 공기청정기 플러스(1명)·CGV 영화관람권 1인2매(50명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=fG1Xx87NFkM",
+   "announcedAt": "",
+   "result": "대기",
+   "note": "댓글 게시 완료 상태(@가가후). 이번에 코웨이 채널 실제 구독 처리(기존 기록과 달리 미구독이었음) 후 구독중 화면 캡처로 연결 구글폼 제출('응답이 기록되었습니다')",
+   "keys": [
+    "youtube:fG1Xx87NFkM"
+   ]
+  },
+  {
+   "no": 257,
+   "appliedAt": "2026-12-12",
+   "platform": "유튜브",
+   "title": "[원광대병원tv] 2027 건강기원 희망트리 소원 이벤트",
+   "prize": "1만원 상당 커피 기프티콘(50명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=pOHrSo6qHqQ",
+   "announcedAt": "2026-12-16",
+   "result": "대기",
+   "note": "채널 구독(이번에 실제 구독)·좋아요·새해 소망 댓글 게시(@가가후)",
+   "keys": [
+    "youtube:pOHrSo6qHqQ"
+   ]
+  },
+  {
+   "no": 258,
+   "appliedAt": "2026-12-12",
+   "platform": "유튜브",
+   "title": "현대모비스 모비템 12월 영상 댓글 이벤트",
+   "prize": "네이버페이 1만원권(10명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=eyBMer5CncU",
+   "announcedAt": "2027-01-08",
+   "result": "대기",
+   "note": "모비템 채널 구독·좋아요·시청소감 댓글 게시(@가가후)",
+   "keys": [
+    "youtube:eyBMer5CncU"
+   ]
+  },
+  {
+   "no": 259,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "부평것들 유튜브 구독·응원 댓글 이벤트",
+   "prize": "네페 2만원(10명)·1만원(20명)·투썸 아이스아메리카노R(60명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdv4lQdy8oG8yG-vuWF4fk31CH6qLUVD8LUVFgVdosA3YqXag/viewform",
+   "announcedAt": "2026-12-23",
+   "result": "대기",
+   "note": "부평것들 채널 구독·좋아요·응원 댓글 게시(@가가후) 후 구독+댓글 캡처 첨부해 폼 제출('응답이 기록되었습니다')",
+   "keys": [
+    "gform:1FAIpQLSdv4lQdy8oG8yG-vuWF4fk31CH6qLUVD8LUVFgVdosA3YqXag"
+   ]
+  },
+  {
+   "no": 260,
+   "appliedAt": "2026-12-12",
+   "platform": "유튜브",
+   "title": "IBK기업은행 가장 좋아하는 김치 남기고 아메리카노 이벤트",
+   "prize": "메가MGC커피 아메리카노(10명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=7N-Y9rr2R-Q",
+   "announcedAt": "2026-12-21",
+   "result": "대기",
+   "note": "IBK 채널 구독·좋아요·좋아하는 김치 댓글 게시(@가가후)",
+   "keys": [
+    "youtube:7N-Y9rr2R-Q"
+   ]
+  },
+  {
+   "no": 261,
+   "appliedAt": "2026-12-12",
+   "platform": "유튜브",
+   "title": "서울우리소리박물관 뮤직비디오 최애 장면 이벤트",
+   "prize": "치킨 상품권(30명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=sjOfsKna_VQ",
+   "announcedAt": "2026-12-25",
+   "result": "대기",
+   "note": "채널 구독·좋아요·최애 장면 댓글 게시(@가가후)",
+   "keys": [
+    "youtube:sjOfsKna_VQ"
+   ]
+  },
+  {
+   "no": 262,
+   "appliedAt": "2026-12-12",
+   "platform": "유튜브",
+   "title": "[포스코이앤씨TV] 광양 파노라마 워크 구독자 이벤트",
+   "prize": "투썸 스초생 케이크(3명)·아메리카노R(50명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=cTHknzBH6Jg",
+   "announcedAt": "",
+   "result": "대기",
+   "note": "포스코이앤씨TV 구독·좋아요·감상 댓글 게시(@가가후)",
+   "keys": [
+    "youtube:cTHknzBH6Jg"
+   ]
+  },
+  {
+   "no": 263,
+   "appliedAt": "2026-12-12",
+   "platform": "유튜브",
+   "title": "[포스코이앤씨TV] 리모델링 구독자 이벤트(~12/31)",
+   "prize": "투썸 스초생 케이크(3명)·아메리카노R(50명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=VxX0Cb2WvAM",
+   "announcedAt": "",
+   "result": "대기",
+   "note": "포스코이앤씨TV 구독·좋아요·감상 댓글 게시(@가가후)",
+   "keys": [
+    "youtube:VxX0Cb2WvAM"
+   ]
+  },
+  {
+   "no": 264,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "국립민속박물관 민밖로그 외전 페루편 영상 시청 이벤트",
+   "prize": "투썸플레이스 1만원 모바일 기프티콘(50명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/Hv8xet0ca3Q",
+   "announcedAt": "",
+   "result": "대기",
+   "note": "국립민속박물관 구독·좋아요·감상평 댓글 게시(3HuLYPIlsx8) 후 구독 캡처+댓글 캡처 첨부해 네이버폼 제출 완료",
+   "keys": [
+    "naverform:Hv8xet0ca3Q",
+    "youtube:3HuLYPIlsx8"
+   ]
+  },
+  {
+   "no": 265,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "국립민속박물관 《함께해, 양!》 비하인드 영상 시청 이벤트",
+   "prize": "투썸플레이스 1만원 모바일 기프티콘(50명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/4yxhPs9dE4j",
+   "announcedAt": "",
+   "result": "대기",
+   "note": "구독·좋아요·감상평 댓글 게시(Y1zwwFMylsE) 후 캡처 첨부해 네이버폼 제출('제출되었습니다')",
+   "keys": [
+    "naverform:4yxhPs9dE4j",
+    "youtube:Y1zwwFMylsE"
    ]
   }
  ]
