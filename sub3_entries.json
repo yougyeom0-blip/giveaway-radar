@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-12T10:40:00+09:00",
+  "generatedAt": "2026-12-12T10:55:00+09:00",
   "today": "2026-12-12",
   "source": "서브폰 3 장부",
-  "count": 150,
+  "count": 151,
   "summary": {
-    "total": 150,
+    "total": 151,
     "won": 0,
     "lost": 0,
-    "wait": 150,
-    "withAnnounce": 76,
+    "wait": 151,
+    "withAnnounce": 77,
     "announcePassed": 1
   },
   "byKey": {
@@ -3038,6 +3038,23 @@
       "keys": [
         "url:https://form.naver.com/response/4Jz7MccI3Pr",
         "title:북항 재개발사업 국민체감도 설문조사"
+      ]
+    },
+    {
+      "no": 152,
+      "appliedAt": "2026-12-12",
+      "platform": "자체폼",
+      "title": "인천항만공사 홈페이지 이용자 만족도 조사",
+      "prize": "스타벅스 커피 쿠폰 (200명 추첨)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "23:59",
+      "url": "https://srv.sthp.kr/survey/20260453/",
+      "result": "대기",
+      "announcedAt": "2026-12-17",
+      "note": "설문 제출 완료(\"조사에 참여해 주셔서 감사합니다\"). 로그인 없이 열림",
+      "keys": [
+        "url:https://srv.sthp.kr/survey/20260453/",
+        "title:인천항만공사 홈페이지 이용자 만족도 조사"
       ]
     }
   ]
