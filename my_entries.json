@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 495,
+ "count": 504,
  "summary": {
-  "total": 495,
+  "total": 504,
   "won": 1,
   "lost": 11,
-  "wait": 483,
+  "wait": 492,
   "withAnnounce": 177,
   "announcePassed": 25
  },
@@ -1704,6 +1704,168 @@
   }
  },
  "entries": [
+  {
+   "no": 504,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[월드비전] 김아영 자립선배 인터뷰 시청 소감 댓글 이벤트",
+   "prize": "CGV 기프트카드 3만원 (3명) · 투썸 아메리카노 (5명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=GMF0CxzV5mc",
+   "result": "대기",
+   "announcedAt": "2026-12-25",
+   "note": "신규 구독+좋아요+13:43·12:25 구간 근거 소감 댓글 게시(@jangbagunirob)",
+   "keys": [
+    "yt:GMF0CxzV5mc",
+    "url:youtube.com/watch?v=GMF0CxzV5mc",
+    "title:월드비전김아영자립선배인터뷰시청소감댓글이벤트"
+   ]
+  },
+  {
+   "no": 505,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[기후에너지환경부·돈기부여] 2027 기후부 예산 EP.2 감상평 댓글 이벤트",
+   "prize": "네이버페이 5천원 (10명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=ovm0kY4mDGM",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "신규 구독+좋아요(378→379)+3:25 공장 지붕 태양광 근거 감상평 댓글 게시(@jangbagunirob)",
+   "keys": [
+    "yt:ovm0kY4mDGM",
+    "url:youtube.com/watch?v=ovm0kY4mDGM",
+    "title:기후에너지환경부돈기부여2027기후부예산EP2감상평댓글이벤트"
+   ]
+  },
+  {
+   "no": 506,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[마리스] 연말 일상 브이로그 크리스마스 소원 댓글 이벤트",
+   "prize": "크리스마스 시즌 카드 세트 (5명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "url": "https://www.youtube.com/watch?v=MOYl2sbrhaU",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "신규 구독+좋아요(522→523)+크리스마스 소원 댓글 게시(@jangbagunirob)",
+   "keys": [
+    "yt:MOYl2sbrhaU",
+    "url:youtube.com/watch?v=MOYl2sbrhaU",
+    "title:마리스연말일상브이로그크리스마스소원댓글이벤트"
+   ]
+  },
+  {
+   "no": 507,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[깨모] 엘라비에 멜라 리턴 쿠션 써보고 싶은 이유 댓글 이벤트",
+   "prize": "엘라비에 멜라 리턴 쿠션 (2명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "url": "https://www.youtube.com/watch?v=vbKo3qihWhU",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "신규 구독+좋아요+사용 이유 댓글 게시(@jangbagunirob)",
+   "keys": [
+    "yt:vbKo3qihWhU",
+    "url:youtube.com/watch?v=vbKo3qihWhU",
+    "title:깨모엘라비에멜라리턴쿠션써보고싶은이유댓글이벤트"
+   ]
+  },
+  {
+   "no": 508,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[Banax TV] 카이젠Z 100B 전동릴 댓글 이벤트",
+   "prize": "카이젠Z 100B 전동릴 (1명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "21:00",
+   "url": "https://www.youtube.com/watch?v=C-vQ_PuleAE",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "신규 구독(필수)+좋아요(446→447)+제품 감상 댓글 게시(@jangbagunirob)",
+   "keys": [
+    "yt:C-vQ_PuleAE",
+    "url:youtube.com/watch?v=C-vQ_PuleAE",
+    "title:BanaxTV카이젠Z100B전동릴댓글이벤트"
+   ]
+  },
+  {
+   "no": 509,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[미차Bro] 빈슨메시프 폴딩카트 리뷰 감상평 댓글 이벤트",
+   "prize": "듀랄루민 백패킹체어 2개 (2명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=b-hBzxId2hA",
+   "result": "대기",
+   "announcedAt": "2026-12-19",
+   "note": "신규 구독(필수)+좋아요(83→84)+폴딩카트 사용법 감상 댓글 게시(@jangbagunirob)",
+   "keys": [
+    "yt:b-hBzxId2hA",
+    "url:youtube.com/watch?v=b-hBzxId2hA",
+    "title:미차Bro빈슨메시프폴딩카트리뷰감상평댓글이벤트"
+   ]
+  },
+  {
+   "no": 510,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[LG전자] 쓰는 대로 쓰다 영상 시청 후기 댓글 이벤트(EVENT 01)",
+   "prize": "네이버페이 1만원권 (5명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=R6p9WTUDVoY",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "신규 구독+좋아요(618→619)+시청 후기 댓글 게시(@jangbagunirob)",
+   "keys": [
+    "yt:R6p9WTUDVoY",
+    "url:youtube.com/watch?v=R6p9WTUDVoY",
+    "title:LG전자쓰는대로쓰다영상시청후기댓글이벤트EVENT01"
+   ]
+  },
+  {
+   "no": 511,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[써마지 FLX] 2026 나를 위해 캠페인 영상 감상평 댓글 이벤트",
+   "prize": "투썸 떠먹는 아박 + 아메리카노 R (300명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=XH0MNv7fbhg",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "신규 구독(써마지FLX)+좋아요(1,384→1,385)+감상평 댓글 게시(@jangbagunirob)",
+   "keys": [
+    "yt:XH0MNv7fbhg",
+    "url:youtube.com/watch?v=XH0MNv7fbhg",
+    "title:써마지FLX2026나를위해캠페인영상감상평댓글이벤트"
+   ]
+  },
+  {
+   "no": 512,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[강릉컨벤션센터] 응원 댓글 이벤트",
+   "prize": "스타벅스 아이스 아메리카노 Tall (20명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "url": "https://www.instagram.com/p/DggZJu5nxY_/",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "@gco_gangneung 신규 팔로우+게시물 좋아요(1278→1279)+응원 댓글 게시(@yougyeom0)",
+   "keys": [
+    "ig:DggZJu5nxY_",
+    "url:instagram.com/p/DggZJu5nxY_",
+    "title:강릉컨벤션센터응원댓글이벤트"
+   ]
+  },
   {
    "no": 503,
    "appliedAt": "2026-12-13",
@@ -4056,7 +4218,7 @@
    "url": "https://mvoting.seoul.go.kr/99953",
    "result": "대기",
    "announcedAt": "",
-   "note": "02-120 문자 인증(5자리 코드) · 전화번호 010-5855-5709만 입력(이름·지역란 없음) · 남성·30대 · 3표: 노들섬 수변문화공간 조성·외로움 없는 서울·한강 드론라이트쇼 · \"투표에 참여해주셔서 감사합니다\" 확인, 투표수 4,482→4,484 (12/12 11:02)",
+   "note": "02-120 문자 인증(5자리 코드) · 전화번호만 입력(이름·지역란 없음) · 남성·30대 · 3표: 노들섬 수변문화공간 조성·외로움 없는 서울·한강 드론라이트쇼 · \"투표에 참여해주셔서 감사합니다\" 확인, 투표수 4,482→4,484 (12/12 11:02)",
    "keys": [
     "url:mvoting.seoul.go.kr/99953",
     "title:올해가장큰행복을안겨준서울의정책은"
