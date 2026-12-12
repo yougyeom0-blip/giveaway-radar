@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T17:15:00+09:00",
+ "generatedAt": "2026-12-12T16:50:40+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부 228",
- "count": 265,
+ "count": 273,
  "summary": {
-  "total": 255,
+  "total": 273,
   "won": 0,
   "lost": 0,
-  "wait": 255,
-  "withAnnounce": 133,
+  "wait": 273,
+  "withAnnounce": 145,
   "announcePassed": 0
  },
  "byKey": {
@@ -383,7 +383,21 @@
   "insta:DgquL7SE5md": 1,
   "naverform:8SCK7vVyvz": 1,
   "insta:Dgra_rWP1Nf": 1,
-  "insta:Dgv3f6nHzmO": 1
+  "insta:Dgv3f6nHzmO": 1,
+  "insta:DggeM5IE9WL": 1,
+  "naverform:3VnG5TyVgFL": 1,
+  "insta:DgZEqultKTG": 1,
+  "naverform:DW4Ww162SCk": 1,
+  "insta:DgwPxUuHDjX": 1,
+  "gform:1FAIpQLSfqhGpzJ4-7TtEMEN5UFD3PDBD8iHcHmfr3t9rkuNxVTe9P4A": 1,
+  "insta:Dgt5Jf4jxSs": 1,
+  "url:form.bodacompany.co.kr/f/xsHzD0ybF3o": 1,
+  "insta:DgquZqrvofZ": 1,
+  "naverform:BwBgi5Zy9yA": 1,
+  "insta:DgoOvnWRa1k": 1,
+  "insta:DgZbzusRM2Y": 1,
+  "insta:Dgyf8AmE51E": 1,
+  "naverform:JwRc40jOXhC": 1
  },
  "entries": [
   {
@@ -4757,6 +4771,140 @@
    "keys": [
     "naverform:4yxhPs9dE4j",
     "youtube:Y1zwwFMylsE"
+   ]
+  },
+  {
+   "no": 266,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "부산광역시 온맵시 실천 다짐 이벤트",
+   "prize": "온맵시 물품 1만원 상당 (30명)·모바일 커피 5천원 (50명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DggeM5IE9WL/",
+   "announcedAt": "2026-12-18",
+   "result": "대기",
+   "note": "신규 팔로우+좋아요+다짐 댓글 → 프로필 링크 네이버폼(동의2·팔로우 캡처·아이디·연락처) 제출 완료",
+   "keys": [
+    "insta:DggeM5IE9WL",
+    "naverform:3VnG5TyVgFL"
+   ]
+  },
+  {
+   "no": 267,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "아이CU X 뽀로로 극장판 인스타그램 캠페인",
+   "prize": "CU 모바일 2천원권 (150명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgZEqultKTG/",
+   "announcedAt": "",
+   "result": "대기",
+   "note": "기존 팔로잉·좋아요+감상 댓글 → 네이버폼 3페이지(댓글·성함·연락처·설문 8문항) 제출 완료",
+   "keys": [
+    "insta:DgZEqultKTG",
+    "naverform:DW4Ww162SCk"
+   ]
+  },
+  {
+   "no": 268,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "식약처 GMO 완전표시제 OX퀴즈 이벤트",
+   "prize": "편의점 모바일 5천원권 (60명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgwPxUuHDjX/",
+   "announcedAt": "2026-12-22",
+   "result": "대기",
+   "note": "인포크 링크 경유 → 구글폼 4문항 정답(O·O·X·X)+동의+아이디·이름·번호 제출, 인스타 팔로잉 기존·좋아요 완료",
+   "keys": [
+    "insta:DgwPxUuHDjX",
+    "gform:1FAIpQLSfqhGpzJ4-7TtEMEN5UFD3PDBD8iHcHmfr3t9rkuNxVTe9P4A"
+   ]
+  },
+  {
+   "no": 269,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "2026 국립항공박물관 SNS 채널 만족도 조사 이벤트",
+   "prize": "커피 1만원권 (50명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgt5Jf4jxSs/",
+   "announcedAt": "2026-12-23",
+   "result": "대기",
+   "note": "팔로잉 기존·좋아요+참여완료 댓글 → 보다폼 6페이지(만족도 표 포함)+팔로우 캡처 제출 완료",
+   "keys": [
+    "insta:Dgt5Jf4jxSs",
+    "url:form.bodacompany.co.kr/f/xsHzD0ybF3o"
+   ]
+  },
+  {
+   "no": 270,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "KOFIH 소식 배달 왔습니다 팔로우 이벤트",
+   "prize": "1만원 상당 선물 (50명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgquZqrvofZ/",
+   "announcedAt": "2026-12-29",
+   "result": "대기",
+   "note": "신규 팔로우+좋아요+응원 댓글 → 포스터 QR 네이버폼(성함·연락처·아이디·팔로우/댓글 캡처2·동의2) 제출 완료",
+   "keys": [
+    "insta:DgquZqrvofZ",
+    "naverform:BwBgi5Zy9yA"
+   ]
+  },
+  {
+   "no": 271,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "KSPO 체육산업개발 체험관 소개 댓글 이벤트",
+   "prize": "카페 1만원권 (50명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgoOvnWRa1k/",
+   "announcedAt": "2026-12-24",
+   "result": "대기",
+   "note": "신규 팔로우+좋아요+댓글(도서관 지샘터·친구 2명 태그). 폼 없음",
+   "keys": [
+    "insta:DgoOvnWRa1k"
+   ]
+  },
+  {
+   "no": 272,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "곡성여행 12월 소원 이벤트",
+   "prize": "메가커피 5천원권 (50명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgZbzusRM2Y/",
+   "announcedAt": "",
+   "result": "대기",
+   "note": "신규 팔로우+좋아요+소원 응원 댓글. 폼 없음",
+   "keys": [
+    "insta:DgZbzusRM2Y"
+   ]
+  },
+  {
+   "no": 273,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "새만금개발공사 2026년 홈페이지 만족도 조사",
+   "prize": "이디야 아메리카노 (60명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgyf8AmE51E/",
+   "announcedAt": "",
+   "result": "대기",
+   "note": "팔로잉 기존·좋아요+댓글(친구 2명 태그) → 네이버폼 6페이지(만족도 표 11문항·의견·응답자정보) 제출 완료",
+   "keys": [
+    "insta:Dgyf8AmE51E",
+    "naverform:JwRc40jOXhC"
    ]
   }
  ]
