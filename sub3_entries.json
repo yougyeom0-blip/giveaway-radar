@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-12T15:45:00+09:00",
+ "generatedAt": "2026-12-13T05:13:00+09:00",
  "today": "2026-12-13",
  "source": "서브폰 3 장부",
- "count": 188,
+ "count": 189,
  "summary": {
-  "total": 188,
+  "total": 189,
   "won": 0,
   "lost": 0,
-  "wait": 188,
+  "wait": 189,
   "withAnnounce": 105,
-  "announcePassed": 0
+  "announcePassed": 1
  },
  "byKey": {
   "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366": {
@@ -701,6 +701,10 @@
   "title:청년문화예술패스알리고치킨받자이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-21"
+  },
+  "naverform:32V4aoW4jX8": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -3878,6 +3882,23 @@
    "keys": [
     "insta:Dgge8Cnj1aH",
     "title:2026년 경기상상캠퍼스 만족도 조사 이벤트"
+   ]
+  },
+  {
+   "no": 190,
+   "appliedAt": "2026-12-13",
+   "platform": "네이버폼",
+   "title": "2026년 한국장애인개발원 인지도 설문조사 이벤트",
+   "prize": "배달의민족 상품권 1만원권 (50명 추첨)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/32V4aoW4jX8",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "로그인 없이 열린 네이버폼 제출 · '답변이 제출되었습니다' 확인 · my_entries·sub1·sub2 선행(이름 다름)",
+   "keys": [
+    "naverform:32V4aoW4jX8",
+    "title:한국장애인개발원 인지도 설문조사"
    ]
   }
  ]
