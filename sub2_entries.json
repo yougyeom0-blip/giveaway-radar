@@ -2,13 +2,13 @@
  "generatedAt": "2026-12-12T16:10:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 2 장부",
- "count": 433,
+ "count": 438,
  "summary": {
-  "total": 433,
+  "total": 438,
   "won": 0,
   "lost": 0,
-  "wait": 433,
-  "withAnnounce": 263,
+  "wait": 438,
+  "withAnnounce": 268,
   "announcePassed": 0
  },
  "byKey": {
@@ -1078,7 +1078,17 @@
   "title:찾아가는양조장유튜브구독이벤트": 432,
   "url:https://www.youtube.com/post/ugkxyxoawdwjts-tppwpfiiezoi-yibvaa7b": 432,
   "title:하츠유튜브구독이벤트하츠가준비한선물한상": 433,
-  "url:https://www.youtube.com/shorts/qlehhbxqngs": 433
+  "url:https://www.youtube.com/shorts/qlehhbxqngs": 433,
+  "title:유보라tv이건유영우가고척돔에서기전까지의이야기다이벤트유보라오리지널ep5": 434,
+  "url:https://www.youtube.com/watch?v=vqc0yotjqmo": 434,
+  "title:마리스maris좋아하는것들로채워가는연말의일상새해달력크리스마스카드이벤트": 435,
+  "url:https://www.youtube.com/watch?v=moyl2sbrhau": 435,
+  "title:성남tv댓글이벤트성남가을멈춰서바라봐요sn스케이프7": 436,
+  "url:https://www.youtube.com/watch?v=ee2nqloxquy": 436,
+  "title:깨모ggemo30대마지막연말바로예뻐지기신공구독자연말이벤트": 437,
+  "url:https://www.youtube.com/watch?v=vbko3qihwhu": 437,
+  "title:banaxtv이벤트이보다가벼울수없다진짜1년다쓸수있는전동릴카이젠z100b": 438,
+  "url:https://www.youtube.com/watch?v=c-vq_puleae": 438
  },
  "entries": [
   {
@@ -8634,6 +8644,91 @@
    "keys": [
     "title:하츠유튜브구독이벤트하츠가준비한선물한상",
     "url:https://www.youtube.com/shorts/qlehhbxqngs"
+   ]
+  },
+  {
+   "no": 434,
+   "appliedAt": "2026-12-12",
+   "title": "[유보라TV] 이건 유영우가 고척돔에 서기 전까지의 이야기다 #이벤트 | 유보라 오리지널 EP.5",
+   "prize": "스타벅스 아이스아메리카노 Tall 기프티콘 20명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=vQC0Yotjqmo",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "영상 좋아요+댓글 게시(@gamethreesang, '오래된 노래' 소감). 채널 구독은 기존 구독중이었음. 발표 12/15 커뮤니티/고정댓글",
+   "keys": [
+    "title:유보라tv이건유영우가고척돔에서기전까지의이야기다이벤트유보라오리지널ep5",
+    "url:https://www.youtube.com/watch?v=vqc0yotjqmo"
+   ]
+  },
+  {
+   "no": 435,
+   "appliedAt": "2026-12-12",
+   "title": "[마리스maris] 좋아하는 것들로 채워가는 연말의 일상 - 새해 달력 & 크리스마스 카드 이벤트",
+   "prize": "크리스마스 시즌 카드 세트 5명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=MOYl2sbrhaU",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "구독(기존)+좋아요+크리스마스 소원 댓글 게시(@gamethreesang). 발표 12/16 커뮤니티 게시판",
+   "keys": [
+    "title:마리스maris좋아하는것들로채워가는연말의일상새해달력크리스마스카드이벤트",
+    "url:https://www.youtube.com/watch?v=moyl2sbrhau"
+   ]
+  },
+  {
+   "no": 436,
+   "appliedAt": "2026-12-12",
+   "title": "[성남TV] [댓글 이벤트] 성남 가을, 멈춰서 바라봐요 | SN스케이프 7",
+   "prize": "올리브영 상품권 3만원권 3명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=ee2nQlOXquY",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "좋아요+추억 댓글 게시(@gamethreesang). 발표 12/18",
+   "keys": [
+    "title:성남tv댓글이벤트성남가을멈춰서바라봐요sn스케이프7",
+    "url:https://www.youtube.com/watch?v=ee2nqloxquy"
+   ]
+  },
+  {
+   "no": 437,
+   "appliedAt": "2026-12-12",
+   "title": "[깨모ggemo] 30대 마지막 연말, 바로 예뻐지기 신공 + 구독자 연말 이벤트",
+   "prize": "엘라비에 멜라 리턴 쿠션 세트 2명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=vbKo3qihWhU",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "써보고 싶은 이유 댓글 게시(@gamethreesang), 채널 구독중. 발표 12/14 커뮤니티",
+   "keys": [
+    "title:깨모ggemo30대마지막연말바로예뻐지기신공구독자연말이벤트",
+    "url:https://www.youtube.com/watch?v=vbko3qihwhu"
+   ]
+  },
+  {
+   "no": 438,
+   "appliedAt": "2026-12-12",
+   "title": "[Banax TV] [이벤트] 이보다 가벼울 수 없다. 진짜 1년 다 쓸 수 있는 전동릴! (카이젠Z 100B)",
+   "prize": "카이젠Z 100B 전동릴 1대",
+   "deadline": "2026-12-13",
+   "deadlineTime": "21:00",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=C-vQ_PuleAE",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "채널 구독중+댓글 게시(@gamethreesang). 중복응모 제외 규정 있어 1회만. 발표 12/18 이전 커뮤니티",
+   "keys": [
+    "title:banaxtv이벤트이보다가벼울수없다진짜1년다쓸수있는전동릴카이젠z100b",
+    "url:https://www.youtube.com/watch?v=c-vq_puleae"
    ]
   }
  ]
