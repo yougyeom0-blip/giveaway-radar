@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-13T01:30:00+09:00",
+ "generatedAt": "2026-12-13T01:40:00+09:00",
  "today": "2026-12-13",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 472,
+ "count": 473,
  "summary": {
-  "total": 472,
+  "total": 473,
   "won": 1,
   "lost": 11,
-  "wait": 460,
+  "wait": 461,
   "withAnnounce": 147,
   "announcePassed": 25
  },
@@ -1191,9 +1191,30 @@
   "title:올림픽수영장2026운동결산2027운동다짐": 476,
   "insta:Dgwk4U8k5iY": 477,
   "url:instagram.com/p/Dgwk4U8k5iY": 477,
-  "title:KT2026겨울간식대항전댓글이벤트": 477
+  "title:KT2026겨울간식대항전댓글이벤트": 477,
+  "insta:DgosW4tvJQb": 478,
+  "url:instagram.com/p/DgosW4tvJQb": 478,
+  "title:비상교육온리원키즈겨울간식댓글이벤트": 478
  },
  "entries": [
+  {
+   "no": 478,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[비상교육 온리원키즈] 겨울 간식 댓글 이벤트",
+   "prize": "GS25 5천(20명)·네이버페이 1만(1명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgosW4tvJQb/",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "@visang_only1kids 팔로우+씨앗 호떡 댓글(939→940)",
+   "keys": [
+    "insta:DgosW4tvJQb",
+    "url:instagram.com/p/DgosW4tvJQb",
+    "title:비상교육온리원키즈겨울간식댓글이벤트"
+   ]
+  },
   {
    "no": 477,
    "appliedAt": "2026-12-13",
