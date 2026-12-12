@@ -2,12 +2,12 @@
  "generatedAt": "2026-12-12T16:10:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 2 장부",
- "count": 440,
+ "count": 441,
  "summary": {
-  "total": 440,
+  "total": 441,
   "won": 0,
   "lost": 0,
-  "wait": 440,
+  "wait": 441,
   "withAnnounce": 270,
   "announcePassed": 0
  },
@@ -1092,7 +1092,9 @@
   "title:용산구청1214이벤트중용산설화ep1108계단의흔적": 439,
   "url:https://www.youtube.com/watch?v=477vmy5jzpo": 439,
   "title:미차bro무한높이확장가능한폴딩카트빈슨메시프폴딩카트상세리뷰구독자이벤트": 440,
-  "url:https://www.youtube.com/watch?v=b-hbzxid2ha": 440
+  "url:https://www.youtube.com/watch?v=b-hbzxid2ha": 440,
+  "title:하이원리조트event강원fc따라캄보디아까지프놈펜에울려퍼진원정응원": 441,
+  "url:https://www.youtube.com/watch?v=asvgqngy9wg": 441
  },
  "entries": [
   {
@@ -8767,6 +8769,23 @@
    "keys": [
     "title:미차bro무한높이확장가능한폴딩카트빈슨메시프폴딩카트상세리뷰구독자이벤트",
     "url:https://www.youtube.com/watch?v=b-hbzxid2ha"
+   ]
+  },
+  {
+   "no": 441,
+   "appliedAt": "2026-12-12",
+   "title": "[하이원 리조트] [#event] 강원FC 따라 캄보디아까지! 프놈펜에 울려 퍼진 원정 응원",
+   "prize": "롯데리아 상품권 1만원권(경품 공지 참고)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=ASvgQnGy9Wg",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "채널 구독중+좋아요+한 줄 응원 댓글 게시(@gamethreesang). 발표일 미기재 — 하이원 채널 커뮤니티·개별 안내 확인",
+   "keys": [
+    "title:하이원리조트event강원fc따라캄보디아까지프놈펜에울려퍼진원정응원",
+    "url:https://www.youtube.com/watch?v=asvgqngy9wg"
    ]
   }
  ]
