@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T14:20:00+09:00",
+ "generatedAt": "2026-12-12T15:05:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 2 장부",
- "count": 413,
+ "count": 415,
  "summary": {
-  "total": 413,
+  "total": 415,
   "won": 0,
   "lost": 0,
-  "wait": 413,
-  "withAnnounce": 251,
+  "wait": 415,
+  "withAnnounce": 253,
   "announcePassed": 0
  },
  "byKey": {
@@ -1009,7 +1009,13 @@
   "title:미리맞는메리크리스마스": 412,
   "insta:DgglM72s6Jn": 413,
   "url:www.instagram.com/p/dgglm72s6jn": 413,
-  "title:COLORINBLOOM": 413
+  "title:COLORINBLOOM": 413,
+  "insta:DgrBfZmgrmL": 414,
+  "url:www.instagram.com/reel/dgrbfzmgrml": 414,
+  "title:크리스마스어드벤트캘린더": 414,
+  "insta:DgrhlmAoZFo": 415,
+  "url:www.instagram.com/p/dgrhlmaozfo": 415,
+  "title:아웃백여의도IFC몰점SPECIALGOODS": 415
  },
  "entries": [
   {
@@ -8217,6 +8223,42 @@
     "insta:DgglM72s6Jn",
     "url:www.instagram.com/p/dgglm72s6jn",
     "title:COLORINBLOOM"
+   ]
+  },
+  {
+   "no": 414,
+   "appliedAt": "2026-12-12",
+   "title": "크리스마스 어드벤트 캘린더",
+   "prize": "신라명과x잔망루피 마드레느 1BOX (5명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/reel/DgrBfZmgrmL/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "@shillabakeryi 신규팔로우+좋아요+제품(마드레느) 댓글 게시(539→540)",
+   "keys": [
+    "insta:DgrBfZmgrmL",
+    "url:www.instagram.com/reel/dgrbfzmgrml",
+    "title:크리스마스어드벤트캘린더"
+   ]
+  },
+  {
+   "no": 415,
+   "appliedAt": "2026-12-12",
+   "title": "아웃백 여의도IFC몰점 SPECIAL GOODS",
+   "prize": "아웃백 디지털 기프트카드 3만원권 (3명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgrhlmAoZFo/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "@outbackkorea 좋아요+굿즈(보냉플럼프백) 댓글 게시(765→766)",
+   "keys": [
+    "insta:DgrhlmAoZFo",
+    "url:www.instagram.com/p/dgrhlmaozfo",
+    "title:아웃백여의도IFC몰점SPECIALGOODS"
    ]
   }
  ]
