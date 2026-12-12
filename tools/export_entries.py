@@ -264,6 +264,73 @@ def read_ledger(path: Path) -> list[dict]:
     return entries
 
 
+def _scrub_entry(e: dict) -> dict:
+    """기존 파일에서 가져온 항목도 개인정보를 한 번 더 지운다."""
+    out = dict(e)
+    for f in ("title", "prize", "note", "platform"):
+        if out.get(f):
+            out[f] = scrub(str(out[f]))
+    keys = [k for k in (out.get("keys") or []) if isinstance(k, str)]
+    out["keys"] = list(dict.fromkeys(keys))
+    return out
+
+
+def _entry_keys(e: dict) -> set[str]:
+    ks = set(k for k in (e.get("keys") or []) if isinstance(k, str))
+    if e.get("url"):
+        k = url_key(e["url"])
+        if k:
+            ks.add(k)
+    tk = title_key(e.get("title") or "")
+    if tk:
+        ks.add("title:" + tk)
+    return ks
+
+
+def merge_existing(entries: list[dict], path: Path) -> tuple[list[dict], int, int]:
+    """장부로 다시 만든 목록에 기존 파일의 항목을 합친다.
+
+    장부에 없는 항목(응모 팀이 my_entries.json 에 바로 넣은 #365~370 같은 건)은 그대로
+    살리고, 장부에도 있는 항목은 비어 있는 값만 기존 파일에서 채운다. 이미 정해진
+    당첨 결과·발표일은 빈 값이 아닌 한 덮어쓰지 않는다.
+    """
+    if not path.exists():
+        return entries, 0, 0
+    try:
+        old = json.loads(path.read_text("utf-8")).get("entries") or []
+    except Exception:  # noqa: BLE001
+        return entries, 0, 0
+    index: dict[str, dict] = {}
+    for e in entries:
+        for k in _entry_keys(e):
+            index[k] = e
+    added = merged = 0
+    for raw in old:
+        if not isinstance(raw, dict) or not raw.get("title"):
+            continue
+        o = _scrub_entry(raw)
+        match = next((index[k] for k in _entry_keys(o) if k in index), None)
+        if match is None:
+            entries.append(o)
+            for k in _entry_keys(o):
+                index[k] = o
+            added += 1
+            continue
+        merged += 1
+        if o.get("result") and o["result"] != RESULT_WAIT and match.get("result") == RESULT_WAIT:
+            match["result"] = o["result"]
+        for f in ("announcedAt", "url", "deadline", "deadlineTime", "prize", "note", "appliedAt"):
+            if o.get(f) and not match.get(f):
+                match[f] = o[f]
+        match["keys"] = list(dict.fromkeys(list(match.get("keys") or []) + list(o.get("keys") or [])))
+        if match.get("no") is None and o.get("no") is not None:
+            match["no"] = o["no"]
+        for k in _entry_keys(o):
+            index.setdefault(k, match)
+    entries.sort(key=lambda e: (e.get("no") or 0), reverse=True)
+    return entries, added, merged
+
+
 def build_payload(entries: list[dict], today: date) -> dict:
     won = sum(1 for e in entries if e["result"] == RESULT_WON)
     lost = sum(1 for e in entries if e["result"] == RESULT_LOST)
@@ -301,6 +368,9 @@ def build(ledger: Path = DEFAULT_LEDGER, out: Path = DEFAULT_OUT, today: date | 
           dry_run: bool = False) -> dict:
     today = today or datetime.now(KST).date()
     entries = read_ledger(Path(ledger))
+    entries, added, merged = merge_existing(entries, Path(out))
+    if added or merged:
+        print(f"기존 파일 병합: 장부에 없던 항목 {added}건 유지 · 같은 건 {merged}건 값 보충")
     payload = build_payload(entries, today)
     text = json.dumps(payload, ensure_ascii=False, indent=1)
     # 2차 검사 — 남은 개인정보가 있으면 파일을 쓰지 않는다
