@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-12T13:06:22+09:00",
+ "generatedAt": "2026-12-12T13:40:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부",
- "count": 122,
+ "count": 125,
  "summary": {
-  "total": 122,
+  "total": 125,
   "won": 0,
   "lost": 0,
-  "wait": 122,
+  "wait": 125,
   "withAnnounce": 50,
   "announcePassed": 0
  },
@@ -2274,6 +2274,51 @@
     "url:youtube.com/watch?v=8m-FPPKd8gg"
    ],
    "no": 122
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "네이버 블로그 이웃추가",
+   "title": "경남신용보증재단 블로그 이웃추가 이벤트 (연말 커피)",
+   "prize": "메가MGC커피 모바일 금액권 5,000원 (50명 추첨)",
+   "deadline": "2026-12-13",
+   "url": "https://blog.naver.com/knam0605/224511188110",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "이웃추가 완료 + 구글폼 제출(블로그ID wkdghals2·010-9525-1069)",
+   "keys": [
+    "nblog:knam0605/224511188110"
+   ],
+   "no": 123
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "부산항만공사 공식 투표",
+   "title": "2026년 부산항 10대 성과 대국민 투표",
+   "prize": "온라인 투표 참여자 추첨 경품 (100명)",
+   "deadline": "2026-12-16",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "3개 성과 선택 + 휴대폰번호 제출 완료",
+   "keys": [
+    "title:2026년부산항10대성과온라인투표"
+   ],
+   "no": 124
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "네이버 블로그 이웃추가",
+   "title": "한국건강가정진흥원 12월 블로그 이웃 추가 이벤트",
+   "prize": "컴포즈커피 5,000원 기프티콘 (50명 추첨)",
+   "deadline": "2026-12-13",
+   "url": "https://blog.naver.com/kihfkorea/224512079766",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "이웃추가 완료 + 구글폼 제출(이웃추가 화면 캡처 첨부·이름·010-9525-1069). 단 참여조건인 게시물 댓글은 브라우저 댓글 입력란이 오버레이로 막혀 미작성 — 유효성 확인 필요",
+   "keys": [
+    "nblog:kihfkorea/224512079766"
+   ],
+   "no": 125
   }
  ]
 }
