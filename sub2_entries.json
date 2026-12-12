@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-13T06:15:00+09:00",
+ "generatedAt": "2026-12-13T06:30:00+09:00",
  "today": "2026-12-13",
  "source": "서브폰 2 장부",
- "count": 473,
+ "count": 475,
  "summary": {
   "total": 465,
   "won": 0,
@@ -1135,7 +1135,11 @@
   "url:www.youtube.com/watch?v=llsnLbvbupY": 472,
   "title:북치bookchivarovm108he유니버스구독자이벤트": 472,
   "url:www.youtube.com/watch?v=0lLJDB7AeLs": 473,
-  "title:자울스튜디오velvetairva2a무료나눔구독자이벤트": 473
+  "title:자울스튜디오velvetairva2a무료나눔구독자이벤트": 473,
+  "url:www.youtube.com/shorts/1111DNFQ9wk": 474,
+  "title:대교그룹사회공원대교내일의학습영어댓글이벤트": 474,
+  "url:www.youtube.com/watch?v=n3g601AoGBM": 475,
+  "title:쿠팡광고교실쿠팡캐시선물댓글이벤트": 475
  },
  "entries": [
   {
@@ -9371,6 +9375,40 @@
    "keys": [
     "url:www.youtube.com/watch?v=0lLJDB7AeLs",
     "title:자울스튜디오velvetairva2a무료나눔구독자이벤트"
+   ]
+  },
+  {
+   "no": 474,
+   "appliedAt": "2026-12-13",
+   "title": "대교그룹사회공원 대교 내일의 학습 영어 댓글 이벤트",
+   "prize": "다이소 5천원 상품권 (50명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/shorts/1111DNFQ9wk",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "영상 표현 활용 댓글 게시 확인(@gamethreesang, 숏츠 댓글창). 폼 없음",
+   "keys": [
+    "url:www.youtube.com/shorts/1111DNFQ9wk",
+    "title:대교그룹사회공원대교내일의학습영어댓글이벤트"
+   ]
+  },
+  {
+   "no": 475,
+   "appliedAt": "2026-12-13",
+   "title": "쿠팡 광고 교실 #쿠팡캐시선물 댓글 이벤트",
+   "prize": "쿠팡캐시 1만원권 (10명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=n3g601AoGBM",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "광고비 미소진 경험 공유 댓글 게시 확인(@gamethreesang 0초 전). 구독·좋아요 완료",
+   "keys": [
+    "url:www.youtube.com/watch?v=n3g601AoGBM",
+    "title:쿠팡광고교실쿠팡캐시선물댓글이벤트"
    ]
   }
  ]
