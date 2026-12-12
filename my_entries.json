@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 413,
+ "count": 424,
  "summary": {
-  "total": 413,
+  "total": 424,
   "won": 1,
   "lost": 11,
-  "wait": 401,
+  "wait": 412,
   "withAnnounce": 120,
   "announcePassed": 25
  },
@@ -1078,9 +1078,339 @@
   "title:경남청년12월소통왕": 417,
   "insta:DgZg5DAkrpZ": 418,
   "insta:Dgw25qBSAHT": 418,
-  "title:경상남도연말감사12월": 418
+  "title:경상남도연말감사12월": 418,
+  "url:grtc.co.kr/subway/poll/poll136": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:광주교통공사하반기홈페이지이용고객만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgXBJc3mHTs": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:instagram.com/p/DgXBJc3mHTs": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:경북도청푸르지오퍼스티온댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgXrPxbOrwZ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:instagram.com/p/DgXrPxbOrwZ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:첫인상자신감up이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgoGTMZkv7X": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:instagram.com/p/DgoGTMZkv7X": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:grapeseedtutortutu를찾아라": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgrhrIDD0Ko": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:instagram.com/p/DgrhrIDD0Ko": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:플로리다오렌지주스퀴즈이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgrT6ZoPft4": {
+   "result": "대기",
+   "announcedAt": "2027-01-22"
+  },
+  "url:instagram.com/p/DgrT6ZoPft4": {
+   "result": "대기",
+   "announcedAt": "2027-01-22"
+  },
+  "title:gs25x신인감독김연경2콜라보디저트기대평이벤트": {
+   "result": "대기",
+   "announcedAt": "2027-01-22"
+  },
+  "insta:Dgq1kAuCFWr": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:instagram.com/p/Dgq1kAuCFWr": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:포베페소문의낙원이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgooUTRPsk7": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSeBEA2iJ0CyNP7k_UtsNHDMUJO3pTj4gT4-JceuGqmOZihF9A": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:docs.google.com/forms/d/e/1FAIpQLSeBEA2iJ0CyNP7k_UtsNHDMUJO3pTj4gT4-JceuGqmOZihF9A": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:한국도로공사길통이차로차로10주년캐릭터순서퍼즐": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgXrVKhzxE5": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "url:instagram.com/p/DgXrVKhzxE5": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "title:레스틸렌차주영campaignopen": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "insta:DgoPzAFEz-f": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "url:instagram.com/p/DgoPzAFEz-f": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "title:영풍문고x하나은행전역pack03첫여행팩댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "insta:DgWi_TJjyn0": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "url:instagram.com/p/DgWi_TJjyn0": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "title:차이커뮤니케이션specialgoods후드집업나도이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  }
  },
  "entries": [
+  {
+   "no": 429,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "차이커뮤니케이션 SPECIAL GOODS 후드 집업 '나도' 이벤트",
+   "prize": "후드 집업 약 5만원 상당 (20명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgWi_TJjyn0/",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "@artistchai_official 팔로우+'나도' 댓글 (1317→1318)",
+   "keys": [
+    "insta:DgWi_TJjyn0",
+    "url:instagram.com/p/DgWi_TJjyn0",
+    "title:차이커뮤니케이션specialgoods후드집업나도이벤트"
+   ]
+  },
+  {
+   "no": 428,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "영풍문고 X 하나은행 전역 PACK 03 첫 여행팩 댓글 이벤트",
+   "prize": "롯데월드 이용권 2매(10명)·적립금 1만원(10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgoPzAFEz-f/",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "@ypbooks_official 팔로우+@juho_jang91 태그·이유 댓글 (326→327). 좋아요는 미실시",
+   "keys": [
+    "insta:DgoPzAFEz-f",
+    "url:instagram.com/p/DgoPzAFEz-f",
+    "title:영풍문고x하나은행전역pack03첫여행팩댓글이벤트"
+   ]
+  },
+  {
+   "no": 427,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "레스틸렌 × 차주영 CAMPAIGN OPEN 감상평 이벤트",
+   "prize": "할리스 아메리카노 기프티콘 (100명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgXrVKhzxE5/",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "@restylanekorea 팔로우+좋아요(3756→3757)+감상평 댓글+@mychoinki_88 태그 (1659→1660)",
+   "keys": [
+    "insta:DgXrVKhzxE5",
+    "url:instagram.com/p/DgXrVKhzxE5",
+    "title:레스틸렌차주영campaignopen"
+   ]
+  },
+  {
+   "no": 426,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "한국도로공사 길통이·차로차로 10주년 캐릭터 순서 퍼즐",
+   "prize": "10주년 미니키링 인형세트(100명)·캐릭터 키캡키링(100명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgooUTRPsk7/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우+좋아요(503)+정답 댓글 A-2,B-1,C-3 (855→856) → 프로필 링크(litt.ly/koreaexpressway) 구글폼 제출 '응답이 기록되었습니다' (폼 1FAIpQLSeBEA2iJ0CyNP7k_UtsNHDMUJO3pTj4gT4-JceuGqmOZihF9A)",
+   "keys": [
+    "insta:DgooUTRPsk7",
+    "gform:1FAIpQLSeBEA2iJ0CyNP7k_UtsNHDMUJO3pTj4gT4-JceuGqmOZihF9A",
+    "url:docs.google.com/forms/d/e/1FAIpQLSeBEA2iJ0CyNP7k_UtsNHDMUJO3pTj4gT4-JceuGqmOZihF9A",
+    "title:한국도로공사길통이차로차로10주년캐릭터순서퍼즐"
+   ]
+  },
+  {
+   "no": 425,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "포베페 소문의 낙원 이벤트",
+   "prize": "배달의민족 5,000원 상품권 (50명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "20:00",
+   "url": "https://www.instagram.com/p/Dgq1kAuCFWr/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@povera_mall 팔로우+리포스트(169→170)+댓글 '육아의낙원포베페' (458→459)",
+   "keys": [
+    "insta:Dgq1kAuCFWr",
+    "url:instagram.com/p/Dgq1kAuCFWr",
+    "title:포베페소문의낙원이벤트"
+   ]
+  },
+  {
+   "no": 424,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "GS25 X 신인감독 김연경2 콜라보 디저트 기대평 이벤트",
+   "prize": "GS25 모바일상품권 5,000원 (50명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrT6ZoPft4/",
+   "result": "대기",
+   "announcedAt": "2027-01-22",
+   "note": "@gs25_official 팔로우+좋아요(4767→4768)+기대평 댓글 (498→499). DM 공유 단계는 지인에게 DM을 보내지 않아 생략",
+   "keys": [
+    "insta:DgrT6ZoPft4",
+    "url:instagram.com/p/DgrT6ZoPft4",
+    "title:gs25x신인감독김연경2콜라보디저트기대평이벤트"
+   ]
+  },
+  {
+   "no": 423,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "플로리다 오렌지주스 초성 퀴즈 이벤트",
+   "prize": "플로리다 오렌지주스 (50명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrhrIDD0Ko/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@floridaoj_kr 팔로우+좋아요(826→827)+정답 마그네슘 댓글+@jamesgyeom 태그 (827→828)",
+   "keys": [
+    "insta:DgrhrIDD0Ko",
+    "url:instagram.com/p/DgrhrIDD0Ko",
+    "title:플로리다오렌지주스퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 422,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "GrapeSEED Tutor TuTu를 찾아라",
+   "prize": "투썸플레이스 1만원 기프트카드 (25명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgoGTMZkv7X/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@grapeseed.tutor 팔로우+좋아요(1480→1481)+정답 12마리 댓글 (1913→1914)",
+   "keys": [
+    "insta:DgoGTMZkv7X",
+    "url:instagram.com/p/DgoGTMZkv7X",
+    "title:grapeseedtutortutu를찾아라"
+   ]
+  },
+  {
+   "no": 421,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "첫인상 자신감 UP 이벤트 (클래시스)",
+   "prize": "스타벅스 아이스 아메리카노 (30명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgXrPxbOrwZ/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@classys_kr 팔로우+좋아요(626→627)+4번 선택 이유 댓글+@jubi0514 태그 (577→578)",
+   "keys": [
+    "insta:DgXrPxbOrwZ",
+    "url:instagram.com/p/DgXrPxbOrwZ",
+    "title:첫인상자신감up이벤트"
+   ]
+  },
+  {
+   "no": 420,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "경북도청 푸르지오 퍼스티온 댓글 이벤트",
+   "prize": "스타벅스 아메리카노 Tall (50명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgXBJc3mHTs/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@prugiolife 팔로우+좋아요(876→877)+댓글 '3번 골프연습장·스크린골프' #경북도청푸르지오퍼스티온 (945→946)",
+   "keys": [
+    "insta:DgXBJc3mHTs",
+    "url:instagram.com/p/DgXBJc3mHTs",
+    "title:경북도청푸르지오퍼스티온댓글이벤트"
+   ]
+  },
+  {
+   "no": 419,
+   "appliedAt": "2026-12-12",
+   "platform": "자체사이트",
+   "title": "광주교통공사 하반기 홈페이지 이용 고객 만족도 조사",
+   "prize": "음료 교환권 5,000원 (40명 추첨)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.grtc.co.kr/subway/poll/poll136",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "19문항 1페이지씩 완주 → '설문조사를 완료하였습니다' 확인 (야간 1차에 제출, 기록 누락분 보완)",
+   "keys": [
+    "url:grtc.co.kr/subway/poll/poll136",
+    "title:광주교통공사하반기홈페이지이용고객만족도조사"
+   ]
+  },
   {
    "no": 414,
    "appliedAt": "2026-12-12",
