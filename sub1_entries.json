@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T16:50:40+09:00",
+ "generatedAt": "2026-12-12T17:10:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부 228",
- "count": 273,
+ "count": 276,
  "summary": {
-  "total": 273,
+  "total": 276,
   "won": 0,
   "lost": 0,
-  "wait": 273,
-  "withAnnounce": 145,
+  "wait": 276,
+  "withAnnounce": 147,
   "announcePassed": 0
  },
  "byKey": {
@@ -397,7 +397,13 @@
   "insta:DgoOvnWRa1k": 1,
   "insta:DgZbzusRM2Y": 1,
   "insta:Dgyf8AmE51E": 1,
-  "naverform:JwRc40jOXhC": 1
+  "naverform:JwRc40jOXhC": 1,
+  "gform:1FAIpQLScd-Q_1BJffJ058ey7tcuOZix8VOCuq-JB87OQN3c_7ONnDvA": 1,
+  "youtube:SongpaguOffice": 1,
+  "gform:1FAIpQLSfN2tAtm92J3FiK-Dj-xrGA1m7_EWcILapfRQ5cq_qEBfxECw": 1,
+  "instagram:Dgy_bZ8PVKw": 1,
+  "naverform:59F83MHYdFq": 1,
+  "youtube:pobakr": 1
  },
  "entries": [
   {
@@ -4905,6 +4911,57 @@
    "keys": [
     "insta:Dgyf8AmE51E",
     "naverform:JwRc40jOXhC"
+   ]
+  },
+  {
+   "no": 274,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "2026 송파구청 SNS 이용자 설문조사",
+   "prize": "문화상품권 1만원권 (100명) / 메가커피 5,000원권 (100명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScd-Q_1BJffJ058ey7tcuOZix8VOCuq-JB87OQN3c_7ONnDvA/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "송파TV(@SongpaguOffice) 유튜브 구독 + '구독중' 화면 캡처 첨부해 설문 제출 완료('응답이 기록되었습니다'). 대상 '누구나'(비거주 응답), 발표는 송파구청 블로그 게시",
+   "keys": [
+    "gform:1FAIpQLScd-Q_1BJffJ058ey7tcuOZix8VOCuq-JB87OQN3c_7ONnDvA",
+    "youtube:SongpaguOffice"
+   ]
+  },
+  {
+   "no": 275,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "오송첨단의료산업진흥재단 2027년 소원 댓글 이벤트",
+   "prize": "메가MGC커피 더블 아아 세트 모바일쿠폰 (50명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgy_bZ8PVKw/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@kbiohealth 팔로우 + 2027 새해 소원 댓글 게시 후 캡처 첨부해 구글폼 제출('응답이 기록되었습니다'). 폼의 참여채널 선택지에 유튜브가 없어 인스타그램으로 참여",
+   "keys": [
+    "gform:1FAIpQLSfN2tAtm92J3FiK-Dj-xrGA1m7_EWcILapfRQ5cq_qEBfxECw",
+    "instagram:Dgy_bZ8PVKw"
+   ]
+  },
+  {
+   "no": 276,
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "2026 행정공제회 유튜브 콘텐츠 어워즈 (올해의 최애 콘텐츠)",
+   "prize": "네이버페이 상품권 3,000원권 (30명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/59F83MHYdFq",
+   "result": "대기",
+   "announcedAt": "2026-12-30",
+   "note": "대한지방행정공제회(@pobakr) 구독 + 계정 닉네임 보이는 캡처 첨부, '1분 가이드' 코너 선택해 네이버폼 제출('답변이 제출되었습니다')",
+   "keys": [
+    "naverform:59F83MHYdFq",
+    "youtube:pobakr"
    ]
   }
  ]
