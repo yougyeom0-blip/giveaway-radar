@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T13:05:00+09:00",
+ "generatedAt": "2026-12-12T13:30:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부",
- "count": 91,
+ "count": 92,
  "summary": {
-  "total": 91,
+  "total": 92,
   "won": 0,
   "lost": 0,
-  "wait": 91,
-  "withAnnounce": 27,
+  "wait": 92,
+  "withAnnounce": 28,
   "announcePassed": 0
  },
  "byKey": {
@@ -123,8 +123,11 @@
   "url:10news.kofst.or.kr/vote/vote.asp": 49,
   "title:2026 올해 10대 뉴스 투표": 49,
   "naverform:CUle9X7sxYG": 50,
+  "title:2026년 스마트 양평톡톡 만족도 조사": 50,
   "naverform:AXwqcHBrOdW": 51,
+  "title:2026년 양평군 군정홍보 선호도 및 실태조사": 51,
   "gform:1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg": 52,
+  "title:용인문화재단 2026 5대사업을 뽑아주세요 이벤트": 52,
   "gform:1FAIpQLSeUjEWHjgZ9mgw8Zy11tWxgKiibSxTw4kj0JCN8HA_VuwdPdw": 89,
   "instagram:DgYqkUNE-EP": 53,
   "title:중고제 과거시험 · 바로알기 퀴즈 이벤트": 53,
@@ -186,16 +189,14 @@
   "nform:E9WZ4GYvUh1": 84,
   "insta:Dgq2yO1T2n3": 85,
   "gform:1FAIpQLScgButsyygRorzju8oP4TTt_84cfpSYTl3XLO9dTNM3rYVcmg": 85,
-  "title:2026년 스마트 양평톡톡 만족도 조사": 50,
-  "title:2026년 양평군 군정홍보 선호도 및 실태조사": 51,
-  "title:용인문화재단 2026 5대사업을 뽑아주세요 이벤트": 52,
   "insta:DgqxFiCEgy5": 86,
   "nform:5KJcWLUo9M2": 87,
   "url:timeetf.co.kr/board/board.php?bbsid=event&idx=5": 88,
   "insta:DgYqkUNE-EP": 89,
   "nform:IRrJIRV5XgV": 90,
   "insta:DgpSaNtEg0k": 90,
-  "nform:HZZM5lBWiuI": 91
+  "nform:HZZM5lBWiuI": 91,
+  "nform:I983lwREuRe": 92
  },
  "entries": [
   {
@@ -1747,6 +1748,22 @@
     "nform:HZZM5lBWiuI"
    ],
    "no": 91
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "네이버폼",
+   "title": "경기도 뉴스레터 퀴즈 미션 3주차 (경기 온잇 마켓)",
+   "prize": "네이버페이 포인트 5천원권 (매주 50명·총 200명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "23:30",
+   "url": "https://form.naver.com/response/I983lwREuRe",
+   "result": "대기",
+   "announcedAt": "2026-12-30",
+   "note": "정답 \"온잇\"(경기 온잇 마켓) 제출, 구독 이메일·연락처·개인정보 동의 2건(\"답변이 제출되었습니다\" 확인). 4주차 퀴즈는 12-15 공개",
+   "keys": [
+    "nform:I983lwREuRe"
+   ],
+   "no": 92
   }
  ]
 }
