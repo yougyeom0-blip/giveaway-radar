@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T13:40:00+09:00",
+ "generatedAt": "2026-12-12T13:21:56+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부",
- "count": 146,
+ "count": 154,
  "summary": {
-  "total": 146,
+  "total": 154,
   "won": 0,
   "lost": 0,
-  "wait": 146,
-  "withAnnounce": 71,
+  "wait": 154,
+  "withAnnounce": 79,
   "announcePassed": 0
  },
  "byKey": {
@@ -247,7 +247,23 @@
   "dinnerqueen:1696991": 143,
   "dinnerqueen:1695523": 144,
   "dinnerqueen:1695526": 145,
-  "dinnerqueen:1684842": 146
+  "dinnerqueen:1684842": 146,
+  "insta:DgELa8TDwZp": 147,
+  "url:instagram.com/p/DgELa8TDwZp": 147,
+  "insta:Dgv8ojBEnCv": 148,
+  "url:instagram.com/p/Dgv8ojBEnCv": 148,
+  "insta:DfY9l01hCrQ": 149,
+  "url:instagram.com/p/DfY9l01hCrQ": 149,
+  "insta:DgYzXK1HeCN": 150,
+  "url:instagram.com/p/DgYzXK1HeCN": 150,
+  "insta:Dgq1kAuCFWr": 151,
+  "url:instagram.com/p/Dgq1kAuCFWr": 151,
+  "insta:DfEQrBLNse8": 152,
+  "url:instagram.com/p/DfEQrBLNse8": 152,
+  "insta:Df9DyRwktBY": 153,
+  "url:instagram.com/p/Df9DyRwktBY": 153,
+  "url:youtube.com/watch?v=M6s9-oB1Tqo": 154,
+  "youtube:M6s9-oB1Tqo": 154
  },
  "entries": [
   {
@@ -2676,6 +2692,142 @@
     "dinnerqueen:1684842"
    ],
    "no": 146
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "[서울시평생학습종합포털] 수강 강좌 추천 이벤트",
+   "prize": "올리브영 모바일 상품권 5천원권 (200명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgELa8TDwZp/",
+   "result": "대기",
+   "announcedAt": "2026-12-31",
+   "note": "신규 팔로우 + 추천 수강강좌 댓글 · 팔로우·댓글 완료",
+   "keys": [
+    "insta:DgELa8TDwZp",
+    "url:instagram.com/p/DgELa8TDwZp"
+   ],
+   "no": 147
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "2026년 운동 결산 & 2027년 운동 다짐 댓글 이벤트 (올림픽수영장)",
+   "prize": "치킨 교환권 (40명)",
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgv8ojBEnCv/",
+   "result": "대기",
+   "announcedAt": "2026-12-29",
+   "note": "팔로우 + 결산·다짐 댓글 · 완료",
+   "keys": [
+    "insta:Dgv8ojBEnCv",
+    "url:instagram.com/p/Dgv8ojBEnCv"
+   ],
+   "no": 148
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "[백조씽크] 깜뽀르테 팝업 소문내기 이벤트",
+   "prize": "투썸플레이스 1만원권 (50명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DfY9l01hCrQ/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "친구 태그 + 기대평 댓글 · 팔로우·댓글 완료",
+   "keys": [
+    "insta:DfY9l01hCrQ",
+    "url:instagram.com/p/DfY9l01hCrQ"
+   ],
+   "no": 149
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "함양관광 팔로워 1만 기념 이벤트",
+   "prize": "편의점 5천원 쿠폰 (50명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgYzXK1HeCN/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우+좋아요+스토리공유+참여완료 댓글 → 스토리 공유는 못 해 팔로우·좋아요·댓글만 완료",
+   "keys": [
+    "insta:DgYzXK1HeCN",
+    "url:instagram.com/p/DgYzXK1HeCN"
+   ],
+   "no": 150
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "포베페 소문의 낙원 이벤트",
+   "prize": "배달의민족 5천원 상품권 (50명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgq1kAuCFWr/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우 + 리그램/댓글 · 팔로우·댓글 완료(리그램 미실시)",
+   "keys": [
+    "insta:Dgq1kAuCFWr",
+    "url:instagram.com/p/Dgq1kAuCFWr"
+   ],
+   "no": 151
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "[대한민국 정부] 우리 아빠는 (인스타) 댓글 이벤트",
+   "prize": "백화점 상품권 3만원(10명)·베이커리 교환권 5천원(40명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DfEQrBLNse8/",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "영상 속 장면 + 우리 아빠 이야기 댓글 · 좋아요·댓글 완료",
+   "keys": [
+    "insta:DfEQrBLNse8",
+    "url:instagram.com/p/DfEQrBLNse8"
+   ],
+   "no": 152
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "[경상일보] 팔로우하고 응원 댓글 이벤트",
+   "prize": "컴포즈커피 아메리카노(60명)·투썸 등",
+   "deadline": "2026-12-28",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Df9DyRwktBY/",
+   "result": "대기",
+   "announcedAt": "2026-12-31",
+   "note": "이미 응모됨(1주 전 댓글·팔로잉·좋아요 확인) · 추가 동작 없음",
+   "keys": [
+    "insta:Df9DyRwktBY",
+    "url:instagram.com/p/Df9DyRwktBY"
+   ],
+   "no": 153
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "platform": "유튜브",
+   "title": "[NH농협상호금융] NH지갑참견 2편 사연모집 댓글 이벤트",
+   "prize": "투썸플레이스 아메리카노(R) (100명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=M6s9-oB1Tqo",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독(기존)·좋아요·댓글 완료 (돈되는생활팁/@가가후 채널)",
+   "keys": [
+    "url:youtube.com/watch?v=M6s9-oB1Tqo",
+    "youtube:M6s9-oB1Tqo"
+   ],
+   "no": 154
   }
  ]
 }
