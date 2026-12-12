@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T15:05:00+09:00",
+ "generatedAt": "2026-12-12T16:10:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 2 장부",
- "count": 428,
+ "count": 433,
  "summary": {
-  "total": 428,
+  "total": 433,
   "won": 0,
   "lost": 0,
-  "wait": 428,
-  "withAnnounce": 259,
+  "wait": 433,
+  "withAnnounce": 263,
   "announcePassed": 0
  },
  "byKey": {
@@ -1068,7 +1068,17 @@
   "naverform:AfJ4VwFUBhq": 427,
   "url:https://form.naver.com/response/afj4vwfubhq": 427,
   "title:국가해양환경온라인교육센터플랫폼이용만족도및교육과정설문조사이벤트": 427,
-  "title:2026년장애통계데이터포털이용자만족도및의견조사": 428
+  "title:2026년장애통계데이터포털이용자만족도및의견조사": 428,
+  "title:대한민국정부국가정상화프로젝트영상댓글이벤트": 429,
+  "url:https://youtu.be/pugiok3rwow": 429,
+  "title:여수광양항만공사2026ygpa어워즈유튜브구독이벤트": 430,
+  "url:https://www.youtube.com/post/ugkxf8v4svxrz4djhah0_hgp-am-qv6dcajg": 430,
+  "title:재기발랄재도전온더블럭1화댓글이벤트": 431,
+  "url:https://youtu.be/71l-xhwmspe": 431,
+  "title:찾아가는양조장유튜브구독이벤트": 432,
+  "url:https://www.youtube.com/post/ugkxyxoawdwjts-tppwpfiiezoi-yibvaa7b": 432,
+  "title:하츠유튜브구독이벤트하츠가준비한선물한상": 433,
+  "url:https://www.youtube.com/shorts/qlehhbxqngs": 433
  },
  "entries": [
   {
@@ -8539,6 +8549,91 @@
    "note": "전체 문항 응답 후 제출 완료(설문응답 정상 처리 알림 확인). 당첨자 개별 문자 발송 안내",
    "keys": [
     "title:2026년장애통계데이터포털이용자만족도및의견조사"
+   ]
+  },
+  {
+   "no": 429,
+   "appliedAt": "2026-12-12",
+   "title": "[대한민국정부] 국가정상화 프로젝트 영상 댓글 이벤트",
+   "prize": "장보기상품권 3만원 상당×5명·문화상품권 1만원×10명·커피상품권 3천원×100명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://youtu.be/puGIoK3RWOw",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "유튜브 구독+좋아요+댓글(@gamethreesang) 완료. 댓글에 아빠 이야기·국가정상화 응원 포함. 발표는 해당 영상 고정댓글",
+   "keys": [
+    "title:대한민국정부국가정상화프로젝트영상댓글이벤트",
+    "url:https://youtu.be/pugiok3rwow"
+   ]
+  },
+  {
+   "no": 430,
+   "appliedAt": "2026-12-12",
+   "title": "[여수광양항만공사] 2026 YGPA 어워즈 유튜브 구독 이벤트",
+   "prize": "투썸플레이스 뉴욕 치즈 피스 (30명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/post/UgkxF8V4sVXRZ4dJhAh0_Hgp-am-Qv6dCAjg",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "채널 구독+게시물 좋아요+댓글(후보 ② 현직자 리얼토크 응원) 완료. @gamethreesang",
+   "keys": [
+    "title:여수광양항만공사2026ygpa어워즈유튜브구독이벤트",
+    "url:https://www.youtube.com/post/ugkxf8v4svxrz4djhah0_hgp-am-qv6dcajg"
+   ]
+  },
+  {
+   "no": 431,
+   "appliedAt": "2026-12-12",
+   "title": "[재기발랄] 재도전 온더블럭 1화 댓글 이벤트",
+   "prize": "모바일 커피 쿠폰 (20명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://youtu.be/71L-XHWMspE",
+   "result": "대기",
+   "announcedAt": "2026-12-30",
+   "note": "구독+좋아요+댓글(@gamethreesang) 후 구글폼에 구독/댓글 인증 캡처 2장 첨부해 제출 완료",
+   "keys": [
+    "title:재기발랄재도전온더블럭1화댓글이벤트",
+    "url:https://youtu.be/71l-xhwmspe"
+   ]
+  },
+  {
+   "no": 432,
+   "appliedAt": "2026-12-12",
+   "title": "찾아가는 양조장 유튜브 구독 이벤트",
+   "prize": "찾아가는 양조장 전용잔(50명)·올리브영 기프트카드 3만원권(20명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/post/UgkxYXoawdwJTS-TPPwPfIiezoi-yIbVaa7B",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "채널(@visitksool) 구독 후 구독중 화면 캡처를 구글폼(forms.gle/Y8Cbs5cMLHN6YB987)에 첨부해 제출 완료. 발표는 게시물 공지",
+   "keys": [
+    "title:찾아가는양조장유튜브구독이벤트",
+    "url:https://www.youtube.com/post/ugkxyxoawdwjts-tppwpfiiezoi-yibvaa7b"
+   ]
+  },
+  {
+   "no": 433,
+   "appliedAt": "2026-12-12",
+   "title": "[하츠] 유튜브 구독 이벤트 〈하츠가 준비한 선물 한 상〉",
+   "prize": "하츠 포미바 스팀청소기(3명)·빈앤홈 커피머신(3명)·신세계상품권 5천원권(94명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/shorts/QLeHhbxQnGs",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "채널(@_haatz) 구독 후 구독중 화면 캡처를 채널 링크의 구글폼에 첨부해 제출 완료. 발표 12/23 15:00 커뮤니티·개별",
+   "keys": [
+    "title:하츠유튜브구독이벤트하츠가준비한선물한상",
+    "url:https://www.youtube.com/shorts/qlehhbxqngs"
    ]
   }
  ]
