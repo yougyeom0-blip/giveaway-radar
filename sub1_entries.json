@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T17:25:00+09:00",
+ "generatedAt": "2026-12-12T17:45:00+09:00",
  "today": "2026-12-12",
- "source": "서브폰 1 장부 221",
- "count": 221,
+ "source": "서브폰 1 장부 222",
+ "count": 222,
  "summary": {
-  "total": 221,
+  "total": 222,
   "won": 0,
   "lost": 0,
-  "wait": 221,
-  "withAnnounce": 119,
+  "wait": 222,
+  "withAnnounce": 120,
   "announcePassed": 0
  },
  "byKey": {
@@ -352,7 +352,8 @@
   "insta:DgYpFrXBHCa": 1,
   "naverform:9NhZvifduUk": 1,
   "insta:DgZT-P3Pi5x": 1,
-  "insta:DgpBYSKDwPZ": 1
+  "insta:DgpBYSKDwPZ": 1,
+  "insta:Df0v_uGTuIC": 1
  },
  "entries": [
   {
@@ -4006,6 +4007,22 @@
    "note": "기존 팔로잉 + 좋아요 + 댓글(직잭어워즈) 게시 / 믹스테이크 링크·스토리 태그 공유 미실시",
    "keys": [
     "insta:DgpBYSKDwPZ"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 222,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "2026년 KICJ(한국형사·법무정책연구원) SNS 채널 만족도 조사 이벤트",
+   "prize": "5,000원 상당 기프티콘 (100명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Df0v_uGTuIC/",
+   "announcedAt": "2026-12-18",
+   "note": "@kicj.kr 신규 팔로우 + 좋아요 + 댓글 게시 / 설문(surveys.kr)은 첫 화면에 'AI 등 자동화 도구 응답 금지' 명시되어 미참여(정책상 제외)",
+   "keys": [
+    "insta:Df0v_uGTuIC"
    ],
    "result": "대기"
   }
