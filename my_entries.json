@@ -4,13 +4,13 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 385,
+ "count": 386,
  "summary": {
-  "total": 385,
+  "total": 386,
   "won": 1,
   "lost": 8,
-  "wait": 376,
-  "withAnnounce": 106,
+  "wait": 377,
+  "withAnnounce": 107,
   "announcePassed": 28
  },
  "byKey": {
@@ -1041,6 +1041,18 @@
   "title:투어전북전북뉴스레터구독": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "gform:1FAIpQLSfH1YVxIwTbEhfyWWR_k4Gh5xkxGtcKhYjxsqY1ynpicGAxIg": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "url:instagram.com/p/Dgge8Cnj1aH": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:경기상상캠퍼스만족도조사이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
   }
  },
  "entries": [
@@ -7611,6 +7623,24 @@
    "keys": [
     "url:tour.jb.go.kr/usr/tourhelper/newsletter/reject/apply.do",
     "title:투어전북전북뉴스레터구독"
+   ]
+  },
+  {
+   "no": 387,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "2026 경기상상캠퍼스 만족도 조사 이벤트",
+   "prize": "다이소 모바일 금액권 5,000원 (100명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfH1YVxIwTbEhfyWWR_k4Gh5xkxGtcKhYjxsqY1ynpicGAxIg/viewform",
+   "note": "인스타 @sscampus.kr 팔로우·좋아요·응원 댓글 남기고 만족도 조사 제출(15:20). 당첨 연락은 인스타 DM(@yougyeom0)",
+   "keys": [
+    "gform:1FAIpQLSfH1YVxIwTbEhfyWWR_k4Gh5xkxGtcKhYjxsqY1ynpicGAxIg",
+    "url:instagram.com/p/Dgge8Cnj1aH",
+    "title:경기상상캠퍼스만족도조사이벤트"
    ]
   }
  ]
