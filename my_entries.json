@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-13T01:00:00+09:00",
+ "generatedAt": "2026-12-13T01:30:00+09:00",
  "today": "2026-12-13",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 471,
+ "count": 472,
  "summary": {
-  "total": 471,
+  "total": 472,
   "won": 1,
   "lost": 11,
-  "wait": 459,
+  "wait": 460,
   "withAnnounce": 147,
   "announcePassed": 25
  },
@@ -1188,9 +1188,30 @@
   "title:한일전기한일의느린우체통1년뒤편지": 475,
   "insta:Dgv8ojBEnCv": 476,
   "url:instagram.com/p/Dgv8ojBEnCv": 476,
-  "title:올림픽수영장2026운동결산2027운동다짐": 476
+  "title:올림픽수영장2026운동결산2027운동다짐": 476,
+  "insta:Dgwk4U8k5iY": 477,
+  "url:instagram.com/p/Dgwk4U8k5iY": 477,
+  "title:KT2026겨울간식대항전댓글이벤트": 477
  },
  "entries": [
+  {
+   "no": 477,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[KT] 2026 겨울 간식 대항전 댓글 이벤트",
+   "prize": "네이버페이 5만(5명)·다이소 1만(30명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgwk4U8k5iY/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "@kt.corp 팔로우+좋아요(3745→3746)+라운드별 선택(슈붕·호떡·어묵·군고구마·핫초코·갓구운빵) 댓글(2261→2262)",
+   "keys": [
+    "insta:Dgwk4U8k5iY",
+    "url:instagram.com/p/Dgwk4U8k5iY",
+    "title:KT2026겨울간식대항전댓글이벤트"
+   ]
+  },
   {
    "no": 476,
    "appliedAt": "2026-12-13",
