@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-12T13:05:00+09:00",
+ "generatedAt": "2026-12-12T14:10:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 2 장부",
- "count": 303,
+ "count": 305,
  "summary": {
-  "total": 303,
+  "total": 305,
   "won": 0,
   "lost": 0,
-  "wait": 303,
+  "wait": 305,
   "withAnnounce": 155,
   "announcePassed": 0
  },
@@ -678,7 +678,14 @@
   "title:2026년청소년상상티움퀴즈이벤트": 302,
   "naverform:CpaIiWRnHsP": 303,
   "url:https://form.naver.com/response/cpaiiwrnhsp": 303,
-  "title:2026년withyourperspective독자의견설문조사": 303
+  "title:2026년withyourperspective독자의견설문조사": 303,
+  "naverform:BHYVR6InSQX": 304,
+  "url:https://form.naver.com/response/bhyvr6insqx": 304,
+  "title:1q200커버드콜액티브etf신규상장퀴즈이벤트1220": 304,
+  "title:1q200커버드콜액티브etf신규상장퀴즈": 304,
+  "url:youtube.com/watch?v=Oyv04FXSzgY": 305,
+  "url:https://www.youtube.com/watch?v=oyv04fxszgy": 305,
+  "title:레티널소개영상댓글로네이버페이받자이벤트": 305
  },
  "entries": [
   {
@@ -5905,6 +5912,43 @@
     "naverform:CpaIiWRnHsP",
     "url:https://form.naver.com/response/cpaiiwrnhsp",
     "title:2026년withyourperspective독자의견설문조사"
+   ]
+  },
+  {
+   "no": 304,
+   "appliedAt": "2026-12-12",
+   "title": "[1Q ETF] 200커버드콜액티브 ETF 신규 상장 퀴즈 이벤트",
+   "prize": "경품 공지 참고",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "네이버폼",
+   "url": "https://form.naver.com/response/BHYVR6InSQX",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼(BHYVR6InSQX) — 정답 '주도산업'+'주주환원' 입력, '답변이 제출되었습니다' 확인 2026-12-12",
+   "keys": [
+    "naverform:BHYVR6InSQX",
+    "url:https://form.naver.com/response/bhyvr6insqx",
+    "title:1q200커버드콜액티브etf신규상장퀴즈이벤트1220",
+    "title:1q200커버드콜액티브etf신규상장퀴즈"
+   ]
+  },
+  {
+   "no": 305,
+   "appliedAt": "2026-12-12",
+   "title": "레티널 소개 영상 댓글 이벤트(신용보증기금)",
+   "prize": "상품권 네이버페이 포인트 5천원 (40명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=Oyv04FXSzgY",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "유튜브 영상(Oyv04FXSzgY)에 원천기술 소감 댓글 게시(@gamethreesang, '0초 전' 확인) 2026-12-12",
+   "keys": [
+    "url:youtube.com/watch?v=Oyv04FXSzgY",
+    "url:https://www.youtube.com/watch?v=oyv04fxszgy",
+    "title:레티널소개영상댓글로네이버페이받자이벤트"
    ]
   }
  ]
