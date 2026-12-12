@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-13T04:52:57+09:00",
+ "generatedAt": "2026-12-13T05:05:00+09:00",
  "today": "2026-12-13",
  "source": "서브폰 3 장부",
- "count": 191,
+ "count": 195,
  "summary": {
-  "total": 191,
+  "total": 195,
   "won": 0,
   "lost": 0,
-  "wait": 191,
-  "withAnnounce": 106,
+  "wait": 195,
+  "withAnnounce": 107,
   "announcePassed": 1
  },
  "byKey": {
@@ -3933,6 +3933,74 @@
    "keys": [
     "yt:puGIoK3RWOw",
     "title:대한민국정부국가정상화프로젝트우리아빠는영상댓글이벤트"
+   ]
+  },
+  {
+   "no": 193,
+   "appliedAt": "2026-12-13",
+   "platform": "구글폼",
+   "title": "[사이언스올] 2026 사이언스올 새해 인사말 어드벤트 EVENT",
+   "prize": "[투썸플레이스] 떠먹는 아박+아메리카노R 기프티콘 (100명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSemSDzY1GFbo3J_rYDMMdRBLZ3jE5WOVeQMsaG8Js6JY516Cw/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "로그인 없이 2단계 폼 제출 완료('응답이 기록되었습니다'). 정답 ①별 ②무지개.",
+   "keys": [
+    "gshort:Gxx5YJZ2kZ6cgCncA",
+    "gform:1FAIpQLSemSDzY1GFbo3J_rYDMMdRBLZ3jE5WOVeQMsaG8Js6JY516Cw"
+   ]
+  },
+  {
+   "no": 194,
+   "appliedAt": "2026-12-13",
+   "platform": "구글폼",
+   "title": "[ TIME 액티브 ETF ] 연금 고민 설문하고 투썸커피 받자 이벤트",
+   "prize": "투썸플레이스 따뜻한 아메리카노R (200명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "23:59",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "자체 사이트 이벤트 페이지의 응모 폼이 로그인 없이 열려 제출('응답이 기록되었습니다'). 고민 유형 '장기 투자의 부담' 선택. 매수 인증 이벤트는 구매 조건이라 제외.",
+   "keys": [
+    "url:timeetf.co.kr/board/board.php?bbsid=event&idx=5",
+    "gshort:jsUQuu1idkzYGz3A8",
+    "gform:1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw"
+   ]
+  },
+  {
+   "no": 195,
+   "appliedAt": "2026-12-13",
+   "platform": "네이버폼",
+   "title": "모두의 카드 영상 캠페인 설문조사",
+   "prize": "백화점 상품권 3만원권(5명)·치킨 교환권(10명)·커피 교환권(85명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "00:00",
+   "url": "https://form.naver.com/response/8dZF4fC3RY0",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "로그인 없이 35문항 제출('답변이 제출되었습니다'). 인지도 '이름만 들어봤다', 이용 '아니오', 대중교통 '기억나지 않음', 성별 '선택하지 않음', 나이 30대, 지역 경상남도.",
+   "keys": [
+    "naverform:8dZF4fC3RY0",
+    "url:form.naver.com/response/8dZF4fC3RY0"
+   ]
+  },
+  {
+   "no": 196,
+   "appliedAt": "2026-12-13",
+   "platform": "자체홈페이지",
+   "title": "미래의 나의 일상을 부탁해 EVENT (GS건설 자이 매거진 BEYOND A.)",
+   "prize": "LG 스탠바이미 2(1명)·LG ThinQ ON AI(3명)·GS25 기프티콘 5천원권(100명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://beyondapartment.kr/events/xi-292",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "로그인 없이 자체 응모 폼 제출, 제출 후 '응모해주셔서 감사합니다.' 표시. 개인정보·뉴스레터 동의 두 칸 모두 필수라 체크.",
+   "keys": [
+    "url:beyondapartment.kr/events/xi-292"
    ]
   }
  ]
