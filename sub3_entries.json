@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-13T08:24:54+09:00",
+ "generatedAt": "2026-12-13T09:20:00+09:00",
  "today": "2026-12-13",
  "source": "서브폰 3 장부",
- "count": 198,
+ "count": 199,
  "summary": {
-  "total": 198,
+  "total": 199,
   "won": 0,
   "lost": 0,
-  "wait": 198,
-  "withAnnounce": 110,
+  "wait": 199,
+  "withAnnounce": 111,
   "announcePassed": 5
  },
  "byKey": {
@@ -711,7 +711,19 @@
   "url:youtube.com/watch?v=pOHrSo6qHqQ": 198,
   "yt:pOHrSo6qHqQ": 198,
   "url:youtube.com/watch?v=1xHypdmyGBM": 199,
-  "yt:1xHypdmyGBM": 199
+  "yt:1xHypdmyGBM": 199,
+  "url:incheon.nid.or.kr/community/notice/view.aspx?center_gubun=g&no=7864&rNum=2": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "gform:1FAIpQLSdQegmIhSkUKTkpZ-dcoZwiTCN6sA_P5rpeX3pkcW-cMMiTtA": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "gshort:KKcTVswa7KA4HbQW8": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  }
  },
  "entries": [
   {
@@ -4058,6 +4070,24 @@
    "keys": [
     "url:youtube.com/watch?v=1xHypdmyGBM",
     "yt:1xHypdmyGBM"
+   ]
+  },
+  {
+   "no": 200,
+   "appliedAt": "2026-12-13",
+   "platform": "구글폼",
+   "title": "인천광역치매센터 치매인식개선사업 활성화를 위한 설문조사",
+   "prize": "모바일 상품권 5천원 상당 (30명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "12:00",
+   "url": "https://forms.gle/KKcTVswa7KA4HbQW8",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "센터 공지 게시물의 구글폼으로 로그인 없이 제출('설문에 응답해주셔서 감사합니다'). 첫 문항인 온라인홍보채널 이용 경험은 '없다'로 응답 — 폼 안내문에 '이용 경험이 없는 경우 설문 참여가 제한됩니다'라 적혀 있어 당첨 대상에서 빠질 수 있음. 성별 남자·30대·인천 외 지역·해당없음.",
+   "keys": [
+    "url:incheon.nid.or.kr/community/notice/view.aspx?center_gubun=g&no=7864&rNum=2",
+    "gform:1FAIpQLSdQegmIhSkUKTkpZ-dcoZwiTCN6sA_P5rpeX3pkcW-cMMiTtA",
+    "gshort:KKcTVswa7KA4HbQW8"
    ]
   }
  ]
