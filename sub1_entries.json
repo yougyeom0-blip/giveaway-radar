@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-12T15:44:38+09:00",
+  "generatedAt": "2026-12-12T16:20:00+09:00",
   "today": "2026-12-12",
   "source": "서브폰 1 장부 228",
-  "count": 233,
+  "count": 243,
   "summary": {
-    "total": 233,
+    "total": 243,
     "won": 0,
     "lost": 0,
-    "wait": 233,
-    "withAnnounce": 129,
+    "wait": 243,
+    "withAnnounce": 130,
     "announcePassed": 0
   },
   "byKey": {
@@ -661,7 +661,7 @@
       ]
     },
     {
-      "no": 18,
+      "no": 236,
       "appliedAt": "2026-12-11",
       "platform": "구글폼",
       "title": "착한가격업소 및 홈페이지 이용자 만족도 설문조사",
@@ -4220,6 +4220,172 @@
         "insta:DgegldXhTFE"
       ],
       "no": 233
+    },
+    {
+      "no": 234,
+      "appliedAt": "2026-12-12",
+      "platform": "인스타그램",
+      "title": "「공공디자인 파일럿」 국민수요 발굴 캠페인 - 불편을 찾습니다",
+      "prize": "편의점 5,000원권 (150명) / 올리브영 5만원 (우수 10명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgYyOkHP_OW/",
+      "announcedAt": "",
+      "result": "대기",
+      "note": "기존 팔로잉·좋아요 확인, 게시 댓글 '참여완료' 작성. 프로필 링크트리→공공디자인 종합정보시스템 공지의 [참여하기] → 구글폼(forms.gle/1APhJ6qZ48wDvg11A) 제출 완료('응답이 기록되었습니다'): 성별·연령(30대)·경험 장소(공원 야외운동기구)·지역 경남·불편 유형·서술·소요 영향·빈도 → 이름·연락처",
+      "keys": [
+        "insta:DgYyOkHP_OW",
+        "gform:1APhJ6qZ48wDvg11A"
+      ]
+    },
+    {
+      "no": 235,
+      "appliedAt": "2026-12-12",
+      "platform": "인스타그램",
+      "title": "2026 핫둘핫둘서울 SNS 만족도 조사 이벤트",
+      "prize": "카페라떼 (150명)",
+      "deadline": "2026-12-21",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Dgwt1govV0z/",
+      "announcedAt": "",
+      "result": "대기",
+      "note": "신규 팔로우·좋아요 + 댓글 게시. 구글폼(forms.gle/tE8AJrWukgkJeVjR8) 3단계 제출('응답이 기록되었습니다'): 인스타 이용·알고리즘 추천·주 1회 이상·행사 정보 목적·채널 만족도(인스타 매우만족/나머지 보통)·종합 매우만족·숏폼·서술·서울 거주 아님(장소가 멀어서)·건의사항",
+      "keys": [
+        "insta:Dgwt1govV0z",
+        "gform:tE8AJrWukgkJeVjR8"
+      ]
+    },
+    {
+      "no": 236,
+      "appliedAt": "2026-12-12",
+      "platform": "인스타그램",
+      "title": "착한가격업소 및 홈페이지 이용자 만족도 설문조사",
+      "prize": "온누리상품권 (100명)",
+      "deadline": "2026-12-16",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Df6soG_oGiE/",
+      "announcedAt": "",
+      "result": "대기",
+      "note": "기존 팔로잉 확인 + 좋아요. 구글폼(forms.gle/ZUA4nJT8RPz4Vvo28) 5단계 30문항 제출('감사합니다' 확인): 이용빈도 월1회 이하·업종 음식점·만족도 최고등급·홈페이지 이용경험·필요 정보·개선점 서술·성별·연령·연락처",
+      "keys": [
+        "insta:Df6soG_oGiE",
+        "gform:ZUA4nJT8RPz4Vvo28"
+      ]
+    },
+    {
+      "no": 237,
+      "appliedAt": "2026-12-12",
+      "platform": "인스타그램",
+      "title": "GS25 도시락 추가 토핑 소문내고 GS25 상품권 타자 이벤트",
+      "prize": "GS25 모바일상품권 5천원 (50명)",
+      "deadline": "2026-12-22",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DguXnOHqWUT/",
+      "announcedAt": "",
+      "result": "대기",
+      "note": "기존 팔로잉 확인 + 좋아요 + 토핑/애드위크 언급 댓글 게시(@mychoinki_88 @gongsihyeog3 태그). 친구 DM 공유 단계는 미실시",
+      "keys": [
+        "insta:DguXnOHqWUT"
+      ]
+    },
+    {
+      "no": 238,
+      "appliedAt": "2026-12-12",
+      "platform": "인스타그램",
+      "title": "무시거 왔수꽈? 아침미소목장 신상 퀴즈 이벤트",
+      "prize": "GS25 모바일상품권 (50명)",
+      "deadline": "2026-12-31",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgZju7PvQzl/",
+      "announcedAt": "",
+      "result": "대기",
+      "note": "좋아요 + 정답 '마카롱' 댓글 게시(@_somisomi @juho_jang91 태그). 친구 DM 공유 단계는 미실시",
+      "keys": [
+        "insta:DgZju7PvQzl"
+      ]
+    },
+    {
+      "no": 239,
+      "appliedAt": "2026-12-12",
+      "platform": "인스타그램",
+      "title": "다누리포털·한국생활안내 누리집 이용자 설문",
+      "prize": "모바일 상품권 (50명)",
+      "deadline": "2026-12-13",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgqyUtPIcP2/",
+      "announcedAt": "",
+      "result": "대기",
+      "note": "기존 팔로잉 확인 + 좋아요 + 댓글 게시. 구글폼(…5Ei--nWVpdR7Y…) 제출('소중한 의견 감사합니다'): 거주지 경남·성별·30대·연락처·동의·응답자유형 기타·이용시점 26년 8월 이후·인지도·개선점·불편사항·기대효과·건의",
+      "keys": [
+        "insta:DgqyUtPIcP2",
+        "gform:1FAIpQLScyp5oJIYG7xGmm5Ei--nWVpdR7Y4o7NoI_dKqabTIrI1iLQQ"
+      ]
+    },
+    {
+      "no": 240,
+      "appliedAt": "2026-12-12",
+      "platform": "유튜브·네이버폼",
+      "title": "유튜브 서산시TV 구독자 이벤트",
+      "prize": "문화상품권 (100명)",
+      "deadline": "2026-12-16",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Dgg4TfPE9iJ/",
+      "announcedAt": "",
+      "result": "대기",
+      "note": "유튜브 @seosancityTV 구독 + 영상 3건(파크골프 EP.01·서산 가을 축제·철새) 좋아요 후 각 화면 캡처, 네이버폼(form.naver.com/response/50iJGLjU1kA)에 구독 인증 1장·좋아요 인증 3장 첨부 제출('답변이 제출되었습니다') + 인스타 팔로우·좋아요·댓글",
+      "keys": [
+        "insta:Dgg4TfPE9iJ",
+        "naverform:50iJGLjU1kA",
+        "url:youtube.com/@seosancityTV"
+      ]
+    },
+    {
+      "no": 241,
+      "appliedAt": "2026-12-12",
+      "platform": "인스타그램",
+      "title": "코레일 대구본부 철도 콘텐츠 투표 이벤트",
+      "prize": "배민 5만원권 (75명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Dgv2LGAk1sS/",
+      "announcedAt": "",
+      "result": "대기",
+      "note": "좋아요 + 투표(⑤ 동대구역 레일택배)·바라는 점 2항목 댓글 게시",
+      "keys": [
+        "insta:Dgv2LGAk1sS"
+      ]
+    },
+    {
+      "no": 242,
+      "appliedAt": "2026-12-12",
+      "platform": "인스타그램",
+      "title": "오서니아 '귀 기울여 주세요' 반려견 귀 건강 캠페인 초성퀴즈",
+      "prize": "마샬 윌렌2 (1명)·발뮤다 더 팟 (2명)·스타벅스 5천원권 (50명)",
+      "deadline": "2026-12-31",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgYhdAOCTwL/",
+      "announcedAt": "2027-01-03",
+      "result": "대기",
+      "note": "좋아요 + 정답 '외이염' 댓글 게시(@mychoinki_88 @gongsihyeog3 태그). 상단 고정 게시물에 응모(공식 안내는 별도 '이벤트 게시물'을 지목하나 해당 게시물에서도 2,400여 명이 동일 방식으로 참여 중). 계정 팔로우 버튼 반영이 화면에서 확인되지 않아 팔로우 상태 미확인",
+      "keys": [
+        "insta:DgYhdAOCTwL"
+      ]
+    },
+    {
+      "no": 243,
+      "appliedAt": "2026-12-12",
+      "platform": "인스타그램",
+      "title": "TIGER ETF 빈칸 채우기 이벤트",
+      "prize": "TIGER ETF 굿즈/상품 (50명)",
+      "deadline": "2026-12-31",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgbwVTIoyPm/",
+      "announcedAt": "",
+      "result": "대기",
+      "note": "기존 응모 확인: 좋아요 표시 상태이고 5일 전 '정답은 미래를 보는 안목' 댓글이 이미 게시되어 있어 중복 댓글 없이 확인만 함",
+      "keys": [
+        "insta:DgbwVTIoyPm"
+      ]
     }
   ]
 }
