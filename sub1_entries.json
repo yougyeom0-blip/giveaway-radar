@@ -2,12 +2,12 @@
  "generatedAt": "2026-12-12T14:30:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부 186",
- "count": 186,
+ "count": 190,
  "summary": {
-  "total": 186,
+  "total": 190,
   "won": 0,
   "lost": 0,
-  "wait": 186,
+  "wait": 190,
   "withAnnounce": 105,
   "announcePassed": 0
  },
@@ -3476,6 +3476,74 @@
    "keys": [
     "dinnerqueen:1685490"
    ]
+  },
+  {
+   "no": 187,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "[사천시] 사천 맛집·대표음식 추천 설문 이벤트",
+   "prize": "모바일 상품권 1만원권 (150명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dfje3k5E2XL/",
+   "announcedAt": "",
+   "note": "인스타 게시물 댓글 없이 프로필 링크 네이버폼(naver.me/5kPHtrsr) 17문항 제출, \"답변이 제출되었습니다\" 확인. 거주지는 사천시 외 지역으로 응답",
+   "keys": [
+    "insta:Dfje3k5E2XL",
+    "naverform:DuZ8xVwlfPP"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 188,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "한국고용정보원 임금직업포털 초성 퀴즈 이벤트",
+   "prize": "갤럭시워치9·에어팟프로3·네이버페이 5천원 (총 153명)",
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgwqF9bPfCy/",
+   "announcedAt": "",
+   "note": "@wagework_keis 팔로우·좋아요·정답 댓글(\"로봇공학기술자\") 게시 후 구글폼에 팔로우 캡처·댓글 캡처 업로드 제출, \"응답이 기록되었습니다\" 확인",
+   "keys": [
+    "insta:DgwqF9bPfCy",
+    "gform:1FAIpQLSdc66XHRywx-BC5C0fNll3BcLayDICxQ7Vsk2e0onlhCxi4Vg"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 189,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "2026 경륜·경정 브랜드 공감도 조사 이벤트",
+   "prize": "네이버페이 포인트 5천원 (200명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgypTh7GwTO/",
+   "announcedAt": "",
+   "note": "프로필 링크(litt.ly/kspokrace) → 네이버폼 20문항 5단계 제출, \"답변이 제출되었습니다\" 확인. 댓글 참여는 조건 아님",
+   "keys": [
+    "insta:DgypTh7GwTO",
+    "naverform:JrXZLp8092S"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 190,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "[상주시] 상주 맛집 추천 댓글 이벤트",
+   "prize": "네이버페이 1만원권 (150명)+정성댓글 10명 도리 머그컵",
+   "deadline": "2026-12-20",
+   "deadlineTime": "23:30",
+   "url": "https://www.instagram.com/p/Dgv5PChn1F7/",
+   "announcedAt": "2026-12-24",
+   "note": "@sangju_city·@travel_sangju 팔로우 후 상주 카페 추천 댓글 게시, 네이버폼(naver.me/GvWEGOL0)에 아이디·댓글 캡처 제출, \"답변이 제출되었습니다\" 확인",
+   "keys": [
+    "insta:Dgv5PChn1F7",
+    "naverform:DEPwrnAmG82"
+   ],
+   "result": "대기"
   }
  ]
 }
