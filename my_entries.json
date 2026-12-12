@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-13T01:20:00+09:00",
+ "generatedAt": "2026-12-13T01:00:00+09:00",
  "today": "2026-12-13",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 469,
+ "count": 471,
  "summary": {
-  "total": 469,
+  "total": 471,
   "won": 1,
   "lost": 11,
-  "wait": 457,
+  "wait": 459,
   "withAnnounce": 147,
   "announcePassed": 25
  },
@@ -1182,9 +1182,51 @@
   "title:사람인2026나의하이라이트자랑대회": 473,
   "insta:DgY9sRoi-eu": 474,
   "url:instagram.com/p/DgY9sRoi-eu": 474,
-  "title:비짓세종2026나만의연말명소댓글이벤트": 474
+  "title:비짓세종2026나만의연말명소댓글이벤트": 474,
+  "insta:DgrhkmoASCW": 475,
+  "url:instagram.com/p/DgrhkmoASCW": 475,
+  "title:한일전기한일의느린우체통1년뒤편지": 475,
+  "insta:Dgv8ojBEnCv": 476,
+  "url:instagram.com/p/Dgv8ojBEnCv": 476,
+  "title:올림픽수영장2026운동결산2027운동다짐": 476
  },
  "entries": [
+  {
+   "no": 476,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[올림픽수영장] 2026 운동 결산 & 2027 운동 다짐 댓글 이벤트",
+   "prize": "치킨 교환권(40명)",
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgv8ojBEnCv/",
+   "result": "대기",
+   "announcedAt": "2026-12-29",
+   "note": "@olympic_swimmingpool 팔로우+운동 결산/다짐 댓글(572→573, yougyeom0 지금)",
+   "keys": [
+    "insta:Dgv8ojBEnCv",
+    "url:instagram.com/p/Dgv8ojBEnCv",
+    "title:올림픽수영장2026운동결산2027운동다짐"
+   ]
+  },
+  {
+   "no": 475,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[한일전기] 한일의 느린 우체통 1년 뒤 나에게 보내는 편지",
+   "prize": "컴포즈커피 쿠폰(50명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrhkmoASCW/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@hanil_kr 팔로우+좋아요(448→449)+1년 뒤 편지 댓글(394→395)",
+   "keys": [
+    "insta:DgrhkmoASCW",
+    "url:instagram.com/p/DgrhkmoASCW",
+    "title:한일전기한일의느린우체통1년뒤편지"
+   ]
+  },
   {
    "no": 474,
    "appliedAt": "2026-12-13",
