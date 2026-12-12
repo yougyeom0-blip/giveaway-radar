@@ -1,15 +1,15 @@
 {
  "generatedAt": "2026-12-12T15:45:00+09:00",
- "today": "2026-12-12",
+ "today": "2026-12-13",
  "source": "서브폰 3 장부",
- "count": 187,
+ "count": 188,
  "summary": {
-  "total": 187,
+  "total": 188,
   "won": 0,
   "lost": 0,
-  "wait": 187,
-  "withAnnounce": 104,
-  "announcePassed": 1
+  "wait": 188,
+  "withAnnounce": 105,
+  "announcePassed": 0
  },
  "byKey": {
   "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366": {
@@ -3862,6 +3862,23 @@
     "title:청년문화예술패스알리고치킨받자이벤트"
    ],
    "result": "대기"
+  },
+  {
+   "no": 189,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램(구글폼)",
+   "title": "2026년 경기상상캠퍼스 만족도 조사 이벤트",
+   "prize": "다이소 모바일 금액권 5,000원 (100명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://forms.gle/BFs7sCsrCwouy2oN9",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "구글폼 제출 확인(응답이 기록되었습니다). 팔로우·좋아요 완료, 게시물 댓글은 선행 1건 있음",
+   "keys": [
+    "insta:Dgge8Cnj1aH",
+    "title:2026년 경기상상캠퍼스 만족도 조사 이벤트"
+   ]
   }
  ]
 }
