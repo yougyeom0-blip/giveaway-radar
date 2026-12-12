@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T12:45:00+09:00",
+ "generatedAt": "2026-12-12T15:20:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 3 장부",
- "count": 166,
+ "count": 171,
  "summary": {
-  "total": 166,
+  "total": 171,
   "won": 0,
   "lost": 0,
-  "wait": 166,
-  "withAnnounce": 84,
+  "wait": 171,
+  "withAnnounce": 89,
   "announcePassed": 1
  },
  "byKey": {
@@ -3423,6 +3423,91 @@
    "keys": [
     "insta:DgduHfjpNg5",
     "title:한성기업홈파티밸런스게임"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 168,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "삼천리그룹 '삼천리의 색은 파란색뿐일까?' 댓글 이벤트",
+   "prize": "총 5명 (경품 미확인)",
+   "deadline": "2026-12-12",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DghE3oZk_du/",
+   "announcedAt": "2026-12-15",
+   "note": "캡션 확인: @samchullygroup 팔로우+좋아요+좋아하는 색과 이유 댓글, 친구에게 이벤트 공유(공유는 하지 않음). 팔로우(팔로잉 확인), 좋아요, 댓글 등록 확인(796→797).",
+   "keys": [
+    "insta:DghE3oZk_du",
+    "title:삼천리색파란색"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 169,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "센트룸 실버 맨·우먼 플러스+를 찾아라",
+   "prize": "센트룸 실버 맨·우먼 플러스+ 중 택1 (5명)",
+   "deadline": "2026-12-12",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DghBrNxBNbo/",
+   "announcedAt": "2026-12-15",
+   "note": "캡션 확인: @centrum_kr 팔로우+좋아요+카드 속 숨은 단어 댓글. 정답 '셀레늄 & 마그네슘'. 팔로우(팔로잉 확인), 좋아요, 댓글 등록 확인(595→596).",
+   "keys": [
+    "insta:DghBrNxBNbo",
+    "title:센트룸실버찾아라"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 170,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "이스턴크루즈 '하이! 마이네임 이즈' 퀴즈 이벤트",
+   "prize": "네이버페이 포인트 1만원 (5명)",
+   "deadline": "2026-12-12",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrePbhkoVJ/",
+   "announcedAt": "2026-12-14",
+   "note": "캡션 확인: @easterncruise 팔로우+좋아요+크루즈 이름 댓글, 친구 소환은 확률 UP(선택). 정답 '벨루피드'. 팔로우 확인, 좋아요, 댓글 등록 확인(1822→1823). 태그 @jubi0514",
+   "keys": [
+    "insta:DgrePbhkoVJ",
+    "title:이스턴크루즈마이네임"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 171,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "매드포갈릭 '연말파티 하자' 메뉴 투표+친구 태그 이벤트",
+   "prize": "매드갈릭 골고루 세트 2인 또는 미트 더블 세트 2인",
+   "deadline": "2026-12-12",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgq52CysB2j/",
+   "announcedAt": "2026-12-14",
+   "note": "캡션 확인: @madforgarlic 팔로우+메뉴 번호 댓글+같이 갈 친구 태그. 1번 선택. 팔로우(팔로잉 확인), 좋아요, 댓글 등록 확인(977→978). 태그 @yougyeom0",
+   "keys": [
+    "insta:Dgq52CysB2j",
+    "title:매드포갈릭연말파티"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 172,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "레스틸렌 × 차주영 캠페인 영상 감상평 이벤트",
+   "prize": "할리스 아메리카노 기프티콘 (100명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgXrVKhzxE5/",
+   "announcedAt": "2026-12-23",
+   "note": "캡션 확인: @restylanekorea 팔로우+감상평 댓글(친구 태그·스토리 공유는 확률 UP 선택). 팔로우(팔로잉 확인), 좋아요, 댓글 등록 확인(1506→1507).",
+   "keys": [
+    "insta:DgXrVKhzxE5",
+    "title:레스틸렌차주영캠페인"
    ],
    "result": "대기"
   }
