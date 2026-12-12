@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T12:45:00+09:00",
+ "generatedAt": "2026-12-12T12:50:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부",
- "count": 84,
+ "count": 85,
  "summary": {
-  "total": 84,
+  "total": 85,
   "won": 0,
   "lost": 0,
-  "wait": 84,
-  "withAnnounce": 25,
+  "wait": 85,
+  "withAnnounce": 26,
   "announcePassed": 0
  },
  "byKey": {
@@ -699,6 +699,14 @@
   "nform:E9WZ4GYvUh1": {
    "result": "대기",
    "announcedAt": "2026-12-24"
+  },
+  "insta:Dgq2yO1T2n3": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "gform:1FAIpQLScgButsyygRorzju8oP4TTt_84cfpSYTl3XLO9dTNM3rYVcmg": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
   }
  },
  "entries": [
@@ -2135,6 +2143,23 @@
    "keys": [
     "insta:DgXCaNQE4nB",
     "nform:E9WZ4GYvUh1"
+   ]
+  },
+  {
+   "no": 85,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "2026 장성규와 함께 알아보는 예금토큰 감상평 댓글 이벤트",
+   "prize": "투썸 떠먹는 스트로베리 초콜릿 생크림+아메리카노 R 2잔 300명·우수 감상평 고디바 케이크 50명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "23:59",
+   "url": "https://www.instagram.com/p/Dgq2yO1T2n3/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "금융결제원 유튜브 영상(9VJCw3mDerU)에 예금토큰 감상 댓글 작성 후 인스타 팔로우·좋아요 캡처와 댓글 캡처를 구글폼에 첨부·제출, '응답이 기록되었습니다' 확인",
+   "keys": [
+    "insta:Dgq2yO1T2n3",
+    "gform:1FAIpQLScgButsyygRorzju8oP4TTt_84cfpSYTl3XLO9dTNM3rYVcmg"
    ]
   }
  ]
