@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-12T11:27:54+09:00",
+ "generatedAt": "2026-12-12T11:41:30+09:00",
  "today": "2026-12-12",
  "source": "서브폰 2 장부",
- "count": 289,
+ "count": 293,
  "summary": {
-  "total": 289,
+  "total": 293,
   "won": 0,
   "lost": 0,
-  "wait": 289,
-  "withAnnounce": 154,
+  "wait": 293,
+  "withAnnounce": 155,
   "announcePassed": 0
  },
  "byKey": {
@@ -636,7 +636,18 @@
   "title:행복한교육2026년겨울호이벤트": 1,
   "url:https://imap.incheon.go.kr/sgp/ias/publicsrvy/participate?srvysn=8": 1,
   "url:https://imap.incheon.go.kr/sgp/ias/publicsrvy/start?srvysn=8": 1,
-  "title:인천공간정보포털아이맵i-map서비스이용만족도조사": 1
+  "title:인천공간정보포털아이맵i-map서비스이용만족도조사": 1,
+  "url:webzine.smc.seoul.kr/2026/12/event.html": 290,
+  "title:2026년12월호웹진가로세로낱말퀴즈": 290,
+  "gform:1FAIpQLScM9EE1PHr4RK0G4CoLMYOTqqZKCiHoZS2PPvw-p1_r7OBqew": 291,
+  "url:https://docs.google.com/forms/d/e/1faipqlscm9ee1phr4rk0g4colmyotqqzkcihozs2ppvw-p1_r7obqew/viewform": 291,
+  "title:한국건강가정진흥원12월유튜브구독이벤트": 291,
+  "gform:1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw": 292,
+  "url:https://forms.gle/y8seVd2prmHmaRTo9": 292,
+  "title:지방시대위원회국민의견수렴설문조사이벤트": 292,
+  "gform:1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA": 293,
+  "url:https://docs.google.com/forms/d/e/1faipqlsfbu5zyvqtdu1umh9byqrknjwbyyjouuhhq6mm-q6pmef2qoa/viewform": 293,
+  "title:2026남원ic명칭변경시민의견수렴이벤트": 293
  },
  "entries": [
   {
@@ -5612,6 +5623,77 @@
     "title:인천공간정보포털아이맵i-map서비스이용만족도조사"
    ],
    "result": "대기"
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "title": "2026년 12월호 웹진 가로세로 낱말퀴즈 (월간 서울의회 vol.290)",
+   "prize": "경품 공지 참고(10명 추첨)",
+   "deadline": "2026-12-30",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://webzine.smc.seoul.kr/2026/12/event.html",
+   "announcedAt": "",
+   "note": "가로세로 낱말퀴즈 정답 6개 제출: 가로 시민·상생 협력·책임 의정, 세로 알파쉽·기초의회·도시경쟁력 (웹진 02·03·05·05_02·09·10면 기사에서 확인). 이름·휴대폰·개인정보 동의 후 alert \"퀴즈 이벤트에 참여 완료 되었습니다.\" 확인 2026-12-12",
+   "keys": [
+    "url:webzine.smc.seoul.kr/2026/12/event.html",
+    "title:2026년12월호웹진가로세로낱말퀴즈"
+   ],
+   "result": "대기",
+   "no": 290
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "title": "한국건강가정진흥원 12월 유튜브 구독 이벤트",
+   "prize": "컴포즈커피 5,000원 기프티콘(50명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScM9EE1PHr4RK0G4CoLMYOTqqZKCiHoZS2PPvw-p1_r7OBqew/viewform",
+   "announcedAt": "2026-12-14",
+   "note": "유튜브 @kihfkorea(한국건강가정진흥원) 구독 후 '구독중' 화면 캡처 업로드, 이벤트 게시물(post/UgkxQ_GzmUxQfdXMWPZExjfdaY2cZpYd-2aL)에 '구독, 구글폼 작성 완료!' 댓글 게시(@gamethreesang), 폼 제출 완료 2026-12-12",
+   "keys": [
+    "gform:1FAIpQLScM9EE1PHr4RK0G4CoLMYOTqqZKCiHoZS2PPvw-p1_r7OBqew",
+    "url:https://docs.google.com/forms/d/e/1faipqlscm9ee1phr4rk0g4colmyotqqzkcihozs2ppvw-p1_r7obqew/viewform",
+    "title:한국건강가정진흥원12월유튜브구독이벤트"
+   ],
+   "result": "대기",
+   "no": 291
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "title": "지방시대위원회 국민 의견 수렴 설문조사 이벤트",
+   "prize": "30만 원 1명·10만 원 3명·5만 원 6명·네이버페이 5천 원 10명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://forms.gle/y8seVd2prmHmaRTo9",
+   "announcedAt": "",
+   "note": "5페이지 설문 — 부울경·30대·직장인, 관심분야 '일자리·경제', 5극3특 전략 '지역산업 연계 일자리 우선', 주관식 3문항 작성, 휴대폰 번호 제출, '응답이 기록되었습니다' 확인 2026-12-12",
+   "keys": [
+    "gform:1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw",
+    "url:https://forms.gle/y8seVd2prmHmaRTo9",
+    "title:지방시대위원회국민의견수렴설문조사이벤트"
+   ],
+   "result": "대기",
+   "no": 292
+  },
+  {
+   "appliedAt": "2026-12-12",
+   "title": "2026 남원 IC 명칭 변경 시민 의견 수렴 이벤트",
+   "prize": "다이소 모바일 금액권 5,000원(55명)·메가커피 아메리카노 교환권(100명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA/viewform",
+   "announcedAt": "",
+   "note": "찬성 선택 + 찬성 이유 ①(광한루 국보 승격) 체크, 추가 의견 작성, 거주지 '김해시'로 기재, 이름·연락처·동의 후 '응답이 기록되었습니다' 확인 2026-12-12",
+   "keys": [
+    "gform:1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA",
+    "url:https://docs.google.com/forms/d/e/1faipqlsfbu5zyvqtdu1umh9byqrknjwbyyjouuhhq6mm-q6pmef2qoa/viewform",
+    "title:2026남원ic명칭변경시민의견수렴이벤트"
+   ],
+   "result": "대기",
+   "no": 293
   }
  ]
 }
