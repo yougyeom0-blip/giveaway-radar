@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-13T02:30:00+09:00",
+ "generatedAt": "2026-12-13T02:00:00+09:00",
  "today": "2026-12-13",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 454,
+ "count": 462,
  "summary": {
-  "total": 454,
+  "total": 462,
   "won": 1,
   "lost": 11,
-  "wait": 442,
+  "wait": 450,
   "withAnnounce": 147,
   "announcePassed": 25
  },
@@ -1137,9 +1137,177 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
-  }
+  },
+  "youtube:vQC0Yotjqmo": 460,
+  "url:youtube.com/watch?v=vQC0Yotjqmo": 460,
+  "title:유보라TV유영우고척돔전까지의이야기": 460,
+  "youtube:8m-FPPKd8gg": 461,
+  "url:youtube.com/watch?v=8m-FPPKd8gg": 461,
+  "title:NH농협카드2026아시아오픈마라톤X권화운": 461,
+  "youtube:WlK8Xf-uYMw": 462,
+  "url:youtube.com/watch?v=WlK8Xf-uYMw": 462,
+  "title:용산설화EP.2다시걷는청파동의새벽": 462,
+  "insta:DgwZthshTKd": 463,
+  "url:instagram.com/p/DgwZthshTKd": 463,
+  "title:부산시설공단여자핸드볼팀응원댓글이벤트": 463,
+  "insta:Dgoq13CP3C4": 464,
+  "url:instagram.com/p/Dgoq13CP3C4": 464,
+  "title:재정경제부국유재산안전관리퀴즈댓글이벤트": 464,
+  "insta:DgrhlcYqZn_": 465,
+  "url:instagram.com/p/DgrhlcYqZn_": 465,
+  "title:월간맥심직송연말감사편원두증정": 465,
+  "insta:DgrnOeLn-M0": 466,
+  "url:instagram.com/p/DgrnOeLn-M0": 466,
+  "title:대한체육회12월스포츠인권청렴우체통": 466,
+  "insta:Dgg51a7hRQb": 467,
+  "url:instagram.com/p/Dgg51a7hRQb": 467,
+  "title:맘앤톡완공이산타에게소원빌기": 467
  },
  "entries": [
+  {
+   "no": 467,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[맘앤톡] 완공이 산타에게 소원 빌기 이벤트",
+   "prize": "다이소 모바일 금액권 5천원(50명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgg51a7hRQb/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "@momntalk 팔로우+새해 소원 댓글(1403→1404, @jubi0514 멘션)",
+   "keys": [
+    "insta:Dgg51a7hRQb",
+    "url:instagram.com/p/Dgg51a7hRQb",
+    "title:맘앤톡완공이산타에게소원빌기"
+   ]
+  },
+  {
+   "no": 466,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[대한체육회] 12월 스포츠인권 청렴 우체통 댓글 이벤트",
+   "prize": "떠먹는 스트로베리 초콜릿 생크림+아메리카노 R(25명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrnOeLn-M0/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@ksoc_official 팔로우+좋아요+응원 댓글(1463→1464)",
+   "keys": [
+    "insta:DgrnOeLn-M0",
+    "url:instagram.com/p/DgrnOeLn-M0",
+    "title:대한체육회12월스포츠인권청렴우체통"
+   ]
+  },
+  {
+   "no": 465,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[맥심] 월간 맥심 직송 연말 감사 편 원두 증정 이벤트",
+   "prize": "맥심 원두커피 시그니처 블렌드 1kg(50명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrhlcYqZn_/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@maxim.docent 팔로우+좋아요+원두/장소/머신 댓글(510→511)",
+   "keys": [
+    "insta:DgrhlcYqZn_",
+    "url:instagram.com/p/DgrhlcYqZn_",
+    "title:월간맥심직송연말감사편원두증정"
+   ]
+  },
+  {
+   "no": 464,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[재정경제부] 국유재산 안전관리 퀴즈 댓글 이벤트",
+   "prize": "커피 쿠폰(30명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgoq13CP3C4/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@mofekorea 팔로우+좋아요+정답 \"국유재산 안전관리\" 댓글(2040→2041)",
+   "keys": [
+    "insta:Dgoq13CP3C4",
+    "url:instagram.com/p/Dgoq13CP3C4",
+    "title:재정경제부국유재산안전관리퀴즈댓글이벤트"
+   ]
+  },
+  {
+   "no": 463,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[부산시설공단] 여자핸드볼팀 응원 댓글 이벤트",
+   "prize": "치킨 기프티콘",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgwZthshTKd/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@bisco_ig 응원 댓글 게시(1420→1421)",
+   "keys": [
+    "insta:DgwZthshTKd",
+    "url:instagram.com/p/DgwZthshTKd",
+    "title:부산시설공단여자핸드볼팀응원댓글이벤트"
+   ]
+  },
+  {
+   "no": 462,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[용산구청] 용산설화 EP.2 다시 걷는 청파동의 새벽 댓글 이벤트",
+   "prize": "CJ 통합 기프트카드 4만원권(3명)·쿠팡 포인트 5천원(30명)·용산동행 담요(25명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=WlK8Xf-uYMw",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "구독+겨울길 블랙아이스 안전 경험 댓글 게시(0초 전 확인)",
+   "keys": [
+    "youtube:WlK8Xf-uYMw",
+    "url:youtube.com/watch?v=WlK8Xf-uYMw",
+    "title:용산설화EP.2다시걷는청파동의새벽"
+   ]
+  },
+  {
+   "no": 461,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[NH농협카드] 2026 아시아오픈마라톤 X 권화운 영상 시청 소감 댓글 이벤트",
+   "prize": "스타벅스 아이스 아메리카노(R)(100명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=8m-FPPKd8gg",
+   "result": "대기",
+   "announcedAt": "2026-12-31",
+   "note": "구독+좋아요(1460→1461)+달리는 이유 댓글 게시",
+   "keys": [
+    "youtube:8m-FPPKd8gg",
+    "url:youtube.com/watch?v=8m-FPPKd8gg",
+    "title:NH농협카드2026아시아오픈마라톤X권화운"
+   ]
+  },
+  {
+   "no": 460,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[유보라TV] 유영우 고척돔 전까지의 이야기 EP.5 댓글 이벤트",
+   "prize": "스타벅스 아이스아메리카노 tall 기프티콘(20명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=vQC0Yotjqmo",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "@jangbagunirob 구독(신규)+좋아요(2257→2258)+영상 감상 댓글 게시",
+   "keys": [
+    "youtube:vQC0Yotjqmo",
+    "url:youtube.com/watch?v=vQC0Yotjqmo",
+    "title:유보라TV유영우고척돔전까지의이야기"
+   ]
+  },
   {
    "no": 459,
    "appliedAt": "2026-12-12",
