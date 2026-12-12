@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T18:11:30+09:00",
+ "generatedAt": "2026-12-12T20:07:52+09:00",
  "today": "2026-12-12",
  "source": "경품응모_장부.csv",
  "private": false,
@@ -10,7 +10,7 @@
   "won": 1,
   "lost": 11,
   "wait": 385,
-  "withAnnounce": 113,
+  "withAnnounce": 112,
   "announcePassed": 25
  },
  "byKey": {
@@ -114,10 +114,6 @@
    "result": "대기",
    "announcedAt": "2026-12-16"
   },
-  "insta:DgY1xcPmNBa": {
-   "result": "대기",
-   "announcedAt": "2026-12-16"
-  },
   "gform:1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA": {
    "result": "대기",
    "announcedAt": "2026-12-18"
@@ -147,6 +143,10 @@
    "announcedAt": "2026-12-18"
   },
   "title:제주시공식sns채널구독": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "gshort:2SkwRvRa6yZtLYPQA": {
    "result": "대기",
    "announcedAt": "2026-12-18"
   },
@@ -227,10 +227,6 @@
    "announcedAt": "2026-12-18"
   },
   "title:알파cd효소워터보리차맛": {
-   "result": "대기",
-   "announcedAt": "2026-12-18"
-  },
-  "gshort:2SkwRvRa6yZtLYPQA": {
    "result": "대기",
    "announcedAt": "2026-12-18"
   },
@@ -545,6 +541,10 @@
   "title:lg헬로비전과자드립": {
    "result": "대기",
    "announcedAt": "2026-12-15"
+  },
+  "insta:DgY1xcPmNBa": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
   },
   "naverform:EE1e4WI3qrd": {
    "result": "대기",
@@ -1681,8 +1681,7 @@
    "note": "인스타 @gbdc_hauri 기존 팔로잉 확인 → 팔로우 화면 캡처 업로드 → 12/03 이벤트 게시물에 @[계정 비공개] 댓글 게시(08:18) → 콘텐츠 제안·응모자/***-****-****·동의 → \"응답이 기록되었습니다\" 확인(08:15) · 발표 12/16",
    "keys": [
     "gform:1FAIpQLSf9WJjVuW31LN8M54z3vcOGtf0HyQFA3eu3wZH898FRE210Fw",
-    "title:경상북도개발공사콘텐츠추천댓글",
-    "insta:DgY1xcPmNBa"
+    "title:경상북도개발공사콘텐츠추천댓글"
    ]
   },
   {
@@ -1767,7 +1766,8 @@
    "note": "인스타 @wowjejusi 기존 팔로우 확인 + 유튜브 @wowjejusi 구독(구독중) → 캡처 2장 업로드(forms.gle/2SkwRvRa6yZtLYPQA) · 인스타 [계정 비공개]·유튜브 @jangbagunirob·응모자·***-****-****·동의 → \"응답이 기록되었습니다\" 확인(14:12) · 발표 12/18",
    "keys": [
     "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg",
-    "title:제주시공식sns채널구독"
+    "title:제주시공식sns채널구독",
+    "gshort:2SkwRvRa6yZtLYPQA"
    ]
   },
   {
@@ -2358,12 +2358,11 @@
    "deadlineTime": "",
    "url": "https://forms.gle/2SkwRvRa6yZtLYPQA",
    "result": "대기",
-   "announcedAt": "2026-12-18",
+   "announcedAt": "",
    "note": "인스타 @wowjejusi 팔로우 + 유튜브 @wowjejusi 구독 후 인증샷 2장 업로드. 인스타 [계정 비공개]·유튜브 @장바구니털이범·응모자·***-****-**** → \"응답이 기록되었습니다\" 확인(03:07)",
    "keys": [
     "gshort:2SkwRvRa6yZtLYPQA",
-    "title:제주시공식sns채널구독",
-    "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg"
+    "title:제주시공식sns채널구독"
    ]
   },
   {
@@ -2469,7 +2468,8 @@
    "note": "네이버폼 무로그인 제출. 정답 ①(948012220271031, 체중조절용조제식) — 공고 내 이력추적번호 힌트와 일치. 이름 응모자·***-****-****",
    "keys": [
     "naverform:HrPu3fyxJx1",
-    "title:이력제품찾아보기"
+    "title:이력제품찾아보기",
+    "title:이력제품찾아보자"
    ]
   },
   {
@@ -2981,8 +2981,7 @@
    "note": "12문항 만족도(다음 페이지에서 개인정보 동의+휴대전화) 무로그인 제출. '응답이 기록되었습니다' 확인(18:34)",
    "keys": [
     "gform:1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA",
-    "title:축산물품질평가원홍보만족도조사",
-    "title:홍보만족도조사"
+    "title:축산물품질평가원홍보만족도조사"
    ]
   },
   {
@@ -3492,7 +3491,8 @@
    "note": "@suncheon_si 팔로우 + '만족도' 댓글([계정 비공개], 11:38) + DM 자동회신 링크 구글폼(1FAIpQLSer5svNIxdIAvZyer8WhShEMBpy9j-CVBhc3_HZT8nu2ARFPA) 6페이지: 인스타 1~3회/관광·축제·명소 정보/만족·그렇다/숏폼+사진/30대·기타(경상남도 진주시)·인스타그램 유입/이벤트 참여 '네'/인스타 구독 @[계정 비공개]/응모자·***-****-****·동의 2건 → \"설문에 참여해 주셔서 감사합니다\" 확인(11:45)",
    "keys": [
     "insta:DgtVm8YjuIt",
-    "title:순천시sns공식채널만족도조사"
+    "title:순천시sns공식채널만족도조사",
+    "gform:1FAIpQLSer5svNIxdIAvZyer8WhShEMBpy9j-CVBhc3_HZT8nu2ARFPA"
    ]
   },
   {
@@ -4398,9 +4398,7 @@
    "note": "전인교육 등 정책방향 확인·클릭 후 참여, 응모자·***-****-****, '이벤트 참여 완료되었습니다' 확인(11:30)",
    "keys": [
     "url:campaign.daum-kg.net/edu4all/",
-    "title:서울시교육청공익캠페인35대정책방향으로변화용기있는점프",
-    "title:서울시교육청공익캠페인1서울교육비전집중탐사",
-    "title:서울시교육청공익캠페인2서울교육지표관측짝꿍대공개"
+    "title:서울시교육청공익캠페인35대정책방향으로변화용기있는점프"
    ]
   },
   {
@@ -4451,7 +4449,9 @@
    "note": "빈칸 '기본'·'협력' 정답 제출, 응모자·***-****-****, '이벤트 참여 완료되었습니다' 확인(11:17)",
    "keys": [
     "url:campaign.daum-kg.net/edu4all/",
-    "title:서울시교육청공익캠페인1서울교육비전집중탐사"
+    "title:서울시교육청공익캠페인1서울교육비전집중탐사",
+    "title:서울시교육청공익캠페인35대정책방향으로변화용기있는점프",
+    "title:서울시교육청공익캠페인2서울교육지표관측짝꿍대공개"
    ]
   },
   {
@@ -4655,8 +4655,7 @@
    "note": "퍼즐 4조각(청년·돌봄·에너지·주거) 완성, 이름·연락처·개인정보 동의, '이벤트 참여 완료되었습니다' 확인",
    "keys": [
     "url:campaign.daum-kg.net/2026sse/",
-    "title:쉽게배우는사회연대경제공익캠페인퍼즐",
-    "title:쉽게배우는사회연대경제공익캠페인능력고사"
+    "title:쉽게배우는사회연대경제공익캠페인퍼즐"
    ]
   },
   {
@@ -4673,7 +4672,8 @@
    "note": "5문항 100점 만점(정답 ④·②·③·①·②), 이름·연락처·개인정보 동의, '이벤트 참여 완료되었습니다' 확인. 같은 캠페인 타입테스트는 카카오 공유(로그인) 필요로 미참여",
    "keys": [
     "url:campaign.daum-kg.net/2026sse/",
-    "title:쉽게배우는사회연대경제공익캠페인능력고사"
+    "title:쉽게배우는사회연대경제공익캠페인능력고사",
+    "title:쉽게배우는사회연대경제공익캠페인퍼즐"
    ]
   },
   {
@@ -6241,7 +6241,8 @@
    "note": "12문항·10점 척도·휴대전화 입력, 응답 기록 확인",
    "keys": [
     "gform:1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA",
-    "title:홍보만족도조사"
+    "title:홍보만족도조사",
+    "title:축산물품질평가원홍보만족도조사"
    ]
   },
   {
@@ -6530,8 +6531,7 @@
    "note": "정답 ①948012220271031(힌트 이력번호)·이름/연락처",
    "keys": [
     "naverform:HrPu3fyxJx1",
-    "title:이력제품찾아보자",
-    "title:이력제품찾아보기"
+    "title:이력제품찾아보자"
    ]
   },
   {
