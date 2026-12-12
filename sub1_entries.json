@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-12T16:35:00+09:00",
+ "generatedAt": "2026-12-12T17:06:00+09:00",
  "today": "2026-12-12",
  "source": "서브폰 1 장부 228",
- "count": 254,
+ "count": 255,
  "summary": {
-  "total": 254,
+  "total": 255,
   "won": 0,
   "lost": 0,
-  "wait": 254,
+  "wait": 255,
   "withAnnounce": 133,
   "announcePassed": 0
  },
@@ -382,7 +382,8 @@
   "naverform:7KDcextqjS9": 1,
   "insta:DgquL7SE5md": 1,
   "naverform:8SCK7vVyvz": 1,
-  "insta:Dgra_rWP1Nf": 1
+  "insta:Dgra_rWP1Nf": 1,
+  "insta:Dgv3f6nHzmO": 1
  },
  "entries": [
   {
@@ -4578,6 +4579,22 @@
    "note": "기존 팔로잉·좋아요 + '단양 도담삼봉' 댓글 게시 / 온라인 폼이 카카오채널(pf.kakao.com/_xoEiSG) 경유라 링크 미확보 → 폼 미제출(댓글 캡처 재촬영 필요)",
    "keys": [
     "insta:Dgra_rWP1Nf"
+   ]
+  },
+  {
+   "no": 255,
+   "appliedAt": "2026-12-12",
+   "platform": "인스타그램",
+   "title": "루나 LUNA 인스타그램 팔로워 9만 기념 컨실러 이벤트",
+   "prize": "롱래스팅 팁 컨실러 EX 21N (50명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgv3f6nHzmO/",
+   "announcedAt": "",
+   "result": "대기",
+   "note": "신규 팔로우 + '참여완료' 댓글(친구 2명 태그) 게시 → 프로필 링크트리 폼(forms.gle/cuS8XASgUAn7BaRYA) 팔로우 '유'·인스타ID·성함·연락처·주소·우편번호·동의 제출('응답이 기록되었습니다')",
+   "keys": [
+    "insta:Dgv3f6nHzmO"
    ]
   }
  ]
