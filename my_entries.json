@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-12T12:07:50+09:00",
+ "generatedAt": "2026-12-12T12:40:00+09:00",
  "today": "2026-12-12",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 369,
+ "count": 374,
  "summary": {
-  "total": 369,
+  "total": 374,
   "won": 1,
   "lost": 8,
-  "wait": 360,
-  "withAnnounce": 105,
+  "wait": 365,
+  "withAnnounce": 106,
   "announcePassed": 28
  },
  "byKey": {
@@ -853,9 +853,169 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
+  },
+  "gform:1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/shorts/KFPNSkuFnIk": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:국회방송⌜연말감사댓글이벤트⌟": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSczZ-rsDWkVpACYHp8Cic_Y3is32XCq7D8zaDaFP7rAUsDgcQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:forms.gle/aCybAv8jn5D94Zos7": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:서울사료총서최애도서찾기투표이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:imap.incheon.go.kr/sgp/ias/publicSrvy/start": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:imap.incheon.go.kr/sgp/ias/publicSrvy/participate": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:www.incheon.go.kr/IC010101/view": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:인천공간정보포털아이맵imap이용만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSfnnm6YGn6hEOTNnGLLZa4gnDoiA_Zys2KrEWjdNi9Vl0jGXQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:forms.gle/pDXA2mYBFgygbQSy8": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:노바요가면스판긴팔요가복제품제공체험단": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSfrumMtReljgD4VmFF-7S0APoPVxOVcVWTyRk_-O1bQH5QijQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "url:youtube.com/shorts/uCDkl4GXpqk": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "title:식약처수입수산물위생약정쇼츠댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
   }
  },
  "entries": [
+  {
+   "no": 371,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "국회방송 ⌜연말 감사 댓글 이벤트⌟",
+   "prize": "Apple 2026 에어팟 5 (5명), BBQ 황금올리브치킨+콜라1.25L 모바일쿠폰 (130명), 스타벅스 카페 아메리카노T (150명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform",
+   "note": "유튜브 @NATV_korea 신규 구독(구독중 캡처)+이벤트 Shorts에 @jangbagunirob 댓글 → 인증샷 2장 업로드 → 응답 기록(11:58)",
+   "keys": [
+    "gform:1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA",
+    "url:docs.google.com/forms/d/e/1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA/viewform",
+    "url:youtube.com/shorts/KFPNSkuFnIk",
+    "title:국회방송⌜연말감사댓글이벤트⌟"
+   ]
+  },
+  {
+   "no": 372,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "서울사료총서, 최애 도서 찾기! 투표 이벤트 (서울역사편찬원)",
+   "prize": "고양이 사쉐(방향제) 50명 추첨",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSczZ-rsDWkVpACYHp8Cic_Y3is32XCq7D8zaDaFP7rAUsDgcQ/viewform",
+   "note": "제11권 국역 경성발달사 선택 + 개인정보 동의 2건 → 응답 기록(12:02)",
+   "keys": [
+    "gform:1FAIpQLSczZ-rsDWkVpACYHp8Cic_Y3is32XCq7D8zaDaFP7rAUsDgcQ",
+    "url:forms.gle/aCybAv8jn5D94Zos7",
+    "title:서울사료총서최애도서찾기투표이벤트"
+   ]
+  },
+  {
+   "no": 373,
+   "appliedAt": "2026-12-12",
+   "platform": "자체사이트",
+   "title": "인천 공간정보 포털 아이맵(I-MAP) 이용 만족도 조사",
+   "prize": "커피 쿠폰 5,000원권 (50명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://imap.incheon.go.kr/sgp/ias/publicSrvy/start?srvySn=8",
+   "note": "남/30대 → 설문 11문항 + 개인정보 동의 → 설문조사 제출 완료 화면(12:12)",
+   "keys": [
+    "url:imap.incheon.go.kr/sgp/ias/publicSrvy/start",
+    "url:imap.incheon.go.kr/sgp/ias/publicSrvy/participate",
+    "url:www.incheon.go.kr/IC010101/view",
+    "title:인천공간정보포털아이맵imap이용만족도조사"
+   ]
+  },
+  {
+   "no": 374,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "[배송형체험모집] 노바요가 면스판 긴팔 요가복 제품제공 체험단",
+   "prize": "요가복 1벌 제품 제공 (후기 등록 조건)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfnnm6YGn6hEOTNnGLLZa4gnDoiA_Zys2KrEWjdNi9Vl0jGXQ/viewform",
+   "note": "차콜·L 사이즈 신청, 블로그 https://blog.naver.com/jangbagunirob 기재 → 응답 기록(12:25)",
+   "keys": [
+    "gform:1FAIpQLSfnnm6YGn6hEOTNnGLLZa4gnDoiA_Zys2KrEWjdNi9Vl0jGXQ",
+    "url:forms.gle/pDXA2mYBFgygbQSy8",
+    "title:노바요가면스판긴팔요가복제품제공체험단"
+   ]
+  },
+  {
+   "no": 375,
+   "appliedAt": "2026-12-12",
+   "platform": "구글폼",
+   "title": "식약처 수입수산물 위생약정 쇼츠 댓글 이벤트",
+   "prize": "올리브영 상품권 1만원권(100명), 다이소 상품권 1만원권(50명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfrumMtReljgD4VmFF-7S0APoPVxOVcVWTyRk_-O1bQH5QijQ/viewform",
+   "note": "@MFDS 신규 구독+좋아요, 연어 쇼츠에 @jangbagunirob 댓글 → 폼에 닉네임·댓글 원문 기재 → 응답 기록(12:31)",
+   "keys": [
+    "gform:1FAIpQLSfrumMtReljgD4VmFF-7S0APoPVxOVcVWTyRk_-O1bQH5QijQ",
+    "url:youtube.com/shorts/uCDkl4GXpqk",
+    "title:식약처수입수산물위생약정쇼츠댓글이벤트"
+   ]
+  },
   {
    "platform": "자체사이트",
    "title": "2026년 무역구제제도 및 홈페이지 만족도 조사(산업통상부 무역위원회)",
@@ -952,7 +1112,7 @@
    "url": "https://mvoting.seoul.go.kr/99953",
    "result": "대기",
    "announcedAt": "",
-   "note": "02-120 문자 인증(5자리 코드) · 전화번호 010-5855-5709만 입력(이름·지역란 없음) · 남성·30대 · 3표: 노들섬 수변문화공간 조성·외로움 없는 서울·한강 드론라이트쇼 · \"투표에 참여해주셔서 감사합니다\" 확인, 투표수 4,482→4,484 (12/12 11:02)",
+   "note": "02-120 문자 인증(5자리 코드) · 전화번호 ***-****-****만 입력(이름·지역란 없음) · 남성·30대 · 3표: 노들섬 수변문화공간 조성·외로움 없는 서울·한강 드론라이트쇼 · \"투표에 참여해주셔서 감사합니다\" 확인, 투표수 4,482→4,484 (12/12 11:02)",
    "keys": [
     "url:mvoting.seoul.go.kr/99953",
     "title:올해가장큰행복을안겨준서울의정책은"
