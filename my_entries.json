@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-13T15:18:49+09:00",
+ "generatedAt": "2026-12-13T16:05:00+09:00",
  "today": "2026-12-13",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 526,
+ "count": 534,
  "summary": {
-  "total": 526,
+  "total": 534,
   "won": 1,
   "lost": 11,
-  "wait": 514,
+  "wait": 522,
   "withAnnounce": 196,
   "announcePassed": 25
  },
@@ -2035,6 +2035,102 @@
    "announcedAt": ""
   },
   "title:공공디자인종합정보시스템이용자만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:XSkRoDaYxH4": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSccjxe44pPKT_ZPTT31S7DfLgw_xYExYhPem2ALJF8_pHsXoA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtu.be/XSkRoDaYxH4": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:Q9rFIfzfOpU": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLScc4Y6yb81k4QpgmhGlsaBdlj0KiIDx-UOtRZ_wQUf4P1gctw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtu.be/Q9rFIfzfOpU": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:MN7auLcJBds": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLScA2v3-H2CpNCklpr2abxPHWzNfaI7cXjb5FMgcu17af_yDhA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtu.be/MN7auLcJBds": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:HSFX_P2geEo": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSfBtAD-FsUDFuBVIrRMJsAisj3cnTQWTijaFQieVQv3bn7iFw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtu.be/HSFX_P2geEo": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:GxQlXTCjfAg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSfn35GeujBGo6MG_QqMnqxhhHplhuHbfoz8PpfzgiE2sZrvAQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtu.be/GxQlXTCjfAg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:bS120OdKGyY": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLScmCXn8zvV8k_3trKWgnEovOfdUp8vy1lkcbBl27YHZWo-BTw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtu.be/bS120OdKGyY": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSekArpcq-tOjKfJQVPPodKbG8YcW59F3254oAJbMZ2l88NhYA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:https://docs.google.com/forms/d/e/1FAIpQLSekArpcq-tOjKfJQVPPodKbG8YcW59F3254oAJbMZ2l88NhYA/viewform": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:docs.google.com/forms/d/e/1FAIpQLSekArpcq-tOjKfJQVPPodKbG8YcW59F3254oAJbMZ2l88NhYA/viewform": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSdQ5s49qVOr2U5Jrqds5EyaowTrSiuuss-Jgt8IekMOeAMMJQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:https://docs.google.com/forms/d/e/1FAIpQLSdQ5s49qVOr2U5Jrqds5EyaowTrSiuuss-Jgt8IekMOeAMMJQ/viewform": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:docs.google.com/forms/d/e/1FAIpQLSdQ5s49qVOr2U5Jrqds5EyaowTrSiuuss-Jgt8IekMOeAMMJQ/viewform": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -11159,6 +11255,150 @@
    "keys": [
     "naverform:JjrD6W0OeUR",
     "title:로봇랜드3백만번째고객감사"
+   ]
+  },
+  {
+   "no": 537,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브+구글폼",
+   "title": "[인천광역시의회] 의회운영위원회 댓글 이벤트 (시민의 목소리는 어떻게 의회에 닿을까요?)",
+   "prize": "올리브영 1만원권 3명 + 메가커피 아메리카노 20명",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://youtu.be/XSkRoDaYxH4",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "정답 댓글 = 신뢰 · 구독 유지+좋아요 · 위원회 구글폼 제출 완료 · 발표 12/23",
+   "keys": [
+    "yt:XSkRoDaYxH4",
+    "gf:1FAIpQLSccjxe44pPKT_ZPTT31S7DfLgw_xYExYhPem2ALJF8_pHsXoA",
+    "title:인천광역시의회의회운영위원회댓글이벤트시민의목소리는어떻게의회에닿을까요"
+   ]
+  },
+  {
+   "no": 538,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브+구글폼",
+   "title": "[인천광역시의회] 산업경제위원회 댓글 이벤트 (인천의 성장은 어디에서 시작될까요?)",
+   "prize": "CU 모바일상품권 1만원 3명 + 메가커피 아메리카노 20명",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://youtu.be/Q9rFIfzfOpU",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "정답 댓글 = 가능성 · 발표 12/23",
+   "keys": [
+    "yt:Q9rFIfzfOpU",
+    "gf:1FAIpQLScc4Y6yb81k4QpgmhGlsaBdlj0KiIDx-UOtRZ_wQUf4P1gctw",
+    "title:인천광역시의회산업경제위원회댓글이벤트인천의성장은어디에서시작될까요"
+   ]
+  },
+  {
+   "no": 539,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브+구글폼",
+   "title": "[인천광역시의회] 도시건설위원회 댓글 이벤트 (우리가 살아갈 인천은 어떤 모습이어야 할까요?)",
+   "prize": "맘스터치 1만원권 3명 + 메가커피 아메리카노 20명",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://youtu.be/MN7auLcJBds",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "정답 댓글 = 균형 · 발표 12/23",
+   "keys": [
+    "yt:MN7auLcJBds",
+    "gf:1FAIpQLScA2v3-H2CpNCklpr2abxPHWzNfaI7cXjb5FMgcu17af_yDhA",
+    "title:인천광역시의회도시건설위원회댓글이벤트우리가살아갈인천은어떤모습이어야할까요"
+   ]
+  },
+  {
+   "no": 540,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브+구글폼",
+   "title": "[인천광역시의회] 환경교통위원회 댓글 이벤트 (더 빠른 도시와 더 푸른 도시)",
+   "prize": "배달의민족 1만원권 3명 + 메가커피 아메리카노 20명",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://youtu.be/HSFX_P2geEo",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "정답 댓글 = 내일 · 발표 12/23",
+   "keys": [
+    "yt:HSFX_P2geEo",
+    "gf:1FAIpQLSfBtAD-FsUDFuBVIrRMJsAisj3cnTQWTijaFQieVQv3bn7iFw",
+    "title:인천광역시의회환경교통위원회댓글이벤트더빠른도시와더푸른도시"
+   ]
+  },
+  {
+   "no": 541,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브+구글폼",
+   "title": "[인천광역시의회] 문화복지위원회 댓글 이벤트 (우리는 어떤 도시에서 살고 싶을까요?)",
+   "prize": "네이버페이 포인트 1만원 3명 + 메가커피 아메리카노 20명",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://youtu.be/GxQlXTCjfAg",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "정답 댓글 = 웃음 · 발표 12/23",
+   "keys": [
+    "yt:GxQlXTCjfAg",
+    "gf:1FAIpQLSfn35GeujBGo6MG_QqMnqxhhHplhuHbfoz8PpfzgiE2sZrvAQ",
+    "title:인천광역시의회문화복지위원회댓글이벤트우리는어떤도시에서살고싶을까요"
+   ]
+  },
+  {
+   "no": 542,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브+구글폼",
+   "title": "[제10대 인천광역시의회] 시민께 드리는 4가지 약속 댓글 이벤트",
+   "prize": "CGV 3만원 상품권 3명 + 메가커피 아이스아메리카노 30명",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://youtu.be/bS120OdKGyY",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "약속 4가지 댓글 · 발표 12/28",
+   "keys": [
+    "yt:bS120OdKGyY",
+    "gf:1FAIpQLScmCXn8zvV8k_3trKWgnEovOfdUp8vy1lkcbBl27YHZWo-BTw",
+    "title:제10대인천광역시의회시민께드리는4가지약속댓글이벤트"
+   ]
+  },
+  {
+   "no": 543,
+   "appliedAt": "2026-12-13",
+   "platform": "구글폼",
+   "title": "[2026 서울라이트 광화문] 2027 새해 소망 이벤트",
+   "prize": "커피 기프티콘 100명 (+선정 소망 신년 전광판 송출)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSekArpcq-tOjKfJQVPPodKbG8YcW59F3254oAJbMZ2l88NhYA/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "소망·닉네임(장바구니털이범)·연락처 · 활용동의 포함",
+   "keys": [
+    "gf:1FAIpQLSekArpcq-tOjKfJQVPPodKbG8YcW59F3254oAJbMZ2l88NhYA",
+    "url:https://docs.google.com/forms/d/e/1FAIpQLSekArpcq-tOjKfJQVPPodKbG8YcW59F3254oAJbMZ2l88NhYA/viewform",
+    "title:2026서울라이트광화문2027새해소망이벤트"
+   ]
+  },
+  {
+   "no": 544,
+   "appliedAt": "2026-12-13",
+   "platform": "구글폼",
+   "title": "[RINGKE 링케] 구독하고 겨울 선물 5종 세트 GET",
+   "prize": "링케 겨울 선물 5종 세트 30명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdQ5s49qVOr2U5Jrqds5EyaowTrSiuuss-Jgt8IekMOeAMMJQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "Q&A 6문항 제출 완료(참여 완료 화면) · 유튜브 구독은 폼 인증항목 없음",
+   "keys": [
+    "gf:1FAIpQLSdQ5s49qVOr2U5Jrqds5EyaowTrSiuuss-Jgt8IekMOeAMMJQ",
+    "url:https://docs.google.com/forms/d/e/1FAIpQLSdQ5s49qVOr2U5Jrqds5EyaowTrSiuuss-Jgt8IekMOeAMMJQ/viewform",
+    "title:ringke링케구독하고겨울선물5종세트get"
    ]
   }
  ]
