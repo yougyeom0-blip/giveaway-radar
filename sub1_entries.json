@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T17:06:48+09:00",
+ "generatedAt": "2026-12-13T17:07:38+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 441",
- "count": 442,
+ "count": 443,
  "summary": {
-  "total": 442,
+  "total": 443,
   "won": 0,
   "lost": 0,
-  "wait": 442,
+  "wait": 443,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -756,7 +756,8 @@
   "ytpost:UgkxHFLgTipiaJI1Rl6OxKMwqEQdDZ_ZSdVx": 443,
   "naverform:6MB7mpzIoHn": 443,
   "url:form.naver.com/response/6MB7mpzIoHn": 443,
-  "url:dinnerqueen.net/taste/1684372": 1
+  "url:dinnerqueen.net/taste/1684372": 1,
+  "url:dinnerqueen.net/taste/1691177": 1
  },
  "entries": [
   {
@@ -8136,6 +8137,22 @@
     "url:dinnerqueen.net/taste/1684372"
    ],
    "no": 444
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "체험단(디너의여왕)",
+   "title": "[허니루틴][릴스] 허니루틴 데일리 스틱 30포 1박스 8차",
+   "prize": "허니루틴 데일리 스틱 30포 1박스·1명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1691177",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "인스타 릴스 배송형(무료). 약관 모두 동의 후 인스타 아이디로 신청 → \"체험단 신청이 완료되었어요!\" 확인, 신청자 75→76.",
+   "keys": [
+    "url:dinnerqueen.net/taste/1691177"
+   ],
+   "no": 445
   }
  ]
 }
