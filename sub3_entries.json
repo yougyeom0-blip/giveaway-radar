@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-13T11:00:00+09:00",
+ "generatedAt": "2026-12-13T11:36:02+09:00",
  "today": "2026-12-13",
  "source": "서브폰 3 장부",
- "count": 213,
+ "count": 214,
  "summary": {
-  "total": 213,
+  "total": 214,
   "won": 0,
   "lost": 0,
-  "wait": 213,
-  "withAnnounce": 116,
-  "announcePassed": 1
+  "wait": 214,
+  "withAnnounce": 117,
+  "announcePassed": 5
  },
  "byKey": {
   "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366": {
@@ -4331,6 +4331,23 @@
     "title:2026 경영 우수사례 온라인 시민 투표(대전시설관리공단)"
    ],
    "result": "대기"
+  },
+  {
+   "no": 215,
+   "appliedAt": "2026-12-13",
+   "platform": "자체사이트",
+   "title": "부동산테크 리뉴얼 오픈 이벤트 — 옥에 티 찾기(불편 제보)",
+   "prize": "배달의민족 상품권 3만원 (50명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "url": "https://www.reb.or.kr/r-one/portal/etc/event/insertBulletinPage.do",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "사이트 이용 중 확인한 '연도별 시세 그래프에 수치 라벨 없음·표로 보기 필요' 불편을 개선의견으로 제보. '이벤트에 참여해 주셔서 감사합니다' 확인. sub1·sub2 선행(이름 다름)",
+   "keys": [
+    "url:reb.or.kr/r-one/portal/etc/event/insertBulletinPage.do",
+    "title:부동산테크 옥에 티 찾기"
+   ]
   }
  ]
 }
