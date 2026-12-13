@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T17:03:25+09:00",
+ "generatedAt": "2026-12-13T17:04:15+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 433",
- "count": 436,
+ "count": 437,
  "summary": {
-  "total": 436,
+  "total": 437,
   "won": 0,
   "lost": 0,
-  "wait": 436,
+  "wait": 437,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -745,7 +745,8 @@
   "url:form.naver.com/response/I46AMXpQiwN": 435,
   "url:dinnerqueen.net/taste/1681769": 1,
   "url:dinnerqueen.net/taste/1646498": 1,
-  "url:dinnerqueen.net/taste/1693795": 1
+  "url:dinnerqueen.net/taste/1693795": 1,
+  "url:dinnerqueen.net/taste/1689029": 1
  },
  "entries": [
   {
@@ -8024,6 +8025,22 @@
     "url:dinnerqueen.net/taste/1693795"
    ],
    "no": 438
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "체험단(디너의여왕)",
+   "title": "[릴스][터줏대감] 오리불고기 밀키트 12차",
+   "prize": "오리불고기 밀키트 기본맛 900g·3명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1689029",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "인스타 릴스 배송형(무료). 약관 모두 동의 후 인스타 아이디로 신청 → \"체험단 신청이 완료되었어요!\" 확인, 신청자 195→196.",
+   "keys": [
+    "url:dinnerqueen.net/taste/1689029"
+   ],
+   "no": 439
   }
  ]
 }
