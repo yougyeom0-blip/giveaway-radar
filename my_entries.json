@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-13T20:06:51+09:00",
- "today": "2026-12-13",
+ "generatedAt": "2026-12-14T08:07:19+09:00",
+ "today": "2026-12-14",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
@@ -10,7 +10,7 @@
   "won": 1,
   "lost": 12,
   "wait": 532,
-  "withAnnounce": 213,
+  "withAnnounce": 214,
   "announcePassed": 24
  },
  "byKey": {
@@ -1346,6 +1346,10 @@
    "result": "대기",
    "announcedAt": "2026-12-16"
   },
+  "insta:DgY1xcPmNBa": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
   "gform:1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA": {
    "result": "대기",
    "announcedAt": "2026-12-18"
@@ -1702,10 +1706,6 @@
    "result": "대기",
    "announcedAt": "2026-12-18"
   },
-  "title:아르코2026sns채널만족도설문조사": {
-   "result": "대기",
-   "announcedAt": "2026-12-18"
-  },
   "insta:Dgi8Xd1kjl4": {
    "result": "대기",
    "announcedAt": "2026-12-24"
@@ -1778,10 +1778,6 @@
    "result": "대기",
    "announcedAt": "2026-12-15"
   },
-  "insta:DgY1xcPmNBa": {
-   "result": "대기",
-   "announcedAt": "2026-12-16"
-  },
   "naverform:EE1e4WI3qrd": {
    "result": "대기",
    "announcedAt": "2026-12-22"
@@ -1834,11 +1830,11 @@
    "result": "대기",
    "announcedAt": "2026-12-24"
   },
-  "title:쉽게배우는사회연대경제공익캠페인퍼즐": {
+  "title:쉽게배우는사회연대경제공익캠페인능력고사": {
    "result": "대기",
    "announcedAt": "2026-12-24"
   },
-  "title:쉽게배우는사회연대경제공익캠페인능력고사": {
+  "title:쉽게배우는사회연대경제공익캠페인퍼즐": {
    "result": "대기",
    "announcedAt": "2026-12-24"
   },
@@ -1921,6 +1917,10 @@
   "title:경북나드리2026경북웰니스힐링관광지투표": {
    "result": "대기",
    "announcedAt": "2026-12-09"
+  },
+  "title:아르코2026sns채널만족도설문조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
   },
   "gform:1BxmpDXwsSrOq4WCfYMgn-6R1e6c7kE7f7T9TMTLTxt4": {
    "result": "대기",
@@ -5607,7 +5607,8 @@
    "note": "인스타 @gbdc_hauri 기존 팔로잉 확인 → 팔로우 화면 캡처 업로드 → 12/03 이벤트 게시물에 @[계정 비공개] 댓글 게시(08:18) → 콘텐츠 제안·응모자/***-****-****·동의 → \"응답이 기록되었습니다\" 확인(08:15) · 발표 12/16",
    "keys": [
     "gform:1FAIpQLSf9WJjVuW31LN8M54z3vcOGtf0HyQFA3eu3wZH898FRE210Fw",
-    "title:경상북도개발공사콘텐츠추천댓글"
+    "title:경상북도개발공사콘텐츠추천댓글",
+    "insta:DgY1xcPmNBa"
    ]
   },
   {
@@ -5879,7 +5880,8 @@
    "note": "정답 \"인권\"(2026 대구인권주간)·거주지 기타 \"경상남도 진주시\" → \"신청하신 내용이 등록되었습니다\"",
    "keys": [
     "url:daegu.go.kr/front/quiz/responseQuiz.do?round=382",
-    "title:대구광역시금주의퀴즈제382회"
+    "title:대구광역시금주의퀴즈제382회",
+    "title:대구시금주의퀴즈제382회"
    ]
   },
   {
@@ -6615,7 +6617,8 @@
    "note": "네이버폼 무로그인 10문항. 거주동 기타(경상남도 진주시)·거주형태 원룸, 남/1987~1996. 제출 완료(21:56)",
    "keys": [
     "naverform:6f6gFOGSHuS",
-    "title:하반기구독자만족도조사"
+    "title:하반기구독자만족도조사",
+    "naverform:2EqopXiE4Hg"
    ]
   },
   {
@@ -6802,8 +6805,7 @@
    "note": "정답 '인권', 거주지역 기타(경상남도 진주시). '신청하신 내용이 등록되었습니다' 확인(20:14)",
    "keys": [
     "url:daegu.go.kr/front/quiz/responseQuiz.do?round=382",
-    "title:대구시금주의퀴즈제382회",
-    "title:대구광역시금주의퀴즈제382회"
+    "title:대구시금주의퀴즈제382회"
    ]
   },
   {
@@ -7522,8 +7524,7 @@
    "note": "@arkokorea 팔로우 유지 + smore 33문항 완주(인스타 중심 이용·월1~4회·이벤트 관심·릴스/카드뉴스 선호·만족도 4점·개선의견 '기간·장소 첫 줄 표기'·추천계정 국립현대미술관/서울시립미술관·30대 남성·응모자·***-****-****·동의) → \"제출 완료\" 확인(08:18). 발표 12/18",
    "keys": [
     "smore:N4a71Hipc8",
-    "title:아르코sns이용자만족도조사",
-    "title:아르코2026sns채널만족도설문조사"
+    "title:아르코sns이용자만족도조사"
    ]
   },
   {
@@ -7778,8 +7779,7 @@
    "note": "@gbdc_hauri 팔로우 + 게시물 댓글(공공임대·주거지원 카드뉴스 제안) + 프로필 링크의 구글폼(docs.google.com/forms/d/e/1FAIpQLSf9WJjVuW31…)에 팔로우 캡처 업로드·응모자·***-****-****·동의 → \"응답이 기록되었습니다\" 확인(16:30). 발표 12/16",
    "keys": [
     "insta:DgY1xcPmNBa",
-    "title:경상북도개발공사콘텐츠추천댓글",
-    "gform:1FAIpQLSf9WJjVuW31LN8M54z3vcOGtf0HyQFA3eu3wZH898FRE210Fw"
+    "title:경상북도개발공사콘텐츠추천댓글"
    ]
   },
   {
@@ -8579,17 +8579,14 @@
    "title": "(행정안전부×다음) 쉽게 배우는 사회연대경제 공익캠페인 - 퍼즐",
    "prize": "BHC 골드킹+콜라 20명·메가MGC커피 5,000원권 100명",
    "deadline": "2026-12-20",
-   "deadlineTime": "23:59",
+   "deadlineTime": "",
    "url": "https://campaign.daum-kg.net/2026sse/#puzzle",
    "result": "대기",
-   "announcedAt": "2026-12-24",
+   "announcedAt": "",
    "note": "퍼즐 4조각(청년·돌봄·에너지·주거) 완성, 이름·연락처·개인정보 동의, '이벤트 참여 완료되었습니다' 확인",
    "keys": [
     "url:campaign.daum-kg.net/2026sse/",
-    "title:쉽게배우는사회연대경제공익캠페인퍼즐",
-    "title:쉽게배우는사회연대경제공익캠페인능력고사",
-    "title:다음행정안전부쉽게배우는사회연대경제캠페인이벤트01사회연대경제능력고사",
-    "title:다음행정안전부쉽게배우는사회연대경제캠페인이벤트02함께사는세상나는어떤타입"
+    "title:쉽게배우는사회연대경제공익캠페인퍼즐"
    ]
   },
   {
@@ -8599,15 +8596,17 @@
    "title": "(행정안전부×다음) 쉽게 배우는 사회연대경제 공익캠페인 - 능력고사",
    "prize": "BBQ 황금올리브치킨+콜라 20명·투썸 아메리카노 100명",
    "deadline": "2026-12-20",
-   "deadlineTime": "",
+   "deadlineTime": "23:59",
    "url": "https://campaign.daum-kg.net/2026sse/#exam",
    "result": "대기",
-   "announcedAt": "",
+   "announcedAt": "2026-12-24",
    "note": "5문항 100점 만점(정답 ④·②·③·①·②), 이름·연락처·개인정보 동의, '이벤트 참여 완료되었습니다' 확인. 같은 캠페인 타입테스트는 카카오 공유(로그인) 필요로 미참여",
    "keys": [
     "url:campaign.daum-kg.net/2026sse/",
     "title:쉽게배우는사회연대경제공익캠페인능력고사",
-    "title:쉽게배우는사회연대경제공익캠페인퍼즐"
+    "title:쉽게배우는사회연대경제공익캠페인퍼즐",
+    "title:다음행정안전부쉽게배우는사회연대경제캠페인이벤트01사회연대경제능력고사",
+    "title:다음행정안전부쉽게배우는사회연대경제캠페인이벤트02함께사는세상나는어떤타입"
    ]
   },
   {
@@ -8957,15 +8956,14 @@
    "title": "2026년 하반기 <N콘텐츠> 구독자 만족도 조사(한국콘텐츠진흥원)",
    "prize": "올리브영 모바일 상품권 1만원 30명",
    "deadline": "2026-12-06",
-   "deadlineTime": "23:30",
+   "deadlineTime": "",
    "url": "https://form.naver.com/response/2EqopXiE4Hg",
    "result": "대기",
    "announcedAt": "",
    "note": "웹진으로 접함·41·42호 모두 읽음·만족도 5항목 9점·의견 3건 작성·일반 구독자·경품 참여·응모자 ***-****-****, '답변이 제출되었습니다' 확인(17:20) · 발표일 미공지(KOCCA 매거진 페이지 공지 예상)",
    "keys": [
     "naverform:2EqopXiE4Hg",
-    "title:하반기구독자만족도조사",
-    "naverform:6f6gFOGSHuS"
+    "title:하반기구독자만족도조사"
    ]
   },
   {
@@ -9356,11 +9354,12 @@
    "deadlineTime": "",
    "url": "https://smore.im/form/N4a71Hipc8",
    "result": "대기",
-   "announcedAt": "",
+   "announcedAt": "2026-12-18",
    "note": "33페이지 설문·아르코 인스타그램 채널·5점척도 보통·행사소식 관심·남·30대·경남·응모자·***-****-****·개인정보 및 3자 제공 동의, 설문 참여 감사 화면 확인(23:07)",
    "keys": [
     "smore:N4a71Hipc8",
-    "title:아르코2026sns채널만족도설문조사"
+    "title:아르코2026sns채널만족도설문조사",
+    "title:아르코sns이용자만족도조사"
    ]
   },
   {
