@@ -2,13 +2,13 @@
  "generatedAt": "2026-12-14T09:00:00+09:00",
  "today": "2026-12-14",
  "source": "서브폰 2 장부",
- "count": 545,
+ "count": 553,
  "summary": {
-  "total": 545,
+  "total": 553,
   "won": 0,
   "lost": 0,
-  "wait": 545,
-  "withAnnounce": 329,
+  "wait": 553,
+  "withAnnounce": 337,
   "announcePassed": 0
  },
  "byKey": {
@@ -1285,7 +1285,16 @@
   "title:노원구2027년나는이렇게될거양새해소망댓글이벤트": 1,
   "gform:H2HsF2KXPA2Kn7Z8A": 1,
   "url:forms.gle/H2HsF2KXPA2Kn7Z8A": 1,
-  "title:한국에너지정보문화재단에너지뉴스클리핑e2u홍보캠페인이벤트": 1
+  "title:한국에너지정보문화재단에너지뉴스클리핑e2u홍보캠페인이벤트": 1,
+  "url:www.youtube.com/watch": 553,
+  "title:기묘한 케이지 《듄: 파트 3》 국내 최초 리뷰 기대평 이벤트": 546,
+  "title:아르뫼김치 참을 수 없는 나의 김치 조합 댓글 이벤트": 547,
+  "title:NH농협카드 2026 아시아오픈마라톤 X 권화운 시청소감 이벤트": 548,
+  "title:싼타TV 몬츄라 브리즈 후드 듀벳 자켓 구독자 이벤트": 549,
+  "title:다꾸윙미 다이소 트래블러스노트 첫 구독자 나눔 (2번 신청)": 550,
+  "title:미래에셋 스마트머니 [두 친구] EP.2 '나만의 투자 기준' 댓글 이벤트": 551,
+  "title:롯데 LOTTE 롯데타운 라이트 오픈 댓글 이벤트": 552,
+  "title:한화솔루션 솔루션연구소 EP.2 에코데치 레디 응원 댓글 이벤트": 553
  },
  "entries": [
   {
@@ -10761,6 +10770,142 @@
     "gform:H2HsF2KXPA2Kn7Z8A",
     "url:forms.gle/H2HsF2KXPA2Kn7Z8A",
     "title:한국에너지정보문화재단에너지뉴스클리핑e2u홍보캠페인이벤트"
+   ]
+  },
+  {
+   "no": 546,
+   "appliedAt": "2026-12-14",
+   "title": "기묘한 케이지 《듄: 파트 3》 국내 최초 리뷰 기대평 이벤트",
+   "prize": "듄 파트3 예매권 10명",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=71A-zpx6Gec",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "댓글 게시 확인(@gamethreesang)",
+   "keys": [
+    "url:www.youtube.com/watch",
+    "title:기묘한 케이지 《듄: 파트 3》 국내 최초 리뷰 기대평 이벤트"
+   ]
+  },
+  {
+   "no": 547,
+   "appliedAt": "2026-12-14",
+   "title": "아르뫼김치 참을 수 없는 나의 김치 조합 댓글 이벤트",
+   "prize": "아르뫼 맛김치 300g 3명",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=z_73r0a_t38",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "댓글 게시 확인(@gamethreesang)",
+   "keys": [
+    "url:www.youtube.com/watch",
+    "title:아르뫼김치 참을 수 없는 나의 김치 조합 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 548,
+   "appliedAt": "2026-12-14",
+   "title": "NH농협카드 2026 아시아오픈마라톤 X 권화운 시청소감 이벤트",
+   "prize": "스타벅스 아이스 아메리카노 100명",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=8m-FPPKd8gg",
+   "result": "대기",
+   "announcedAt": "2026-12-31",
+   "note": "댓글 게시 확인(@gamethreesang)",
+   "keys": [
+    "url:www.youtube.com/watch",
+    "title:NH농협카드 2026 아시아오픈마라톤 X 권화운 시청소감 이벤트"
+   ]
+  },
+  {
+   "no": 549,
+   "appliedAt": "2026-12-14",
+   "title": "싼타TV 몬츄라 브리즈 후드 듀벳 자켓 구독자 이벤트",
+   "prize": "몬츄라 브리즈 후드 듀벳 자켓 2명",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=Hb58f5WXsSk",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "댓글 게시 확인(@gamethreesang)",
+   "keys": [
+    "url:www.youtube.com/watch",
+    "title:싼타TV 몬츄라 브리즈 후드 듀벳 자켓 구독자 이벤트"
+   ]
+  },
+  {
+   "no": 550,
+   "appliedAt": "2026-12-14",
+   "title": "다꾸윙미 다이소 트래블러스노트 첫 구독자 나눔 (2번 신청)",
+   "prize": "다이소 트노 다이어리 4권",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=5dorV3_MDEQ",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "댓글 게시 확인(@gamethreesang)",
+   "keys": [
+    "url:www.youtube.com/watch",
+    "title:다꾸윙미 다이소 트래블러스노트 첫 구독자 나눔 (2번 신청)"
+   ]
+  },
+  {
+   "no": 551,
+   "appliedAt": "2026-12-14",
+   "title": "미래에셋 스마트머니 [두 친구] EP.2 '나만의 투자 기준' 댓글 이벤트",
+   "prize": "버거킹 몬스터와퍼세트 80명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=Z8NAslq4BGw",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "댓글 게시 확인. 네이버폼(naver.me/xIFT3XWs)은 네이버 로그인 요구로 미제출 → 응모 미완 상태",
+   "keys": [
+    "url:www.youtube.com/watch",
+    "title:미래에셋 스마트머니 [두 친구] EP.2 '나만의 투자 기준' 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 552,
+   "appliedAt": "2026-12-14",
+   "title": "롯데 LOTTE 롯데타운 라이트 오픈 댓글 이벤트",
+   "prize": "롯데백화점 모바일상품권 1만원 10명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=lo7l_ER1bSE",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "댓글 게시 확인(@gamethreesang)",
+   "keys": [
+    "url:www.youtube.com/watch",
+    "title:롯데 LOTTE 롯데타운 라이트 오픈 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 553,
+   "appliedAt": "2026-12-14",
+   "title": "한화솔루션 솔루션연구소 EP.2 에코데치 레디 응원 댓글 이벤트",
+   "prize": "아메리카노 30명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=oegA1365om4",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "댓글 게시 확인(@gamethreesang)",
+   "keys": [
+    "url:www.youtube.com/watch",
+    "title:한화솔루션 솔루션연구소 EP.2 에코데치 레디 응원 댓글 이벤트"
    ]
   }
  ]
