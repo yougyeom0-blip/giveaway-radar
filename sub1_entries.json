@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T14:30:00+09:00",
+ "generatedAt": "2026-12-13T14:20:00+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 356,
+ "count": 360,
  "summary": {
-  "total": 356,
+  "total": 360,
   "won": 0,
   "lost": 0,
-  "wait": 356,
+  "wait": 360,
   "withAnnounce": 206,
   "announcePassed": 0
  },
@@ -521,7 +521,15 @@
   "url:naver.me/GYDRZBqm": 1,
   "naverform:LUUgtt0cXOn": 1,
   "url:data1window.kr/": 1,
-  "gform:1FAIpQLScRb7gTeoVK-5d10OwS96I7W-TPrBMXVC0_FqEi05XZP7iPaQ": 1
+  "gform:1FAIpQLScRb7gTeoVK-5d10OwS96I7W-TPrBMXVC0_FqEi05XZP7iPaQ": 1,
+  "url:instagram.com/p/DghDVBjkxDr": 357,
+  "title:겨울평창별명짓기이벤트(별명댓글)": 357,
+  "url:instagram.com/p/DgYpG5dBFz3": 358,
+  "title:부산서구Goodbye2026!2027소원적기이벤트": 358,
+  "url:instagram.com/p/DgXBJc3mHTs": 359,
+  "title:경북도청푸르지오퍼스티온댓글이벤트": 359,
+  "url:forms.gle/F9hLTra2UvXDC3FC9": 360,
+  "title:동래구평생학습수요조사(동래구인스타안내)": 360
  },
  "entries": [
   {
@@ -6450,6 +6458,74 @@
    "appliedAt": "2026-12-13",
    "result": "대기",
    "no": 356
+  },
+  {
+   "no": 357,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "겨울 평창 별명 짓기 이벤트 (별명 댓글)",
+   "prize": "모바일 상품권 (200명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DghDVBjkxDr/",
+   "announcedAt": "",
+   "note": "평창군 인스타 팔로우 상태 확인 후 별명+이유 댓글 게시(설원별빛 평창). 네이버폼(Co1eJ7KjtJi)은 블로그·페이스북·유튜브 3종 인증샷 요구, 페이스북 계정 없어 폼 미제출 — 댓글만 완료.",
+   "keys": [
+    "url:instagram.com/p/DghDVBjkxDr",
+    "title:겨울평창별명짓기이벤트(별명댓글)"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 358,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "부산 서구 Good bye 2026! 2027 소원 적기 이벤트",
+   "prize": "맥도날드 모바일 상품권 1만원 (30명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgYpG5dBFz3/",
+   "announcedAt": "",
+   "note": "@bsseogu·@cheon.mani 팔로우 완료 후 2027 소망 댓글 게시. 댓글만으로 참여 완료(별도 폼 없음).",
+   "keys": [
+    "url:instagram.com/p/DgYpG5dBFz3",
+    "title:부산서구Goodbye2026!2027소원적기이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 359,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "경북도청 푸르지오 퍼스티온 댓글 이벤트",
+   "prize": "스타벅스 기프티콘 (50명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgXBJc3mHTs/",
+   "announcedAt": "",
+   "note": "prugiolife 팔로우 후 커뮤니티시설 ②사우나 선택 이유 + 필수 해시태그 #경북도청푸르지오퍼스티온 댓글 게시.",
+   "keys": [
+    "url:instagram.com/p/DgXBJc3mHTs",
+    "title:경북도청푸르지오퍼스티온댓글이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 360,
+   "appliedAt": "2026-12-13",
+   "platform": "구글폼",
+   "title": "동래구 평생학습 수요조사 (동래구 인스타 안내)",
+   "prize": "모바일 기프티콘 (300명 추첨)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://forms.gle/F9hLTra2UvXDC3FC9",
+   "announcedAt": "",
+   "note": "31문항 수요조사 전체 응답 제출 완료(응답 기록됨). 거주지 항목은 동래구 외 거주 선택, 기프티콘 수신용 휴대전화 010-9525-1069 입력.",
+   "keys": [
+    "url:forms.gle/F9hLTra2UvXDC3FC9",
+    "title:동래구평생학습수요조사(동래구인스타안내)"
+   ],
+   "result": "대기"
   }
  ]
 }
