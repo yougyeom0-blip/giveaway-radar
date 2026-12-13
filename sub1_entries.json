@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T17:10:01+09:00",
+ "generatedAt": "2026-12-13T17:10:45+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 441",
- "count": 446,
+ "count": 447,
  "summary": {
-  "total": 446,
+  "total": 447,
   "won": 0,
   "lost": 0,
-  "wait": 446,
+  "wait": 447,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -760,7 +760,8 @@
   "url:dinnerqueen.net/taste/1691177": 1,
   "url:dinnerqueen.net/taste/1691176": 1,
   "url:dinnerqueen.net/taste/1691181": 1,
-  "url:dinnerqueen.net/taste/1695956": 1
+  "url:dinnerqueen.net/taste/1695956": 1,
+  "url:dinnerqueen.net/taste/1695955": 1
  },
  "entries": [
   {
@@ -8204,6 +8205,22 @@
     "url:dinnerqueen.net/taste/1695956"
    ],
    "no": 448
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "체험단(디너의여왕)",
+   "title": "[클립][송영신목장] 헤이밀크 + 플레인 요거트 세트 2차",
+   "prize": "A2 저지 헤이밀크+A2 저지 플레인 요거트 세트(3만원 상당)·1명",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1695955",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "네이버 클립 배송형(무료). 약관 모두 동의 후 블로그 아이디로 신청 → \"체험단 신청이 완료되었어요!\" 확인, 신청자 139→140.",
+   "keys": [
+    "url:dinnerqueen.net/taste/1695955"
+   ],
+   "no": 449
   }
  ]
 }
