@@ -231,11 +231,30 @@
       .sort(SORTERS[state.sort]);
   }
 
+  /* 3천 건을 한 번에 그리면 폰이 버벅인다 — 첫 화면만 바로 그리고 나머지는 이어 붙인다 */
+  const RENDER_FIRST = 80;
+  const RENDER_CHUNK = 200;
+  let renderToken = 0;
+
   function render() {
     const items = currentItems();
-    listEl.innerHTML = items.map(cardHTML).join("");
+    const token = ++renderToken;
+    listEl.innerHTML = items.slice(0, RENDER_FIRST).map(cardHTML).join("");
     emptyEl.hidden = items.length > 0;
     listEl.hidden = items.length === 0;
+
+    if (items.length > RENDER_FIRST) {
+      let at = RENDER_FIRST;
+      const step = () => {
+        if (token !== renderToken) return;  // 그 사이 필터가 바뀌었으면 중단한다
+        const slice = items.slice(at, at + RENDER_CHUNK);
+        listEl.insertAdjacentHTML("beforeend",
+          slice.map((ev, k) => cardHTML(ev, at + k)).join(""));
+        at += RENDER_CHUNK;
+        if (at < items.length) setTimeout(step, 16);
+      };
+      setTimeout(step, 16);
+    }
 
     const sortLabel = sortEl.options[sortEl.selectedIndex].textContent;
     const bits = [`<b>${items.length}</b>건`, sortLabel];
