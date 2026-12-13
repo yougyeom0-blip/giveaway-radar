@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-13T09:20:00+09:00",
+ "generatedAt": "2026-12-13T10:35:00+09:00",
  "today": "2026-12-13",
  "source": "서브폰 3 장부",
- "count": 199,
+ "count": 200,
  "summary": {
-  "total": 199,
+  "total": 200,
   "won": 0,
   "lost": 0,
-  "wait": 199,
-  "withAnnounce": 111,
-  "announcePassed": 5
+  "wait": 200,
+  "withAnnounce": 112,
+  "announcePassed": 1
  },
  "byKey": {
   "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366": {
@@ -4088,6 +4088,23 @@
     "url:incheon.nid.or.kr/community/notice/view.aspx?center_gubun=g&no=7864&rNum=2",
     "gform:1FAIpQLSdQegmIhSkUKTkpZ-dcoZwiTCN6sA_P5rpeX3pkcW-cMMiTtA",
     "gshort:KKcTVswa7KA4HbQW8"
+   ]
+  },
+  {
+   "no": 201,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "성남TV SN스케이프 7 '성남 가을, 멈춰서 바라봐요' 댓글 이벤트",
+   "prize": "올리브영 상품권 3만원권(3명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=ee2nQlOXquY",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "공시혁 계정으로 좋아요·댓글 게시(구독 조건 없어 구독 안 함). 최신순 목록에 '0초 전' 노출 확인",
+   "keys": [
+    "youtube:ee2nQlOXquY",
+    "title:성남TV SN스케이프 7 성남 가을 댓글"
    ]
   }
  ]
