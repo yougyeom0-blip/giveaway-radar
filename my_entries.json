@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T15:02:12+09:00",
+ "generatedAt": "2026-12-13T15:05:23+09:00",
  "today": "2026-12-13",
  "source": "경품응모_장부.csv",
  "private": false,
@@ -10,7 +10,7 @@
   "won": 1,
   "lost": 11,
   "wait": 505,
-  "withAnnounce": 197,
+  "withAnnounce": 196,
   "announcePassed": 25
  },
  "byKey": {
@@ -1158,6 +1158,10 @@
    "result": "대기",
    "announcedAt": "2026-12-18"
   },
+  "gshort:2SkwRvRa6yZtLYPQA": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
   "url:dinnerqueen.net/taste/1670255": {
    "result": "대기",
    "announcedAt": "2026-12-16"
@@ -1235,10 +1239,6 @@
    "announcedAt": "2026-12-18"
   },
   "title:알파cd효소워터보리차맛": {
-   "result": "대기",
-   "announcedAt": "2026-12-18"
-  },
-  "gshort:2SkwRvRa6yZtLYPQA": {
    "result": "대기",
    "announcedAt": "2026-12-18"
   },
@@ -4934,7 +4934,8 @@
    "note": "인스타 @wowjejusi 기존 팔로우 확인 + 유튜브 @wowjejusi 구독(구독중) → 캡처 2장 업로드(forms.gle/2SkwRvRa6yZtLYPQA) · 인스타 [계정 비공개]·유튜브 @jangbagunirob·응모자·***-****-****·동의 → \"응답이 기록되었습니다\" 확인(14:12) · 발표 12/18",
    "keys": [
     "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg",
-    "title:제주시공식sns채널구독"
+    "title:제주시공식sns채널구독",
+    "gshort:2SkwRvRa6yZtLYPQA"
    ]
   },
   {
@@ -5526,12 +5527,11 @@
    "deadlineTime": "",
    "url": "https://forms.gle/2SkwRvRa6yZtLYPQA",
    "result": "대기",
-   "announcedAt": "2026-12-18",
+   "announcedAt": "",
    "note": "인스타 @wowjejusi 팔로우 + 유튜브 @wowjejusi 구독 후 인증샷 2장 업로드. 인스타 [계정 비공개]·유튜브 @장바구니털이범·응모자·***-****-**** → \"응답이 기록되었습니다\" 확인(03:07)",
    "keys": [
     "gshort:2SkwRvRa6yZtLYPQA",
-    "title:제주시공식sns채널구독",
-    "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg"
+    "title:제주시공식sns채널구독"
    ]
   },
   {
@@ -6148,7 +6148,8 @@
    "note": "12문항 만족도(다음 페이지에서 개인정보 동의+휴대전화) 무로그인 제출. '응답이 기록되었습니다' 확인(18:34)",
    "keys": [
     "gform:1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA",
-    "title:축산물품질평가원홍보만족도조사"
+    "title:축산물품질평가원홍보만족도조사",
+    "title:홍보만족도조사"
    ]
   },
   {
@@ -7586,9 +7587,7 @@
    "note": "말풍선 짝: 시작은-좋답하게, 기본은-튼튼하게, 성장은-다양하게, 응모자·***-****-****, '이벤트 참여 완료되었습니다' 확인(11:28)",
    "keys": [
     "url:campaign.daum-kg.net/edu4all/",
-    "title:서울시교육청공익캠페인2서울교육지표관측짝꿍대공개",
-    "title:서울시교육청공익캠페인1서울교육비전집중탐사",
-    "title:서울시교육청공익캠페인35대정책방향으로변화용기있는점프"
+    "title:서울시교육청공익캠페인2서울교육지표관측짝꿍대공개"
    ]
   },
   {
@@ -7623,7 +7622,8 @@
    "keys": [
     "url:campaign.daum-kg.net/edu4all/",
     "title:서울시교육청공익캠페인1서울교육비전집중탐사",
-    "title:서울시교육청공익캠페인35대정책방향으로변화용기있는점프"
+    "title:서울시교육청공익캠페인35대정책방향으로변화용기있는점프",
+    "title:서울시교육청공익캠페인2서울교육지표관측짝꿍대공개"
    ]
   },
   {
@@ -7776,7 +7776,8 @@
    "note": "정답 과속·횡단·몸비·휴식·벨트·점검, 개인정보 동의 '예', 응모자·[계정 비공개]@naver.com, '응답이 기록되었습니다' 확인(22:30)",
    "keys": [
     "gshort:yDAiMHbCshFxU3416",
-    "title:겨울호오늘도무사고안전수칙퀴즈"
+    "title:겨울호오늘도무사고안전수칙퀴즈",
+    "gform:1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg"
    ]
   },
   {
@@ -8443,8 +8444,7 @@
    "note": "6대 안전수칙 빈칸(과속·횡단·스몸비·휴식·벨트·점검)·응모자·[계정 비공개]@gmail.com, 제출 완료 확인(08:15)",
    "keys": [
     "gform:1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg",
-    "title:겨울호오늘도무사고안전수칙퀴즈",
-    "gshort:yDAiMHbCshFxU3416"
+    "title:겨울호오늘도무사고안전수칙퀴즈"
    ]
   },
   {
@@ -9417,8 +9417,7 @@
    "note": "12문항·10점 척도·휴대전화 입력, 응답 기록 확인",
    "keys": [
     "gform:1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA",
-    "title:홍보만족도조사",
-    "title:축산물품질평가원홍보만족도조사"
+    "title:홍보만족도조사"
    ]
   },
   {
