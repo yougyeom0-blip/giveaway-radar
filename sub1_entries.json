@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T17:02:37+09:00",
+ "generatedAt": "2026-12-13T17:03:25+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 433",
- "count": 435,
+ "count": 436,
  "summary": {
-  "total": 435,
+  "total": 436,
   "won": 0,
   "lost": 0,
-  "wait": 435,
+  "wait": 436,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -744,7 +744,8 @@
   "naverform:I46AMXpQiwN": 435,
   "url:form.naver.com/response/I46AMXpQiwN": 435,
   "url:dinnerqueen.net/taste/1681769": 1,
-  "url:dinnerqueen.net/taste/1646498": 1
+  "url:dinnerqueen.net/taste/1646498": 1,
+  "url:dinnerqueen.net/taste/1693795": 1
  },
  "entries": [
   {
@@ -8007,6 +8008,22 @@
     "url:dinnerqueen.net/taste/1646498"
    ],
    "no": 437
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "체험단(디너의여왕)",
+   "title": "[릴스][온샘] 바밤채소카레 31차",
+   "prize": "바밤채소카레 8개(순한맛4·매운맛4)·10명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1693795",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "인스타 릴스 배송형(무료). 약관 모두 동의 후 인스타 아이디로 신청 → \"체험단 신청이 완료되었어요!\" 확인, 신청자 127→128.",
+   "keys": [
+    "url:dinnerqueen.net/taste/1693795"
+   ],
+   "no": 438
   }
  ]
 }
