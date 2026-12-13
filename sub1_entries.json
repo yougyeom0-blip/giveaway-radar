@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T16:52:17+09:00",
+ "generatedAt": "2026-12-13T16:53:09+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 421",
- "count": 424,
+ "count": 425,
  "summary": {
-  "total": 424,
+  "total": 425,
   "won": 0,
   "lost": 0,
-  "wait": 424,
+  "wait": 425,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -646,7 +646,8 @@
   "gform:6zuAMATZHCc3w37t8": 421,
   "url:dinnerqueen.net/taste/1670255": 1,
   "url:dinnerqueen.net/taste/1693851": 1,
-  "url:dinnerqueen.net/taste/1670257": 1
+  "url:dinnerqueen.net/taste/1670257": 1,
+  "url:dinnerqueen.net/taste/1688582": 1
  },
  "entries": [
   {
@@ -7730,6 +7731,22 @@
     "url:dinnerqueen.net/taste/1670257"
    ],
    "no": 424
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "체험단(디너의여왕)",
+   "title": "[헬스헬퍼] 맥스컷 에메랄드 세트 2차(블로그)",
+   "prize": "맥스컷 에메랄드 세트(프로 크롬+다이어트핏3.1) 14만원 상당·50명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1688582",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "블로그 배송형(무료). 약관 모두 동의 후 블로그 아이디로 신청 → \"신청해주셔서 감사해요 :)\" 확인, 신청자 523→524.",
+   "keys": [
+    "url:dinnerqueen.net/taste/1688582"
+   ],
+   "no": 425
   }
  ]
 }
