@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T17:20:36+09:00",
+ "generatedAt": "2026-12-13T17:22:56+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 441",
- "count": 452,
+ "count": 454,
  "summary": {
-  "total": 452,
+  "total": 454,
   "won": 0,
   "lost": 0,
-  "wait": 452,
+  "wait": 454,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -771,7 +771,11 @@
   "naverform:Gnh9pnSDruM": 453,
   "url:form.naver.com/response/Gnh9pnSDruM": 453,
   "url:instagram.com/p/DgoIcqDH7Ms": 454,
-  "title:홍성 겨울명소": 454
+  "title:홍성 겨울명소": 454,
+  "url:instagram.com/p/Dgo6dpeSz6u": 455,
+  "title:코웨이 제품 댓글": 455,
+  "url:instagram.com/p/DgY3vtWD2ZP": 456,
+  "title:교원라이프 초성퀴즈": 456
  },
  "entries": [
   {
@@ -8316,6 +8320,40 @@
     "title:홍성 겨울명소"
    ],
    "no": 454
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[코웨이] 받고 싶은 제품 댓글 남기기 이벤트",
+   "prize": "CGV 영화예매권 (50명)·비렉스 안마의자 1명 등",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "url": "https://www.instagram.com/p/Dgo6dpeSz6u/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@coway_official 신규 팔로우·좋아요 후 비렉스 페블체어2 받고 싶은 이유 댓글 게시 → 댓글 2569→2570 확인",
+   "keys": [
+    "url:instagram.com/p/Dgo6dpeSz6u",
+    "title:코웨이 제품 댓글"
+   ],
+   "no": 455
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[교원라이프] ㅌㅇ플랜 초성 퀴즈 이벤트",
+   "prize": "투썸플레이스 아메리카노 R (70명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "url": "https://www.instagram.com/p/DgY3vtWD2ZP/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@kyowon_official 기팔로잉·좋아요 후 정답 '투어플랜' 댓글 게시 → 댓글 4102→4103 확인",
+   "keys": [
+    "url:instagram.com/p/DgY3vtWD2ZP",
+    "title:교원라이프 초성퀴즈"
+   ],
+   "no": 456
   }
  ]
 }
