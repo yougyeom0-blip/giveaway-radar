@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-13T14:20:00+09:00",
+ "generatedAt": "2026-12-13T14:45:00+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 360,
+ "count": 361,
  "summary": {
-  "total": 360,
+  "total": 361,
   "won": 0,
   "lost": 0,
-  "wait": 360,
-  "withAnnounce": 206,
+  "wait": 361,
+  "withAnnounce": 207,
   "announcePassed": 0
  },
  "byKey": {
@@ -529,7 +529,9 @@
   "url:instagram.com/p/DgXBJc3mHTs": 359,
   "title:경북도청푸르지오퍼스티온댓글이벤트": 359,
   "url:forms.gle/F9hLTra2UvXDC3FC9": 360,
-  "title:동래구평생학습수요조사(동래구인스타안내)": 360
+  "title:동래구평생학습수요조사(동래구인스타안내)": 360,
+  "url:instagram.com/p/DghOcFahLmo": 361,
+  "title:서울시민대학올한해응원한마디댓글이벤트": 361
  },
  "entries": [
   {
@@ -6526,6 +6528,23 @@
     "title:동래구평생학습수요조사(동래구인스타안내)"
    ],
    "result": "대기"
+  },
+  {
+   "no": 361,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "서울시민대학 올 한 해 응원 한마디 댓글 이벤트",
+   "prize": "메가MGC커피 핫초코 기프티콘 (30명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DghOcFahLmo/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "seoulopencityuniversity 팔로우·게시물 좋아요 후 응원 한마디 댓글 게시(댓글만으로 참여 완료).",
+   "keys": [
+    "url:instagram.com/p/DghOcFahLmo",
+    "title:서울시민대학올한해응원한마디댓글이벤트"
+   ]
   }
  ]
 }
