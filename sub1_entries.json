@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T16:51:22+09:00",
+ "generatedAt": "2026-12-13T16:52:17+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 421",
- "count": 423,
+ "count": 424,
  "summary": {
-  "total": 423,
+  "total": 424,
   "won": 0,
   "lost": 0,
-  "wait": 423,
+  "wait": 424,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -645,7 +645,8 @@
   "yt:qcW4Op7wl3E": 421,
   "gform:6zuAMATZHCc3w37t8": 421,
   "url:dinnerqueen.net/taste/1670255": 1,
-  "url:dinnerqueen.net/taste/1693851": 1
+  "url:dinnerqueen.net/taste/1693851": 1,
+  "url:dinnerqueen.net/taste/1670257": 1
  },
  "entries": [
   {
@@ -7713,6 +7714,22 @@
     "url:dinnerqueen.net/taste/1693851"
    ],
    "no": 423
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "체험단(디너의여왕)",
+   "title": "[클립][스낵큐] 저당 귀리비스킷 142차",
+   "prize": "저당 귀리비스킷 356g 1개·10명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1670257",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "네이버 클립 배송형(무료). 클립 확인 문항 '네 확인하였습니다' 입력, 약관 모두 동의 후 블로그 아이디로 신청 → \"신청해주셔서 감사해요 :)\" 확인, 신청자 101→102.",
+   "keys": [
+    "url:dinnerqueen.net/taste/1670257"
+   ],
+   "no": 424
   }
  ]
 }
