@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T16:45:48+09:00",
+ "generatedAt": "2026-12-13T16:46:36+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 412,
+ "count": 413,
  "summary": {
-  "total": 412,
+  "total": 413,
   "won": 0,
   "lost": 0,
-  "wait": 412,
+  "wait": 413,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -629,7 +629,8 @@
   "url:dinnerqueen.net/taste/1685605": 1,
   "url:dinnerqueen.net/taste/1685546": 1,
   "url:dinnerqueen.net/taste/1685681": 1,
-  "url:dinnerqueen.net/taste/1685648": 1
+  "url:dinnerqueen.net/taste/1685648": 1,
+  "url:dinnerqueen.net/taste/1685180": 1
  },
  "entries": [
   {
@@ -7516,6 +7517,22 @@
     "url:dinnerqueen.net/taste/1685648"
    ],
    "no": 412
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "체험단(디너의여왕)",
+   "title": "[부산집][릴스] 추어탕 밀키트 3팩 2차",
+   "prize": "추어탕 밀키트 3팩 체험권·10명",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1685180",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "인스타 릴스 배송형(무료). 약관 모두 동의 후 인스타 아이디로 신청 → \"신청해주셔서 감사해요 :)\" 확인, 신청자 204→205.",
+   "keys": [
+    "url:dinnerqueen.net/taste/1685180"
+   ],
+   "no": 413
   }
  ]
 }
