@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-13T08:11:00+09:00",
+ "generatedAt": "2026-12-13T11:30:00+09:00",
  "today": "2026-12-13",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 504,
+ "count": 508,
  "summary": {
-  "total": 504,
+  "total": 508,
   "won": 1,
   "lost": 11,
-  "wait": 492,
+  "wait": 496,
   "withAnnounce": 177,
   "announcePassed": 25
  },
@@ -1704,6 +1704,82 @@
   }
  },
  "entries": [
+  {
+   "no": 513,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[인벤] 2026 인벤 게임 어워드 구독자 이벤트",
+   "prize": "스팀 월렛 기프티콘 5만원 (20명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "23:59",
+   "url": "https://www.youtube.com/watch?v=yZihVwCfrE4",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "유튜브 구독(신규)+좋아요(202→203)+어워드 후보 감상 댓글 게시(@jangbagunirob) → 구글폼 DUU24kYnxs9Y3JFcA에 구독 인증샷(inven_sub4) 첨부 제출 완료",
+   "keys": [
+    "yt:yZihVwCfrE4",
+    "url:youtube.com/watch?v=yZihVwCfrE4",
+    "gform:1FAIpQLSeeHOIVY_8VRMQx9fzcFKmE_vZYBasfuGYXKUqX5y17jP8Prg",
+    "title:인벤2026인벤게임어워드구독자이벤트"
+   ]
+  },
+  {
+   "no": 514,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[HSAD] 지구반상회 EP.3 영상 댓글 이벤트",
+   "prize": "네이버페이 1만원권 (15명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=lX8NEJfffr8",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "구독 유지+좋아요(545→546)+프랑스 구두 문화 근거 감상 댓글 게시(@jangbagunirob) → 구글폼 YK5QPUzFzGaDmFsF9에 참여 인증샷(hsad_join3) 첨부 제출 완료",
+   "keys": [
+    "yt:lX8NEJfffr8",
+    "url:youtube.com/watch?v=lX8NEJfffr8",
+    "gform:1FAIpQLSfkgo05jUmp1HzmX6kGiJIusE38waRezAXqaXTOlS4bFN_mYA",
+    "title:HSAD지구반상회EP3영상댓글이벤트"
+   ]
+  },
+  {
+   "no": 515,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[용산공원] 용플루언서 2편 유튜브 댓글 이벤트",
+   "prize": "네이버페이 5천원권 (20명)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=zaIf2RiLZok",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "용산공원TV 신규 구독+좋아요(414→415)+꿈나래마당 선택 이유 댓글 게시(@jangbagunirob) → 구글폼 vwFW7TojWWboaR3x9에 구독·댓글 인증샷(yongsan_join2) 첨부 제출 완료",
+   "keys": [
+    "yt:zaIf2RiLZok",
+    "url:youtube.com/watch?v=zaIf2RiLZok",
+    "gform:1FAIpQLSeU8kyBqLtebU_khseqIX5-wxtX51neceNoVGmxNKGD5Df1fA",
+    "title:용산공원용플루언서2편유튜브댓글이벤트"
+   ]
+  },
+  {
+   "no": 516,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[안녕하세요 최화정이에요] 위프 탈취제 유튜브 댓글 이벤트",
+   "prize": "위프 탈취제 + 네이버페이 2만원 상품권 (10명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=XQDdF7K4ux0",
+   "result": "대기",
+   "announcedAt": "2026-12-20",
+   "note": "신규 구독+좋아요(9,183→9,184)+패션대결·트리 장면 소감 댓글 게시(@jangbagunirob) → 구글폼 BkDBNXjkMLTo6qYHA 제출 완료(인스타 팔로우 항목은 미팔로우라 공란)",
+   "keys": [
+    "yt:XQDdF7K4ux0",
+    "url:youtube.com/watch?v=XQDdF7K4ux0",
+    "gform:1FAIpQLSciKtrarZxbgD0onFq5cKO6w2GnE-rM0zD5VMb44VI-SooPgw",
+    "title:안녕하세요최화정이에요위프탈취제유튜브댓글이벤트"
+   ]
+  },
   {
    "no": 504,
    "appliedAt": "2026-12-13",
