@@ -2,13 +2,13 @@
  "generatedAt": "2026-12-14T09:15:00+09:00",
  "today": "2026-12-14",
  "source": "서브폰 3 장부",
- "count": 222,
+ "count": 224,
  "summary": {
-  "total": 222,
+  "total": 224,
   "won": 0,
   "lost": 3,
-  "wait": 219,
-  "withAnnounce": 122,
+  "wait": 221,
+  "withAnnounce": 124,
   "announcePassed": 14
  },
  "byKey": {
@@ -729,6 +729,14 @@
    "announcedAt": "2026-12-16"
   },
   "yt:wE-ckZoBX9s": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "gform:1FAIpQLSd9onfXPC_ZXzTo8DPXbFTEIDQ3ZwMv9SWz3pQ63sl316fMEQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "naverform:CEnpj9G7nlp": {
    "result": "대기",
    "announcedAt": "2026-12-21"
   }
@@ -4489,6 +4497,44 @@
     "title:신한라이프 자궁경부암 O/X 댓글 이벤트"
    ],
    "no": 223
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "자체사이트(구글폼)",
+   "title": "문화관광해설 서비스 OX 퀴즈 이벤트",
+   "host": "한국문화관광해설사협회(kctg.or.kr)",
+   "prize": "디지털 온누리상품권 1만원·2만원 (300명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd9onfXPC_ZXzTo8DPXbFTEIDQ3ZwMv9SWz3pQ63sl316fMEQ/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "kctg.or.kr 공지의 '퀴즈 이벤트 참여하기'로 열리는 구글폼. 로그인 없이 열림. O/X 정답은 공지 안내문 근거(O=무료예약 가능, X=단체만 아님). 제출 후 '응답이 기록되었습니다' 확인",
+   "keys": [
+    "url:https://www.kctg.or.kr/customer/board/Notice_BoardView.do?board_id=BRD_ID0017431",
+    "gform:1FAIpQLSd9onfXPC_ZXzTo8DPXbFTEIDQ3ZwMv9SWz3pQ63sl316fMEQ",
+    "title:문화관광해설 서비스 OX 퀴즈 이벤트"
+   ],
+   "no": 224
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "네이버폼",
+   "title": "2026년 부산일자리정보망 이용자 만족도 조사(개인회원, 비회원)",
+   "host": "부산일자리정보망",
+   "prize": "할리스 티라미수 쏘스윗박스 기프티콘 (150명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/CEnpj9G7nlp",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "네이버 로그인 없이 열린 폼(비회원 경로). 이용 경험 없음·가입의향 없음으로 응답. 제출 후 '답변이 제출되었습니다' 확인",
+   "keys": [
+    "url:https://busanjob.net/view.do?bbsId=BRD0016&no=1077&pgMode=show&pstSn=34079&siteId=SITE003",
+    "naverform:CEnpj9G7nlp",
+    "title:2026년 부산일자리정보망 이용자 만족도 조사"
+   ],
+   "no": 225
   }
  ]
 }
