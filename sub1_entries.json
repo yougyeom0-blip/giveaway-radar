@@ -2,12 +2,12 @@
  "generatedAt": "2026-12-13T17:22:56+09:00",
  "today": "2026-12-14",
  "source": "서브폰 1 장부 441",
- "count": 469,
+ "count": 470,
  "summary": {
-  "total": 469,
+  "total": 470,
   "won": 0,
   "lost": 0,
-  "wait": 469,
+  "wait": 470,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -787,7 +787,9 @@
   "title:서울문화재단 블로그 올해의 콘텐츠 투표": 470,
   "url:youtube.com/watch?v=puGIoK3RWOw": 467,
   "url:form.naver.com/response/lw9eclaerjm": 471,
-  "title:2026년 태백시 10대 뉴스 시민투표": 471
+  "title:2026년 태백시 10대 뉴스 시민투표": 471,
+  "url:docs.google.com/forms/d/e/1faipqlseeetpcdknzniqlccqgddlmrvzgu5ikhndxsszoh5k3avvixa": 472,
+  "title:2026년 수돗물 만족도 조사": 472
  },
  "entries": [
   {
@@ -8590,6 +8592,21 @@
    "keys": [
     "url:form.naver.com/response/lw9eclaerjm",
     "title:2026년 태백시 10대 뉴스 시민투표"
+   ]
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "구글폼",
+   "title": "[대전상수도사업본부] 2026년 수돗물 만족도 조사",
+   "prize": "모바일 상품권 5,000원 (300명)",
+   "deadline": "2026-12-16",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeEETpCDknzNIqLCCQGDDLmrvzgU5IkhNDXSszoH5k3avvIxA/viewform",
+   "result": "대기",
+   "no": 472,
+   "note": "구글 로그인(wkdghals5) 후 15문항 설문·개인정보 동의 제출 완료",
+   "keys": [
+    "url:docs.google.com/forms/d/e/1faipqlseeetpcdknzniqlccqgddlmrvzgu5ikhndxsszoh5k3avvixa",
+    "title:2026년 수돗물 만족도 조사"
    ]
   }
  ]
