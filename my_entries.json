@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-13T11:50:00+09:00",
+ "generatedAt": "2026-12-13T12:25:00+09:00",
  "today": "2026-12-13",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 512,
+ "count": 513,
  "summary": {
-  "total": 512,
+  "total": 513,
   "won": 1,
   "lost": 11,
-  "wait": 500,
+  "wait": 501,
   "withAnnounce": 177,
   "announcePassed": 25
  },
@@ -1704,6 +1704,23 @@
   }
  },
  "entries": [
+  {
+   "no": 521,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[여수광양항만공사] 2026 YGPA 어워즈 올해의 명장면 댓글 이벤트",
+   "prize": "투썸플레이스 뉴욕 치즈 피스 (30명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/post/UgkxF8V4sVXRZ4dJhAh0_Hgp-am-Qv6dCAjg",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "게시물 좋아요(486→487)+③번 여수엑스포여객선터미널 선택·2027 응원 댓글 게시(@jangbagunirob), 채널 구독 유지",
+   "keys": [
+    "ytpost:UgkxF8V4sVXRZ4dJhAh0_Hgp-am-Qv6dCAjg",
+    "title:여수광양항만공사2026YGPA어워즈올해의명장면댓글이벤트"
+   ]
+  },
   {
    "no": 517,
    "appliedAt": "2026-12-13",
