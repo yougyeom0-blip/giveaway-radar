@@ -2,14 +2,14 @@
  "generatedAt": "2026-12-13T11:36:02+09:00",
  "today": "2026-12-13",
  "source": "서브폰 3 장부",
- "count": 214,
+ "count": 216,
  "summary": {
-  "total": 214,
+  "total": 216,
   "won": 0,
   "lost": 0,
-  "wait": 214,
-  "withAnnounce": 117,
-  "announcePassed": 5
+  "wait": 216,
+  "withAnnounce": 118,
+  "announcePassed": 0
  },
  "byKey": {
   "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366": {
@@ -4348,6 +4348,40 @@
     "url:reb.or.kr/r-one/portal/etc/event/insertBulletinPage.do",
     "title:부동산테크 옥에 티 찾기"
    ]
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "식약처 수입수산물 위생약정 쇼츠 댓글 이벤트",
+   "prize": "올리브영 상품권 1만원권(100명)·다이소 상품권 1만원권(50명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfrumMtReljgD4VmFF-7S0APoPVxOVcVWTyRk_-O1bQH5QijQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "쇼츠 4편(가오리·연어·킹크랩·해파리) 댓글 게시(@공시혁-u8v, 각 영상 노출 확인). 구글폼 로그인 없이 제출('응답이 기록되었습니다' 확인). 구독 조건 없음. my_entries #375 선행(계정 다름)",
+   "keys": [
+    "url:docs.google.com/forms/d/e/1FAIpQLSfrumMtReljgD4VmFF-7S0APoPVxOVcVWTyRk_-O1bQH5QijQ",
+    "title:식약처 수입수산물 위생약정 쇼츠 댓글 이벤트"
+   ],
+   "no": 216
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[youmji 염지] 염지 X 리오셀라 기대평 이벤트",
+   "prize": "리오셀라 제품 본품 1개 (10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "url": "https://www.youtube.com/watch?v=UBTrXzBIU64",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "신규 구독(구독중 확인)+좋아요+판테놀 베리어 세럼 기대평 댓글 게시(@공시혁-u8v, 노출 확인). 구글폼 forms.gle/7DqPFmqb8awSargh6 제출('응답이 기록되었습니다' 확인). sub2 선행(이름 다름)",
+   "keys": [
+    "url:youtube.com/watch?v=UBTrXzBIU64",
+    "title:[youmji 염지] 염지 X 리오셀라 기대평 이벤트"
+   ],
+   "no": 217
   }
  ]
 }
