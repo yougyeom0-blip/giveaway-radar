@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T16:39:38+09:00",
+ "generatedAt": "2026-12-13T16:40:41+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 405,
+ "count": 406,
  "summary": {
-  "total": 405,
+  "total": 406,
   "won": 0,
   "lost": 0,
-  "wait": 405,
+  "wait": 406,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -622,7 +622,8 @@
   "url:youtube.com/post/UgkxH8jg4qJD4o8bc-yW-ccsKBHBD3r5EbXt": 403,
   "url:www.youtube.com/post/UgkxH8jg4qJD4o8bc-yW-ccsKBHBD3r5EbXt": 403,
   "url:dinnerqueen.net/taste/1684906": 1,
-  "url:dinnerqueen.net/taste/1684979": 1
+  "url:dinnerqueen.net/taste/1684979": 1,
+  "url:dinnerqueen.net/taste/1684977": 1
  },
  "entries": [
   {
@@ -7397,6 +7398,22 @@
     "url:dinnerqueen.net/taste/1684979"
    ],
    "no": 405
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "체험단(디너의여왕)",
+   "title": "[릴스][그래인] 오란다 선물세트 1차",
+   "prize": "수제 오란다 선물세트 15개입×2 (2만8,600원 상당)·10명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1684977",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "인스타 릴스 배송형(무료). 약관 모두 동의 후 인스타 아이디로 신청 → 신청 완료 확인, 신청자 223→224.",
+   "keys": [
+    "url:dinnerqueen.net/taste/1684977"
+   ],
+   "no": 406
   }
  ]
 }
