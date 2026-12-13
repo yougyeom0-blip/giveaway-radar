@@ -2,13 +2,13 @@
  "generatedAt": "2026-12-13T10:35:00+09:00",
  "today": "2026-12-13",
  "source": "서브폰 3 장부",
- "count": 201,
+ "count": 208,
  "summary": {
-  "total": 201,
+  "total": 208,
   "won": 0,
   "lost": 0,
-  "wait": 201,
-  "withAnnounce": 113,
+  "wait": 208,
+  "withAnnounce": 116,
   "announcePassed": 1
  },
  "byKey": {
@@ -4127,6 +4127,125 @@
     "insta:DgwoNc4P_zL",
     "title:캐릭터 이름 지어주고 또래오래 5만원 받자 이벤트"
    ]
+  },
+  {
+   "no": 203,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "서울특별시체육회 올해의 MVP 감사댓글 이벤트",
+   "prize": "배달의민족 모바일금액권 1만원 (15명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgwBayCPWmf/",
+   "announcedAt": "",
+   "note": "댓글 게시 확인, 지인 2명 태그, 팔로우 완료",
+   "keys": [
+    "insta:DgwBayCPWmf",
+    "title:올해의 MVP 감사댓글로 배민상품권 받자 이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 204,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "한국체육산업개발 룰렛 시설명 댓글 이벤트",
+   "prize": "카페 기프티콘 1만원 상당 (50명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/reels/DgoOvnWRa1k/",
+   "announcedAt": "",
+   "note": "릴스 댓글 게시 확인, 지인 2명 태그, 팔로우 완료",
+   "keys": [
+    "url:instagram.com/reels/DgoOvnWRa1k/",
+    "title:룰렛 속 시설명 댓글 남기고 커피상품권 타자 이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 205,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "킨텍스 비템포 코리아 2026 기대평 댓글 이벤트",
+   "prize": "비템포 코리아 2026 일반 관람권 1매 (30명)",
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgwCPbVvY9-/",
+   "announcedAt": "2026-12-23",
+   "note": "댓글 게시 확인(149→150). 팔로우 버튼 없어 기존 팔로우 상태로 판단, DM 허용 설정은 미확인",
+   "keys": [
+    "insta:DgwCPbVvY9-",
+    "title:비템포 기대 프로그램 적고 관람권 얻자 이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 206,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "GS건설 헤이 자이 크리스마스 소원 이벤트",
+   "prize": "투썸플레이스 1만원권 (20명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgpM4dRymJ8/",
+   "announcedAt": "",
+   "note": "댓글 게시 확인, 지인 2명 태그, 팔로우 완료",
+   "keys": [
+    "insta:DgpM4dRymJ8",
+    "title:HEY, XI. 크리스마스 소원을 들어줘! EVENT"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 207,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "EBSi 수능특강 최애 표지 댓글 이벤트",
+   "prize": "GS25 모바일 금액권 5천원 (20명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgwXdyDPEaW/",
+   "announcedAt": "",
+   "note": "댓글 게시 확인(810→811). 팔로우 버튼 없어 기존 팔로우 상태로 판단",
+   "keys": [
+    "insta:DgwXdyDPEaW",
+    "title:수능특강 최애 표지 뽑고 GS25 상품권 타자 이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 208,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "에히메현 KTX매거진 기차여행 기사 감상 이벤트",
+   "prize": "에어로케이 청주-마쓰야마 항공권 2매(1명)+커피쿠폰(10명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgWxGthvpxb/",
+   "announcedAt": "2026-12-24",
+   "note": "감상 댓글 게시 확인(463→464), 팔로우 완료. 항공권 제세공과금은 당첨자 부담 조건",
+   "keys": [
+    "insta:DgWxGthvpxb",
+    "title:에히메 기차여행 기사 읽고 일본 항공권 타자 이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 209,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "GS25 애드위크 도시락 추가 토핑 소문내기 이벤트",
+   "prize": "GS25 모바일 상품권 5천원권 (50명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/reels/DguXnOHqWUT/",
+   "announcedAt": "2027-01-22",
+   "note": "릴스 댓글 게시 확인(286→287), 지인 2명 태그, 팔로우 완료. 조건 ①친구에게 DM 공유는 하지 않음",
+   "keys": [
+    "insta:DguXnOHqWUT",
+    "title:도시락 추가 토핑 소문내고 GS25 상품권 타자 이벤트"
+   ],
+   "result": "대기"
   }
  ]
 }
