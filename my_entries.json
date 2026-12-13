@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-14T08:20:00+09:00",
+ "generatedAt": "2026-12-14T08:40:00+09:00",
  "today": "2026-12-14",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 547,
+ "count": 548,
  "summary": {
-  "total": 547,
+  "total": 548,
   "won": 1,
   "lost": 12,
-  "wait": 534,
+  "wait": 535,
   "withAnnounce": 214,
   "announcePassed": 24
  },
@@ -2221,6 +2221,18 @@
   "title:전남광주경제자유구역청연말응원이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-16"
+  },
+  "insta:DgrDqf1uEe6": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:instagram.com/p/DgrDqf1uEe6": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:청주국제공항연간이용객500만명달성임박기념": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -11737,6 +11749,24 @@
     "gform:1FAIpQLSeFcB1horrPiU3bhkKARN7Gvfn9dUa8AzjR3nyW7X-P4eK8bg",
     "insta:Dgy7X2ljwEF",
     "title:전남광주경제자유구역청연말응원이벤트"
+   ]
+  },
+  {
+   "no": 564,
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램",
+   "title": "[청주국제공항] 연간 이용객 500만 명 달성 임박 기념 EVENT",
+   "prize": "중국노선 왕복 항공권(4명) + 1만원 커피·디저트 쿠폰(50명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrDqf1uEe6/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@cheongju_airport 축하 댓글 등록(2906→2907). 참여조건은 댓글만. 레이더 55명 표기와 실제 54명(항공권4+쿠폰50)",
+   "keys": [
+    "insta:DgrDqf1uEe6",
+    "url:instagram.com/p/DgrDqf1uEe6",
+    "title:청주국제공항연간이용객500만명달성임박기념"
    ]
   }
  ]
