@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T15:35:27+09:00",
+ "generatedAt": "2026-12-13T15:55:00+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 366,
+ "count": 368,
  "summary": {
-  "total": 366,
+  "total": 368,
   "won": 0,
   "lost": 0,
-  "wait": 366,
+  "wait": 368,
   "withAnnounce": 208,
   "announcePassed": 0
  },
@@ -545,7 +545,12 @@
   "title:광동제약헛개차이친구태그댓글이벤트": 2,
   "url:instagram.com/p/Dgq20nVEr6t": 2,
   "ig:Dgq20nVEr6t": 2,
-  "title:2026괴산군SNSAWARDS투표댓글": 2
+  "title:2026괴산군SNSAWARDS투표댓글": 2,
+  "naverform:DQ2ZIJflkxP": 1,
+  "instagram:Dg4PLUTp-gn": 1,
+  "title:제천시제천겨울왕국페스티벌시즌2소문내기퀴즈이벤트": 1,
+  "naverform:DhDSloSZadL": 1,
+  "title:한국소비자원글로벌어린이삼킴사고예방캠페인소비자설문": 1
  },
  "entries": [
   {
@@ -6647,6 +6652,41 @@
     "url:instagram.com/p/Dgq20nVEr6t",
     "ig:Dgq20nVEr6t",
     "title:2026괴산군SNSAWARDS투표댓글"
+   ]
+  },
+  {
+   "no": 367,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[제천시] 제천 겨울왕국 페스티벌 시즌2 소문내기 퀴즈 이벤트",
+   "prize": "커피 기프티콘 2개(1만원 상당) 300명 추첨",
+   "deadline": "2026-12-20",
+   "deadlineTime": "23:59",
+   "url": "https://form.naver.com/response/DQ2ZIJflkxP",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "공식 포스터(제천시 홈페이지 첨부)로 정답 검증 — 빨간 두건 음악단 5명, 지붕 위 북극곰=제천예술의전당 지붕 위. 폼이 인스타/페이스북만 인정해 @healing.jecheon 팔로우 후 @jamesgyeom 피드에 포스터 게시(https://www.instagram.com/jamesgyeom/p/Dg4PLUTp-gn/), 게시글 링크 제출, '답변이 제출되었습니다' 확인",
+   "keys": [
+    "naverform:DQ2ZIJflkxP",
+    "instagram:Dg4PLUTp-gn",
+    "title:제천시제천겨울왕국페스티벌시즌2소문내기퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 368,
+   "appliedAt": "2026-12-13",
+   "platform": "네이버폼",
+   "title": "[한국소비자원] 글로벌 어린이 삼킴사고 예방 캠페인 소비자 설문",
+   "prize": "투썸플레이스 커피 4,700원권 200명 추첨",
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/DhDSloSZadL",
+   "result": "대기",
+   "announcedAt": "2026-12-26",
+   "note": "캠페인 포스터+필수 해시태그(#CONSCIOUS_CHOKING #어린이삼킴사고예방)를 네이버 블로그(wkdghals2)에 발행(https://blog.naver.com/wkdghals2/224514472598), 블로그 화면 캡처 첨부해 15문항 제출, '답변이 제출되었습니다' 확인",
+   "keys": [
+    "naverform:DhDSloSZadL",
+    "title:한국소비자원글로벌어린이삼킴사고예방캠페인소비자설문"
    ]
   }
  ]
