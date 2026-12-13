@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T16:48:55+09:00",
+ "generatedAt": "2026-12-13T16:49:43+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 416,
+ "count": 417,
  "summary": {
-  "total": 416,
+  "total": 417,
   "won": 0,
   "lost": 0,
-  "wait": 416,
+  "wait": 417,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -633,7 +633,8 @@
   "url:dinnerqueen.net/taste/1685180": 1,
   "url:dinnerqueen.net/taste/1685179": 1,
   "url:dinnerqueen.net/taste/1685603": 1,
-  "url:dinnerqueen.net/taste/1670269": 1
+  "url:dinnerqueen.net/taste/1670269": 1,
+  "url:dinnerqueen.net/taste/1670267": 1
  },
  "entries": [
   {
@@ -7584,6 +7585,22 @@
     "url:dinnerqueen.net/taste/1670269"
    ],
    "no": 416
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "체험단(디너의여왕)",
+   "title": "[클립][스낵큐] 저당 녹두비스킷 144차",
+   "prize": "저당 녹두비스킷 356g 1개·10명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1670267",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "네이버 클립 배송형(무료). '클립 체험단 확인' 문항 '네 확인하였습니다' 입력, 약관 모두 동의 후 블로그 아이디로 신청 → \"체험단 신청이 완료되었어요!\" 확인, 신청자 78→79.",
+   "keys": [
+    "url:dinnerqueen.net/taste/1670267"
+   ],
+   "no": 417
   }
  ]
 }
