@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-13T13:50:00+09:00",
+ "generatedAt": "2026-12-13T13:44:50+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 321,
+ "count": 324,
  "summary": {
-  "total": 321,
+  "total": 324,
   "won": 0,
   "lost": 0,
-  "wait": 321,
-  "withAnnounce": 180,
+  "wait": 324,
+  "withAnnounce": 183,
   "announcePassed": 0
  },
  "byKey": {
@@ -482,7 +482,13 @@
   "ytvideo:MfxUWPQukIQ": 1,
   "insta:DgpAbtgGixe": 1,
   "url:instagram.com/p/DgpAbtgGixe": 1,
-  "naverform:1tZa592W8al": 1
+  "naverform:1tZa592W8al": 1,
+  "naverform:Gz1nd1KOxPE": 1,
+  "title:울주군의회울주군의회공식sns2026연말이벤트": 1,
+  "naverform:8Gk4x0O3ow8": 1,
+  "title:kead2026kead유튜브어워즈이벤트": 1,
+  "naverform:DQrlKQavTuI": 1,
+  "title:kimstkimstx삼진어묵영상댓글이벤트": 1
  },
  "entries": [
   {
@@ -5814,6 +5820,57 @@
     "naverform:1tZa592W8al"
    ],
    "no": 321
+  },
+  {
+   "no": 322,
+   "appliedAt": "2026-12-13",
+   "platform": "네이버폼",
+   "title": "[울주군의회] 울주군의회 공식 SNS 2026 연말 이벤트",
+   "prize": "교촌 허니콤보 웨지감자세트 (40명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/Gz1nd1KOxPE",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@jamesgyeom으로 @ulju_council 팔로우→릴스(DgbUNPyyoAl) 좋아요+댓글, 팔로우/좋아요/댓글 캡처 3장 첨부, '답변이 제출되었습니다' 확인",
+   "keys": [
+    "naverform:Gz1nd1KOxPE",
+    "title:울주군의회울주군의회공식sns2026연말이벤트"
+   ]
+  },
+  {
+   "no": 323,
+   "appliedAt": "2026-12-13",
+   "platform": "네이버폼",
+   "title": "[KEAD] 2026 KEAD 유튜브 어워즈 이벤트",
+   "prize": "컴포즈커피 아메리카노(Hot) 모바일쿠폰 (15명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/8Gk4x0O3ow8",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "@가가후로 한국장애인고용공단(@hahaKEAD) 구독, '오티즘 레이스' 영상(3xqJm4SER2U) 좋아요+댓글, 구독중·댓글 캡처 첨부, '제출되었습니다' 확인",
+   "keys": [
+    "naverform:8Gk4x0O3ow8",
+    "title:kead2026kead유튜브어워즈이벤트"
+   ]
+  },
+  {
+   "no": 324,
+   "appliedAt": "2026-12-13",
+   "platform": "네이버폼",
+   "title": "[KIMST] KIMST X 삼진어묵 영상 댓글 이벤트",
+   "prize": "삼진어묵 1953세트 1호 (10명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/DQrlKQavTuI",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@가가후 유튜브(KIMST @kimstofficial 구독+3xqJm4SER2U 댓글), @kimstofficial 인스타 팔로우, 네이버블로그 kimst3460 이웃추가 3채널 인증, 폼 100자 제한에 맞춰 댓글 97자로 수정, '답변이 제출되었습니다' 확인",
+   "keys": [
+    "naverform:DQrlKQavTuI",
+    "title:kimstkimstx삼진어묵영상댓글이벤트"
+   ]
   }
  ]
 }
