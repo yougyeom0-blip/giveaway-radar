@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T16:40:41+09:00",
+ "generatedAt": "2026-12-13T16:41:31+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 406,
+ "count": 407,
  "summary": {
-  "total": 406,
+  "total": 407,
   "won": 0,
   "lost": 0,
-  "wait": 406,
+  "wait": 407,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -623,7 +623,8 @@
   "url:www.youtube.com/post/UgkxH8jg4qJD4o8bc-yW-ccsKBHBD3r5EbXt": 403,
   "url:dinnerqueen.net/taste/1684906": 1,
   "url:dinnerqueen.net/taste/1684979": 1,
-  "url:dinnerqueen.net/taste/1684977": 1
+  "url:dinnerqueen.net/taste/1684977": 1,
+  "url:dinnerqueen.net/taste/1684967": 1
  },
  "entries": [
   {
@@ -7414,6 +7415,22 @@
     "url:dinnerqueen.net/taste/1684977"
    ],
    "no": 406
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "체험단(디너의여왕)",
+   "title": "[입소문장터] 프로틴콩+프로틴콩 바나나맛 5차(블로그)",
+   "prize": "프로틴콩100(110g×6)＋바나나맛(110g×3) 2만5,800원 상당·20명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1684967",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "블로그 배송형(무료). 약관 모두 동의 후 블로그 아이디로 신청 → \"체험단 신청이 완료되었어요!\" 확인, 신청자 675→676.",
+   "keys": [
+    "url:dinnerqueen.net/taste/1684967"
+   ],
+   "no": 407
   }
  ]
 }
