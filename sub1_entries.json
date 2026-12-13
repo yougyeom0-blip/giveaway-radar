@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T16:59:38+09:00",
+ "generatedAt": "2026-12-13T17:00:45+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 428",
- "count": 431,
+ "count": 432,
  "summary": {
-  "total": 431,
+  "total": 432,
   "won": 0,
   "lost": 0,
-  "wait": 431,
+  "wait": 432,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -737,7 +737,8 @@
   "url:dinnerqueen.net/taste/1670252": 430,
   "url:dinnerqueen.net/taste/1693852": 1,
   "url:dinnerqueen.net/taste/1693895": 1,
-  "url:dinnerqueen.net/taste/1695072": 1
+  "url:dinnerqueen.net/taste/1695072": 1,
+  "url:dinnerqueen.net/taste/1693719": 1
  },
  "entries": [
   {
@@ -7933,6 +7934,22 @@
     "url:dinnerqueen.net/taste/1695072"
    ],
    "no": 433
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "체험단(디너의여왕)",
+   "title": "[릴스][아미고트레이딩] 제주산 햇콜라비 10차",
+   "prize": "제주산 햇콜라비 5kg·12명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1693719",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "인스타 릴스 배송형(무료). 약관 모두 동의 후 인스타 아이디로 신청 → \"신청해주셔서 감사해요 :)\" 확인, 신청자 88→89.",
+   "keys": [
+    "url:dinnerqueen.net/taste/1693719"
+   ],
+   "no": 434
   }
  ]
 }
