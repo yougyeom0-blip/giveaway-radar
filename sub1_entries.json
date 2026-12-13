@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T16:47:22+09:00",
+ "generatedAt": "2026-12-13T16:48:07+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 414,
+ "count": 415,
  "summary": {
-  "total": 414,
+  "total": 415,
   "won": 0,
   "lost": 0,
-  "wait": 414,
+  "wait": 415,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -631,7 +631,8 @@
   "url:dinnerqueen.net/taste/1685681": 1,
   "url:dinnerqueen.net/taste/1685648": 1,
   "url:dinnerqueen.net/taste/1685180": 1,
-  "url:dinnerqueen.net/taste/1685179": 1
+  "url:dinnerqueen.net/taste/1685179": 1,
+  "url:dinnerqueen.net/taste/1685603": 1
  },
  "entries": [
   {
@@ -7550,6 +7551,22 @@
     "url:dinnerqueen.net/taste/1685179"
    ],
    "no": 414
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "체험단(디너의여왕)",
+   "title": "[오스타팜] 블루베리 동결건조 과일칩 4차(블로그)",
+   "prize": "야생블루베리 동결건조 과일칩 30g 3팩·10명",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1685603",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "블로그 배송형(무료). 약관 모두 동의 후 블로그 아이디로 신청 → \"신청해주셔서 감사해요 :)\" 확인, 신청자 506→507.",
+   "keys": [
+    "url:dinnerqueen.net/taste/1685603"
+   ],
+   "no": 415
   }
  ]
 }
