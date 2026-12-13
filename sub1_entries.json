@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T17:04:58+09:00",
+ "generatedAt": "2026-12-13T17:05:47+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 438",
- "count": 439,
+ "count": 440,
  "summary": {
-  "total": 439,
+  "total": 440,
   "won": 0,
   "lost": 0,
-  "wait": 439,
+  "wait": 440,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -750,7 +750,8 @@
   "url:youtube.com/post/UgkxC9Wm2ATejscy5QARafHpu3iTlo3dfI0B": 440,
   "ytpost:UgkxC9Wm2ATejscy5QARafHpu3iTlo3dfI0B": 440,
   "gform:1FAIpQLSffKqO0AiOeOtHaaNj0lgZnbxZcaow-v-4F09cP3gXqi38MNg": 440,
-  "url:dinnerqueen.net/taste/1689028": 1
+  "url:dinnerqueen.net/taste/1689028": 1,
+  "url:dinnerqueen.net/taste/1693882": 1
  },
  "entries": [
   {
@@ -8079,6 +8080,22 @@
     "url:dinnerqueen.net/taste/1689028"
    ],
    "no": 441
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "체험단(디너의여왕)",
+   "title": "[여윤 농산물] 여주꿀고구마 0차(블로그)",
+   "prize": "여주꿀고구마 5kg·10명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1693882",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "블로그 배송형(무료). 약관 모두 동의 후 블로그 아이디로 신청 → \"체험단 신청이 완료되었어요!\" 확인, 신청자 673→674.",
+   "keys": [
+    "url:dinnerqueen.net/taste/1693882"
+   ],
+   "no": 442
   }
  ]
 }
