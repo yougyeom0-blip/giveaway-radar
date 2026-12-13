@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-13T16:06:36+09:00",
+ "generatedAt": "2026-12-13T17:14:37+09:00",
  "today": "2026-12-13",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 540,
+ "count": 545,
  "summary": {
-  "total": 540,
+  "total": 545,
   "won": 1,
   "lost": 11,
-  "wait": 528,
-  "withAnnounce": 209,
+  "wait": 533,
+  "withAnnounce": 214,
   "announcePassed": 25
  },
  "byKey": {
@@ -2129,9 +2129,174 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
+  },
+  "insta:DgrWqRPA32S": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "url:instagram.com/p/DgrWqRPA32S": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "gform:1FAIpQLSdgKVN4hNVPRMfwU3PfE": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "url:happymaxim.com": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:맥심윈터모카라떼홈카페키트": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "yt:7ht1cmFIMTA": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "url:youtube.com/watch?v=7ht1cmFIMTA": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:슬기로운부산생활EP5초등학생부산이야기": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "yt:t-JgjGyf-mg": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "url:youtube.com/watch?v=t-JgjGyf-mg": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "title:맘맘이야구독자이벤트크리스마스선물모음": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "url:youtube.com/watch?v=9VJCw3mDerU": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "gform:1FAIpQLScgButsyygRorzju8oP4TTt": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "gshort:vDyWPA2apDFPPRiW8": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:금융결제원장성규예금토큰감상평이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "insta:Dgex2Hxvpw6": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "url:instagram.com/reels/Dgex2Hxvpw6": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:북촌무궁화나에게필요한것은커피이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
   }
  },
  "entries": [
+  {
+   "no": 557,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램+구글폼",
+   "title": "[맥심] 윈터 모카라떼 홈카페 키트 만들기 참가 신청",
+   "prize": "윈터 모카라떼 홈카페 키트 (모카라떼+휘핑크림+미니 머그 2개+코스터) 500명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgKVN4hNVPRMfwU3PfE-6q7w6nuqOGMFMlJgYesVGfIPpq5w/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@maxim_happy_recipe 팔로우 → happymaxim.com '신청서 작성' → 구글폼(인스타ID·성명·우편번호·주소·연락처·확인·동의) 제출 '응답이 기록되었습니다'",
+   "keys": [
+    "insta:DgrWqRPA32S",
+    "url:instagram.com/p/DgrWqRPA32S",
+    "gform:1FAIpQLSdgKVN4hNVPRMfwU3PfE",
+    "url:happymaxim.com",
+    "title:맥심윈터모카라떼홈카페키트"
+   ]
+  },
+  {
+   "no": 558,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[부산광역시] 슬기로운 부산생활 EP.5 초등학생 부산 이야기 댓글 이벤트",
+   "prize": "네이버페이 모바일 상품권 1만원 (10명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=7ht1cmFIMTA",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "부산튜브 구독 + 좋아요(751→752) + 빈칸 채운 댓글('부산에 오면 나랑 태종대 가서 다누비열차 타고…') 0초 전 확인",
+   "keys": [
+    "yt:7ht1cmFIMTA",
+    "url:youtube.com/watch?v=7ht1cmFIMTA",
+    "title:슬기로운부산생활EP5초등학생부산이야기"
+   ]
+  },
+  {
+   "no": 559,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[맘맘이야] 구독자 이벤트 — 우리 아이 크리스마스 선물 모음 댓글",
+   "prize": "벨베이비 제품(자석블럭·밸런스스톤 등) 총 10명",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=t-JgjGyf-mg",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "맘맘이야 구독 + 좋아요(490→491) + 제품명·옵션 댓글('[밸런스스톤 / 1세트] 조카가…')",
+   "keys": [
+    "yt:t-JgjGyf-mg",
+    "url:youtube.com/watch?v=t-JgjGyf-mg",
+    "title:맘맘이야구독자이벤트크리스마스선물모음"
+   ]
+  },
+  {
+   "no": 560,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브+구글폼",
+   "title": "[금융결제원] 장성규와 함께 알아보는 예금토큰 감상평 댓글 이벤트",
+   "prize": "고디바 다크 초콜릿 케이크(50명), 투썸 딸기초코생크림+아메리카노R 2잔(300명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScgButsyygRorzju8oP4TTt_84cfpSYTl3XLO9dTNM3rYVcmg/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "채널A 영상 시청 + 감상 댓글(@jangbagunirob) → 댓글 캡처 업로드 후 구글폼 제출. 원 인스타 게시물(Dgq2yO1T2n3) 삭제·@kftc_official 계정 없음 → 팔로우/좋아요 캡처는 선택항목이라 미제출",
+   "keys": [
+    "url:youtube.com/watch?v=9VJCw3mDerU",
+    "gform:1FAIpQLScgButsyygRorzju8oP4TTt",
+    "gshort:vDyWPA2apDFPPRiW8",
+    "title:금융결제원장성규예금토큰감상평이벤트"
+   ]
+  },
+  {
+   "no": 561,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[북촌무궁화] 지금 당장 나에게 필요한 것은? 커피 이벤트",
+   "prize": "커피 기프티콘 (당첨자 수 미공지)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/reels/Dgex2Hxvpw6/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "@bookchon.m 팔로우 + 좋아요(564→565) + 댓글(친구태그 @mychoinki_88·@jubi0514). 레이더에 '서울특별시 350명'으로 잘못 붙어 있던 URL이었고 실제 주최는 북촌무궁화",
+   "keys": [
+    "insta:Dgex2Hxvpw6",
+    "url:instagram.com/reels/Dgex2Hxvpw6",
+    "title:북촌무궁화나에게필요한것은커피이벤트"
+   ]
+  },
   {
    "no": 556,
    "appliedAt": "2026-12-13",
