@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T16:53:09+09:00",
+ "generatedAt": "2026-12-13T16:54:10+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 421",
- "count": 425,
+ "count": 426,
  "summary": {
-  "total": 425,
+  "total": 426,
   "won": 0,
   "lost": 0,
-  "wait": 425,
+  "wait": 426,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -647,7 +647,8 @@
   "url:dinnerqueen.net/taste/1670255": 1,
   "url:dinnerqueen.net/taste/1693851": 1,
   "url:dinnerqueen.net/taste/1670257": 1,
-  "url:dinnerqueen.net/taste/1688582": 1
+  "url:dinnerqueen.net/taste/1688582": 1,
+  "url:dinnerqueen.net/taste/1670264": 1
  },
  "entries": [
   {
@@ -7747,6 +7748,22 @@
     "url:dinnerqueen.net/taste/1688582"
    ],
    "no": 425
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "체험단(디너의여왕)",
+   "title": "[스낵큐] 저당 녹두비스킷 143차(블로그)",
+   "prize": "저당 녹두비스킷 356g 1개·30명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1670264",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "블로그 배송형(무료). 약관 모두 동의 후 블로그 아이디로 신청 → 신청 완료(rel=success) 확인, 신청자 496→497.",
+   "keys": [
+    "url:dinnerqueen.net/taste/1670264"
+   ],
+   "no": 426
   }
  ]
 }
