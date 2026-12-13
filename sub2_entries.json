@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-13T14:40:00+09:00",
+ "generatedAt": "2026-12-13T15:35:00+09:00",
  "today": "2026-12-13",
  "source": "서브폰 2 장부",
- "count": 509,
+ "count": 519,
  "summary": {
-  "total": 489,
+  "total": 519,
   "won": 0,
   "lost": 0,
-  "wait": 489,
-  "withAnnounce": 297,
+  "wait": 519,
+  "withAnnounce": 313,
   "announcePassed": 0
  },
  "byKey": {
@@ -1206,7 +1206,27 @@
   "insta:Dggc2dOTc3O": 508,
   "title:new모짜렐라큐브블럭출시기념댓글event": 508,
   "insta:DgrhlNdm97m": 509,
-  "title:stellahoneycombembo": 509
+  "title:stellahoneycombembo": 509,
+  "insta:Dgw1f3BE1GQ": 510,
+  "title:홍보대사맞히기event": 510,
+  "insta:DgoP4B4BwJk": 511,
+  "title:kbgoing챌린지": 511,
+  "insta:DgoUFxaEXNL": 512,
+  "title:슈퍼이츠페스티벌": 512,
+  "insta:DgW0F9BtDme": 513,
+  "title:멤버십혜택이모지퀴즈": 513,
+  "insta:DgoMt4qD3Di": 514,
+  "title:현대적선택event": 514,
+  "insta:DghQNl0kkCF": 515,
+  "title:패밀리세일": 515,
+  "insta:DghX2CnuVKx": 516,
+  "title:픽시오국내런칭1주년이벤트1stanniversary": 516,
+  "insta:DguRam2B0n1": 517,
+  "title:cu생초코딸기모찌댓글": 517,
+  "insta:Dgww9GiR925": 518,
+  "title:셀트리온저어새서식지보전활동": 518,
+  "insta:Dgv792Zz0MQ": 519,
+  "title:컴포저의트리에달고싶은오너먼트는": 519
  },
  "entries": [
   {
@@ -10055,6 +10075,176 @@
    "keys": [
     "insta:DgrhlNdm97m",
     "title:stellahoneycombembo"
+   ]
+  },
+  {
+   "no": 510,
+   "appliedAt": "2026-12-13",
+   "title": "홍보대사 맞히기 Event",
+   "prize": "메가커피 아이스 아메리카노 (10명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgw1f3BE1GQ/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "신규 팔로우+좋아요+정답(소주연 배우) 댓글 — 본문에 댓글 노출 확인(@bigcutyj, 10분 전), 팔로잉 유지 확인",
+   "keys": [
+    "insta:Dgw1f3BE1GQ",
+    "title:홍보대사맞히기event"
+   ]
+  },
+  {
+   "no": 511,
+   "appliedAt": "2026-12-13",
+   "title": "KB GOING 챌린지",
+   "prize": "2027 KB 일반형 캘린더 (30명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgoP4B4BwJk/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "기존 팔로잉+좋아요+이다연 작가 영상 감상평 댓글 — 본문에 댓글 노출 확인(9분 전), 댓글 223→224",
+   "keys": [
+    "insta:DgoP4B4BwJk",
+    "title:kbgoing챌린지"
+   ]
+  },
+  {
+   "no": 512,
+   "appliedAt": "2026-12-13",
+   "title": "슈퍼이츠 페스티벌",
+   "prize": "쿠팡이츠 1만원 쿠폰, 총 30명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgoUFxaEXNL/",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "좋아요+🍀 댓글(팔로우 요건 없어 추가 팔로우 안 함) — 게시 완료(입력창 비움, 댓글 1427→1428)",
+   "keys": [
+    "insta:DgoUFxaEXNL",
+    "title:슈퍼이츠페스티벌"
+   ]
+  },
+  {
+   "no": 513,
+   "appliedAt": "2026-12-13",
+   "title": "멤버십 혜택 이모지 퀴즈",
+   "prize": "네이버페이 1만 원 (20명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgW0F9BtDme/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "기존 팔로잉+좋아요+정답(4번) 댓글 — 게시 완료(댓글 1870→1871)",
+   "keys": [
+    "insta:DgW0F9BtDme",
+    "title:멤버십혜택이모지퀴즈"
+   ]
+  },
+  {
+   "no": 514,
+   "appliedAt": "2026-12-13",
+   "title": "현대적 선택 EVENT",
+   "prize": "네이버페이 포인트 1만원(30명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgoMt4qD3Di/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "신규 팔로우+좋아요+정답(1번 카카오 안전운전 할인특약) 댓글 — 게시 완료(댓글 1187→1188)",
+   "keys": [
+    "insta:DgoMt4qD3Di",
+    "title:현대적선택event"
+   ]
+  },
+  {
+   "no": 515,
+   "appliedAt": "2026-12-13",
+   "title": "패밀리세일",
+   "prize": "네이버페이 5천원권 (10명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DghQNl0kkCF/",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "신규 팔로우+좋아요+갖고 싶은 제품 댓글 — 게시 완료(댓글 558→559)",
+   "keys": [
+    "insta:DghQNl0kkCF",
+    "title:패밀리세일"
+   ]
+  },
+  {
+   "no": 516,
+   "appliedAt": "2026-12-13",
+   "title": "픽시오 국내 런칭 1주년 이벤트 - 1ST Anniversary",
+   "prize": "홀케이크 모바일 교환권 (5명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DghX2CnuVKx/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "신규 팔로우(@pixiokorea)+좋아요+1주년 축하 댓글 — 본문에 댓글 노출 확인(3분 전), 팔로잉 유지 확인",
+   "keys": [
+    "insta:DghX2CnuVKx",
+    "title:픽시오국내런칭1주년이벤트1stanniversary"
+   ]
+  },
+  {
+   "no": 517,
+   "appliedAt": "2026-12-13",
+   "title": "CU 생초코딸기모찌 댓글",
+   "prize": "경품 공지 참고",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DguRam2B0n1/",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "기존 팔로잉+좋아요+딸기 진심 댓글 — 게시 완료(댓글 1166→1167)",
+   "keys": [
+    "insta:DguRam2B0n1",
+    "title:cu생초코딸기모찌댓글"
+   ]
+  },
+  {
+   "no": 518,
+   "appliedAt": "2026-12-13",
+   "title": "셀트리온, 저어새 서식지 보전 활동",
+   "prize": "CU 모바일 상품권 5천원(20명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgww9GiR925/",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "신규 팔로우+좋아요+퀴즈 정답(2번 한랭 이뇨) 댓글 — 게시 완료(댓글 653→654)",
+   "keys": [
+    "insta:Dgww9GiR925",
+    "title:셀트리온저어새서식지보전활동"
+   ]
+  },
+  {
+   "no": 519,
+   "appliedAt": "2026-12-13",
+   "title": "컴포저의 트리에 달고 싶은 오너먼트는?",
+   "prize": "컴포즈커피 5,000원 금액권",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgv792Zz0MQ/",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "기존 팔로잉+좋아요+오너먼트(뱅쇼) 댓글 — 게시 완료(댓글 897→898)",
+   "keys": [
+    "insta:Dgv792Zz0MQ",
+    "title:컴포저의트리에달고싶은오너먼트는"
    ]
   }
  ]
