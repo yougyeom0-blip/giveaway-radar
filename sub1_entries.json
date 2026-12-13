@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T17:10:45+09:00",
+ "generatedAt": "2026-12-13T17:20:36+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 441",
- "count": 447,
+ "count": 452,
  "summary": {
-  "total": 447,
+  "total": 452,
   "won": 0,
   "lost": 0,
-  "wait": 447,
+  "wait": 452,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -761,7 +761,17 @@
   "url:dinnerqueen.net/taste/1691176": 1,
   "url:dinnerqueen.net/taste/1691181": 1,
   "url:dinnerqueen.net/taste/1695956": 1,
-  "url:dinnerqueen.net/taste/1695955": 1
+  "url:dinnerqueen.net/taste/1695955": 1,
+  "url:instagram.com/p/Dgt4mwszrac": 450,
+  "title:하나투어 메가커피": 450,
+  "naverform:BSVsqyqZKSG": 451,
+  "url:form.naver.com/response/BSVsqyqZKSG": 451,
+  "url:instagram.com/p/DgEql0YhLs-": 452,
+  "title:대한민국 정부 문화예술패스": 452,
+  "naverform:Gnh9pnSDruM": 453,
+  "url:form.naver.com/response/Gnh9pnSDruM": 453,
+  "url:instagram.com/p/DgoIcqDH7Ms": 454,
+  "title:홍성 겨울명소": 454
  },
  "entries": [
   {
@@ -8221,6 +8231,91 @@
     "url:dinnerqueen.net/taste/1695955"
    ],
    "no": 449
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "하나투어 메가커피 아메리카노 댓글 이벤트",
+   "prize": "메가MGC커피 아메리카노 (100명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgt4mwszrac",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "하나투어(@hanatour) 팔로우·좋아요 후 '나 혼자 여행 가서 OO까지 해봤다' 형식 댓글 게시 → 댓글 1616→1617 확인",
+   "keys": [
+    "url:instagram.com/p/Dgt4mwszrac",
+    "title:하나투어 메가커피"
+   ],
+   "no": 450
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "네이버폼",
+   "title": "대국민 장애인복지서비스제도 인지조사 및 챗코디 이용만족도 조사",
+   "prize": "CU 모바일 상품권 5,000원 (200명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/BSVsqyqZKSG",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "비로그인 응답 제출 완료('답변이 제출되었습니다' 확인). 모바일 장애인등록증·췌장장애 등록 2개 정답 선택, 의견 문항 성실 기재",
+   "keys": [
+    "naverform:BSVsqyqZKSG",
+    "url:form.naver.com/response/BSVsqyqZKSG"
+   ],
+   "no": 451
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "대한민국 정부 청년문화예술패스 활용팁 댓글 이벤트",
+   "prize": "BBQ 치킨 세트 50명·문화상품권 1만원 100명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "url": "https://www.instagram.com/p/DgEql0YhLs-/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@gov_korea 기팔로잉·좋아요(2336→2337) 후 활용팁 댓글 게시 → 댓글 2654→2655 확인",
+   "keys": [
+    "url:instagram.com/p/DgEql0YhLs-",
+    "title:대한민국 정부 문화예술패스"
+   ],
+   "no": 452
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "네이버폼",
+   "title": "[국민연금] 새 단장 기념 초성 퀴즈 이벤트",
+   "prize": "다이소 모바일 금액권 5,000원 (60명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/Gnh9pnSDruM",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "비로그인 제출 완료. 초성 퀴즈 정답 '내연금' 응답, 이름·연락처 기재",
+   "keys": [
+    "naverform:Gnh9pnSDruM",
+    "url:form.naver.com/response/Gnh9pnSDruM"
+   ],
+   "no": 453
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[홍성군] 올겨울 가장 떠나고 싶은 홍성 겨울 명소 원픽 댓글 이벤트",
+   "prize": "모바일 커피 쿠폰 5,000원 (50명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "url": "https://www.instagram.com/p/DgoIcqDH7Ms/",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "@hongseong_city 신규 팔로우·좋아요 후 ②남당항 선택 + 지인 태그(@_somisomi) 댓글 게시 → 2105→2106 확인",
+   "keys": [
+    "url:instagram.com/p/DgoIcqDH7Ms",
+    "title:홍성 겨울명소"
+   ],
+   "no": 454
   }
  ]
 }
