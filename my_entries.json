@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-13T15:05:23+09:00",
+ "generatedAt": "2026-12-13T15:13:25+09:00",
  "today": "2026-12-13",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 517,
+ "count": 525,
  "summary": {
-  "total": 517,
+  "total": 525,
   "won": 1,
   "lost": 11,
-  "wait": 505,
+  "wait": 513,
   "withAnnounce": 196,
   "announcePassed": 25
  },
@@ -1112,7 +1112,7 @@
   },
   "gform:1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw": {
    "result": "대기",
-   "announcedAt": "2026-12-28"
+   "announcedAt": ""
   },
   "title:연금투자고민연금agent에게털어놓기": {
    "result": "대기",
@@ -1953,9 +1953,222 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
+  },
+  "url:docs.google.com/forms/d/e/1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw/viewform": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:timeetf연금투자고민설문이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/9": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:한국장애인개발원2026koddi통계뉴스레터독자의견조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSdQegmIhSkUKTkpZ-dcoZwiTCN6sA_P5rpeX3pkcW-cMMiTtA": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "url:docs.google.com/forms/d/e/1FAIpQLSdQegmIhSkUKTkpZ-dcoZwiTCN6sA_P5rpeX3pkcW-cMMiTtA/viewform": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "title:인천광역치매센터치매인식개선사업활성화를위한설문조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "gform:1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026쌀력고사듣기평가이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:docs.google.com/forms/d/e/1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ/viewform": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:2026지역n문화만족도조사이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "gform:1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:docs.google.com/forms/d/e/1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg/viewform": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026한국잡월드누리집만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:campaign.daum-kg.net/2026sse/": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "title:다음행정안전부쉽게배우는사회연대경제캠페인이벤트01사회연대경제능력고사": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "title:다음행정안전부쉽게배우는사회연대경제캠페인이벤트02함께사는세상나는어떤타입": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
   }
  },
  "entries": [
+  {
+   "no": 528,
+   "appliedAt": "2026-12-13",
+   "platform": "구글폼",
+   "title": "[TIME ETF] 연금 투자 고민 설문 이벤트",
+   "prize": "투썸플레이스 따뜻한 아메리카노 200명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "23:59",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "연금 고민 3개 선택+추가질문+동의 → '응답이 기록되었습니다'",
+   "keys": [
+    "gform:1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw",
+    "url:docs.google.com/forms/d/e/1FAIpQLSewJ_Rj9cL99QRxvo-eHwi9ywjkbFdZjiz1PyGR7zOrO3awUw/viewform",
+    "title:timeetf연금투자고민설문이벤트"
+   ]
+  },
+  {
+   "no": 529,
+   "appliedAt": "2026-12-13",
+   "platform": "자체사이트",
+   "title": "[한국장애인개발원] 2026 KODDI 통계 뉴스레터 독자 의견조사",
+   "prize": "모바일 상품권 1만원 80명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "url": "https://koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/9",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "단일 페이지 20여 문항(뉴스레터 3호·디자인·주제·전달방식·전반 만족)+성명·휴대전화 → '설문응답이 정상적으로 처리되었습니다'",
+   "keys": [
+    "url:koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/9",
+    "title:한국장애인개발원2026koddi통계뉴스레터독자의견조사"
+   ]
+  },
+  {
+   "no": 530,
+   "appliedAt": "2026-12-13",
+   "platform": "구글폼",
+   "title": "[인천광역치매센터] 치매인식개선사업 활성화를 위한 설문조사",
+   "prize": "모바일 상품권 5천원 30명",
+   "deadline": "2026-12-14",
+   "deadlineTime": "12:00",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdQegmIhSkUKTkpZ-dcoZwiTCN6sA_P5rpeX3pkcW-cMMiTtA/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "온라인홍보채널 이용경험 '없다'로 응답(폼 안내상 이용경험이 없으면 참여 제한) → 중복 제외될 수 있음. 남·30대·인천 외 지역·해당없음 → 제출 완료",
+   "keys": [
+    "gform:1FAIpQLSdQegmIhSkUKTkpZ-dcoZwiTCN6sA_P5rpeX3pkcW-cMMiTtA",
+    "url:docs.google.com/forms/d/e/1FAIpQLSdQegmIhSkUKTkpZ-dcoZwiTCN6sA_P5rpeX3pkcW-cMMiTtA/viewform",
+    "title:인천광역치매센터치매인식개선사업활성화를위한설문조사"
+   ]
+  },
+  {
+   "no": 531,
+   "appliedAt": "2026-12-13",
+   "platform": "구글폼",
+   "title": "2026 쌀력고사 듣기평가 이벤트",
+   "prize": "네이버페이 포인트 5천원 1,000명",
+   "deadline": "2026-12-14",
+   "deadlineTime": "23:59",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "듣기평가 4문항(정답 제출)+응모 의사+휴대전화 → '응시 완료' 화면 확인",
+   "keys": [
+    "gform:1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA",
+    "url:docs.google.com/forms/d/e/1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA/viewform",
+    "title:2026쌀력고사듣기평가이벤트"
+   ]
+  },
+  {
+   "no": 532,
+   "appliedAt": "2026-12-13",
+   "platform": "구글폼",
+   "title": "2026 지역N문화 만족도 조사 이벤트",
+   "prize": "이디야 아메리카노 100명·카카오톡 선물하기 3만원 10명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "23:59",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "첫 방문 기준으로 응답(이용경험 없음 항목 선택)+개선의견+성명·휴대전화 → '응답이 기록되었습니다'",
+   "keys": [
+    "gform:1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ",
+    "url:docs.google.com/forms/d/e/1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ/viewform",
+    "title:2026지역n문화만족도조사이벤트"
+   ]
+  },
+  {
+   "no": 533,
+   "appliedAt": "2026-12-13",
+   "platform": "구글폼",
+   "title": "2026 한국잡월드 누리집 만족도 조사",
+   "prize": "올리브영 모바일상품권 2만원 30명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "23:59",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "회원 아님·연 1회 방문·모바일 기준, 문항별 의견 3건 작성+일반 성인(직장인)+성명·휴대전화 → 제출 완료",
+   "keys": [
+    "gform:1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg",
+    "url:docs.google.com/forms/d/e/1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg/viewform",
+    "title:2026한국잡월드누리집만족도조사"
+   ]
+  },
+  {
+   "no": 534,
+   "appliedAt": "2026-12-13",
+   "platform": "자체사이트",
+   "title": "[다음·행정안전부] 쉽게 배우는 사회연대경제 캠페인 이벤트01 사회연대경제 능력고사",
+   "prize": "BHC 골드킹+콜라 20명·메가MGC커피 5천원 100명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "23:59",
+   "url": "https://campaign.daum-kg.net/2026sse/",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "5문항 퀴즈 80점 → '이벤트 참여 완료되었습니다!' 화면 확인",
+   "keys": [
+    "url:campaign.daum-kg.net/2026sse/",
+    "title:다음행정안전부쉽게배우는사회연대경제캠페인이벤트01사회연대경제능력고사"
+   ]
+  },
+  {
+   "no": 535,
+   "appliedAt": "2026-12-13",
+   "platform": "자체사이트",
+   "title": "[다음·행정안전부] 쉽게 배우는 사회연대경제 캠페인 이벤트02 함께 사는 세상, 나는 어떤 타입?",
+   "prize": "도미노피자 20명·이디야 아메리카노 100명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "23:59",
+   "url": "https://campaign.daum-kg.net/2026sse/",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "8문항 타입테스트(공동체 케어 메이커형) → 개인정보 입력 → '이벤트 참여 완료되었습니다!'",
+   "keys": [
+    "url:campaign.daum-kg.net/2026sse/",
+    "title:다음행정안전부쉽게배우는사회연대경제캠페인이벤트02함께사는세상나는어떤타입"
+   ]
+  },
   {
    "no": 527,
    "appliedAt": "2026-12-13",
@@ -4710,7 +4923,7 @@
    "url": "https://mvoting.seoul.go.kr/99953",
    "result": "대기",
    "announcedAt": "",
-   "note": "02-120 문자 인증(5자리 코드) · 전화번호 010-5855-5709만 입력(이름·지역란 없음) · 남성·30대 · 3표: 노들섬 수변문화공간 조성·외로움 없는 서울·한강 드론라이트쇼 · \"투표에 참여해주셔서 감사합니다\" 확인, 투표수 4,482→4,484 (12/12 11:02)",
+   "note": "02-120 문자 인증(5자리 코드) · 전화번호 (전화번호)만 입력(이름·지역란 없음) · 남성·30대 · 3표: 노들섬 수변문화공간 조성·외로움 없는 서울·한강 드론라이트쇼 · \"투표에 참여해주셔서 감사합니다\" 확인, 투표수 4,482→4,484 (12/12 11:02)",
    "keys": [
     "url:mvoting.seoul.go.kr/99953",
     "title:올해가장큰행복을안겨준서울의정책은"
@@ -8030,7 +8243,7 @@
    "url": "https://www.korea.kr/etc/byulbyulList.do?issue=JFKcPFHcDGJ000",
    "result": "미당첨",
    "announcedAt": "2026-12-11",
-   "note": "발표예정 12/11(정책브리핑 공지) · 12/9 korea.kr 공지 명단 290명(5만원 10·2만원 80·커피 200) 전수 대조 — 5709 없음",
+   "note": "발표예정 12/11(정책브리핑 공지) · 12/9 korea.kr 공지 명단 290명(5만원 10·2만원 80·커피 200) 전수 대조 — (끝4자리) 없음",
    "keys": [
     "url:korea.kr/etc/byulbyulList.do?issue=JFKcPFHcDGJ000",
     "title:정책브리핑뉴스레터만족도조사"
@@ -9533,7 +9746,7 @@
    "url": "https://form.naver.com/response/5U6LWtyM3FB",
    "result": "미당첨",
    "announcedAt": "2026-12-04",
-   "note": "OX퀴즈 정답 O·X·O, 만족도 5점 · 12/4 당첨자 100명 명단 공개(이름 일부·끝4자리) · 5709 없음",
+   "note": "OX퀴즈 정답 O·X·O, 만족도 5점 · 12/4 당첨자 100명 명단 공개(이름 일부·끝4자리) · (끝4자리) 없음",
    "keys": [
     "naverform:5U6LWtyM3FB",
     "title:제8차미세먼지계절관리제ox퀴즈온라인캠페인"
@@ -10725,7 +10938,7 @@
    "url": "https://form.naver.com/response/HjXHxmEm395",
    "result": "미당첨",
    "announcedAt": "2026-12-11",
-   "note": "발표예정 12/11 · 12/11 부천시 카카오채널 발표 50명 명단(끝4자리) 전수 대조 — 5709·이*호 없음",
+   "note": "발표예정 12/11 · 12/11 부천시 카카오채널 발표 50명 명단(끝4자리) 전수 대조 — (끝4자리)·이*호 없음",
    "keys": [
     "naverform:HjXHxmEm395",
     "title:부천시2026부천시10대뉴스투표"
@@ -10827,7 +11040,7 @@
    "url": "https://form.naver.com/response/5FBR9fHJY0E",
    "result": "미당첨",
    "announcedAt": "2026-12-11",
-   "note": "발표예정 12/11 · 12/11 부천시 카카오채널 발표 명단 30명(끝4자리·이*은 형식) 전수 대조 — 5709·이*호 없음",
+   "note": "발표예정 12/11 · 12/11 부천시 카카오채널 발표 명단 30명(끝4자리·이*은 형식) 전수 대조 — (끝4자리)·이*호 없음",
    "keys": [
     "naverform:5FBR9fHJY0E",
     "title:부천시시정홍보인지도설문조사"

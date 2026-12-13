@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T15:05:22+09:00",
+ "generatedAt": "2026-12-13T15:13:25+09:00",
  "note": "경품응모_장부.csv 와 폼 ID/URL·제목이 일치하는 건. 프론트에서 '봇 응모됨' 배지로 표시한다.",
  "keys": [
   "gform:1FAIpQLSc7zc8gH2QgrcMS0ZZ9d5IQL-J7wdmTzdIjgbBr-JVIXPq7vg",
@@ -107,6 +107,9 @@
   "url:youtube.com/watch?v=KrGLaHtwylI",
   "url:youtube.com/watch?v=lYzKUSZGiaQ",
   "url:youtube.com/watch?v=sjOfsKna_VQ",
-  "url:youtube.com/watch?v=zjDCpLwfqQA"
+  "url:youtube.com/watch?v=zjDCpLwfqQA",
+  "gform:1FAIpQLSdQegmIhSkUKTkpZ-dcoZwiTCN6sA_P5rpeX3pkcW-cMMiTtA",
+  "gform:1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA",
+  "gform:1FAIpQLSe9W_TFhpwSO7SP9OE5DnK8O9bmBKIshc4BiREwvV8GdbrYbg"
  ]
 }
