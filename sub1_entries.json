@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-13T15:45:00+09:00",
+ "generatedAt": "2026-12-13T14:30:00+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 349,
+ "count": 356,
  "summary": {
-  "total": 349,
+  "total": 356,
   "won": 0,
   "lost": 0,
-  "wait": 349,
-  "withAnnounce": 200,
+  "wait": 356,
+  "withAnnounce": 206,
   "announcePassed": 0
  },
  "byKey": {
@@ -6332,6 +6332,124 @@
     "gform:1FAIpQLScRb7gTeoVK-5d10OwS96I7W-TPrBMXVC0_FqEi05XZP7iPaQ"
    ],
    "no": 349
+  },
+  {
+   "platform": "네이버블로그",
+   "title": "해양수산부 [올해 읽은 바다, 한 줄 결산] 12월 댓글 이벤트",
+   "prize": "배달의민족 상품권 1만원 (20명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/4Mc36N3mpZU",
+   "announcedAt": "",
+   "note": "PC블로그(blog.naver.com/koreamof/224508841325) 공감(좋아요) 280 + 뚜찌빠찌 댓글 작성(참다랑어 어획한도 소식 소감) → 네이버폼에 성명·블로그ID·연락처·소감 입력, 블로그 이웃추가 인증샷+인스타 @korea_mof 팔로우(이미 팔로잉) 인증샷 첨부 제출('답변이 제출되었습니다')",
+   "keys": [
+    "naverform:4Mc36N3mpZU",
+    "url:blog.naver.com/koreamof/224508841325"
+   ],
+   "appliedAt": "2026-12-13",
+   "result": "대기",
+   "no": 350
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026년 원안위 적극행정 우수사례 선택 이벤트",
+   "prize": "모바일 커피 쿠폰 (100명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfciJWFgiiEPB4maJJFTAYKVeQifUa6tZVrTI2HvQfuwLBUFA/viewform",
+   "announcedAt": "2026-12-23",
+   "note": "원안위 블로그(prnssc/224511335399) 후보 10개 확인 → 3·5·8·9번 선택 이유 댓글(뚜찌빠찌) → 댓글 캡처 첨부, 아이디·성명·연락처·동의 제출('응답이 기록되었습니다')",
+   "keys": [
+    "gform:1FAIpQLSfciJWFgiiEPB4maJJFTAYKVeQifUa6tZVrTI2HvQfuwLBUFA",
+    "url:blog.naver.com/prnssc/224511335399"
+   ],
+   "appliedAt": "2026-12-13",
+   "result": "대기",
+   "no": 351
+  },
+  {
+   "platform": "네이버폼",
+   "title": "전주시 12월 이벤트 - 2026 가장 기억에 남는 순간은?",
+   "prize": "빽다방 토피넛라떼 HOT (10명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/EMkAgc4Kx7i",
+   "announcedAt": "2026-12-16",
+   "note": "전주시 블로그(jeonju_city) 이웃추가 완료 + 이벤트 게시물(224506954056)에 기린대로 BRT 시민문답 소감 댓글(뚜찌빠찌) → 이웃추가 완료 화면·댓글 캡처 2장 첨부 제출",
+   "keys": [
+    "naverform:EMkAgc4Kx7i",
+    "url:blog.naver.com/jeonju_city/224506954056"
+   ],
+   "appliedAt": "2026-12-13",
+   "result": "대기",
+   "no": 352
+  },
+  {
+   "platform": "네이버폼",
+   "title": "2026 경기도자페어 토야의 깜짝 O/X 퀴즈 이벤트",
+   "prize": "네이버페이 포인트 5,000원권 (40명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/DetnESDTG2X",
+   "announcedAt": "",
+   "note": "@ceramic_kocef 팔로잉·게시물 좋아요 + 퀴즈 정답(O/O/O, 카드뉴스 확인) 댓글(@jamesgyeom) → 댓글 캡처 첨부, SNS아이디·성명·연락처·동의 제출",
+   "keys": [
+    "naverform:DetnESDTG2X",
+    "insta:DguDnOpPial"
+   ],
+   "appliedAt": "2026-12-13",
+   "result": "대기",
+   "no": 353
+  },
+  {
+   "platform": "네이버폼",
+   "title": "[KBCH] 12월 GMO 퀴즈 챌린지",
+   "prize": "메가커피 아메리카노 (30명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/4lfOlQOSymb",
+   "announcedAt": "2026-12-23",
+   "note": "정답 '균사체 / 유전자가위(크리스퍼)' 제출. @kbch_gmo 팔로잉 상태이고 게시물(DggUCfBJXA5)에 @jamesgyeom 정답 댓글이 기존에 있어 새 댓글 없이 아이디·성명·연락처·동의 2건 제출",
+   "keys": [
+    "naverform:4lfOlQOSymb",
+    "insta:DggUCfBJXA5"
+   ],
+   "appliedAt": "2026-12-13",
+   "result": "대기",
+   "no": 354
+  },
+  {
+   "platform": "네이버폼",
+   "title": "대전 서구 2027 새해소원 댓글 이벤트",
+   "prize": "빽다방 카페라떼 (35명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/9Y0TRGFW1Oo",
+   "announcedAt": "2026-12-17",
+   "note": "유튜브 @daejeonseogu 구독(구독중 확인) + @daejeon_seogu 이벤트 게시물(DguMph1Pbfm)에 2027 새해소원 댓글(@jamesgyeom) → 구독·댓글 캡처 2장 첨부, 성명·SNS계정·연락처·동의 제출",
+   "keys": [
+    "naverform:9Y0TRGFW1Oo",
+    "url:instagram.com/p/DguMph1Pbfm"
+   ],
+   "appliedAt": "2026-12-13",
+   "result": "대기",
+   "no": 355
+  },
+  {
+   "platform": "구글폼",
+   "title": "KOFICE NOW 12월호 퀴즈 이벤트",
+   "prize": "배민 1만원권(5명)·투썸 5,000원권(10명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg/viewform",
+   "announcedAt": "",
+   "note": "KOFICE NOW 뉴스레터 신규 구독('신청이 완료되었습니다') + 퀴즈 정답 '남극 운석'(시드니 오페라하우스 공연 연계 남극 운석 전시 확인) → 구독 이메일·연락처·동의 제출",
+   "keys": [
+    "gform:1FAIpQLSc8wa9Zi0QuaiDMR8vRO9Y6zWN1d9SCJVpQKdSyxHlPpbUndg"
+   ],
+   "appliedAt": "2026-12-13",
+   "result": "대기",
+   "no": 356
   }
  ]
 }
