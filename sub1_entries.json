@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T16:50:32+09:00",
+ "generatedAt": "2026-12-13T16:51:22+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 421",
- "count": 422,
+ "count": 423,
  "summary": {
-  "total": 422,
+  "total": 423,
   "won": 0,
   "lost": 0,
-  "wait": 422,
+  "wait": 423,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -644,7 +644,8 @@
   "url:youtube.com/watch?v=qcW4Op7wl3E": 421,
   "yt:qcW4Op7wl3E": 421,
   "gform:6zuAMATZHCc3w37t8": 421,
-  "url:dinnerqueen.net/taste/1670255": 1
+  "url:dinnerqueen.net/taste/1670255": 1,
+  "url:dinnerqueen.net/taste/1693851": 1
  },
  "entries": [
   {
@@ -7696,6 +7697,22 @@
     "url:dinnerqueen.net/taste/1670255"
    ],
    "no": 422
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "체험단(디너의여왕)",
+   "title": "[클립][조은보담] 호박팥차 액상차 6차",
+   "prize": "호박팥차 액상차 15포·10명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1693851",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "네이버 클립 배송형(무료). 약관 모두 동의 후 블로그 아이디로 신청 → \"신청해주셔서 감사해요 :)\" 확인, 신청자 95→96.",
+   "keys": [
+    "url:dinnerqueen.net/taste/1693851"
+   ],
+   "no": 423
   }
  ]
 }
