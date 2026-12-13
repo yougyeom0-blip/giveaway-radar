@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-13T15:13:25+09:00",
+ "generatedAt": "2026-12-13T15:18:49+09:00",
  "today": "2026-12-13",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 525,
+ "count": 526,
  "summary": {
-  "total": 525,
+  "total": 526,
   "won": 1,
   "lost": 11,
-  "wait": 513,
+  "wait": 514,
   "withAnnounce": 196,
   "announcePassed": 25
  },
@@ -2025,9 +2025,39 @@
   "title:다음행정안전부쉽게배우는사회연대경제캠페인이벤트02함께사는세상나는어떤타입": {
    "result": "대기",
    "announcedAt": "2026-12-24"
+  },
+  "gform:1FAIpQLSdGOOFpAgpoH0JAmD5hCmWrdOhV3iXIk2cIPWUxvH7WPhDz4g": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:docs.google.com/forms/d/e/1FAIpQLSdGOOFpAgpoH0JAmD5hCmWrdOhV3iXIk2cIPWUxvH7WPhDz4g/viewform": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:공공디자인종합정보시스템이용자만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
+  {
+   "no": 536,
+   "appliedAt": "2026-12-13",
+   "platform": "구글폼",
+   "title": "공공디자인 종합정보시스템 이용자 만족도 조사",
+   "prize": "투썸플레이스 커피 쿠폰 5천원 상당 50명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdGOOFpAgpoH0JAmD5hCmWrdOhV3iXIk2cIPWUxvH7WPhDz4g/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "23페이지 설문(만족도·디자인·AI 기능 의견)+성명·휴대전화 → '응답이 기록되었습니다'",
+   "keys": [
+    "gform:1FAIpQLSdGOOFpAgpoH0JAmD5hCmWrdOhV3iXIk2cIPWUxvH7WPhDz4g",
+    "url:docs.google.com/forms/d/e/1FAIpQLSdGOOFpAgpoH0JAmD5hCmWrdOhV3iXIk2cIPWUxvH7WPhDz4g/viewform",
+    "title:공공디자인종합정보시스템이용자만족도조사"
+   ]
+  },
   {
    "no": 528,
    "appliedAt": "2026-12-13",
