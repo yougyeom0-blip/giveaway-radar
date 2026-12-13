@@ -1,13 +1,13 @@
 {
  "generatedAt": "2026-12-13T17:22:56+09:00",
- "today": "2026-12-13",
+ "today": "2026-12-14",
  "source": "서브폰 1 장부 441",
- "count": 463,
+ "count": 468,
  "summary": {
-  "total": 463,
+  "total": 468,
   "won": 0,
   "lost": 0,
-  "wait": 463,
+  "wait": 468,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -775,7 +775,17 @@
   "url:instagram.com/p/Dgo6dpeSz6u": 455,
   "title:코웨이 제품 댓글": 455,
   "url:instagram.com/p/DgY3vtWD2ZP": 456,
-  "title:교원라이프 초성퀴즈": 456
+  "title:교원라이프 초성퀴즈": 456,
+  "url:docs.google.com/forms/d/e/1faipqlsdq5s49qvor2u5jrqds5eyaowtrsiuuss-jgt8iekmoeammjq": 466,
+  "title:rinke 링케 구독하고 겨울 선물 5종 세트 get": 466,
+  "title:국가정상화 프로젝트 우리 아빠는": 467,
+  "url:form.naver.com/response/22wvoqk3zt6": 468,
+  "title:2027년 신년화두 사자성어 설문조사": 468,
+  "url:form.naver.com/response/cwlbzg7h0lc": 469,
+  "title:2027년 김포시 통합건강증진사업 설문조사": 469,
+  "url:docs.google.com/forms/d/e/1faipqlsdgnohqcot-vel-1b1tw6vb-xzklns4de4duoo5fq_9bkwTuw": 470,
+  "title:서울문화재단 블로그 올해의 콘텐츠 투표": 470,
+  "url:youtube.com/watch?v=puGIoK3RWOw": 467
  },
  "entries": [
   {
@@ -8489,6 +8499,81 @@
     "title:하츠가 차린 선물 한 상"
    ],
    "no": 465
+  },
+  {
+   "platform": "구글폼",
+   "title": "RINGKE 링케 구독하고 겨울 선물 5종 세트 GET",
+   "prize": "링케 겨울 선물 5종 세트 (30명)",
+   "deadline": "2026-12-16",
+   "url": "https://forms.gle/V4n1yKLFwDbkd4Kh6",
+   "note": "브랜드 설문·배송지 제출 완료(구글폼)",
+   "keys": [
+    "url:docs.google.com/forms/d/e/1faipqlsdq5s49qvor2u5jrqds5eyaowtrsiuuss-jgt8iekmoeammjq",
+    "title:rinke 링케 구독하고 겨울 선물 5종 세트 get"
+   ],
+   "appliedAt": "2026-12-14",
+   "result": "대기",
+   "no": 466
+  },
+  {
+   "platform": "유튜브",
+   "title": "[대한민국정부] 국가정상화 프로젝트 우리 아빠는 EP 댓글 이벤트",
+   "prize": "장보기상품권 3만원·문화상품권 1만원·커피 3천 (115명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=puGIoK3RWOw",
+   "note": "허니팁(@허니팁들) 구독·좋아요·댓글 게시",
+   "keys": [
+    "url:youtube.com/watch?v=puGIoK3RWOw",
+    "title:국가정상화 프로젝트 우리 아빠는"
+   ],
+   "appliedAt": "2026-12-14",
+   "result": "대기",
+   "no": 467
+  },
+  {
+   "platform": "네이버폼",
+   "title": "[부천시] 2027년 신년화두 사자성어 설문조사",
+   "prize": "음료쿠폰 1만원권 (50명)",
+   "deadline": "2026-12-16",
+   "url": "https://form.naver.com/response/22WvoQk3zt6",
+   "note": "비로그인 제출 완료(사자성어 선택·이유·연락처)",
+   "keys": [
+    "url:form.naver.com/response/22wvoqk3zt6",
+    "title:2027년 신년화두 사자성어 설문조사"
+   ],
+   "appliedAt": "2026-12-14",
+   "result": "대기",
+   "no": 468
+  },
+  {
+   "platform": "네이버폼",
+   "title": "2027년 김포시 통합건강증진사업 설문조사",
+   "prize": "모바일 쿠폰 (100명)",
+   "deadline": "2026-12-15",
+   "url": "https://form.naver.com/response/CWlBzg7H0Lc",
+   "note": "비로그인 제출 완료(12문항 설문)",
+   "keys": [
+    "url:form.naver.com/response/cwlbzg7h0lc",
+    "title:2027년 김포시 통합건강증진사업 설문조사"
+   ],
+   "appliedAt": "2026-12-14",
+   "result": "대기",
+   "no": 469
+  },
+  {
+   "platform": "구글폼",
+   "title": "서울문화재단 블로그 | 올해 당신의 알짜 콘텐츠는? 투표",
+   "prize": "배달의민족 1만원(30명)·이디야 5천(20명)",
+   "deadline": "2026-12-18",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgnOHqcOT-veL-1B1tw6vb-XzkLnS4de4duoo5fQ_9BkwTuw/viewform",
+   "note": "블로그 투표·의견 제출 완료(네이버 블로그 wkdghals2 이웃추가 전제)",
+   "keys": [
+    "url:docs.google.com/forms/d/e/1faipqlsdgnohqcot-vel-1b1tw6vb-xzklns4de4duoo5fq_9bkwTuw",
+    "title:서울문화재단 블로그 올해의 콘텐츠 투표"
+   ],
+   "appliedAt": "2026-12-14",
+   "result": "대기",
+   "no": 470
   }
  ]
 }
