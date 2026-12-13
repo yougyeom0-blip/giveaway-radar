@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T13:22:29+09:00",
+ "generatedAt": "2026-12-13T13:50:00+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 316,
+ "count": 321,
  "summary": {
-  "total": 316,
+  "total": 321,
   "won": 0,
   "lost": 0,
-  "wait": 316,
+  "wait": 321,
   "withAnnounce": 180,
   "announcePassed": 0
  },
@@ -470,7 +470,19 @@
   "dinnerqueen:1693715": 1,
   "dinnerqueen:1693623": 1,
   "dinnerqueen:1693700": 1,
-  "dinnerqueen:1693595": 1
+  "dinnerqueen:1693595": 1,
+  "naverform:895a3ZiylFa": 1,
+  "url:form.naver.com/response/895a3ZiylFa": 1,
+  "ytvideo:-rYEwjhHt-g": 1,
+  "naverform:5K6WhSyKK16": 1,
+  "url:form.naver.com/response/5K6WhSyKK16": 1,
+  "ytvideo:PQo9A5wehL8": 1,
+  "naverform:BrbjiV3ZvtX": 1,
+  "url:form.naver.com/response/BrbjiV3ZvtX": 1,
+  "ytvideo:MfxUWPQukIQ": 1,
+  "insta:DgpAbtgGixe": 1,
+  "url:instagram.com/p/DgpAbtgGixe": 1,
+  "naverform:1tZa592W8al": 1
  },
  "entries": [
   {
@@ -5426,7 +5438,7 @@
     "title:지방시대위원회국민의견수렴설문우리지역어떤미래를꿈꾸나요"
    ]
   },
-{
+  {
    "no": 300,
    "appliedAt": "2026-12-13",
    "platform": "디너의여왕",
@@ -5443,7 +5455,7 @@
     "title:[푸드올로지]지중해올리브오일21차"
    ]
   },
-{
+  {
    "no": 301,
    "appliedAt": "2026-12-13",
    "platform": "디너의여왕",
@@ -5460,7 +5472,7 @@
     "title:[밀라노]밀라노시리얼세트0차"
    ]
   },
-{
+  {
    "no": 302,
    "appliedAt": "2026-12-13",
    "platform": "디너의여왕",
@@ -5477,7 +5489,7 @@
     "title:[완숙미인토마토]토마토즙0차"
    ]
   },
-{
+  {
    "no": 303,
    "appliedAt": "2026-12-13",
    "platform": "디너의여왕",
@@ -5494,7 +5506,7 @@
     "title:[현선농장]제주레드비트0차"
    ]
   },
-{
+  {
    "no": 304,
    "appliedAt": "2026-12-13",
    "platform": "디너의여왕",
@@ -5511,7 +5523,7 @@
     "title:[스파이스업키친]무함마라파프리카소스0차"
    ]
   },
-{
+  {
    "no": 305,
    "appliedAt": "2026-12-13",
    "platform": "디너의여왕",
@@ -5528,7 +5540,7 @@
     "title:[세은바이오]블랙빈프로틴밸런스쉐이크0차"
    ]
   },
-{
+  {
    "no": 306,
    "appliedAt": "2026-12-13",
    "platform": "디너의여왕",
@@ -5545,7 +5557,7 @@
     "title:[이레우리밀]호두과자0차"
    ]
   },
-{
+  {
    "no": 307,
    "appliedAt": "2026-12-13",
    "platform": "디너의여왕",
@@ -5562,7 +5574,7 @@
     "title:[리피]친환경유럽채소10차"
    ]
   },
-{
+  {
    "no": 308,
    "appliedAt": "2026-12-13",
    "platform": "디너의여왕",
@@ -5579,7 +5591,7 @@
     "title:[농업회사법인플루토스]토마토0차"
    ]
   },
-{
+  {
    "no": 309,
    "appliedAt": "2026-12-13",
    "platform": "디너의여왕",
@@ -5596,7 +5608,7 @@
     "title:[테이블코치]스틱형채소토핑16차"
    ]
   },
-{
+  {
    "no": 310,
    "appliedAt": "2026-12-13",
    "platform": "디너의여왕",
@@ -5613,7 +5625,7 @@
     "title:[토마토마을-0822]스테비아방울토마토0차"
    ]
   },
-{
+  {
    "no": 311,
    "appliedAt": "2026-12-13",
    "platform": "디너의여왕",
@@ -5630,7 +5642,7 @@
     "title:[엄마회사]돈까스소스0차"
    ]
   },
-{
+  {
    "no": 312,
    "appliedAt": "2026-12-13",
    "platform": "디너의여왕",
@@ -5647,7 +5659,7 @@
     "title:[미담기프트]호두정과엽서타입2차"
    ]
   },
-{
+  {
    "no": 313,
    "appliedAt": "2026-12-13",
    "platform": "디너의여왕",
@@ -5664,7 +5676,7 @@
     "title:[삼풍참기름]참기름들기름세트0차"
    ]
   },
-{
+  {
    "no": 314,
    "appliedAt": "2026-12-13",
    "platform": "디너의여왕",
@@ -5681,7 +5693,7 @@
     "title:[오늘의곡물]콩서리태0차"
    ]
   },
-{
+  {
    "no": 315,
    "appliedAt": "2026-12-13",
    "platform": "디너의여왕",
@@ -5698,7 +5710,7 @@
     "title:[달헤는밤]흑하랑0차"
    ]
   },
-{
+  {
    "no": 316,
    "appliedAt": "2026-12-13",
    "platform": "디너의여왕",
@@ -5714,6 +5726,94 @@
     "dinnerqueen:1693595",
     "title:[대전F&B]전주한옥마을맥주세트12차"
    ]
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "국립생태원 유튜브 구독 인증 이벤트",
+   "prize": "경품 품목 미공지 (구독 인증 이벤트)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/895a3ZiylFa",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@가가후 국립생태원 구독중+좋아요+'사막여우 우리 모래…' 댓글(영상 -rYEwjhHt-g) → 네이버폼 895a3ZiylFa에 구독·댓글 인증샷 2장+성명·연락처 제출('답변이 제출되었습니다')",
+   "keys": [
+    "naverform:895a3ZiylFa",
+    "url:form.naver.com/response/895a3ZiylFa",
+    "ytvideo:-rYEwjhHt-g"
+   ],
+   "no": 317
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "2026 WFK 유튜브 영상 시청 댓글 이벤트 (올해도 WFK와 함께했.zip)",
+   "prize": "CU편의점 모바일 상품권 1만원 (360명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/5K6WhSyKK16",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@가가후 WFK KOICA 해외봉사단 구독중+좋아요+'벼 육종 가위가…' 댓글(PQo9A5wehL8) → 네이버폼 5K6WhSyKK16에 구독·댓글 인증샷+성명·연락처 제출('답변이 제출되었습니다')",
+   "keys": [
+    "naverform:5K6WhSyKK16",
+    "url:form.naver.com/response/5K6WhSyKK16",
+    "ytvideo:PQo9A5wehL8"
+   ],
+   "no": 318
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "2026년 국립한글박물관 <궁금한글> 감상평 댓글 행사",
+   "prize": "최우수 3명·우수 7명·참여 50명 (총 60명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/BrbjiV3ZvtX",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@가가후 국립한글박물관 구독중+좋아요+1편(주시경 탄생 150주년) 감상평 댓글(MfxUWPQukIQ) → 네이버폼에 구독·댓글 인증샷+성명·연락처 제출('답변이 제출되었습니다')",
+   "keys": [
+    "naverform:BrbjiV3ZvtX",
+    "url:form.naver.com/response/BrbjiV3ZvtX",
+    "ytvideo:MfxUWPQukIQ"
+   ],
+   "no": 319
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "국회방송 ⌜연말 감사 댓글 이벤트⌟",
+   "prize": "에어팟5 5명 + BBQ 황금올리브치킨 130명 + 스타벅스 아메리카노 150명 (총 285명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "url": "https://www.instagram.com/p/DgpAbtgGixe/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@natv_korea 팔로우+게시글 좋아요+감사 댓글(@jamesgyeom), 유튜브 @NATV_korea 구독(@가가후) → 구글폼에 구독·댓글 인증샷+핸들ID @가가후+성명·연락처 제출('응답이 기록되었습니다')",
+   "keys": [
+    "insta:DgpAbtgGixe",
+    "url:instagram.com/p/DgpAbtgGixe",
+    "gform:1FAIpQLSfrpzMQPTvhx8iYhDMfPjQt3sMnBo0J9IgY81Rj7faI6ECJZA"
+   ],
+   "no": 320
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "네이버폼",
+   "title": "부산 북구 소식지 희망북구 만족도 설문 이벤트",
+   "prize": "모바일 상품권 5천원 상당 (200명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "23:59",
+   "url": "https://form.naver.com/response/1tZa592W8al",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "이전 제출 확인 — 폼 접속 시 '이미 참여한 설문입니다' (1인 1회, 추가 제출 없음)",
+   "keys": [
+    "naverform:1tZa592W8al"
+   ],
+   "no": 321
   }
  ]
 }
