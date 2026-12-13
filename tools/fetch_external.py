@@ -21,6 +21,11 @@
   moadeuk     https://moadeuk.com/giveaways          (Next.js, sitemap 상세 페이지의 '응모하러 가기' = 실제 응모 링크)
   eventskr    https://events.kr/?page=N              (목록 16쪽 + 상세의 본문 링크가 실제 응모 링크)
   eventhouse  https://www.eventhouse.kr/site/       (정보 보강 전용 — 응모 링크는 로그인 필요)
+  eungcheon   https://eungcheon.com/events.json     (첫 화면이 읽는 공개 목록, url 이 주최 공식 응모 링크)
+  joopjoop    https://today-joopjoop-bsi.pages.dev/data/events.json (공개 목록 data, url 이 원문 응모 링크)
+  bapdodi     https://event.bapdodi.cloud/          (목록 카드 data-* + /event/{id} 의 '공식 페이지에서 응모')
+  myevent     https://www.myevent.kr/events         (진행 이벤트 목록 + 상세의 '참여하기' = 원문 응모 링크)
+  oneulcheheomdan https://oneulcheheomdan.netlify.app/data.js (공개 데이터 파일 campaigns 배열)
 
 체험단(공개 목록)
   sayview      https://sayview.co.kr/campaigns       (robots: /campaigns 공개, /api/ 금지 — 목록+상세만)
@@ -106,17 +111,25 @@ SOURCES = {
     "thinkcontest": {"name": "씽굿",     "home": "https://www.thinkcontest.com/"},
     "contestkorea": {"name": "콘테스트코리아", "home": "https://www.contestkorea.com/"},
     "allcon":     {"name": "올콘",       "home": "https://www.all-con.co.kr/"},
+    "eungcheon":  {"name": "응모천국",    "home": "https://eungcheon.com/"},
+    "joopjoop":   {"name": "줍줍판",      "home": "https://today-joopjoop-bsi.pages.dev/"},
+    "bapdodi":    {"name": "이벤트모아",  "home": "https://event.bapdodi.cloud/"},
+    "myevent":    {"name": "마이이벤트",  "home": "https://www.myevent.kr/"},
+    "oneulcheheomdan": {"name": "오늘체험단", "home": "https://oneulcheheomdan.netlify.app/"},
 }
 # 응모 URL 을 그대로 쓸 수 있는 순서(원본 → 집계 사이트)
 ENTRY_RANK = ["ddalkak", "rewardrank", "yeokdaega", "hanpun", "zzalzzal", "ssalmeok",
               "lalatap", "eventro", "freeticket", "moadeuk", "eventskr", "moapick", "eventhouse",
-              "sayview", "dinnerqueen", "wevity", "thinkcontest", "contestkorea", "allcon"]
+              "sayview", "dinnerqueen", "wevity", "thinkcontest", "contestkorea", "allcon",
+              "eungcheon", "joopjoop", "bapdodi", "myevent", "oneulcheheomdan"]
 # 집계 사이트 도메인 — 이 URL 은 '응모 폼'이 아니므로 중복 판정 키로 쓰지 않는다
 AGGREGATOR_HOSTS = {
     "ddalkak.work", "rewardrank.co.kr", "yeokdaega.pages.dev", "hanpun.xyz",
     "moapick24.com", "eventhouse.kr", "suto.co.kr", "moadeuk.com", "events.kr",
     "zzalzzalboard.xyz", "ssalmeok.net", "event.lalatap.kr", "lalatap.kr",
     "eventro.kr", "freeticket.co.kr",
+    "eungcheon.com", "myevent.kr", "oneulcheheomdan.netlify.app",
+    "today-joopjoop-bsi.pages.dev", "event.bapdodi.cloud", "bapdodi.cloud",
 }
 
 CATEGORY_LABEL = {
@@ -892,7 +905,13 @@ def src_yeokdaega(today: date, fetch_pages: bool) -> list[Rec]:
     return out
 
 
-def clean_prize(raw: str) -> str:
+def generic_title(title: str) -> bool:
+    """카드에 제목 대신 'EVENT'·'알림'·'협찬 광고'만 적힌 건 — 내용이 없어 카드를 만들 수 없다."""
+    t = re.sub(r"[\s\W_]+", "", title or "")
+    return len(t) < 3 or t.upper() in {
+        "EVENT", "이벤트", "알림", "공지", "광고", "협찬광고", "체험단", "서포터즈", "SNS",
+    }
+
     """목록에서 긁혀 온 경품 문구 정리 — 페이지 꼬리글 같은 잡음은 버린다."""
     s = tidy_prize(clean_text(raw, 110)).strip("… .·")
     if not s:
@@ -2697,6 +2716,584 @@ def src_eventskr(today: date, fetch_pages: bool) -> list[Rec]:
     return out
 
 
+# ──────────────────────────────────────────────────────────────
+# JS 리터럴 읽기 — 이벤트 데이터를 JS 파일로 공개한 사이트용
+# ──────────────────────────────────────────────────────────────
+def js_value(s: str, i: int = 0) -> tuple[object, int]:
+    r"""JS 객체·배열 리터럴의 한 값을 읽는다(작은따옴표·따옴표 없는 키·주석·끝 쉼표 허용).
+
+    data.js 처럼 JSON 이 아니라 JS 객체로 데이터를 공개한 사이트에서 쓴다.
+    문자열 이스케이프(\' \" \n \uXXXX)까지 처리하고, 읽지 못하면 ValueError 를 올린다.
+    """
+    n = len(s)
+
+    def skip(j: int) -> int:
+        while j < n:
+            if s[j] in " \t\r\n":
+                j += 1
+            elif s.startswith("//", j):
+                k = s.find("\n", j)
+                j = n if k < 0 else k + 1
+            elif s.startswith("/*", j):
+                k = s.find("*/", j + 2)
+                j = n if k < 0 else k + 2
+            else:
+                break
+        return j
+
+    i = skip(i)
+    if i >= n:
+        raise ValueError("리터럴 끝")
+    ch = s[i]
+    if ch in "'\"":
+        quote, j, buf = ch, i + 1, []
+        while j < n:
+            c = s[j]
+            if c == "\\":
+                nxt = s[j + 1:j + 2]
+                if nxt == "u":
+                    try:
+                        buf.append(chr(int(s[j + 2:j + 6], 16)))
+                        j += 6
+                        continue
+                    except ValueError:
+                        buf.append(nxt)
+                        j += 2
+                        continue
+                buf.append({"n": "\n", "t": "\t", "r": "\r", "b": "\b", "f": "\f"}.get(nxt, nxt))
+                j += 2
+                continue
+            if c == quote:
+                return "".join(buf), j + 1
+            buf.append(c)
+            j += 1
+        raise ValueError("문자열 닫히지 않음")
+    if ch == "[":
+        out: list = []
+        j = skip(i + 1)
+        while j < n and s[j] != "]":
+            val, j = js_value(s, j)
+            out.append(val)
+            j = skip(j)
+            if j < n and s[j] == ",":
+                j = skip(j + 1)
+        return out, j + 1
+    if ch == "{":
+        out_d: dict = {}
+        j = skip(i + 1)
+        while j < n and s[j] != "}":
+            if s[j] in "'\"":
+                key, j = js_value(s, j)
+            else:
+                m = re.match(r"[A-Za-z_$][\w$]*", s[j:])
+                if not m:
+                    raise ValueError(f"키를 읽을 수 없음: {s[j:j + 20]!r}")
+                key, j = m.group(0), j + m.end()
+            j = skip(j)
+            if j >= n or s[j] != ":":
+                raise ValueError(f"':' 가 없음: {s[j:j + 20]!r}")
+            val, j = js_value(s, j + 1)
+            out_d[str(key)] = val
+            j = skip(j)
+            if j < n and s[j] == ",":
+                j = skip(j + 1)
+        return out_d, j + 1
+    m = re.match(r"-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?", s[i:])
+    if m:
+        raw = m.group(0)
+        return (float(raw) if any(c in raw for c in ".eE") else int(raw)), i + m.end()
+    m = re.match(r"(true|false|null|undefined)", s[i:])
+    if m:
+        word = m.group(1)
+        return {"true": True, "false": False}.get(word), i + m.end()
+    raise ValueError(f"값을 읽을 수 없음: {s[i:i + 30]!r}")
+
+
+def js_object_after(text: str, marker: str) -> dict:
+    """'window.X = {...}' 처럼 이름이 붙은 JS 객체 리터럴을 읽는다."""
+    i = text.find(marker)
+    if i < 0:
+        raise ValueError(f"{marker} 없음")
+    j = text.find("{", i)
+    if j < 0:
+        raise ValueError(f"{marker} 뒤에 객체 없음")
+    val, _ = js_value(text, j)
+    if not isinstance(val, dict):
+        raise ValueError(f"{marker} 는 객체가 아님")
+    return val
+
+
+# ──────────────────────────────────────────────────────────────
+# 응모천국 (eungcheon.com) — 공개 목록 JSON
+# ──────────────────────────────────────────────────────────────
+# 응모천국은 첫 화면이 https://eungcheon.com/events.json 을 그대로 읽어 카드를 그린다.
+# 이 공개 파일의 url 이 주최 측 실제 응모 링크(인스타 게시물·유튜브·네이버폼·공식 페이지)이고,
+# 마감일·경품·주최·참여 방식이 함께 들어 있어 상세 페이지를 따로 받지 않는다.
+# 상세 페이지는 같은 값을 다시 그리므로 sourceUrl 로만 남 모자란 곳을 열어 볼 수 있게 한다.
+EUNGCHEON_CAT = {
+    "댓글/구독": "comment", "설문/퀴즈": "survey", "공모전": "contest",
+    "래플": "event", "서포터즈": "trial", "기타": "other",
+}
+
+
+def src_eungcheon(today: date, fetch_pages: bool) -> list[Rec]:
+    data = json.loads(http_get("https://eungcheon.com/events.json", timeout=45))
+    rows = data if isinstance(data, list) else (data.get("events") or [])
+    out: list[Rec] = []
+    for e in rows:
+        if not isinstance(e, dict):
+            continue
+        title = clean_text(e.get("title", ""), 160)
+        entry = (e.get("url") or "").strip()
+        if not title or generic_title(title) or not re.match(r"^https?://", entry):
+            continue
+        deadline, dtime = parse_date(e.get("deadline", ""), today)
+        kind = clean_text(e.get("kind", ""), 12)
+        cat = EUNGCHEON_CAT.get(kind, "other")
+        method = clean_text(e.get("method", ""), 40)
+        blob = " ".join([title, method, e.get("prize") or ""])
+        if cat == "survey" and re.search(r"퀴즈|퍼즐|정답", blob):
+            cat = "quiz"
+        elif cat == "other" and re.search(r"투표", blob):
+            cat = "vote"
+        prize = clean_text(e.get("prize_line") or e.get("prize") or "", 110)
+        w = winners_of(prize)
+        platform = detect_platform(entry, title, method)
+        slug = (e.get("slug") or "").strip()
+        rec = Rec(
+            source="eungcheon",
+            title=title,
+            entry_url=entry,
+            host=clean_text(e.get("host", ""), 60),
+            category=cat,
+            deadline=deadline,
+            deadline_time=dtime,
+            prizes=[{"name": prize, "winners": w}] if prize else [],
+            winners=w,
+            requires=infer_requires(" ".join([method, e.get("type") or "", e.get("note") or ""]), platform),
+            source_url=f"https://eungcheon.com/event/{slug}.html" if slug else "https://eungcheon.com/",
+            source_id=slug or url_key(entry) or entry,
+            note=clean_text(" · ".join(x for x in (kind, method) if x), 120),
+            platform_hint=platform,
+        )
+        apply_region(rec)
+        out.append(rec)
+    return out
+
+
+# ──────────────────────────────────────────────────────────────
+# 오늘의 줍줍판 (today-joopjoop-bsi.pages.dev) — 공개 목록 data
+# ──────────────────────────────────────────────────────────────
+# 첫 화면이 data/events.json 을 읽어 목록을 그린다. 각 항목의 url 이 원문 응모 링크이고
+# org·prize·who(당첨 인원)·deadline·auth(참여 조건)가 들어 있다.
+JOOPJOOP_CAT = {"이벤트": "event", "체험단": "trial", "설문": "survey",
+                "퀴즈": "quiz", "투표": "vote"}
+
+
+def src_joopjoop(today: date, fetch_pages: bool) -> list[Rec]:
+    d = json.loads(http_get("https://today-joopjoop-bsi.pages.dev/data/events.json", timeout=50))
+    out: list[Rec] = []
+    for e in (d.get("events") or []):
+        flags = e.get("flags") or []
+        if "sales_promo" in flags:  # 판매·제휴 홍보 글은 경품 응모가 아니다
+            continue
+        title = clean_text(e.get("title", ""), 160)
+        entry = (e.get("url") or "").strip()
+        if not title or generic_title(title) or not re.match(r"^https?://", entry):
+            continue
+        deadline, dtime = parse_date(e.get("deadline", ""), today)
+        cat = JOOPJOOP_CAT.get(clean_text(e.get("cat", ""), 10), "other")
+        prize = clean_text(e.get("prize", ""), 110)
+        if cat == "survey" and re.search(r"퀴즈|퍼즐|정답", f"{title} {prize}"):
+            cat = "quiz"
+        who = clean_text(e.get("who", ""), 20)
+        w = winners_of(who) or winners_of(prize)
+        platform = detect_platform(entry, title, e.get("authLabel") or "")
+        req = infer_requires("", platform)
+        auth = (e.get("auth") or "").strip()
+        if auth == "sns":
+            req["sns"] = True
+        elif auth == "login":
+            req["login"] = True
+        rec = Rec(
+            source="joopjoop",
+            title=title,
+            entry_url=entry,
+            host=clean_text(e.get("org", ""), 60),
+            category=cat,
+            deadline=deadline,
+            deadline_time=dtime,
+            prizes=[{"name": prize, "winners": w}] if prize else [],
+            winners=w,
+            requires=req,
+            source_url="https://today-joopjoop-bsi.pages.dev/",
+            source_id=url_key(entry) or entry,
+            note=clean_text(e.get("authLabel", ""), 60),
+            platform_hint=platform,
+        )
+        if cat == "trial":
+            rec.trial_type = "배송형"
+        apply_region(rec)
+        out.append(rec)
+    return out
+
+
+# ──────────────────────────────────────────────────────────────
+# 이벤트모아 (event.bapdodi.cloud) — 목록 카드 + 상세의 공식 응모 링크
+# ──────────────────────────────────────────────────────────────
+# robots.txt 는 /api/ 만 금지하고 페이지는 모두 허용하므로 목록·상세 HTML 만 읽는다.
+# 첫 화면(/) 한 장에 진행 중 이벤트 카드가 전부(1,200여 건) 들어 있고, 카드의 data-* 에
+# 마감일·당첨 인원·응모 형태·경품이 있다. 원문 응모 링크는 상세(/event/{id})의 #go 밖에
+# 없어서, 처음 보는 상세만 하루 상한(BAPDODI_ENTRY_CAP)까지 받아 캐시에 남긴다.
+BAPDODI_CACHE = TOOLS / "cache" / "bapdodi_pages.json"
+BAPDODI_TTL_DAYS = 10
+BAPDODI_ENTRY_CAP = 400
+BAPDODI_CAT = {"quiz": "quiz", "comment": "comment", "survey": "survey", "follow": "follow",
+               "photo": "comment", "share": "follow", "simple": "event", "buy": "event",
+               "offline": "event", "etc": "other"}
+
+
+def bapdodi_cards(page: str) -> list[dict]:
+    """목록 한 장의 카드들 → data-* 와 카드 안 글자만 뽑은 dict 목록."""
+    cards: list[dict] = []
+    for seg in re.split(r'(?=<li class="card)', page)[1:]:
+        head = re.match(r'<li class="card[^"]*"([^>]*)>', seg)
+        if not head:
+            continue
+        attrs = head.group(1)
+
+        def attr(name: str) -> str:
+            m = re.search(rf'{name}="([^"]*)"', attrs)
+            return html.unescape(m.group(1)) if m else ""
+
+        eid = attr("data-id")
+        if not eid:
+            continue
+        block = seg[:seg.find("</li>")] if "</li>" in seg else seg
+        org = re.search(r'<span class="org">(.*?)</span>', block, re.S)
+        title = re.search(rf'<a class="t" href="/event/{eid}">(.*?)</a>', block, re.S)
+        gift = re.search(r'<p class="gift-line"><span>경품</span>(.*?)</p>', block, re.S)
+        how = re.search(r'<p class="action-line">(.*?)</p>', block, re.S)
+        cards.append({
+            "id": eid,
+            "cat": attr("data-cat"),
+            "pf": attr("data-pf"),
+            "deadline": attr("data-dl"),
+            "winners": attr("data-win"),
+            "summary": attr("data-s"),
+            "announce": attr("data-r"),
+            "host": clean_text(org.group(1), 60) if org else "",
+            "title": clean_text(title.group(1), 160) if title else "",
+            "prize": clean_text(gift.group(1), 110) if gift else "",
+            "how": clean_text(how.group(1), 90) if how else "",
+        })
+    return cards
+
+
+def bapdodi_detail(eid: str) -> dict | None:
+    """이벤트모아 상세 1장 → 캐시에 넣을 레코드(원문 응모 링크 포함)."""
+    h = http_get(f"https://event.bapdodi.cloud/event/{eid}", timeout=25, retries=1)
+    head = re.search(r'<article class="ev"([^>]*)>', h)
+    h1 = re.search(r'<h1 class="t">(.*?)</h1>', h, re.S)
+    if not h1:
+        return None
+    org = re.search(r'<p class="org org-big">(.*?)</p>', h, re.S)
+    gift = re.search(r'<p class="gift-big"><small>경품</small>(.*?)</p>', h, re.S)
+    go = re.search(r'<a class="go" id="go" href="([^"]+)"', h)
+    how = re.search(r'<section class="box"><h2>참여 방법</h2>\s*<p>(.*?)</p>', h, re.S)
+    facts = {clean_text(k, 10): clean_text(v, 40) for k, v in
+             re.findall(r"<span>([^<]{1,10})</span><b>(.*?)</b>", h, re.S)}
+    attrs = head.group(1) if head else ""
+    return {
+        "title": clean_text(h1.group(1), 160),
+        "host": clean_text(org.group(1), 60) if org else "",
+        "prize": clean_text(gift.group(1), 110) if gift else "",
+        "entry": html.unescape(go.group(1)).strip() if go else "",
+        "how": clean_text(how.group(1), 160) if how else "",
+        "deadline": (re.search(r'data-dl="([^"]*)"', attrs).group(1)
+                     if re.search(r'data-dl="([^"]*)"', attrs) else ""),
+        "announce": (re.search(r'data-r="([^"]*)"', attrs).group(1)
+                     if re.search(r'data-r="([^"]*)"', attrs) else ""),
+        "winners": facts.get("당첨 인원", ""),
+    }
+
+
+def src_bapdodi(today: date, fetch_pages: bool) -> list[Rec]:
+    page = http_get("https://event.bapdodi.cloud/", timeout=60)
+    cards = [c for c in bapdodi_cards(page) if c["title"]]
+
+    cache: dict[str, dict] = {}
+    if BAPDODI_CACHE.exists():
+        try:
+            cache = json.loads(BAPDODI_CACHE.read_text("utf-8"))
+        except Exception:  # noqa: BLE001
+            cache = {}
+
+    fresh_after = (datetime.now(KST).date() - timedelta(days=BAPDODI_TTL_DAYS)).isoformat()
+    todo = [c for c in cards
+            if (c["deadline"] or "") >= today.isoformat()
+            and (c["id"] not in cache or not (cache[c["id"]] or {}).get("entry")
+                 or (cache[c["id"]].get("at") or "") < fresh_after)]
+    todo.sort(key=lambda c: c["deadline"] or "9999-12-31")
+    todo = todo[:BAPDODI_ENTRY_CAP]
+
+    def one(c: dict) -> tuple[str, dict | None]:
+        try:
+            time.sleep(0.12)
+            return c["id"], bapdodi_detail(c["id"])
+        except Exception:  # noqa: BLE001 — 한 장 실패는 다음 실행에서 다시
+            return c["id"], None
+
+    if fetch_pages and todo:
+        with ThreadPoolExecutor(max_workers=5) as ex:
+            for eid, info in ex.map(one, todo):
+                if isinstance(info, dict):
+                    cache[eid] = {**info, "at": datetime.now(KST).date().isoformat()}
+        # 오래 보지 않은(이미 지난) 항목은 캐시에서 정리한다
+        cache = {k: v for k, v in cache.items()
+                 if (v.get("deadline") or "") >= today.isoformat()}
+        BAPDODI_CACHE.parent.mkdir(parents=True, exist_ok=True)
+        BAPDODI_CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=0, sort_keys=True), "utf-8")
+
+    out: list[Rec] = []
+    for c in cards:
+        info = cache.get(c["id"]) or {}
+        entry = (info.get("entry") or "").strip()
+        prize = c["prize"] or info.get("prize") or c["summary"]
+        if re.search(r"공식\s*페이지에서\s*확인|공지\s*참고|상세\s*참고", prize):
+            prize = clean_text(c["summary"], 110)
+        w = int(c["winners"]) if (c["winners"] or "").isdigit() else winners_of(info.get("winners", ""))
+        cat = BAPDODI_CAT.get(c["cat"], "other")
+        blob = " ".join([c["title"], prize, c["how"], info.get("how", "")])
+        if cat == "other" and re.search(r"퀴즈", blob):
+            cat = "quiz"
+        elif cat == "other" and re.search(r"설문|만족도", blob):
+            cat = "survey"
+        elif cat == "other" and re.search(r"투표", blob):
+            cat = "vote"
+        platform = detect_platform(entry, c["title"], c["how"] + " " + info.get("how", ""))
+        rec = Rec(
+            source="bapdodi",
+            title=c["title"],
+            entry_url=entry or None,
+            host=c["host"] or info.get("host", ""),
+            category=cat,
+            deadline=c["deadline"] or None,
+            prizes=[{"name": prize, "winners": w}] if prize else [],
+            winners=w,
+            requires=infer_requires(" ".join([c["how"], info.get("how", "")]), platform),
+            source_url=f"https://event.bapdodi.cloud/event/{c['id']}",
+            source_id=c["id"],
+            announced_at=c["announce"] or info.get("announce", ""),
+            note=clean_text(c["how"], 90),
+            platform_hint=platform,
+        )
+        apply_region(rec)
+        out.append(rec)
+    return out
+
+
+# ──────────────────────────────────────────────────────────────
+# 마이이벤트 (www.myevent.kr) — 진행 이벤트 목록 + 상세의 '참여하기'
+# ──────────────────────────────────────────────────────────────
+# 목록(/events?status=active)은 서버가 그려 주고, 상세(/events/{id})의 '참여하기' 버튼이
+# 주최 측 실제 응모 주소다. 상세는 거의 바뀌지 않아 캐시(TTL 3일)에 남긴다.
+# 보험·대출 상담 같은 제휴 광고 글은 경품 응모가 아니라 걸러 낸다.
+MYEVENT_CAT = {"퀴즈": "quiz", "설문": "survey", "댓글": "comment", "팔로우": "follow",
+               "구독": "follow", "공유": "follow", "인증샷": "comment", "사진": "comment",
+               "선착순": "event", "응모": "event", "즉석당첨": "event", "라이브방송": "event",
+               "앱설치": "apptech", "기타": "other"}
+MYEVENT_CAT_ORDER = ["quiz", "survey", "comment", "follow", "trial", "event", "apptech", "vote", "other"]
+MYEVENT_AD_RE = re.compile(r"보험|대출|카드\s*발급|투자\s*상담|펀드|부동산|렌탈|상조|다단계|리딩방")
+MYEVENT_AD_CTX_RE = re.compile(r"상담|점검|가입\s*유도|문의|무료\s*진단|전화\s*완료|신청\s*완료")
+
+
+def myevent_is_ad(*texts: str) -> bool:
+    """제휴 광고 성격(보험·대출 상담 등) 글인지 — 상담·가입을 같이 요구하는 경우만."""
+    blob = " ".join(t for t in texts if t)
+    return bool(MYEVENT_AD_RE.search(blob) and MYEVENT_AD_CTX_RE.search(blob))
+
+
+def myevent_cat(badges: str, title: str) -> str:
+    if re.search(r"배송형|체험단|체험\s*모집|서포터즈|기자단", title):
+        return "trial"
+    cats = {MYEVENT_CAT[b.strip()] for b in re.findall(r"(?:📲|💡|🎁|📷|💬|🔁|✅|🎯)?\s*([가-힣]{2,5})", badges)
+            if b.strip() in MYEVENT_CAT}
+    if re.search(r"퀴즈", f"{badges} {title}"):
+        cats.add("quiz")
+    for c in MYEVENT_CAT_ORDER:
+        if c in cats:
+            return c
+    return "other"
+
+
+def myevent_detail(eid: str) -> dict:
+    """마이이벤트 상세 1장 → 응모 링크·경품·마감·발표일·참여 형태."""
+    h = http_get(f"https://www.myevent.kr/events/{eid}", timeout=25, retries=1)
+    title_m = re.search(r'<h4 class="ev-header__title">(.*?)</h4>', h, re.S)
+    give = re.search(r'ev-header__give-cnt">\s*총 당첨자 수\s*([0-9,]+)', h)
+    host = re.search(r'ev-header__user-host">(.*?)</div>', h, re.S)
+    times = re.findall(r'<time datetime="([0-9-]{10})"', h)
+    ann = re.search(r"당첨자 발표일\s*</div>\s*<div class=\"ev-info__list-value\">\s*([0-9.]+)", h)
+    shapes = re.search(r'ev-info__list-label">\s*응모 형태\s*</div>\s*<div class="ev-info__list-value[^"]*">(.*?)</div>', h, re.S)
+    join = re.search(r'href="([^"]+)"[^>]*class="ev-info__action-btn submit', h)
+    body = ""
+    i = h.find('class="editor-contents"')
+    if i >= 0:
+        body = plain_text(h[i:i + 12000], 1200)
+    prize = ""
+    pm = re.search(r"경품\s*[:：]\s*(.{2,80}?)(?:\.|\s*기간\s*:|\s*\d+\.\d+|$)", body)
+    if pm:
+        prize = clean_text(pm.group(1), 90)
+    prize = re.sub(r"\s*(?:이벤트\s*)?참여하기\s*[:：]?.*$", "", prize)
+    prize = re.sub(r"\s*[🗓📅🗓\ufe0f].*$", "", prize)
+    prize = re.sub(r"\s*https?://.*$", "", prize).strip(" ·,:/-")
+    return {
+        "title": clean_text(title_m.group(1), 160) if title_m else "",
+        "winners": int(give.group(1).replace(",", "")) if give else None,
+        "host": clean_text((host.group(1) if host else "").split("/")[0], 60),
+        "deadline": times[-1] if times else "",
+        "announce": (ann.group(1).replace(".", "-") if ann else ""),
+        "shapes": clean_text(shapes.group(1), 120) if shapes else "",
+        "entry": html.unescape(join.group(1)).strip() if join else "",
+        "prize": prize,
+        "desc": clean_text(body, 200),
+    }
+
+
+def src_myevent(today: date, fetch_pages: bool) -> list[Rec]:
+    items: dict[str, dict] = {}
+    for page_no in range(1, 21):
+        url = "https://www.myevent.kr/events?status=active" + (f"&p={page_no}" if page_no > 1 else "")
+        page = http_get(url, timeout=30)
+        rows = re.findall(r'<li class="item">(.*?)</li>', page, re.S)
+        if not rows:
+            break
+        new = 0
+        for row in rows:
+            m = re.search(r'<a href="/events/([0-9]+)', row)
+            if not m or m.group(1) in items:
+                continue
+            new += 1
+            t = re.search(r'class="str">(.*?)</span>', row, re.S)
+            rng = re.search(r'class="date-range">(.*?)</span>', row, re.S)
+            badges = re.findall(r'class="badge-common[^"]*">(.*?)</span>', row, re.S)
+            items[m.group(1)] = {
+                "id": m.group(1),
+                "title": clean_text(t.group(1), 160) if t else "",
+                "range": clean_text(rng.group(1), 40) if rng else "",
+                "badges": [clean_text(b, 10) for b in badges],
+            }
+        if not new:
+            break
+        time.sleep(0.25)
+
+    cache = detail_cache("myevent") if fetch_pages else {}
+    if fetch_pages and items:
+        cached_details(list(items), cache, myevent_detail, ttl_days=3, workers=4)
+        save_detail_cache("myevent", {k: v for k, v in cache.items()
+                                      if k in items or (v.get("deadline") or "") >= today.isoformat()})
+
+    out: list[Rec] = []
+    for eid, it in items.items():
+        d = cache.get(eid) or {}
+        if "마감" in it["badges"] and not d:
+            continue
+        title = it["title"] or d.get("title", "")
+        if not title:
+            continue
+        badges = " ".join(it["badges"])
+        if myevent_is_ad(title, d.get("desc", ""), d.get("prize", "")):
+            continue
+        deadline, dtime = parse_date(d.get("deadline", "") or (it["range"].split("~")[-1]), today)
+        prize = d.get("prize", "") or ""
+        entry = d.get("entry", "") or ""
+        platform = detect_platform(entry, title, d.get("shapes", ""))
+        rec = Rec(
+            source="myevent",
+            title=title,
+            entry_url=entry or None,
+            host=d.get("host", ""),
+            category=myevent_cat(f"{badges} {d.get('shapes', '')}", title),
+            deadline=deadline,
+            deadline_time=dtime,
+            prizes=[{"name": clean_text(prize, 110), "winners": d.get("winners")}] if prize else [],
+            winners=d.get("winners"),
+            requires=infer_requires(" ".join([d.get("shapes", ""), d.get("desc", "")]), platform),
+            source_url=f"https://www.myevent.kr/events/{eid}",
+            source_id=eid,
+            announced_at=announce_date(d.get("announce", ""), today),
+            note=clean_text(d.get("desc", "") or " ".join(it["badges"]), 120),
+            platform_hint=platform,
+        )
+        apply_region(rec)
+        out.append(rec)
+    return out
+
+
+# ──────────────────────────────────────────────────────────────
+# 오늘체험단 (oneulcheheomdan.netlify.app) — 공개 데이터 파일 data.js
+# ──────────────────────────────────────────────────────────────
+# 사이트가 data.js 한 파일에 window.CLEANPICK = { ... campaigns: [...] } 로 전체 목록을
+# 공개한다(JSON 이 아니라 JS 객체라 작은따옴표·주석을 읽는 파서를 쓴다).
+# 카톡·인스타·선결제 없이 끝나는 무료 배송형 체험단·선착순·설문·온라인 공모전만 싣는다.
+ONUEL_CAT = {"firstcome": "event", "delivery": "trial", "survey": "survey",
+             "contest": "contest", "apptech": "apptech"}
+
+
+def src_oneulcheheomdan(today: date, fetch_pages: bool) -> list[Rec]:
+    js = http_get("https://oneulcheheomdan.netlify.app/data.js", timeout=40)
+    data = js_object_after(js, "window.CLEANPICK")
+    out: list[Rec] = []
+    for e in (data.get("campaigns") or []):
+        if not isinstance(e, dict):
+            continue
+        title = clean_text(e.get("title", ""), 160)
+        entry = (e.get("url") or "").strip()
+        if not title or generic_title(title) or not re.match(r"^https?://", entry):
+            continue
+        cat = ONUEL_CAT.get((e.get("category") or "").strip(), "other")
+        note = clean_text(e.get("note", ""), 200)
+        benefit = clean_text(e.get("benefit", ""), 110)
+        if cat == "survey" and re.search(r"퀴즈", f"{title} {note}"):
+            cat = "quiz"
+        deadline, dtime = parse_date(e.get("deadline", ""), today)
+        if not dtime and e.get("time"):
+            dtime = clean_text(e.get("time"), 10)
+        w = e.get("winners")
+        if not isinstance(w, int):
+            w = winners_of(benefit)
+        platform = detect_platform(entry, title, f"{e.get('platform') or ''} {note}")
+        req = infer_requires(f"{e.get('platform') or ''} {note}", platform)
+        if re.search(r"인증\s*(요구)?가?\s*없|팔로우\s*없|SNS\s*인증\s*없|카톡X", " ".join([note, " ".join(e.get("tags") or [])])):
+            req["sns"] = req["sns"] and not re.search(r"인증\s*(요구)?가?\s*없|SNS\s*인증\s*없", note)
+        if re.search(r"선결제\s*없|결제\s*없|무료", " ".join([note, " ".join(e.get("tags") or [])])):
+            req["purchase"] = False
+        rec = Rec(
+            source="oneulcheheomdan",
+            title=title,
+            entry_url=entry,
+            host=clean_text(e.get("host", ""), 60),
+            category=cat,
+            deadline=deadline,
+            deadline_time=dtime,
+            prizes=[{"name": benefit, "winners": w}] if benefit else [],
+            winners=w,
+            requires=req,
+            eligibility=clean_text(" ".join(e.get("tags") or []), 60),
+            source_url="https://oneulcheheomdan.netlify.app/",
+            source_id=str(e.get("id", "")) or (url_key(entry) or entry),
+            added_at=e.get("addedAt") or None,
+            announced_at=announce_date(e.get("announce", ""), today),
+            note=note[:120],
+            platform_hint=platform,
+            trial_type="배송형" if cat == "trial" else "",
+        )
+        apply_region(rec)
+        out.append(rec)
+    return out
+
+
 SOURCE_FUNCS = {
     "ddalkak": src_ddalkak,
     "hanpun": src_hanpun,
@@ -2717,6 +3314,11 @@ SOURCE_FUNCS = {
     "thinkcontest": src_thinkcontest,
     "contestkorea": src_contestkorea,
     "allcon": src_allcon,
+    "eungcheon": src_eungcheon,
+    "joopjoop": src_joopjoop,
+    "bapdodi": src_bapdodi,
+    "myevent": src_myevent,
+    "oneulcheheomdan": src_oneulcheheomdan,
 }
 
 

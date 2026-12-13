@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>경품 레이더 · 오늘 응모할 수 있는 경품</title>
-<meta name="description" content="짤짤보드·이벤트로·프리티켓·쌀먹냥·줍줍노트·모아픽·딸깍·한푼줍줍·오늘역대가·리워드랭크와 세이뷰·디너의여왕의 체험단, 위비티·씽굿·콘테스트코리아·올콘의 공모전을 하루 여러 번 자동으로 모아, 중복은 하나로 합치고 마감 임박순으로 보여 줍니다. 응모처·조건에 더해 체험단 지역(경남·진주 등) 필터까지." />
+<meta name="description" content="여러 경품 사이트를 하루 여러 번 자동으로 모아 중복은 하나로 합치고 마감 임박순으로 보여 주는 개인용 경품 응모 레이더. 응모처·조건에 더해 체험단 지역(경남·진주 등) 필터까지." />
 <meta name="theme-color" content="#17130f" />
 <meta name="color-scheme" content="light" />
 <script>
@@ -100,7 +100,7 @@
     <div class="hero-glow" aria-hidden="true"></div>
     <p class="hero-kicker"><span class="dot" aria-hidden="true"></span>오늘 <b id="heroDate">—</b> 기준</p>
     <h1 id="heroTitle">여러 사이트를 뒤지지 않아도<br /><span class="accent">응모할 경품</span>은 여기 다 있습니다</h1>
-    <p class="hero-sub">짤짤보드·이벤트로·프리티켓·쌀먹냥·줍줍노트·모아픽·딸깍·한푼줍줍·오늘역대가·리워드랭크와 세이뷰·디너의여왕의 체험단, 위비티·씽굿·콘테스트코리아·올콘의 공모전까지 하루 다섯 번 자동으로 훑어, 같은 이벤트는 하나로 합쳐 정리합니다. 마감이 가까운 순서로 보고, 응모처와 조건을 확인한 뒤 버튼 한 번으로 바로 응모하세요.</p>
+    <p class="hero-sub">무료 경품·체험단·공모전을 하루 다섯 번 자동으로 훑어, 같은 이벤트는 하나로 합쳐 정리합니다. 마감이 가까운 순서로 보고, 응모처와 조건을 확인한 뒤 버튼 한 번으로 바로 응모하세요.</p>
 
     <dl class="stats">
       <div class="stat stat-hot">
@@ -120,6 +120,8 @@
         <dd><b id="statFree">—</b><span>건</span></dd>
       </div>
     </dl>
+
+    <p class="visitors" id="visitLine" hidden aria-live="polite"></p>
 
     <div class="mysum" id="mySum" hidden>
       <span class="mysum-ico" aria-hidden="true">📋</span>
@@ -160,7 +162,7 @@
     </nav>
 
     <div id="paneAll" role="tabpanel" aria-labelledby="tabAll">
-    <p class="srcline" id="srcLine" aria-live="polite"></p>
+    <p class="srcline" id="srcLine" aria-live="polite" hidden></p>
 
     <div class="controls">
       <div class="search">

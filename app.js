@@ -135,7 +135,7 @@
     new: (a, b) => String(b.addedAt || "").localeCompare(String(a.addedAt || "")) || a._dday - b._dday,
   };
 
-  const haystack = (ev) => `${ev.title} ${ev.prize} ${ev.host} ${ev.platformLabel} ${ev.categoryLabel} ${ev.region || ""} ${ev.subregion || ""} ${ev.trialType || ""} ${(ev.tags || []).join(" ")} ${(ev.sourceNames || []).join(" ")}`.toLowerCase();
+  const haystack = (ev) => `${ev.title} ${ev.prize} ${ev.host} ${ev.platformLabel} ${ev.categoryLabel} ${ev.region || ""} ${ev.subregion || ""} ${ev.trialType || ""} ${(ev.tags || []).join(" ")}`.toLowerCase();
   function matchesQuery(ev, q) {
     if (!q) return true;
     const hay = haystack(ev);
@@ -191,7 +191,7 @@
     if (isNew) badges.push(`<span class="badge new">NEW</span>`);
     if (ev.agentForbidden) badges.push(`<span class="badge warn" title="주최 측이 자동 응모를 금지한 이벤트">자동응모 금지</span>`);
 
-    const srcs = (ev.sourceNames || []).map((s) => `<span class="src">${esc(s)}</span>`).join("");
+    // 출처(어디서 모았는지)는 화면에 드러내지 않는다 — 데이터에는 남지만 카드에는 표시하지 않음
 
     return `<li class="${cls.join(" ")}" style="animation-delay:${Math.min(idx, 9) * 22}ms" data-id="${esc(ev.id)}">
       <div class="card-top">${badges.join("")}</div>
@@ -218,7 +218,6 @@
           </a>
         </div>
       </div>
-      <p class="card-srcs">${srcs}</p>
     </li>`;
   }
 
@@ -398,6 +397,7 @@
   }
 
   async function boot() {
+    paintVisitors();  // 목록 로딩과 별개로 방문자 수는 먼저 그린다
     try {
       const [res, bot, mine] = await Promise.all([
         fetch("./events.json", { cache: "no-cache" }),
@@ -439,6 +439,7 @@
       $("#updated").textContent = `${genTxt} 자동 수집`;
 
       renderSrcLine(data);
+      paintVisitors();
       updateCounts();
       paintMySummary();
       render();
@@ -452,14 +453,95 @@
   }
 
   function renderSrcLine(data) {
-    const srcs = (data.sources || []).filter((s) => s.ok && s.count > 0);
-    if (!srcs.length) return;
-    const names = srcs.map((s) => `<b>${esc(s.name)}</b> ${s.count}`).join(" · ");
-    const dup = data.dropped && data.dropped.dupMerged;
-    $("#srcLine").innerHTML =
-      `출처 ${names}` +
-      (dup ? ` · 같은 이벤트 <b>${dup}</b>건은 하나로 합쳤습니다` : "") +
-      ` · 하루 다섯 번 자동 갱신`;
+    /* 출처(어디서 모았는지)는 화면에 드러내지 않는다. 수집 상태는 데이터에만 남긴다. */
+    const el = $("#srcLine");
+    if (el) {
+      el.textContent = "";
+      el.hidden = true;
+    }
+  }
+
+  /* ── 방문자 수 ────────────────────────────────────────────────────────
+     Abacus(https://abacus.jasoncameron.dev) — 무료·무인증 카운터.
+     · KST 기준 오늘 키(day-YYYYMMDD)와 누적 키(total) 두 개만 쓴다.
+     · 하루에 한 번만 /hit 하고, 같은 날 다시 열면 /get 만 불러 중복 집계를 막는다.
+     · localhost·127.0.0.1 미리보기에서는 /hit 없이 /get 만 쓴다.
+     · 404(아직 0명)는 0으로, 4초 타임아웃이면 직전에 받은 값을 보여 준다. */
+  const VISIT_API = "https://abacus.jasoncameron.dev";
+  const VISIT_NS = "yougyeom0-giveaway-radar-v1";
+  const VISIT_DAY_KEY = "radar.visit.day";
+  const VISIT_TOTAL_KEY = "radar.visit.total";
+  const VISIT_LAST_KEY = "radar.visit.last";
+
+  function kstDay(dateObj) {
+    const d = dateObj || new Date();
+    const k = new Date(d.getTime() + 9 * 3600000);
+    return `${k.getUTCFullYear()}${pad(k.getUTCMonth() + 1)}${pad(k.getUTCDate())}`;
+  }
+
+  async function abacusValue(path) {
+    const ctl = new AbortController();
+    const timer = setTimeout(() => ctl.abort(), 4000);
+    try {
+      const res = await fetch(`${VISIT_API}/${path}`, { signal: ctl.signal, cache: "no-store" });
+      if (res.status === 404) return 0;
+      if (!res.ok) return null;
+      const data = await res.json();
+      const n = Number(data && data.value);
+      return Number.isFinite(n) ? n : null;
+    } catch (e) {
+      return null;
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  async function paintVisitors() {
+    const el = $("#visitLine");
+    if (!el) return;
+    const local = /^(localhost|127\.0\.0\.1|\[?::1\]?)$/.test(location.hostname);
+    const day = kstDay();
+    let firstDay = true;
+    let firstTotal = true;
+    let cached = null;
+    try {
+      firstDay = localStorage.getItem(VISIT_DAY_KEY) !== day;
+      firstTotal = !localStorage.getItem(VISIT_TOTAL_KEY);
+      cached = JSON.parse(localStorage.getItem(VISIT_LAST_KEY) || "null");
+    } catch (e) {
+      /* 저장소가 막혀도 /get 으로만 보여 준다 */
+    }
+    const dayPath = `${!local && firstDay ? "hit" : "get"}/${VISIT_NS}/day-${day}`;
+    const totalPath = `${!local && firstTotal ? "hit" : "get"}/${VISIT_NS}/total`;
+    const [dayN, totalN] = await Promise.all([abacusValue(dayPath), abacusValue(totalPath)]);
+
+    try {
+      if (!local && firstDay) localStorage.setItem(VISIT_DAY_KEY, day);
+      if (!local && firstTotal) localStorage.setItem(VISIT_TOTAL_KEY, "1");
+    } catch (e) {
+      /* 무시 */
+    }
+
+    if (dayN === null && totalN === null) {
+      // 응답이 없으면 조용히 숨긴다(직전에 받은 값이 있으면 그것만 보여 준다)
+      if (cached && cached.day === day && Number.isFinite(cached.total)) {
+        el.innerHTML = `오늘 방문 <b>${Number(cached.dayN || 0).toLocaleString()}</b>명 · 누적 <b>${cached.total.toLocaleString()}</b>명`;
+        el.hidden = false;
+      } else {
+        el.hidden = true;
+      }
+      return;
+    }
+
+    const shownDay = dayN === null ? (cached && cached.day === day ? cached.dayN : 0) : dayN;
+    const shownTotal = totalN === null ? (cached ? cached.total : 0) : totalN;
+    el.innerHTML = `오늘 방문 <b>${Number(shownDay || 0).toLocaleString()}</b>명 · 누적 <b>${Number(shownTotal || 0).toLocaleString()}</b>명`;
+    el.hidden = false;
+    try {
+      localStorage.setItem(VISIT_LAST_KEY, JSON.stringify({ day: day, dayN: shownDay, total: shownTotal }));
+    } catch (e) {
+      /* 무시 */
+    }
   }
 
   boot();

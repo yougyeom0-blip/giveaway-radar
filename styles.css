@@ -499,12 +499,18 @@ body {
   .fgroup .sort select { width: 100%; }
 }
 
-/* 출처 안내줄 */
+/* 출처 안내줄 — 화면에는 드러내지 않는다 */
 .srcline {
-  margin: 10px 2px 0; font-size: 11.5px; color: var(--ink-3);
-  line-height: 1.6;
+  display: none;
 }
 .srcline b { color: var(--ink-2); font-weight: 700; }
+
+/* 방문자 수 */
+.visitors {
+  margin: 14px 2px 0; font-size: 12px; font-weight: 600;
+  color: rgba(255, 255, 255, .62); letter-spacing: -0.01em;
+}
+.visitors b { color: #ffd9b8; font-weight: 800; font-variant-numeric: tabular-nums; }
 
 /* 내 응모 요약 */
 .mysum {
@@ -550,7 +556,7 @@ body {
   display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden;
 }
 .card-srcs {
-  margin: 9px 0 0; display: flex; flex-wrap: wrap; gap: 4px;
+  display: none;
 }
 .card-srcs .src {
   font-size: 10px; font-weight: 700; letter-spacing: -0.01em;
