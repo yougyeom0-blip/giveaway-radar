@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T16:54:10+09:00",
+ "generatedAt": "2026-12-13T16:55:07+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 421",
- "count": 426,
+ "count": 427,
  "summary": {
-  "total": 426,
+  "total": 427,
   "won": 0,
   "lost": 0,
-  "wait": 426,
+  "wait": 427,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -648,7 +648,8 @@
   "url:dinnerqueen.net/taste/1693851": 1,
   "url:dinnerqueen.net/taste/1670257": 1,
   "url:dinnerqueen.net/taste/1688582": 1,
-  "url:dinnerqueen.net/taste/1670264": 1
+  "url:dinnerqueen.net/taste/1670264": 1,
+  "url:dinnerqueen.net/taste/1693786": 1
  },
  "entries": [
   {
@@ -7764,6 +7765,22 @@
     "url:dinnerqueen.net/taste/1670264"
    ],
    "no": 426
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "체험단(디너의여왕)",
+   "title": "[오늘의 곡물] 서리태 0차(블로그)",
+   "prize": "서리태 1kg·10명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1693786",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "블로그 배송형(무료). 약관 모두 동의 후 블로그 아이디로 신청 → 신청 완료(rel=success) 확인, 신청자 343→344.",
+   "keys": [
+    "url:dinnerqueen.net/taste/1693786"
+   ],
+   "no": 427
   }
  ]
 }
