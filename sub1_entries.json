@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T16:43:24+09:00",
+ "generatedAt": "2026-12-13T16:44:05+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 409,
+ "count": 410,
  "summary": {
-  "total": 409,
+  "total": 410,
   "won": 0,
   "lost": 0,
-  "wait": 409,
+  "wait": 410,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -626,7 +626,8 @@
   "url:dinnerqueen.net/taste/1684977": 1,
   "url:dinnerqueen.net/taste/1684967": 1,
   "url:dinnerqueen.net/taste/1662653": 1,
-  "url:dinnerqueen.net/taste/1685605": 1
+  "url:dinnerqueen.net/taste/1685605": 1,
+  "url:dinnerqueen.net/taste/1685546": 1
  },
  "entries": [
   {
@@ -7465,6 +7466,22 @@
     "url:dinnerqueen.net/taste/1685605"
    ],
    "no": 409
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "체험단(디너의여왕)",
+   "title": "[릴스][페렐로코리아] 엑스트라버진 올리브오일 16차",
+   "prize": "페렐로 올리브 350g+엑스트라버진 올리브오일 250ml+칠링백(고달/만자닐라 랜덤)·10명",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1685546",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "인스타 릴스 배송형(무료). 약관 모두 동의 후 인스타 아이디로 신청 → \"체험단 신청이 완료되었어요!\" 확인, 신청자 178→179.",
+   "keys": [
+    "url:dinnerqueen.net/taste/1685546"
+   ],
+   "no": 410
   }
  ]
 }
