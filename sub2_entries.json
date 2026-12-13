@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-13T10:40:00+09:00",
+ "generatedAt": "2026-12-13T14:40:00+09:00",
  "today": "2026-12-13",
  "source": "서브폰 2 장부",
- "count": 497,
+ "count": 509,
  "summary": {
-  "total": 477,
+  "total": 489,
   "won": 0,
   "lost": 0,
-  "wait": 477,
-  "withAnnounce": 285,
+  "wait": 489,
+  "withAnnounce": 297,
   "announcePassed": 0
  },
  "byKey": {
@@ -1182,7 +1182,31 @@
   "insta:DgZ-5CWyVpI": 496,
   "title:더스크베리출시초성퀴즈이벤트": 496,
   "insta:Dgo1ziQD6aj": 497,
-  "title:2026울산광역시의회sns여러분들의의견을들려주세요": 497
+  "title:2026울산광역시의회sns여러분들의의견을들려주세요": 497,
+  "insta:DgrauEcCHwb": 498,
+  "title:야구장그라운드에들어가는꿀팁공개": 498,
+  "insta:Dguh0tjz9hF": 499,
+  "title:매일유업매일두유고단백댓글": 499,
+  "insta:DgrDdySkm-J": 500,
+  "title:활력증진4행시이벤트": 500,
+  "insta:Dgr04QJCaCa": 501,
+  "title:대학생갓기들독기모드on영챌린지발표후밸겜": 501,
+  "insta:DgZSTUBCiNn": 502,
+  "title:퍼플투게더": 502,
+  "insta:Dgrivp3kcDq": 503,
+  "title:빙판길에서넘어졌다면골절증상대처법": 503,
+  "insta:DgWU4NZR9h2": 504,
+  "title:극소수신메뉴출시기념이벤트": 504,
+  "insta:DgoM68mjkM_": 505,
+  "title:연말선물이벤트": 505,
+  "insta:DggW5ZZB-E-": 506,
+  "title:크레욜라와함께하는우리집크리스마스": 506,
+  "insta:Dgd7UEBATkZ": 507,
+  "title:크리스마스에찾아온달콤한깜짝선물": 507,
+  "insta:Dggc2dOTc3O": 508,
+  "title:new모짜렐라큐브블럭출시기념댓글event": 508,
+  "insta:DgrhlNdm97m": 509,
+  "title:stellahoneycombembo": 509
  },
  "entries": [
   {
@@ -9827,6 +9851,210 @@
     "gform:1FAIpQLSfV1haRempnoo3J0KoejDvK6Tm0IzgmSLI4WcF9olbKWJr_ww",
     "insta:Dgo1ziQD6aj",
     "title:2026울산광역시의회sns여러분들의의견을들려주세요"
+   ]
+  },
+  {
+   "no": 498,
+   "appliedAt": "2026-12-13",
+   "title": "야구장 그라운드에 들어가는 꿀팁 공개!",
+   "prize": "롯데 모바일교환권 5만 원 (5명), GS25 모바일 상품권 1만 원 (30명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgrauEcCHwb/",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "좋아요+‘초대드림 오면 누구와 왜 가고 싶은지’ 댓글 게시 확인(게시 후 입력창 비움·댓글 수 증가). @kt.corp 기존 팔로잉(추가 클릭 없음)",
+   "keys": [
+    "insta:DgrauEcCHwb",
+    "title:야구장그라운드에들어가는꿀팁공개"
+   ]
+  },
+  {
+   "no": 499,
+   "appliedAt": "2026-12-13",
+   "title": "매일유업 매일두유 고단백 댓글",
+   "prize": "매일두유 고단백 (경품 공지 참고)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dguh0tjz9hF/",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "좋아요+'매일 아침 매일두유로 만나겠다'는 약속 댓글 게시 확인(댓글 1894→1895). @freshmaeil 기존 팔로잉(추가 클릭 없음)",
+   "keys": [
+    "insta:Dguh0tjz9hF",
+    "title:매일유업매일두유고단백댓글"
+   ]
+  },
+  {
+   "no": 500,
+   "appliedAt": "2026-12-13",
+   "title": "‘활력증진’ 4행시 이벤트",
+   "prize": "우수상(1명): 안경희 개미집 밀키트 2인분 2개 랜덤 추첨(15명): 자갈치오지매 튀기지 않고 구운 김스낵 김과자 현미 2개",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgrDdySkm-J/",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "신규 팔로우+좋아요+‘활력증진’ 4행시 댓글 게시 확인(댓글 645→646)",
+   "keys": [
+    "insta:DgrDdySkm-J",
+    "title:활력증진4행시이벤트"
+   ]
+  },
+  {
+   "no": 501,
+   "appliedAt": "2026-12-13",
+   "title": "대학생 갓기들 독기 모드 on 영챌린지 발표 후 밸겜",
+   "prize": "올리브영 상품권 3만원권 (15명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgr04QJCaCa/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "좋아요+'인턴십 vs 1,000만 원' 중 B를 고른 이유 댓글 게시 확인(댓글 568→569). 팔로우 요건 없음",
+   "keys": [
+    "insta:Dgr04QJCaCa",
+    "title:대학생갓기들독기모드on영챌린지발표후밸겜"
+   ]
+  },
+  {
+   "no": 502,
+   "appliedAt": "2026-12-13",
+   "title": "퍼플투게더",
+   "prize": "Light Up Purple 미니 조명과 맛있는우유GT 락토프리 저지방(24입) 1박스 (20명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgZSTUBCiNn/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "기존 팔로잉+좋아요+OX 정답(O)·응원 댓글 게시 확인(댓글 735→736)",
+   "keys": [
+    "insta:DgZSTUBCiNn",
+    "title:퍼플투게더"
+   ]
+  },
+  {
+   "no": 503,
+   "appliedAt": "2026-12-13",
+   "title": "빙판길에서 넘어졌다면? 골절 증상·대처법",
+   "prize": "투썸플레이스 아박 R 홀케이크 (10명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgrivp3kcDq/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "기존 팔로잉+좋아요+정답((무)AXA 간편상해보험) 댓글 게시 확인(댓글 974→975)",
+   "keys": [
+    "insta:Dgrivp3kcDq",
+    "title:빙판길에서넘어졌다면골절증상대처법"
+   ]
+  },
+  {
+   "no": 504,
+   "appliedAt": "2026-12-13",
+   "title": "극소수 신메뉴 출시 기념 이벤트",
+   "prize": "순살 닭볶음탕 3팩 무료 증정 (총 10명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgWU4NZR9h2/",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "신규 팔로우+좋아요+제품명 포함 기대평 댓글 게시 확인(댓글 1196→1197)",
+   "keys": [
+    "insta:DgWU4NZR9h2",
+    "title:극소수신메뉴출시기념이벤트"
+   ]
+  },
+  {
+   "no": 505,
+   "appliedAt": "2026-12-13",
+   "title": "연말 선물 이벤트",
+   "prize": "5인을 선정하여 오 드 퍼퓸 1종+솔리드 퍼퓸 1종(랜덤)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgoM68mjkM_/",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "신규 팔로우+좋아요+2027년 소망 댓글 게시 확인(댓글 848→849)",
+   "keys": [
+    "insta:DgoM68mjkM_",
+    "title:연말선물이벤트"
+   ]
+  },
+  {
+   "no": 506,
+   "appliedAt": "2026-12-13",
+   "title": "크레욜라와 함께하는 우리 집 크리스마스",
+   "prize": "크레욜라 윈도우 마커 8색(5명), 크레욜라 라이트업 산타(5명), 스타벅스 카페 아메리카노(5명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DggW5ZZB-E-/",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "신규 팔로우+좋아요+3번(라이트업 산타) 선택 댓글 게시 확인(댓글 650→651)",
+   "keys": [
+    "insta:DggW5ZZB-E-",
+    "title:크레욜라와함께하는우리집크리스마스"
+   ]
+  },
+  {
+   "no": 507,
+   "appliedAt": "2026-12-13",
+   "title": "크리스마스에 찾아온 달콤한 깜짝 선물",
+   "prize": "본마망 미니 기프트 세트 + 특별 한정판 선물 (2명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgd7UEBATkZ/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "신규 팔로우+좋아요+선물하고 싶은 사람 댓글 게시 확인(댓글 969→970)",
+   "keys": [
+    "insta:Dgd7UEBATkZ",
+    "title:크리스마스에찾아온달콤한깜짝선물"
+   ]
+  },
+  {
+   "no": 508,
+   "appliedAt": "2026-12-13",
+   "title": "NEW! 모짜렐라 큐브 블럭 출시 기념 댓글 EVENT",
+   "prize": "추첨을 통해 총 3명에게 신제품 모짜렐라 큐브 블럭 증정",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dggc2dOTc3O/",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "신규 팔로우+좋아요+모짜렐라 큐브 기대평 댓글 게시 확인(댓글 195→196)",
+   "keys": [
+    "insta:Dggc2dOTc3O",
+    "title:new모짜렐라큐브블럭출시기념댓글event"
+   ]
+  },
+  {
+   "no": 509,
+   "appliedAt": "2026-12-13",
+   "title": "Stella Honeycomb Embo",
+   "prize": "네이버페이 1만원권 (10명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgrhlNdm97m/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "신규 팔로우+좋아요+정답(육각형) 댓글 게시 확인(댓글 897→898)",
+   "keys": [
+    "insta:DgrhlNdm97m",
+    "title:stellahoneycombembo"
    ]
   }
  ]
