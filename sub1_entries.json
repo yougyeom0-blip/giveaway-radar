@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T17:08:29+09:00",
+ "generatedAt": "2026-12-13T17:09:20+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 441",
- "count": 444,
+ "count": 445,
  "summary": {
-  "total": 444,
+  "total": 445,
   "won": 0,
   "lost": 0,
-  "wait": 444,
+  "wait": 445,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -758,7 +758,8 @@
   "url:form.naver.com/response/6MB7mpzIoHn": 443,
   "url:dinnerqueen.net/taste/1684372": 1,
   "url:dinnerqueen.net/taste/1691177": 1,
-  "url:dinnerqueen.net/taste/1691176": 1
+  "url:dinnerqueen.net/taste/1691176": 1,
+  "url:dinnerqueen.net/taste/1691181": 1
  },
  "entries": [
   {
@@ -8170,6 +8171,22 @@
     "url:dinnerqueen.net/taste/1691176"
    ],
    "no": 446
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "체험단(디너의여왕)",
+   "title": "[허니루틴] 허니루틴 데일리 스틱 30포 1박스 8차(블로그)",
+   "prize": "허니루틴 데일리 스틱 30포 1박스·1명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1691181",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "블로그 배송형(무료). 약관 모두 동의 후 블로그 아이디로 신청 → \"체험단 신청이 완료되었어요!\" 확인, 신청자 333→334.",
+   "keys": [
+    "url:dinnerqueen.net/taste/1691181"
+   ],
+   "no": 447
   }
  ]
 }
