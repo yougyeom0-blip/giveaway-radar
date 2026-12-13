@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T16:38:34+09:00",
+ "generatedAt": "2026-12-13T16:39:38+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 404,
+ "count": 405,
  "summary": {
-  "total": 404,
+  "total": 405,
   "won": 0,
   "lost": 0,
-  "wait": 404,
+  "wait": 405,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -621,7 +621,8 @@
   "url:www.youtube.com/watch?v=oQboTqwNVqg": 401,
   "url:youtube.com/post/UgkxH8jg4qJD4o8bc-yW-ccsKBHBD3r5EbXt": 403,
   "url:www.youtube.com/post/UgkxH8jg4qJD4o8bc-yW-ccsKBHBD3r5EbXt": 403,
-  "url:dinnerqueen.net/taste/1684906": 1
+  "url:dinnerqueen.net/taste/1684906": 1,
+  "url:dinnerqueen.net/taste/1684979": 1
  },
  "entries": [
   {
@@ -7380,6 +7381,22 @@
     "url:dinnerqueen.net/taste/1684906"
    ],
    "no": 404
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "체험단(디너의여왕)",
+   "title": "[릴스][입소문장터] 프로틴콩+프로틴콩 바나나맛 6차",
+   "prize": "프로틴콩100(110g×6)＋바나나맛(110g×3) 2만5,800원 상당·10명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1684979",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "인스타 릴스 배송형(무료). 약관 모두 동의 후 인스타 아이디로 신청 → \"체험단 신청이 완료되었어요!\" 확인, 신청자 132→133.",
+   "keys": [
+    "url:dinnerqueen.net/taste/1684979"
+   ],
+   "no": 405
   }
  ]
 }
