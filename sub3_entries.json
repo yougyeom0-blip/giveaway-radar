@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-13T11:36:02+09:00",
+ "generatedAt": "2026-12-13T12:35:00+09:00",
  "today": "2026-12-13",
  "source": "서브폰 3 장부",
- "count": 216,
+ "count": 221,
  "summary": {
-  "total": 216,
+  "total": 221,
   "won": 0,
   "lost": 0,
-  "wait": 216,
-  "withAnnounce": 118,
-  "announcePassed": 0
+  "wait": 221,
+  "withAnnounce": 121,
+  "announcePassed": 1
  },
  "byKey": {
   "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366": {
@@ -4382,6 +4382,91 @@
     "title:[youmji 염지] 염지 X 리오셀라 기대평 이벤트"
    ],
    "no": 217
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "네이버폼",
+   "title": "2026 소통채널 만족도 조사(국무총리실)",
+   "prize": "네이버페이 포인트 1만원×550명",
+   "deadline": "2026-12-14",
+   "deadlineTime": "00:00",
+   "url": "https://form.naver.com/response/AOMyFsxvyFC",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "10페이지 설문 제출('답변이 제출되었습니다') 확인. 로그인 없이 열림. 이용경험 문항은 최소 선택(홈페이지 방문·나머지 방문하지 않음). sub2 선행(이름 다름)",
+   "keys": [
+    "naverform:AOMyFsxvyFC",
+    "title:2026 소통채널 만족도 조사"
+   ],
+   "no": 218
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "구글폼",
+   "title": "서울역사편찬원 투표 이벤트 <서울사료총서, 최애 도서 찾기!>",
+   "prize": "고양이 샤쉐 50명(폼 안내)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://forms.gle/aCybAv8jn5D94Zos7",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "제5권 국역 북한지 선택, '참여해주셔서 감사합니다' 확인. 발표 12-14. sub1·sub2 선행(이름 다름)",
+   "keys": [
+    "gshort:aCybAv8jn5D94Zos7",
+    "title:서울사료총서 최애 도서 찾기"
+   ],
+   "no": 219
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "구글폼",
+   "title": "2026 안성시 SNS 만족도 조사 이벤트",
+   "prize": "메가커피 아이스 아메리카노×100명 추첨",
+   "deadline": "2026-12-14",
+   "deadlineTime": "24:00",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc_EVUUFb5pUhrKFkz6pKbv0g1Dg4h7_xz_7MHA2tVs5-0TJA/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "'응답이 기록되었습니다' 확인. 당첨 12-16 개별 연락. sub1·sub2 선행(이름 다름)",
+   "keys": [
+    "gform:1FAIpQLSc_EVUUFb5pUhrKFkz6pKbv0g1Dg4h7_xz_7MHA2tVs5-0TJA",
+    "title:2026 안성시 SNS 만족도 조사 이벤트"
+   ],
+   "no": 220
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "구글폼",
+   "title": "2026년 한국국제문화교류진흥원(KOFICE) 홈페이지 이용자 만족도 조사",
+   "prize": "배달의민족 모바일상품권 1만원×10명",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeHh5yNCw_xxuiw2MmbQ1ATjAsjLOcsoMd_7tWxmbJVgi9FXg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "4페이지 설문 제출('응답이 기록되었습니다') 확인. sub2 선행(이름 다름)",
+   "keys": [
+    "gform:1FAIpQLSeHh5yNCw_xxuiw2MmbQ1ATjAsjLOcsoMd_7tWxmbJVgi9FXg",
+    "title:KOFICE 홈페이지 이용자 만족도 조사"
+   ],
+   "no": 221
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "자체사이트",
+   "title": "울산광역시교육청 학생 밴드 콘서트 응원 댓글 이벤트",
+   "prize": "롯데리아 세트20·올리브영5천40·GS25 3천50·메가커피110 (총 220명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:30",
+   "url": "https://eventworld.co.kr/ulsan_edu_concert",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "유튜브 울산광역시교육청 채널 구독(공시혁) + 영상에 응원 댓글 게시 확인 + 응모 폼 제출('성공적으로 등록 완료되었습니다'). 발표 12-22 개별 통보",
+   "keys": [
+    "url:https://eventworld.co.kr/ulsan_edu_concert",
+    "title:울산광역시교육청 학생 밴드 콘서트 응원 댓글 이벤트"
+   ],
+   "no": 222
   }
  ]
 }
