@@ -912,6 +912,8 @@ def generic_title(title: str) -> bool:
         "EVENT", "이벤트", "알림", "공지", "광고", "협찬광고", "체험단", "서포터즈", "SNS",
     }
 
+
+def clean_prize(raw: str) -> str:
     """목록에서 긁혀 온 경품 문구 정리 — 페이지 꼬리글 같은 잡음은 버린다."""
     s = tidy_prize(clean_text(raw, 110)).strip("… .·")
     if not s:
@@ -3798,6 +3800,9 @@ def main() -> None:
             dropped_no_entry += 1
             continue
         if not merged["deadline"] and not args.all:
+            continue
+        if generic_title(merged["title"]):  # 제목이 'EVENT'·'알림' 뿐인 카드는 내용이 없다
+            dropped_notice += 1
             continue
         if is_non_giveaway(merged):
             dropped_notice += 1
