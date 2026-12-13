@@ -2,12 +2,12 @@
  "generatedAt": "2026-12-13T17:22:56+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 441",
- "count": 454,
+ "count": 463,
  "summary": {
-  "total": 454,
+  "total": 463,
   "won": 0,
   "lost": 0,
-  "wait": 454,
+  "wait": 463,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -8354,6 +8354,141 @@
     "title:교원라이프 초성퀴즈"
    ],
    "no": 456
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "네이버폼",
+   "title": "구미시의회 SNS 구독자 확대 이벤트(2차)",
+   "prize": "모바일 커피 상품권 1만 원권 (100명)",
+   "deadline": "2026-12-13",
+   "url": "https://form.naver.com/response/26GNQkNz6xO",
+   "result": "대기",
+   "note": "인스타 @jamesgyeom 구미시의회 팔로우·좋아요·정답('내일') 댓글 후 팔로우/댓글 인증샷 2장 폼 제출 → '답변이 제출되었습니다'",
+   "keys": [
+    "url:form.naver.com/response/26GNQkNz6xO",
+    "title:구미시의회 SNS 구독자 확대 2차"
+   ],
+   "no": 457
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "네이버폼",
+   "title": "아산시설관리공단 이웃집 아시공 연말 이벤트",
+   "prize": "모바일 상품권 5,000원권 (100명)",
+   "deadline": "2026-12-13",
+   "url": "https://form.naver.com/response/GZz27ksnICp",
+   "result": "대기",
+   "note": "네이버 블로그 asanfmc2015 이웃추가 후 퀴즈(창립 2014년·생활폐기물 170톤/일×1기)와 블로그 주소 제출 → 제출 완료",
+   "keys": [
+    "url:form.naver.com/response/GZz27ksnICp",
+    "title:아산시설관리공단 이웃집 아시공"
+   ],
+   "no": 458
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "네이버폼",
+   "title": "2028 인천 유치 응원 퀴즈 이벤트",
+   "prize": "BBQ 황금올리브치킨 외 110명",
+   "deadline": "2026-12-20",
+   "url": "https://form.naver.com/response/K4liT8zzC51",
+   "result": "대기",
+   "note": "인천교통공사ITC 유튜브 구독 인증 캡처 + 정답 'G20 정상회의' 제출 → '답변이 제출되었습니다'",
+   "keys": [
+    "url:form.naver.com/response/K4liT8zzC51",
+    "title:2028 인천 유치 응원 퀴즈"
+   ],
+   "no": 459
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "네이버폼",
+   "title": "2026 경기 여성창업플랫폼 꿈마루 홈페이지 검색 인증 이벤트",
+   "prize": "커피 상품권 (100명)",
+   "deadline": "2026-12-16",
+   "url": "https://form.naver.com/response/5oROd2VhVs3",
+   "result": "대기",
+   "note": "네이버에서 '꿈마루' 검색한 화면 캡처 첨부 제출 → '답변이 제출되었습니다'",
+   "keys": [
+    "url:form.naver.com/response/5oROd2VhVs3",
+    "title:꿈마루 홈페이지 검색 인증"
+   ],
+   "no": 460
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "충청남도의회 \"조례있슈\" 댓글 이벤트",
+   "prize": "풀리오 마사지기·알로코리아 손난로·이디야 (68명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=7rhzxtwTXs4",
+   "result": "대기",
+   "note": "허니팁(@허니팁들) 구독·좋아요·조례 감상 댓글 게시(0초 확인)",
+   "keys": [
+    "url:youtube.com/watch?v=7rhzxtwTXs4",
+    "title:충청남도의회 조례있슈 댓글 이벤트"
+   ],
+   "no": 461
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "젠스파크 흥신소 EP.3 댓글 이벤트",
+   "prize": "젠스파크 2,000 크레딧 (50명)",
+   "deadline": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=IHJ8tnS8lfw",
+   "result": "대기",
+   "note": "허니팁(@허니팁들) 구독·좋아요·앱 아이디어 댓글 게시",
+   "keys": [
+    "url:youtube.com/watch?v=IHJ8tnS8lfw",
+    "title:젠스파크 흥신소 EP.3"
+   ],
+   "no": 462
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "2026 마지막! 12월 구미시 유튜브 구독자 이벤트",
+   "prize": "먹깨비 1만원권 (50명)",
+   "deadline": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=ljwxVj_P7Y0",
+   "result": "대기",
+   "note": "허니팁(@허니팁들) 구독·좋아요·응원 댓글 게시",
+   "keys": [
+    "url:youtube.com/watch?v=ljwxVj_P7Y0",
+    "title:12월 구미시 유튜브 구독자 이벤트"
+   ],
+   "no": 463
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[크리스마스 EVENT] 메리 구독마스! 산타 근대로의 선물",
+   "prize": "투썸플레이스 1만원권 (50명)",
+   "deadline": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=ROelJFhe3H4",
+   "result": "대기",
+   "note": "허니팁(@허니팁들) 구독·좋아요·크리스마스 소원 댓글 게시",
+   "keys": [
+    "url:youtube.com/watch?v=ROelJFhe3H4",
+    "title:메리 구독마스 산타 근대로의 선물"
+   ],
+   "no": 464
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "하츠가 차린 선물 한 상 하츠 유튜브 구독 이벤트",
+   "prize": "하츠 스팀청소기·커피머신·신세계상품권 5,000원권 (100명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/shorts/QLeHhbxQnGs",
+   "result": "대기",
+   "note": "허니팁(@허니팁들) 하츠 채널 구독 인증 캡처 + 구글폼(forms.gle/3feLvUdtXQgMLJLZ8) 제출 → 참여 완료",
+   "keys": [
+    "url:youtube.com/shorts/QLeHhbxQnGs",
+    "title:하츠가 차린 선물 한 상"
+   ],
+   "no": 465
   }
  ]
 }
