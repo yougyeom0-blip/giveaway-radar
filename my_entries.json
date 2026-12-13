@@ -1,19 +1,51 @@
 {
- "generatedAt": "2026-12-13T14:21:32+09:00",
+ "generatedAt": "2026-12-13T15:02:12+09:00",
  "today": "2026-12-13",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 518,
+ "count": 517,
  "summary": {
-  "total": 518,
+  "total": 517,
   "won": 1,
   "lost": 11,
-  "wait": 506,
-  "withAnnounce": 195,
+  "wait": 505,
+  "withAnnounce": 197,
   "announcePassed": 25
  },
  "byKey": {
+  "yt:HjIkzDzFFtM": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "url:youtube.com/watch?v=HjIkzDzFFtM": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "gform:1FAIpQLSenBiX4e2B1dVW0Sv1YER2_c1PRNPDV4VqTDUBMoA29yA1miA": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "title:인천광역시의회행정안전위원회댓글이벤트평범한하루는어떻게지켜질까요": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "yt:tU3swmm48Og": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "url:youtube.com/watch?v=tU3swmm48Og": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "gform:1FAIpQLSezrWRzMWiOJlL1028IrykwuchciRkLipHhKfU-nSdJ_1F2uw": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "title:인천광역시의회교육위원회댓글이벤트한아이의오늘은어떤내일이될까요": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
   "ytpost:UgkxF8V4sVXRZ4dJhAh0_Hgp-am-Qv6dCAjg": {
    "result": "대기",
    "announcedAt": "2026-12-24"
@@ -1094,10 +1126,6 @@
    "result": "대기",
    "announcedAt": "2026-12-16"
   },
-  "insta:DgY1xcPmNBa": {
-   "result": "대기",
-   "announcedAt": "2026-12-16"
-  },
   "gform:1FAIpQLScj7MR4Y6WhjbvkAQC9_6sfmaTnz5rwx75tQ-A36hgXxhkzPA": {
    "result": "대기",
    "announcedAt": "2026-12-18"
@@ -1127,10 +1155,6 @@
    "announcedAt": "2026-12-18"
   },
   "title:제주시공식sns채널구독": {
-   "result": "대기",
-   "announcedAt": "2026-12-18"
-  },
-  "gshort:2SkwRvRa6yZtLYPQA": {
    "result": "대기",
    "announcedAt": "2026-12-18"
   },
@@ -1211,6 +1235,10 @@
    "announcedAt": "2026-12-18"
   },
   "title:알파cd효소워터보리차맛": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "gshort:2SkwRvRa6yZtLYPQA": {
    "result": "대기",
    "announcedAt": "2026-12-18"
   },
@@ -1454,10 +1482,6 @@
    "result": "대기",
    "announcedAt": "2026-12-18"
   },
-  "title:아르코2026sns채널만족도설문조사": {
-   "result": "대기",
-   "announcedAt": "2026-12-18"
-  },
   "insta:Dgi8Xd1kjl4": {
    "result": "대기",
    "announcedAt": "2026-12-24"
@@ -1529,6 +1553,10 @@
   "title:lg헬로비전과자드립": {
    "result": "대기",
    "announcedAt": "2026-12-15"
+  },
+  "insta:DgY1xcPmNBa": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
   },
   "naverform:EE1e4WI3qrd": {
    "result": "대기",
@@ -1649,6 +1677,10 @@
   "title:경북나드리2026경북웰니스힐링관광지투표": {
    "result": "대기",
    "announcedAt": "2026-12-09"
+  },
+  "title:아르코2026sns채널만족도설문조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
   },
   "gform:1BxmpDXwsSrOq4WCfYMgn-6R1e6c7kE7f7T9TMTLTxt4": {
    "result": "대기",
@@ -1921,78 +1953,6 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
-  },
-  "yt:tU3swmm48Og": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "url:youtube.com/watch?v=tU3swmm48Og": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "gform:1FAIpQLSezrWRzMWiOJlL1028IrykwuchciRkLipHhKfU-nSdJ_1F2uw": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "title:인천광역시의회교육위원회댓글이벤트한아이의오늘은어떤내일이될까요": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "url:www.reb.or.kr/r-one/portal/etc/event01/insertBulletinPage.do": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:한국부동산원부동산테크시세퀴즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:imap.incheon.go.kr/sgp/ias/publicSrvy/participate?srvySn=8": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:인천광역시아이맵imap서비스이용만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "yt:STttak8vLHw": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:youtube.com/watch?v=STttak8vLHw": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:골프존2026골프존차이나오픈기대평댓글이벤트": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "ig:DgoOJYHEiJF": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:www.instagram.com/p/DgoOJYHEiJF": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:요기요2026연말4행시어워즈": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "yt:HjIkzDzFFtM": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "url:youtube.com/watch?v=HjIkzDzFFtM": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "gform:1FAIpQLSenBiX4e2B1dVW0Sv1YER2_c1PRNPDV4VqTDUBMoA29yA1miA": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "title:인천광역시의회행정안전위원회댓글이벤트평범한하루는어떻게지켜질까요": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
   }
  },
  "entries": [
@@ -2026,7 +1986,7 @@
    "url": "https://www.instagram.com/p/DgoOJYHEiJF/",
    "result": "대기",
    "announcedAt": "",
-   "note": "@yogiyo_official 신규 팔로우+게시물 좋아요+요기패스 4행시 댓글 게시(@yougyeom0)",
+   "note": "@yogiyo_official 신규 팔로우+게시물 좋아요+요기패스 4행시 댓글 게시(@[계정 비공개])",
    "keys": [
     "ig:DgoOJYHEiJF",
     "url:www.instagram.com/p/DgoOJYHEiJF",
@@ -2066,23 +2026,6 @@
    "keys": [
     "url:imap.incheon.go.kr/sgp/ias/publicSrvy/participate?srvySn=8",
     "title:인천광역시아이맵imap서비스이용만족도조사"
-   ]
-  },
-  {
-   "no": 523,
-   "appliedAt": "2026-12-13",
-   "platform": "자체사이트",
-   "title": "[한국부동산원] 부동산테크 시세 퀴즈",
-   "prize": "GS25 모바일 상품권 1만원 (350명)",
-   "deadline": "2026-12-13",
-   "deadlineTime": "23:59",
-   "url": "https://www.reb.or.kr/r-one/portal/etc/event01/insertBulletinPage.do",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "영등포구 2025년 3.3㎡당 아파트 매매시세 3,700만원 확인 → 정답 3700 제출, 응모 완료 확인",
-   "keys": [
-    "url:www.reb.or.kr/r-one/portal/etc/event01/insertBulletinPage.do",
-    "title:한국부동산원부동산테크시세퀴즈"
    ]
   },
   {
@@ -4767,7 +4710,7 @@
    "url": "https://mvoting.seoul.go.kr/99953",
    "result": "대기",
    "announcedAt": "",
-   "note": "02-120 문자 인증(5자리 코드) · 전화번호 (전화번호)만 입력(이름·지역란 없음) · 남성·30대 · 3표: 노들섬 수변문화공간 조성·외로움 없는 서울·한강 드론라이트쇼 · \"투표에 참여해주셔서 감사합니다\" 확인, 투표수 4,482→4,484 (12/12 11:02)",
+   "note": "02-120 문자 인증(5자리 코드) · 전화번호 010-5855-5709만 입력(이름·지역란 없음) · 남성·30대 · 3표: 노들섬 수변문화공간 조성·외로움 없는 서울·한강 드론라이트쇼 · \"투표에 참여해주셔서 감사합니다\" 확인, 투표수 4,482→4,484 (12/12 11:02)",
    "keys": [
     "url:mvoting.seoul.go.kr/99953",
     "title:올해가장큰행복을안겨준서울의정책은"
@@ -4906,8 +4849,7 @@
    "note": "인스타 @gbdc_hauri 기존 팔로잉 확인 → 팔로우 화면 캡처 업로드 → 12/03 이벤트 게시물에 @[계정 비공개] 댓글 게시(08:18) → 콘텐츠 제안·응모자/***-****-****·동의 → \"응답이 기록되었습니다\" 확인(08:15) · 발표 12/16",
    "keys": [
     "gform:1FAIpQLSf9WJjVuW31LN8M54z3vcOGtf0HyQFA3eu3wZH898FRE210Fw",
-    "title:경상북도개발공사콘텐츠추천댓글",
-    "insta:DgY1xcPmNBa"
+    "title:경상북도개발공사콘텐츠추천댓글"
    ]
   },
   {
@@ -4992,8 +4934,7 @@
    "note": "인스타 @wowjejusi 기존 팔로우 확인 + 유튜브 @wowjejusi 구독(구독중) → 캡처 2장 업로드(forms.gle/2SkwRvRa6yZtLYPQA) · 인스타 [계정 비공개]·유튜브 @jangbagunirob·응모자·***-****-****·동의 → \"응답이 기록되었습니다\" 확인(14:12) · 발표 12/18",
    "keys": [
     "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg",
-    "title:제주시공식sns채널구독",
-    "gshort:2SkwRvRa6yZtLYPQA"
+    "title:제주시공식sns채널구독"
    ]
   },
   {
@@ -5180,7 +5121,8 @@
    "note": "정답 \"인권\"(2026 대구인권주간)·거주지 기타 \"경상남도 진주시\" → \"신청하신 내용이 등록되었습니다\"",
    "keys": [
     "url:daegu.go.kr/front/quiz/responseQuiz.do?round=382",
-    "title:대구광역시금주의퀴즈제382회"
+    "title:대구광역시금주의퀴즈제382회",
+    "title:대구시금주의퀴즈제382회"
    ]
   },
   {
@@ -5584,11 +5526,12 @@
    "deadlineTime": "",
    "url": "https://forms.gle/2SkwRvRa6yZtLYPQA",
    "result": "대기",
-   "announcedAt": "",
+   "announcedAt": "2026-12-18",
    "note": "인스타 @wowjejusi 팔로우 + 유튜브 @wowjejusi 구독 후 인증샷 2장 업로드. 인스타 [계정 비공개]·유튜브 @장바구니털이범·응모자·***-****-**** → \"응답이 기록되었습니다\" 확인(03:07)",
    "keys": [
     "gshort:2SkwRvRa6yZtLYPQA",
-    "title:제주시공식sns채널구독"
+    "title:제주시공식sns채널구독",
+    "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg"
    ]
   },
   {
@@ -5694,8 +5637,7 @@
    "note": "네이버폼 무로그인 제출. 정답 ①(948012220271031, 체중조절용조제식) — 공고 내 이력추적번호 힌트와 일치. 이름 응모자·***-****-****",
    "keys": [
     "naverform:HrPu3fyxJx1",
-    "title:이력제품찾아보기",
-    "title:이력제품찾아보자"
+    "title:이력제품찾아보기"
    ]
   },
   {
@@ -5916,8 +5858,7 @@
    "note": "네이버폼 무로그인 10문항. 거주동 기타(경상남도 진주시)·거주형태 원룸, 남/1987~1996. 제출 완료(21:56)",
    "keys": [
     "naverform:6f6gFOGSHuS",
-    "title:하반기구독자만족도조사",
-    "naverform:2EqopXiE4Hg"
+    "title:하반기구독자만족도조사"
    ]
   },
   {
@@ -6105,8 +6046,7 @@
    "note": "정답 '인권', 거주지역 기타(경상남도 진주시). '신청하신 내용이 등록되었습니다' 확인(20:14)",
    "keys": [
     "url:daegu.go.kr/front/quiz/responseQuiz.do?round=382",
-    "title:대구시금주의퀴즈제382회",
-    "title:대구광역시금주의퀴즈제382회"
+    "title:대구시금주의퀴즈제382회"
    ]
   },
   {
@@ -6823,8 +6763,7 @@
    "note": "@arkokorea 팔로우 유지 + smore 33문항 완주(인스타 중심 이용·월1~4회·이벤트 관심·릴스/카드뉴스 선호·만족도 4점·개선의견 '기간·장소 첫 줄 표기'·추천계정 국립현대미술관/서울시립미술관·30대 남성·응모자·***-****-****·동의) → \"제출 완료\" 확인(08:18). 발표 12/18",
    "keys": [
     "smore:N4a71Hipc8",
-    "title:아르코sns이용자만족도조사",
-    "title:아르코2026sns채널만족도설문조사"
+    "title:아르코sns이용자만족도조사"
    ]
   },
   {
@@ -7519,14 +7458,16 @@
    "title": "부동산테크 리뉴얼 오픈 이벤트 - 시세 퀴즈(한국부동산원)",
    "prize": "GS25 모바일 상품권 1만원 350명",
    "deadline": "2026-12-13",
-   "deadlineTime": "",
+   "deadlineTime": "23:59",
    "url": "https://www.reb.or.kr/r-one/portal/etc/event01/insertBulletinPage.do",
    "result": "대기",
    "announcedAt": "",
    "note": "서울 영등포구 2025년 3.3㎡당 아파트 매매시세 3700(만원) 정답 제출, 휴대전화 ***-****-****, 개인정보 동의, '응모가 완료되었습니다!' 완료 모달 확인(17:15)",
    "keys": [
     "url:reb.or.kr/r-one/portal/etc/event01/insertBulletinPage.do",
-    "title:부동산테크리뉴얼오픈시세퀴즈"
+    "title:부동산테크리뉴얼오픈시세퀴즈",
+    "url:www.reb.or.kr/r-one/portal/etc/event01/insertBulletinPage.do",
+    "title:한국부동산원부동산테크시세퀴즈"
    ]
   },
   {
@@ -7681,7 +7622,8 @@
    "note": "빈칸 '기본'·'협력' 정답 제출, 응모자·***-****-****, '이벤트 참여 완료되었습니다' 확인(11:17)",
    "keys": [
     "url:campaign.daum-kg.net/edu4all/",
-    "title:서울시교육청공익캠페인1서울교육비전집중탐사"
+    "title:서울시교육청공익캠페인1서울교육비전집중탐사",
+    "title:서울시교육청공익캠페인35대정책방향으로변화용기있는점프"
    ]
   },
   {
@@ -8253,14 +8195,15 @@
    "title": "2026년 하반기 <N콘텐츠> 구독자 만족도 조사(한국콘텐츠진흥원)",
    "prize": "올리브영 모바일 상품권 1만원 30명",
    "deadline": "2026-12-06",
-   "deadlineTime": "",
+   "deadlineTime": "23:30",
    "url": "https://form.naver.com/response/2EqopXiE4Hg",
    "result": "대기",
    "announcedAt": "",
    "note": "웹진으로 접함·41·42호 모두 읽음·만족도 5항목 9점·의견 3건 작성·일반 구독자·경품 참여·응모자 ***-****-****, '답변이 제출되었습니다' 확인(17:20) · 발표일 미공지(KOCCA 매거진 페이지 공지 예상)",
    "keys": [
     "naverform:2EqopXiE4Hg",
-    "title:하반기구독자만족도조사"
+    "title:하반기구독자만족도조사",
+    "naverform:6f6gFOGSHuS"
    ]
   },
   {
@@ -8650,11 +8593,12 @@
    "deadlineTime": "",
    "url": "https://smore.im/form/N4a71Hipc8",
    "result": "대기",
-   "announcedAt": "",
+   "announcedAt": "2026-12-18",
    "note": "33페이지 설문·아르코 인스타그램 채널·5점척도 보통·행사소식 관심·남·30대·경남·응모자·***-****-****·개인정보 및 3자 제공 동의, 설문 참여 감사 화면 확인(23:07)",
    "keys": [
     "smore:N4a71Hipc8",
-    "title:아르코2026sns채널만족도설문조사"
+    "title:아르코2026sns채널만족도설문조사",
+    "title:아르코sns이용자만족도조사"
    ]
   },
   {
@@ -9763,7 +9707,8 @@
    "note": "정답 ①948012220271031(힌트 이력번호)·이름/연락처",
    "keys": [
     "naverform:HrPu3fyxJx1",
-    "title:이력제품찾아보자"
+    "title:이력제품찾아보자",
+    "title:이력제품찾아보기"
    ]
   },
   {
