@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-13T16:20:00+09:00",
+ "generatedAt": "2026-12-13T16:55:00+09:00",
  "today": "2026-12-13",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 540,
+ "count": 546,
  "summary": {
-  "total": 540,
+  "total": 546,
   "won": 1,
   "lost": 11,
-  "wait": 528,
+  "wait": 534,
   "withAnnounce": 205,
   "announcePassed": 25
  },
@@ -11574,6 +11574,117 @@
     "yt:wE-ckZoBX9s",
     "url:youtube.com/watch?v=wE-ckZoBX9s",
     "title:신한라이프젊다고안심할수없는자궁경부암ox댓글이벤트"
+   ]
+  },
+  {
+   "no": 551,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브+구글폼",
+   "title": "[국회방송] 2026 국회방송 연말 어워즈 (베스트 콘텐츠 투표)",
+   "prize": "Apple 2026 아이패드 에어 11 (1명), 이마트 10만원권 모바일쿠폰·신세계 겸용 (10명), 투썸 스초생 홀케이크 (70명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdQGMWtT-0FiYYO3bWD8zVZQxiJcOxZkC_nbAH8cEFAnnaMvw/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "@NATV_korea 구독중 확인 + 내 생활 속 헌법2(노키즈존 편) 시청 화면·구독 화면·댓글 화면 3장 업로드, 프로그램 선택·성함·연락처·핸들 @jangbagunirob → 응답이 기록되었습니다",
+   "keys": [
+    "gform:1FAIpQLSdQGMWtT-0FiYYO3bWD8zVZQxiJcOxZkC_nbAH8cEFAnnaMvw",
+    "yt:qcW4Op7wl3E",
+    "yt:SK0Gj7kZaNo",
+    "title:국회방송2026국회방송연말어워즈베스트콘텐츠투표"
+   ]
+  },
+  {
+   "no": 552,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램+구글폼",
+   "title": "[르그랑코리아] 연말 선물 이벤트 (브랜드 광고 영상)",
+   "prize": "배달의민족 5만원권 (1명), 투썸 화이트 스초생 (10명), 스타벅스 카페 아메리카노 T 2잔 (30명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScgYjazM5StOJt7p_XBoIxxHQ5sXoJWznUcGEHSOuowyhecDQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@legrandkorea 신규 팔로우 + 릴스(DfqfXB9sgW-)에 영상 소감 댓글(@yougyeom0) → 팔로우·댓글 체크 후 성함·연락처 제출 완료",
+   "keys": [
+    "gform:1FAIpQLScgYjazM5StOJt7p_XBoIxxHQ5sXoJWznUcGEHSOuowyhecDQ",
+    "insta:DfqfXB9sgW-",
+    "url:instagram.com/reel/DfqfXB9sgW-",
+    "title:르그랑코리아연말선물이벤트"
+   ]
+  },
+  {
+   "no": 553,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[현대자동차그룹] MobED is ON 새로운 가능성을 켜다 활용 아이디어 댓글 이벤트",
+   "prize": "투썸플레이스 HOT 아메리카노 R (100명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=JBah6ikzLH8",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "현대자동차그룹(공동채널) 구독 + 좋아요(697→698) + MobED 활용 아이디어·응원 댓글(0초 전 확인)",
+   "keys": [
+    "yt:JBah6ikzLH8",
+    "url:youtube.com/watch?v=JBah6ikzLH8",
+    "title:현대자동차그룹mobedison아이디어댓글이벤트"
+   ]
+  },
+  {
+   "no": 554,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[양주시] 양주회암사지 유네스코 등재 기원 이벤트",
+   "prize": "배스킨라빈스 2만원 교환권 (35명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=yrQEhfOH7sA",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "양주시 신규 구독 + 좋아요(1,377→1,378) + 응원 댓글(0초 전 확인)",
+   "keys": [
+    "yt:yrQEhfOH7sA",
+    "url:youtube.com/watch?v=yrQEhfOH7sA",
+    "title:양주시양주회암사지유네스코등재기원이벤트"
+   ]
+  },
+  {
+   "no": 555,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[포천시청] 왔다! 이장님 6편 초가팔2리 응원 댓글 이벤트",
+   "prize": "메가커피 아메리카노 쿠폰 (30명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=1MYKx9LO9BA",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "포천시청 신규 구독 + 좋아요(624→625) + 소감 댓글(0초 전 확인)",
+   "keys": [
+    "yt:1MYKx9LO9BA",
+    "url:youtube.com/watch?v=1MYKx9LO9BA",
+    "title:포천시청왔다이장님6편초가팔2리응원댓글이벤트"
+   ]
+  },
+  {
+   "no": 556,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브+자체사이트",
+   "title": "[울산광역시교육청] 학생 밴드 콘서트 응원 댓글 이벤트",
+   "prize": "롯데리아 리아 불고기버거 세트 (20명), 올리브영 5천원 (40명), GS25 3천원 (50명), 메가MGC 아메리카노 (110명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://eventworld.co.kr/ulsan_edu_concert",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "울산교육청 우리아이(@happy_use) 구독 + 좋아요(885→886) + 응원 댓글(0초 전) → eventworld 폼 성함·연락처·유튜브ID jangbagunirob 제출, \"성공적으로 등록 완료되었습니다\"",
+   "keys": [
+    "yt:jAPb2btJhpM",
+    "url:youtube.com/watch?v=jAPb2btJhpM",
+    "url:eventworld.co.kr/ulsan_edu_concert",
+    "title:울산광역시교육청학생밴드콘서트응원댓글이벤트"
    ]
   }
  ]
