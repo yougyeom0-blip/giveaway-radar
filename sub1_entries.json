@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-13T16:35:04+09:00",
+ "generatedAt": "2026-12-13T19:40:00+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 401,
+ "count": 402,
  "summary": {
-  "total": 401,
+  "total": 402,
   "won": 0,
   "lost": 0,
-  "wait": 395,
-  "withAnnounce": 222,
+  "wait": 402,
+  "withAnnounce": 223,
   "announcePassed": 0
  },
  "byKey": {
@@ -7328,6 +7328,22 @@
     "url:www.youtube.com/watch?v=oQboTqwNVqg"
    ],
    "no": 401
+  },
+  {
+   "no": 402,
+   "appliedAt": "2026-12-13",
+   "platform": "구글폼",
+   "title": "맥심 해피 레시피 '윈터 모카라떼 만들기' 신청서",
+   "prize": "맥심 해피레시피 홈카페 키트(모카골드 블랙·미떼 제로슈거·마시멜로·머그잔·우유) · 500~550명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgKVN4hNVPRMfwU3PfE-6q7w6nuqOGMFMlJgYesVGfIPpq5w/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "인스타 @maxim_happy_recipe 프로필 링크(happymaxim.com)→구글폼. 인스타 아이디 jamesgyeom·성명·우편번호·주소·휴대폰 입력, 구성품 확인·개인정보 동의 체크 → '응답이 기록되었습니다' 확인. 선정기준상 @maxim_happy_recipe 팔로우 완료(팔로잉 표시 확인).",
+   "keys": [
+    "gform:1FAIpQLSdgKVN4hNVPRMfwU3PfE-6q7w6nuqOGMFMlJgYesVGfIPpq5w"
+   ]
   }
  ]
 }
