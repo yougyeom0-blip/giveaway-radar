@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T10:35:00+09:00",
+ "generatedAt": "2026-12-13T11:00:00+09:00",
  "today": "2026-12-13",
  "source": "서브폰 3 장부",
- "count": 208,
+ "count": 213,
  "summary": {
-  "total": 208,
+  "total": 213,
   "won": 0,
   "lost": 0,
-  "wait": 208,
+  "wait": 213,
   "withAnnounce": 116,
   "announcePassed": 1
  },
@@ -4244,6 +4244,91 @@
    "keys": [
     "insta:DguXnOHqWUT",
     "title:도시락 추가 토핑 소문내고 GS25 상품권 타자 이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 210,
+   "appliedAt": "2026-12-13",
+   "platform": "구글폼",
+   "title": "2026 '채움포용' SNS 만족도 조사 이벤트",
+   "prize": "네이버페이 상품권 5,000원 (90명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "24:00",
+   "url": "https://forms.gle/pwjBaEu8NCXNwNgk7",
+   "announcedAt": "",
+   "note": "구글폼 로그인 없이 3페이지 설문 제출('Thanks so much for giving us feedback!' 확인). 참여조건 ①인스타그램 @fill4young 팔로우 완료('팔로잉' 확인). 가입·상담 이수 문항은 '미가입·미이수' 응답",
+   "keys": [
+    "url:https://forms.gle/pwjBaEu8NCXNwNgk7",
+    "title:2026 채움포용 SNS 만족도 조사 이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 211,
+   "appliedAt": "2026-12-13",
+   "platform": "구글폼",
+   "title": "2026 핫둘핫둘서울 SNS 만족도 조사 이벤트",
+   "prize": "카페라떼 1잔 (150명 추첨)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "24:00",
+   "url": "https://forms.gle/tE8AJrWukgkJeVjR8",
+   "announcedAt": "",
+   "note": "구글폼 로그인 없이 5페이지 제출('응답이 기록되었습니다' 확인). 인스타그램 @hot2seoul 팔로우 완료('팔로잉' 확인). 블로그·유튜브·페이스북 만족도는 '보통' 응답",
+   "keys": [
+    "url:https://forms.gle/tE8AJrWukgkJeVjR8",
+    "title:2026 핫둘핫둘서울 SNS 만족도 조사 이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 212,
+   "appliedAt": "2026-12-13",
+   "platform": "구글폼",
+   "title": "한국호야렌즈 인스타 팔로우 이벤트",
+   "prize": "아웃백 10만원 상품권(10명)·스타벅스 아메리카노(100명) = 110명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://forms.gle/TyKqXcDnCNguUNny7",
+   "announcedAt": "",
+   "note": "구글폼 로그인 없이 제출('응답이 기록되었습니다' 확인). @hoyalenskorea 팔로우 완료('팔로잉' 확인), 인스타 아이디 matzipnote1 기재",
+   "keys": [
+    "url:https://forms.gle/TyKqXcDnCNguUNny7",
+    "title:한국호야렌즈 인스타 팔로우 이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 213,
+   "appliedAt": "2026-12-13",
+   "platform": "네이버폼",
+   "title": "[국민연금] '온에어' 새 단장 기념 초성 퀴즈 이벤트",
+   "prize": "다이소 모바일 금액권 5,000원 (60명 추첨)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "23:30",
+   "url": "https://form.naver.com/response/Gnh9pnSDruM",
+   "announcedAt": "",
+   "note": "네이버폼 로그인 없이 제출('답변이 제출되었습니다' 확인). 초성 정답 '온에어' 입력",
+   "keys": [
+    "naverform:Gnh9pnSDruM",
+    "title:국민연금 온에어 새 단장 기념 초성 퀴즈"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 214,
+   "appliedAt": "2026-12-13",
+   "platform": "네이버폼",
+   "title": "[대전시설관리공단] 2026 경영 우수사례 온라인 시민 투표",
+   "prize": "모바일 기프티콘 (40명 추첨)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "23:30",
+   "url": "https://form.naver.com/response/5KJcWLUo9M2",
+   "announcedAt": "",
+   "note": "네이버폼 로그인 없이 제출('답변이 제출되었습니다' 확인). 우수사례 1·3번 선택",
+   "keys": [
+    "naverform:5KJcWLUo9M2",
+    "title:2026 경영 우수사례 온라인 시민 투표(대전시설관리공단)"
    ],
    "result": "대기"
   }
