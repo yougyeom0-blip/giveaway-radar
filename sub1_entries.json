@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T16:46:36+09:00",
+ "generatedAt": "2026-12-13T16:47:22+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 413,
+ "count": 414,
  "summary": {
-  "total": 413,
+  "total": 414,
   "won": 0,
   "lost": 0,
-  "wait": 413,
+  "wait": 414,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -630,7 +630,8 @@
   "url:dinnerqueen.net/taste/1685546": 1,
   "url:dinnerqueen.net/taste/1685681": 1,
   "url:dinnerqueen.net/taste/1685648": 1,
-  "url:dinnerqueen.net/taste/1685180": 1
+  "url:dinnerqueen.net/taste/1685180": 1,
+  "url:dinnerqueen.net/taste/1685179": 1
  },
  "entries": [
   {
@@ -7533,6 +7534,22 @@
     "url:dinnerqueen.net/taste/1685180"
    ],
    "no": 413
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "체험단(디너의여왕)",
+   "title": "[부산집][클립] 추어탕 밀키트 3팩 2차",
+   "prize": "추어탕 밀키트 3팩 체험권·10명",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1685179",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "네이버 클립 배송형(무료). 약관 모두 동의 후 블로그 아이디로 신청 → \"신청해주셔서 감사해요 :)\" 확인, 신청자 249→250.",
+   "keys": [
+    "url:dinnerqueen.net/taste/1685179"
+   ],
+   "no": 414
   }
  ]
 }
