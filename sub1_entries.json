@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T16:48:07+09:00",
+ "generatedAt": "2026-12-13T16:48:55+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 415,
+ "count": 416,
  "summary": {
-  "total": 415,
+  "total": 416,
   "won": 0,
   "lost": 0,
-  "wait": 415,
+  "wait": 416,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -632,7 +632,8 @@
   "url:dinnerqueen.net/taste/1685648": 1,
   "url:dinnerqueen.net/taste/1685180": 1,
   "url:dinnerqueen.net/taste/1685179": 1,
-  "url:dinnerqueen.net/taste/1685603": 1
+  "url:dinnerqueen.net/taste/1685603": 1,
+  "url:dinnerqueen.net/taste/1670269": 1
  },
  "entries": [
   {
@@ -7567,6 +7568,22 @@
     "url:dinnerqueen.net/taste/1685603"
    ],
    "no": 415
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "체험단(디너의여왕)",
+   "title": "[릴스][스낵큐] 저당 녹두비스킷 145차",
+   "prize": "저당 녹두비스킷 356g 1개·10명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1670269",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "인스타 릴스 배송형(무료). '릴스 체험단 확인' 문항에 '네 확인하였습니다' 입력, 약관 모두 동의 후 인스타 아이디로 신청 → \"체험단 신청이 완료되었어요!\" 확인, 신청자 76→77.",
+   "keys": [
+    "url:dinnerqueen.net/taste/1670269"
+   ],
+   "no": 416
   }
  ]
 }
