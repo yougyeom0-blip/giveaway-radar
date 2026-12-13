@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T15:34:32+09:00",
+ "generatedAt": "2026-12-13T15:35:27+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 365,
+ "count": 366,
  "summary": {
-  "total": 365,
+  "total": 366,
   "won": 0,
   "lost": 0,
-  "wait": 365,
+  "wait": 366,
   "withAnnounce": 208,
   "announcePassed": 0
  },
@@ -542,7 +542,10 @@
   "title:한성백제박물관유물이모티콘퀴즈": 2,
   "url:instagram.com/p/DgoPBuMHzWS": 2,
   "ig:DgoPBuMHzWS": 2,
-  "title:광동제약헛개차이친구태그댓글이벤트": 2
+  "title:광동제약헛개차이친구태그댓글이벤트": 2,
+  "url:instagram.com/p/Dgq20nVEr6t": 2,
+  "ig:Dgq20nVEr6t": 2,
+  "title:2026괴산군SNSAWARDS투표댓글": 2
  },
  "entries": [
   {
@@ -6626,6 +6629,24 @@
     "url:instagram.com/p/DgoPBuMHzWS",
     "ig:DgoPBuMHzWS",
     "title:광동제약헛개차이친구태그댓글이벤트"
+   ]
+  },
+  {
+   "no": 366,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "2026 괴산군 SNS AWARDS 최고의 콘텐츠 투표 댓글 이벤트",
+   "prize": "모바일 기프티콘 5,000원 상당 (100명 추첨)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgq20nVEr6t/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "2번(아이오닉5N으로 기변한 82세 어르신) 선택 이유 댓글 게시(댓글 1039→1040 확인). 안내된 네이버폼 투표(naver.me/G9UnseKc→LHr6TKmacam)는 이미 참여 상태로 확인되어 중복 제출하지 않음.",
+   "keys": [
+    "url:instagram.com/p/Dgq20nVEr6t",
+    "ig:Dgq20nVEr6t",
+    "title:2026괴산군SNSAWARDS투표댓글"
    ]
   }
  ]
