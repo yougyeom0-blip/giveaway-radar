@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T13:20:20+09:00",
+ "generatedAt": "2026-12-13T13:22:29+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 298,
+ "count": 299,
  "summary": {
-  "total": 298,
+  "total": 299,
   "won": 0,
   "lost": 0,
-  "wait": 298,
+  "wait": 299,
   "withAnnounce": 163,
   "announcePassed": 0
  },
@@ -451,7 +451,9 @@
   "naverform:IA1tV0IbRxU": 2,
   "title:정원문화힐링센터누리집둘러보기인증이벤트": 2,
   "naverform:FZMiiZpMAaY": 2,
-  "title:인문네트워크사용자편의성만족도조사": 2
+  "title:인문네트워크사용자편의성만족도조사": 2,
+  "gform:1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw": 2,
+  "title:지방시대위원회국민의견수렴설문우리지역어떤미래를꿈꾸나요": 2
  },
  "entries": [
   {
@@ -5388,6 +5390,23 @@
    "keys": [
     "naverform:FZMiiZpMAaY",
     "title:인문네트워크사용자편의성만족도조사"
+   ]
+  },
+  {
+   "no": 299,
+   "appliedAt": "2026-12-13",
+   "platform": "구글폼",
+   "title": "[지방시대위원회] 국민 의견 수렴 설문 '우리 지역, 어떤 미래를 꿈꾸나요?'",
+   "prize": "우수 응답 30만원 등 + 네이버페이 5,000원 (10명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "부울경 거주·30대·직장인 기준 14문항 응답(주관식 3문항 작성), '설문에 응해주셔서 감사합니다' 확인",
+   "keys": [
+    "gform:1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw",
+    "title:지방시대위원회국민의견수렴설문우리지역어떤미래를꿈꾸나요"
    ]
   }
  ]
