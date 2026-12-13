@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-13T19:05:00+09:00",
+ "generatedAt": "2026-12-13T16:35:04+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 395,
+ "count": 401,
  "summary": {
-  "total": 395,
+  "total": 401,
   "won": 0,
   "lost": 0,
   "wait": 395,
@@ -606,7 +606,19 @@
   "url:youtube.com/watch?v=oKSbujWGf6Y": 1,
   "yt:oKSbujWGf6Y": 1,
   "naverform:AruL1ZKmUq0": 1,
-  "title:한국어촌어항공단jtbc글로컬머니함평런케이션영상댓글이벤트": 1
+  "title:한국어촌어항공단jtbc글로컬머니함평런케이션영상댓글이벤트": 1,
+  "url:youtube.com/watch?v=zbUQPIL-bEM": 396,
+  "url:www.youtube.com/watch?v=zbUQPIL-bEM": 396,
+  "url:youtube.com/watch?v=pOHrSo6qHqQ": 397,
+  "url:www.youtube.com/watch?v=pOHrSo6qHqQ": 397,
+  "url:youtube.com/watch?v=fG1Xx87NFkM": 398,
+  "url:www.youtube.com/watch?v=fG1Xx87NFkM": 398,
+  "url:youtube.com/post/Ugkx4KD-JnpXLeTGkNcpexQfjMmTI6cjlwl6": 399,
+  "url:www.youtube.com/post/Ugkx4KD-JnpXLeTGkNcpexQfjMmTI6cjlwl6": 399,
+  "url:youtube.com/watch?v=Z8NAslq4BGw": 400,
+  "url:www.youtube.com/watch?v=Z8NAslq4BGw": 400,
+  "url:youtube.com/watch?v=oQboTqwNVqg": 401,
+  "url:www.youtube.com/watch?v=oQboTqwNVqg": 401
  },
  "entries": [
   {
@@ -7214,6 +7226,108 @@
    "keys": [
     "url:dinnerqueen.net/taste/1693857"
    ]
+  },
+  {
+   "platform": "유튜브",
+   "title": "[현대자동차 x 구교환 x 도경수] WISHING STAR : 별똥별의 귀환 I Main Film",
+   "prize": "보스 헤드폰·도경수 싸인 CD·투썸 케이크 등 (168명)",
+   "deadline": "2026-12-13",
+   "url": "https://www.youtube.com/watch?v=zbUQPIL-bEM",
+   "appliedAt": "2026-12-13",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": "23:59",
+   "note": "허니팁(@허니팁들) 계정으로 채널 구독·좋아요·새해 소원 댓글 게시(댓글 게시 화면 확인).",
+   "keys": [
+    "url:youtube.com/watch?v=zbUQPIL-bEM",
+    "url:www.youtube.com/watch?v=zbUQPIL-bEM"
+   ],
+   "no": 396
+  },
+  {
+   "platform": "유튜브",
+   "title": "[이벤트] 2027 건강기원 희망트리에 소원을 들려주세요",
+   "prize": "1만 원 상당 커피 기프티콘 (50명)",
+   "deadline": "2026-12-13",
+   "url": "https://www.youtube.com/watch?v=pOHrSo6qHqQ",
+   "appliedAt": "2026-12-13",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": "23:59",
+   "note": "허니팁 계정 구독·좋아요·소원 댓글(설명 확인: 영상 시청+구독+댓글, 폼 없음). 댓글 게시 확인.",
+   "keys": [
+    "url:youtube.com/watch?v=pOHrSo6qHqQ",
+    "url:www.youtube.com/watch?v=pOHrSo6qHqQ"
+   ],
+   "no": 397
+  },
+  {
+   "platform": "유튜브",
+   "title": "💌 코웨이가 준비한 연말 선물이 도착했습니다 | 코웨이 연말 이벤트",
+   "prize": "노블 공기청정기 플러스 등 (51명)",
+   "deadline": "2026-12-13",
+   "url": "https://www.youtube.com/watch?v=fG1Xx87NFkM",
+   "appliedAt": "2026-12-13",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": "23:59",
+   "note": "허니팁 계정 구독·좋아요·갖고 싶은 겨울 선물 댓글 게시 확인.",
+   "keys": [
+    "url:youtube.com/watch?v=fG1Xx87NFkM",
+    "url:www.youtube.com/watch?v=fG1Xx87NFkM"
+   ],
+   "no": 398
+  },
+  {
+   "platform": "유튜브",
+   "title": "국립평화통일민주교육원 12월 이벤트 PEACE TRIP 1편 「고향의 봄」 응원 댓글",
+   "prize": "편의점 모바일 상품권 1만원권 (50명)",
+   "deadline": "2026-12-13",
+   "url": "https://www.youtube.com/post/Ugkx4KD-JnpXLeTGkNcpexQfjMmTI6cjlwl6",
+   "appliedAt": "2026-12-13",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": "23:59",
+   "note": "허니팁 계정 좋아요·응원 댓글 게시, 채널(@uniedu21) 구독 확인(구독중).",
+   "keys": [
+    "url:youtube.com/post/Ugkx4KD-JnpXLeTGkNcpexQfjMmTI6cjlwl6",
+    "url:www.youtube.com/post/Ugkx4KD-JnpXLeTGkNcpexQfjMmTI6cjlwl6"
+   ],
+   "no": 399
+  },
+  {
+   "platform": "유튜브",
+   "title": "투자를 시작하면 누구나 한 번쯤 겪는 일 | 두 친구 EP.2 (미래에셋 스마트머니)",
+   "prize": "경품 공지 참고 (80명)",
+   "deadline": "2026-12-15",
+   "url": "https://www.youtube.com/watch?v=Z8NAslq4BGw",
+   "appliedAt": "2026-12-13",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": "23:59",
+   "note": "허니팁 계정 구독·좋아요·관심종목 경험 댓글 게시 확인.",
+   "keys": [
+    "url:youtube.com/watch?v=Z8NAslq4BGw",
+    "url:www.youtube.com/watch?v=Z8NAslq4BGw"
+   ],
+   "no": 400
+  },
+  {
+   "platform": "유튜브",
+   "title": "[EVENT] 역대급 라인업이 온다! 2027 서대문구 홍보대사 라인업 공개",
+   "prize": "애플워치 시리즈12 1등·올리브영 상품권 등 (51명)",
+   "deadline": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=oQboTqwNVqg",
+   "appliedAt": "2026-12-13",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": "23:59",
+   "note": "허니팁 계정 구독·좋아요·퀴즈 정답 '전소미' 댓글 게시 확인.",
+   "keys": [
+    "url:youtube.com/watch?v=oQboTqwNVqg",
+    "url:www.youtube.com/watch?v=oQboTqwNVqg"
+   ],
+   "no": 401
   }
  ]
 }
