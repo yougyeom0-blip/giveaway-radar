@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-13T08:44:37+09:00",
+ "generatedAt": "2026-12-13T13:12:54+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 281,
+ "count": 288,
  "summary": {
-  "total": 281,
+  "total": 288,
   "won": 0,
   "lost": 0,
-  "wait": 281,
-  "withAnnounce": 151,
+  "wait": 288,
+  "withAnnounce": 158,
   "announcePassed": 0
  },
  "byKey": {
@@ -417,7 +417,21 @@
   "title:써마지FLX나를위해": 2,
   "yt:RZy7YPyXxdw": 2,
   "url:youtube.com/watch?v=RZy7YPyXxdw": 2,
-  "title:워크맨훠궈먹고알바": 2
+  "title:워크맨훠궈먹고알바": 2,
+  "url:sayview.co.kr/campaigns/48afb8e2": 1,
+  "title:봄마중황매실청": 1,
+  "url:sayview.co.kr/campaigns/fb42fe38": 1,
+  "title:써니스티아가스앰플": 1,
+  "url:sayview.co.kr/campaigns/896a77c0": 1,
+  "title:써니스티부지깽토너": 1,
+  "url:dinnerqueen.net/taste/1689984": 1,
+  "title:이즈앤트리어니언뉴페어겔크림": 1,
+  "url:dinnerqueen.net/taste/1688646": 1,
+  "title:보고바이오산삼비책진": 1,
+  "url:dinnerqueen.net/taste/1684993": 1,
+  "title:아이엠프로틴프로틴에너지워터Q": 1,
+  "url:dinnerqueen.net/taste/1687882": 1,
+  "title:노벨르아뜰리에시그니처퍼퓸": 1
  },
  "entries": [
   {
@@ -5065,6 +5079,125 @@
     "yt:RZy7YPyXxdw",
     "url:youtube.com/watch?v=RZy7YPyXxdw",
     "title:워크맨훠궈먹고알바"
+   ]
+  },
+  {
+   "no": 282,
+   "appliedAt": "2026-12-13",
+   "platform": "세이뷰",
+   "title": "[봄마중] 황매실청 1L — 겨울 음료·집밥 후기 체험단",
+   "prize": "봄마중 황매실청 1L (9,800원 상당)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://sayview.co.kr/campaigns/48afb8e2-579a-44bd-905f-ad2c450e27e4",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "세이뷰 배송형·블로그. 신청 97/모집 10, 후기 마감 2027-01-03(사진5장·1,000자·키워드2). 배송비 무료",
+   "keys": [
+    "url:sayview.co.kr/campaigns/48afb8e2",
+    "title:봄마중황매실청"
+   ]
+  },
+  {
+   "no": 283,
+   "appliedAt": "2026-12-13",
+   "platform": "세이뷰",
+   "title": "[써니스티] 아가스 앰플 피부 장벽 강화 진정 흔적 케어 체험단",
+   "prize": "써니스티 아가스 앰플 50ml (19,800원 상당)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://sayview.co.kr/campaigns/fb42fe38-30c9-406c-9bab-7fc235e97408",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "세이뷰 배송형·블로그. 신청 121/모집 3, 후기 마감 2026-12-30(사진6장·800자·키워드12)",
+   "keys": [
+    "url:sayview.co.kr/campaigns/fb42fe38",
+    "title:써니스티아가스앰플"
+   ]
+  },
+  {
+   "no": 284,
+   "appliedAt": "2026-12-13",
+   "platform": "세이뷰",
+   "title": "[써니스티] 부지깽 이중 진정 토너 체험단",
+   "prize": "써니스티 부지깽 토너 150ml (19,800원 상당)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://sayview.co.kr/campaigns/896a77c0-d109-4892-938a-4d9dd352a759",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "세이뷰 배송형·블로그. 신청 103/모집 3, 후기 마감 2026-12-30(사진6장·800자·키워드8)",
+   "keys": [
+    "url:sayview.co.kr/campaigns/896a77c0",
+    "title:써니스티부지깽토너"
+   ]
+  },
+  {
+   "no": 285,
+   "appliedAt": "2026-12-13",
+   "platform": "디너의여왕",
+   "title": "[이즈앤트리] 어니언 뉴페어 겔크림 플러스 3차",
+   "prize": "어니언 뉴페어 겔크림 플러스 (올리브영 기획세트)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1689984",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "디너의여왕 배송형·블로그. 신청 689/모집 30, 후기 마감 2026-12-31(사진15장·영상1·800자·배너·링크·180일 공개)",
+   "keys": [
+    "url:dinnerqueen.net/taste/1689984",
+    "title:이즈앤트리어니언뉴페어겔크림"
+   ]
+  },
+  {
+   "no": 286,
+   "appliedAt": "2026-12-13",
+   "platform": "디너의여왕",
+   "title": "[보고바이오] 산삼비책진 더 블랙 산삼배양근 스틱 3차",
+   "prize": "산삼비책진 더 블랙 산삼배양근 스틱 (228,000원 상당)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1688646",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "디너의여왕 배송형·블로그. 신청 479/모집 25, 후기 마감 2026-12-31(사진15장·영상1·800자·배너·링크·180일 공개)",
+   "keys": [
+    "url:dinnerqueen.net/taste/1688646",
+    "title:보고바이오산삼비책진"
+   ]
+  },
+  {
+   "no": 287,
+   "appliedAt": "2026-12-13",
+   "platform": "디너의여왕",
+   "title": "[아이엠프로틴] 프로틴에너지워터Q 0차",
+   "prize": "프로틴에너지워터Q 30개입 1박스 (118,000원 상당)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1684993",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "디너의여왕 배송형·블로그. 신청 655/모집 10, 후기 마감 2026-12-29(사진15장·영상1·800자·배너·링크·키워드)",
+   "keys": [
+    "url:dinnerqueen.net/taste/1684993",
+    "title:아이엠프로틴프로틴에너지워터Q"
+   ]
+  },
+  {
+   "no": 288,
+   "appliedAt": "2026-12-13",
+   "platform": "디너의여왕",
+   "title": "[노벨르 아뜰리에] 시그니처 퍼퓸 50ML 1차",
+   "prize": "노벨르 아뜰리에 시그니처 퍼퓸 50ML",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1687882",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "디너의여왕 배송형·블로그. 신청 520/모집 10, 후기 마감 2026-12-30(사진15장·영상1·800자·배너·링크·키워드)",
+   "keys": [
+    "url:dinnerqueen.net/taste/1687882",
+    "title:노벨르아뜰리에시그니처퍼퓸"
    ]
   }
  ]
