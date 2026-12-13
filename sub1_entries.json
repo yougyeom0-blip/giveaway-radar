@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T16:37:46+09:00",
+ "generatedAt": "2026-12-13T16:38:34+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 403,
+ "count": 404,
  "summary": {
-  "total": 403,
+  "total": 404,
   "won": 0,
   "lost": 0,
-  "wait": 402,
+  "wait": 404,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -620,7 +620,8 @@
   "url:youtube.com/watch?v=oQboTqwNVqg": 401,
   "url:www.youtube.com/watch?v=oQboTqwNVqg": 401,
   "url:youtube.com/post/UgkxH8jg4qJD4o8bc-yW-ccsKBHBD3r5EbXt": 403,
-  "url:www.youtube.com/post/UgkxH8jg4qJD4o8bc-yW-ccsKBHBD3r5EbXt": 403
+  "url:www.youtube.com/post/UgkxH8jg4qJD4o8bc-yW-ccsKBHBD3r5EbXt": 403,
+  "url:dinnerqueen.net/taste/1684906": 1
  },
  "entries": [
   {
@@ -7363,6 +7364,22 @@
     "url:www.youtube.com/post/UgkxH8jg4qJD4o8bc-yW-ccsKBHBD3r5EbXt"
    ],
    "no": 403
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "체험단(디너의여왕)",
+   "title": "[릴스][한끼쉐이크] 포켓밀 단백질쉐이크 2차",
+   "prize": "한끼쉐이크 포켓밀 3종×3팩(총 9팩)·30명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1684906",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "인스타 릴스 배송형(무료). 수령인 장대겸·52779·진주 주소 입력, 약관 모두 동의 후 인스타 아이디로 신청 → \"체험단 신청이 완료되었어요!\" 확인. 신청자 271→272.",
+   "keys": [
+    "url:dinnerqueen.net/taste/1684906"
+   ],
+   "no": 404
   }
  ]
 }
