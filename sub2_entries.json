@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-13T15:35:00+09:00",
+ "generatedAt": "2026-12-13T16:05:00+09:00",
  "today": "2026-12-13",
  "source": "서브폰 2 장부",
- "count": 519,
+ "count": 529,
  "summary": {
-  "total": 519,
+  "total": 529,
   "won": 0,
   "lost": 0,
-  "wait": 519,
-  "withAnnounce": 313,
+  "wait": 529,
+  "withAnnounce": 322,
   "announcePassed": 0
  },
  "byKey": {
@@ -1226,7 +1226,27 @@
   "insta:Dgww9GiR925": 518,
   "title:셀트리온저어새서식지보전활동": 518,
   "insta:Dgv792Zz0MQ": 519,
-  "title:컴포저의트리에달고싶은오너먼트는": 519
+  "title:컴포저의트리에달고싶은오너먼트는": 519,
+  "insta:Dgo2SgWP8nw": 520,
+  "title:아쿠아시스먹는샘물'진짜캡'찾기이벤트": 520,
+  "insta:DgyTbNyEZA4": 521,
+  "title:숨은HIPA선물상자찾기퀴즈": 521,
+  "insta:DgqxhaMmTdv": 522,
+  "title:가장먼저보이는세글자는?": 522,
+  "insta:DgZguP6D6KG": 523,
+  "title:겨울힐링초성퀴즈이벤트": 523,
+  "insta:DgrjfBvBQ3b": 524,
+  "title:트리속달콤한비밀,당류는몇g?": 524,
+  "insta:DgeBwTRxBJ4": 525,
+  "title:노키안타이어는몇년도에탄생했을까요?": 525,
+  "insta:DgW3yons4s0": 526,
+  "title:월간국회도서관12월호퀴즈이벤트": 526,
+  "insta:Dgrn8SxIcdN": 527,
+  "title:핫소금꾸브와가장잘어울리는순간은?": 527,
+  "insta:DgrRf8rhXq5": 528,
+  "title:대표님몰래팔로우이벤트": 528,
+  "insta:DgwyHELmPqh": 529,
+  "title:지금나에게딱맞는쑥은어떤쑥인가요?": 529
  },
  "entries": [
   {
@@ -10245,6 +10265,176 @@
    "keys": [
     "insta:Dgv792Zz0MQ",
     "title:컴포저의트리에달고싶은오너먼트는"
+   ]
+  },
+  {
+   "no": 520,
+   "appliedAt": "2026-12-13",
+   "title": "아쿠아시스 먹는샘물 '진짜 캡' 찾기 이벤트",
+   "prize": "아쿠아시스 500ml 1팩 (3명), 2L 1팩 (2명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgo2SgWP8nw/",
+   "announcedAt": "2026-12-15",
+   "note": "신규 팔로우+좋아요+정답(2번) 댓글 — 게시 완료(댓글 214→215)",
+   "platform": "인스타그램",
+   "result": "대기",
+   "keys": [
+    "insta:Dgo2SgWP8nw",
+    "title:아쿠아시스먹는샘물'진짜캡'찾기이벤트"
+   ]
+  },
+  {
+   "no": 521,
+   "appliedAt": "2026-12-13",
+   "title": "숨은 HIPA 선물상자 찾기 퀴즈",
+   "prize": "투썸플레이스 뉴욕 치즈 피스 (30명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "23:59",
+   "url": "https://www.instagram.com/p/DgyTbNyEZA4/",
+   "announcedAt": "2026-12-18",
+   "note": "신규 팔로우+좋아요+정답(5개)+응원 댓글 — 게시 완료(댓글 971→972)",
+   "platform": "인스타그램",
+   "result": "대기",
+   "keys": [
+    "insta:DgyTbNyEZA4",
+    "title:숨은HIPA선물상자찾기퀴즈"
+   ]
+  },
+  {
+   "no": 522,
+   "appliedAt": "2026-12-13",
+   "title": "가장 먼저 보이는 세 글자는?",
+   "prize": "네이버페이 모바일쿠폰 1만원권 (10명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgqxhaMmTdv/",
+   "announcedAt": "2026-12-23",
+   "note": "신규 팔로우+좋아요+'단백질' 댓글 — 게시 완료(댓글 1274→1275)",
+   "platform": "인스타그램",
+   "result": "대기",
+   "keys": [
+    "insta:DgqxhaMmTdv",
+    "title:가장먼저보이는세글자는?"
+   ]
+  },
+  {
+   "no": 523,
+   "appliedAt": "2026-12-13",
+   "title": "겨울 힐링 초성 퀴즈 이벤트",
+   "prize": "메가커피 모바일 금액권 1만원권 (10명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgZguP6D6KG/",
+   "announcedAt": "2027-01-04",
+   "note": "신규 팔로우+좋아요+정답(온천) 댓글 — 게시 완료(댓글 2496→2497)",
+   "platform": "인스타그램",
+   "result": "대기",
+   "keys": [
+    "insta:DgZguP6D6KG",
+    "title:겨울힐링초성퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 524,
+   "appliedAt": "2026-12-13",
+   "title": "트리 속 달콤한 비밀, 당류는 몇 g?",
+   "prize": "Project:H 제로 마들렌 (10명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrjfBvBQ3b/",
+   "announcedAt": "2026-12-24",
+   "note": "신규 팔로우+좋아요+정답(0g) 짧은 댓글 — 게시 완료(댓글 668→669)",
+   "platform": "인스타그램",
+   "result": "대기",
+   "keys": [
+    "insta:DgrjfBvBQ3b",
+    "title:트리속달콤한비밀,당류는몇g?"
+   ]
+  },
+  {
+   "no": 525,
+   "appliedAt": "2026-12-13",
+   "title": "노키안타이어는 몇 년도에 탄생했을까요?",
+   "prize": "투썸플레이스 아메리카노 기프티콘 (10명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgeBwTRxBJ4/",
+   "announcedAt": "2026-12-28",
+   "note": "신규 팔로우+좋아요+정답(1898년) 댓글 — 게시 완료(댓글 892→893)",
+   "platform": "인스타그램",
+   "result": "대기",
+   "keys": [
+    "insta:DgeBwTRxBJ4",
+    "title:노키안타이어는몇년도에탄생했을까요?"
+   ]
+  },
+  {
+   "no": 526,
+   "appliedAt": "2026-12-13",
+   "title": "월간 국회도서관 12월호 퀴즈 이벤트",
+   "prize": "모바일 문화상품권 2만원권",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgW3yons4s0/",
+   "announcedAt": "2026-12-21",
+   "note": "신규 팔로우+좋아요+정답(나침반)+책 댓글 — 게시 완료(댓글 1030→1031)",
+   "platform": "인스타그램",
+   "result": "대기",
+   "keys": [
+    "insta:DgW3yons4s0",
+    "title:월간국회도서관12월호퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 527,
+   "appliedAt": "2026-12-13",
+   "title": "핫소금꾸브와 가장 잘 어울리는 순간은?",
+   "prize": "핫소금꾸브 (10명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgrn8SxIcdN/",
+   "announcedAt": "",
+   "note": "신규 팔로우+좋아요+④번 댓글 — 게시 완료(댓글 403→404). 발표일 미기재(개별 DM)",
+   "platform": "인스타그램",
+   "result": "대기",
+   "keys": [
+    "insta:Dgrn8SxIcdN",
+    "title:핫소금꾸브와가장잘어울리는순간은?"
+   ]
+  },
+  {
+   "no": 528,
+   "appliedAt": "2026-12-13",
+   "title": "대표님 몰래 팔로우 이벤트",
+   "prize": "컴포즈커피 아이스 아메리카노 기프티콘 (5명)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrRf8rhXq5/",
+   "announcedAt": "2026-12-28",
+   "note": "신규 팔로우+좋아요+'참여완료' 댓글 — 게시 완료(댓글 577→578)",
+   "platform": "인스타그램",
+   "result": "대기",
+   "keys": [
+    "insta:DgrRf8rhXq5",
+    "title:대표님몰래팔로우이벤트"
+   ]
+  },
+  {
+   "no": 529,
+   "appliedAt": "2026-12-13",
+   "title": "지금 나에게 딱 맞는 쑥은 어떤 쑥인가요?",
+   "prize": "본인이 뽑은 한율 쑥 제품 (3명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgwyHELmPqh/",
+   "announcedAt": "2026-12-22",
+   "note": "신규 팔로우+좋아요+쑥판텐크림 댓글 — 게시 완료(댓글 556→557)",
+   "platform": "인스타그램",
+   "result": "대기",
+   "keys": [
+    "insta:DgwyHELmPqh",
+    "title:지금나에게딱맞는쑥은어떤쑥인가요?"
    ]
   }
  ]
