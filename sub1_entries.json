@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T15:10:00+09:00",
+ "generatedAt": "2026-12-13T15:34:32+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 362,
+ "count": 365,
  "summary": {
-  "total": 362,
+  "total": 365,
   "won": 0,
   "lost": 0,
-  "wait": 362,
+  "wait": 365,
   "withAnnounce": 208,
   "announcePassed": 0
  },
@@ -533,7 +533,16 @@
   "url:instagram.com/p/DghOcFahLmo": 361,
   "title:서울시민대학올한해응원한마디댓글이벤트": 361,
   "url:instagram.com/p/DgrqaJqkmLe": 362,
-  "title:자담치킨자담이인형키링[자담]2행시이벤트": 362
+  "title:자담치킨자담이인형키링[자담]2행시이벤트": 362,
+  "url:instagram.com/p/Dge33xESr8P": 2,
+  "ig:Dge33xESr8P": 2,
+  "title:써마지FLX2026TVCF캠페인댓글이벤트": 2,
+  "url:instagram.com/p/Dgo2wWEmYym": 2,
+  "ig:Dgo2wWEmYym": 2,
+  "title:한성백제박물관유물이모티콘퀴즈": 2,
+  "url:instagram.com/p/DgoPBuMHzWS": 2,
+  "ig:DgoPBuMHzWS": 2,
+  "title:광동제약헛개차이친구태그댓글이벤트": 2
  },
  "entries": [
   {
@@ -6563,6 +6572,60 @@
    "keys": [
     "url:instagram.com/p/DgrqaJqkmLe",
     "title:자담치킨자담이인형키링[자담]2행시이벤트"
+   ]
+  },
+  {
+   "no": 363,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "써마지® FLX 2026 TVCF 캠페인 댓글 이벤트 (Comment Event)",
+   "prize": "써마지 화장품 세트 (300명 추첨)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dge33xESr8P/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@thermage_kr 팔로우 상태 확인 후 캠페인 영상 감상평 댓글 게시('나를 위해' 문구 언급). 댓글 57→58 확인.",
+   "keys": [
+    "url:instagram.com/p/Dge33xESr8P",
+    "ig:Dge33xESr8P",
+    "title:써마지FLX2026TVCF캠페인댓글이벤트"
+   ]
+  },
+  {
+   "no": 364,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "한성백제박물관 재개관 특별전시 개막 기념 유물 이모티콘 퀴즈 이벤트",
+   "prize": "커피 기프티콘 (150명 추첨)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgo2wWEmYym/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우·좋아요 후 퀴즈 정답(①삼국사기 ②삼국유사 ③흑유계수호 ④세발토기)+전시 기대평 댓글 게시. 댓글 목록에 내 댓글 확인.",
+   "keys": [
+    "url:instagram.com/p/Dgo2wWEmYym",
+    "ig:Dgo2wWEmYym",
+    "title:한성백제박물관유물이모티콘퀴즈"
+   ]
+  },
+  {
+   "no": 365,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "광동제약 헛개차이 친구 태그 댓글 이벤트",
+   "prize": "헛개차이 제품 (100명 추첨)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgoPBuMHzWS/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우 상태(팔로잉) 확인·좋아요 후 '헛개차이' 필요한 지인 태그(@gongsihyeog3)+사연 댓글 게시. 댓글 477→478 확인.",
+   "keys": [
+    "url:instagram.com/p/DgoPBuMHzWS",
+    "ig:DgoPBuMHzWS",
+    "title:광동제약헛개차이친구태그댓글이벤트"
    ]
   }
  ]
