@@ -2,13 +2,13 @@
  "generatedAt": "2026-12-14T09:00:00+09:00",
  "today": "2026-12-14",
  "source": "서브폰 2 장부",
- "count": 553,
+ "count": 554,
  "summary": {
-  "total": 553,
+  "total": 554,
   "won": 0,
   "lost": 0,
-  "wait": 553,
-  "withAnnounce": 337,
+  "wait": 554,
+  "withAnnounce": 338,
   "announcePassed": 0
  },
  "byKey": {
@@ -1286,7 +1286,7 @@
   "gform:H2HsF2KXPA2Kn7Z8A": 1,
   "url:forms.gle/H2HsF2KXPA2Kn7Z8A": 1,
   "title:한국에너지정보문화재단에너지뉴스클리핑e2u홍보캠페인이벤트": 1,
-  "url:www.youtube.com/watch": 553,
+  "url:www.youtube.com/watch": 554,
   "title:기묘한 케이지 《듄: 파트 3》 국내 최초 리뷰 기대평 이벤트": 546,
   "title:아르뫼김치 참을 수 없는 나의 김치 조합 댓글 이벤트": 547,
   "title:NH농협카드 2026 아시아오픈마라톤 X 권화운 시청소감 이벤트": 548,
@@ -1294,7 +1294,8 @@
   "title:다꾸윙미 다이소 트래블러스노트 첫 구독자 나눔 (2번 신청)": 550,
   "title:미래에셋 스마트머니 [두 친구] EP.2 '나만의 투자 기준' 댓글 이벤트": 551,
   "title:롯데 LOTTE 롯데타운 라이트 오픈 댓글 이벤트": 552,
-  "title:한화솔루션 솔루션연구소 EP.2 에코데치 레디 응원 댓글 이벤트": 553
+  "title:한화솔루션 솔루션연구소 EP.2 에코데치 레디 응원 댓글 이벤트": 553,
+  "title:프로미TV-DB손해보험 연말 홈파티 안전 OX 퀴즈 (정답 X)": 554
  },
  "entries": [
   {
@@ -10906,6 +10907,23 @@
    "keys": [
     "url:www.youtube.com/watch",
     "title:한화솔루션 솔루션연구소 EP.2 에코데치 레디 응원 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 554,
+   "appliedAt": "2026-12-14",
+   "title": "프로미TV-DB손해보험 연말 홈파티 안전 OX 퀴즈 (정답 X)",
+   "prize": "네이버페이 상품권 1만원 10명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=jB4GDSd_piI",
+   "result": "대기",
+   "announcedAt": "2027-01-04",
+   "note": "댓글 게시 확인(@gamethreesang)",
+   "keys": [
+    "url:www.youtube.com/watch",
+    "title:프로미TV-DB손해보험 연말 홈파티 안전 OX 퀴즈 (정답 X)"
    ]
   }
  ]
