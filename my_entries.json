@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-13T12:05:51+09:00",
+ "generatedAt": "2026-12-13T14:21:32+09:00",
  "today": "2026-12-13",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 512,
+ "count": 518,
  "summary": {
-  "total": 512,
+  "total": 518,
   "won": 1,
   "lost": 11,
-  "wait": 500,
-  "withAnnounce": 193,
+  "wait": 506,
+  "withAnnounce": 195,
   "announcePassed": 25
  },
  "byKey": {
@@ -1921,9 +1921,189 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
+  },
+  "yt:tU3swmm48Og": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "url:youtube.com/watch?v=tU3swmm48Og": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "gform:1FAIpQLSezrWRzMWiOJlL1028IrykwuchciRkLipHhKfU-nSdJ_1F2uw": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "title:인천광역시의회교육위원회댓글이벤트한아이의오늘은어떤내일이될까요": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "url:www.reb.or.kr/r-one/portal/etc/event01/insertBulletinPage.do": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:한국부동산원부동산테크시세퀴즈": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:imap.incheon.go.kr/sgp/ias/publicSrvy/participate?srvySn=8": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:인천광역시아이맵imap서비스이용만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:STttak8vLHw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=STttak8vLHw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:골프존2026골프존차이나오픈기대평댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "ig:DgoOJYHEiJF": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:www.instagram.com/p/DgoOJYHEiJF": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:요기요2026연말4행시어워즈": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:HjIkzDzFFtM": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "url:youtube.com/watch?v=HjIkzDzFFtM": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "gform:1FAIpQLSenBiX4e2B1dVW0Sv1YER2_c1PRNPDV4VqTDUBMoA29yA1miA": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "title:인천광역시의회행정안전위원회댓글이벤트평범한하루는어떻게지켜질까요": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
   }
  },
  "entries": [
+  {
+   "no": 527,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[인천광역시의회] 행정안전위원회 댓글 이벤트 - 평범한 하루는 어떻게 지켜질까요?",
+   "prize": "다이소 모바일 금액권 1만원 (3명) / 메가커피 HOT 아메리카노 (20명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=HjIkzDzFFtM",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "구독 유지+좋아요(967→968)+정답 '든든' 응원 댓글(@jangbagunirob) → forms.gle/6ebzvbNTSvkSKmLaA 제출 '응답이 기록되었습니다'",
+   "keys": [
+    "yt:HjIkzDzFFtM",
+    "url:youtube.com/watch?v=HjIkzDzFFtM",
+    "gform:1FAIpQLSenBiX4e2B1dVW0Sv1YER2_c1PRNPDV4VqTDUBMoA29yA1miA",
+    "title:인천광역시의회행정안전위원회댓글이벤트평범한하루는어떻게지켜질까요"
+   ]
+  },
+  {
+   "no": 526,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "[요기요] 2026 연말 4행시 어워즈",
+   "prize": "요기요 50,000P 외(장원·기발한 발상 등)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "url": "https://www.instagram.com/p/DgoOJYHEiJF/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@yogiyo_official 신규 팔로우+게시물 좋아요+요기패스 4행시 댓글 게시(@yougyeom0)",
+   "keys": [
+    "ig:DgoOJYHEiJF",
+    "url:www.instagram.com/p/DgoOJYHEiJF",
+    "title:요기요2026연말4행시어워즈"
+   ]
+  },
+  {
+   "no": 525,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[골프존] 2026 골프존 차이나 오픈 기대평 댓글 이벤트",
+   "prize": "커피 상품권 1만원 (10명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "url": "https://www.youtube.com/watch?v=STttak8vLHw",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "신규 구독(골프존)+좋아요+기대평 댓글 게시(@jangbagunirob), 폼 없음",
+   "keys": [
+    "yt:STttak8vLHw",
+    "url:youtube.com/watch?v=STttak8vLHw",
+    "title:골프존2026골프존차이나오픈기대평댓글이벤트"
+   ]
+  },
+  {
+   "no": 524,
+   "appliedAt": "2026-12-13",
+   "platform": "자체사이트",
+   "title": "[인천광역시] 아이맵(I-MAP) 서비스 이용 만족도 조사",
+   "prize": "커피 쿠폰 5,000원권 (50명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "url": "https://imap.incheon.go.kr/sgp/ias/publicSrvy/participate?srvySn=8",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "12문항 작성(일반 시민·남성/30대·2D지도+부동산정보 이용) + 휴대폰 번호 입력 → 설문조사 완료 화면 확인",
+   "keys": [
+    "url:imap.incheon.go.kr/sgp/ias/publicSrvy/participate?srvySn=8",
+    "title:인천광역시아이맵imap서비스이용만족도조사"
+   ]
+  },
+  {
+   "no": 523,
+   "appliedAt": "2026-12-13",
+   "platform": "자체사이트",
+   "title": "[한국부동산원] 부동산테크 시세 퀴즈",
+   "prize": "GS25 모바일 상품권 1만원 (350명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "url": "https://www.reb.or.kr/r-one/portal/etc/event01/insertBulletinPage.do",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "영등포구 2025년 3.3㎡당 아파트 매매시세 3,700만원 확인 → 정답 3700 제출, 응모 완료 확인",
+   "keys": [
+    "url:www.reb.or.kr/r-one/portal/etc/event01/insertBulletinPage.do",
+    "title:한국부동산원부동산테크시세퀴즈"
+   ]
+  },
+  {
+   "no": 522,
+   "appliedAt": "2026-12-13",
+   "platform": "유튜브",
+   "title": "[인천광역시의회] 교육위원회 댓글 이벤트 - 한 아이의 오늘은 어떤 내일이 될까요?",
+   "prize": "크리스피크림 도넛 오리지널글레이즈드 세트 (3명) / 메가커피 HOT 아메리카노 (20명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=tU3swmm48Og",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "구독+좋아요(973→974)+정답 '배움' 응원 댓글(@jangbagunirob) → forms.gle/duw8SQAJdmCHdxLMA 제출 '응답이 기록되었습니다'",
+   "keys": [
+    "yt:tU3swmm48Og",
+    "url:youtube.com/watch?v=tU3swmm48Og",
+    "gform:1FAIpQLSezrWRzMWiOJlL1028IrykwuchciRkLipHhKfU-nSdJ_1F2uw",
+    "title:인천광역시의회교육위원회댓글이벤트한아이의오늘은어떤내일이될까요"
+   ]
+  },
   {
    "no": 521,
    "appliedAt": "2026-12-13",
@@ -4587,7 +4767,7 @@
    "url": "https://mvoting.seoul.go.kr/99953",
    "result": "대기",
    "announcedAt": "",
-   "note": "02-120 문자 인증(5자리 코드) · 전화번호 010-5855-5709만 입력(이름·지역란 없음) · 남성·30대 · 3표: 노들섬 수변문화공간 조성·외로움 없는 서울·한강 드론라이트쇼 · \"투표에 참여해주셔서 감사합니다\" 확인, 투표수 4,482→4,484 (12/12 11:02)",
+   "note": "02-120 문자 인증(5자리 코드) · 전화번호 (전화번호)만 입력(이름·지역란 없음) · 남성·30대 · 3표: 노들섬 수변문화공간 조성·외로움 없는 서울·한강 드론라이트쇼 · \"투표에 참여해주셔서 감사합니다\" 확인, 투표수 4,482→4,484 (12/12 11:02)",
    "keys": [
     "url:mvoting.seoul.go.kr/99953",
     "title:올해가장큰행복을안겨준서울의정책은"
