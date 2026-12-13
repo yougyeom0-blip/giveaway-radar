@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-13T13:12:54+09:00",
+ "generatedAt": "2026-12-13T13:14:14+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 288,
+ "count": 289,
  "summary": {
-  "total": 288,
+  "total": 289,
   "won": 0,
   "lost": 0,
-  "wait": 288,
-  "withAnnounce": 158,
+  "wait": 289,
+  "withAnnounce": 159,
   "announcePassed": 0
  },
  "byKey": {
@@ -431,7 +431,9 @@
   "url:dinnerqueen.net/taste/1684993": 1,
   "title:아이엠프로틴프로틴에너지워터Q": 1,
   "url:dinnerqueen.net/taste/1687882": 1,
-  "title:노벨르아뜰리에시그니처퍼퓸": 1
+  "title:노벨르아뜰리에시그니처퍼퓸": 1,
+  "url:dinnerqueen.net/taste/1688665": 1,
+  "title:대호수산붉은대게이득": 1
  },
  "entries": [
   {
@@ -5198,6 +5200,23 @@
    "keys": [
     "url:dinnerqueen.net/taste/1687882",
     "title:노벨르아뜰리에시그니처퍼퓸"
+   ]
+  },
+  {
+   "no": 289,
+   "appliedAt": "2026-12-13",
+   "platform": "디너의여왕",
+   "title": "[대호수산] 붉은대게이득 통조림 다리살+붉은대게장 31차",
+   "prize": "붉은대게이득 통조림 다리살 1캔 + 영덕 붉은대게장 스틱 1개",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1688665",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "디너의여왕 배송형·블로그. 신청 758/모집 20, 후기 마감 2026-12-31(사진15장·영상1·800자·배너·링크·키워드 게살/게장/안주/반찬/간편식)",
+   "keys": [
+    "url:dinnerqueen.net/taste/1688665",
+    "title:대호수산붉은대게이득"
    ]
   }
  ]
