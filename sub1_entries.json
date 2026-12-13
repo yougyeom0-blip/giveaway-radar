@@ -2,12 +2,12 @@
  "generatedAt": "2026-12-13T17:22:56+09:00",
  "today": "2026-12-14",
  "source": "서브폰 1 장부 441",
- "count": 468,
+ "count": 469,
  "summary": {
-  "total": 468,
+  "total": 469,
   "won": 0,
   "lost": 0,
-  "wait": 468,
+  "wait": 469,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -785,7 +785,9 @@
   "title:2027년 김포시 통합건강증진사업 설문조사": 469,
   "url:docs.google.com/forms/d/e/1faipqlsdgnohqcot-vel-1b1tw6vb-xzklns4de4duoo5fq_9bkwTuw": 470,
   "title:서울문화재단 블로그 올해의 콘텐츠 투표": 470,
-  "url:youtube.com/watch?v=puGIoK3RWOw": 467
+  "url:youtube.com/watch?v=puGIoK3RWOw": 467,
+  "url:form.naver.com/response/lw9eclaerjm": 471,
+  "title:2026년 태백시 10대 뉴스 시민투표": 471
  },
  "entries": [
   {
@@ -8574,6 +8576,21 @@
    "appliedAt": "2026-12-14",
    "result": "대기",
    "no": 470
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "네이버폼",
+   "title": "[태백시] 2026년 태백시 10대 뉴스 시민투표",
+   "prize": "모바일 상품권 5,000원 (50명)",
+   "deadline": "2026-12-17",
+   "url": "https://form.naver.com/response/LW9eClaerjm",
+   "result": "대기",
+   "no": 471,
+   "note": "비로그인 제출 완료(후보 5건 선택·연락처)",
+   "keys": [
+    "url:form.naver.com/response/lw9eclaerjm",
+    "title:2026년 태백시 10대 뉴스 시민투표"
+   ]
   }
  ]
 }
