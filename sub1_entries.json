@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T16:41:31+09:00",
+ "generatedAt": "2026-12-13T16:42:36+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 407,
+ "count": 408,
  "summary": {
-  "total": 407,
+  "total": 408,
   "won": 0,
   "lost": 0,
-  "wait": 407,
+  "wait": 408,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -624,7 +624,8 @@
   "url:dinnerqueen.net/taste/1684906": 1,
   "url:dinnerqueen.net/taste/1684979": 1,
   "url:dinnerqueen.net/taste/1684977": 1,
-  "url:dinnerqueen.net/taste/1684967": 1
+  "url:dinnerqueen.net/taste/1684967": 1,
+  "url:dinnerqueen.net/taste/1662653": 1
  },
  "entries": [
   {
@@ -7431,6 +7432,22 @@
     "url:dinnerqueen.net/taste/1684967"
    ],
    "no": 407
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "체험단(디너의여왕)",
+   "title": "[릴스][남도수산] 전복장조림 4차",
+   "prize": "전복장조림 1kg·5명",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1662653",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "인스타 릴스 배송형(무료). 약관 모두 동의 후 인스타 아이디로 신청 → \"신청해주셔서 감사해요 :)\" 화면 확인(신청자 284명).",
+   "keys": [
+    "url:dinnerqueen.net/taste/1662653"
+   ],
+   "no": 408
   }
  ]
 }
