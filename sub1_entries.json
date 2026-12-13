@@ -2,13 +2,13 @@
  "generatedAt": "2026-12-13T13:22:29+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 299,
+ "count": 316,
  "summary": {
-  "total": 299,
+  "total": 316,
   "won": 0,
   "lost": 0,
-  "wait": 299,
-  "withAnnounce": 163,
+  "wait": 316,
+  "withAnnounce": 180,
   "announcePassed": 0
  },
  "byKey": {
@@ -453,7 +453,24 @@
   "naverform:FZMiiZpMAaY": 2,
   "title:인문네트워크사용자편의성만족도조사": 2,
   "gform:1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw": 2,
-  "title:지방시대위원회국민의견수렴설문우리지역어떤미래를꿈꾸나요": 2
+  "title:지방시대위원회국민의견수렴설문우리지역어떤미래를꿈꾸나요": 2,
+  "dinnerqueen:1665454": 1,
+  "dinnerqueen:1685741": 1,
+  "dinnerqueen:1685593": 1,
+  "dinnerqueen:1685573": 1,
+  "dinnerqueen:1685539": 1,
+  "dinnerqueen:1688518": 1,
+  "dinnerqueen:1688619": 1,
+  "dinnerqueen:1685647": 1,
+  "dinnerqueen:1685737": 1,
+  "dinnerqueen:1685599": 1,
+  "dinnerqueen:1688374": 1,
+  "dinnerqueen:1688103": 1,
+  "dinnerqueen:1685686": 1,
+  "dinnerqueen:1693715": 1,
+  "dinnerqueen:1693623": 1,
+  "dinnerqueen:1693700": 1,
+  "dinnerqueen:1693595": 1
  },
  "entries": [
   {
@@ -5407,6 +5424,295 @@
    "keys": [
     "gform:1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw",
     "title:지방시대위원회국민의견수렴설문우리지역어떤미래를꿈꾸나요"
+   ]
+  },
+{
+   "no": 300,
+   "appliedAt": "2026-12-13",
+   "platform": "디너의여왕",
+   "title": "[푸드올로지] 지중해 올리브오일 21차",
+   "prize": "푸드올로지 지중해 올리브오일 1box",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1665454",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "블로그 리뷰(사진15+·영상1·800자↑·배너·구매링크), 180일 전체공개. 추가금액 없음. 리뷰 12.16–12.30",
+   "keys": [
+    "dinnerqueen:1665454",
+    "title:[푸드올로지]지중해올리브오일21차"
+   ]
+  },
+{
+   "no": 301,
+   "appliedAt": "2026-12-13",
+   "platform": "디너의여왕",
+   "title": "[밀라노] 밀라노 시리얼 세트 0차",
+   "prize": "밀라노 시리얼 세트 60g*3개",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1685741",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "블로그 리뷰(사진15+·영상1·800자↑·배너·구매링크). 추가금액 없음. 리뷰 12.15–12.29",
+   "keys": [
+    "dinnerqueen:1685741",
+    "title:[밀라노]밀라노시리얼세트0차"
+   ]
+  },
+{
+   "no": 302,
+   "appliedAt": "2026-12-13",
+   "platform": "디너의여왕",
+   "title": "[완숙미인토마토] 토마토즙 0차",
+   "prize": "완숙미인토마토즙 20개(24,500원 상당)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1685593",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "블로그 리뷰(사진15+·영상1·800자↑·배너·구매링크). 추가금액 없음. 리뷰 12.15–12.29",
+   "keys": [
+    "dinnerqueen:1685593",
+    "title:[완숙미인토마토]토마토즙0차"
+   ]
+  },
+{
+   "no": 303,
+   "appliedAt": "2026-12-13",
+   "platform": "디너의여왕",
+   "title": "[현선농장] 제주 레드비트 0차",
+   "prize": "제주 레드비트 5kg",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1685573",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "블로그 리뷰(사진15+·영상1·800자↑·배너·구매링크). 추가금액 없음. 리뷰 12.15–12.29",
+   "keys": [
+    "dinnerqueen:1685573",
+    "title:[현선농장]제주레드비트0차"
+   ]
+  },
+{
+   "no": 304,
+   "appliedAt": "2026-12-13",
+   "platform": "디너의여왕",
+   "title": "[스파이스업 키친] 무함마라 파프리카소스 0차",
+   "prize": "무함마라 프리카소스 1병",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1685539",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "블로그 리뷰(사진15+·영상1·800자↑·배너·구매링크). 추가금액 없음. 리뷰 12.15–12.29",
+   "keys": [
+    "dinnerqueen:1685539",
+    "title:[스파이스업키친]무함마라파프리카소스0차"
+   ]
+  },
+{
+   "no": 305,
+   "appliedAt": "2026-12-13",
+   "platform": "디너의여왕",
+   "title": "[세은바이오] 블랙빈 프로틴 밸런스 쉐이크 0차",
+   "prize": "블랙빈 프로틴 밸런스 스틱포 쉐이크 30g 10포",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1688518",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "블로그 리뷰(사진15+·영상1·800자↑·배너·구매링크). 추가금액 없음. 리뷰 12.16–12.30",
+   "keys": [
+    "dinnerqueen:1688518",
+    "title:[세은바이오]블랙빈프로틴밸런스쉐이크0차"
+   ]
+  },
+{
+   "no": 306,
+   "appliedAt": "2026-12-13",
+   "platform": "디너의여왕",
+   "title": "[이레우리밀] 호두과자 0차",
+   "prize": "백앙금과자 350g 2개(10,000원 상당)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1688619",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "블로그 리뷰(사진15+·영상1·800자↑·배너·구매링크). 추가금액 없음. 리뷰 12.16–12.30",
+   "keys": [
+    "dinnerqueen:1688619",
+    "title:[이레우리밀]호두과자0차"
+   ]
+  },
+{
+   "no": 307,
+   "appliedAt": "2026-12-13",
+   "platform": "디너의여왕",
+   "title": "[리피] 친환경 유럽채소 10차",
+   "prize": "친환경 유럽채소 1kg",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1685647",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "블로그 리뷰(사진15+·영상1·800자↑·배너·구매링크). 추가금액 없음. 리뷰 12.16–12.30",
+   "keys": [
+    "dinnerqueen:1685647",
+    "title:[리피]친환경유럽채소10차"
+   ]
+  },
+{
+   "no": 308,
+   "appliedAt": "2026-12-13",
+   "platform": "디너의여왕",
+   "title": "[농업회사법인 플루토스] 토마토 0차",
+   "prize": "유럽종 토마토 2.5kg 로얄과(8,900원 상당)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1685737",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "블로그 리뷰(사진15+·영상1·800자↑·배너·구매링크). 추가금액 없음. 리뷰 12.16–12.30",
+   "keys": [
+    "dinnerqueen:1685737",
+    "title:[농업회사법인플루토스]토마토0차"
+   ]
+  },
+{
+   "no": 309,
+   "appliedAt": "2026-12-13",
+   "platform": "디너의여왕",
+   "title": "[테이블코치] 스틱형 채소토핑 16차",
+   "prize": "테이블코치 스틱형 채소토핑 6g 14개(1박스)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1685599",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "블로그 리뷰(사진15+·영상1·800자↑·배너·구매처링크). 추가금액 없음. 리뷰 12.16–12.30",
+   "keys": [
+    "dinnerqueen:1685599",
+    "title:[테이블코치]스틱형채소토핑16차"
+   ]
+  },
+{
+   "no": 310,
+   "appliedAt": "2026-12-13",
+   "platform": "디너의여왕",
+   "title": "[토마토마을-0822] 스테비아 방울토마토 0차",
+   "prize": "스테비아 방울토마토 2kg(13,900원 상당)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1688374",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "블로그 리뷰(사진15+·영상1·800자↑·배너·구매링크). 추가금액 없음. 리뷰 12.16–12.30",
+   "keys": [
+    "dinnerqueen:1688374",
+    "title:[토마토마을-0822]스테비아방울토마토0차"
+   ]
+  },
+{
+   "no": 311,
+   "appliedAt": "2026-12-13",
+   "platform": "디너의여왕",
+   "title": "[엄마회사] 돈까스소스 0차",
+   "prize": "경양식 돈까스소스 500g 1개",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1688103",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "블로그 리뷰(사진15+·영상1·800자↑·배너·구매링크). 추가금액 없음. 리뷰 12.16–12.30",
+   "keys": [
+    "dinnerqueen:1688103",
+    "title:[엄마회사]돈까스소스0차"
+   ]
+  },
+{
+   "no": 312,
+   "appliedAt": "2026-12-13",
+   "platform": "디너의여왕",
+   "title": "[미담기프트] 호두정과 엽서타입 2차",
+   "prize": "미담기프트 호두정과 엽서타입 7개(32,400원 상당)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1685686",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "블로그 리뷰(사진15+·영상1·800자↑·배너·구매처링크·오프라인 장소 첨부). 추가금액 없음. 리뷰 12.16–12.30",
+   "keys": [
+    "dinnerqueen:1685686",
+    "title:[미담기프트]호두정과엽서타입2차"
+   ]
+  },
+{
+   "no": 313,
+   "appliedAt": "2026-12-13",
+   "platform": "디너의여왕",
+   "title": "[삼풍참기름] 참기름 들기름 세트 0차",
+   "prize": "삼풍 참기름·들기름 세트 350ml 1개",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1693715",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "블로그 리뷰(사진15+·영상1·800자↑·배너·구매링크·필수 키워드 5종). 추가금액 없음. 리뷰 12.17–12.31",
+   "keys": [
+    "dinnerqueen:1693715",
+    "title:[삼풍참기름]참기름들기름세트0차"
+   ]
+  },
+{
+   "no": 314,
+   "appliedAt": "2026-12-13",
+   "platform": "디너의여왕",
+   "title": "[오늘의 곡물] 콩 서리태 0차",
+   "prize": "서리태 1kg",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1693623",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "블로그 리뷰(사진15+·영상1·800자↑·배너·구매링크). 추가금액 없음. 리뷰 12.17–12.31",
+   "keys": [
+    "dinnerqueen:1693623",
+    "title:[오늘의곡물]콩서리태0차"
+   ]
+  },
+{
+   "no": 315,
+   "appliedAt": "2026-12-13",
+   "platform": "디너의여왕",
+   "title": "[달 헤는 밤] 흑하랑 0차",
+   "prize": "흑하랑 스틱젤리 블루베리맛 15g 14포(28,800원 상당)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1693700",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "블로그 리뷰(사진15+·영상1·800자↑·배너·구매링크). 추가금액 없음. 리뷰 12.17–12.31",
+   "keys": [
+    "dinnerqueen:1693700",
+    "title:[달헤는밤]흑하랑0차"
+   ]
+  },
+{
+   "no": 316,
+   "appliedAt": "2026-12-13",
+   "platform": "디너의여왕",
+   "title": "[대전F&B] 전주한옥마을 맥주 세트 12차",
+   "prize": "전주한옥마을 맥주 500mL 2캔 + 초코김스낵 선물용 30g 3팩",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1693595",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "블로그 리뷰(사진15+·영상1·800자↑·배너·링크, 주류 만19세 확인 문항 기재). 추가금액 없음. 리뷰 12.18–2027.01.01",
+   "keys": [
+    "dinnerqueen:1693595",
+    "title:[대전F&B]전주한옥마을맥주세트12차"
    ]
   }
  ]
