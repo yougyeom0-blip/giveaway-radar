@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-13T19:40:00+09:00",
+ "generatedAt": "2026-12-13T16:37:46+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 402,
+ "count": 403,
  "summary": {
-  "total": 402,
+  "total": 403,
   "won": 0,
   "lost": 0,
   "wait": 402,
@@ -618,7 +618,9 @@
   "url:youtube.com/watch?v=Z8NAslq4BGw": 400,
   "url:www.youtube.com/watch?v=Z8NAslq4BGw": 400,
   "url:youtube.com/watch?v=oQboTqwNVqg": 401,
-  "url:www.youtube.com/watch?v=oQboTqwNVqg": 401
+  "url:www.youtube.com/watch?v=oQboTqwNVqg": 401,
+  "url:youtube.com/post/UgkxH8jg4qJD4o8bc-yW-ccsKBHBD3r5EbXt": 403,
+  "url:www.youtube.com/post/UgkxH8jg4qJD4o8bc-yW-ccsKBHBD3r5EbXt": 403
  },
  "entries": [
   {
@@ -7344,6 +7346,23 @@
    "keys": [
     "gform:1FAIpQLSdgKVN4hNVPRMfwU3PfE-6q7w6nuqOGMFMlJgYesVGfIPpq5w"
    ]
+  },
+  {
+   "platform": "유튜브·네이버폼",
+   "title": "🎁EVENT🎁 기본사회위원회 <기본의 발견 EP.02 지방도시 편> 댓글 이벤트",
+   "prize": "메가MGC커피 아메리카노 (추첨 50명)",
+   "deadline": "2026-12-18",
+   "url": "https://www.youtube.com/post/UgkxH8jg4qJD4o8bc-yW-ccsKBHBD3r5EbXt",
+   "appliedAt": "2026-12-13",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": "23:59",
+   "note": "허니팁(@허니팁들) 계정으로 게시물 좋아요·지방도시 고민 댓글 게시, 채널 구독(구독중 캡처) 완료 후 네이버폼(form.naver.com/response/iz8RQH01J1)에 닉네임·구독 인증샷·댓글 인증샷·성함·연락처·동의 제출('답변이 제출되었습니다' 확인).",
+   "keys": [
+    "url:youtube.com/post/UgkxH8jg4qJD4o8bc-yW-ccsKBHBD3r5EbXt",
+    "url:www.youtube.com/post/UgkxH8jg4qJD4o8bc-yW-ccsKBHBD3r5EbXt"
+   ],
+   "no": 403
   }
  ]
 }
