@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-14T08:07:19+09:00",
+ "generatedAt": "2026-12-14T08:20:00+09:00",
  "today": "2026-12-14",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 545,
+ "count": 547,
  "summary": {
-  "total": 545,
+  "total": 547,
   "won": 1,
   "lost": 12,
-  "wait": 532,
+  "wait": 534,
   "withAnnounce": 214,
   "announcePassed": 24
  },
@@ -2201,6 +2201,26 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
+  },
+  "gform:1FAIpQLSdmh_AjlVtGOwUJ2cLPbdufidqEfHuuhtgBV0Dc8nobc4lPtg": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:참괜찮은강소기업플랫폼의견조사개인": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "gform:1FAIpQLSeFcB1horrPiU3bhkKARN7Gvfn9dUa8AzjR3nyW7X-P4eK8bg": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:Dgy7X2ljwEF": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:전남광주경제자유구역청연말응원이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
   }
  },
  "entries": [
@@ -11682,6 +11702,41 @@
    "keys": [
     "naverform:JjrD6W0OeUR",
     "title:로봇랜드3백만번째고객감사"
+   ]
+  },
+  {
+   "no": 562,
+   "appliedAt": "2026-12-14",
+   "platform": "구글폼",
+   "title": "참 괜찮은 강소기업 플랫폼 의견조사 (개인)",
+   "prize": "커피 상품권 (100명 추첨)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdmh_AjlVtGOwUJ2cLPbdufidqEfHuuhtgBV0Dc8nobc4lPtg/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "인스타 @smart_kbiz 게시물 경유 · 5페이지 설문(비수도권·대졸 선택) · 최종 \"응답이 기록되었습니다\"",
+   "keys": [
+    "gform:1FAIpQLSdmh_AjlVtGOwUJ2cLPbdufidqEfHuuhtgBV0Dc8nobc4lPtg",
+    "title:참괜찮은강소기업플랫폼의견조사개인"
+   ]
+  },
+  {
+   "no": 563,
+   "appliedAt": "2026-12-14",
+   "platform": "구글폼",
+   "title": "전남광주경제자유구역청 연말 응원 이벤트",
+   "prize": "메가MGC커피 아메리카노 (100명 추첨)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeFcB1horrPiU3bhkKARN7Gvfn9dUa8AzjR3nyW7X-P4eK8bg/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "인스타 @jgfez_official 팔로우 + 팔로우 인증 캡처 업로드 + 응원 메시지 · \"응답이 기록되었습니다\"",
+   "keys": [
+    "gform:1FAIpQLSeFcB1horrPiU3bhkKARN7Gvfn9dUa8AzjR3nyW7X-P4eK8bg",
+    "insta:Dgy7X2ljwEF",
+    "title:전남광주경제자유구역청연말응원이벤트"
    ]
   }
  ]
