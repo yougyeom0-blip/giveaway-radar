@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-13T15:10:00+09:00",
+ "generatedAt": "2026-12-13T15:45:00+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 348,
+ "count": 349,
  "summary": {
-  "total": 348,
+  "total": 349,
   "won": 0,
   "lost": 0,
-  "wait": 348,
+  "wait": 349,
   "withAnnounce": 200,
   "announcePassed": 0
  },
@@ -519,7 +519,9 @@
   "gform:1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA": 1,
   "url:ktc.go.kr/noticeView.do?bbsId=313&menuId=23": 1,
   "url:naver.me/GYDRZBqm": 1,
-  "naverform:LUUgtt0cXOn": 1
+  "naverform:LUUgtt0cXOn": 1,
+  "url:data1window.kr/": 1,
+  "gform:1FAIpQLScRb7gTeoVK-5d10OwS96I7W-TPrBMXVC0_FqEi05XZP7iPaQ": 1
  },
  "entries": [
   {
@@ -6313,6 +6315,23 @@
     "naverform:LUUgtt0cXOn"
    ],
    "no": 348
+  },
+  {
+   "appliedAt": "2026-12-13",
+   "platform": "구글폼",
+   "title": "국가통합데이터플랫폼(원-윈도우) 홈페이지 만족도 설문조사",
+   "prize": "편의점 상품권 (추첨 100명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScRb7gTeoVK-5d10OwS96I7W-TPrBMXVC0_FqEi05XZP7iPaQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "data1window.kr 만족도조사 배너 → 구글폼 5페이지. 이용목적 데이터 검색·조회·월1회 이하·PC, 설계/기능/데이터품질/편의성/서비스/활용 만족도 전 항목 최고등급, 전반 만족·재방문 매우 있다, 주관식 3문항 작성, 성명·연락처·남·30대·직장인(민간기업) 동의 제출('참여해주셔서 감사합니다')",
+   "keys": [
+    "url:data1window.kr/",
+    "gform:1FAIpQLScRb7gTeoVK-5d10OwS96I7W-TPrBMXVC0_FqEi05XZP7iPaQ"
+   ],
+   "no": 349
   }
  ]
 }
