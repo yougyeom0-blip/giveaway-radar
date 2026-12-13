@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-14T08:45:00+09:00",
+ "generatedAt": "2026-12-14T09:15:00+09:00",
  "today": "2026-12-14",
  "source": "서브폰 3 장부",
- "count": 221,
+ "count": 222,
  "summary": {
-  "total": 221,
+  "total": 222,
   "won": 0,
   "lost": 3,
-  "wait": 218,
-  "withAnnounce": 121,
+  "wait": 219,
+  "withAnnounce": 122,
   "announcePassed": 14
  },
  "byKey": {
@@ -727,6 +727,10 @@
   "insta:DgwoNc4P_zL": {
    "result": "대기",
    "announcedAt": "2026-12-16"
+  },
+  "yt:wE-ckZoBX9s": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
   }
  },
  "entries": [
@@ -4467,6 +4471,24 @@
     "title:울산광역시교육청 학생 밴드 콘서트 응원 댓글 이벤트"
    ],
    "no": 222
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브",
+   "title": "[신한라이프] 자궁경부암 O/X 댓글 이벤트",
+   "prize": "투썸플레이스 아메리카노 R (30명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=wE-ckZoBX9s",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "@공시혁-u8v로 구독(알림설정 버튼으로 전환 확인)·좋아요·댓글 게시, 최신순 '0초 전' 노출 확인. 폼 없음(댓글만으로 참여 완료)",
+   "keys": [
+    "url:https://www.youtube.com/watch?v=wE-ckZoBX9s",
+    "yt:wE-ckZoBX9s",
+    "title:신한라이프 자궁경부암 O/X 댓글 이벤트"
+   ],
+   "no": 223
   }
  ]
 }
