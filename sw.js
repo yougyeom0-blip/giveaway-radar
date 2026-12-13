@@ -5,8 +5,8 @@
    · 앱 셸(index·css·js·아이콘·manifest): 설치할 때 미리 받아 두고, 뒤에서 조용히 갱신한다.
    · 다른 출처(CDN 폰트)는 가로채지 않는다.
    · VERSION 을 올리면 활성화될 때 예전 캐시를 지운다.
-   · events.json 은 600KB 안팎이라 캐시는 '최근 한 벌'만 남기도록 이름을 고정해 덮어쓴다. */
-const VERSION = "radar-v6";
+   · events.json 은 4MB 안팎(3,300여 건)이라 캐시는 '최근 한 벌'만 남기도록 이름을 고정해 덮어쓴다. */
+const VERSION = "radar-v7";
 const SHELL = VERSION + "-shell";
 const ASSET = VERSION + "-asset";
 
