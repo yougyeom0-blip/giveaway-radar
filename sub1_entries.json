@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-13T13:15:36+09:00",
+ "generatedAt": "2026-12-13T13:20:20+09:00",
  "today": "2026-12-13",
  "source": "서브폰 1 장부 228",
- "count": 294,
+ "count": 298,
  "summary": {
-  "total": 294,
+  "total": 298,
   "won": 0,
   "lost": 0,
-  "wait": 294,
-  "withAnnounce": 159,
+  "wait": 298,
+  "withAnnounce": 163,
   "announcePassed": 0
  },
  "byKey": {
@@ -443,7 +443,15 @@
   "insta:DgZEAlHvYY6": 2,
   "url:instagram.com/p/DgZEAlHvYY6": 2,
   "insta:DggfbwDE_4k": 2,
-  "url:instagram.com/p/DggfbwDE_4k": 2
+  "url:instagram.com/p/DggfbwDE_4k": 2,
+  "gform:1FAIpQLSf59nsrwS3zM0jsOS3yC0nv_NlesOIm7UyyBeDVFW0MRqehCQ": 2,
+  "title:농어업농어촌특별위원회2026SNS활동만족도조사": 2,
+  "naverform:EvI2yz9ZKV7": 2,
+  "title:코로나피해소상공인특별채무조정프로그램정식명칭공모": 2,
+  "naverform:IA1tV0IbRxU": 2,
+  "title:정원문화힐링센터누리집둘러보기인증이벤트": 2,
+  "naverform:FZMiiZpMAaY": 2,
+  "title:인문네트워크사용자편의성만족도조사": 2
  },
  "entries": [
   {
@@ -5312,6 +5320,74 @@
    "keys": [
     "insta:DggfbwDE_4k",
     "url:instagram.com/p/DggfbwDE_4k"
+   ]
+  },
+  {
+   "no": 295,
+   "appliedAt": "2026-12-13",
+   "platform": "구글폼",
+   "title": "[EVENT] 대통령직속 농어업·농어촌특별위원회 2026 SNS 활동 만족도 조사",
+   "prize": "커피 기프티콘 1만원권 (50명 추첨)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSf59nsrwS3zM0jsOS3yC0nv_NlesOIm7UyyBeDVFW0MRqehCQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "유튜브·블로그 채널 만족도 설문(전 문항 최고점)+이름·연락처 제출, '참여해주셔서 감사합니다' 확인",
+   "keys": [
+    "gform:1FAIpQLSf59nsrwS3zM0jsOS3yC0nv_NlesOIm7UyyBeDVFW0MRqehCQ",
+    "title:농어업농어촌특별위원회2026SNS활동만족도조사"
+   ]
+  },
+  {
+   "no": 296,
+   "appliedAt": "2026-12-13",
+   "platform": "네이버폼",
+   "title": "'코로나 피해 소상공인 특별채무조정 프로그램' 정식 명칭 공모",
+   "prize": "최고상 200만원 상당 (참가상 포함)",
+   "deadline": "2026-12-30",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/EvI2yz9ZKV7",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "명칭 '다시봄 채무조정' 제안+제안 이유 작성, 개인정보 동의·유의사항 확인 후 제출('답변이 제출되었습니다' 확인)",
+   "keys": [
+    "naverform:EvI2yz9ZKV7",
+    "title:코로나피해소상공인특별채무조정프로그램정식명칭공모"
+   ]
+  },
+  {
+   "no": 297,
+   "appliedAt": "2026-12-13",
+   "platform": "네이버폼",
+   "title": "정원문화힐링센터 누리집 둘러보기 인증 이벤트",
+   "prize": "네이버페이 5,000원권 (50명 추첨)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/IA1tV0IbRxU",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "서울정원문화힐링센터(가드닝라운지) 안내 페이지 캡처 첨부+축하 메시지, '답변이 제출되었습니다' 확인",
+   "keys": [
+    "naverform:IA1tV0IbRxU",
+    "title:정원문화힐링센터누리집둘러보기인증이벤트"
+   ]
+  },
+  {
+   "no": 298,
+   "appliedAt": "2026-12-13",
+   "platform": "네이버폼",
+   "title": "인문 네트워크 사용자 편의성 만족도 조사",
+   "prize": "커피 기프티콘 5,000원 상당 (25명 추첨)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/FZMiiZpMAaY",
+   "result": "대기",
+   "announcedAt": "2026-12-30",
+   "note": "6페이지 만족도 설문(전 항목 최고점)+개선 의견 129자, '답변이 제출되었습니다' 확인",
+   "keys": [
+    "naverform:FZMiiZpMAaY",
+    "title:인문네트워크사용자편의성만족도조사"
    ]
   }
  ]
