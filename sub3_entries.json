@@ -2,13 +2,13 @@
  "generatedAt": "2026-12-13T10:35:00+09:00",
  "today": "2026-12-13",
  "source": "서브폰 3 장부",
- "count": 200,
+ "count": 201,
  "summary": {
-  "total": 200,
+  "total": 201,
   "won": 0,
   "lost": 0,
-  "wait": 200,
-  "withAnnounce": 112,
+  "wait": 201,
+  "withAnnounce": 113,
   "announcePassed": 1
  },
  "byKey": {
@@ -723,6 +723,10 @@
   "gshort:KKcTVswa7KA4HbQW8": {
    "result": "대기",
    "announcedAt": "2026-12-21"
+  },
+  "insta:DgwoNc4P_zL": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
   }
  },
  "entries": [
@@ -4105,6 +4109,23 @@
    "keys": [
     "youtube:ee2nQlOXquY",
     "title:성남TV SN스케이프 7 성남 가을 댓글"
+   ]
+  },
+  {
+   "no": 202,
+   "appliedAt": "2026-12-13",
+   "platform": "인스타그램",
+   "title": "캐릭터 이름 지어주고 또래오래 5만원 받자 이벤트",
+   "prize": "또래오래 자사앱 금액권 5만원(3명) / 올리브영 모바일 상품권 5천원(50명)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgwoNc4P_zL/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@toreore_official 팔로우 + 캐릭터 이름 3개 댓글 게시(댓글 1193→1194 확인), 친구 2명 태그",
+   "keys": [
+    "insta:DgwoNc4P_zL",
+    "title:캐릭터 이름 지어주고 또래오래 5만원 받자 이벤트"
    ]
   }
  ]
