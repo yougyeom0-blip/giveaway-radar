@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-15T02:35:00+09:00",
+ "generatedAt": "2026-12-15T03:20:12+09:00",
  "today": "2026-12-15",
  "source": "서브폰 2 장부",
- "count": 678,
+ "count": 685,
  "summary": {
-  "total": 678,
+  "total": 685,
   "won": 0,
   "lost": 0,
-  "wait": 678,
-  "withAnnounce": 431,
+  "wait": 685,
+  "withAnnounce": 434,
   "announcePassed": 0
  },
  "byKey": {
@@ -1324,7 +1324,7 @@
   "title:BeFM Kids 🎁이벤트 EP 07 Happy Thanksgiving (I am thankful for ___)": 1,
   "url:www.youtube.com/watch?v=pJnK-a8gX_M": 1,
   "title:노랑돌 EPOMAKER QK108 키보드 구독자이벤트(감상평)": 1,
-  "url:www.youtube.com/watch?v=MS4Nsltj5oM": 1,
+  "url:www.youtube.com/watch?v=MS4Nsltj5oM": 2,
   "title:LG유플러스 Simple. Lab EP.06 화담숲 초대 시청소감+다음 행사 경험 댓글": 1,
   "url:www.youtube.com/watch?v=M6s9-oB1Tqo": 1,
   "title:NH농협상호금융 NH지갑참견 EP.02 월급날 기다려지는 일 댓글 이벤트": 1,
@@ -1458,7 +1458,7 @@
   "url:www.youtube.com/watch?v=AzwgXN4SyNU": 1,
   "title:대구누수연구소 구독자 이벤트 4차 (중국 출장 브이로그)": 1,
   "gform:1FAIpQLSflxCg4lde0lGIOr1tagyyAPkLihECCLDwEhYSMRkRXmVhcaQ": 1,
-  "url:www.youtube.com/watch?v=VY6IFvBQ0Ts": 1,
+  "url:www.youtube.com/watch?v=VY6IFvBQ0Ts": 2,
   "title:NH콕뱅크 X 오상욱 광고 감상평 댓글 이벤트": 1,
   "url:www.youtube.com/watch?v=wKd2OXqvvMM": 1,
   "title:부산시의회 상임위원회 플레이리스트 기획재경×행정문화": 1,
@@ -1559,7 +1559,19 @@
   "url:docs.google.com/forms/d/e/1FAIpQLSeo82craizMOCtQS21Vx37ewcH2zdgXcuqIfHuTItg6TfPUgw/viewform": 1,
   "title:[EVENT] 한국호야렌즈 인스타 팔로우 이벤트": 1,
   "url:www.instagram.com/p/Dgy9Ho9JQo6": 1,
-  "title:크리스마스 소원 적고 다이소 상품권 챙기자 이벤트 (LG헬로비전)": 1
+  "title:크리스마스 소원 적고 다이소 상품권 챙기자 이벤트 (LG헬로비전)": 1,
+  "url:docs.google.com/forms/d/e/1FAIpQLScOnW3xys3HdnMbbLmEPsfjemUeR-AeHGpK2WkqHhEvIYTkGw/viewform": 1,
+  "title:월간 통상 12월 퀴즈 이벤트": 1,
+  "url:docs.google.com/forms/d/e/1FAIpQLSebkfHZ0LBfUFfdbgPGJCgOKxMQyjkelrEjsurqVpAWXiHe9Q/viewform": 1,
+  "title:도전! 광업 골든벨 퀴즈 이벤트": 1,
+  "title:NH콕뱅크 X 오상욱 영상 감상평 이벤트": 1,
+  "title:LG유플러스 Simple. Lab Interview EP.06 화담숲 초대": 1,
+  "url:docs.google.com/forms/d/e/1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw/viewform": 1,
+  "title:지방시대위원회 국민 의견 수렴 설문 (우리 지역, 어떤 미래를 꿈꾸나요?)": 1,
+  "url:docs.google.com/forms/d/e/1FAIpQLSdC2MxpVigjskfRGYDJH-iuMQombZXOLEFo3luyyHajUh0K5Q/viewform": 1,
+  "title:한국교통안전공단 자동차주행거리통계 대국민 의견 설문": 1,
+  "url:forms.cloud.microsoft/pages/responsepage.aspx?id=il3GZliRIUWi2GZJY9tI5P_jc6Gb6zBKj5kIeE7fImdUNVFTTTBTOFlRMUxDUENBTEswMDVMU0tSWC4u": 1,
+  "title:아트캠페인 에코매거진 환경 퀴즈 이벤트 (Eco Quiz)": 1
  },
  "entries": [
   {
@@ -13298,6 +13310,125 @@
    "keys": [
     "url:www.instagram.com/p/Dgy9Ho9JQo6",
     "title:크리스마스 소원 적고 다이소 상품권 챙기자 이벤트 (LG헬로비전)"
+   ]
+  },
+  {
+   "no": 679,
+   "appliedAt": "2026-12-15",
+   "title": "월간 통상 12월 퀴즈 이벤트",
+   "prize": "커피 기프티콘 (정답자 중 10명 추첨)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScOnW3xys3HdnMbbLmEPsfjemUeR-AeHGpK2WkqHhEvIYTkGw/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "낱말퍼즐(가로 CBAM·세로 탄소누출)+4지선다 ➍ 제출 완료, '응답이 기록되었습니다' 확인",
+   "keys": [
+    "url:docs.google.com/forms/d/e/1FAIpQLScOnW3xys3HdnMbbLmEPsfjemUeR-AeHGpK2WkqHhEvIYTkGw/viewform",
+    "title:월간 통상 12월 퀴즈 이벤트"
+   ]
+  },
+  {
+   "no": 680,
+   "appliedAt": "2026-12-15",
+   "title": "도전! 광업 골든벨 퀴즈 이벤트",
+   "prize": "1만원 커피쿠폰 (다득점자 중 25명 추첨)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSebkfHZ0LBfUFfdbgPGJCgOKxMQyjkelrEjsurqVpAWXiHe9Q/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "OX 2문항+객관식 3문항 정답 제출, 점수 100/100 확인",
+   "keys": [
+    "url:docs.google.com/forms/d/e/1FAIpQLSebkfHZ0LBfUFfdbgPGJCgOKxMQyjkelrEjsurqVpAWXiHe9Q/viewform",
+    "title:도전! 광업 골든벨 퀴즈 이벤트"
+   ]
+  },
+  {
+   "no": 681,
+   "appliedAt": "2026-12-15",
+   "title": "NH콕뱅크 X 오상욱 영상 감상평 이벤트",
+   "prize": "투썸플레이스 모바일 금액권 1만원권 (500명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=VY6IFvBQ0Ts",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "농협상호금융 채널 구독·좋아요+감상평 댓글 게시(0초 전 확인). 발표는 유튜브 커뮤니티",
+   "keys": [
+    "url:www.youtube.com/watch?v=VY6IFvBQ0Ts",
+    "title:NH콕뱅크 X 오상욱 영상 감상평 이벤트"
+   ]
+  },
+  {
+   "no": 682,
+   "appliedAt": "2026-12-15",
+   "title": "LG유플러스 Simple. Lab Interview EP.06 화담숲 초대",
+   "prize": "CJ 통합 기프트카드 3만원권·투썸 떠먹는 스초생+아메리카노 등",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=MS4Nsltj5oM",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "좋아요+시청소감·다음 초청행사에서 해보고 싶은 경험 댓글 게시(0초 전 확인)",
+   "keys": [
+    "url:www.youtube.com/watch?v=MS4Nsltj5oM",
+    "title:LG유플러스 Simple. Lab Interview EP.06 화담숲 초대"
+   ]
+  },
+  {
+   "no": 683,
+   "appliedAt": "2026-12-15",
+   "title": "지방시대위원회 국민 의견 수렴 설문 (우리 지역, 어떤 미래를 꿈꾸나요?)",
+   "prize": "온누리상품권 30만원 1명·10만원 3명·5만원 6명·네이버페이 5천원",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "5단계 설문(지역·정책 인식·주관식 3문항) 제출 완료, '응답이 기록되었습니다' 확인",
+   "keys": [
+    "url:docs.google.com/forms/d/e/1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw/viewform",
+    "title:지방시대위원회 국민 의견 수렴 설문 (우리 지역, 어떤 미래를 꿈꾸나요?)"
+   ]
+  },
+  {
+   "no": 684,
+   "appliedAt": "2026-12-15",
+   "title": "한국교통안전공단 자동차주행거리통계 대국민 의견 설문",
+   "prize": "네이버페이 포인트 5천원 (100명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdC2MxpVigjskfRGYDJH-iuMQombZXOLEFo3luyyHajUh0K5Q/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "퀴즈 1문항+신설 희망 항목 3개 선택+의견 주관식 제출 완료",
+   "keys": [
+    "url:docs.google.com/forms/d/e/1FAIpQLSdC2MxpVigjskfRGYDJH-iuMQombZXOLEFo3luyyHajUh0K5Q/viewform",
+    "title:한국교통안전공단 자동차주행거리통계 대국민 의견 설문"
+   ]
+  },
+  {
+   "no": 685,
+   "appliedAt": "2026-12-15",
+   "title": "아트캠페인 에코매거진 환경 퀴즈 이벤트 (Eco Quiz)",
+   "prize": "네이버포인트 1만원권 (10명 추첨)",
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "platform": "MS폼",
+   "url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=il3GZliRIUWi2GZJY9tI5P_jc6Gb6zBKj5kIeE7fImdUNVFTTTBTOFlRMUxDUENBTEswMDVMU0tSWC4u",
+   "result": "대기",
+   "announcedAt": "2026-12-31",
+   "note": "퀴즈 1문항(플라스틱 병뚜껑)+개인정보 동의 제출, '응답이 제출되었습니다' 확인",
+   "keys": [
+    "url:forms.cloud.microsoft/pages/responsepage.aspx?id=il3GZliRIUWi2GZJY9tI5P_jc6Gb6zBKj5kIeE7fImdUNVFTTTBTOFlRMUxDUENBTEswMDVMU0tSWC4u",
+    "title:아트캠페인 에코매거진 환경 퀴즈 이벤트 (Eco Quiz)"
    ]
   }
  ]
