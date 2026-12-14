@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-14T11:35:26+09:00",
+ "generatedAt": "2026-12-14T12:05:00+09:00",
  "today": "2026-12-14",
  "source": "서브폰 2 장부",
- "count": 655,
+ "count": 658,
  "summary": {
-  "total": 655,
+  "total": 658,
   "won": 0,
   "lost": 0,
-  "wait": 655,
-  "withAnnounce": 418,
+  "wait": 658,
+  "withAnnounce": 420,
   "announcePassed": 0
  },
  "byKey": {
@@ -12842,6 +12842,57 @@
    "keys": [
     "url:www.youtube.com/watch?v=ajkRJ7WrZIo",
     "title:호주청정우 채고의 밥차 시즌2 EP.1 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 656,
+   "appliedAt": "2026-12-14",
+   "title": "[2026 서울라이트 광화문 | 2027 새해 소망 이벤트]",
+   "prize": "참여자 중 100명 모바일 커피 쿠폰 (선정 소망은 2027 신년 영상·광화문 전광판 송출)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSekArpcq-tOjKfJQVPPodKbG8YcW59F3254oAJbMZ2l88NhYA/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구글폼 제출 완료('응답이 기록되었습니다'). 새해 소망 40자·공개 닉네임·휴대전화 입력, 소망 메시지 활용·개인정보 동의 체크",
+   "keys": [
+    "gform:1FAIpQLSekArpcq-tOjKfJQVPPodKbG8YcW59F3254oAJbMZ2l88NhYA",
+    "title:[2026 서울라이트 광화문 | 2027 새해 소망 이벤트]"
+   ]
+  },
+  {
+   "no": 657,
+   "appliedAt": "2026-12-14",
+   "title": "2026년 장애통계데이터포털 이용자 의견조사",
+   "prize": "모바일 상품권 1만원 상당 (80명 추첨)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/7",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "장애통계데이터포털 온라인 만족도조사 전체 문항 제출('설문에 응해 주셔서 감사합니다'). 조사 대상=뉴스레터/포털 이용자, 발표는 12/16 개별 문자",
+   "keys": [
+    "url:koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/7",
+    "title:2026년 장애통계데이터포털 이용자 의견조사"
+   ]
+  },
+  {
+   "no": 658,
+   "appliedAt": "2026-12-14",
+   "title": "2026 KODDI 통계 뉴스레터 독자 의견조사",
+   "prize": "모바일 상품권 1만원 상당 (80명 추첨)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/9",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "뉴스레터 1~3호 만족도·의견 29문항 제출. 마감 12/14 당일 처리, 발표 12/16 개별 문자",
+   "keys": [
+    "url:koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/9",
+    "title:2026 KODDI 통계 뉴스레터 독자 의견조사"
    ]
   }
  ]
