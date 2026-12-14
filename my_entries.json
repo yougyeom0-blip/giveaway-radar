@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-15T00:05:46+09:00",
+ "generatedAt": "2026-12-15T02:13:16+09:00",
  "today": "2026-12-15",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 626,
+ "count": 633,
  "summary": {
-  "total": 626,
+  "total": 633,
   "won": 1,
   "lost": 18,
-  "wait": 607,
+  "wait": 614,
   "withAnnounce": 254,
   "announcePassed": 27
  },
@@ -6017,7 +6017,28 @@
   "title:삼성희망디딤돌미리맞는메리크리스마스연말소원댓글": {
    "result": "대기",
    "announcedAt": ""
-  }
+  },
+  "url:www.youtube.com/watch?v=f3Gm_f2JxRk": 644,
+  "yt:f3Gm_f2JxRk": 644,
+  "title:제주개발공사jpdc가바꾼엔딩ep4별주부전댓글이벤트": 644,
+  "url:www.youtube.com/watch?v=oegA1365om4": 645,
+  "yt:oegA1365om4": 645,
+  "title:한화솔루션솔루션연구소ep2에코데치레디응원댓글이벤트": 645,
+  "url:www.youtube.com/watch?v=HTstD4u636s": 646,
+  "yt:HTstD4u636s": 646,
+  "title:befmkids이벤트ep07happythanksgiving퀴즈댓글": 646,
+  "url:www.youtube.com/watch?v=ly7ZUaI1Vjw": 647,
+  "yt:ly7ZUaI1Vjw": 647,
+  "title:외교부x해양수산부장어가맺어준사이댓글이벤트": 647,
+  "url:www.youtube.com/watch?v=hKUGAiNXECQ": 648,
+  "yt:hKUGAiNXECQ": 648,
+  "title:리리앤코설레는크리스마스데이트룩코디원픽댓글이벤트": 648,
+  "url:www.youtube.com/watch?v=AD2pybCaeC0": 649,
+  "yt:AD2pybCaeC0": 649,
+  "title:농협택배농협택배재밌네구독응원댓글이벤트": 649,
+  "url:www.youtube.com/watch?v=ffyx99fmzTI": 650,
+  "yt:ffyx99fmzTI": 650,
+  "title:월드비전몰래온손님박은영셰프댓글이벤트": 650
  },
  "entries": [
   {
@@ -16938,6 +16959,132 @@
     "insta:DgbbnILtvDB",
     "url:instagram.com/p/DgbbnILtvDB/",
     "title:삼성희망디딤돌미리맞는메리크리스마스연말소원댓글"
+   ]
+  },
+  {
+   "no": 644,
+   "appliedAt": "2026-12-15",
+   "platform": "유튜브",
+   "title": "[제주개발공사] JPDC가 바꾼 엔딩 ep.4 별주부전 댓글 이벤트",
+   "prize": "네이버페이 포인트 1만원권 10명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=f3Gm_f2JxRk",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독 유지+좋아요(393→394)+정답('제주플로깅')·감상 댓글 → 구독·좋아요·댓글 화면 캡처 1장 합성 업로드 → 구글폼 '응답이 기록되었습니다'",
+   "keys": [
+    "url:www.youtube.com/watch?v=f3Gm_f2JxRk",
+    "yt:f3Gm_f2JxRk",
+    "title:제주개발공사jpdc가바꾼엔딩ep4별주부전댓글이벤트"
+   ]
+  },
+  {
+   "no": 645,
+   "appliedAt": "2026-12-15",
+   "platform": "유튜브",
+   "title": "[한화솔루션] 솔루션연구소 EP.2 에코데치 레디 응원 댓글 이벤트",
+   "prize": "아메리카노 30명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=oegA1365om4",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독 유지+좋아요(329→330)+레디 응원 댓글 · 폼 없음",
+   "keys": [
+    "url:www.youtube.com/watch?v=oegA1365om4",
+    "yt:oegA1365om4",
+    "title:한화솔루션솔루션연구소ep2에코데치레디응원댓글이벤트"
+   ]
+  },
+  {
+   "no": 646,
+   "appliedAt": "2026-12-15",
+   "platform": "유튜브",
+   "title": "[BeFM Kids] 이벤트 EP 07 Happy Thanksgiving 퀴즈 댓글",
+   "prize": "BHC 뿌링클+콜라 1.25L 모바일쿠폰 30명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=HTstD4u636s",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독 유지+좋아요(781→782)+정답('I am thankful for …') 영문 댓글 · 폼 없음",
+   "keys": [
+    "url:www.youtube.com/watch?v=HTstD4u636s",
+    "yt:HTstD4u636s",
+    "title:befmkids이벤트ep07happythanksgiving퀴즈댓글"
+   ]
+  },
+  {
+   "no": 647,
+   "appliedAt": "2026-12-15",
+   "platform": "유튜브",
+   "title": "[외교부 X 해양수산부] 장어가 맺어준 사이 댓글 이벤트",
+   "prize": "네이버페이 포인트 1만원 기프티콘 10명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=ly7ZUaI1Vjw",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "공동채널 외교부·해양수산부 신규 구독+좋아요(1503→1504)+인상 깊은 장면(16:22 인증 과정) 댓글 · 폼 없음",
+   "keys": [
+    "url:www.youtube.com/watch?v=ly7ZUaI1Vjw",
+    "yt:ly7ZUaI1Vjw",
+    "title:외교부x해양수산부장어가맺어준사이댓글이벤트"
+   ]
+  },
+  {
+   "no": 648,
+   "appliedAt": "2026-12-15",
+   "platform": "유튜브",
+   "title": "[리리앤코] 설레는 크리스마스 데이트룩 코디 원픽 댓글 이벤트",
+   "prize": "다이소 3만원 상품권 15명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=hKUGAiNXECQ",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독 유지+좋아요(558→559)+원픽(LOOK 1) 코디 댓글 · 폼 없음",
+   "keys": [
+    "url:www.youtube.com/watch?v=hKUGAiNXECQ",
+    "yt:hKUGAiNXECQ",
+    "title:리리앤코설레는크리스마스데이트룩코디원픽댓글이벤트"
+   ]
+  },
+  {
+   "no": 649,
+   "appliedAt": "2026-12-15",
+   "platform": "유튜브",
+   "title": "[농협택배] 농협택배, 재밌네... 구독&응원 댓글 이벤트",
+   "prize": "갤럭시 버즈4(3명)·에어프라이어(4명)·JBL 스피커(5명)·미니믹서기(8명) 총 20명",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=AD2pybCaeC0",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독 유지(조건은 구독+댓글)+접수처 직원 응원 댓글 · 폼 없음",
+   "keys": [
+    "url:www.youtube.com/watch?v=AD2pybCaeC0",
+    "yt:AD2pybCaeC0",
+    "title:농협택배농협택배재밌네구독응원댓글이벤트"
+   ]
+  },
+  {
+   "no": 650,
+   "appliedAt": "2026-12-15",
+   "platform": "유튜브",
+   "title": "[월드비전] 몰래 온 손님 박은영 셰프 댓글 이벤트",
+   "prize": "교촌치킨 허니콤보+콜라 1.25L 5명",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=ffyx99fmzTI",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독 유지+좋아요(필수)+기억 남는 장면(12:19 쿡앤쑥쑥) 댓글 · 폼 없음",
+   "keys": [
+    "url:www.youtube.com/watch?v=ffyx99fmzTI",
+    "yt:ffyx99fmzTI",
+    "title:월드비전몰래온손님박은영셰프댓글이벤트"
    ]
   }
  ]
