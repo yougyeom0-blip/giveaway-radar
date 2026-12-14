@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-14T10:05:00+09:00",
+ "generatedAt": "2026-12-14T11:11:03+09:00",
  "today": "2026-12-14",
  "source": "서브폰 3 장부",
- "count": 237,
+ "count": 246,
  "summary": {
-  "total": 237,
+  "total": 246,
   "won": 0,
   "lost": 3,
-  "wait": 234,
-  "withAnnounce": 133,
-  "announcePassed": 16
+  "wait": 243,
+  "withAnnounce": 139,
+  "announcePassed": 2
  },
  "byKey": {
   "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366": {
@@ -4876,6 +4876,151 @@
     "title:메타플렉스 크리스마스 캠페인 이벤트 Part 1"
    ],
    "no": 238
+  },
+  {
+   "no": 239,
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램",
+   "title": "받고 싶은 코오롱 건강식품 댓글로 선물 받자 이벤트",
+   "prize": "식료품 희망 스포츠뉴트리션 및 건강식품 (10명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgwTIhNz7Ly/",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "팔로우 완료·댓글 게시 확인(댓글 수 442→443, 새로고침 후에도 유지)",
+   "keys": [
+    "insta:DgwTIhNz7Ly"
+   ]
+  },
+  {
+   "no": 240,
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램",
+   "title": "올해 수고한 나에게 한마디 남기고 영화권 타자 이벤트",
+   "prize": "영화예매권 CGV 영화관람권 (7명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgwrMnrEZr_/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "팔로우·좋아요 완료, 댓글 게시·노출 확인(게시물 댓글 최상단에 표시, 댓글 수 720→721)",
+   "keys": [
+    "insta:DgwrMnrEZr_"
+   ]
+  },
+  {
+   "no": 241,
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램",
+   "title": "10살의 산타 소원 댓글로 싸이플렉스버거 받자 이벤트",
+   "prize": "기프티콘 맘스터치 싸이플렉스버거 세트 / 메가커피 너랑 썸탈꺼야 세트 / 배스킨라빈스 아이스 모찌 (15명)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DguIL41BP2l/",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "팔로우·좋아요 완료, 댓글 게시·노출 확인(최상단 표시, 댓글 수 916→917), 지인 태그 @juho_jang91 @yougyeom0",
+   "keys": [
+    "insta:DguIL41BP2l"
+   ]
+  },
+  {
+   "no": 242,
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램",
+   "title": "뉴케어 3관왕 축하 댓글 이벤트",
+   "prize": "뉴케어 고칼슘 영양갱 셀렉션 1BOX (50명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DguGYvRhVsb/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우 완료, 댓글 게시 확인(댓글 수 893→894)",
+   "keys": [
+    "insta:DguGYvRhVsb"
+   ]
+  },
+  {
+   "no": 243,
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램",
+   "title": "우리동네 이모지 댓글 이벤트",
+   "prize": "기프티콘 스타벅스 아이스 카페 아메리카노T+초콜릿 크런치 케이크 (30명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgzkkKFMzOk/",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "댓글 게시·노출 확인(최상단 표시, 댓글 수 571→572). 캡션에 팔로우 요구 없어 팔로우하지 않음",
+   "keys": [
+    "insta:DgzkkKFMzOk"
+   ]
+  },
+  {
+   "no": 244,
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브",
+   "title": "[LIVE] 승관 오네요 ON-AIR 🎥 6회 (질병관리청장 보이는 라디오 새해 덕담 이벤트)",
+   "prize": "미기재 (100명 추첨 · 새해 덕담 이벤트)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/live/rwVW2w7QMDg",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독(신규)·좋아요·댓글 완료, 게시 직후 최상단 노출 확인",
+   "keys": [
+    "yt:rwVW2w7QMDg"
+   ]
+  },
+  {
+   "no": 245,
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브",
+   "title": "[#댓글이벤트] [왔다! 이장님] 6편! 초가팔2리 8282 해결사 😎ㅣ소흘읍 초가팔2리 편 (포천시청)",
+   "prize": "메가커피 아메리카노 쿠폰 · 30명",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=1MYKx9LO9BA",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "구독(신규)·좋아요·댓글 완료, 최신순 정렬에서 노출 확인",
+   "keys": [
+    "url:youtube.com/watch?v=1MYKx9LO9BA"
+   ]
+  },
+  {
+   "no": 246,
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브",
+   "title": "당신이 직접 선정하는 올해의 게임 | 2026 인벤 게임 어워드 (구독자 이벤트)",
+   "prize": "스팀 월렛 기프티콘 50,000원 (20명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=yZihVwCfrE4",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "구독·좋아요·댓글(2026-12-12 완료) 상태 확인 후 구독 인증 캡처 첨부해 구글폼 제출 완료('응답이 기록되었습니다')",
+   "keys": [
+    "url:youtube.com/watch?v=yZihVwCfrE4"
+   ]
+  },
+  {
+   "no": 247,
+   "appliedAt": "2026-12-06",
+   "platform": "유튜브",
+   "title": "서울특별시 용산구 '나만의 한 줄 만들고 상품권 받자' 댓글 이벤트",
+   "prize": "CJ 통합 기프트카드 4만원권 (3명) 외",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=477VmY5jZpo",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "12-06~07 @공시혁 댓글 게시 확인(2026-12-14 재확인). 장부 누락분 소급 기록.",
+   "keys": [
+    "title:용산구 나만의 한 줄",
+    "url:https://www.youtube.com/watch?v=477VmY5jZpo"
+   ]
   }
  ]
 }
