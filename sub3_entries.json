@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-14T09:15:00+09:00",
+ "generatedAt": "2026-12-14T09:25:00+09:00",
  "today": "2026-12-14",
  "source": "서브폰 3 장부",
- "count": 224,
+ "count": 227,
  "summary": {
-  "total": 224,
+  "total": 227,
   "won": 0,
   "lost": 3,
-  "wait": 221,
-  "withAnnounce": 124,
+  "wait": 224,
+  "withAnnounce": 125,
   "announcePassed": 14
  },
  "byKey": {
@@ -739,6 +739,30 @@
   "naverform:CEnpj9G7nlp": {
    "result": "대기",
    "announcedAt": "2026-12-21"
+  },
+  "naverform:6kauUwSaa7k": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:공무원연금공단 혁신진단지수 설문조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:aAoXQowT89": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:보훈공단 핵심가치 초성 퀴즈 이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSfS-5HoZ1e7IwYzDIHXnVUz_8XmH5_TPGEI_pfabdebPp3nNA": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "title:2026 더술닷컴 채널 이용자 만족도 조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
   }
  },
  "entries": [
@@ -4535,6 +4559,60 @@
     "title:2026년 부산일자리정보망 이용자 만족도 조사"
    ],
    "no": 225
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "네이버폼",
+   "title": "공무원연금공단 혁신진단지수 설문조사",
+   "host": "공무원연금공단",
+   "prize": "소정의 모바일 경품 (20명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "00:00",
+   "url": "https://form.naver.com/response/6kauUwSaa7k",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버 로그인 없이 열린 폼. 응답자 구분은 '일반국민'. 혁신활동 인지 문항은 '아니다'와 사유(관련 소식 접한 적 없음)를 그대로 적었고, 체감·소통 등 인식 문항은 보통, 실행과제 2개 선택은 정보가 없어 일반국민 관점의 항목으로 골랐다. 제출 후 '답변이 제출되었습니다' 확인",
+   "keys": [
+    "naverform:6kauUwSaa7k",
+    "title:공무원연금공단 혁신진단지수 설문조사"
+   ],
+   "no": 226
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "네이버폼",
+   "title": "보훈공단 핵심가치 초성 퀴즈 이벤트",
+   "host": "한국보훈복지의료공단",
+   "prize": "카페 금액권 1만원권 (정답자 추첨, 인원 미표기)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "23:30",
+   "url": "https://form.naver.com/response/aAoXQowT89",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "정답 '존경과 예우' — 공단 홈페이지 미션/비전의 4대 핵심가치(존경과 예우·책임과 신뢰·전문성과 혁신·소통과 협력)에서 확인. 제출 후 '답변이 제출되었습니다' 확인",
+   "keys": [
+    "naverform:aAoXQowT89",
+    "title:보훈공단 핵심가치 초성 퀴즈 이벤트"
+   ],
+   "no": 227
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "구글폼",
+   "title": "2026 더술닷컴 채널 이용자 만족도 조사",
+   "host": "농림축산식품부·aT(더술닷컴)",
+   "prize": "네이버페이 5,000원권 (120명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfS-5HoZ1e7IwYzDIHXnVUz_8XmH5_TPGEI_pfabdebPp3nNA/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "thesool.com이 이 브라우저에서 400으로 열리지 않아 사이트 방문 평가 문항은 '보통', 채널 이용 경험은 '이용 경험 없음', 기억에 남는 콘텐츠는 '없음'으로 응답. 자유 의견에 접속 불가로 둘러보지 못했다고 적었다. 제출 후 '응답이 제출되었습니다' 확인",
+   "keys": [
+    "gform:1FAIpQLSfS-5HoZ1e7IwYzDIHXnVUz_8XmH5_TPGEI_pfabdebPp3nNA",
+    "title:2026 더술닷컴 채널 이용자 만족도 조사"
+   ],
+   "no": 228
   }
  ]
 }
