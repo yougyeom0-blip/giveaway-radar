@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-15T09:20:00+09:00",
+ "generatedAt": "2026-12-15T09:55:00+09:00",
  "today": "2026-12-15",
  "source": "서브폰 1 장부 441",
- "count": 491,
+ "count": 492,
  "summary": {
-  "total": 491,
+  "total": 492,
   "won": 0,
   "lost": 0,
-  "wait": 491,
-  "withAnnounce": 274,
+  "wait": 492,
+  "withAnnounce": 275,
   "announcePassed": 0
  },
  "byKey": {
@@ -849,7 +849,9 @@
   "naverform:FTu5215xB7B": 492,
   "title:2026의왕시10대뉴스선정이벤트": 492,
   "naverform:7f6ZRebqA34": 493,
-  "title:생생부천과함께하는시민참여부천페이퀴즈이벤트": 493
+  "title:생생부천과함께하는시민참여부천페이퀴즈이벤트": 493,
+  "gform:1FAIpQLSfb6L46RLEPiC2uz_7Ztna0Bs-S5PGouR_qCChmIweQ5ateYA": 494,
+  "title:2026년안성을빛낸10대뉴스투표": 494
  },
  "entries": [
   {
@@ -9024,6 +9026,23 @@
    ],
    "appliedAt": "2026-12-15",
    "no": 493
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026년 안성을 빛낸 10대 뉴스 투표",
+   "prize": "네이버페이 1만원권 (100명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfb6L46RLEPiC2uz_7Ztna0Bs-S5PGouR_qCChmIweQ5ateYA/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "후보 3건(3·4·10) 선택+이름/연락처/동의 제출 완료 · 개별 발송",
+   "keys": [
+    "gform:1FAIpQLSfb6L46RLEPiC2uz_7Ztna0Bs-S5PGouR_qCChmIweQ5ateYA",
+    "title:2026년안성을빛낸10대뉴스투표"
+   ],
+   "appliedAt": "2026-12-15",
+   "no": 494
   }
  ]
 }
