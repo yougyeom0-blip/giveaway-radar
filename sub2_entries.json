@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-14T12:10:00+09:00",
+ "generatedAt": "2026-12-14T11:30:00+09:00",
  "today": "2026-12-14",
  "source": "서브폰 2 장부",
- "count": 633,
+ "count": 643,
  "summary": {
-  "total": 633,
+  "total": 643,
   "won": 0,
   "lost": 0,
-  "wait": 633,
-  "withAnnounce": 401,
+  "wait": 643,
+  "withAnnounce": 408,
   "announcePassed": 0
  },
  "byKey": {
@@ -12444,6 +12444,176 @@
    "keys": [
     "url:www.youtube.com/watch?v=jX3MZzcAF5k",
     "title:울산시청TV 잡학디깅 하늘을 나는 테슬라 로드스터"
+   ]
+  },
+  {
+   "no": 634,
+   "appliedAt": "2026-12-14",
+   "title": "국토교통부 2026 연말결산 올해 가장 많이 본 영상 TOP 5",
+   "prize": "아웃백 기프트카드 5만원권 (15명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=Q_L8loQmXtc",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "구독+좋아요+최애 콘텐츠·2027 국토부 바람 댓글(폼 없음, 커뮤니티 공지)",
+   "keys": [
+    "url:www.youtube.com/watch?v=Q_L8loQmXtc",
+    "title:국토교통부 2026 연말결산 올해 가장 많이 본 영상 TOP 5"
+   ]
+  },
+  {
+   "no": 635,
+   "appliedAt": "2026-12-14",
+   "title": "현대글로비스 주재원 G로그 아난타푸르 법인",
+   "prize": "CU 모바일상품권 1만원권 (10명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=mlyHctkDum8",
+   "result": "대기",
+   "announcedAt": "2026-12-30",
+   "note": "구독+좋아요+인도살이 필수템 댓글(폼 없음, 답글·고정댓글 공지)",
+   "keys": [
+    "url:www.youtube.com/watch?v=mlyHctkDum8",
+    "title:현대글로비스 주재원 G로그 아난타푸르 법인"
+   ]
+  },
+  {
+   "no": 636,
+   "appliedAt": "2026-12-14",
+   "title": "대상그룹 청춘의 밥 프로젝트 EP.02",
+   "prize": "배달의민족 1만원권 외 28명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=my1UWIjP7LM",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "구독+인상 깊은 구간·응원 댓글(폼 없음, 댓글 발표)",
+   "keys": [
+    "url:www.youtube.com/watch?v=my1UWIjP7LM",
+    "title:대상그룹 청춘의 밥 프로젝트 EP.02"
+   ]
+  },
+  {
+   "no": 637,
+   "appliedAt": "2026-12-14",
+   "title": "세종사이버대학교 산업체위탁전형 퀴즈",
+   "prize": "본죽 모바일 금액권 1만원권 (10명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=W6xLem1886U",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "정답 ②번 댓글(폼 없음, 개별 댓글 발표)",
+   "keys": [
+    "url:www.youtube.com/watch?v=W6xLem1886U",
+    "title:세종사이버대학교 산업체위탁전형 퀴즈"
+   ]
+  },
+  {
+   "no": 638,
+   "appliedAt": "2026-12-14",
+   "title": "CJ 라이프 사피엔스 EP.5 내가 작가라면",
+   "prize": "로지텍 ERGO K860·TVING 3개월·스타벅스 (13명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=8v09w317uUs",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독+만들고 싶은 이야기 댓글(폼 없음, 발표일 미기재)",
+   "keys": [
+    "url:www.youtube.com/watch?v=8v09w317uUs",
+    "title:CJ 라이프 사피엔스 EP.5 내가 작가라면"
+   ]
+  },
+  {
+   "no": 639,
+   "appliedAt": "2026-12-14",
+   "title": "청년재단 티킼타카 EP.16 인간관계 정리",
+   "prize": "메가커피 메가리카노 기프티콘 (3명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=34qm-l75xKg",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독·좋아요·인간관계 기준 댓글(폼 없음, 발표일 미기재)",
+   "keys": [
+    "url:www.youtube.com/watch?v=34qm-l75xKg",
+    "title:청년재단 티킼타카 EP.16 인간관계 정리"
+   ]
+  },
+  {
+   "no": 640,
+   "appliedAt": "2026-12-14",
+   "title": "다우닝 올림픽공원 가을 우체국",
+   "prize": "맥도날드 맥치킨 세트 5명·컴포즈커피 20명",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=FlWEmt14SNY",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "구독·좋아요+고마운 사람 한 줄 댓글(폼 없음, 고정댓글·답글 공지)",
+   "keys": [
+    "url:www.youtube.com/watch?v=FlWEmt14SNY",
+    "title:다우닝 올림픽공원 가을 우체국"
+   ]
+  },
+  {
+   "no": 641,
+   "appliedAt": "2026-12-14",
+   "title": "오들리즈 카드탐방기 2부 지라치",
+   "prize": "2023 팬텀 카드·포켓몬 30주년 박스 (2명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=70hfIJNP4IU",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독+후기 댓글(폼 없음, 발표일 미기재)",
+   "keys": [
+    "url:www.youtube.com/watch?v=70hfIJNP4IU",
+    "title:오들리즈 카드탐방기 2부 지라치"
+   ]
+  },
+  {
+   "no": 642,
+   "appliedAt": "2026-12-14",
+   "title": "유튜브바이블스쿨 2027 성경365 통독 달력",
+   "prize": "통독 달력 5명·필사 노트 5명",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=wxULC8M7RcU",
+   "result": "대기",
+   "announcedAt": "2026-12-20",
+   "note": "구독+달력 주고 싶은 사람 사연 댓글(폼 없음, 12/19 세미나 추첨·고정댓글 공지)",
+   "keys": [
+    "url:www.youtube.com/watch?v=wxULC8M7RcU",
+    "title:유튜브바이블스쿨 2027 성경365 통독 달력"
+   ]
+  },
+  {
+   "no": 643,
+   "appliedAt": "2026-12-14",
+   "title": "일팔케이 지원 오늘 뭐함 EP.5 with 서현철",
+   "prize": "맥도날드 빅맥세트 모바일 쿠폰 (5명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=1C-SCy5-7oI",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "구독+사극 배역 댓글(폼 없음, 대댓글 안내)",
+   "keys": [
+    "url:www.youtube.com/watch?v=1C-SCy5-7oI",
+    "title:일팔케이 지원 오늘 뭐함 EP.5 with 서현철"
    ]
   }
  ]
