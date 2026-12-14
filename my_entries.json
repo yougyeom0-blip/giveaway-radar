@@ -4,13 +4,13 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 599,
+ "count": 600,
  "summary": {
-  "total": 599,
+  "total": 600,
   "won": 1,
   "lost": 18,
-  "wait": 580,
-  "withAnnounce": 253,
+  "wait": 581,
+  "withAnnounce": 254,
   "announcePassed": 27
  },
  "byKey": {
@@ -5701,6 +5701,18 @@
   "title:호텔패스2026여행다섯글자평이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-24"
+  },
+  "url:instagram.com/p/DgnIbbtE0dx/": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "insta:DgnIbbtE0dx": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "title:아이엠에그올해도수고한나에게한마디댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
   }
  },
  "entries": [
@@ -16135,6 +16147,24 @@
     "url:www.instagram.com/p/DgbhVRPj8Oa/",
     "insta:DgbhVRPj8Oa",
     "title:호텔패스2026여행다섯글자평이벤트"
+   ]
+  },
+  {
+   "no": 617,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[아이엠에그] 올해도 수고한 나에게 한마디 댓글 이벤트",
+   "prize": "현대백화점·배민·올리브영 5만원권(1등 5명) + 액란 키트(25명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgnIbbtE0dx/",
+   "result": "대기",
+   "announcedAt": "2026-12-31",
+   "note": "팔로우+좋아요+한마디 댓글 · 폼 없음",
+   "keys": [
+    "url:instagram.com/p/DgnIbbtE0dx/",
+    "insta:DgnIbbtE0dx",
+    "title:아이엠에그올해도수고한나에게한마디댓글이벤트"
    ]
   }
  ]
