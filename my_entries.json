@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 600,
+ "count": 609,
  "summary": {
-  "total": 600,
+  "total": 609,
   "won": 1,
   "lost": 18,
-  "wait": 581,
+  "wait": 590,
   "withAnnounce": 254,
   "announcePassed": 27
  },
@@ -5713,9 +5713,247 @@
   "title:아이엠에그올해도수고한나에게한마디댓글이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-31"
+  },
+  "url:instagram.com/p/DgrauEcCHwb/": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "insta:DgrauEcCHwb": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:KT초대드림ktwiz팬페스티벌댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "url:instagram.com/p/DgwrbgXOrvK/": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgwrbgXOrvK": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:페리카나POV치킨한마리로는택도없을때댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:instagram.com/p/DgYucQxgUcm/": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgYucQxgUcm": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:부산광역시고우리GOURIINBUSAN슬로건퀴즈이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:instagram.com/p/DgyTbNyEZA4/": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgyTbNyEZA4": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:화성산업진흥원숨은HIPA선물상자찾기퀴즈이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:instagram.com/p/DggtU9IjWR5/": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DggtU9IjWR5": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:희망길벗로고찾기퀴즈이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:사학연금2026년도홍보성과측정종합설문조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:KOFICE2026년한국국제문화교류진흥원홈페이지이용자만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSc51Z5hKoo-V91X-IIIMLtzxcB3a8NHiPCa_t75WMttOJDPHA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:소곳소곳김포플랫폼만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:서점ON2026서비스이용자일반회원만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
+  {
+   "no": 626,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[KT] 초대드림 kt wiz 팬 페스티벌 댓글 이벤트",
+   "prize": "롯데 모바일교환권 5만원(5명) + GS25 모바일상품권 1만원(30명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrauEcCHwb/",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "팔로우 유지+좋아요(5581→5582)+그라운드에서 함께하고 싶은 사람 댓글(친구 2명 태그) · 폼 없음",
+   "keys": [
+    "url:instagram.com/p/DgrauEcCHwb/",
+    "insta:DgrauEcCHwb",
+    "title:KT초대드림ktwiz팬페스티벌댓글이벤트"
+   ]
+  },
+  {
+   "no": 625,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[페리카나] POV 치킨 한 마리로는 택도 없을 때 댓글 이벤트",
+   "prize": "페리카나치킨 4만원 상품권 (10명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgwrbgXOrvK/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "신규 팔로우+좋아요+두 마리 시킨 이유(킹받는 변명) 댓글 · 폼 없음",
+   "keys": [
+    "url:instagram.com/p/DgwrbgXOrvK/",
+    "insta:DgwrbgXOrvK",
+    "title:페리카나POV치킨한마리로는택도없을때댓글이벤트"
+   ]
+  },
+  {
+   "no": 624,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[부산광역시] 고우리 GOURI IN BUSAN 슬로건 퀴즈 이벤트",
+   "prize": "백화점 상품권 5만원 + 커피 1만원 (총 35명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgYucQxgUcm/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우 유지+좋아요(4351→4352)+정답(자신감)과 소감 댓글(친구 2명 태그) · 폼 없음",
+   "keys": [
+    "url:instagram.com/p/DgYucQxgUcm/",
+    "insta:DgYucQxgUcm",
+    "title:부산광역시고우리GOURIINBUSAN슬로건퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 623,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[화성산업진흥원] 숨은 HIPA 선물상자 찾기 퀴즈 이벤트",
+   "prize": "투썸플레이스 뉴욕 치즈 피스 (30명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgyTbNyEZA4/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "신규 팔로우+좋아요(969→970)+정답(선물상자 5개)과 응원 댓글(친구 2명 태그) · 폼 없음",
+   "keys": [
+    "url:instagram.com/p/DgyTbNyEZA4/",
+    "insta:DgyTbNyEZA4",
+    "title:화성산업진흥원숨은HIPA선물상자찾기퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 622,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[희망길벗] 로고 찾기 퀴즈 이벤트",
+   "prize": "메가MGC커피 카페라떼 (30명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DggtU9IjWR5/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "신규 팔로우+좋아요(982→983)+정답(4번) 댓글(친구 2명 태그) · 폼 없음",
+   "keys": [
+    "url:instagram.com/p/DggtU9IjWR5/",
+    "insta:DggtU9IjWR5",
+    "title:희망길벗로고찾기퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 621,
+   "appliedAt": "2026-12-15",
+   "platform": "구글폼",
+   "title": "[사학연금] 2026년도 홍보성과측정 종합 설문조사",
+   "prize": "투썸플레이스 아이스 아메리카노 R 모바일 기프티콘 (300명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "7페이지 설문(일반 국민·홍보 채널 인지도·만족도·개선 제안) → 응답 기록 확인",
+   "keys": [
+    "gform:1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ",
+    "title:사학연금2026년도홍보성과측정종합설문조사"
+   ]
+  },
+  {
+   "no": 620,
+   "appliedAt": "2026-12-15",
+   "platform": "구글폼",
+   "title": "2026년 한국국제문화교류진흥원(KOFICE) 홈페이지 이용자 만족도 조사",
+   "prize": "배달의민족 1만원 (10명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeHh5yNCw_xxuiw2MmbQ1ATjAsjLOcsoMd_7tWxmbJVgi9FXg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "4페이지 만족도(일반인·월 1~3회 방문·한류 자료 이용) + 개선 의견 → 응답 기록 확인",
+   "keys": [
+    "gform:1FAIpQLSeHh5yNCw_xxuiw2MmbQ1ATjAsjLOcsoMd_7tWxmbJVgi9FXg",
+    "title:KOFICE2026년한국국제문화교류진흥원홈페이지이용자만족도조사"
+   ]
+  },
+  {
+   "no": 619,
+   "appliedAt": "2026-12-15",
+   "platform": "구글폼",
+   "title": "[소곳소곳 김포] 플랫폼 만족도 조사",
+   "prize": "1만원 상당 모바일 교환권 (10명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc51Z5hKoo-V91X-IIIMLtzxcB3a8NHiPCa_t75WMttOJDPHA/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "거주지 '기타 지역'(경상남도 진주시)으로 사실대로 응답, 만족도·개선 의견·희망 기능 → 응답 기록 확인",
+   "keys": [
+    "gform:1FAIpQLSc51Z5hKoo-V91X-IIIMLtzxcB3a8NHiPCa_t75WMttOJDPHA",
+    "title:소곳소곳김포플랫폼만족도조사"
+   ]
+  },
+  {
+   "no": 618,
+   "appliedAt": "2026-12-15",
+   "platform": "구글폼",
+   "title": "[서점ON] 2026 서비스 이용자(일반회원) 만족도 조사",
+   "prize": "다이소 5,000원 상당 (100명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSextsK-IyWnNwUEPnyl4WN-xvSpbR5g2QPeaGyZHaxthWstCg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "'알고 있지만 이용 경험 없음'으로 사실대로 응답, 미이용 이유·개선 의견·거주지 경남 → 응답 기록 확인",
+   "keys": [
+    "gform:1FAIpQLSextsK-IyWnNwUEPnyl4WN-xvSpbR5g2QPeaGyZHaxthWstCg",
+    "title:서점ON2026서비스이용자일반회원만족도조사"
+   ]
+  },
   {
    "no": 600,
    "appliedAt": "2026-12-14",
