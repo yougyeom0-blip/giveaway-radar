@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-15T02:13:16+09:00",
+ "generatedAt": "2026-12-15T02:19:15+09:00",
  "today": "2026-12-15",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 633,
+ "count": 645,
  "summary": {
-  "total": 633,
+  "total": 645,
   "won": 1,
   "lost": 18,
-  "wait": 614,
+  "wait": 626,
   "withAnnounce": 254,
   "announcePassed": 27
  },
@@ -6038,7 +6038,43 @@
   "title:농협택배농협택배재밌네구독응원댓글이벤트": 649,
   "url:www.youtube.com/watch?v=ffyx99fmzTI": 650,
   "yt:ffyx99fmzTI": 650,
-  "title:월드비전몰래온손님박은영셰프댓글이벤트": 650
+  "title:월드비전몰래온손님박은영셰프댓글이벤트": 650,
+  "insta:DgrZtCCklSn": 651,
+  "url:instagram.com/p/DgrZtCCklSn/": 651,
+  "title:서울친환경유통센터내가먹고싶은급식밸런스게임": 651,
+  "insta:DgrT96ShbZk": 652,
+  "url:instagram.com/p/DgrT96ShbZk/": 652,
+  "title:cumerryswicychristmas핫허니크리스마스홈파티": 652,
+  "insta:DgyjjaVRJeT": 653,
+  "url:instagram.com/p/DgyjjaVRJeT/": 653,
+  "title:써모스투고컵앤텀블러600ml출시이벤트": 653,
+  "insta:DgrvXgTHLFr": 654,
+  "url:instagram.com/p/DgrvXgTHLFr/": 654,
+  "title:펩시나를위한시간에펩시한캔더하기": 654,
+  "insta:Dguh0tjz9hF": 655,
+  "url:instagram.com/p/Dguh0tjz9hF/": 655,
+  "title:매일유업매일두유고단백댓글이벤트": 655,
+  "insta:DguDfq3NhQX": 656,
+  "url:instagram.com/p/DguDfq3NhQX/": 656,
+  "title:행복얼라이언스행복두끼챌린지카드뒤집기이벤트": 656,
+  "insta:DgeHn9_Prpi": 657,
+  "url:instagram.com/p/DgeHn9_Prpi/": 657,
+  "title:파티스마트빈칸의단어를맞춰주세요": 657,
+  "insta:DgrDdySkm-J": 658,
+  "url:instagram.com/p/DgrDdySkm-J/": 658,
+  "title:부산시소상공인활력증진센터출범활력증진4행시이벤트": 658,
+  "insta:DgqxmoCoGwr": 659,
+  "url:instagram.com/p/DgqxmoCoGwr/": 659,
+  "title:컴포즈커피토피넛먼트신메뉴투표이벤트": 659,
+  "insta:DguRam2B0n1": 660,
+  "url:instagram.com/p/DguRam2B0n1/": 660,
+  "title:cu생초코딸기모찌댓글이벤트": 660,
+  "insta:DgbatsNErjR": 661,
+  "url:instagram.com/p/DgbatsNErjR/": 661,
+  "title:창신2026cdp기후변화대응2년연속리더십a획득기념": 661,
+  "insta:Dggc2dOTc3O": 662,
+  "url:instagram.com/p/Dggc2dOTc3O/": 662,
+  "title:못난이치즈공장fmk모짜렐라큐브블럭출시기념댓글이벤트": 662
  },
  "entries": [
   {
@@ -17085,6 +17121,222 @@
     "url:www.youtube.com/watch?v=ffyx99fmzTI",
     "yt:ffyx99fmzTI",
     "title:월드비전몰래온손님박은영셰프댓글이벤트"
+   ]
+  },
+  {
+   "no": 651,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[서울친환경유통센터] 내가 먹고 싶은 급식 밸런스 게임",
+   "prize": "네이버페이 5,000원권 5명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrZtCCklSn/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "신규 팔로우+좋아요+불고기 정식 선택 댓글 · 태그 없음",
+   "keys": [
+    "insta:DgrZtCCklSn",
+    "url:instagram.com/p/DgrZtCCklSn/",
+    "title:서울친환경유통센터내가먹고싶은급식밸런스게임"
+   ]
+  },
+  {
+   "no": 652,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[CU] Merry Swicy Christmas 핫허니 크리스마스 홈파티",
+   "prize": "CU 모바일상품권 5,000원권 10명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrT96ShbZk/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로잉 유지+좋아요+핫허니닭강정 조합 댓글 · 태그 없음",
+   "keys": [
+    "insta:DgrT96ShbZk",
+    "url:instagram.com/p/DgrT96ShbZk/",
+    "title:cumerryswicychristmas핫허니크리스마스홈파티"
+   ]
+  },
+  {
+   "no": 653,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[써모스] 투고 컵앤텀블러 600ml 출시 이벤트",
+   "prize": "투고 컵앤텀블러 600ml 3명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgyjjaVRJeT/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "신규 팔로우+좋아요+새벽 운전 사용 후기 댓글 · 태그 없음",
+   "keys": [
+    "insta:DgyjjaVRJeT",
+    "url:instagram.com/p/DgyjjaVRJeT/",
+    "title:써모스투고컵앤텀블러600ml출시이벤트"
+   ]
+  },
+  {
+   "no": 654,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[펩시] 나를 위한 시간에 펩시 한 캔 더하기",
+   "prize": "펩시 프리바이오틱 24개입 1박스 5명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrvXgTHLFr/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "신규 팔로우+좋아요+'웰니스는 퇴근 후 30분 걷기' 댓글 · 태그 없음",
+   "keys": [
+    "insta:DgrvXgTHLFr",
+    "url:instagram.com/p/DgrvXgTHLFr/",
+    "title:펩시나를위한시간에펩시한캔더하기"
+   ]
+  },
+  {
+   "no": 655,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[매일유업] 매일두유 고단백 댓글 이벤트",
+   "prize": "매일두유 고단백 플레인 1박스 10명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dguh0tjz9hF/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "신규 팔로우+좋아요+아침 습관 약속 댓글 · 태그 없음",
+   "keys": [
+    "insta:Dguh0tjz9hF",
+    "url:instagram.com/p/Dguh0tjz9hF/",
+    "title:매일유업매일두유고단백댓글이벤트"
+   ]
+  },
+  {
+   "no": 656,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[행복얼라이언스] 행복두끼챌린지 카드 뒤집기 이벤트",
+   "prize": "올리브영 모바일쿠폰 20명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DguDfq3NhQX/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "신규 팔로우+정답(2번·11번·13번) 댓글 · 태그 없음",
+   "keys": [
+    "insta:DguDfq3NhQX",
+    "url:instagram.com/p/DguDfq3NhQX/",
+    "title:행복얼라이언스행복두끼챌린지카드뒤집기이벤트"
+   ]
+  },
+  {
+   "no": 657,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[파티스마트] 빈칸의 단어를 맞춰주세요",
+   "prize": "파티스마트 파티팩 5명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgeHn9_Prpi/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "신규 팔로우+정답('파티스마트') 댓글 · 태그 없음",
+   "keys": [
+    "insta:DgeHn9_Prpi",
+    "url:instagram.com/p/DgeHn9_Prpi/",
+    "title:파티스마트빈칸의단어를맞춰주세요"
+   ]
+  },
+  {
+   "no": 658,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[부산시] 소상공인활력증진센터 출범 활력증진 4행시 이벤트",
+   "prize": "안경희 개미집 밀키트 2인분(1명)·김스낵(15명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrDdySkm-J/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "신규 팔로우+활력증진 4행시 댓글 · 태그 없음",
+   "keys": [
+    "insta:DgrDdySkm-J",
+    "url:instagram.com/p/DgrDdySkm-J/",
+    "title:부산시소상공인활력증진센터출범활력증진4행시이벤트"
+   ]
+  },
+  {
+   "no": 659,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[컴포즈커피] 토피넛먼트 신메뉴 투표 이벤트",
+   "prize": "컴포즈커피 5,000원 금액권 6명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgqxmoCoGwr/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로잉 유지+좋아요(947→948)+토피넛카페라떼 선택 댓글 · 태그 없음",
+   "keys": [
+    "insta:DgqxmoCoGwr",
+    "url:instagram.com/p/DgqxmoCoGwr/",
+    "title:컴포즈커피토피넛먼트신메뉴투표이벤트"
+   ]
+  },
+  {
+   "no": 660,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[CU] 생초코딸기모찌 댓글 이벤트",
+   "prize": "CU 모바일상품권 5,000원권 10명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DguRam2B0n1/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로잉 유지+딸기 진심 자랑 댓글(1804→1805) · 태그 없음",
+   "keys": [
+    "insta:DguRam2B0n1",
+    "url:instagram.com/p/DguRam2B0n1/",
+    "title:cu생초코딸기모찌댓글이벤트"
+   ]
+  },
+  {
+   "no": 661,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[창신] 2026 CDP 기후변화 대응 2년 연속 리더십 A 획득 기념",
+   "prize": "스탠리 퀜처 H2.0 텀블러 591ml 2명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgbatsNErjR/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "신규 팔로우+좋아요(655→656)+축하·응원 댓글(599→600) · 태그 없음",
+   "keys": [
+    "insta:DgbatsNErjR",
+    "url:instagram.com/p/DgbatsNErjR/",
+    "title:창신2026cdp기후변화대응2년연속리더십a획득기념"
+   ]
+  },
+  {
+   "no": 662,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[못난이 치즈공장 FMK] 모짜렐라 큐브 블럭 출시 기념 댓글 이벤트",
+   "prize": "모짜렐라 큐브 블럭 3명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dggc2dOTc3O/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "신규 팔로우+좋아요(251→252)+기대평 댓글(254→255) · 태그 없음",
+   "keys": [
+    "insta:Dggc2dOTc3O",
+    "url:instagram.com/p/Dggc2dOTc3O/",
+    "title:못난이치즈공장fmk모짜렐라큐브블럭출시기념댓글이벤트"
    ]
   }
  ]
