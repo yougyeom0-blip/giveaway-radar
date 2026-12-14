@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-14T12:00:43+09:00",
+ "generatedAt": "2026-12-14T13:10:58+09:00",
  "today": "2026-12-14",
  "source": "서브폰 3 장부",
- "count": 249,
+ "count": 254,
  "summary": {
-  "total": 249,
+  "total": 254,
   "won": 0,
   "lost": 3,
-  "wait": 246,
-  "withAnnounce": 141,
+  "wait": 251,
+  "withAnnounce": 146,
   "announcePassed": 2
  },
  "byKey": {
@@ -5068,6 +5068,86 @@
    "note": "기묘한 케이지 채널 신규 구독, 영상 좋아요 클릭, 개봉 기대평 댓글 게시(@공시혁-u8v, '0초 전' 노출 확인). 공지 요건은 영상 시청 후 기대평 댓글",
    "keys": [
     "url:youtube.com/watch?v=71A-zpx6Gec"
+   ]
+  },
+  {
+   "no": 251,
+   "appliedAt": "2026-12-14",
+   "platform": "own_site",
+   "title": "[ 투어전북 ] 전북 뉴스레터 구독하고 네페 받자 이벤트!!",
+   "prize": "네이버페이 포인트 5,000원 (모바일 기프트권, 1인 1매) · 50명",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://tour.jb.go.kr/board/view.do?boardId=BBS_0000001&dataSid=52338&menuCd=DOM_000000111005000000&skinId=&startPage=1",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "투어전북 뉴스레터 신청 페이지(https://tour.jb.go.kr/usr/tourhelper/newsletter/reject/apply.do)에서 이메일 gongsihyeog3@gmail.com 입력 → 수신신청 → 확인창('투어전북 뉴스레터를 수신 신청하시겠습니까?') 수락 후 알림 '뉴스레터 수신 신청 처리가 정상적으로 완료되었습니다.' 확인. 참여 조건인 뉴스레터 구독이 완료된 상태.",
+   "keys": [
+    "url:tour.jb.go.kr/board/view.do?boardId=BBS_0000001&dataSid=52338&menuCd=DOM_000000111005000000&skinId=&startPage=1"
+   ]
+  },
+  {
+   "no": 252,
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브",
+   "title": "🎉Event🎉 🏆 2026 국회방송 연말 어워즈 🏆 (NATV 국회방송)",
+   "prize": "Apple 2026 아이패드 에어 11 / 이마트 상품권 10만원권 / 투썸플레이스 스초생 홀케이크 (총 81명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=qcW4Op7wl3E",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "NATV 기존 구독 확인(구독중), 프로그램 〈내 생활 속 헌법2〉 담배를 피울 권리 vs 피할 권리편 실제 재생·시청(구독·시청 화면 캡처). 이벤트 영상에 프로그램명+'일상 속 권리 균형상'+이유 형식 댓글 게시(@공시혁-u8v, '0초 전' 최상단 노출 확인). 구글폼에 동의·하현우·010-2934-1122·투표 '내 생활 속 헌법'·핸들 @공시혁-u8v와 캡처 3장(구독/시청/댓글) 첨부해 제출 완료('응답이 기록되었습니다'). TIP 인증(선택)은 인스타 팔로우가 필요해 넣지 않았다.",
+   "keys": [
+    "url:youtube.com/watch?v=qcW4Op7wl3E"
+   ]
+  },
+  {
+   "no": 253,
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브",
+   "title": "[구독 이벤트] 산불예방도 알고~ 구독하고, 상품도 받고! (산림조합중앙회)",
+   "prize": "모바일 상품권(교환권) 1만 원권 (100명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=gasj4Dp6yP8",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "산림조합중앙회 기존 구독 확인(구독중), 영상 좋아요 클릭(107). smore 폼(smore.im/form/RQ6EjAOsrx)에서 구독·좋아요 인증샷 업로드 → 개인정보 동의 → 하현우·010-2934-1122·유튜브 닉네임 '공시혁' 입력해 제출 완료('이벤트 참여 신청이 완료되었습니다'). 영상 댓글은 채널이 사용 중지 상태라 댓글로는 참여 불가.",
+   "keys": [
+    "url:youtube.com/watch?v=gasj4Dp6yP8"
+   ]
+  },
+  {
+   "no": 254,
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브",
+   "title": "[NCAP, 쓰는 순간 답이 된다] 장기렌터카·목돈부담편 | 본편 (NH농협캐피탈)",
+   "prize": "1등 보스 사운드링크 플렉스 2세대+쇼츠(3명) / 2등 딥디크 차량용 디퓨저(10명) / 3등 GS칼텍스 모바일 주유권 3만원권(30명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=j68nS4e9PWY",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "NH농협캐피탈 신규 구독(구독중 확인), 좋아요 클릭(390). 공지 요건대로 '장면 타임코드+내 질문' 형식 댓글 게시(01:35 '렌트료 안에 다 들어 있어' 장면 인용, 보증금·선납금·주행거리 초과 부담금 질문) — @공시혁-u8v, '0초 전' 최상단 노출 확인. 폼 없음(댓글만).",
+   "keys": [
+    "url:youtube.com/watch?v=j68nS4e9PWY"
+   ]
+  },
+  {
+   "no": 255,
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브",
+   "title": "[Simple. Lab Interview] EP.06 장기고객을 위한 U+의 화담숲 초대 (LG유플러스)",
+   "prize": "CJ 통합 기프트카드 3만원권(5명) / 투썸플레이스 떠먹는 스초생+아메리카노 R 2잔(30명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=MS4Nsltj5oM",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "LG유플러스 신규 구독(구독중 확인), 좋아요 클릭(456). 공지 예시 형식(시청 소감+다음 초청 행사에서 하고 싶은 경험, 누구와 무엇을)대로 댓글 게시 — @공시혁-u8v, '0초 전' 최상단 노출 확인. 폼 없음(댓글만).",
+   "keys": [
+    "url:youtube.com/watch?v=MS4Nsltj5oM"
    ]
   }
  ]
