@@ -1,19 +1,63 @@
 {
- "generatedAt": "2026-12-14T14:30:00+09:00",
+ "generatedAt": "2026-12-14T16:07:21+09:00",
  "today": "2026-12-14",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 561,
+ "count": 560,
  "summary": {
-  "total": 561,
+  "total": 560,
   "won": 1,
   "lost": 12,
-  "wait": 548,
-  "withAnnounce": 219,
+  "wait": 547,
+  "withAnnounce": 223,
   "announcePassed": 24
  },
  "byKey": {
+  "insta:DgzI7D-HT6Y": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "gform:1FAIpQLScePUUI-yFHY8_pqE2NPs6m8kXxDauHrdljC11jtcMjqXHL2w": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "title:기획예산처인스타그램팔로우이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "insta:DgPVQY4k7NL": {
+   "result": "대기",
+   "announcedAt": "2027-01-12"
+  },
+  "title:하이퍼코퍼레이션키친에이드신제품런칭소문내기이벤트": {
+   "result": "대기",
+   "announcedAt": "2027-01-12"
+  },
+  "insta:DgzU8F4jwVh": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:초량천산복도로고양이캐릭터이름맞히기이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "url:youtube.com/watch?v=77zPyqm7jgY": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "yt:77zPyqm7jgY": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "gform:1FAIpQLSdMVJjlp_LhDM9YZ2QwlV8ZTEezyU-qUX2Eek6PlbqhJ-7nsA": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:2026네이버웹툰고등최강자전수상작공개유튜브응원댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
   "yt:EwS1T-48dCM": {
    "result": "대기",
    "announcedAt": "2026-12-23"
@@ -2281,86 +2325,6 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
-  },
-  "insta:DgzI7D-HT6Y": {
-   "result": "대기",
-   "announcedAt": "2026-12-24"
-  },
-  "gform:1FAIpQLScePUUI-yFHY8_pqE2NPs6m8kXxDauHrdljC11jtcMjqXHL2w": {
-   "result": "대기",
-   "announcedAt": "2026-12-24"
-  },
-  "title:기획예산처인스타그램팔로우이벤트": {
-   "result": "대기",
-   "announcedAt": "2026-12-24"
-  },
-  "insta:DgPVQY4k7NL": {
-   "result": "대기",
-   "announcedAt": "2027-01-12"
-  },
-  "title:하이퍼코퍼레이션키친에이드신제품런칭소문내기이벤트": {
-   "result": "대기",
-   "announcedAt": "2027-01-12"
-  },
-  "insta:DgzU8F4jwVh": {
-   "result": "대기",
-   "announcedAt": "2026-12-16"
-  },
-  "title:초량천산복도로고양이캐릭터이름맞히기이벤트": {
-   "result": "대기",
-   "announcedAt": "2026-12-16"
-  },
-  "insta:DfbGrFFk_FN": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:더현대대구크리스마스소원댓글이벤트": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:youtube.com/watch?v=xB0LbOXQ9AM": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "yt:xB0LbOXQ9AM": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSeSNVCUFIXEHeZe5pExv4zydh85ig4mkD3LY1siDYhdURxwUQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:산업연구원2027경제산업전망기대평이벤트": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:youtube.com/watch?v=77zPyqm7jgY": {
-   "result": "대기",
-   "announcedAt": "2026-12-18"
-  },
-  "yt:77zPyqm7jgY": {
-   "result": "대기",
-   "announcedAt": "2026-12-18"
-  },
-  "gform:1FAIpQLSdMVJjlp_LhDM9YZ2QwlV8ZTEezyU-qUX2Eek6PlbqhJ-7nsA": {
-   "result": "대기",
-   "announcedAt": "2026-12-18"
-  },
-  "title:2026네이버웹툰고등최강자전수상작공개유튜브응원댓글이벤트": {
-   "result": "대기",
-   "announcedAt": "2026-12-18"
-  },
-  "gshort:GeC8aTXtpEpysYtN8": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:2026년화물차최고속도제한스티커대국민인식도조사": {
-   "result": "대기",
-   "announcedAt": ""
   }
  },
  "entries": [
@@ -2375,7 +2339,7 @@
    "url": "https://www.instagram.com/p/DgzI7D-HT6Y/",
    "result": "대기",
    "announcedAt": "2026-12-24",
-   "note": "@mpbkorea 팔로우 + 2027년 예산 기대평 댓글(@yougyeom0) + 캡처 업로드 → 프로필 링크(linktr.ee/mpbkorea) 구글폼 제출 \"응답이 기록되었습니다\"",
+   "note": "@mpbkorea 팔로우 + 2027년 예산 기대평 댓글(@[계정 비공개]) + 캡처 업로드 → 프로필 링크(linktr.ee/mpbkorea) 구글폼 제출 \"응답이 기록되었습니다\"",
    "keys": [
     "insta:DgzI7D-HT6Y",
     "gform:1FAIpQLScePUUI-yFHY8_pqE2NPs6m8kXxDauHrdljC11jtcMjqXHL2w",
@@ -2469,24 +2433,6 @@
     "yt:77zPyqm7jgY",
     "gform:1FAIpQLSdMVJjlp_LhDM9YZ2QwlV8ZTEezyU-qUX2Eek6PlbqhJ-7nsA",
     "title:2026네이버웹툰고등최강자전수상작공개유튜브응원댓글이벤트"
-   ]
-  },
-  {
-   "no": 571,
-   "appliedAt": "2026-12-14",
-   "platform": "구글폼",
-   "title": "2026년 화물차 최고속도제한 스티커 대국민 인식도 조사 (한국교통안전공단)",
-   "prize": "커피 쿠폰 (100명)",
-   "deadline": "2026-12-14",
-   "deadlineTime": "",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ/viewform",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "forms.gle/GeC8aTXtpEpysYtN8 · 9문항 인식도 설문 + 찬성 이유 기술 → \"응답이 기록되었습니다\"",
-   "keys": [
-    "gshort:GeC8aTXtpEpysYtN8",
-    "gform:1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ",
-    "title:2026년화물차최고속도제한스티커대국민인식도조사"
    ]
   },
   {
@@ -5912,7 +5858,7 @@
    "url": "https://mvoting.seoul.go.kr/99953",
    "result": "대기",
    "announcedAt": "",
-   "note": "02-120 문자 인증(5자리 코드) · 전화번호 010-****-****만 입력(이름·지역란 없음) · 남성·30대 · 3표: 노들섬 수변문화공간 조성·외로움 없는 서울·한강 드론라이트쇼 · \"투표에 참여해주셔서 감사합니다\" 확인, 투표수 4,482→4,484 (12/12 11:02)",
+   "note": "02-120 문자 인증(5자리 코드) · 전화번호 010-5855-5709만 입력(이름·지역란 없음) · 남성·30대 · 3표: 노들섬 수변문화공간 조성·외로움 없는 서울·한강 드론라이트쇼 · \"투표에 참여해주셔서 감사합니다\" 확인, 투표수 4,482→4,484 (12/12 11:02)",
    "keys": [
     "url:mvoting.seoul.go.kr/99953",
     "title:올해가장큰행복을안겨준서울의정책은"
@@ -6326,7 +6272,8 @@
    "note": "정답 \"인권\"(2026 대구인권주간)·거주지 기타 \"경상남도 진주시\" → \"신청하신 내용이 등록되었습니다\"",
    "keys": [
     "url:daegu.go.kr/front/quiz/responseQuiz.do?round=382",
-    "title:대구광역시금주의퀴즈제382회"
+    "title:대구광역시금주의퀴즈제382회",
+    "title:대구시금주의퀴즈제382회"
    ]
   },
   {
@@ -7248,8 +7195,7 @@
    "note": "정답 '인권', 거주지역 기타(경상남도 진주시). '신청하신 내용이 등록되었습니다' 확인(20:14)",
    "keys": [
     "url:daegu.go.kr/front/quiz/responseQuiz.do?round=382",
-    "title:대구시금주의퀴즈제382회",
-    "title:대구광역시금주의퀴즈제382회"
+    "title:대구시금주의퀴즈제382회"
    ]
   },
   {
@@ -7266,7 +7212,9 @@
    "note": "한국교통안전공단·12문항 무로그인. 성명·***-****-**** 기재 → '응답이 기록되었습니다'(20:12)",
    "keys": [
     "gform:1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ",
-    "title:화물차최고속도제한스티커대국민인식도조사"
+    "title:화물차최고속도제한스티커대국민인식도조사",
+    "gshort:GeC8aTXtpEpysYtN8",
+    "title:2026년화물차최고속도제한스티커대국민인식도조사"
    ]
   },
   {
@@ -7351,7 +7299,8 @@
    "note": "12문항 만족도(다음 페이지에서 개인정보 동의+휴대전화) 무로그인 제출. '응답이 기록되었습니다' 확인(18:34)",
    "keys": [
     "gform:1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA",
-    "title:축산물품질평가원홍보만족도조사"
+    "title:축산물품질평가원홍보만족도조사",
+    "title:홍보만족도조사"
    ]
   },
   {
@@ -8792,9 +8741,7 @@
    "note": "말풍선 짝: 시작은-좋답하게, 기본은-튼튼하게, 성장은-다양하게, 응모자·***-****-****, '이벤트 참여 완료되었습니다' 확인(11:28)",
    "keys": [
     "url:campaign.daum-kg.net/edu4all/",
-    "title:서울시교육청공익캠페인2서울교육지표관측짝꿍대공개",
-    "title:서울시교육청공익캠페인1서울교육비전집중탐사",
-    "title:서울시교육청공익캠페인35대정책방향으로변화용기있는점프"
+    "title:서울시교육청공익캠페인2서울교육지표관측짝꿍대공개"
    ]
   },
   {
@@ -10627,8 +10574,7 @@
    "note": "12문항·10점 척도·휴대전화 입력, 응답 기록 확인",
    "keys": [
     "gform:1FAIpQLScGpcvcNAPQ39ay2ciCGOhfX0al0kcPTYWb_tYW_TALra6yCA",
-    "title:홍보만족도조사",
-    "title:축산물품질평가원홍보만족도조사"
+    "title:홍보만족도조사"
    ]
   },
   {
