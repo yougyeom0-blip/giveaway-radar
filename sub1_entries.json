@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-14T09:15:59+09:00",
+ "generatedAt": "2026-12-14T09:48:37+09:00",
  "today": "2026-12-14",
  "source": "서브폰 1 장부 441",
- "count": 480,
+ "count": 484,
  "summary": {
-  "total": 480,
+  "total": 484,
   "won": 0,
   "lost": 0,
-  "wait": 480,
+  "wait": 484,
   "withAnnounce": 270,
   "announcePassed": 0
  },
@@ -8845,6 +8845,75 @@
     "title:arte라이브러리 디지털도서관 개편 만족도 조사"
    ],
    "no": 482
+  },
+  {
+   "platform": "네이버폼",
+   "title": "2026 서울윈터페스티벌 곳곳에 숨은 해치를 찾아라 이벤트",
+   "prize": "[맥도날드] 더블 쿼터파운더 치즈 세트 (80명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/9YyEBPV3qeS",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "서울시 블로그(haechiseoul) 이웃추가 완료 캡처 첨부 · 카드뉴스 5개 장소 이미지에서 해치 9곳 확인(광화문2·청계천1·서울광장1·DDP3·뚝섬2), 보기 중 ②10 선택해 제출(정답 확신 없음)",
+   "keys": [
+    "naverform:9YyEBPV3qeS",
+    "title:서울윈터페스티벌 숨은 해치 찾기"
+   ],
+   "appliedAt": "2026-12-14",
+   "no": 483
+  },
+  {
+   "platform": "네이버폼",
+   "title": "나만의 경남픽 추천 이벤트 (2027 경남 명소·먹거리)",
+   "prize": "투썸플레이스 따뜻한 카페라떼 (30명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/FXCZtPIGDiN",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "경상남도 공식블로그(gnfeel) 이웃추가 인증 캡처 첨부 · 픽 '합천/5월/황매산 철쭉 평원' 제출(2026 월간 경남픽 미소개 지역) · 게시물 '참여 완료' 댓글은 블로그 댓글모듈 로딩 실패로 미작성",
+   "keys": [
+    "naverform:FXCZtPIGDiN",
+    "title:나만의 경남픽 추천 이벤트"
+   ],
+   "appliedAt": "2026-12-14",
+   "no": 484
+  },
+  {
+   "platform": "네이버폼",
+   "title": "[동작구 SNS 이벤트] 동작구도 인플루언서가 되고싶어!",
+   "prize": "CU 5,000원권(45명)·투썸 5,000원권(15명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/9SDuEtCHWji",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "동작구청 블로그(dongjaksaran) 이웃추가 인증 캡처 첨부 · 거주지 '동작구 외 지역'으로 2026 소식·2027 콘텐츠 설문 제출",
+   "keys": [
+    "naverform:9SDuEtCHWji",
+    "title:동작구도 인플루언서가 되고싶어"
+   ],
+   "appliedAt": "2026-12-14",
+   "no": 485
+  },
+  {
+   "platform": "인스타그램(릴스+네이버폼)",
+   "title": "딱 멈춰! 고흥 순간 포착 이벤트",
+   "prize": "컴포즈커피 고구마라떼(45명)·아메리카노(40명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/HeVie44l0ll",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@love_goheung 릴스에서 '기차 고흥역 도착' 프레임 캡처 + 좋아요·축하 댓글(@jamesgyeom) 캡처 2장 첨부 제출",
+   "keys": [
+    "naverform:HeVie44l0ll",
+    "insta:DguKhQvJAbA",
+    "title:고흥 순간 포착 이벤트"
+   ],
+   "appliedAt": "2026-12-14",
+   "no": 486
   }
  ]
 }
