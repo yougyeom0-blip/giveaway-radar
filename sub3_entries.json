@@ -2,13 +2,13 @@
  "generatedAt": "2026-12-14T09:25:00+09:00",
  "today": "2026-12-14",
  "source": "서브폰 3 장부",
- "count": 227,
+ "count": 231,
  "summary": {
-  "total": 227,
+  "total": 231,
   "won": 0,
   "lost": 3,
-  "wait": 224,
-  "withAnnounce": 125,
+  "wait": 228,
+  "withAnnounce": 129,
   "announcePassed": 14
  },
  "byKey": {
@@ -763,6 +763,22 @@
   "title:2026 더술닷컴 채널 이용자 만족도 조사": {
    "result": "대기",
    "announcedAt": "2026-12-24"
+  },
+  "insta:DgwgFYKn6ii": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "insta:DguJCxwvV11": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:DgyfXQVBBkD": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "insta:Dge1efwEZnf": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
   }
  },
  "entries": [
@@ -4613,6 +4629,78 @@
     "title:2026 더술닷컴 채널 이용자 만족도 조사"
    ],
    "no": 228
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램",
+   "title": "SHALL WE 니트·데님 등 총",
+   "host": "SHALL",
+   "prize": "니트 · 데님 등 총 100만원 상당 제품 · 5명",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgwgFYKn6ii/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "@shallwe____official 팔로우+좋아요+1번(앙고라 가디건) 선택 이유 댓글, 친구 태그 @jubi0514 @mychoinki_88 — 게시 버튼으로 제출, 입력창 비워짐 확인",
+   "keys": [
+    "insta:DgwgFYKn6ii",
+    "title:SHALLWE니트데님등총"
+   ],
+   "no": 229
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램",
+   "title": "❄️ 눈 내리는 겨울날,",
+   "host": "momstouch.love",
+   "prize": "맘스터치 모바일 금액권 1만원권 (3인)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DguJCxwvV11/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@momstouch.love 팔로우+좋아요+정답 '고길동' 댓글 게시(962→963)",
+   "keys": [
+    "insta:DguJCxwvV11",
+    "title:눈내리는겨울날맘스터치"
+   ],
+   "no": 230
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램",
+   "title": "CNCITY에너지 나만의 겨울나기 꿀팁 댓글 이벤트 (~12/17)",
+   "host": "CNCITY에너지",
+   "prize": "올리브영 모바일상품권 5천원 · 20명",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgyfXQVBBkD/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "@cncityenergy 팔로우+좋아요+겨울나기 꿀팁(족욕·수면양말·보일러 외출모드) 댓글 게시(612→613)",
+   "keys": [
+    "insta:DgyfXQVBBkD",
+    "title:CNCITY에너지나만의겨울나기꿀팁"
+   ],
+   "no": 231
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램",
+   "title": "countdownbusan 2027 카운트다운부산 팔로우 이벤트",
+   "host": "countdownbusan",
+   "prize": "BHC 골드킹 + 콜라 1.25L · 10명",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dge1efwEZnf/",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "@countdownbusan 팔로우+좋아요+'참여완료' 댓글 게시(2561→2562) — 최신 댓글 목록에 @matzipnote1 노출 확인",
+   "keys": [
+    "insta:Dge1efwEZnf",
+    "title:countdownbusan2027카운트다운부산"
+   ],
+   "no": 232
   }
  ]
 }
