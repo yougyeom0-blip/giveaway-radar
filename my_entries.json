@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-15T02:25:12+09:00",
+ "generatedAt": "2026-12-15T02:27:20+09:00",
  "today": "2026-12-15",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 648,
+ "count": 651,
  "summary": {
-  "total": 648,
+  "total": 651,
   "won": 1,
   "lost": 18,
-  "wait": 629,
+  "wait": 632,
   "withAnnounce": 254,
   "announcePassed": 27
  },
@@ -6076,7 +6076,16 @@
   "title:2026년대전시설관리공단올해의뉴스시민투표": 663,
   "form:1FAIpQLScEnR5A2K11BbPC6IqS9OUfgIMxGrkosXcUm49Gj2ADoSOdug": 664,
   "title:영상물등급위원회우리가족미디어서약캠페인설문조사이벤트": 664,
-  "form:1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ": 665
+  "form:1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ": 665,
+  "insta:Dgq_RwSiGWk": 666,
+  "url:instagram.com/p/Dgq_RwSiGWk/": 666,
+  "title:kmi한국의학연구소올해나에게주는상이벤트": 666,
+  "insta:DgrjA_LGHzV": 667,
+  "url:instagram.com/p/DgrjA_LGHzV/": 667,
+  "title:고려아연2026디지털어워즈이벤트": 667,
+  "insta:DguFSEiypnJ": 668,
+  "url:instagram.com/p/DguFSEiypnJ/": 668,
+  "title:ksw케이에스더블유글자맞히기이벤트": 668
  },
  "entries": [
   {
@@ -17390,6 +17399,60 @@
    "keys": [
     "form:1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ",
     "title:2026지역n문화만족도조사이벤트"
+   ]
+  },
+  {
+   "no": 666,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[KMI 한국의학연구소] 올해 나에게 주는 상 이벤트",
+   "prize": "파리바게뜨 교환권 1만원 10명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgq_RwSiGWk/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "신규 팔로우+좋아요(1987→1988)+'물 잘 마셨상' 수기 댓글 · 태그 없음",
+   "keys": [
+    "insta:Dgq_RwSiGWk",
+    "url:instagram.com/p/Dgq_RwSiGWk/",
+    "title:kmi한국의학연구소올해나에게주는상이벤트"
+   ]
+  },
+  {
+   "no": 667,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[고려아연] 2026 디지털 어워즈 이벤트",
+   "prize": "네이버페이 1만원 10명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrjA_LGHzV/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "신규 팔로우+좋아요(1376→1377)+3번 지속가능 미래 선택 댓글 · 친구 태그 필수라 1명(@jubi0514)",
+   "keys": [
+    "insta:DgrjA_LGHzV",
+    "url:instagram.com/p/DgrjA_LGHzV/",
+    "title:고려아연2026디지털어워즈이벤트"
+   ]
+  },
+  {
+   "no": 668,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[KSW 케이에스더블유] 글자 맞히기 이벤트",
+   "prize": "스타벅스 아메리카노 교환권 10명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DguFSEiypnJ/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "신규 팔로우+좋아요(1115→1116)+정답('프리미엄 실크벽지 그랑디') 댓글 · 태그는 확률UP이라 생략",
+   "keys": [
+    "insta:DguFSEiypnJ",
+    "url:instagram.com/p/DguFSEiypnJ/",
+    "title:ksw케이에스더블유글자맞히기이벤트"
    ]
   }
  ]
