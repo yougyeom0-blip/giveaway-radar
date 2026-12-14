@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-15T03:40:28+09:00",
+ "generatedAt": "2026-12-15T08:42:57+09:00",
  "today": "2026-12-15",
  "source": "서브폰 2 장부",
- "count": 695,
+ "count": 698,
  "summary": {
-  "total": 695,
+  "total": 698,
   "won": 0,
   "lost": 0,
-  "wait": 695,
-  "withAnnounce": 444,
+  "wait": 698,
+  "withAnnounce": 447,
   "announcePassed": 0
  },
  "byKey": {
@@ -13615,6 +13615,57 @@
    "keys": [
     "url:youtube.com/watch?v=C6nv68y1-og",
     "title:[김조한의 처음 듣는 이야긴데 EP 4] 국립수산과학관 편 (부산영어방송 BeFM)"
+   ]
+  },
+  {
+   "no": 696,
+   "appliedAt": "2026-12-15",
+   "title": "[NCAP, 쓰는 순간 답이 된다] 장기렌터카·목돈부담편｜본편 (NH농협캐피탈)",
+   "prize": "1등 보스 사운드링크 플렉스 2세대+쇼츠(3명)·딥디크 향수 등(10명)·GS주유권 3만원(30명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=j68nS4e9PWY",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "신규 구독+좋아요(485→486), 영상 속 장면 타임코드(0:47)+질문 댓글 게시 확인(@gamethreesang, 0초 전)",
+   "keys": [
+    "url:youtube.com/watch?v=j68nS4e9PWY",
+    "title:[NCAP, 쓰는 순간 답이 된다] 장기렌터카·목돈부담편 | 본편"
+   ]
+  },
+  {
+   "no": 697,
+   "appliedAt": "2026-12-15",
+   "title": "📖 크리스마스에 책이나 읽죠? (한교동 책 나눔 이벤트) (우리 ウリ)",
+   "prize": "신경 끄기의 기술 미니북 한교동 에디션 (5명, 표기 7명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "23:59",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=Zh_iLxuPdvc",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "신규 구독+좋아요(259→260), 📖 이모지 포함 소감 댓글 게시 확인(0초 전). 12/16 커뮤니티 발표",
+   "keys": [
+    "url:youtube.com/watch?v=Zh_iLxuPdvc",
+    "title:📖 크리스마스에 책이나 읽죠? (한교동 책 나눔 이벤트)"
+   ]
+  },
+  {
+   "no": 698,
+   "appliedAt": "2026-12-15",
+   "title": "🎁댓글 이벤트🎁 [예고] 대한민국 대표 정통 의학 다큐 ‘명의’ 1,000회 (EBS)",
+   "prize": "나노 휴대용 칫솔 살균기 (20명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=GDLVwQDyc0U",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "EBS 신규 구독, 1,000회 축하 댓글 게시 확인(0초 전). 발표는 12/22 댓글 공지",
+   "keys": [
+    "url:youtube.com/watch?v=GDLVwQDyc0U",
+    "title:🎁댓글 이벤트🎁 [예고] 대한민국 대표 정통 의학 다큐 ‘명의’가 1,000회라고?"
    ]
   }
  ]
