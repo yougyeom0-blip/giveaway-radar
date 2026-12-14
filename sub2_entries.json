@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-15T01:20:40+09:00",
+ "generatedAt": "2026-12-15T02:35:00+09:00",
  "today": "2026-12-15",
  "source": "서브폰 2 장부",
- "count": 671,
+ "count": 678,
  "summary": {
-  "total": 671,
+  "total": 678,
   "won": 0,
   "lost": 0,
-  "wait": 671,
-  "withAnnounce": 427,
+  "wait": 678,
+  "withAnnounce": 431,
   "announcePassed": 0
  },
  "byKey": {
@@ -1545,7 +1545,21 @@
   "url:docs.google.com/forms/d/e/1FAIpQLSf6wzrr6-pQT_F_2lU5lOQ1ii82tHK1uFIpHmI_S5AMdFwOSQ/viewform": 1,
   "title:평택보건소 지역주민 건강요구도 조사": 1,
   "url:www.youtube.com/watch?v=n6voctY7Jmk": 1,
-  "title:질병관리청 아프지마TV 실험맨 심폐소생술 퀴즈 이벤트": 1
+  "title:질병관리청 아프지마TV 실험맨 심폐소생술 퀴즈 이벤트": 1,
+  "url:docs.google.com/forms/d/e/1FAIpQLScr-tGt-EFD78IUS63Uc8-L-0wYa1Z2YDwimwp7WDzdCnXBJg/viewform": 1,
+  "title:2026년 대전시설관리공단 올해의 뉴스 시민투표": 1,
+  "url:docs.google.com/forms/d/e/1FAIpQLScnKJTToatYfxglWTaU69jjLfalNNb1pIjz6f45ZoZatA93OA/viewform": 1,
+  "title:2026 지진안전 누리집 12월 퀴즈 이벤트": 1,
+  "url:www.youtube.com/watch?v=lmt7w0URHrc": 1,
+  "title:[구독이벤트] 용인특례시 유튜브 구독하고 커피쿠폰 받으세요": 1,
+  "url:www.youtube.com/watch?v=ljwxVj_P7Y0": 1,
+  "title:2026 마지막! 12월 구미시 유튜브 구독자 이벤트": 1,
+  "url:www.youtube.com/watch?v=7Ig-pAyRlwA": 1,
+  "title:[찾아가는 서울시의회 퀴즈쇼] 해통소통 탐험대 시즌2 5회 (EBS 교양)": 1,
+  "url:docs.google.com/forms/d/e/1FAIpQLSeo82craizMOCtQS21Vx37ewcH2zdgXcuqIfHuTItg6TfPUgw/viewform": 1,
+  "title:[EVENT] 한국호야렌즈 인스타 팔로우 이벤트": 1,
+  "url:www.instagram.com/p/Dgy9Ho9JQo6": 1,
+  "title:크리스마스 소원 적고 다이소 상품권 챙기자 이벤트 (LG헬로비전)": 1
  },
  "entries": [
   {
@@ -13165,6 +13179,125 @@
    "keys": [
     "url:www.youtube.com/watch?v=n6voctY7Jmk",
     "title:질병관리청 아프지마TV 실험맨 심폐소생술 퀴즈 이벤트"
+   ]
+  },
+  {
+   "no": 672,
+   "appliedAt": "2026-12-15",
+   "title": "2026년 대전시설관리공단 올해의 뉴스 시민투표",
+   "prize": "스타벅스 기프티콘 (10명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScr-tGt-EFD78IUS63Uc8-L-0wYa1Z2YDwimwp7WDzdCnXBJg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "사업 3개 선택(튼튼머니·이동세탁소·쪽방촌 봉사)+건의사항+동의, '응답이 기록되었습니다' 확인",
+   "keys": [
+    "url:docs.google.com/forms/d/e/1FAIpQLScr-tGt-EFD78IUS63Uc8-L-0wYa1Z2YDwimwp7WDzdCnXBJg/viewform",
+    "title:2026년 대전시설관리공단 올해의 뉴스 시민투표"
+   ]
+  },
+  {
+   "no": 673,
+   "appliedAt": "2026-12-15",
+   "title": "2026 지진안전 누리집 12월 퀴즈 이벤트",
+   "prize": "모바일 상품권 5,000원 (30명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScnKJTToatYfxglWTaU69jjLfalNNb1pIjz6f45ZoZatA93OA/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "OX 퀴즈 3문항(O·X·O)+동의 제출, '응답이 기록되었습니다' 확인",
+   "keys": [
+    "url:docs.google.com/forms/d/e/1FAIpQLScnKJTToatYfxglWTaU69jjLfalNNb1pIjz6f45ZoZatA93OA/viewform",
+    "title:2026 지진안전 누리집 12월 퀴즈 이벤트"
+   ]
+  },
+  {
+   "no": 674,
+   "appliedAt": "2026-12-15",
+   "title": "[구독이벤트] 용인특례시 유튜브 구독하고 커피쿠폰 받으세요",
+   "prize": "시원한 아이스 커피 기프티콘 (180명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=lmt7w0URHrc",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독+좋아요+@gamethreesang 댓글 게시 확인",
+   "keys": [
+    "url:www.youtube.com/watch?v=lmt7w0URHrc",
+    "title:[구독이벤트] 용인특례시 유튜브 구독하고 커피쿠폰 받으세요"
+   ]
+  },
+  {
+   "no": 675,
+   "appliedAt": "2026-12-15",
+   "title": "2026 마지막! 12월 구미시 유튜브 구독자 이벤트",
+   "prize": "먹깨비 1만원권 (50명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=ljwxVj_P7Y0",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "구독+좋아요+@gamethreesang 댓글 게시 확인(0초 전)",
+   "keys": [
+    "url:www.youtube.com/watch?v=ljwxVj_P7Y0",
+    "title:2026 마지막! 12월 구미시 유튜브 구독자 이벤트"
+   ]
+  },
+  {
+   "no": 676,
+   "appliedAt": "2026-12-15",
+   "title": "[찾아가는 서울시의회 퀴즈쇼] 해통소통 탐험대 시즌2 5회 (EBS 교양)",
+   "prize": "올리브영 모바일 상품권 5천원권 (10명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=7Ig-pAyRlwA",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "구독+좋아요+퀴즈 정답(4번 시의원)·감상 댓글 @gamethreesang 게시 확인",
+   "keys": [
+    "url:www.youtube.com/watch?v=7Ig-pAyRlwA",
+    "title:[찾아가는 서울시의회 퀴즈쇼] 해통소통 탐험대 시즌2 5회 (EBS 교양)"
+   ]
+  },
+  {
+   "no": 677,
+   "appliedAt": "2026-12-15",
+   "title": "[EVENT] 한국호야렌즈 인스타 팔로우 이벤트",
+   "prize": "아웃백 10만원권 10명 · 스타벅스 아메리카노 100명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "구글폼(인스타 연계)",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeo82craizMOCtQS21Vx37ewcH2zdgXcuqIfHuTItg6TfPUgw/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "@hoyalenskorea 팔로우 상태 확인 후 인스타ID·이름·연락처 제출, '응답이 기록되었습니다'",
+   "keys": [
+    "url:docs.google.com/forms/d/e/1FAIpQLSeo82craizMOCtQS21Vx37ewcH2zdgXcuqIfHuTItg6TfPUgw/viewform",
+    "title:[EVENT] 한국호야렌즈 인스타 팔로우 이벤트"
+   ]
+  },
+  {
+   "no": 678,
+   "appliedAt": "2026-12-15",
+   "title": "크리스마스 소원 적고 다이소 상품권 챙기자 이벤트 (LG헬로비전)",
+   "prize": "다이소 상품권 5천원권 (200명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgy9Ho9JQo6/",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "@bigcutyj 팔로우 유지+좋아요+소원 댓글 게시(댓글 1440→1441 확인)",
+   "keys": [
+    "url:www.instagram.com/p/Dgy9Ho9JQo6",
+    "title:크리스마스 소원 적고 다이소 상품권 챙기자 이벤트 (LG헬로비전)"
    ]
   }
  ]
