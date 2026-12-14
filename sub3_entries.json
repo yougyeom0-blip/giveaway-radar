@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-14T09:55:00+09:00",
+ "generatedAt": "2026-12-14T10:05:00+09:00",
  "today": "2026-12-14",
  "source": "서브폰 3 장부",
- "count": 232,
+ "count": 237,
  "summary": {
-  "total": 232,
+  "total": 237,
   "won": 0,
   "lost": 3,
-  "wait": 229,
-  "withAnnounce": 129,
-  "announcePassed": 14
+  "wait": 234,
+  "withAnnounce": 133,
+  "announcePassed": 16
  },
  "byKey": {
   "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366": {
@@ -783,6 +783,62 @@
   "gform:1FAIpQLSfsvNnUa6wonWw_pUb7aJfhUf60b39zyPan2XNpqYnu9-dhIg": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "url:https://www.youtube.com/watch?v=04-ps8DN5Ho": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "yt:04-ps8DN5Ho": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "title:포케파 피날레 PSA10 뮤 무료나눔": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "url:https://www.youtube.com/watch?v=3EcMt0N54no": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "yt:3EcMt0N54no": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:COWAY LooLoo 룰루 비데 추천 이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "gform:1FAIpQLSchHOs4pxJtXxjn_e6LJQad1C7g3-ohWzsXPrBVQ0O1BQfVFQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "url:https://www.youtube.com/watch?v=Xb5pSeQt4_U": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "yt:Xb5pSeQt4_U": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "title:치과의사 밴드 파노라마 2026 연말 콘서트": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "gform:1FAIpQLSfM57-PcKCr2o6GS3z_xm8TdgrlVymsZwT5eHJ6ILJmmCNbEg": {
+   "result": "대기",
+   "announcedAt": "2026-12-14"
+  },
+  "url:https://www.youtube.com/watch?v=P7eIQYi4v9g": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "yt:P7eIQYi4v9g": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
+  },
+  "title:VARO VM108HE 유니버스 키보드 나눔": {
+   "result": "대기",
+   "announcedAt": "2026-12-15"
   }
  },
  "entries": [
@@ -4723,6 +4779,103 @@
     "title:내가 추천하는 AI디지털배움터 콘텐츠"
    ],
    "no": 233
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브",
+   "title": "포케파 피날레 PSA10 뮤 ex UR 무료나눔 댓글 이벤트",
+   "host": "포케파",
+   "prize": "일판 PSA 10 뮤 ex UR (208/165), 완판 시 PSA10 3장 추가",
+   "deadline": "2026-12-14",
+   "deadlineTime": "19:00",
+   "url": "https://www.youtube.com/watch?v=04-ps8DN5Ho",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "@공시혁-u8v로 구독(알림설정 버튼 전환 확인)·좋아요(48)·댓글 게시, 최신순 '0초 전' 노출 확인. 단 추첨은 12월 14일 저녁 7시 첫 라이브에서 실시간으로 하며 라이브 시청·채팅 확인이 조건(고정댓글 안내). 폰에서 라이브 참석 필요",
+   "keys": [
+    "url:https://www.youtube.com/watch?v=04-ps8DN5Ho",
+    "yt:04-ps8DN5Ho",
+    "title:포케파 피날레 PSA10 뮤 무료나눔"
+   ],
+   "no": 234
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브",
+   "title": "[COWAY LooLoo] 룰루 비데 추천 이벤트",
+   "host": "COWAY",
+   "prize": "네이버페이 5,000원권 (10명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=3EcMt0N54no",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "@공시혁-u8v로 기존 구독 유지 확인·좋아요(113)·제품명과 이유 댓글('더매너 비데 플러스') 게시, 0초 전 노출 확인. 구글폼(forms.gle/YynPTRbtNSTuUcQy7)에 구독·댓글 캡처와 @공시혁-u8v·하현우·01029341122 제출, '응답이 기록되었습니다' 확인. 캡처 응모/증빙/코웨이룰루비데-구독댓글-2026-12-14.png",
+   "keys": [
+    "url:https://www.youtube.com/watch?v=3EcMt0N54no",
+    "yt:3EcMt0N54no",
+    "title:COWAY LooLoo 룰루 비데 추천 이벤트",
+    "gform:1FAIpQLSchHOs4pxJtXxjn_e6LJQad1C7g3-ohWzsXPrBVQ0O1BQfVFQ"
+   ],
+   "no": 235
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브",
+   "title": "치과의사 밴드 파노라마 2026 연말 콘서트 시청자 경품 이벤트",
+   "host": "치과의 사생활",
+   "prize": "스타벅스 쿠폰(3인)·BHC 치킨 상품권(1인)·비보험 스케일링 1회권·치아미백 3회권·프리미엄 스케일링 1회권·이갈이 보톡스 1회권",
+   "deadline": "2026-12-14",
+   "deadlineTime": "21:00",
+   "url": "https://www.youtube.com/watch?v=Xb5pSeQt4_U",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "@공시혁-u8v로 구독·좋아요(27) 후 구글폼(forms.gle/xa1cDfhfbvwkA8eF7)에 닉네임 공시혁·하현우·010-2934-1122·gongsihyeog3@gmail.com 제출, '응모가 완료되었습니다' 확인. 라이브 전이라 댓글창이 없어 댓글은 달지 못했고, 추첨은 12월 14일 밤 9시 라이브 실시간 진행이라 라이브 시청이 조건",
+   "keys": [
+    "url:https://www.youtube.com/watch?v=Xb5pSeQt4_U",
+    "yt:Xb5pSeQt4_U",
+    "title:치과의사 밴드 파노라마 2026 연말 콘서트",
+    "gform:1FAIpQLSfM57-PcKCr2o6GS3z_xm8TdgrlVymsZwT5eHJ6ILJmmCNbEg"
+   ],
+   "no": 236
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브",
+   "title": "VARO VM108HE 유니버스 키보드 나눔 이벤트",
+   "host": "오도키 ODOKEY",
+   "prize": "VARO VM108HE 유니버스 키보드 (1대)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=P7eIQYi4v9g",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "@공시혁-u8v로 구독·좋아요(581)·말머리 '[무접점블랙줘]' 붙인 댓글 게시, 0초 전 노출 확인. 폼 없음",
+   "keys": [
+    "url:https://www.youtube.com/watch?v=P7eIQYi4v9g",
+    "yt:P7eIQYi4v9g",
+    "title:VARO VM108HE 유니버스 키보드 나눔"
+   ],
+   "no": 237
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브",
+   "title": "메타플렉스 크리스마스 캠페인 이벤트 (Part 1)",
+   "host": "메타플렉스(코백남)",
+   "prize": "$MPLX 30개 · 커피 기프티콘 · 치킨 기프티콘",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=4GeAeavQpN4",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@공시혁-u8v로 구독·좋아요·#메타플렉스 #MPLX 포함 댓글 게시, 0초 전 노출 확인. 응모천국 안내상 참여 방법은 '유튜브 댓글/구독'뿐이고 별도 폼은 확인되지 않음",
+   "keys": [
+    "url:https://www.youtube.com/watch?v=4GeAeavQpN4",
+    "yt:4GeAeavQpN4",
+    "title:메타플렉스 크리스마스 캠페인 이벤트 Part 1"
+   ],
+   "no": 238
   }
  ]
 }
