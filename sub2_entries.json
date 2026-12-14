@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-14T09:53:20+09:00",
+ "generatedAt": "2026-12-14T10:10:00+09:00",
  "today": "2026-12-14",
  "source": "서브폰 2 장부",
- "count": 582,
+ "count": 591,
  "summary": {
-  "total": 582,
+  "total": 591,
   "won": 0,
   "lost": 0,
-  "wait": 582,
-  "withAnnounce": 354,
+  "wait": 591,
+  "withAnnounce": 362,
   "announcePassed": 0
  },
  "byKey": {
@@ -1357,7 +1357,25 @@
   "url:forms.gle/XLTfK7MViU1tvqmx5": 581,
   "title:월간통상12월퀴즈event": 581,
   "url:1894.or.kr/main": 582,
-  "title:동학농민혁명기념재단2026년12월홈페이지퀴즈이벤트": 582
+  "title:동학농민혁명기념재단2026년12월홈페이지퀴즈이벤트": 582,
+  "url:www.youtube.com/watch?v=kkW9eJUKt9k": 583,
+  "title:한국교통안전공단 교통안전TV 자동차주행거리통계 의견 설문 이벤트": 583,
+  "url:www.youtube.com/watch?v=XrALsvNsv8k": 584,
+  "title:한국건강증진개발원 캐피의 더건강 EP.7 유튜브 퀴즈 이벤트(경주 황리단길)": 584,
+  "url:www.youtube.com/watch?v=lo7l_ER1bSE": 585,
+  "title:롯데 LOTTE 명동 롯데타운 라이트 오픈 댓글 이벤트": 585,
+  "url:www.youtube.com/watch?v=q2ZYoX82oPA": 586,
+  "title:배달의민족 12월 배민소식 리뷰 수 집계 변경 댓글 이벤트": 586,
+  "url:www.youtube.com/watch?v=oegA1365om4": 587,
+  "title:한화솔루션 케미칼 솔루션연구소 EP.2 에코데치 레디 응원 댓글": 587,
+  "url:www.youtube.com/watch?v=Qz_-zBCdy3Q": 588,
+  "title:SuzieQ 수지큐 겨울 왓츠인마이백 댓글 이벤트": 588,
+  "url:www.youtube.com/watch?v=HTxCbMaB0Gw": 589,
+  "title:금융감독원 띵동! 금융위키 EP.3 퇴직연금 질문 댓글 이벤트": 589,
+  "url:www.youtube.com/watch?v=9S_B_WvOOfA": 590,
+  "title:아트풀 WKND LAB 구독자 댓글 이벤트": 590,
+  "url:www.youtube.com/watch?v=Xb5pSeQt4_U": 591,
+  "title:치과의사 밴드 파노라마 2026 연말 콘서트 라이브 경품 이벤트": 591
  },
  "entries": [
   {
@@ -11471,6 +11489,159 @@
    "keys": [
     "url:1894.or.kr/main",
     "title:동학농민혁명기념재단2026년12월홈페이지퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 583,
+   "appliedAt": "2026-12-14",
+   "title": "한국교통안전공단 교통안전TV 자동차주행거리통계 의견 설문 이벤트",
+   "prize": "네이버페이 5천 원 100명",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=kkW9eJUKt9k",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "설문 2페이지 제출 '응답이 기록되었습니다' (퀴즈 ② 37.8km)",
+   "keys": [
+    "url:www.youtube.com/watch?v=kkW9eJUKt9k",
+    "title:한국교통안전공단 교통안전TV 자동차주행거리통계 의견 설문 이벤트"
+   ]
+  },
+  {
+   "no": 584,
+   "appliedAt": "2026-12-14",
+   "title": "한국건강증진개발원 캐피의 더건강 EP.7 유튜브 퀴즈 이벤트(경주 황리단길)",
+   "prize": "컴포즈커피 카페라떼 5명",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=XrALsvNsv8k",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "구독·좋아요·댓글(정답 ① 1티스푼) + 구글폼 제출",
+   "keys": [
+    "url:www.youtube.com/watch?v=XrALsvNsv8k",
+    "title:한국건강증진개발원 캐피의 더건강 EP.7 유튜브 퀴즈 이벤트(경주 황리단길)"
+   ]
+  },
+  {
+   "no": 585,
+   "appliedAt": "2026-12-14",
+   "title": "롯데 LOTTE 명동 롯데타운 라이트 오픈 댓글 이벤트",
+   "prize": "롯데백화점 모바일 상품권 1만원 10명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=lo7l_ER1bSE",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "기존 구독·좋아요 확인 + 댓글 게시",
+   "keys": [
+    "url:www.youtube.com/watch?v=lo7l_ER1bSE",
+    "title:롯데 LOTTE 명동 롯데타운 라이트 오픈 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 586,
+   "appliedAt": "2026-12-14",
+   "title": "배달의민족 12월 배민소식 리뷰 수 집계 변경 댓글 이벤트",
+   "prize": "커피 기프티콘 10명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=q2ZYoX82oPA",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "신규 구독·좋아요 + 댓글 게시",
+   "keys": [
+    "url:www.youtube.com/watch?v=q2ZYoX82oPA",
+    "title:배달의민족 12월 배민소식 리뷰 수 집계 변경 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 587,
+   "appliedAt": "2026-12-14",
+   "title": "한화솔루션 케미칼 솔루션연구소 EP.2 에코데치 레디 응원 댓글",
+   "prize": "아메리카노 30명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=oegA1365om4",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "기존 구독·좋아요 확인 + 댓글 게시",
+   "keys": [
+    "url:www.youtube.com/watch?v=oegA1365om4",
+    "title:한화솔루션 케미칼 솔루션연구소 EP.2 에코데치 레디 응원 댓글"
+   ]
+  },
+  {
+   "no": 588,
+   "appliedAt": "2026-12-14",
+   "title": "SuzieQ 수지큐 겨울 왓츠인마이백 댓글 이벤트",
+   "prize": "지방시 프리즘 리브르 미니 파우더 등 5명",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=Qz_-zBCdy3Q",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "신규 구독·좋아요 + 댓글 게시",
+   "keys": [
+    "url:www.youtube.com/watch?v=Qz_-zBCdy3Q",
+    "title:SuzieQ 수지큐 겨울 왓츠인마이백 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 589,
+   "appliedAt": "2026-12-14",
+   "title": "금융감독원 띵동! 금융위키 EP.3 퇴직연금 질문 댓글 이벤트",
+   "prize": "메가MGC커피 아메리카노 25명",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=HTxCbMaB0Gw",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "신규 구독·좋아요 + 질문 댓글 게시",
+   "keys": [
+    "url:www.youtube.com/watch?v=HTxCbMaB0Gw",
+    "title:금융감독원 띵동! 금융위키 EP.3 퇴직연금 질문 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 590,
+   "appliedAt": "2026-12-14",
+   "title": "아트풀 WKND LAB 구독자 댓글 이벤트",
+   "prize": "WKND LAB 한정판 매듭 키링 1명",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=9S_B_WvOOfA",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "신규 구독·좋아요 + 댓글 게시",
+   "keys": [
+    "url:www.youtube.com/watch?v=9S_B_WvOOfA",
+    "title:아트풀 WKND LAB 구독자 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 591,
+   "appliedAt": "2026-12-14",
+   "title": "치과의사 밴드 파노라마 2026 연말 콘서트 라이브 경품 이벤트",
+   "prize": "스타벅스 쿠폰·BHC 치킨 상품권·비보험 스케일링",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=Xb5pSeQt4_U",
+   "result": "대기",
+   "announcedAt": "2026-12-14",
+   "note": "구글폼 '응모가 완료되었습니다' (닉네임·실명·연락처·이메일) / 라이브는 12/14 21:00",
+   "keys": [
+    "url:www.youtube.com/watch?v=Xb5pSeQt4_U",
+    "title:치과의사 밴드 파노라마 2026 연말 콘서트 라이브 경품 이벤트"
    ]
   }
  ]
