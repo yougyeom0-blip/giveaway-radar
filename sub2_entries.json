@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-14T09:13:20+09:00",
+ "generatedAt": "2026-12-14T09:53:20+09:00",
  "today": "2026-12-14",
  "source": "서브폰 2 장부",
- "count": 576,
+ "count": 582,
  "summary": {
-  "total": 576,
+  "total": 582,
   "won": 0,
   "lost": 0,
-  "wait": 576,
-  "withAnnounce": 353,
+  "wait": 582,
+  "withAnnounce": 354,
   "announcePassed": 0
  },
  "byKey": {
@@ -1343,7 +1343,21 @@
   "url:www.youtube.com/watch?v=g2h2oS3Xqc0": 575,
   "title:LIFEPLUS TV [댓글이벤트] 고죠 사토루가 최강일 수밖에 없는 과학적 이유(라플위클리 딥다이브 ep.28)": 575,
   "url:www.youtube.com/watch?v=hKUGAiNXECQ": 576,
-  "title:리리앤코 RIRInCO 구독자 이벤트(크리스마스 데이트룩 룩북 코디 원픽)": 576
+  "title:리리앤코 RIRInCO 구독자 이벤트(크리스마스 데이트룩 룩북 코디 원픽)": 576,
+  "gform:1FAIpQLSeioX9pDihYfD9PN4GeHuCXy7ebh49j_zWTiqWM2uWXVqm3zQ": 577,
+  "url:docs.google.com/forms/d/e/1FAIpQLSeioX9pDihYfD9PN4GeHuCXy7ebh49j_zWTiqWM2uWXVqm3zQ/viewform": 577,
+  "title:2026년ts매거진겨울호사진속공간맞추기이벤트": 577,
+  "url:forms.cloud.microsoft/pages/responsepage.aspx": 578,
+  "title:2026년11월12월ecoquiz아트캠페인환경퀴즈": 578,
+  "url:walla.my/v/dk2hptOjeqBTBJcON33q": 579,
+  "title:평택시굿모닝평택12월호가로세로낱말퍼즐": 579,
+  "url:mediastat.or.kr/kor/event/EventPage.html": 580,
+  "title:방송통계ox퀴즈이벤트12월": 580,
+  "gform:XLTfK7MViU1tvqmx5": 581,
+  "url:forms.gle/XLTfK7MViU1tvqmx5": 581,
+  "title:월간통상12월퀴즈event": 581,
+  "url:1894.or.kr/main": 582,
+  "title:동학농민혁명기념재단2026년12월홈페이지퀴즈이벤트": 582
  },
  "entries": [
   {
@@ -11353,6 +11367,110 @@
    "keys": [
     "url:www.youtube.com/watch?v=hKUGAiNXECQ",
     "title:리리앤코 RIRInCO 구독자 이벤트(크리스마스 데이트룩 룩북 코디 원픽)"
+   ]
+  },
+  {
+   "no": 577,
+   "appliedAt": "2026-12-14",
+   "title": "2026년 <TS 매거진> 겨울호 사진 속 공간 맞추기 이벤트",
+   "prize": "경품 교환권",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeioX9pDihYfD9PN4GeHuCXy7ebh49j_zWTiqWM2uWXVqm3zQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "Q1 UAM·Q2 부산본부 정답 제출 완료",
+   "keys": [
+    "gform:1FAIpQLSeioX9pDihYfD9PN4GeHuCXy7ebh49j_zWTiqWM2uWXVqm3zQ",
+    "url:docs.google.com/forms/d/e/1FAIpQLSeioX9pDihYfD9PN4GeHuCXy7ebh49j_zWTiqWM2uWXVqm3zQ/viewform",
+    "title:2026년ts매거진겨울호사진속공간맞추기이벤트"
+   ]
+  },
+  {
+   "no": 578,
+   "appliedAt": "2026-12-14",
+   "title": "2026년 11월~12월 Eco Quiz (아트캠페인 환경 퀴즈)",
+   "prize": "네이버포인트 1만원 (10명)",
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=il3GZliRIUWi2GZJY9tI5P_jc6Gb6zBKj5kIeE7fImdUNVFTTTBTOFlRMUxDUENBTEswMDVMU0tSWC4u",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "MS폼, 정답 '플라스틱 병뚜껑' 제출 완료",
+   "keys": [
+    "url:forms.cloud.microsoft/pages/responsepage.aspx",
+    "title:2026년11월12월ecoquiz아트캠페인환경퀴즈"
+   ]
+  },
+  {
+   "no": 579,
+   "appliedAt": "2026-12-14",
+   "title": "평택시 굿모닝 평택 12월호 가로세로 낱말퍼즐",
+   "prize": "평택사랑상품권 2만원",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://walla.my/v/dk2hptOjeqBTBJcON33q",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "왈라폼, 가로 송년회·동지·군고구마·중학교·문고리 / 세로 송아지·동장군·마중·모교·회전문 제출 완료",
+   "keys": [
+    "url:walla.my/v/dk2hptOjeqBTBJcON33q",
+    "title:평택시굿모닝평택12월호가로세로낱말퍼즐"
+   ]
+  },
+  {
+   "no": 580,
+   "appliedAt": "2026-12-14",
+   "title": "방송통계 OX 퀴즈 이벤트 (12월)",
+   "prize": "경품 공지 참고",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://www.mediastat.or.kr/kor/event/EventPage.html",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "정답 O 선택, 응모 완료 확인",
+   "keys": [
+    "url:mediastat.or.kr/kor/event/EventPage.html",
+    "title:방송통계ox퀴즈이벤트12월"
+   ]
+  },
+  {
+   "no": 581,
+   "appliedAt": "2026-12-14",
+   "title": "월간 [통상] 12월 퀴즈 EVENT",
+   "prize": "커피 기프티콘 (10명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://forms.gle/XLTfK7MViU1tvqmx5",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "낱말퍼즐 가로 CBAM·세로 탄소누출, 4지선다 ➌ 제출 완료",
+   "keys": [
+    "gform:XLTfK7MViU1tvqmx5",
+    "url:forms.gle/XLTfK7MViU1tvqmx5",
+    "title:월간통상12월퀴즈event"
+   ]
+  },
+  {
+   "no": 582,
+   "appliedAt": "2026-12-14",
+   "title": "동학농민혁명기념재단 2026년 12월 홈페이지 퀴즈 이벤트",
+   "prize": "경품 공지 참고",
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://www.1894.or.kr/main/?menu=346&mode=write&no=23",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "3번 산타 비밀 기지 정답, '이벤트 참여가 완료되었습니다' 확인",
+   "keys": [
+    "url:1894.or.kr/main",
+    "title:동학농민혁명기념재단2026년12월홈페이지퀴즈이벤트"
    ]
   }
  ]
