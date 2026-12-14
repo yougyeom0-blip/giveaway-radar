@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-14T11:11:03+09:00",
+ "generatedAt": "2026-12-14T12:00:43+09:00",
  "today": "2026-12-14",
  "source": "서브폰 3 장부",
- "count": 246,
+ "count": 249,
  "summary": {
-  "total": 246,
+  "total": 249,
   "won": 0,
   "lost": 3,
-  "wait": 243,
-  "withAnnounce": 139,
+  "wait": 246,
+  "withAnnounce": 141,
   "announcePassed": 2
  },
  "byKey": {
@@ -5020,6 +5020,54 @@
    "keys": [
     "title:용산구 나만의 한 줄",
     "url:https://www.youtube.com/watch?v=477VmY5jZpo"
+   ]
+  },
+  {
+   "no": 248,
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브",
+   "title": "[눈부신 한상] EP.12 스크루지의 밥상ㅣ크리스마스 캐럴의 따뜻한 만찬 칠면조 구이와 뱅쇼",
+   "prize": "배달의민족 1만 원권 (10명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=7CJNKE1L_GA",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "신한라이프 채널 기존 구독 유지 확인, 영상 좋아요 클릭, 크리스마스 한 상을 나누고 싶은 사람+이유 댓글 게시(@공시혁-u8v, '0초 전' 최상단 노출 확인)",
+   "keys": [
+    "url:youtube.com/watch?v=7CJNKE1L_GA"
+   ]
+  },
+  {
+   "no": 249,
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브",
+   "title": "[구독자 이벤트🎁] 우리 아이 취향저격 크리스마스 선물 모음.zip🎄✨",
+   "prize": "벨베이비 제품 (총 10명 추첨)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=t-JgjGyf-mg",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "맘맘이야 채널 신규 구독(구독 중 확인), 영상 좋아요 클릭, 제품명+옵션+이유 형식 댓글 게시(@공시혁-u8v, '0초 전' 노출 확인). 아이 경험을 지어내지 않고 영상에 소개된 제품 특징 기준으로 작성",
+   "keys": [
+    "url:youtube.com/watch?v=t-JgjGyf-mg"
+   ]
+  },
+  {
+   "no": 250,
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브",
+   "title": "기가 막힌다..💥 《듄: 파트 3》 국내 최초 리뷰",
+   "prize": "경품 공지 참고 (10명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=71A-zpx6Gec",
+   "result": "대기",
+   "announcedAt": "2026-12-15",
+   "note": "기묘한 케이지 채널 신규 구독, 영상 좋아요 클릭, 개봉 기대평 댓글 게시(@공시혁-u8v, '0초 전' 노출 확인). 공지 요건은 영상 시청 후 기대평 댓글",
+   "keys": [
+    "url:youtube.com/watch?v=71A-zpx6Gec"
    ]
   }
  ]
