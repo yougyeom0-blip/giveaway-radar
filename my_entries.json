@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-14T08:40:00+09:00",
+ "generatedAt": "2026-12-14T11:45:00+09:00",
  "today": "2026-12-14",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 548,
+ "count": 554,
  "summary": {
-  "total": 548,
+  "total": 554,
   "won": 1,
   "lost": 12,
-  "wait": 535,
+  "wait": 541,
   "withAnnounce": 214,
   "announcePassed": 24
  },
@@ -2233,6 +2233,78 @@
   "title:청주국제공항연간이용객500만명달성임박기념": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "yt:ggwaSxkc5d8": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "url:youtube.com/watch?v=ggwaSxkc5d8": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:세모의다른그림찾기구독자222명돌파기념키링이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "yt:MS4Nsltj5oM": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "url:youtube.com/watch?v=MS4Nsltj5oM": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "title:SimpleLabInterviewEP06장기고객을위한U의화담숲초대": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "yt:lo7l_ER1bSE": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=lo7l_ER1bSE": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:명동의밤을밝히다롯데타운라이트오픈": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:wKd2OXqvvMM": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "url:youtube.com/watch?v=wKd2OXqvvMM": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "title:상임위원회플레이리스트기획재경위원회행정문화위원회": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "yt:W8V1PT8aioc": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "url:youtube.com/watch?v=W8V1PT8aioc": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "title:상임위원회플레이리스트복지환경위원회건설교통위원회": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "yt:EwS1T-48dCM": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "url:youtube.com/watch?v=EwS1T-48dCM": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "title:상임위원회플레이리스트해양도시안전위원회교육위원회": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
   }
  },
  "entries": [
@@ -11767,6 +11839,114 @@
     "insta:DgrDqf1uEe6",
     "url:instagram.com/p/DgrDqf1uEe6",
     "title:청주국제공항연간이용객500만명달성임박기념"
+   ]
+  },
+  {
+   "no": 565,
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브",
+   "title": "[세모의 다른그림찾기] 구독자 222명 돌파 기념 키링 이벤트",
+   "prize": "세모 다른그림찾기 키링 (22명 추첨)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=ggwaSxkc5d8",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "좋아요(42→43) + 응원·소감 댓글 등록(0초 전). 참여조건은 댓글만(구독·신청 절차 없음). 당첨은 댓글 답글로 개별 안내",
+   "keys": [
+    "yt:ggwaSxkc5d8",
+    "url:youtube.com/watch?v=ggwaSxkc5d8",
+    "title:세모의다른그림찾기구독자222명돌파기념키링이벤트"
+   ]
+  },
+  {
+   "no": 566,
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브",
+   "title": "[LG유플러스] Simple. Lab Interview EP.06 장기고객을 위한 U+의 화담숲 초대 댓글 이벤트",
+   "prize": "CJ 통합 기프트카드 3만원권 + 투썸 떠먹는 스초생·아메리카노R 2잔 (35명 추첨)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=MS4Nsltj5oM",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "구독 유지 + 좋아요(447→448) + 영상 소감·다음 초청 행사에서 하고 싶은 일 댓글 등록(0초 전)",
+   "keys": [
+    "yt:MS4Nsltj5oM",
+    "url:youtube.com/watch?v=MS4Nsltj5oM",
+    "title:SimpleLabInterviewEP06장기고객을위한U의화담숲초대"
+   ]
+  },
+  {
+   "no": 567,
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브",
+   "title": "[롯데백화점] 명동의 밤을 밝히다, 롯데타운 라이트 오픈 댓글 이벤트",
+   "prize": "롯데백화점 모바일 상품권 1만원권 (10명 추첨)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=lo7l_ER1bSE",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독 유지 + 좋아요(826→827) + 영상 시청 소감·함께 보고 싶은 사람 댓글 등록(0초 전)",
+   "keys": [
+    "yt:lo7l_ER1bSE",
+    "url:youtube.com/watch?v=lo7l_ER1bSE",
+    "title:명동의밤을밝히다롯데타운라이트오픈"
+   ]
+  },
+  {
+   "no": 568,
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브",
+   "title": "[부산광역시의회] 상임위원회 플레이리스트 기획재경위원회 × 행정문화위원회",
+   "prize": "메가커피 기프티콘 1만원권 (20명 추첨)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=wKd2OXqvvMM",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "구독 유지 + 좋아요(843→844) + 퀴즈 정답 ①부산시의회·소감 댓글 등록. 참여조건은 구독·좋아요·댓글(폼 없음)",
+   "keys": [
+    "yt:wKd2OXqvvMM",
+    "url:youtube.com/watch?v=wKd2OXqvvMM",
+    "title:상임위원회플레이리스트기획재경위원회행정문화위원회"
+   ]
+  },
+  {
+   "no": 569,
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브",
+   "title": "[부산광역시의회] 상임위원회 플레이리스트 복지환경위원회 × 건설교통위원회",
+   "prize": "메가커피 기프티콘 1만원권 (20명 추첨)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=W8V1PT8aioc",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "구독 유지 + 좋아요(585→586) + 퀴즈 정답 ②정례회·소감 댓글 등록(0초 전). 폼 없음",
+   "keys": [
+    "yt:W8V1PT8aioc",
+    "url:youtube.com/watch?v=W8V1PT8aioc",
+    "title:상임위원회플레이리스트복지환경위원회건설교통위원회"
+   ]
+  },
+  {
+   "no": 570,
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브",
+   "title": "[부산광역시의회] 상임위원회 플레이리스트 해양도시안전위원회 × 교육위원회",
+   "prize": "메가커피 기프티콘 1만원권 (20명 추첨)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=EwS1T-48dCM",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "구독 유지 + 좋아요(543→544) + 퀴즈 정답 ①행정사무감사·소감 댓글 등록(1초 전). 폼 없음",
+   "keys": [
+    "yt:EwS1T-48dCM",
+    "url:youtube.com/watch?v=EwS1T-48dCM",
+    "title:상임위원회플레이리스트해양도시안전위원회교육위원회"
    ]
   }
  ]
