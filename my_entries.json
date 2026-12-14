@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 609,
+ "count": 621,
  "summary": {
-  "total": 609,
+  "total": 621,
   "won": 1,
   "lost": 18,
-  "wait": 590,
+  "wait": 602,
   "withAnnounce": 254,
   "announcePassed": 27
  },
@@ -5791,6 +5791,150 @@
    "announcedAt": ""
   },
   "title:서점ON2026서비스이용자일반회원만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:www.instagram.com/p/DgraOpfqkja": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgraOpfqkja": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:인천환경공단겨울철분리배출선긋기퀴즈이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:www.instagram.com/p/DgpIyTxsNCJ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgpIyTxsNCJ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:닥터에디션어드벤트캘린더퀴즈이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:www.instagram.com/p/DggXeTECd9g": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DggXeTECd9g": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:서울따릉이자전거안전점검퀴즈이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:www.instagram.com/p/Dgr04QJCaCa": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:Dgr04QJCaCa": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:현대리바트영챌린지발표후밸런스게임": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:www.instagram.com/p/DgrhlmAoZFo": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgrhlmAoZFo": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:아웃백여의도IFC몰SPECIALGOODS댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:www.instagram.com/p/Dgrgb5LzTlr": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:Dgrgb5LzTlr": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:동신항운2027융프라우철도데스크캘린더증정이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:www.instagram.com/p/DgY064Yk6cG": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgY064Yk6cG": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:제주엔젤카내얘기다싶은이모지댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:www.instagram.com/p/DgrI3KVx83T": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgrI3KVx83T": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:파리바게뜨파란라벨댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:www.instagram.com/p/DgtkEAEF1t3": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgtkEAEF1t3": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:영국문화원크리스마스에다시보는영화러브액츄얼리기대평이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:www.instagram.com/p/DgbUw5vk9bi": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgbUw5vk9bi": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:한국자원순환협회캐니의자원순환퍼즐퀴즈": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:www.instagram.com/p/DgrhmG0IINX": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgrhmG0IINX": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:컴포즈커피오늘나에게선물하고싶은달콤함은": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:www.instagram.com/p/DgW3yons4s0": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgW3yons4s0": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:국회도서관월간국회도서관12월호퀴즈이벤트": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -16403,6 +16547,222 @@
     "url:instagram.com/p/DgnIbbtE0dx/",
     "insta:DgnIbbtE0dx",
     "title:아이엠에그올해도수고한나에게한마디댓글이벤트"
+   ]
+  },
+  {
+   "no": 627,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[인천환경공단] 겨울철 분리배출 선긋기 퀴즈 이벤트",
+   "prize": "CU 모바일상품권 3만원(1명)·BHC 치킨세트(7명)·메가커피 5천원 등",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgraOpfqkja/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우+좋아요+정답(1-ㄴ,2-ㄴ,3-ㄴ) 댓글 · 태그 없음 · 폼 없음",
+   "keys": [
+    "url:www.instagram.com/p/DgraOpfqkja",
+    "insta:DgraOpfqkja",
+    "title:인천환경공단겨울철분리배출선긋기퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 628,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[닥터에디션] 어드벤트 캘린더 퀴즈 이벤트",
+   "prize": "네이버페이 5천원 10명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgpIyTxsNCJ/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우+좋아요+정답('아이코밤') 댓글 · 태그 없음 · 폼 없음",
+   "keys": [
+    "url:www.instagram.com/p/DgpIyTxsNCJ",
+    "insta:DgpIyTxsNCJ",
+    "title:닥터에디션어드벤트캘린더퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 629,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[서울따릉이] 자전거 안전점검 퀴즈 이벤트",
+   "prize": "파리바게뜨 모바일상품권 1만원 20명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DggXeTECd9g/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우+좋아요+정답(3번 자전거 브레이크) 댓글 · 태그 없음 · 폼 없음",
+   "keys": [
+    "url:www.instagram.com/p/DggXeTECd9g",
+    "insta:DggXeTECd9g",
+    "title:서울따릉이자전거안전점검퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 630,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[현대리바트] 영챌린지 발표 후 밸런스게임",
+   "prize": "올리브영 상품권 3만원 15명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgr04QJCaCa/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "댓글(B 선택+이유) · 태그 없음 · 폼 없음",
+   "keys": [
+    "url:www.instagram.com/p/Dgr04QJCaCa",
+    "insta:Dgr04QJCaCa",
+    "title:현대리바트영챌린지발표후밸런스게임"
+   ]
+  },
+  {
+   "no": 631,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[아웃백] 여의도 IFC몰 SPECIAL GOODS 댓글 이벤트",
+   "prize": "아웃백 디지털 기프트카드 3만원 3명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrhlmAoZFo/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "좋아요+갖고싶은 굿즈 댓글 · 태그 없음 · 폼 없음",
+   "keys": [
+    "url:www.instagram.com/p/DgrhlmAoZFo",
+    "insta:DgrhlmAoZFo",
+    "title:아웃백여의도IFC몰SPECIALGOODS댓글이벤트"
+   ]
+  },
+  {
+   "no": 632,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[동신항운] 2027 융프라우 철도 데스크 캘린더 증정 이벤트",
+   "prize": "융프라우 데스크 캘린더 30명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgrgb5LzTlr/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우+좋아요+🚂 댓글 · 태그 없음 · 폼 없음",
+   "keys": [
+    "url:www.instagram.com/p/Dgrgb5LzTlr",
+    "insta:Dgrgb5LzTlr",
+    "title:동신항운2027융프라우철도데스크캘린더증정이벤트"
+   ]
+  },
+  {
+   "no": 633,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[제주엔젤카] 내 얘기다 싶은 이모지 댓글 이벤트",
+   "prize": "네이버페이 포인트 5,000원 20명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgY064Yk6cG/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우+좋아요+이모지 번호(3번) 댓글 · 태그 없음 · 폼 없음",
+   "keys": [
+    "url:www.instagram.com/p/DgY064Yk6cG",
+    "insta:DgY064Yk6cG",
+    "title:제주엔젤카내얘기다싶은이모지댓글이벤트"
+   ]
+  },
+  {
+   "no": 634,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[파리바게뜨] 파란라벨 댓글 이벤트",
+   "prize": "파리바게뜨 모바일 상품권 1만원 5명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrI3KVx83T/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우+🥖 이모티콘 댓글 · 태그 없음 · 폼 없음",
+   "keys": [
+    "url:www.instagram.com/p/DgrI3KVx83T",
+    "insta:DgrI3KVx83T",
+    "title:파리바게뜨파란라벨댓글이벤트"
+   ]
+  },
+  {
+   "no": 635,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[영국문화원] 크리스마스에 다시 보는 영화 러브 액츄얼리 기대평 이벤트",
+   "prize": "CGV 러브액츄얼리 전용 예매권 2매 5명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgtkEAEF1t3/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우+좋아요+기대평 댓글 · 친구 소환은 선택이라 태그 없음 · 폼 없음",
+   "keys": [
+    "url:www.instagram.com/p/DgtkEAEF1t3",
+    "insta:DgtkEAEF1t3",
+    "title:영국문화원크리스마스에다시보는영화러브액츄얼리기대평이벤트"
+   ]
+  },
+  {
+   "no": 636,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[한국자원순환협회] 캐니의 자원순환 퍼즐 퀴즈",
+   "prize": "투썸플레이스 모바일 1만원권 10명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgbUw5vk9bi/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우+좋아요+정답(2번 퍼즐) 댓글 · 친구 태그 필수라 1명(@jubi0514)만 태그",
+   "keys": [
+    "url:www.instagram.com/p/DgbUw5vk9bi",
+    "insta:DgbUw5vk9bi",
+    "title:한국자원순환협회캐니의자원순환퍼즐퀴즈"
+   ]
+  },
+  {
+   "no": 637,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[컴포즈커피] 오늘 나에게 선물하고 싶은 달콤함은?",
+   "prize": "컴포즈커피 5,000원 금액권 10명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrhmG0IINX/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우+좋아요+디저트·이유 댓글 · 친구 태그는 확률UP 선택이라 태그 없음 · 폼 없음",
+   "keys": [
+    "url:www.instagram.com/p/DgrhmG0IINX",
+    "insta:DgrhmG0IINX",
+    "title:컴포즈커피오늘나에게선물하고싶은달콤함은"
+   ]
+  },
+  {
+   "no": 638,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[국회도서관] 월간 국회도서관 12월호 퀴즈 이벤트",
+   "prize": "모바일 문화상품권 2만원권",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgW3yons4s0/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우+좋아요+정답('나침반')·12월 읽을 책 댓글 · 태그는 확률UP 선택이라 태그 없음 · 폼 없음",
+   "keys": [
+    "url:www.instagram.com/p/DgW3yons4s0",
+    "insta:DgW3yons4s0",
+    "title:국회도서관월간국회도서관12월호퀴즈이벤트"
    ]
   }
  ]
