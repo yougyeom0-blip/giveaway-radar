@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-14T13:10:58+09:00",
- "today": "2026-12-14",
+ "generatedAt": "2026-12-15T08:24:31+09:00",
+ "today": "2026-12-15",
  "source": "서브폰 3 장부",
  "count": 254,
  "summary": {
   "total": 254,
   "won": 0,
-  "lost": 3,
-  "wait": 251,
+  "lost": 4,
+  "wait": 250,
   "withAnnounce": 146,
-  "announcePassed": 2
+  "announcePassed": 12
  },
  "byKey": {
   "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366": {
@@ -639,11 +639,11 @@
   "insta:DgYv9GiISWn": 180,
   "title:큐미르연말마음배달부": 180,
   "url:youtube.com/watch?v=argnl-42VUY": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-14"
   },
   "title:스테파니미초바크리스마스선물이벤트": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-14"
   },
   "url:youtube.com/watch?v=rbgXbJwO_is": {
@@ -999,7 +999,7 @@
    "url": "https://www.instagram.com/p/Dgepm5ViuW0/",
    "result": "대기",
    "announcedAt": "2026-12-14",
-   "note": "정답 1번·5번·7번(게시물 힌트 '3개') 댓글 게시 확인(2024→2025), airport.focus 팔로우·좋아요 완료",
+   "note": "정답 1번·5번·7번(게시물 힌트 '3개') 댓글 게시 확인(2024→2025), airport.focus 팔로우·좋아요 완료 / [2026-12-15] 게시물 고정 댓글(23시간 전) \"당첨자분들에게는 개별 DM 보내드릴 예정\" — 08:2x 기준 DM함에 airport.focus DM 없음",
    "keys": [
     "insta:Dgepm5ViuW0"
    ]
@@ -2475,7 +2475,7 @@
    "url": "https://www.instagram.com/p/DgbRGLEE4Rp/",
    "result": "대기",
    "announcedAt": "2026-12-14",
-   "note": "팔로우·좋아요·저장·댓글 완료(폼 없음)",
+   "note": "팔로우·좋아요·저장·댓글 완료(폼 없음) / [2026-12-15] 캡션 \"12.14 개별 DM 및 게시물 공지\" — DM함에 메디쥬얼리 DM 없음, 게시물 발표 미확인",
    "keys": [
     "insta:DgbRGLEE4Rp",
     "title:올겨울 피부 선물 선택 댓글"
@@ -3076,7 +3076,7 @@
    "url": "https://www.youtube.com/watch?v=Vp8AM8TC8bw",
    "result": "대기",
    "announcedAt": "2026-12-14",
-   "note": "기존 구독·좋아요 후 시청 소감 댓글 게시(폼 없음, 커뮤니티 공지 발표)",
+   "note": "기존 구독·좋아요 후 시청 소감 댓글 게시(폼 없음, 커뮤니티 공지 발표) / [2026-12-15] 커뮤니티 최신 게시물 12-05 이벤트 공지까지, 발표 미게시",
    "keys": [
     "youtube:Vp8AM8TC8bw",
     "title:한국발명진흥회 시청 소감 댓글 이벤트"
@@ -3688,7 +3688,7 @@
    "deadlineTime": "",
    "url": "https://www.instagram.com/p/DgrePbhkoVJ/",
    "announcedAt": "2026-12-14",
-   "note": "캡션 확인: @easterncruise 팔로우+좋아요+크루즈 이름 댓글, 친구 소환은 확률 UP(선택). 정답 '벨루피드'. 팔로우 확인, 좋아요, 댓글 등록 확인(1822→1823). 태그 @jubi0514",
+   "note": "캡션 확인: @easterncruise 팔로우+좋아요+크루즈 이름 댓글, 친구 소환은 확률 UP(선택). 정답 '벨루피드'. 팔로우 확인, 좋아요, 댓글 등록 확인(1822→1823). 태그 @jubi0514 / [2026-12-15] 캡션 \"12월 14일부터 개별 DM 안내\" — 08:2x 기준 DM함에 이스턴크루즈 DM 없음",
    "keys": [
     "insta:DgrePbhkoVJ",
     "title:이스턴크루즈마이네임"
@@ -3705,7 +3705,7 @@
    "deadlineTime": "",
    "url": "https://www.instagram.com/p/Dgq52CysB2j/",
    "announcedAt": "2026-12-14",
-   "note": "캡션 확인: @madforgarlic 팔로우+메뉴 번호 댓글+같이 갈 친구 태그. 1번 선택. 팔로우(팔로잉 확인), 좋아요, 댓글 등록 확인(977→978). 태그 @yougyeom0",
+   "note": "캡션 확인: @madforgarlic 팔로우+메뉴 번호 댓글+같이 갈 친구 태그. 1번 선택. 팔로우(팔로잉 확인), 좋아요, 댓글 등록 확인(977→978). 태그 @yougyeom0 / [2026-12-15] 캡션 \"당첨자 발표 12/14 개별 DM 안내\" — 08:2x 기준 DM함·요청함에 매드포갈릭 DM 없음(게시물 공지 없음)",
    "keys": [
     "insta:Dgq52CysB2j",
     "title:매드포갈릭연말파티"
@@ -3739,7 +3739,7 @@
    "deadlineTime": "",
    "url": "https://www.instagram.com/p/DgrqaJqkmLe/",
    "announcedAt": "2026-12-15",
-   "note": "insta:B레인 — 캡션 확인: @jadamchicken_official 팔로우+게시물 좋아요+[자담] 2행시 댓글(#동물복지 #자담치킨). 폼·캡처 없음. 팔로우(팔로잉 확인), 좋아요, 댓글 등록 '지금' 확인(513→514). 2행시는 키링·동물복지 치킨 맥락으로만 씀(경험 서술 없음). sub2 312 선행.",
+   "note": "insta:B레인 — 캡션 확인: @jadamchicken_official 팔로우+게시물 좋아요+[자담] 2행시 댓글(#동물복지 #자담치킨). 폼·캡처 없음. 팔로우(팔로잉 확인), 좋아요, 댓글 등록 '지금' 확인(513→514). 2행시는 키링·동물복지 치킨 맥락으로만 씀(경험 서술 없음). sub2 312 선행. / [2026-12-15] 계정 피드 최신 게시물 12-11(이벤트 공지) — 당첨자 발표 미게시",
    "keys": [
     "insta:DgrqaJqkmLe",
     "title:자담이의깜짝선물"
@@ -3875,12 +3875,12 @@
    "deadlineTime": "",
    "url": "https://www.youtube.com/watch?v=argnl-42VUY",
    "announcedAt": "2026-12-14",
-   "note": "c레인 — 설명 원문: 영상 좋아요 후 댓글에 '올해 크리스마스 계획+내년에 보고 싶은 콘텐츠'. 좋아요(357→358) 확인, 댓글 등록 확인(@공시혁-u8v, 0초 전). 구독은 요구 아님(권유만). 발표는 유튜브 커뮤니티.",
+   "note": "c레인 — 설명 원문: 영상 좋아요 후 댓글에 '올해 크리스마스 계획+내년에 보고 싶은 콘텐츠'. 좋아요(357→358) 확인, 댓글 등록 확인(@공시혁-u8v, 0초 전). 구독은 요구 아님(권유만). 발표는 유튜브 커뮤니티. / [2026-12-14 판정] 유튜브 커뮤니티 당첨자 3명 명단에 @공시혁-u8v 없음 → 미당첨",
    "keys": [
     "url:youtube.com/watch?v=argnl-42VUY",
     "title:스테파니미초바크리스마스선물이벤트"
    ],
-   "result": "대기"
+   "result": "미당첨"
   },
   {
    "no": 182,
@@ -3892,7 +3892,7 @@
    "deadlineTime": "",
    "url": "https://www.youtube.com/watch?v=rbgXbJwO_is",
    "announcedAt": "2026-12-13",
-   "note": "c레인 — 설명 원문: '2027년 완쓰캠핑에게 바라는 점' 댓글. 좋아요(227→228) 확인, 댓글 등록 확인(@공시혁-u8v, 0초 전). 마감 12/12 자정, 발표 12/13 저녁. / [2026-12-13] 발표 미게시, 조회함 — 공지·고정 댓글 모두 '12/13(일) 저녁 유튜브 커뮤니티 발표', 커뮤니티 최신글은 13일 전(다른 이벤트) / [2026-12-14] 커뮤니티 미게시, 조회함 — 최신 게시물 2주 전(11/30 데자와 홍보), 발표글 없음",
+   "note": "c레인 — 설명 원문: '2027년 완쓰캠핑에게 바라는 점' 댓글. 좋아요(227→228) 확인, 댓글 등록 확인(@공시혁-u8v, 0초 전). 마감 12/12 자정, 발표 12/13 저녁. / [2026-12-13] 발표 미게시, 조회함 — 공지·고정 댓글 모두 '12/13(일) 저녁 유튜브 커뮤니티 발표', 커뮤니티 최신글은 13일 전(다른 이벤트) / [2026-12-14] 커뮤니티 미게시, 조회함 — 최신 게시물 2주 전(11/30 데자와 홍보), 발표글 없음 / [2026-12-15] 채널 커뮤니티 재조회 — \"이 커뮤니티는 사용할 수 없습니다\", 발표물 접근 불가(미판정)",
    "keys": [
     "url:youtube.com/watch?v=rbgXbJwO_is",
     "title:완쓰캠핑벤딕트아크원에어텐트"
@@ -4488,7 +4488,7 @@
    "url": "https://www.youtube.com/watch?v=UBTrXzBIU64",
    "result": "대기",
    "announcedAt": "2026-12-14",
-   "note": "신규 구독(구독중 확인)+좋아요+판테놀 베리어 세럼 기대평 댓글 게시(@공시혁-u8v, 노출 확인). 구글폼 forms.gle/7DqPFmqb8awSargh6 제출('응답이 기록되었습니다' 확인). sub2 선행(이름 다름)",
+   "note": "신규 구독(구독중 확인)+좋아요+판테놀 베리어 세럼 기대평 댓글 게시(@공시혁-u8v, 노출 확인). 구글폼 forms.gle/7DqPFmqb8awSargh6 제출('응답이 기록되었습니다' 확인). sub2 선행(이름 다름) / [2026-12-15] 채널 커뮤니티 접속 불가(\"이 커뮤니티는 사용할 수 없습니다\") — 미판정",
    "keys": [
     "url:youtube.com/watch?v=UBTrXzBIU64",
     "title:[youmji 염지] 염지 X 리오셀라 기대평 이벤트"
@@ -4791,7 +4791,7 @@
    "url": "https://www.youtube.com/watch?v=04-ps8DN5Ho",
    "result": "대기",
    "announcedAt": "2026-12-14",
-   "note": "@공시혁-u8v로 구독(알림설정 버튼 전환 확인)·좋아요(48)·댓글 게시, 최신순 '0초 전' 노출 확인. 단 추첨은 12월 14일 저녁 7시 첫 라이브에서 실시간으로 하며 라이브 시청·채팅 확인이 조건(고정댓글 안내). 폰에서 라이브 참석 필요",
+   "note": "@공시혁-u8v로 구독(알림설정 버튼 전환 확인)·좋아요(48)·댓글 게시, 최신순 '0초 전' 노출 확인. 단 추첨은 12월 14일 저녁 7시 첫 라이브에서 실시간으로 하며 라이브 시청·채팅 확인이 조건(고정댓글 안내). 폰에서 라이브 참석 필요 / [2026-12-15] 12-14 19시 라이브 실시간 추첨 — 커뮤니티에 결과 게시 없음, 라이브 참석 조건이라 참석 여부 확인 필요",
    "keys": [
     "url:https://www.youtube.com/watch?v=04-ps8DN5Ho",
     "yt:04-ps8DN5Ho",
@@ -4830,7 +4830,7 @@
    "url": "https://www.youtube.com/watch?v=Xb5pSeQt4_U",
    "result": "대기",
    "announcedAt": "2026-12-14",
-   "note": "@공시혁-u8v로 구독·좋아요(27) 후 구글폼(forms.gle/xa1cDfhfbvwkA8eF7)에 닉네임 공시혁·하현우·010-2934-1122·gongsihyeog3@gmail.com 제출, '응모가 완료되었습니다' 확인. 라이브 전이라 댓글창이 없어 댓글은 달지 못했고, 추첨은 12월 14일 밤 9시 라이브 실시간 진행이라 라이브 시청이 조건",
+   "note": "@공시혁-u8v로 구독·좋아요(27) 후 구글폼(forms.gle/xa1cDfhfbvwkA8eF7)에 닉네임 공시혁·하현우·010-2934-1122·gongsihyeog3@gmail.com 제출, '응모가 완료되었습니다' 확인. 라이브 전이라 댓글창이 없어 댓글은 달지 못했고, 추첨은 12월 14일 밤 9시 라이브 실시간 진행이라 라이브 시청이 조건 / [2026-12-15] 라이브(12-14 21시) 실시간 추첨 — 영상은 \"링크가 변경되었습니다\" 안내만 남아 재생 불가, 결과 미확인",
    "keys": [
     "url:https://www.youtube.com/watch?v=Xb5pSeQt4_U",
     "yt:Xb5pSeQt4_U",
@@ -4850,7 +4850,7 @@
    "url": "https://www.youtube.com/watch?v=P7eIQYi4v9g",
    "result": "대기",
    "announcedAt": "2026-12-15",
-   "note": "@공시혁-u8v로 구독·좋아요(581)·말머리 '[무접점블랙줘]' 붙인 댓글 게시, 0초 전 노출 확인. 폼 없음",
+   "note": "@공시혁-u8v로 구독·좋아요(581)·말머리 '[무접점블랙줘]' 붙인 댓글 게시, 0초 전 노출 확인. 폼 없음 / [2026-12-15] 커뮤니티 최신 게시물 12-12(AKKO)까지 — 발표 미게시",
    "keys": [
     "url:https://www.youtube.com/watch?v=P7eIQYi4v9g",
     "yt:P7eIQYi4v9g",
@@ -4984,7 +4984,7 @@
    "url": "https://www.youtube.com/watch?v=1MYKx9LO9BA",
    "result": "대기",
    "announcedAt": "2026-12-15",
-   "note": "구독(신규)·좋아요·댓글 완료, 최신순 정렬에서 노출 확인",
+   "note": "구독(신규)·좋아요·댓글 완료, 최신순 정렬에서 노출 확인 / [2026-12-15] 채널에 커뮤니티 탭 없음 — 발표물 미확인",
    "keys": [
     "url:youtube.com/watch?v=1MYKx9LO9BA"
    ]
@@ -5065,7 +5065,7 @@
    "url": "https://www.youtube.com/watch?v=71A-zpx6Gec",
    "result": "대기",
    "announcedAt": "2026-12-15",
-   "note": "기묘한 케이지 채널 신규 구독, 영상 좋아요 클릭, 개봉 기대평 댓글 게시(@공시혁-u8v, '0초 전' 노출 확인). 공지 요건은 영상 시청 후 기대평 댓글",
+   "note": "기묘한 케이지 채널 신규 구독, 영상 좋아요 클릭, 개봉 기대평 댓글 게시(@공시혁-u8v, '0초 전' 노출 확인). 공지 요건은 영상 시청 후 기대평 댓글 / [2026-12-15] 커뮤니티 최신 게시물 12-03(드롭아웃 발표)까지 — 듄: 파트 3 결과 미게시",
    "keys": [
     "url:youtube.com/watch?v=71A-zpx6Gec"
    ]
