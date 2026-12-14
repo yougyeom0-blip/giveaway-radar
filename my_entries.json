@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 621,
+ "count": 626,
  "summary": {
-  "total": 621,
+  "total": 626,
   "won": 1,
   "lost": 18,
-  "wait": 602,
+  "wait": 607,
   "withAnnounce": 254,
   "announcePassed": 27
  },
@@ -5935,6 +5935,86 @@
    "announcedAt": ""
   },
   "title:국회도서관월간국회도서관12월호퀴즈이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:www.instagram.com/p/Dgwm4QBE91o": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:Dgwm4QBE91o": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:instagram.com/p/Dgwm4QBE91o/": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:마라레인저탄생비하인드대공개이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:www.instagram.com/p/DgZiF9GH6Jv": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgZiF9GH6Jv": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:instagram.com/p/DgZiF9GH6Jv/": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:사이좋은디지털세상디지털AI시민성초성퀴즈이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:www.instagram.com/p/DgeCTRVhSYq": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgeCTRVhSYq": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:instagram.com/p/DgeCTRVhSYq/": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:관절보궁연말밸런스게임이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:www.instagram.com/p/DgqxhaMmTdv": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgqxhaMmTdv": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:instagram.com/p/DgqxhaMmTdv/": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:호주청정램가장먼저보이는세글자이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:www.instagram.com/p/DgbbnILtvDB": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgbbnILtvDB": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:instagram.com/p/DgbbnILtvDB/": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:삼성희망디딤돌미리맞는메리크리스마스연말소원댓글": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -16763,6 +16843,101 @@
     "url:www.instagram.com/p/DgW3yons4s0",
     "insta:DgW3yons4s0",
     "title:국회도서관월간국회도서관12월호퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 639,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[마라레인저] 탄생 비하인드 대공개 이벤트",
+   "prize": "두끼 성인 1인 식사권 10명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgwm4QBE91o/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "조건은 댓글만 → 응원 댓글 · 태그 없음 · 폼 없음",
+   "keys": [
+    "url:www.instagram.com/p/Dgwm4QBE91o",
+    "insta:Dgwm4QBE91o",
+    "url:instagram.com/p/Dgwm4QBE91o/",
+    "title:마라레인저탄생비하인드대공개이벤트"
+   ]
+  },
+  {
+   "no": 640,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[사이좋은 디지털 세상] 디지털·AI 시민성 초성 퀴즈 이벤트",
+   "prize": "교촌치킨 허니한마리 세트 30명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgZiF9GH6Jv/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우+좋아요(2317→2318)+정답 3개 댓글(2617→2618) · 친구 태그는 확률UP이라 태그 없음 · 폼 없음",
+   "keys": [
+    "url:www.instagram.com/p/DgZiF9GH6Jv",
+    "insta:DgZiF9GH6Jv",
+    "url:instagram.com/p/DgZiF9GH6Jv/",
+    "title:사이좋은디지털세상디지털AI시민성초성퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 641,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[관절보궁] 연말 밸런스게임 이벤트",
+   "prize": "투썸플레이스 1만원권 모바일쿠폰 10명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgeCTRVhSYq/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우+취향(B 집콕) 댓글(925→926) · 친구 태그는 확률UP이라 태그 없음 · 폼 없음",
+   "keys": [
+    "url:www.instagram.com/p/DgeCTRVhSYq",
+    "insta:DgeCTRVhSYq",
+    "url:instagram.com/p/DgeCTRVhSYq/",
+    "title:관절보궁연말밸런스게임이벤트"
+   ]
+  },
+  {
+   "no": 642,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[호주청정램] 가장 먼저 보이는 세 글자 이벤트",
+   "prize": "네이버페이 모바일쿠폰 1만원권 10명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgqxhaMmTdv/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우+세 글자('영양소') 댓글(1474→1475) · 친구 태그는 확률UP이라 태그 없음 · 폼 없음",
+   "keys": [
+    "url:www.instagram.com/p/DgqxhaMmTdv",
+    "insta:DgqxhaMmTdv",
+    "url:instagram.com/p/DgqxhaMmTdv/",
+    "title:호주청정램가장먼저보이는세글자이벤트"
+   ]
+  },
+  {
+   "no": 643,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "[삼성희망디딤돌] 미리 맞는 메리 크리스마스 연말 소원 댓글",
+   "prize": "크리스마스 케이크 기프티콘 10명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgbbnILtvDB/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "조건은 댓글만 → 연말 소원 댓글(1605→1606) · 태그 없음 · 폼 없음",
+   "keys": [
+    "url:www.instagram.com/p/DgbbnILtvDB",
+    "insta:DgbbnILtvDB",
+    "url:instagram.com/p/DgbbnILtvDB/",
+    "title:삼성희망디딤돌미리맞는메리크리스마스연말소원댓글"
    ]
   }
  ]
