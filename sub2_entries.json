@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-15T03:38:22+09:00",
+ "generatedAt": "2026-12-15T03:40:28+09:00",
  "today": "2026-12-15",
  "source": "서브폰 2 장부",
- "count": 694,
+ "count": 695,
  "summary": {
-  "total": 694,
+  "total": 695,
   "won": 0,
   "lost": 0,
-  "wait": 694,
-  "withAnnounce": 443,
+  "wait": 695,
+  "withAnnounce": 444,
   "announcePassed": 0
  },
  "byKey": {
@@ -1585,7 +1585,9 @@
   "url:www.youtube.com/watch?v=B5XCbcjHyA8": 693,
   "title:SOS 고민말하자 시즌2 댓글 이벤트3 (생명보험사회공헌재단)": 693,
   "url:www.youtube.com/watch?v=IQZDM3IYtTE": 694,
-  "title:[이벤트] 우리 중에 1등급이 한명쯤은 있겠지 [농업직홍무원 EP.11] (김해시TV)": 694
+  "title:[이벤트] 우리 중에 1등급이 한명쯤은 있겠지 [농업직홍무원 EP.11] (김해시TV)": 694,
+  "url:youtube.com/watch?v=C6nv68y1-og": 695,
+  "title:[김조한의 처음 듣는 이야긴데 EP 4] 국립수산과학관 편 (부산영어방송 BeFM)": 695
  },
  "entries": [
   {
@@ -13596,6 +13598,23 @@
    "keys": [
     "url:www.youtube.com/watch?v=IQZDM3IYtTE",
     "title:[이벤트] 우리 중에 1등급이 한명쯤은 있겠지 [농업직홍무원 EP.11] (김해시TV)"
+   ]
+  },
+  {
+   "no": 695,
+   "appliedAt": "2026-12-15",
+   "title": "[김조한의 처음 듣는 이야긴데 EP 4] 국립수산과학관 편 (부산영어방송 BeFM)",
+   "prize": "커피 기프티콘 (총 30명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=C6nv68y1-og",
+   "result": "대기",
+   "announcedAt": "2026-12-29",
+   "note": "신규 구독+좋아요(482→483), 정답(연간 58.4kg)+응원 댓글 게시 확인(0초 전) 후 구글폼(유튜브ID·이름·휴대전화) 제출 완료 \"Thanks for submitting your contact info!\"",
+   "keys": [
+    "url:youtube.com/watch?v=C6nv68y1-og",
+    "title:[김조한의 처음 듣는 이야긴데 EP 4] 국립수산과학관 편 (부산영어방송 BeFM)"
    ]
   }
  ]
