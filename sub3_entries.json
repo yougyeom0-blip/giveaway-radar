@@ -4773,7 +4773,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfsvNnUa6wonWw_pUb7aJfhUf60b39zyPan2XNpqYnu9-dhIg/viewform",
    "result": "대기",
    "announcedAt": "",
-   "note": "소통24 공고(modu.go.kr)에서 구글폼 링크 확인해 제출. 디지털배움터 교육자료실 목록에서 '[숏폼] AI화면 구성 알아보기'를 추천 콘텐츠로 적고 추천 이유 작성, 성별 남성·연령대 30대. 제출 후 '응답이 기록되었습니다' 확인",
+   "note": "소통24 공고(modu.go.kr)에서 구글폼 링크 확인해 제출. 디지털배움터 교육자료실 목록에서 '[숏폼] AI화면 구성 알아보기'를 추천 콘텐츠로 적고 추천 이유 작성, 성별 남성·연령대 30대. 제출 후 구글폼 전송 완료 페이지(formResponse)로 넘어갔다 (확인 문구는 직접 읽지 못함 — 필수 문항이 모두 채워진 상태로 전송됨)",
    "keys": [
     "gform:1FAIpQLSfsvNnUa6wonWw_pUb7aJfhUf60b39zyPan2XNpqYnu9-dhIg",
     "title:내가 추천하는 AI디지털배움터 콘텐츠"
