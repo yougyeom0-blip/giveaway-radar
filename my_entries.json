@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-14T20:08:47+09:00",
+ "generatedAt": "2026-12-14T20:45:00+09:00",
  "today": "2026-12-14",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 567,
+ "count": 577,
  "summary": {
-  "total": 567,
+  "total": 577,
   "won": 1,
   "lost": 18,
-  "wait": 548,
+  "wait": 558,
   "withAnnounce": 232,
   "announcePassed": 24
  },
@@ -2389,6 +2389,94 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
+  },
+  "insta:DgtWUE7sBcw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSeLphXxm__138f6v6pXF4kNbv8IsPY_WO8AuOt-Ng53lvCmMg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:내가뽑은정책소통k지식재산처응원이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:CUle9X7sxYG": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026년스마트양평톡톡만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLScEnR5A2K11BbPC6IqS9OUfgIMxGrkosXcUm49Gj2ADoSOdug": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:영상물등급위원회우리가족미디어서약캠페인설문조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:Dgy_sYsBSDA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:메르세데스벤츠ClassofDriving배려운전댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:메르세데스벤츠classofdriving배려운전댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:Dgrhw9bzhcw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:퓨어2026올해의잘산퓨어템댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgmkFGsk7Iy": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:서울에너지공사창립10주년축하댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSfDfT8iKLmy9kNDkvqjNjTofcCr0Ek-CArHgV8e3HPdqWHq5A": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:동래구평생학습수요조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:rs2.gallup.co.kr/312A48A422": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2024개정어린이집평가제2026년대국민의견조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSf6wzrr6-pQT_F_2lU5lOQ1ii82tHK1uFIpHmI_S5AMdFwOSQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2027년평택보건소지역주민건강요구도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSekArpcq-tOjKfJQVPPodKbG8YcW59F3254oAJbMZ2l88NhYA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026서울라이트광화문2027새해소망이벤트": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -12262,6 +12350,168 @@
     "naverform:JjrD6W0OeUR",
     "title:로봇랜드3백만번째고객감사"
    ]
+  },
+  {
+   "no": 585,
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램+구글폼",
+   "title": "내가 뽑은 정책소통 K 지식재산처 응원 이벤트",
+   "prize": "갤럭시 워치9 1명 + 아이스 아메리카노 700명",
+   "deadline": "2026-12-16",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeLphXxm__138f6v6pXF4kNbv8IsPY_WO8AuOt-Ng53lvCmMg/viewform",
+   "note": "@moipkorea 팔로우+좋아요(866→867)+응원 댓글 → 좋아요·댓글 인증샷 2장 업로드, 폼 제출 확인. 4분기 국민심사 투표는 form.naver.com 로그인 벽으로 미참여",
+   "keys": [
+    "insta:DgtWUE7sBcw",
+    "gform:1FAIpQLSeLphXxm__138f6v6pXF4kNbv8IsPY_WO8AuOt-Ng53lvCmMg",
+    "title:내가뽑은정책소통k지식재산처응원이벤트"
+   ],
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "no": 586,
+   "appliedAt": "2026-12-14",
+   "platform": "네이버폼",
+   "title": "2026년 스마트 양평톡톡 만족도 조사",
+   "prize": "네이버페이 3만원 30명 + 1만원 300명",
+   "deadline": "2026-12-20",
+   "url": "https://form.naver.com/response/CUle9X7sxYG",
+   "note": "무로그인 네이버폼 · 연락처·동의·성별·연령·이용경험 입력 후 제출 확인",
+   "keys": [
+    "naverform:CUle9X7sxYG",
+    "title:2026년스마트양평톡톡만족도조사"
+   ],
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "no": 587,
+   "appliedAt": "2026-12-14",
+   "platform": "구글폼",
+   "title": "영상물등급위원회 우리 가족 미디어 서약 캠페인 설문조사",
+   "prize": "네이버페이 1만원 206명",
+   "deadline": "2026-12-17",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScEnR5A2K11BbPC6IqS9OUfgIMxGrkosXcUm49Gj2ADoSOdug/viewform",
+   "note": "30대·남성·캠페인 인지도·매체 이용·개선 의견 작성 → 제출 확인",
+   "keys": [
+    "gform:1FAIpQLScEnR5A2K11BbPC6IqS9OUfgIMxGrkosXcUm49Gj2ADoSOdug",
+    "title:영상물등급위원회우리가족미디어서약캠페인설문조사"
+   ],
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "no": 588,
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램",
+   "title": "메르세데스-벤츠 Class of Driving 배려운전 댓글 이벤트",
+   "prize": "투썸플레이스 아메리카노 R 100명",
+   "deadline": "2026-12-16",
+   "url": "https://www.instagram.com/p/Dgy_sYsBSDA/",
+   "note": "기존 팔로우 + 좋아요(876→877) + 배려운전 습관·이유 댓글(친구 2명 태그). 폼 없음",
+   "keys": [
+    "insta:Dgy_sYsBSDA",
+    "title:메르세데스벤츠ClassofDriving배려운전댓글이벤트",
+    "title:메르세데스벤츠classofdriving배려운전댓글이벤트"
+   ],
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "no": 589,
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램",
+   "title": "퓨어 2026 올해의 잘산 퓨어템 댓글 이벤트",
+   "prize": "퓨어 핸드솝 코튼향 500mL 100명",
+   "deadline": "2026-12-18",
+   "url": "https://www.instagram.com/p/Dgrhw9bzhcw/",
+   "note": "팔로우+좋아요(472→473)+최애 퓨어템 댓글. 폼 없음",
+   "keys": [
+    "insta:Dgrhw9bzhcw",
+    "title:퓨어2026올해의잘산퓨어템댓글이벤트"
+   ],
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "no": 590,
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램",
+   "title": "서울에너지공사 창립 10주년 축하 댓글 이벤트",
+   "prize": "모바일 상품권 총 252명",
+   "deadline": "2026-12-24",
+   "url": "https://www.instagram.com/p/DgmkFGsk7Iy/",
+   "note": "팔로우+좋아요(445→446)+10주년 축하 댓글(필수 해시태그 포함). 폼 없음",
+   "keys": [
+    "insta:DgmkFGsk7Iy",
+    "title:서울에너지공사창립10주년축하댓글이벤트"
+   ],
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "no": 591,
+   "appliedAt": "2026-12-14",
+   "platform": "구글폼",
+   "title": "동래구 평생학습 수요조사",
+   "prize": "커피 기프티콘 300명",
+   "deadline": "2026-12-24",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfDfT8iKLmy9kNDkvqjNjTofcCr0Ek-CArHgV8e3HPdqWHq5A/viewform",
+   "note": "30대 남성·동래구 외 거주·직장인 응답, 4페이지 설문 완료 후 제출 확인",
+   "keys": [
+    "gform:1FAIpQLSfDfT8iKLmy9kNDkvqjNjTofcCr0Ek-CArHgV8e3HPdqWHq5A",
+    "title:동래구평생학습수요조사"
+   ],
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "no": 592,
+   "appliedAt": "2026-12-14",
+   "platform": "설문(갤럽)",
+   "title": "2024 개정 어린이집 평가제 2026년 대국민 의견조사",
+   "prize": "커피 기프티콘 300명",
+   "deadline": "2026-12-22",
+   "url": "https://rs2.gallup.co.kr/webApp/response/ResponseAutoStart.asp?p_vr_no=312A48A422&p_rspns_mthd=W",
+   "note": "한국영유아보육·교육진흥원 · 갤럽 설문 40문항 내외 완료, 조사완료 화면 확인",
+   "keys": [
+    "url:rs2.gallup.co.kr/312A48A422",
+    "title:2024개정어린이집평가제2026년대국민의견조사"
+   ],
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "no": 593,
+   "appliedAt": "2026-12-14",
+   "platform": "구글폼",
+   "title": "2027년 평택보건소 지역주민 건강요구도 조사",
+   "prize": "모바일 커피쿠폰 2천원 100명",
+   "deadline": "2026-12-20",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSf6wzrr6-pQT_F_2lU5lOQ1ii82tHK1uFIpHmI_S5AMdFwOSQ/viewform",
+   "note": "거주지 '관 외'로 사실대로 응답, 15문항 제출 확인",
+   "keys": [
+    "gform:1FAIpQLSf6wzrr6-pQT_F_2lU5lOQ1ii82tHK1uFIpHmI_S5AMdFwOSQ",
+    "title:2027년평택보건소지역주민건강요구도조사"
+   ],
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "no": 594,
+   "appliedAt": "2026-12-14",
+   "platform": "구글폼",
+   "title": "2026 서울라이트 광화문 2027 새해 소망 이벤트",
+   "prize": "모바일 커피 쿠폰 100명",
+   "deadline": "2026-12-15",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSekArpcq-tOjKfJQVPPodKbG8YcW59F3254oAJbMZ2l88NhYA/viewform",
+   "note": "소망 40자·닉네임·연락처·활용 동의 제출 확인",
+   "keys": [
+    "gform:1FAIpQLSekArpcq-tOjKfJQVPPodKbG8YcW59F3254oAJbMZ2l88NhYA",
+    "title:2026서울라이트광화문2027새해소망이벤트"
+   ],
+   "result": "대기",
+   "announcedAt": ""
   }
  ]
 }
