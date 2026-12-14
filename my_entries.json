@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-14T12:07:47+09:00",
+ "generatedAt": "2026-12-14T14:30:00+09:00",
  "today": "2026-12-14",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 554,
+ "count": 561,
  "summary": {
-  "total": 554,
+  "total": 561,
   "won": 1,
   "lost": 12,
-  "wait": 541,
+  "wait": 548,
   "withAnnounce": 219,
   "announcePassed": 24
  },
@@ -2281,9 +2281,214 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
+  },
+  "insta:DgzI7D-HT6Y": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "gform:1FAIpQLScePUUI-yFHY8_pqE2NPs6m8kXxDauHrdljC11jtcMjqXHL2w": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "title:기획예산처인스타그램팔로우이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "insta:DgPVQY4k7NL": {
+   "result": "대기",
+   "announcedAt": "2027-01-12"
+  },
+  "title:하이퍼코퍼레이션키친에이드신제품런칭소문내기이벤트": {
+   "result": "대기",
+   "announcedAt": "2027-01-12"
+  },
+  "insta:DgzU8F4jwVh": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "title:초량천산복도로고양이캐릭터이름맞히기이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:DfbGrFFk_FN": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:더현대대구크리스마스소원댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=xB0LbOXQ9AM": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:xB0LbOXQ9AM": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSeSNVCUFIXEHeZe5pExv4zydh85ig4mkD3LY1siDYhdURxwUQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:산업연구원2027경제산업전망기대평이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=77zPyqm7jgY": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "yt:77zPyqm7jgY": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "gform:1FAIpQLSdMVJjlp_LhDM9YZ2QwlV8ZTEezyU-qUX2Eek6PlbqhJ-7nsA": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:2026네이버웹툰고등최강자전수상작공개유튜브응원댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "gshort:GeC8aTXtpEpysYtN8": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026년화물차최고속도제한스티커대국민인식도조사": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
+  {
+   "no": 577,
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램",
+   "title": "[기획예산처] 인스타그램 팔로우 이벤트 (2027년 예산 기대평)",
+   "prize": "마샬 헤드셋 1명 · 블루보틀 텀블러 2명 · 네이버페이 3만원 3명 · 편의점 5천원 20명 (총 26명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgzI7D-HT6Y/",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "@mpbkorea 팔로우 + 2027년 예산 기대평 댓글(@yougyeom0) + 캡처 업로드 → 프로필 링크(linktr.ee/mpbkorea) 구글폼 제출 \"응답이 기록되었습니다\"",
+   "keys": [
+    "insta:DgzI7D-HT6Y",
+    "gform:1FAIpQLScePUUI-yFHY8_pqE2NPs6m8kXxDauHrdljC11jtcMjqXHL2w",
+    "title:기획예산처인스타그램팔로우이벤트"
+   ]
+  },
+  {
+   "no": 576,
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램",
+   "title": "[하이퍼코퍼레이션] 키친에이드 신제품 런칭 소문내기 이벤트",
+   "prize": "메가커피 아이스 아메리카노 (50명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgPVQY4k7NL/",
+   "result": "대기",
+   "announcedAt": "2027-01-12",
+   "note": "@hyper_commerce 팔로우 + 좋아요 + 친구 태그(@juho_jang91·@jubi0514·@mychoinki_88) 기대평 댓글",
+   "keys": [
+    "insta:DgPVQY4k7NL",
+    "title:하이퍼코퍼레이션키친에이드신제품런칭소문내기이벤트"
+   ]
+  },
+  {
+   "no": 575,
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램",
+   "title": "[부산광역시 동구] 초량천~산복도로 고양이 캐릭터 이름 맞히기 이벤트",
+   "prize": "모바일 쿠폰 5천원 상당 (100명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgzU8F4jwVh/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@busan_donggu 팔로우 + 좋아요 + 댓글 정답 \"초냥이·산냥이\"",
+   "keys": [
+    "insta:DgzU8F4jwVh",
+    "title:초량천산복도로고양이캐릭터이름맞히기이벤트"
+   ]
+  },
+  {
+   "no": 574,
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램",
+   "title": "[더현대 대구] CHRISTMAS IN NEW YORK CITY 소원 댓글 이벤트",
+   "prize": "H.Point 5만P (5명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DfbGrFFk_FN/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@thehyundai_daegu 팔로우 + 좋아요 + 크리스마스 소원 댓글",
+   "keys": [
+    "insta:DfbGrFFk_FN",
+    "title:더현대대구크리스마스소원댓글이벤트"
+   ]
+  },
+  {
+   "no": 573,
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브+구글폼",
+   "title": "[산업연구원] 2027 경제산업전망 기대평 이벤트",
+   "prize": "네이버페이 1만원 (15명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeSNVCUFIXEHeZe5pExv4zydh85ig4mkD3LY1siDYhdURxwUQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "산업연구원 KIET 구독 유지 + 좋아요 + 2027 경제전망 영상(xB0LbOXQ9AM) 기대평 댓글(@jangbagunirob) → 댓글 캡처 업로드 후 구글폼 제출 \"응답이 기록되었습니다\"",
+   "keys": [
+    "url:youtube.com/watch?v=xB0LbOXQ9AM",
+    "yt:xB0LbOXQ9AM",
+    "gform:1FAIpQLSeSNVCUFIXEHeZe5pExv4zydh85ig4mkD3LY1siDYhdURxwUQ",
+    "title:산업연구원2027경제산업전망기대평이벤트"
+   ]
+  },
+  {
+   "no": 572,
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브+구글폼",
+   "title": "2026 네이버웹툰 고등최강자전 수상작 공개 유튜브 응원 댓글 이벤트",
+   "prize": "아메리카노 커피 쿠폰 (20명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdMVJjlp_LhDM9YZ2QwlV8ZTEezyU-qUX2Eek6PlbqhJ-7nsA/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "한국만화영상진흥원 TV 구독 유지 + 좋아요 + 트레일러(77zPyqm7jgY) 응원 댓글(@jangbagunirob) → 구글폼 제출. ④SNS 게시물 참여완료 댓글은 기관 SNS가 X(@manhwa_love)라 사용자 제외 규칙에 따라 생략",
+   "keys": [
+    "url:youtube.com/watch?v=77zPyqm7jgY",
+    "yt:77zPyqm7jgY",
+    "gform:1FAIpQLSdMVJjlp_LhDM9YZ2QwlV8ZTEezyU-qUX2Eek6PlbqhJ-7nsA",
+    "title:2026네이버웹툰고등최강자전수상작공개유튜브응원댓글이벤트"
+   ]
+  },
+  {
+   "no": 571,
+   "appliedAt": "2026-12-14",
+   "platform": "구글폼",
+   "title": "2026년 화물차 최고속도제한 스티커 대국민 인식도 조사 (한국교통안전공단)",
+   "prize": "커피 쿠폰 (100명)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "forms.gle/GeC8aTXtpEpysYtN8 · 9문항 인식도 설문 + 찬성 이유 기술 → \"응답이 기록되었습니다\"",
+   "keys": [
+    "gshort:GeC8aTXtpEpysYtN8",
+    "gform:1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ",
+    "title:2026년화물차최고속도제한스티커대국민인식도조사"
+   ]
+  },
   {
    "no": 570,
    "appliedAt": "2026-12-14",
@@ -5707,7 +5912,7 @@
    "url": "https://mvoting.seoul.go.kr/99953",
    "result": "대기",
    "announcedAt": "",
-   "note": "02-120 문자 인증(5자리 코드) · 전화번호 010-5855-5709만 입력(이름·지역란 없음) · 남성·30대 · 3표: 노들섬 수변문화공간 조성·외로움 없는 서울·한강 드론라이트쇼 · \"투표에 참여해주셔서 감사합니다\" 확인, 투표수 4,482→4,484 (12/12 11:02)",
+   "note": "02-120 문자 인증(5자리 코드) · 전화번호 010-****-****만 입력(이름·지역란 없음) · 남성·30대 · 3표: 노들섬 수변문화공간 조성·외로움 없는 서울·한강 드론라이트쇼 · \"투표에 참여해주셔서 감사합니다\" 확인, 투표수 4,482→4,484 (12/12 11:02)",
    "keys": [
     "url:mvoting.seoul.go.kr/99953",
     "title:올해가장큰행복을안겨준서울의정책은"
