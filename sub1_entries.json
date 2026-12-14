@@ -2,12 +2,12 @@
  "generatedAt": "2026-12-13T17:22:56+09:00",
  "today": "2026-12-14",
  "source": "서브폰 1 장부 441",
- "count": 470,
+ "count": 471,
  "summary": {
-  "total": 470,
+  "total": 471,
   "won": 0,
   "lost": 0,
-  "wait": 470,
+  "wait": 471,
   "withAnnounce": 223,
   "announcePassed": 0
  },
@@ -789,7 +789,9 @@
   "url:form.naver.com/response/lw9eclaerjm": 471,
   "title:2026년 태백시 10대 뉴스 시민투표": 471,
   "url:docs.google.com/forms/d/e/1faipqlseeetpcdknzniqlccqgddlmrvzgu5ikhndxsszoh5k3avvixa": 472,
-  "title:2026년 수돗물 만족도 조사": 472
+  "title:2026년 수돗물 만족도 조사": 472,
+  "url:form.naver.com/response/cenpj9g7nlp": 473,
+  "title:부산일자리정보망 이용자 만족도 조사": 473
  },
  "entries": [
   {
@@ -8607,6 +8609,21 @@
    "keys": [
     "url:docs.google.com/forms/d/e/1faipqlseeetpcdknzniqlccqgddlmrvzgu5ikhndxsszoh5k3avvixa",
     "title:2026년 수돗물 만족도 조사"
+   ]
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "네이버폼",
+   "title": "2026년 부산일자리정보망 이용자 만족도 조사",
+   "prize": "할리스 티라미수 쏘스윗박스 (150명)",
+   "deadline": "2026-12-14",
+   "url": "https://form.naver.com/response/CEnpj9G7nlp",
+   "result": "대기",
+   "no": 473,
+   "note": "비회원으로 8단계 설문 제출 완료(성함·연락처 포함)",
+   "keys": [
+    "url:form.naver.com/response/cenpj9g7nlp",
+    "title:부산일자리정보망 이용자 만족도 조사"
    ]
   }
  ]
