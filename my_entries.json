@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-15T02:19:15+09:00",
+ "generatedAt": "2026-12-15T02:25:12+09:00",
  "today": "2026-12-15",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 645,
+ "count": 648,
  "summary": {
-  "total": 645,
+  "total": 648,
   "won": 1,
   "lost": 18,
-  "wait": 626,
+  "wait": 629,
   "withAnnounce": 254,
   "announcePassed": 27
  },
@@ -2190,10 +2190,7 @@
    "result": "대기",
    "announcedAt": "2026-12-18"
   },
-  "title:2026지역n문화만족도조사이벤트": {
-   "result": "대기",
-   "announcedAt": "2026-12-18"
-  },
+  "title:2026지역n문화만족도조사이벤트": 665,
   "url:simpan.go.kr/eas/aa/ai/700/srvyDetail.do?cmnMenuCd=E11010000": {
    "result": "대기",
    "announcedAt": "2026-12-21"
@@ -6074,7 +6071,12 @@
   "title:창신2026cdp기후변화대응2년연속리더십a획득기념": 661,
   "insta:Dggc2dOTc3O": 662,
   "url:instagram.com/p/Dggc2dOTc3O/": 662,
-  "title:못난이치즈공장fmk모짜렐라큐브블럭출시기념댓글이벤트": 662
+  "title:못난이치즈공장fmk모짜렐라큐브블럭출시기념댓글이벤트": 662,
+  "form:1FAIpQLScr-tGt-EFD78IUS63Uc8-L-0wYa1Z2YDwimwp7WDzdCnXBJg": 663,
+  "title:2026년대전시설관리공단올해의뉴스시민투표": 663,
+  "form:1FAIpQLScEnR5A2K11BbPC6IqS9OUfgIMxGrkosXcUm49Gj2ADoSOdug": 664,
+  "title:영상물등급위원회우리가족미디어서약캠페인설문조사이벤트": 664,
+  "form:1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ": 665
  },
  "entries": [
   {
@@ -17337,6 +17339,57 @@
     "insta:Dggc2dOTc3O",
     "url:instagram.com/p/Dggc2dOTc3O/",
     "title:못난이치즈공장fmk모짜렐라큐브블럭출시기념댓글이벤트"
+   ]
+  },
+  {
+   "no": 663,
+   "appliedAt": "2026-12-15",
+   "platform": "구글폼",
+   "title": "2026년 대전시설관리공단 올해의 뉴스 시민투표",
+   "prize": "스타벅스 기프티콘 10명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScr-tGt-EFD78IUS63Uc8-L-0wYa1Z2YDwimwp7WDzdCnXBJg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "성함·연락처 입력, 후보 3개(튼튼머니·뚜송뚜송 이동세탁소·디지털 트윈) 투표+건의사항+동의 → '응답이 기록되었습니다'",
+   "keys": [
+    "form:1FAIpQLScr-tGt-EFD78IUS63Uc8-L-0wYa1Z2YDwimwp7WDzdCnXBJg",
+    "title:2026년대전시설관리공단올해의뉴스시민투표"
+   ]
+  },
+  {
+   "no": 664,
+   "appliedAt": "2026-12-15",
+   "platform": "구글폼",
+   "title": "영상물등급위원회 「우리 가족 미디어 서약」 캠페인 설문조사 이벤트",
+   "prize": "네이버페이 포인트 1만원 206명",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScEnR5A2K11BbPC6IqS9OUfgIMxGrkosXcUm49Gj2ADoSOdug/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "30대·남성, 5페이지 설문(이용경로 3개·고충 선택·개선의견) + 성함·연락처 → 설문 참여 감사 화면 확인",
+   "keys": [
+    "form:1FAIpQLScEnR5A2K11BbPC6IqS9OUfgIMxGrkosXcUm49Gj2ADoSOdug",
+    "title:영상물등급위원회우리가족미디어서약캠페인설문조사이벤트"
+   ]
+  },
+  {
+   "no": 665,
+   "appliedAt": "2026-12-15",
+   "platform": "구글폼",
+   "title": "2026 지역N문화 만족도 조사 이벤트",
+   "prize": "이디야커피 (EX)HOT 아메리카노 100명+카카오톡 선물하기",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "5페이지 만족도(30대·직장인·월1회 미만·보통 응답)+개선의견+성함·연락처 → 참여 감사 화면 확인",
+   "keys": [
+    "form:1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ",
+    "title:2026지역n문화만족도조사이벤트"
    ]
   }
  ]
