@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-13T17:22:56+09:00",
+ "generatedAt": "2026-12-14T09:10:21+09:00",
  "today": "2026-12-14",
  "source": "서브폰 1 장부 441",
- "count": 471,
+ "count": 479,
  "summary": {
-  "total": 471,
+  "total": 479,
   "won": 0,
   "lost": 0,
-  "wait": 471,
-  "withAnnounce": 223,
+  "wait": 479,
+  "withAnnounce": 269,
   "announcePassed": 0
  },
  "byKey": {
@@ -426,7 +426,10 @@
   "insta:DgZbzusRM2Y": 272,
   "insta:Dgyf8AmE51E": 273,
   "naverform:JwRc40jOXhC": 273,
-  "gform:1FAIpQLScd-Q_1BJffJ058ey7tcuOZix8VOCuq-JB87OQN3c_7ONnDvA": 274,
+  "gform:1FAIpQLScd-Q_1BJffJ058ey7tcuOZix8VOCuq-JB87OQN3c_7ONnDvA": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
   "youtube:SongpaguOffice": 274,
   "gform:1FAIpQLSfN2tAtm92J3FiK-Dj-xrGA1m7_EWcILapfRQ5cq_qEBfxECw": 275,
   "instagram:Dgy_bZ8PVKw": 275,
@@ -791,7 +794,67 @@
   "url:docs.google.com/forms/d/e/1faipqlseeetpcdknzniqlccqgddlmrvzgu5ikhndxsszoh5k3avvixa": 472,
   "title:2026년 수돗물 만족도 조사": 472,
   "url:form.naver.com/response/cenpj9g7nlp": 473,
-  "title:부산일자리정보망 이용자 만족도 조사": 473
+  "title:부산일자리정보망 이용자 만족도 조사": 473,
+  "insta:DgtWWJOEtar": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "title:서울도서관 SNS 만족도 설문조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-17"
+  },
+  "insta:DgtYn3SkzwR": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:뱅크잇 시디금 캠페인": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgzGTRGT6hf": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:정부24 친구 찾기": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgpDqfdiJDL": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:다정한 연말 인사 춘식이 쿠션": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:송파구청 SNS 이용자 설문조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "gform:1FAIpQLSeFcB1horrPiU3bhkKARN7Gvfn9dUa8AzjR3nyW7X-P4eK8bg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:전남광주경제자유구역청 연말 응원": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSfDfT8iKLmy9kNDkvqjNjTofcCr0Ek-CArHgV8e3HPdqWHq5A": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "title:동래구 평생학습 수요조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "naverform:4EXKb3ZB8rA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:군인공제회 온라인채널 만족도 조사": {
+   "result": "대기",
+   "announcedAt": ""
+  }
  },
  "entries": [
   {
@@ -8625,6 +8688,142 @@
     "url:form.naver.com/response/cenpj9g7nlp",
     "title:부산일자리정보망 이용자 만족도 조사"
    ]
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램",
+   "title": "서울도서관 SNS 만족도 설문조사",
+   "prize": "편의점 상품권 5,000원권 (130명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgtWWJOEtar/",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "@seoul_library 팔로우+좋아요+\"참여완료\" 댓글 게시. 프로필 링크의 모아폼 설문은 봇 차단(Cloudflare Turnstile)으로 미제출 — 폰에서 1분 설문 필요",
+   "keys": [
+    "insta:DgtWWJOEtar",
+    "title:서울도서관 SNS 만족도 설문조사"
+   ],
+   "no": 474
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램",
+   "title": "뱅크잇 시디금 캠페인 댓글 이벤트",
+   "prize": "네이버페이 5,000원권 기프티콘 (100명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgtYn3SkzwR/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@bankit_official 팔로우+게시글 좋아요+시디금 응원 댓글 게시",
+   "keys": [
+    "insta:DgtYn3SkzwR",
+    "title:뱅크잇 시디금 캠페인"
+   ],
+   "no": 475
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램",
+   "title": "정부24 친구 찾기 이벤트",
+   "prize": "네이버페이 5,000원권 (200명)",
+   "deadline": "2026-12-30",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgzGTRGT6hf",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@gov24_official 팔로우 완료(조건이 팔로우뿐)",
+   "keys": [
+    "insta:DgzGTRGT6hf",
+    "title:정부24 친구 찾기"
+   ],
+   "no": 476
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램",
+   "title": "카카오메이커스 다정한 연말 인사 이벤트(춘식이 쿠션)",
+   "prize": "춘식이 쿠션 (100명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgpDqfdiJDL/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "게시글 좋아요+연말 인사 댓글 게시",
+   "keys": [
+    "insta:DgpDqfdiJDL",
+    "title:다정한 연말 인사 춘식이 쿠션"
+   ],
+   "no": 477
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "구글폼(인스타그램 연계)",
+   "title": "2026 송파구청 SNS 이용자 설문조사",
+   "prize": "문화상품권 1만원 100명·메가커피 5,000원 100명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScd-Q_1BJffJ058ey7tcuOZix8VOCuq-JB87OQN3c_7ONnDvA/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "@songpa_official 팔로우+구글폼 설문 제출(팔로우 인증 캡처 첨부)",
+   "keys": [
+    "gform:1FAIpQLScd-Q_1BJffJ058ey7tcuOZix8VOCuq-JB87OQN3c_7ONnDvA",
+    "title:송파구청 SNS 이용자 설문조사"
+   ],
+   "no": 478
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "구글폼(인스타그램 연계)",
+   "title": "전남광주경제자유구역청 12월 연말 응원 이벤트",
+   "prize": "메가커피 아메리카노 기프티콘 (100명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeFcB1horrPiU3bhkKARN7Gvfn9dUa8AzjR3nyW7X-P4eK8bg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@jgfez_official 팔로우+인스타 팔로우 인증 캡처+응원 한마디 구글폼 제출",
+   "keys": [
+    "gform:1FAIpQLSeFcB1horrPiU3bhkKARN7Gvfn9dUa8AzjR3nyW7X-P4eK8bg",
+    "title:전남광주경제자유구역청 연말 응원"
+   ],
+   "no": 479
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "구글폼(인스타그램 연계)",
+   "title": "동래구 평생학습 수요조사",
+   "prize": "커피 쿠폰 (300명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfDfT8iKLmy9kNDkvqjNjTofcCr0Ek-CArHgV8e3HPdqWHq5A/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-30",
+   "note": "6단계 수요조사 구글폼 제출 완료(휴대전화번호만 기재)",
+   "keys": [
+    "gform:1FAIpQLSfDfT8iKLmy9kNDkvqjNjTofcCr0Ek-CArHgV8e3HPdqWHq5A",
+    "title:동래구 평생학습 수요조사"
+   ],
+   "no": 480
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "네이버폼(인스타그램 연계)",
+   "title": "2026년 군인공제회 온라인채널 만족도 조사 이벤트",
+   "prize": "투썸플레이스 떠먹는 화이트 스초생 (200명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/4EXKb3ZB8rA",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@withmmaa 팔로우 상태 확인+9단계 네이버폼 비로그인 제출(성함·연락처 포함)",
+   "keys": [
+    "naverform:4EXKb3ZB8rA",
+    "title:군인공제회 온라인채널 만족도 조사"
+   ],
+   "no": 481
   }
  ]
 }
