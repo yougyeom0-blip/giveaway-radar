@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-14T23:35:17+00:00",
+  "generatedAt": "2026-12-14T23:36:11+00:00",
   "today": "2026-12-15",
   "source": "경품응모_장부.csv",
   "private": false,
   "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
-  "count": 660,
+  "count": 661,
   "summary": {
-    "total": 660,
+    "total": 661,
     "won": 1,
     "lost": 18,
-    "wait": 641,
+    "wait": 642,
     "withAnnounce": 255,
     "announcePassed": 27
   },
@@ -2697,7 +2697,9 @@
     "naverform:JrXZLp8092S": 676,
     "title:2026경륜경정브랜드공감도조사이벤트": 676,
     "naverform:AZD56H6v5ni": 677,
-    "title:가톨릭POLL연말누구에게따뜻한마음을전하고싶으신가요": 677
+    "title:가톨릭POLL연말누구에게따뜻한마음을전하고싶으신가요": 677,
+    "url:newsletter1.cafe24.com/kncap/bmw-ix2.html": 678,
+    "title:kncap자동차안전도평가설문이벤트bmwix2": 678
   },
   "entries": [
     {
@@ -14220,6 +14222,23 @@
       "appliedAt": "2026-12-15",
       "result": "대기",
       "announcedAt": ""
+    },
+    {
+      "no": 678,
+      "appliedAt": "2026-12-15",
+      "platform": "구글폼",
+      "title": "KNCAP 자동차 안전도평가 설문 이벤트(BMW iX2)",
+      "prize": "배달의민족 상품권 추첨(50명)",
+      "deadline": "2026-12-22",
+      "deadlineTime": "",
+      "url": "https://newsletter1.cafe24.com/kncap/bmw-ix2.html",
+      "note": "KNCAP 자유응답형 4문항 + 성명·연락처 → \"참여해 주셔서 감사합니다!\" 확인",
+      "result": "대기",
+      "announcedAt": "",
+      "keys": [
+        "url:newsletter1.cafe24.com/kncap/bmw-ix2.html",
+        "title:kncap자동차안전도평가설문이벤트bmwix2"
+      ]
     }
   ]
 }
