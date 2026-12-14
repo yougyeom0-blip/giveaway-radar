@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-14T11:05:00+09:00",
+ "generatedAt": "2026-12-14T12:10:00+09:00",
  "today": "2026-12-14",
  "source": "서브폰 2 장부",
- "count": 621,
+ "count": 633,
  "summary": {
-  "total": 621,
+  "total": 633,
   "won": 0,
   "lost": 0,
-  "wait": 621,
-  "withAnnounce": 390,
+  "wait": 633,
+  "withAnnounce": 401,
   "announcePassed": 0
  },
  "byKey": {
@@ -1443,7 +1443,35 @@
   "insta:DgqzPScKUw5": 620,
   "url:instagram.com/p/DgqzPScKUw5": 620,
   "insta:Df6f3hrkR19": 621,
-  "url:instagram.com/p/Df6f3hrkR19": 621
+  "url:instagram.com/p/Df6f3hrkR19": 621,
+  "url:www.youtube.com/watch?v=P8wG_eMFrYo": 622,
+  "title:터리 X 스킨푸드 #빼고 추천요 댓글 이벤트": 622,
+  "gform:1FAIpQLSciQ-S3HbUJxx7KHIJj0WTpnAJQyhI8YjXkPSt_0D3eOZb_iw": 622,
+  "url:www.youtube.com/watch?v=IHJ8tnS8lfw": 623,
+  "title:젠스파크 흥신소 EP.3 개발자 디자인 구독자 이벤트": 623,
+  "url:www.youtube.com/watch?v=qUkHLOkjyUk": 624,
+  "title:김미경TV 그리니팅 댓글 이벤트": 624,
+  "gform:1FAIpQLSc_ZnuDM6weq6mZHJYCnJ4EzzDE9SPOkXK6IQL7OZfAevymtg": 624,
+  "url:www.youtube.com/watch?v=bS120OdKGyY": 625,
+  "title:제10대 인천광역시의회 개원 댓글 이벤트 (시민께 드리는 4가지 약속)": 625,
+  "gform:1FAIpQLScmCXn8zvV8k_3trKWgnEovOfdUp8vy1lkcbBl27YHZWo-BTw": 625,
+  "url:www.youtube.com/watch?v=AzwgXN4SyNU": 626,
+  "title:대구누수연구소 구독자 이벤트 4차 (중국 출장 브이로그)": 626,
+  "gform:1FAIpQLSflxCg4lde0lGIOr1tagyyAPkLihECCLDwEhYSMRkRXmVhcaQ": 626,
+  "url:www.youtube.com/watch?v=VY6IFvBQ0Ts": 627,
+  "title:NH콕뱅크 X 오상욱 광고 감상평 댓글 이벤트": 627,
+  "url:www.youtube.com/watch?v=wKd2OXqvvMM": 628,
+  "title:부산시의회 상임위원회 플레이리스트 기획재경×행정문화": 628,
+  "url:www.youtube.com/watch?v=W8V1PT8aioc": 629,
+  "title:부산시의회 상임위원회 플레이리스트 복지환경×건설교통": 629,
+  "url:www.youtube.com/watch?v=EwS1T-48dCM": 630,
+  "title:부산시의회 상임위원회 플레이리스트 해양도시안전×교육": 630,
+  "url:www.youtube.com/watch?v=aNkwURG6Cvo": 631,
+  "title:한성자동차 Mercedes-Benz Owner Vlog EP.4 노승희 프로": 631,
+  "url:www.youtube.com/watch?v=zgDf7yCFQ4M": 632,
+  "title:KAIST 팟KAI스트 EP.10 플라스틱 분리배출 댓글 이벤트": 632,
+  "url:www.youtube.com/watch?v=jX3MZzcAF5k": 633,
+  "title:울산시청TV 잡학디깅 하늘을 나는 테슬라 로드스터": 633
  },
  "entries": [
   {
@@ -12220,6 +12248,202 @@
    "keys": [
     "insta:Df6f3hrkR19",
     "url:instagram.com/p/Df6f3hrkR19"
+   ]
+  },
+  {
+   "no": 622,
+   "appliedAt": "2026-12-14",
+   "title": "터리 X 스킨푸드 #빼고 추천요 댓글 이벤트",
+   "prize": "스킨푸드 감자 마데카소사이드 흔적 진정 세럼 (120명)",
+   "deadline": "2026-12-20",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=P8wG_eMFrYo",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "기대평 댓글+구글폼(이름·연락처·주소) '응답이 기록되었습니다'",
+   "keys": [
+    "url:www.youtube.com/watch?v=P8wG_eMFrYo",
+    "title:터리 X 스킨푸드 #빼고 추천요 댓글 이벤트",
+    "gform:1FAIpQLSciQ-S3HbUJxx7KHIJj0WTpnAJQyhI8YjXkPSt_0D3eOZb_iw"
+   ]
+  },
+  {
+   "no": 623,
+   "appliedAt": "2026-12-14",
+   "title": "젠스파크 흥신소 EP.3 개발자 디자인 구독자 이벤트",
+   "prize": "젠스파크 2,000 크레딧 (50명)",
+   "deadline": "2026-12-18",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=IHJ8tnS8lfw",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "영상 시청 후 앱 UI/UX 아이디어 댓글(폼 없음, 고정댓글 발표)",
+   "keys": [
+    "url:www.youtube.com/watch?v=IHJ8tnS8lfw",
+    "title:젠스파크 흥신소 EP.3 개발자 디자인 구독자 이벤트"
+   ]
+  },
+  {
+   "no": 624,
+   "appliedAt": "2026-12-14",
+   "title": "김미경TV 그리니팅 댓글 이벤트",
+   "prize": "그리니팅 파이토 스무디 6종+진짜레몬+노티넛츠 (30명)",
+   "deadline": "2026-12-17",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=qUkHLOkjyUk",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "응원·기대평 댓글+구글폼 정보 입력 제출",
+   "keys": [
+    "url:www.youtube.com/watch?v=qUkHLOkjyUk",
+    "title:김미경TV 그리니팅 댓글 이벤트",
+    "gform:1FAIpQLSc_ZnuDM6weq6mZHJYCnJ4EzzDE9SPOkXK6IQL7OZfAevymtg"
+   ]
+  },
+  {
+   "no": 625,
+   "appliedAt": "2026-12-14",
+   "title": "제10대 인천광역시의회 개원 댓글 이벤트 (시민께 드리는 4가지 약속)",
+   "prize": "CGV 3만원권(3명)·메가커피 아메리카노(30명)",
+   "deadline": "2026-12-24",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=bS120OdKGyY",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "4가지 약속(듣겠습니다·살피겠습니다·함께풀겠습니다·실천하겠습니다) 댓글+구글폼",
+   "keys": [
+    "url:www.youtube.com/watch?v=bS120OdKGyY",
+    "title:제10대 인천광역시의회 개원 댓글 이벤트 (시민께 드리는 4가지 약속)",
+    "gform:1FAIpQLScmCXn8zvV8k_3trKWgnEovOfdUp8vy1lkcbBl27YHZWo-BTw"
+   ]
+  },
+  {
+   "no": 626,
+   "appliedAt": "2026-12-14",
+   "title": "대구누수연구소 구독자 이벤트 4차 (중국 출장 브이로그)",
+   "prize": "메가커피 모바일 쿠폰 (선착순 50명)",
+   "deadline": "2026-12-18",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=AzwgXN4SyNU",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "감상평 댓글+구글폼(닉네임·연락처), 선착순",
+   "keys": [
+    "url:www.youtube.com/watch?v=AzwgXN4SyNU",
+    "title:대구누수연구소 구독자 이벤트 4차 (중국 출장 브이로그)",
+    "gform:1FAIpQLSflxCg4lde0lGIOr1tagyyAPkLihECCLDwEhYSMRkRXmVhcaQ"
+   ]
+  },
+  {
+   "no": 627,
+   "appliedAt": "2026-12-14",
+   "title": "NH콕뱅크 X 오상욱 광고 감상평 댓글 이벤트",
+   "prize": "투썸플레이스 모바일 금액권 1만원 (500명)",
+   "deadline": "2026-12-18",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=VY6IFvBQ0Ts",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "구독·좋아요+감상평 댓글(폼 없음, 커뮤니티 발표)",
+   "keys": [
+    "url:www.youtube.com/watch?v=VY6IFvBQ0Ts",
+    "title:NH콕뱅크 X 오상욱 광고 감상평 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 628,
+   "appliedAt": "2026-12-14",
+   "title": "부산시의회 상임위원회 플레이리스트 기획재경×행정문화",
+   "prize": "메가커피 기프티콘 1만원권 (20명)",
+   "deadline": "2026-12-20",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=wKd2OXqvvMM",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "퀴즈 정답 ①부산시의회+시청 후기 댓글, 구독·좋아요",
+   "keys": [
+    "url:www.youtube.com/watch?v=wKd2OXqvvMM",
+    "title:부산시의회 상임위원회 플레이리스트 기획재경×행정문화"
+   ]
+  },
+  {
+   "no": 629,
+   "appliedAt": "2026-12-14",
+   "title": "부산시의회 상임위원회 플레이리스트 복지환경×건설교통",
+   "prize": "메가커피 기프티콘 1만원권 (20명)",
+   "deadline": "2026-12-20",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=W8V1PT8aioc",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "퀴즈 정답 ②정례회+시청 후기 댓글, 구독·좋아요",
+   "keys": [
+    "url:www.youtube.com/watch?v=W8V1PT8aioc",
+    "title:부산시의회 상임위원회 플레이리스트 복지환경×건설교통"
+   ]
+  },
+  {
+   "no": 630,
+   "appliedAt": "2026-12-14",
+   "title": "부산시의회 상임위원회 플레이리스트 해양도시안전×교육",
+   "prize": "메가커피 기프티콘 1만원권 (20명)",
+   "deadline": "2026-12-20",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=EwS1T-48dCM",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "퀴즈 정답 ①행정사무감사+시청 후기 댓글, 구독·좋아요",
+   "keys": [
+    "url:www.youtube.com/watch?v=EwS1T-48dCM",
+    "title:부산시의회 상임위원회 플레이리스트 해양도시안전×교육"
+   ]
+  },
+  {
+   "no": 631,
+   "appliedAt": "2026-12-14",
+   "title": "한성자동차 Mercedes-Benz Owner Vlog EP.4 노승희 프로",
+   "prize": "메가MGC커피 5,000원권 (10명)",
+   "deadline": "2026-12-18",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=aNkwURG6Cvo",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "응원 댓글+구독·좋아요(폼 없음, 고정댓글 발표)",
+   "keys": [
+    "url:www.youtube.com/watch?v=aNkwURG6Cvo",
+    "title:한성자동차 Mercedes-Benz Owner Vlog EP.4 노승희 프로"
+   ]
+  },
+  {
+   "no": 632,
+   "appliedAt": "2026-12-14",
+   "title": "KAIST 팟KAI스트 EP.10 플라스틱 분리배출 댓글 이벤트",
+   "prize": "베스킨라빈스 싱글킹 아이스크림 기프티콘 (10명)",
+   "deadline": "2026-12-18",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=zgDf7yCFQ4M",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "감상평 댓글+구독·좋아요(폼 없음, 답글 발표)",
+   "keys": [
+    "url:www.youtube.com/watch?v=zgDf7yCFQ4M",
+    "title:KAIST 팟KAI스트 EP.10 플라스틱 분리배출 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 633,
+   "appliedAt": "2026-12-14",
+   "title": "울산시청TV 잡학디깅 하늘을 나는 테슬라 로드스터",
+   "prize": "스타벅스 아이스아메리카노 tall 기프티콘 (2명)",
+   "deadline": "2026-12-17",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=jX3MZzcAF5k",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "시청 후기 댓글+구독·좋아요(폼 없음, 답글 발표)",
+   "keys": [
+    "url:www.youtube.com/watch?v=jX3MZzcAF5k",
+    "title:울산시청TV 잡학디깅 하늘을 나는 테슬라 로드스터"
    ]
   }
  ]
