@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-14T09:48:37+09:00",
- "today": "2026-12-14",
+ "generatedAt": "2026-12-15T09:20:00+09:00",
+ "today": "2026-12-15",
  "source": "서브폰 1 장부 441",
- "count": 484,
+ "count": 491,
  "summary": {
-  "total": 484,
+  "total": 491,
   "won": 0,
   "lost": 0,
-  "wait": 484,
-  "withAnnounce": 270,
+  "wait": 491,
+  "withAnnounce": 274,
   "announcePassed": 0
  },
  "byKey": {
@@ -426,10 +426,7 @@
   "insta:DgZbzusRM2Y": 272,
   "insta:Dgyf8AmE51E": 273,
   "naverform:JwRc40jOXhC": 273,
-  "gform:1FAIpQLScd-Q_1BJffJ058ey7tcuOZix8VOCuq-JB87OQN3c_7ONnDvA": {
-   "result": "대기",
-   "announcedAt": "2026-12-28"
-  },
+  "gform:1FAIpQLScd-Q_1BJffJ058ey7tcuOZix8VOCuq-JB87OQN3c_7ONnDvA": 478,
   "youtube:SongpaguOffice": 274,
   "gform:1FAIpQLSfN2tAtm92J3FiK-Dj-xrGA1m7_EWcILapfRQ5cq_qEBfxECw": 275,
   "instagram:Dgy_bZ8PVKw": 275,
@@ -738,33 +735,33 @@
   "url:dinnerqueen.net/taste/1670264": 426,
   "url:dinnerqueen.net/taste/1693786": 427,
   "url:dinnerqueen.net/taste/1670252": 430,
-  "url:dinnerqueen.net/taste/1693852": 1,
-  "url:dinnerqueen.net/taste/1693895": 1,
-  "url:dinnerqueen.net/taste/1695072": 1,
-  "url:dinnerqueen.net/taste/1693719": 1,
+  "url:dinnerqueen.net/taste/1693852": 431,
+  "url:dinnerqueen.net/taste/1693895": 432,
+  "url:dinnerqueen.net/taste/1695072": 433,
+  "url:dinnerqueen.net/taste/1693719": 434,
   "url:youtube.com/watch?v=w2zNoqdde6Y": 435,
   "yt:w2zNoqdde6Y": 435,
   "naverform:I46AMXpQiwN": 435,
   "url:form.naver.com/response/I46AMXpQiwN": 435,
-  "url:dinnerqueen.net/taste/1681769": 1,
-  "url:dinnerqueen.net/taste/1646498": 1,
-  "url:dinnerqueen.net/taste/1693795": 1,
-  "url:dinnerqueen.net/taste/1689029": 1,
+  "url:dinnerqueen.net/taste/1681769": 436,
+  "url:dinnerqueen.net/taste/1646498": 437,
+  "url:dinnerqueen.net/taste/1693795": 438,
+  "url:dinnerqueen.net/taste/1689029": 439,
   "url:youtube.com/post/UgkxC9Wm2ATejscy5QARafHpu3iTlo3dfI0B": 440,
   "ytpost:UgkxC9Wm2ATejscy5QARafHpu3iTlo3dfI0B": 440,
   "gform:1FAIpQLSffKqO0AiOeOtHaaNj0lgZnbxZcaow-v-4F09cP3gXqi38MNg": 440,
-  "url:dinnerqueen.net/taste/1689028": 1,
-  "url:dinnerqueen.net/taste/1693882": 1,
+  "url:dinnerqueen.net/taste/1689028": 441,
+  "url:dinnerqueen.net/taste/1693882": 442,
   "url:youtube.com/post/UgkxHFLgTipiaJI1Rl6OxKMwqEQdDZ_ZSdVx": 443,
   "ytpost:UgkxHFLgTipiaJI1Rl6OxKMwqEQdDZ_ZSdVx": 443,
   "naverform:6MB7mpzIoHn": 443,
   "url:form.naver.com/response/6MB7mpzIoHn": 443,
-  "url:dinnerqueen.net/taste/1684372": 1,
-  "url:dinnerqueen.net/taste/1691177": 1,
-  "url:dinnerqueen.net/taste/1691176": 1,
-  "url:dinnerqueen.net/taste/1691181": 1,
-  "url:dinnerqueen.net/taste/1695956": 1,
-  "url:dinnerqueen.net/taste/1695955": 1,
+  "url:dinnerqueen.net/taste/1684372": 444,
+  "url:dinnerqueen.net/taste/1691177": 445,
+  "url:dinnerqueen.net/taste/1691176": 446,
+  "url:dinnerqueen.net/taste/1691181": 447,
+  "url:dinnerqueen.net/taste/1695956": 448,
+  "url:dinnerqueen.net/taste/1695955": 449,
   "url:instagram.com/p/Dgt4mwszrac": 450,
   "title:하나투어 메가커피": 450,
   "naverform:BSVsqyqZKSG": 451,
@@ -779,8 +776,27 @@
   "title:코웨이 제품 댓글": 455,
   "url:instagram.com/p/DgY3vtWD2ZP": 456,
   "title:교원라이프 초성퀴즈": 456,
+  "url:form.naver.com/response/26GNQkNz6xO": 457,
+  "title:구미시의회 SNS 구독자 확대 2차": 457,
+  "url:form.naver.com/response/GZz27ksnICp": 458,
+  "title:아산시설관리공단 이웃집 아시공": 458,
+  "url:form.naver.com/response/K4liT8zzC51": 459,
+  "title:2028 인천 유치 응원 퀴즈": 459,
+  "url:form.naver.com/response/5oROd2VhVs3": 460,
+  "title:꿈마루 홈페이지 검색 인증": 460,
+  "url:youtube.com/watch?v=7rhzxtwTXs4": 461,
+  "title:충청남도의회 조례있슈 댓글 이벤트": 461,
+  "url:youtube.com/watch?v=IHJ8tnS8lfw": 462,
+  "title:젠스파크 흥신소 EP.3": 462,
+  "url:youtube.com/watch?v=ljwxVj_P7Y0": 463,
+  "title:12월 구미시 유튜브 구독자 이벤트": 463,
+  "url:youtube.com/watch?v=ROelJFhe3H4": 464,
+  "title:메리 구독마스 산타 근대로의 선물": 464,
+  "url:youtube.com/shorts/QLeHhbxQnGs": 465,
+  "title:하츠가 차린 선물 한 상": 465,
   "url:docs.google.com/forms/d/e/1faipqlsdq5s49qvor2u5jrqds5eyaowtrsiuuss-jgt8iekmoeammjq": 466,
   "title:rinke 링케 구독하고 겨울 선물 5종 세트 get": 466,
+  "url:youtube.com/watch?v=puGIoK3RWOw": 467,
   "title:국가정상화 프로젝트 우리 아빠는": 467,
   "url:form.naver.com/response/22wvoqk3zt6": 468,
   "title:2027년 신년화두 사자성어 설문조사": 468,
@@ -788,77 +804,52 @@
   "title:2027년 김포시 통합건강증진사업 설문조사": 469,
   "url:docs.google.com/forms/d/e/1faipqlsdgnohqcot-vel-1b1tw6vb-xzklns4de4duoo5fq_9bkwTuw": 470,
   "title:서울문화재단 블로그 올해의 콘텐츠 투표": 470,
-  "url:youtube.com/watch?v=puGIoK3RWOw": 467,
   "url:form.naver.com/response/lw9eclaerjm": 471,
   "title:2026년 태백시 10대 뉴스 시민투표": 471,
   "url:docs.google.com/forms/d/e/1faipqlseeetpcdknzniqlccqgddlmrvzgu5ikhndxsszoh5k3avvixa": 472,
   "title:2026년 수돗물 만족도 조사": 472,
   "url:form.naver.com/response/cenpj9g7nlp": 473,
   "title:부산일자리정보망 이용자 만족도 조사": 473,
-  "insta:DgtWWJOEtar": {
-   "result": "대기",
-   "announcedAt": "2026-12-17"
-  },
-  "title:서울도서관 SNS 만족도 설문조사": {
-   "result": "대기",
-   "announcedAt": "2026-12-17"
-  },
-  "insta:DgtYn3SkzwR": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:뱅크잇 시디금 캠페인": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:DgzGTRGT6hf": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:정부24 친구 찾기": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:DgpDqfdiJDL": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:다정한 연말 인사 춘식이 쿠션": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:송파구청 SNS 이용자 설문조사": {
-   "result": "대기",
-   "announcedAt": "2026-12-28"
-  },
-  "gform:1FAIpQLSeFcB1horrPiU3bhkKARN7Gvfn9dUa8AzjR3nyW7X-P4eK8bg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:전남광주경제자유구역청 연말 응원": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSfDfT8iKLmy9kNDkvqjNjTofcCr0Ek-CArHgV8e3HPdqWHq5A": {
-   "result": "대기",
-   "announcedAt": "2026-12-30"
-  },
-  "title:동래구 평생학습 수요조사": {
-   "result": "대기",
-   "announcedAt": "2026-12-30"
-  },
-  "naverform:4EXKb3ZB8rA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:군인공제회 온라인채널 만족도 조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "naverform:GBYgnFB5Gql": {
-   "result": "대기",
-   "announcedAt": "2026-12-22"
-  }
+  "insta:DgtWWJOEtar": 474,
+  "title:서울도서관 SNS 만족도 설문조사": 474,
+  "insta:DgtYn3SkzwR": 475,
+  "title:뱅크잇 시디금 캠페인": 475,
+  "insta:DgzGTRGT6hf": 476,
+  "title:정부24 친구 찾기": 476,
+  "insta:DgpDqfdiJDL": 477,
+  "title:다정한 연말 인사 춘식이 쿠션": 477,
+  "title:송파구청 SNS 이용자 설문조사": 478,
+  "gform:1FAIpQLSeFcB1horrPiU3bhkKARN7Gvfn9dUa8AzjR3nyW7X-P4eK8bg": 479,
+  "title:전남광주경제자유구역청 연말 응원": 479,
+  "gform:1FAIpQLSfDfT8iKLmy9kNDkvqjNjTofcCr0Ek-CArHgV8e3HPdqWHq5A": 480,
+  "title:동래구 평생학습 수요조사": 480,
+  "naverform:4EXKb3ZB8rA": 481,
+  "title:군인공제회 온라인채널 만족도 조사": 481,
+  "naverform:GBYgnFB5Gql": 482,
+  "title:arte라이브러리 디지털도서관 개편 만족도 조사": 482,
+  "naverform:9YyEBPV3qeS": 483,
+  "title:서울윈터페스티벌 숨은 해치 찾기": 483,
+  "naverform:FXCZtPIGDiN": 484,
+  "title:나만의 경남픽 추천 이벤트": 484,
+  "naverform:9SDuEtCHWji": 485,
+  "title:동작구도 인플루언서가 되고싶어": 485,
+  "naverform:HeVie44l0ll": 486,
+  "insta:DguKhQvJAbA": 486,
+  "title:고흥 순간 포착 이벤트": 486,
+  "gform:1FAIpQLScEnR5A2K11BbPC6IqS9OUfgIMxGrkosXcUm49Gj2ADoSOdug": 487,
+  "title:영상물등급위원회우리가족미디어서약캠페인설문조사이벤트": 487,
+  "insta:DguGas-hQXJ": 488,
+  "title:카누디카페인체크리스트댓글이벤트": 488,
+  "naverform:8GbtwkPqIWb": 489,
+  "title:광진구시설관리공단2026BEST콘텐츠투표": 489,
+  "naverform:9usJTD9RB37": 490,
+  "title:한국도로교통공단이사장이여러분의의견을듣겠습니다이벤트": 490,
+  "naverform:8ViEyVptZzL": 491,
+  "title:한국부동산원중장기경영전략대국민설문조사이벤트": 491,
+  "naverform:FTu5215xB7B": 492,
+  "title:2026의왕시10대뉴스선정이벤트": 492,
+  "naverform:7f6ZRebqA34": 493,
+  "title:생생부천과함께하는시민참여부천페이퀴즈이벤트": 493
  },
  "entries": [
   {
@@ -8914,6 +8905,125 @@
    ],
    "appliedAt": "2026-12-14",
    "no": 486
+  },
+  {
+   "platform": "구글폼",
+   "title": "영상물등급위원회 「우리 가족 미디어 서약」 캠페인 설문조사 이벤트",
+   "prize": "네이버페이 포인트 10,000원 (206명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScEnR5A2K11BbPC6IqS9OUfgIMxGrkosXcUm49Gj2ADoSOdug/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "7페이지 설문 제출 완료(연령·성별·등급분류 인식·개선 의견, 이름/휴대전화 입력)",
+   "keys": [
+    "gform:1FAIpQLScEnR5A2K11BbPC6IqS9OUfgIMxGrkosXcUm49Gj2ADoSOdug",
+    "title:영상물등급위원회우리가족미디어서약캠페인설문조사이벤트"
+   ],
+   "appliedAt": "2026-12-15",
+   "no": 487
+  },
+  {
+   "platform": "인스타그램",
+   "title": "카누 디카페인 체크리스트 댓글 이벤트",
+   "prize": "카누 디카페인 오피스 디스펜서 (500명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DguGas-hQXJ/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@jamesgyeom 댓글 작성(체크리스트 5개·동료와 나눌 메시지), 팔로우 유지",
+   "keys": [
+    "insta:DguGas-hQXJ",
+    "title:카누디카페인체크리스트댓글이벤트"
+   ],
+   "appliedAt": "2026-12-15",
+   "no": 488
+  },
+  {
+   "platform": "네이버폼",
+   "title": "광진구시설관리공단 '2026 BEST 콘텐츠' 투표",
+   "prize": "신세계 상품권(커피쿠폰) (100명)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/8GbtwkPqIWb",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "콘텐츠 2건 선택+느낀점+생활권/이용여부/이름/연락처 제출 완료",
+   "keys": [
+    "naverform:8GbtwkPqIWb",
+    "title:광진구시설관리공단2026BEST콘텐츠투표"
+   ],
+   "appliedAt": "2026-12-15",
+   "no": 489
+  },
+  {
+   "platform": "네이버폼",
+   "title": "한국도로교통공단 이사장이 여러분의 의견을 듣겠습니다 이벤트",
+   "prize": "모바일 주유상품권 1만원권 (50명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/9usJTD9RB37",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "겨울 도로살얼음 안전 의견 작성+이름/연락처 제출 완료",
+   "keys": [
+    "naverform:9usJTD9RB37",
+    "title:한국도로교통공단이사장이여러분의의견을듣겠습니다이벤트"
+   ],
+   "appliedAt": "2026-12-15",
+   "no": 490
+  },
+  {
+   "platform": "네이버폼",
+   "title": "한국부동산원 중장기 경영전략 대국민 설문조사 이벤트",
+   "prize": "투썸플레이스 커피 쿠폰 (50명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/8ViEyVptZzL",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "9문항 설문+이름/연락처 제출 완료",
+   "keys": [
+    "naverform:8ViEyVptZzL",
+    "title:한국부동산원중장기경영전략대국민설문조사이벤트"
+   ],
+   "appliedAt": "2026-12-15",
+   "no": 491
+  },
+  {
+   "platform": "네이버폼",
+   "title": "2026 의왕시 10대 뉴스 선정 이벤트",
+   "prize": "파리바게뜨 2만원권 기프티콘 (30명)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/FTu5215xB7B",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "@uiwangcity 인스타 팔로우 후 팔로잉 화면 캡처 업로드, 뉴스 5건 투표, 이름/연락처 제출 완료",
+   "keys": [
+    "naverform:FTu5215xB7B",
+    "title:2026의왕시10대뉴스선정이벤트"
+   ],
+   "appliedAt": "2026-12-15",
+   "no": 492
+  },
+  {
+   "platform": "네이버폼",
+   "title": "생생부천과 함께하는 시민참여 '부천페이' 퀴즈 이벤트",
+   "prize": "모바일 커피 쿠폰(아메리카노) (100명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/7f6ZRebqA34",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "퀴즈 2문항 정답(2027-01-06 / 쓴 만큼 혜택·실시간 캐시백)+만족도 4문항+휴대전화 제출 완료",
+   "keys": [
+    "naverform:7f6ZRebqA34",
+    "title:생생부천과함께하는시민참여부천페이퀴즈이벤트"
+   ],
+   "appliedAt": "2026-12-15",
+   "no": 493
   }
  ]
 }
