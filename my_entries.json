@@ -4,13 +4,13 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 560,
+ "count": 567,
  "summary": {
-  "total": 560,
+  "total": 567,
   "won": 1,
   "lost": 12,
-  "wait": 547,
-  "withAnnounce": 223,
+  "wait": 554,
+  "withAnnounce": 229,
   "announcePassed": 24
  },
  "byKey": {
@@ -2325,9 +2325,158 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
+  },
+  "gform:1FAIpQLSeo82craizMOCtQS21Vx37ewcH2zdgXcuqIfHuTItg6TfPUgw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSdC2MxpVigjskfRGYDJH-iuMQombZXOLEFo3luyyHajUh0K5Q": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "gform:1FAIpQLScIisgsHO3sm58PfM0y_kZIuxIs-qqfWbW5styFbaO-AFb4ng": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "yt:VY6IFvBQ0Ts": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "insta:Dgq3nDsvRMI": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  },
+  "insta:Df8g9NHEdSF": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "insta:Dgy9Ho9JQo6": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
   }
  },
  "entries": [
+  {
+   "no": 584,
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램",
+   "title": "[LG헬로비전] 헬로트리 크리스마스 소원 댓글 이벤트",
+   "prize": "다이소 상품권 5천원 200명",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgy9Ho9JQo6/",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "@lghellovision_official 팔로우(기존) + 소원 댓글(폼 없음)",
+   "keys": [
+    "insta:Dgy9Ho9JQo6",
+    "title:LG헬로비전헬로트리크리스마스소원댓글이벤트"
+   ]
+  },
+  {
+   "no": 583,
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램",
+   "title": "[라움365] CHRISTMAS FOLLOW EVENT",
+   "prize": "콜라겐 PDRN 젤리 미스트+세럼 세트 10명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Df8g9NHEdSF/",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "@raume365_official 팔로우 + 좋아요 + 크리스마스 소원 댓글(친구 2명 태그 @jubi0514·@mychoinki_88)",
+   "keys": [
+    "insta:Df8g9NHEdSF",
+    "title:라움365CHRISTMASFOLLOWEVENT"
+   ]
+  },
+  {
+   "no": 582,
+   "appliedAt": "2026-12-14",
+   "platform": "인스타그램",
+   "title": "[후퍼옵틱] 초성 퀴즈 이벤트",
+   "prize": "투썸플레이스 아메리카노 50명",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgq3nDsvRMI/",
+   "result": "대기",
+   "announcedAt": "2027-01-08",
+   "note": "@huperoptik_korea 팔로우 + 좋아요 + 정답 댓글(프리미엄·독일기술·자외선·나노세라믹 필름)",
+   "keys": [
+    "insta:Dgq3nDsvRMI",
+    "title:후퍼옵틱초성퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 581,
+   "appliedAt": "2026-12-14",
+   "platform": "유튜브",
+   "title": "[NH농협상호금융] NH콕뱅크 X 오상욱 영상 감상평 이벤트",
+   "prize": "투썸플레이스 모바일 금액권 1만원 500명",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=VY6IFvBQ0Ts",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "농협상호금융 구독 유지 + 좋아요 + 영상 감상평 댓글(@[계정 비공개]). 폼 없음 · 커뮤니티 공지",
+   "keys": [
+    "yt:VY6IFvBQ0Ts",
+    "title:NH농협상호금융NH콕뱅크X오상욱영상감상평이벤트"
+   ]
+  },
+  {
+   "no": 580,
+   "appliedAt": "2026-12-14",
+   "platform": "구글폼+인스타그램",
+   "title": "[사이버진로교육센터] 강의명 초성 퀴즈 이벤트",
+   "prize": "컴포즈커피 핫 아메리카노 600명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://forms.gle/X1JEV7Hh7F7SMjYb7",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "정답 '진로의사결정'으로 구글폼 제출 \"응답이 기록되었습니다\" + 인스타 이벤트 게시물(Dg6KmKCztIZ) 좋아요",
+   "keys": [
+    "gform:1FAIpQLScIisgsHO3sm58PfM0y_kZIuxIs-qqfWbW5styFbaO-AFb4ng",
+    "insta:Dg6KmKCztIZ",
+    "title:사이버진로교육센터강의명초성퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 579,
+   "appliedAt": "2026-12-14",
+   "platform": "구글폼",
+   "title": "[한국교통안전공단] 자동차 주행거리 통계 대국민 의견 설문조사",
+   "prize": "네이버페이 포인트 5천원 100명",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://forms.gle/pNj9rxWJKGv9x2Hp7",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "교통안전TV 쇼츠(kkW9eJUKt9k) 확인 후 퀴즈 ②37.8km + 희망 통계 선택 + 주관식 → \"응답이 기록되었습니다\"",
+   "keys": [
+    "gform:1FAIpQLSdC2MxpVigjskfRGYDJH-iuMQombZXOLEFo3luyyHajUh0K5Q",
+    "yt:kkW9eJUKt9k",
+    "title:한국교통안전공단자동차주행거리통계대국민의견설문조사"
+   ]
+  },
+  {
+   "no": 578,
+   "appliedAt": "2026-12-14",
+   "platform": "구글폼",
+   "title": "[한국호야렌즈] 인스타그램 팔로우 이벤트 (아웃백·스타벅스)",
+   "prize": "아웃백 스테이크하우스 10만원권 10명 · 스타벅스 아메리카노 T 100명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://forms.gle/TyKqXcDnCNguUNny7",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@hoyalenskorea 팔로우 후 구글폼 제출 \"응답이 기록되었습니다\" (인스타 ID·성함·연락처)",
+   "keys": [
+    "gform:1FAIpQLSeo82craizMOCtQS21Vx37ewcH2zdgXcuqIfHuTItg6TfPUgw",
+    "title:한국호야렌즈인스타그램팔로우이벤트"
+   ]
+  },
   {
    "no": 577,
    "appliedAt": "2026-12-14",
