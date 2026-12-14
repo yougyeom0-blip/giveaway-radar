@@ -310,6 +310,11 @@ def merge_existing(entries: list[dict], path: Path) -> tuple[list[dict], int, in
             continue
         o = _scrub_entry(raw)
         match = next((index[k] for k in _entry_keys(o) if k in index), None)
+        # 번호가 다르면 다른 응모 건이다. 키가 겹쳐(잘못 복사된 keys 등) 엉뚱한 행에
+        # 흡수되어 사라지는 일을 막는다(#577/#578 사례). 같은 번호의 행이 있으면 그 행을 쓴다.
+        if match is not None and o.get("no") is not None and match.get("no") is not None \
+                and match.get("no") != o.get("no"):
+            match = next((e for e in entries if e.get("no") == o.get("no")), None)
         if match is None:
             entries.append(o)
             for k in _entry_keys(o):
