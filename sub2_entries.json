@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-14T12:10:00+09:00",
+ "generatedAt": "2026-12-14T10:45:00+09:00",
  "today": "2026-12-14",
  "source": "서브폰 2 장부",
- "count": 603,
+ "count": 611,
  "summary": {
   "total": 603,
   "won": 0,
@@ -1399,7 +1399,31 @@
   "insta:DgpApmxIa8i": 1,
   "url:instagram.com/p/DgpApmxIa8i": 1,
   "insta:DgAPd68ydhS": 1,
-  "url:instagram.com/p/DgAPd68ydhS": 1
+  "url:instagram.com/p/DgAPd68ydhS": 1,
+  "url:www.youtube.com/watch?v=W1q_49j9lXc": 604,
+  "title:중앙사회서비스원 걸어서 돌봄속으로 EP.4 전북 완주 댓글 이벤트": 604,
+  "gform:1FAIpQLScGfqzPQ8xwfxJVh8WHMbpwEp-w6HVvPd499t38pf16RKlmow": 604,
+  "url:www.youtube.com/watch?v=f3Gm_f2JxRk": 605,
+  "title:제주개발공사 JPDC가 바꾼 엔딩 ep.4 별주부전 댓글 이벤트": 605,
+  "gform:1FAIpQLSenS18CM_WIn76cthiIqGQfpzJjp2MMl3abPJpv4827DVq8Qg": 605,
+  "url:www.youtube.com/watch?v=GxQlXTCjfAg": 606,
+  "title:인천광역시의회 문화복지위원회 댓글 이벤트": 606,
+  "gform:1FAIpQLSfn35GeujBGo6MG_QqMnqxhhHplhuHbfoz8PpfzgiE2sZrvAQ": 606,
+  "url:www.youtube.com/watch?v=HSFX_P2geEo": 607,
+  "title:인천광역시의회 환경교통위원회 댓글 이벤트": 607,
+  "gform:1FAIpQLSfBtAD-FsUDFuBVIrRMJsAisj3cnTQWTijaFQieVQv3bn7iFw": 607,
+  "url:www.youtube.com/watch?v=-pspJ6oDnqE": 608,
+  "title:고소영 김치토렴국 편 몬트리올 스테이크 시즈닝 구독자 이벤트": 608,
+  "gform:1FAIpQLSc0aFVt0ycdaoTT5GQTSg08Rv0-MS-_eKteFZdrLAr_KYaWJw": 608,
+  "url:www.youtube.com/watch?v=mqsvr0jCR-g": 609,
+  "title:고소영 연말선물 편 고소영 종합선물세트 구독자 이벤트": 609,
+  "gform:1FAIpQLSevzoqAqr-kFDz1B1vm7Sc5Y40eElcn4G0PSOUyG3IK-3HuAA": 609,
+  "url:www.youtube.com/watch?v=a6QtRGieXzs": 610,
+  "title:JTBC골프 라운디 구독자 댓글 이벤트": 610,
+  "gform:1FAIpQLSdpjF0CdcPDzQZy21wSxPlEQJmj4_E6cYqTfvHDmG_MoLDpYA": 610,
+  "url:www.youtube.com/watch?v=Ub71IwMz27M": 611,
+  "title:오홍 구독자 이벤트 Thinkway TAUCHE.F V3 CP": 611,
+  "gform:1FAIpQLSd5-hTN4jQeTL40Qbpd5nfUrevHiA-qaCG1wkcHd-5x-CW5CQ": 611
  },
  "entries": [
   {
@@ -11870,6 +11894,142 @@
    "keys": [
     "insta:DgAPd68ydhS",
     "url:instagram.com/p/DgAPd68ydhS"
+   ]
+  },
+  {
+   "no": 604,
+   "appliedAt": "2026-12-14",
+   "title": "중앙사회서비스원 걸어서 돌봄속으로 EP.4 전북 완주 댓글 이벤트",
+   "prize": "투썸플레이스 떠먹는 스트로베리 초콜릿 생크림+아메리카노 (20명)",
+   "deadline": "2026-12-17",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=W1q_49j9lXc",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "정답 ①먹거리 돌봄+참여 완료 댓글, 구독 인증 캡처 업로드, 구글폼 '응답이 기록되었습니다'",
+   "keys": [
+    "url:www.youtube.com/watch?v=W1q_49j9lXc",
+    "title:중앙사회서비스원 걸어서 돌봄속으로 EP.4 전북 완주 댓글 이벤트",
+    "gform:1FAIpQLScGfqzPQ8xwfxJVh8WHMbpwEp-w6HVvPd499t38pf16RKlmow"
+   ]
+  },
+  {
+   "no": 605,
+   "appliedAt": "2026-12-14",
+   "title": "제주개발공사 JPDC가 바꾼 엔딩 ep.4 별주부전 댓글 이벤트",
+   "prize": "네이버페이 포인트 1만원권 (10명)",
+   "deadline": "2026-12-16",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=f3Gm_f2JxRk",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "정답 '제주플로깅'+감상평 댓글, 구독·좋아요·댓글 화면 캡처 업로드, 구글폼 제출",
+   "keys": [
+    "url:www.youtube.com/watch?v=f3Gm_f2JxRk",
+    "title:제주개발공사 JPDC가 바꾼 엔딩 ep.4 별주부전 댓글 이벤트",
+    "gform:1FAIpQLSenS18CM_WIn76cthiIqGQfpzJjp2MMl3abPJpv4827DVq8Qg"
+   ]
+  },
+  {
+   "no": 606,
+   "appliedAt": "2026-12-14",
+   "title": "인천광역시의회 문화복지위원회 댓글 이벤트 (우리는 어떤 도시에서 살고 싶을까요)",
+   "prize": "네이버페이 1만원(3명)·메가커피 아메리카노(20명)",
+   "deadline": "2026-12-21",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=GxQlXTCjfAg",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "정답 '웃음' 댓글, 구독·좋아요 후 구글폼 제출",
+   "keys": [
+    "url:www.youtube.com/watch?v=GxQlXTCjfAg",
+    "title:인천광역시의회 문화복지위원회 댓글 이벤트",
+    "gform:1FAIpQLSfn35GeujBGo6MG_QqMnqxhhHplhuHbfoz8PpfzgiE2sZrvAQ"
+   ]
+  },
+  {
+   "no": 607,
+   "appliedAt": "2026-12-14",
+   "title": "인천광역시의회 환경교통위원회 댓글 이벤트 (더 빠른 도시와 더 푸른 도시)",
+   "prize": "배달의민족 1만원(3명)·메가커피 아메리카노(20명)",
+   "deadline": "2026-12-21",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=HSFX_P2geEo",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "정답 '내일' 댓글, 구글폼 제출",
+   "keys": [
+    "url:www.youtube.com/watch?v=HSFX_P2geEo",
+    "title:인천광역시의회 환경교통위원회 댓글 이벤트",
+    "gform:1FAIpQLSfBtAD-FsUDFuBVIrRMJsAisj3cnTQWTijaFQieVQv3bn7iFw"
+   ]
+  },
+  {
+   "no": 608,
+   "appliedAt": "2026-12-14",
+   "title": "고소영 김치토렴국 편 몬트리올 스테이크 시즈닝 구독자 이벤트",
+   "prize": "몬트리올 스테이크 시즈닝 (30명)",
+   "deadline": "2026-12-17",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=-pspJ6oDnqE",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "댓글+구독·좋아요 인증 캡처 업로드, 구글폼 제출(배송지)",
+   "keys": [
+    "url:www.youtube.com/watch?v=-pspJ6oDnqE",
+    "title:고소영 김치토렴국 편 몬트리올 스테이크 시즈닝 구독자 이벤트",
+    "gform:1FAIpQLSc0aFVt0ycdaoTT5GQTSg08Rv0-MS-_eKteFZdrLAr_KYaWJw"
+   ]
+  },
+  {
+   "no": 609,
+   "appliedAt": "2026-12-14",
+   "title": "고소영 연말선물 편 고소영 종합선물세트 구독자 이벤트",
+   "prize": "고소영 종합선물세트 (5명)",
+   "deadline": "2026-12-20",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=mqsvr0jCR-g",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "댓글+구독 인증 캡처 업로드, 구글폼 제출(배송지)",
+   "keys": [
+    "url:www.youtube.com/watch?v=mqsvr0jCR-g",
+    "title:고소영 연말선물 편 고소영 종합선물세트 구독자 이벤트",
+    "gform:1FAIpQLSevzoqAqr-kFDz1B1vm7Sc5Y40eElcn4G0PSOUyG3IK-3HuAA"
+   ]
+  },
+  {
+   "no": 610,
+   "appliedAt": "2026-12-14",
+   "title": "JTBC골프 라운디 구독자 댓글 이벤트 (정찬민 프로와 라이 대결)",
+   "prize": "휴버 시그니처 필드에디션 (10명, 12만원 상당)",
+   "deadline": "2026-12-18",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=a6QtRGieXzs",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "응원 댓글+구글폼 제출(골프장갑 남성용 왼손 24호)",
+   "keys": [
+    "url:www.youtube.com/watch?v=a6QtRGieXzs",
+    "title:JTBC골프 라운디 구독자 댓글 이벤트",
+    "gform:1FAIpQLSdpjF0CdcPDzQZy21wSxPlEQJmj4_E6cYqTfvHDmG_MoLDpYA"
+   ]
+  },
+  {
+   "no": 611,
+   "appliedAt": "2026-12-14",
+   "title": "오홍 구독자 이벤트 Thinkway TAUCHE.F V3 CP",
+   "prize": "씽크웨이 TAUCHE.F V3 CP 키보드 (1명)",
+   "deadline": "2026-12-19",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=Ub71IwMz27M",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "댓글+구글폼 제출, 당첨 시 택배 착불",
+   "keys": [
+    "url:www.youtube.com/watch?v=Ub71IwMz27M",
+    "title:오홍 구독자 이벤트 Thinkway TAUCHE.F V3 CP",
+    "gform:1FAIpQLSd5-hTN4jQeTL40Qbpd5nfUrevHiA-qaCG1wkcHd-5x-CW5CQ"
    ]
   }
  ]
