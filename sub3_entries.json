@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-14T09:25:00+09:00",
+ "generatedAt": "2026-12-14T09:55:00+09:00",
  "today": "2026-12-14",
  "source": "서브폰 3 장부",
- "count": 231,
+ "count": 232,
  "summary": {
-  "total": 231,
+  "total": 232,
   "won": 0,
   "lost": 3,
-  "wait": 228,
+  "wait": 229,
   "withAnnounce": 129,
   "announcePassed": 14
  },
@@ -779,6 +779,10 @@
   "insta:Dge1efwEZnf": {
    "result": "대기",
    "announcedAt": "2026-12-23"
+  },
+  "gform:1FAIpQLSfsvNnUa6wonWw_pUb7aJfhUf60b39zyPan2XNpqYnu9-dhIg": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -4701,6 +4705,24 @@
     "title:countdownbusan2027카운트다운부산"
    ],
    "no": 232
+  },
+  {
+   "appliedAt": "2026-12-14",
+   "platform": "구글폼",
+   "title": "내가 추천하는 AI디지털배움터 콘텐츠",
+   "host": "한국지능정보사회진흥원 (AI디지털배움터)",
+   "prize": "네이버페이 포인트 3만원 · 올리브영 모바일 상품권 1만원 · 컬쳐랜드 5천원 · 다이소 2천원 (37명 추첨)",
+   "deadline": "2026-12-14",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfsvNnUa6wonWw_pUb7aJfhUf60b39zyPan2XNpqYnu9-dhIg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "소통24 공고(modu.go.kr)에서 구글폼 링크 확인해 제출. 디지털배움터 교육자료실 목록에서 '[숏폼] AI화면 구성 알아보기'를 추천 콘텐츠로 적고 추천 이유 작성, 성별 남성·연령대 30대. 제출 후 '응답이 기록되었습니다' 확인",
+   "keys": [
+    "gform:1FAIpQLSfsvNnUa6wonWw_pUb7aJfhUf60b39zyPan2XNpqYnu9-dhIg",
+    "title:내가 추천하는 AI디지털배움터 콘텐츠"
+   ],
+   "no": 233
   }
  ]
 }
