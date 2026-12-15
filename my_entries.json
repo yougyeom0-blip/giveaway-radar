@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 712,
+ "count": 718,
  "summary": {
-  "total": 712,
+  "total": 718,
   "won": 1,
   "lost": 18,
-  "wait": 693,
+  "wait": 699,
   "withAnnounce": 255,
   "announcePassed": 27
  },
@@ -3019,6 +3019,50 @@
    "announcedAt": ""
   },
   "title:달쑤산타의연말대주접이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgAPd68ydhS": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:데이투데이투여행지댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgwTIhNz7Ly": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:코오롱헬스케어연말선물댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:Dgrn8SxIcdN": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:꾸브라꼬핫소금꾸브가장잘어울리는순간": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:LG헬로비전헬로트리크리스마스소원이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:Dgd5iz-ClCa": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:쿡에버2026연말결산올해의요리이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgwrMnrEZr_": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:프렐린올해수고한나에게한마디이벤트": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -15438,6 +15482,108 @@
     "title:달쑤산타의연말대주접이벤트"
    ],
    "no": 729,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[데이투] 데이투 여행지 댓글 이벤트",
+   "prize": "데이투 숙박 할인쿠폰 30만원(1명)·10만원(5명) 등",
+   "deadline": "2026-12-31",
+   "url": "https://www.instagram.com/p/DgAPd68ydhS/",
+   "note": "@dayto_trip 신규 팔로우 + 좋아요(416→417) + 가고 싶은 여행지 댓글 게시(@yougyeom0). 태그는 선택이라 달지 않음. 댓글 872→873 확인",
+   "keys": [
+    "insta:DgAPd68ydhS",
+    "title:데이투데이투여행지댓글이벤트"
+   ],
+   "no": 730,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "코오롱 헬스케어 연말 선물 댓글 이벤트",
+   "prize": "코오롱 건강식품(퍼펙트 파워젤 등) 10명",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/DgwTIhNz7Ly/",
+   "note": "@kolonhealthcare 신규 팔로우 + 받고 싶은 제품 댓글 게시(@yougyeom0). 댓글 491→492 확인",
+   "keys": [
+    "insta:DgwTIhNz7Ly",
+    "title:코오롱헬스케어연말선물댓글이벤트"
+   ],
+   "no": 731,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "꾸브라꼬 핫소금꾸브 가장 잘 어울리는 순간",
+   "prize": "핫소금꾸브 10명",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/Dgrn8SxIcdN/",
+   "note": "@kkubeu_home 신규 팔로우 + ④번(스트레스·매콤) 선택 댓글 + 후기가능 표기(@yougyeom0). 댓글 493→494 확인",
+   "keys": [
+    "insta:Dgrn8SxIcdN",
+    "title:꾸브라꼬핫소금꾸브가장잘어울리는순간"
+   ],
+   "no": 732,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "LG헬로비전 헬로트리 크리스마스 소원 이벤트",
+   "prize": "다이소 상품권 5천원권 200명",
+   "deadline": "2026-12-18",
+   "url": "https://www.instagram.com/p/Dgy9Ho9JQo6/",
+   "note": "@lghellovision_official 기존 팔로잉 상태 + 소원 댓글 게시(@yougyeom0). 댓글 1679→1680 확인",
+   "keys": [
+    "insta:Dgy9Ho9JQo6",
+    "title:LG헬로비전헬로트리크리스마스소원이벤트"
+   ],
+   "no": 733,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "쿡에버 2026 연말 결산 올해의 요리 이벤트",
+   "prize": "쿡에버몰 10만 포인트 5명",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/Dgd5iz-ClCa/",
+   "note": "@cookever_official 신규 팔로우 + 배추 해물전 댓글 게시(@yougyeom0). 친구 태그는 선택(당첨확률 UP)이라 달지 않음. 댓글 731→732 확인",
+   "keys": [
+    "insta:Dgd5iz-ClCa",
+    "title:쿡에버2026연말결산올해의요리이벤트"
+   ],
+   "no": 734,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "프렐린 올해 수고한 나에게 한마디 이벤트",
+   "prize": "CGV 영화 관람권 7명",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/DgwrMnrEZr_/",
+   "note": "@prelin_official 신규 팔로우 + 좋아요(1899→1900) + 올해의 나에게 한마디 댓글 게시(@yougyeom0). 댓글 856→857, 내 댓글 지금 표시 확인",
+   "keys": [
+    "insta:DgwrMnrEZr_",
+    "title:프렐린올해수고한나에게한마디이벤트"
+   ],
+   "no": 735,
    "appliedAt": "2026-12-15",
    "deadlineTime": "",
    "result": "대기",
