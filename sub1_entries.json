@@ -2,9 +2,9 @@
  "generatedAt": "2026-12-15T10:00:00+09:00",
  "today": "2026-12-15",
  "source": "서브폰 1 장부 441",
- "count": 500,
+ "count": 503,
  "summary": {
-  "total": 500,
+  "total": 503,
   "won": 0,
   "lost": 0,
   "wait": 492,
@@ -867,7 +867,13 @@
   "insta:DgggmbaHwRc": 501,
   "url:instagram.com/p/DgggmbaHwRc": 501,
   "insta:DgzI7D-HT6Y": 502,
-  "url:instagram.com/p/DgzI7D-HT6Y": 502
+  "url:instagram.com/p/DgzI7D-HT6Y": 502,
+  "insta:Dgb74hUFCdY": 503,
+  "url:instagram.com/p/Dgb74hUFCdY": 503,
+  "insta:DgtPc2lHnWC": 504,
+  "url:instagram.com/p/DgtPc2lHnWC": 504,
+  "insta:Dg6OSUrjTfc": 505,
+  "url:instagram.com/p/Dg6OSUrjTfc": 505
  },
  "entries": [
   {
@@ -9203,6 +9209,60 @@
    "result": "대기",
    "announcedAt": "",
    "no": 502
+  },
+  {
+   "platform": "인스타그램",
+   "title": "핫딜헌터 팔로우 이벤트 — 메가커피 아메리카노 5명",
+   "prize": "메가커피 아메리카노 R 5명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgb74hUFCdY/",
+   "note": "@jamesgyeom 좋아요+댓글('참여완료') 완료. @topload.fun·@tcgdropkr_ 팔로우와 구글폼 제출은 미완 · 발표 12-16 개별 DM",
+   "keys": [
+    "insta:Dgb74hUFCdY",
+    "url:instagram.com/p/Dgb74hUFCdY"
+   ],
+   "announce": "2026-12-16",
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "announcedAt": "",
+   "no": 503
+  },
+  {
+   "platform": "인스타그램",
+   "title": "2026 내가 뽑은 정책소통 K 4분기 국민심사 이벤트",
+   "prize": "갤럭시 워치9·버즈4 프로·아이스 아메리카노 700~1,000명",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgtPc2lHnWC/",
+   "note": "@jamesgyeom 좋아요+댓글 완료. 정책소통k.com 국민심사 투표는 미실시(자동 응모 조건) · 발표 12-29",
+   "keys": [
+    "insta:DgtPc2lHnWC",
+    "url:instagram.com/p/DgtPc2lHnWC"
+   ],
+   "announce": "2026-12-29",
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "announcedAt": "",
+   "no": 504
+  },
+  {
+   "platform": "인스타그램",
+   "title": "kt M모바일 크리스마스 팔로우 이벤트 (네이버페이 5,000원 500명)",
+   "prize": "네이버페이 5,000원권 500명",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dg6OSUrjTfc/",
+   "note": "@jamesgyeom 신규팔로우+좋아요+댓글 완료. 프로필 링크 네이버폼 제출은 미완 · 발표 12-24",
+   "keys": [
+    "insta:Dg6OSUrjTfc",
+    "url:instagram.com/p/Dg6OSUrjTfc"
+   ],
+   "announce": "2026-12-24",
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "announcedAt": "",
+   "no": 505
   }
  ]
 }
