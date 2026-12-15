@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T09:26:19+09:00",
+ "generatedAt": "2026-12-15T10:00:00+09:00",
  "today": "2026-12-15",
  "source": "서브폰 1 장부 441",
- "count": 508,
+ "count": 514,
  "summary": {
-  "total": 508,
+  "total": 514,
   "won": 0,
   "lost": 0,
   "wait": 508,
@@ -52,7 +52,7 @@
   "naverform:J6X1JvxcA6": 20,
   "title:2026 한국문화예술교육진흥원 대표 홈페이지 만족도 조사": 20,
   "url:naver.me/xhPp6ZQZ": 21,
-  "naverform:1I1QjQVzdER": 21,
+  "naverform:1I1QjQVzdER": 515,
   "title:올 겨울, 나에게 필요한 부산처방은 이벤트": 21,
   "gshort:tmCb3DMSrXKHJNev7": 22,
   "title:2026 질병관리청 소통 만족도 조사": 22,
@@ -875,7 +875,13 @@
   "insta:Dg6OSUrjTfc": 505,
   "url:instagram.com/p/Dg6OSUrjTfc": 505,
   "insta:DgoMy3qExoA": 506,
-  "url:instagram.com/p/DgoMy3qExoA": 506
+  "url:instagram.com/p/DgoMy3qExoA": 506,
+  "insta:DgXrZjMD72g": 511,
+  "insta:DfyHy3sD28Y": 512,
+  "insta:DgeNX7DE8xb": 513,
+  "insta:DgY4-hxhzje": 514,
+  "insta:DgbRVgEn6Tc": 515,
+  "insta:DgtQC4cBfg3": 516
  },
  "entries": [
   {
@@ -9352,6 +9358,103 @@
     "title:충북나드리C투어버스노선은퀴즈이벤트"
    ],
    "no": 510
+  },
+  {
+   "platform": "인스타그램",
+   "title": "2027학년도 신·편입생 신설학과 Quiz 이벤트 (부산디지털대학교)",
+   "prize": "스타벅스 기프티콘 (100명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgXrZjMD72g/",
+   "announcedAt": "2026-12-18",
+   "note": "@jamesgyeom 팔로우·좋아요·댓글 + 네이버폼(2XlzbbJ9w2w) 제출 완료. 정답 AI실무활용학과, 팔로잉/좋아요 캡처(jpg) 첨부.",
+   "keys": [
+    "insta:DgXrZjMD72g"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 511
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[연구개발특구진흥재단] 옥외광고 만족도 조사 이벤트",
+   "prize": "네이버페이 2,000원권 (100명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DfyHy3sD28Y/",
+   "announcedAt": "",
+   "note": "기존 팔로잉·좋아요·댓글 + 구글폼(forms.gle/gkaAcooeKdtPqNga7) 4페이지 제출 완료(성별·연령·직업·지역·만족도·개인정보 동의).",
+   "keys": [
+    "insta:DfyHy3sD28Y"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 512
+  },
+  {
+   "platform": "인스타그램",
+   "title": "부산 중구 겨울빛, 찰칵! 포토스팟 투표",
+   "prize": "네이버페이·올리브영·치킨 쿠폰 랜덤 (130명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgeNX7DE8xb/",
+   "announcedAt": "2026-12-17",
+   "note": "@jamesgyeom 팔로우·좋아요·댓글. 1번 메인트리 선택 이유 댓글 작성.",
+   "keys": [
+    "insta:DgeNX7DE8xb"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 513
+  },
+  {
+   "platform": "인스타그램",
+   "title": "코레일유통 X 로지스 통합 100일 축하 댓글 이벤트",
+   "prize": "스토리웨이플러스 포인트 총 500만P (221명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgY4-hxhzje/",
+   "announcedAt": "",
+   "note": "@jamesgyeom 팔로우·좋아요·댓글. 프로필 링크의 네이버폼은 미제출(댓글만).",
+   "keys": [
+    "insta:DgY4-hxhzje"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 514
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[비짓부산] Warm Up in Busan - 부산 온기 꾸러미",
+   "prize": "부산 온기 꾸러미 (150명)",
+   "deadline": "2027-01-04",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgbRVgEn6Tc/",
+   "announcedAt": "2027-01-07",
+   "note": "@jamesgyeom 팔로우·좋아요·댓글. 네이버폼(1I1QjQVzdER)은 '이미 참여한 설문'으로 확인됨(중복 방지).",
+   "keys": [
+    "insta:DgbRVgEn6Tc",
+    "naverform:1I1QjQVzdER"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 515
+  },
+  {
+   "platform": "인스타그램",
+   "title": "한국저작권위원회 저작권 뉴스레터 신규 구독 이벤트",
+   "prize": "치킨·베스킨라빈스·네이버상품권 5천원 등 (150명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgtQC4cBfg3",
+   "announcedAt": "2026-12-16",
+   "note": "팔로우·좋아요·댓글만 완료. 스티비 구독폼(331543)은 reCAPTCHA '로봇이 아닙니다' 차단으로 구독 미완.",
+   "keys": [
+    "insta:DgtQC4cBfg3"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 516
   }
  ]
 }
