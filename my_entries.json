@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T17:18:22+09:00",
+ "generatedAt": "2026-12-15T17:45:11+09:00",
  "today": "2026-12-15",
  "source": "경품응모_장부.csv",
  "private": false,
@@ -7,9 +7,9 @@
  "count": 763,
  "summary": {
   "total": 763,
-  "won": 1,
+  "won": 2,
   "lost": 18,
-  "wait": 744,
+  "wait": 743,
   "withAnnounce": 267,
   "announcePassed": 27
  },
@@ -1767,15 +1767,15 @@
    "announcedAt": "2026-12-22"
   },
   "insta:DgrqaJqkmLe": {
-   "result": "대기",
+   "result": "당첨",
    "announcedAt": "2026-12-15"
   },
   "url:instagram.com/p/DgrqaJqkmLe": {
-   "result": "대기",
+   "result": "당첨",
    "announcedAt": "2026-12-15"
   },
   "title:자담치킨자담이인형키링2행시": {
-   "result": "대기",
+   "result": "당첨",
    "announcedAt": "2026-12-15"
   },
   "insta:Dgqxh9-IOEC": {
@@ -9087,9 +9087,9 @@
    "deadline": "2026-12-14",
    "deadlineTime": "",
    "url": "https://www.instagram.com/p/DgrqaJqkmLe/",
-   "result": "대기",
+   "result": "당첨",
    "announcedAt": "2026-12-15",
-   "note": "팔로우+좋아요+필수 해시태그 포함 2행시 댓글 게시 확인",
+   "note": "12/15 인스타 DM 당첨 통보(자담이 인형 키링) · 12/15 배송정보 구글폼 제출 완료(마감 12/20 자정) · 자담치킨 jadamchicken_official DM 회신 완료",
    "keys": [
     "insta:DgrqaJqkmLe",
     "url:instagram.com/p/DgrqaJqkmLe",
