@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-15T13:58+09:00",
+ "generatedAt": "2026-12-15T06:45:00+00:00",
  "today": "2026-12-15",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 734,
+ "count": 744,
  "summary": {
-  "total": 718,
+  "total": 744,
   "won": 1,
   "lost": 18,
-  "wait": 699,
+  "wait": 725,
   "withAnnounce": 255,
   "announcePassed": 27
  },
@@ -3191,6 +3191,86 @@
    "announcedAt": ""
   },
   "title:아트캠페인에코매거진ecoquiz1112월": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:mlyHctkDum8": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:현대글로비스주재원G로그인도아난타푸르편": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:HTxCbMaB0Gw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:금융감독원금융위키EP3퇴직연금": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:b88rDdvC978": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:배민외식업광장배민쪽집게Ep5": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:fvwiiGDGE7g": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:현대백화점그룹현대인의ESGEP10": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:aNkwURG6Cvo": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:한성자동차MercedesBenzOwnerVlogEP4": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:W6xLem1886U": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:세종사이버대학교12월산업체위탁전형퀴즈": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:h9qDtawXeVA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:아르뫼김치김장첫입댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:e6W2CqXWRkw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:IBK기업은행은센이의과몰입퀴즈EP11": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:z_JRmDHoP3s": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:생보사SOS고민말하자시즌2EP21": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:c99fREj3BW0": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:뷰라TV목요일이사기념쿠션비교": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -15985,6 +16065,176 @@
     "title:아트캠페인에코매거진ecoquiz1112월"
    ],
    "no": 751,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "현대글로비스 주재원 G로그 인도 아난타푸르 편",
+   "prize": "CU 모바일상품권 1만원권 (10명)",
+   "deadline": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=mlyHctkDum8",
+   "note": "구독 유지 확인 + 좋아요 488→489 + 인도살이 필수템·이유 댓글 게시(@jangbagunirob 0초 전 확인). 태그 없음",
+   "keys": [
+    "yt:mlyHctkDum8",
+    "title:현대글로비스주재원G로그인도아난타푸르편"
+   ],
+   "no": 752,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "금융감독원 금융위키 EP.3 퇴직연금",
+   "prize": "메가MGC커피 아메리카노 (25명)",
+   "deadline": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=HTxCbMaB0Gw",
+   "note": "구독 유지 + 좋아요 532→533 + 퇴직연금 궁금증 댓글(IRP 이전·디폴트옵션) 게시 0초 전 확인",
+   "keys": [
+    "yt:HTxCbMaB0Gw",
+    "title:금융감독원금융위키EP3퇴직연금"
+   ],
+   "no": 753,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "배민외식업광장 배민쪽집게 Ep.5 온라인 입점·반려 사유",
+   "prize": "커피 기프티콘 1만원권 (10명)",
+   "deadline": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=b88rDdvC978",
+   "note": "구독 유지 + 좋아요 1142→1143 + 시청소감 댓글 게시(@jangbagunirob 0초 전 확인)",
+   "keys": [
+    "yt:b88rDdvC978",
+    "title:배민외식업광장배민쪽집게Ep5"
+   ],
+   "no": 754,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "현대백화점그룹 현대인의 ESG EP.10 ESG 평가",
+   "prize": "H.Point 1만 포인트 (10명)",
+   "deadline": "2026-12-16",
+   "url": "https://www.youtube.com/watch?v=fvwiiGDGE7g",
+   "note": "구독 유지 + 좋아요 141→142 + \"ESG 평가위원이 된다면\" 댓글 게시 0초 전 확인",
+   "keys": [
+    "yt:fvwiiGDGE7g",
+    "title:현대백화점그룹현대인의ESGEP10"
+   ],
+   "no": 755,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "한성자동차 Mercedes-Benz Owner Vlog EP.4 노승희 프로",
+   "prize": "메가MGC커피 5,000원권 (10명)",
+   "deadline": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=aNkwURG6Cvo",
+   "note": "구독 유지 + 좋아요 467→468 + 응원 댓글 게시(1초 전 확인)",
+   "keys": [
+    "yt:aNkwURG6Cvo",
+    "title:한성자동차MercedesBenzOwnerVlogEP4"
+   ],
+   "no": 756,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "세종사이버대학교 12월 산업체위탁전형 퀴즈 이벤트",
+   "prize": "추첨 선물 (레이더 표기 10명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=W6xLem1886U",
+   "note": "구독 유지 + 좋아요 738→739 + 정답 ② 댓글 게시 0초 전 확인",
+   "keys": [
+    "yt:W6xLem1886U",
+    "title:세종사이버대학교12월산업체위탁전형퀴즈"
+   ],
+   "no": 757,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "아르뫼김치 김장 첫입 댓글 이벤트",
+   "prize": "아르뫼 맛김치 300g (3명)",
+   "deadline": "2026-12-21",
+   "url": "https://www.youtube.com/shorts/h9qDtawXeVA",
+   "note": "좋아요 17→18 + 김장 첫입 함께 먹고 싶은 사람 댓글 게시 0초 전 확인(구독·좋아요는 자유 조건)",
+   "keys": [
+    "yt:h9qDtawXeVA",
+    "title:아르뫼김치김장첫입댓글이벤트"
+   ],
+   "no": 758,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "IBK기업은행 은센이의 과몰입 퀴즈 EP.11",
+   "prize": "메가MGC커피 달콤한 하루 세트 (3명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/shorts/e6W2CqXWRkw",
+   "note": "구독 유지 + 좋아요 138→139 + 선택 B와 이유 댓글 게시 0초 전 확인",
+   "keys": [
+    "yt:e6W2CqXWRkw",
+    "title:IBK기업은행은센이의과몰입퀴즈EP11"
+   ],
+   "no": 759,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "생보사 SOS 고민말하자 시즌2 EP.2-1 댓글 이벤트3",
+   "prize": "치킨+콜라 기프티콘 (5명)",
+   "deadline": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=z_JRmDHoP3s",
+   "note": "구독 유지 + 좋아요 144→145 + 퇴사 유발자·이유 댓글 게시 0초 전 확인(고정댓글 참여조건 충족)",
+   "keys": [
+    "yt:z_JRmDHoP3s",
+    "title:생보사SOS고민말하자시즌2EP21"
+   ],
+   "no": 760,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "뷰라TV 목요일 이사 기념 쿠션 비교 댓글 이벤트",
+   "prize": "올리브영 인기 스킨케어 (2명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=c99fREj3BW0",
+   "note": "구독 유지 + 좋아요 227→228 + 쿠션 선택 기준·이사 응원 댓글 게시 0초 전 확인",
+   "keys": [
+    "yt:c99fREj3BW0",
+    "title:뷰라TV목요일이사기념쿠션비교"
+   ],
+   "no": 761,
    "appliedAt": "2026-12-15",
    "deadlineTime": "",
    "result": "대기",
