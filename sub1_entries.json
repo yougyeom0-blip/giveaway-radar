@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-15T10:00:00+09:00",
+ "generatedAt": "2026-12-15T21:09:53+09:00",
  "today": "2026-12-15",
  "source": "서브폰 1 장부 441",
- "count": 554,
+ "count": 558,
  "summary": {
-  "total": 554,
+  "total": 558,
   "won": 0,
   "lost": 0,
-  "wait": 546,
-  "withAnnounce": 300,
+  "wait": 558,
+  "withAnnounce": 305,
   "announcePassed": 27
  },
  "byKey": {
@@ -910,7 +910,15 @@
   "insta:DgwlDQCzCCl": 546,
   "insta:Dgi8Xd1kjl4": 547,
   "gform:1FAIpQLSd5q2lZMHs0dUI_o7hBYrObC9GssxSvyCvvV5OCrUm1_MSbOQ": 547,
-  "url:instagram.com/reels/Dgex2Hxvpw6/": 548
+  "url:instagram.com/reels/Dgex2Hxvpw6/": 548,
+  "url:form.naver.com/response/ArILiRI0LeS": 557,
+  "title:2026. 자원봉사 SNS 활성화 이벤트 5차 (2026년 올해의 자원봉사 투표)": 557,
+  "url:form.naver.com/response/5N7fcyHhSeL": 558,
+  "title:유튜브 전남광주교육2TV 채널 만족도 조사 참여 이벤트": 558,
+  "url:form.naver.com/response/AZD56H6v5ni": 559,
+  "title:[가톨릭 POLL] 연말, 누구에게 따뜻한 마음을 전하고 싶으신가요?": 559,
+  "url:docs.google.com/forms/d/e/1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw/viewform": 560,
+  "title:대한어머니회중앙회 계란 공급·안전관리·가격 인식조사 설문 이벤트": 560
  },
  "entries": [
   {
@@ -10150,6 +10158,70 @@
    "appliedAt": "2026-12-15",
    "result": "대기",
    "no": 556
+  },
+  {
+   "platform": "네이버폼",
+   "title": "2026. 자원봉사 SNS 활성화 이벤트 5차 (2026년 올해의 자원봉사 투표)",
+   "prize": "치킨 · 10명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/ArILiRI0LeS",
+   "announcedAt": "",
+   "note": "본인 정보·후보 투표·동의 제출 완료",
+   "keys": [
+    "url:form.naver.com/response/ArILiRI0LeS"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 557
+  },
+  {
+   "platform": "네이버폼",
+   "title": "유튜브 전남광주교육2TV 채널 만족도 조사 참여 이벤트",
+   "prize": "메가커피 5,000원 교환권 · 10명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/5N7fcyHhSeL",
+   "announcedAt": "2026-12-17",
+   "note": "15문항 만족도 조사 작성·제출 완료",
+   "keys": [
+    "url:form.naver.com/response/5N7fcyHhSeL"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 558
+  },
+  {
+   "platform": "네이버폼",
+   "title": "[가톨릭 POLL] 연말, 누구에게 따뜻한 마음을 전하고 싶으신가요?",
+   "prize": "커피 쿠폰(추첨)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/AZD56H6v5ni",
+   "announcedAt": "",
+   "note": "8문항 투표·연락처·동의 제출 완료",
+   "keys": [
+    "url:form.naver.com/response/AZD56H6v5ni"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 559
+  },
+  {
+   "platform": "구글폼",
+   "title": "대한어머니회중앙회 계란 공급·안전관리·가격 인식조사 설문 이벤트",
+   "prize": "3,000원 기프티콘 · 1,000명(선착순 800+추첨 200)",
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw/viewform",
+   "announcedAt": "",
+   "note": "32문항 전 페이지 제출 완료(당첨·발송 12/29 예정)",
+   "keys": [
+    "url:docs.google.com/forms/d/e/1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw/viewform"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 560
   }
  ]
 }
