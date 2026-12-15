@@ -2,9 +2,9 @@
  "generatedAt": "2026-12-15T10:00:00+09:00",
  "today": "2026-12-15",
  "source": "서브폰 1 장부 441",
- "count": 564,
+ "count": 565,
  "summary": {
-  "total": 564,
+  "total": 565,
   "won": 0,
   "lost": 0,
   "wait": 559,
@@ -925,7 +925,8 @@
   "insta:Dg6-c7etiEo": 563,
   "insta:Dg8zGBtouni": 564,
   "insta:DgoNB5Fk72n": 565,
-  "insta:Dg7G9DWo57b": 566
+  "insta:Dg7G9DWo57b": 566,
+  "insta:Dg87sLaD130": 567
  },
  "entries": [
   {
@@ -10325,6 +10326,22 @@
    "appliedAt": "2026-12-15",
    "result": "대기",
    "no": 566
+  },
+  {
+   "platform": "인스타그램",
+   "title": "부산테크노파크 BEIS 연구장비 댓글 이벤트",
+   "prize": "네이버페이 5천원권 100명",
+   "deadline": "2026-12-28",
+   "deadlineTime": "23:59",
+   "url": "https://www.instagram.com/p/Dg87sLaD130/",
+   "announcedAt": "2026-12-31",
+   "note": "@btp_hi 팔로우·좋아요·댓글([내 업무] 소재 인장 강도 시험 / [찾은 장비] 만능재료시험기(UTM) / [보유 기관] 부산테크노파크) 완료",
+   "keys": [
+    "insta:Dg87sLaD130"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 567
   }
  ]
 }
