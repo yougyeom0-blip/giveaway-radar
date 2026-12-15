@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-15T05:40:00+00:00",
+ "generatedAt": "2026-12-15T05:55:00+00:00",
  "today": "2026-12-15",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 711,
+ "count": 712,
  "summary": {
-  "total": 711,
+  "total": 712,
   "won": 1,
   "lost": 18,
-  "wait": 692,
+  "wait": 693,
   "withAnnounce": 255,
   "announcePassed": 27
  },
@@ -3011,6 +3011,14 @@
    "announcedAt": ""
   },
   "title:DB손해보험겨울힐링초성퀴즈": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgcL38YE88a": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:달쑤산타의연말대주접이벤트": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -15413,6 +15421,23 @@
     "title:DB손해보험겨울힐링초성퀴즈"
    ],
    "no": 728,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "달쑤 산타의 연말 대주접 이벤트",
+   "prize": "커피 기프티콘 (15명)",
+   "deadline": "2026-12-29",
+   "url": "https://www.instagram.com/p/DgcL38YE88a/",
+   "note": "@dodalssu 신규 팔로우 + 좋아요(563→564) + 커피 한 잔 받아야 하는 어이없는 이유 댓글 게시(@yougyeom0, 689→690 확인). 태그 없음",
+   "keys": [
+    "insta:DgcL38YE88a",
+    "title:달쑤산타의연말대주접이벤트"
+   ],
+   "no": 729,
    "appliedAt": "2026-12-15",
    "deadlineTime": "",
    "result": "대기",
