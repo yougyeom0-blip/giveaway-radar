@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-15T18:16:24+09:00",
- "today": "2026-12-15",
+ "generatedAt": "2026-12-16T08:11:15+09:00",
+ "today": "2026-12-16",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
@@ -11,7 +11,7 @@
   "lost": 18,
   "wait": 743,
   "withAnnounce": 267,
-  "announcePassed": 27
+  "announcePassed": 40
  },
  "byKey": {
   "insta:Dgy68mzRggh": {
