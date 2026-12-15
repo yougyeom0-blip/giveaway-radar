@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-15T06:30:00+00:00",
+ "generatedAt": "2026-12-15T05:40:00+00:00",
  "today": "2026-12-15",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 703,
+ "count": 711,
  "summary": {
-  "total": 703,
+  "total": 711,
   "won": 1,
   "lost": 18,
-  "wait": 684,
+  "wait": 692,
   "withAnnounce": 255,
   "announcePassed": 27
  },
@@ -2947,6 +2947,70 @@
    "announcedAt": ""
   },
   "title:ai캠퍼스이벤트프로그래머스와역량키우기": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSdiiirqDN6pZWzR1GgYs45-ZAZhrHs_MBltV1nOJLurQgsi6Q": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026년부동산빅데이터플랫폼이용자만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DguNRVziB8b": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:기상청퀴즈이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:Dgy2cANNzfv": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:자유기업원초성퀴즈이벤트6회차": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:Dgww9GiR925": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:셀트리온트리의세포들한랭이뇨퀴즈이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgpM4dRymJ8": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:HEYXI크리스마스소원을들어줘EVENT": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgoJRBsh-GA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:조선미녀시딩키트연말이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DguIL41BP2l": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:유니스터디으른이의크리스마스이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgZguP6D6KG": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:DB손해보험겨울힐링초성퀴즈": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -15213,6 +15277,142 @@
     "title:AI캠퍼스이벤트프로그래머스와역량양키우기"
    ],
    "no": 720,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026년 부동산 빅데이터 플랫폼 이용자 만족도 조사",
+   "prize": "더 그란 핸드 타월 2P 기프트 세트 (10명)",
+   "deadline": "2026-12-18",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdiiirqDN6pZWzR1GgYs45-ZAZhrHs_MBltV1nOJLurQgsi6Q/viewform",
+   "note": "만족도 설문 1차(인적사항·이용행태) + 리커트 4점 6문항 + 성함·연락처 → \"응답이 기록되었습니다\" 확인",
+   "keys": [
+    "gform:1FAIpQLSdiiirqDN6pZWzR1GgYs45-ZAZhrHs_MBltV1nOJLurQgsi6Q",
+    "title:2026년부동산빅데이터플랫폼이용자만족도조사"
+   ],
+   "no": 721,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "기상청 퀴즈 이벤트",
+   "prize": "커피 쿠폰 (10명)",
+   "deadline": "2026-12-21",
+   "url": "https://www.instagram.com/p/DguNRVziB8b/",
+   "note": "@kma_go_kr 신규 팔로우 + 정답 ①기후변동성 댓글 게시(@yougyeom0, 댓글 1187→1188 확인). 태그 없음",
+   "keys": [
+    "insta:DguNRVziB8b",
+    "title:기상청퀴즈이벤트"
+   ],
+   "no": 722,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "자유기업원 초성 퀴즈 이벤트 6회차",
+   "prize": "아메리카노 기프티콘 (15명)",
+   "deadline": "2026-12-21",
+   "url": "https://www.instagram.com/p/Dgy2cANNzfv/",
+   "note": "@cfeorg 신규 팔로우 + 좋아요(776→777) + 정답 주거안정 댓글 게시(@yougyeom0, 838→839 확인). 태그 없음",
+   "keys": [
+    "insta:Dgy2cANNzfv",
+    "title:자유기업원초성퀴즈이벤트6회차"
+   ],
+   "no": 723,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "셀트리온 트리의 세포들 한랭 이뇨 퀴즈 이벤트",
+   "prize": "CU 모바일 상품권 5천원 (20명)",
+   "deadline": "2026-12-17",
+   "url": "https://www.instagram.com/p/Dgww9GiR925/",
+   "note": "@celltrion_official 신규 팔로우 + 좋아요(827→828) + 정답 ②소변량이 증가한다 댓글 게시(@yougyeom0, 847→848 확인)",
+   "keys": [
+    "insta:Dgww9GiR925",
+    "title:셀트리온트리의세포들한랭이뇨퀴즈이벤트"
+   ],
+   "no": 724,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "HEY, XI. 크리스마스 소원을 들어줘! EVENT",
+   "prize": "투썸플레이스 모바일 상품권 1만원권 (20명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/DgpM4dRymJ8/",
+   "note": "@xi.beyond_a 신규 팔로우 + 좋아요 + 자이 AI 홈 크리스마스 소원 댓글 게시(@yougyeom0, 2003→2004 확인). 태그 없음",
+   "keys": [
+    "insta:DgpM4dRymJ8",
+    "title:HEYXI크리스마스소원을들어줘EVENT"
+   ],
+   "no": 725,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "조선미녀 시딩키트 연말 이벤트",
+   "prize": "조선미녀 시딩키트 1종 랜덤 (18명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/DgoJRBsh-GA/",
+   "note": "@beautyofjoseon_kr 신규 팔로우 + 좋아요(714→715) + 올해 가장 잘한 일 댓글 게시(@yougyeom0). 태그 없음",
+   "keys": [
+    "insta:DgoJRBsh-GA",
+    "title:조선미녀시딩키트연말이벤트"
+   ],
+   "no": 726,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "유니스터디 으른이의 크리스마스 이벤트",
+   "prize": "맘스터치 싸이플렉스버거 세트 등 (15명)",
+   "deadline": "2026-12-23",
+   "url": "https://www.instagram.com/p/DguIL41BP2l/",
+   "note": "@unistudy_kor 신규 팔로우 + 좋아요(987→988) + 10살의 내가 받고 싶은 선물·이유 댓글 게시(@yougyeom0). 같은 게시물에 짧은 댓글 1건이 실수로 함께 남아 있음",
+   "keys": [
+    "insta:DguIL41BP2l",
+    "title:유니스터디으른이의크리스마스이벤트"
+   ],
+   "no": 727,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "DB손해보험 겨울 힐링 초성 퀴즈",
+   "prize": "메가커피 모바일 금액권 1만원권 (10명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/DgZguP6D6KG/",
+   "note": "@dbins_official 신규 팔로우 + 좋아요(2374→2375) + 정답 온천 댓글 게시(@yougyeom0, 2630→2631 확인). 태그 없음",
+   "keys": [
+    "insta:DgZguP6D6KG",
+    "title:DB손해보험겨울힐링초성퀴즈"
+   ],
+   "no": 728,
    "appliedAt": "2026-12-15",
    "deadlineTime": "",
    "result": "대기",
