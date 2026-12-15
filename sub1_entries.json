@@ -2,12 +2,12 @@
  "generatedAt": "2026-12-15T10:00:00+09:00",
  "today": "2026-12-15",
  "source": "서브폰 1 장부 441",
- "count": 578,
+ "count": 583,
  "summary": {
-  "total": 578,
+  "total": 583,
   "won": 0,
   "lost": 0,
-  "wait": 572,
+  "wait": 577,
   "withAnnounce": 319,
   "announcePassed": 27
  },
@@ -952,7 +952,12 @@
   "url:dinnerqueen.net/taste/1697671": 579,
   "title:[바구니가득농장] 설향딸기 0차": 579,
   "url:dinnerqueen.net/taste/1697687": 580,
-  "title:[베리라이스카페] 설향딸기 0차": 580
+  "title:[베리라이스카페] 설향딸기 0차": 580,
+  "insta:Dg7BLAZGIsu": 1,
+  "insta:Dg8zFOBoM4p": 1,
+  "insta:Dg6-M__k4N3": 1,
+  "insta:Dg6YYW0k_LV": 1,
+  "insta:Dg63Z15IxU_": 1
  },
  "entries": [
   {
@@ -10576,6 +10581,86 @@
    "appliedAt": "2026-12-15",
    "result": "대기",
    "no": 580
+  },
+  {
+   "platform": "인스타그램",
+   "title": "공단 유튜브 구독하고 최대 3000명 커피 받자 이벤트",
+   "prize": "기프티콘 아이스커피 상품권-최대 3000명",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dg7BLAZGIsu",
+   "announcedAt": "",
+   "note": "소상공인시장진흥공단 · 유튜브 @semas2014 구독 인증샷 첨부 · 네이버폼 form.naver.com/response/3Bd6noY15IO 제출",
+   "keys": [
+    "insta:Dg7BLAZGIsu"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 581
+  },
+  {
+   "platform": "인스타그램",
+   "title": "대한체육회 슬로건 맞히고 커피 케이크 받자 이벤트",
+   "prize": "커피+케이크 모바일 기프티콘 (200명)",
+   "deadline": "2026-12-28",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dg8zFOBoM4p",
+   "announcedAt": "",
+   "note": "슬로건 정답 'No sports, No future' · naver.me/xnO7BL9v 제출",
+   "keys": [
+    "insta:Dg8zFOBoM4p"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 582
+  },
+  {
+   "platform": "인스타그램",
+   "title": "2026년 안산 눈썰매장 개장 기념 퀴즈 이벤트",
+   "prize": "모바일 커피 쿠폰 (500명)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dg6-M__k4N3/",
+   "announcedAt": "",
+   "note": "안산도시공사 · 카드뉴스 QR(naver.me/5reW3sA8) · 구독 인증샷 첨부 · 정답 주말·공휴일",
+   "keys": [
+    "insta:Dg6-M__k4N3"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 583
+  },
+  {
+   "platform": "인스타그램",
+   "title": "문화재단 홍보 만족도 조사하고 네이버페이 받자 이벤트",
+   "prize": "네이버페이 1만원권 / 컴포즈커피 (127명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dg6YYW0k_LV",
+   "announcedAt": "",
+   "note": "강남문화재단 · 설문 form.naver.com/response/JWE3vkc5d1B 제출",
+   "keys": [
+    "insta:Dg6YYW0k_LV"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 584
+  },
+  {
+   "platform": "인스타그램",
+   "title": "SNS 만족도 설문 참여하고 모바일상품권 1만원 받자 이벤트",
+   "prize": "모바일 상품권 1만원권 (100명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dg63Z15IxU_",
+   "announcedAt": "",
+   "note": "코레일관광네트웍스 · 설문 form.naver.com/response/L7StMhcLJgY 제출",
+   "keys": [
+    "insta:Dg63Z15IxU_"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 585
   }
  ]
 }
