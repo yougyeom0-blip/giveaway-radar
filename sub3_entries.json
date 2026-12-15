@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-16T08:04:42+09:00",
- "today": "2026-12-15",
+ "generatedAt": "2026-12-16T08:25:00+09:00",
+ "today": "2026-12-16",
  "source": "서브폰 3 장부",
- "count": 273,
+ "count": 277,
  "summary": {
-  "total": 273,
+  "total": 277,
   "won": 1,
   "lost": 4,
-  "wait": 268,
-  "withAnnounce": 148,
-  "announcePassed": 12
+  "wait": 272,
+  "withAnnounce": 152,
+  "announcePassed": 22
  },
  "byKey": {
   "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366": {
@@ -839,6 +839,22 @@
   "title:VARO VM108HE 유니버스 키보드 나눔": {
    "result": "대기",
    "announcedAt": "2026-12-15"
+  },
+  "insta:DgsSSlBzlaE": {
+   "result": "대기",
+   "announcedAt": "2026-12-20"
+  },
+  "insta:Dgy_cHYmG-a": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "insta:DgzJtXtvlCu": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "insta:DgzSe4-Dgaf": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
   }
  },
  "entries": [
@@ -5450,6 +5466,70 @@
    "note": "울산시청TV(레이다 표기 '울산고래TV') 신규 구독·좋아요·시청 소감 댓글 게시 확인(0초 전).",
    "keys": [
     "youtube:jX3MZzcAF5k"
+   ]
+  },
+  {
+   "no": 275,
+   "appliedAt": "2026-12-16",
+   "platform": "인스타그램",
+   "title": "좀비약국 팔로우 이벤트",
+   "prize": "좀비약국 굿즈 · 커피 쿠폰 등 · 20명",
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgsSSlBzlaE/",
+   "result": "대기",
+   "announcedAt": "2026-12-20",
+   "note": "인스타 @matzipnote1 팔로우·좋아요·댓글 완료 — 내 활동 댓글 목록에서 게시 확인. 댓글 수 767→768. 당첨은 DM 안내.",
+   "keys": [
+    "insta:DgsSSlBzlaE"
+   ]
+  },
+  {
+   "no": 276,
+   "appliedAt": "2026-12-16",
+   "platform": "인스타그램",
+   "title": "두근두근 크리스마스 대작전! 산타의 능력을 1가지 갖게 된다면?",
+   "prize": "기프티콘 투썸플레이스 떠먹는 화이트 스초생+아메리카노 R (100명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgy_cHYmG-a/",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "댓글만으로 참여(팔로우 조건 없음). '순간이동' 선택 댓글 게시 확인(내 활동·게시물 모두 지금), 댓글 2003→2004.",
+   "keys": [
+    "insta:Dgy_cHYmG-a"
+   ]
+  },
+  {
+   "no": 277,
+   "appliedAt": "2026-12-16",
+   "platform": "인스타그램",
+   "title": "좋은 순간마다, 교촌! 올해 고마운 사람 댓글 이벤트",
+   "prize": "생활용품 교촌 극세사 담요 (80명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgzJtXtvlCu/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "인스타 @matzipnote1 팔로우·댓글 완료(친구 태그 @bigcutyj). 내 활동 댓글 목록에서 게시 확인. 댓글 1055→1056.",
+   "keys": [
+    "insta:DgzJtXtvlCu"
+   ]
+  },
+  {
+   "no": 278,
+   "appliedAt": "2026-12-16",
+   "platform": "인스타그램",
+   "title": "AK 연말 댓글 참여 이벤트 — 2027년 AK세종점에게 바라는 점",
+   "prize": "상품권 빠스타스 식사권 1만원권 (30명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgzSe4-Dgaf/",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "댓글만으로 참여(팔로우 조건 없음). 게시물에 내 댓글 표시 확인(지금), 댓글 405→406. 사용기한 12-30·AK세종점 전용.",
+   "keys": [
+    "insta:DgzSe4-Dgaf"
    ]
   }
  ]
