@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T13:57+09:00",
+ "generatedAt": "2026-12-15T13:58+09:00",
  "today": "2026-12-15",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 729,
+ "count": 734,
  "summary": {
   "total": 718,
   "won": 1,
@@ -3151,6 +3151,46 @@
    "announcedAt": ""
   },
   "title:산타배송로그크리스마스인사이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:ljwxVj_P7Y0": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026마지막12월구미시유튜브구독자이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:post_UgkxgONQb8eisW6sp4XY6cOifS3Kickjn7Io": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:보이소tv12월댓글이벤트커뮤니티": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:2lqdN2cm-EQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:닥터스매트2027newcm송구독자이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:AD2pybCaeC0": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:농협택배구독응원댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "msform:eco_quiz_2026_11_12": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:아트캠페인에코매거진ecoquiz1112월": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -15860,6 +15900,91 @@
     "title:2026년대전시설관리공단올해의뉴스시민투표"
    ],
    "no": 746,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "2026 마지막 12월 구미시 유튜브 구독자 이벤트",
+   "prize": "먹깨비 1만원권 50명",
+   "deadline": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=ljwxVj_P7Y0",
+   "note": "구미시 구독 유지 + 좋아요(254→255) + 감상·응원 댓글 @jangbagunirob 0초 전 게시 확인",
+   "keys": [
+    "yt:ljwxVj_P7Y0",
+    "title:2026마지막12월구미시유튜브구독자이벤트"
+   ],
+   "no": 747,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "보이소TV 12월 댓글 이벤트(커뮤니티)",
+   "prize": "메가커피 아메리카노 200명",
+   "deadline": "2026-12-31",
+   "url": "https://www.youtube.com/post/UgkxgONQb8eisW6sp4XY6cOifS3Kickjn7Io",
+   "note": "게시물 좋아요(86→87) + 12월 콘텐츠 관련 댓글 @jangbagunirob 0초 전 게시 확인",
+   "keys": [
+    "yt:post_UgkxgONQb8eisW6sp4XY6cOifS3Kickjn7Io",
+    "title:보이소tv12월댓글이벤트커뮤니티"
+   ],
+   "no": 748,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "닥터스 매트 2027 NEW CM송 구독자 이벤트",
+   "prize": "상금·네이버페이·매트패드 138명",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=2lqdN2cm-EQ",
+   "note": "구독 유지 + 감상 댓글 @jangbagunirob 0초 전 게시 확인(좋아요 미표시 상태로 종료)",
+   "keys": [
+    "yt:2lqdN2cm-EQ",
+    "title:닥터스매트2027newcm송구독자이벤트"
+   ],
+   "no": 749,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "농협택배 구독·응원댓글 이벤트",
+   "prize": "갤럭시 버즈4 등 20명",
+   "deadline": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=AD2pybCaeC0",
+   "note": "구독 유지 + 좋아요(495→496) + 접수처 직원 응원댓글 @jangbagunirob 0초 전 게시 확인",
+   "keys": [
+    "yt:AD2pybCaeC0",
+    "title:농협택배구독응원댓글이벤트"
+   ],
+   "no": 750,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "MS폼",
+   "title": "아트캠페인 에코매거진 Eco Quiz(11~12월)",
+   "prize": "네이버포인트 1만원권 10명",
+   "deadline": "2026-12-25",
+   "url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=il3GZliRIUWi2GZJY9tI5P_jc6Gb6zBKj5kIeE7fImdUNVFTTTBTOFlRMUxDUENBTEswMDVMU0tSWC4u",
+   "note": "이름·연락처·yougyeom0@gmail.com·정답 1번(플라스틱 병뚜껑, 매거진 원문 미확인 추정)·동의 후 제출 완료",
+   "keys": [
+    "msform:eco_quiz_2026_11_12",
+    "title:아트캠페인에코매거진ecoquiz1112월"
+   ],
+   "no": 751,
    "appliedAt": "2026-12-15",
    "deadlineTime": "",
    "result": "대기",
