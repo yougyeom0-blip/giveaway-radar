@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-15T17:16:48+09:00",
+ "generatedAt": "2026-12-15T17:18:22+09:00",
  "today": "2026-12-15",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 762,
+ "count": 763,
  "summary": {
-  "total": 762,
+  "total": 763,
   "won": 1,
   "lost": 18,
-  "wait": 743,
+  "wait": 744,
   "withAnnounce": 267,
   "announcePassed": 27
  },
@@ -2744,6 +2744,20 @@
   }
  },
  "entries": [
+  {
+   "no": 780,
+   "appliedAt": "2026-12-15",
+   "platform": "구글폼",
+   "title": "광주환경공단 웹진 함께 green 광주 고객 만족도 조사",
+   "prize": "모바일 커피 쿠폰 (40명)",
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "2페이지(분기형) 전 문항 제출 완료(\"응답이 기록되었습니다\") · 수령 정보 기재",
+   "keys": []
+  },
   {
    "no": 779,
    "appliedAt": "2026-12-15",
