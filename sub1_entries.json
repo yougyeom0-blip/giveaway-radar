@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T21:11:22+09:00",
+ "generatedAt": "2026-12-15T10:00:00+09:00",
  "today": "2026-12-15",
  "source": "서브폰 1 장부 441",
- "count": 559,
+ "count": 564,
  "summary": {
-  "total": 559,
+  "total": 564,
   "won": 0,
   "lost": 0,
   "wait": 559,
@@ -920,7 +920,12 @@
   "url:docs.google.com/forms/d/e/1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw/viewform": 560,
   "title:대한어머니회중앙회 계란 공급·안전관리·가격 인식조사 설문 이벤트": 560,
   "url:form.naver.com/response/6HNYBNx9kx1": 561,
-  "title:2026년 12월 제주 관광 데이터 한 판! 설문 데이터로 만나는 제주 여행 이야기": 561
+  "title:2026년 12월 제주 관광 데이터 한 판! 설문 데이터로 만나는 제주 여행 이야기": 561,
+  "insta:DgzU8F4jwVh": 562,
+  "insta:Dg6-c7etiEo": 563,
+  "insta:Dg8zGBtouni": 564,
+  "insta:DgoNB5Fk72n": 565,
+  "insta:Dg7G9DWo57b": 566
  },
  "entries": [
   {
@@ -10240,6 +10245,86 @@
    "appliedAt": "2026-12-15",
    "result": "대기",
    "no": 561
+  },
+  {
+   "platform": "인스타그램",
+   "title": "부산 동구 초량천~산복도로 고양이 캐릭터 이름 맞히기 이벤트",
+   "prize": "부산 동구 굿즈 (100명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgzU8F4jwVh/",
+   "announcedAt": "2026-12-18",
+   "note": "@busan_donggu 팔로우·좋아요·댓글('초냥이랑 산냥이' 이름 답) 완료",
+   "keys": [
+    "insta:DgzU8F4jwVh"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 562
+  },
+  {
+   "platform": "인스타그램",
+   "title": "진주시 최애 콘텐츠 댓글 이벤트 (2026 한 해 최고 콘텐츠)",
+   "prize": "배달상품권 1만원 100명 + 굿즈 50명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dg6-c7etiEo/",
+   "announcedAt": "2026-12-22",
+   "note": "@jinjucity 기존 팔로잉·좋아요·댓글(국가유산야행) 완료. 카카오폼(event-giftbiz)에 SNS 2채널 구독 인증샷 3장 필요해 미제출",
+   "keys": [
+    "insta:Dg6-c7etiEo"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 563
+  },
+  {
+   "platform": "인스타그램",
+   "title": "한국전기안전공사 팔로우 댓글 이벤트 (2027년 콘텐츠 제안)",
+   "prize": "네이버페이 2만원 20명·1만원 45명·5천원 50명",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dg8zGBtouni/",
+   "announcedAt": "2026-12-24",
+   "note": "@kesco_miri 팔로우·좋아요·댓글 완료. 프로필 linktree의 구글폼은 삭제된 폼이라 미제출",
+   "keys": [
+    "insta:Dg8zGBtouni"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 564
+  },
+  {
+   "platform": "인스타그램",
+   "title": "웰리스에어 WADU-03 사전예약 소문내기 이벤트",
+   "prize": "GS25 모바일상품권 5천원 100명 + 제품 2대(1팀)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgoNB5Fk72n/",
+   "announcedAt": "2027-01-06",
+   "note": "@wellisair_official 팔로우·좋아요·친구 태그(@_somisomi) 이유 댓글 완료",
+   "keys": [
+    "insta:DgoNB5Fk72n"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 565
+  },
+  {
+   "platform": "인스타그램",
+   "title": "우리금융다문화장학재단 새 이름 축하 댓글 이벤트",
+   "prize": "스타벅스 아메리카노 100명",
+   "deadline": "2027-01-04",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dg7G9DWo57b/",
+   "announcedAt": "",
+   "note": "@woorifoundation 팔로우·좋아요·축하 댓글 완료",
+   "keys": [
+    "insta:Dg7G9DWo57b"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 566
   }
  ]
 }
