@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-15T11:09:28+09:00",
+ "generatedAt": "2026-12-16T08:04:42+09:00",
  "today": "2026-12-15",
  "source": "서브폰 3 장부",
  "count": 273,
  "summary": {
   "total": 273,
-  "won": 0,
+  "won": 1,
   "lost": 4,
-  "wait": 269,
+  "wait": 268,
   "withAnnounce": 148,
   "announcePassed": 12
  },
@@ -2265,9 +2265,9 @@
    "deadline": "2026-12-14",
    "deadlineTime": "",
    "url": "https://www.instagram.com/p/DgqwFP0CFcD/",
-   "result": "대기",
+   "result": "당첨",
    "announcedAt": "2026-12-15",
-   "note": "인스타 @matzipnote1 팔로우·좋아요·댓글('뿌뿌') 완료 — 게시물에 내 댓글 표시 확인, 폼 없음",
+   "note": "인스타 @matzipnote1 팔로우·좋아요·댓글('뿌뿌') 완료 — 게시물에 내 댓글 표시 확인, 폼 없음 — 2026-12-15 인스타 DM 당첨 통보·배송지 회신 완료",
    "keys": [
     "insta:DgqwFP0CFcD",
     "title:뿌뿌 크리스마스 선물 이벤트"
