@@ -2,13 +2,13 @@
  "generatedAt": "2026-12-15T10:00:00+09:00",
  "today": "2026-12-15",
  "source": "서브폰 1 장부 441",
- "count": 546,
+ "count": 553,
  "summary": {
-  "total": 546,
+  "total": 553,
   "won": 0,
   "lost": 0,
-  "wait": 538,
-  "withAnnounce": 292,
+  "wait": 545,
+  "withAnnounce": 299,
   "announcePassed": 27
  },
  "byKey": {
@@ -10022,6 +10022,118 @@
    "appliedAt": "2026-12-15",
    "result": "대기",
    "no": 548
+  },
+  {
+   "platform": "세이뷰 체험단",
+   "title": "여명타로여행 온라인 타로 체험(23,000원 상당) 유튜브 후기 (온라인·앱)",
+   "prize": "온라인 타로 체험권 23,000원 상당 (10명)",
+   "deadline": "2026-12-28",
+   "deadlineTime": "",
+   "url": "https://sayview.co.kr/campaigns/a6d1f59c-7fd3-4268-a915-8a23539a06d0",
+   "announcedAt": "2026-12-31",
+   "note": "신청 1/10 · 리뷰 채널 유튜브(돈되는생활팁 UCRilb4PEPOsbkbumCpK3jZg)로 신청, 최근 영상 주제·구성 코멘트 작성",
+   "keys": [
+    "url:sayview.co.kr/campaigns/a6d1f59c-7fd3-4268-a915-8a23539a06d0"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 549
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[레드테이블] 떡볶이 소스 0차",
+   "prize": "RED 국물떡볶이 소스 로제 분말 1kg (17,800원)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1700355",
+   "announcedAt": "2026-12-22",
+   "note": "신청 250/10 · 배송형 · 블로그(wkdghals2)로 신청",
+   "keys": [
+    "url:dinnerqueen.net/taste/1700355"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 550
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[코어바이탈] 장앤쾌변 차전자피 0차",
+   "prize": "장앤쾌변 차전자피 30포 1box",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1700527",
+   "announcedAt": "2026-12-22",
+   "note": "신청 119/10 · 배송형 · 블로그(wkdghals2)로 신청",
+   "keys": [
+    "url:dinnerqueen.net/taste/1700527"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 551
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[오늘땄데이] 설향딸기 0차",
+   "prize": "설향딸기 24구 1팩",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1700596",
+   "announcedAt": "2026-12-22",
+   "note": "신청 175/10 · 배송형 · 블로그(wkdghals2)로 신청",
+   "keys": [
+    "url:dinnerqueen.net/taste/1700596"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 552
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[CELOVATE] 히블리스 히비스커스차 0차",
+   "prize": "히블리스 히비스커스차 14포 1box",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1700543",
+   "announcedAt": "2026-12-22",
+   "note": "신청 123/10 · 배송형 · 블로그(wkdghals2)로 신청",
+   "keys": [
+    "url:dinnerqueen.net/taste/1700543"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 553
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[복드림.] 광어죽 선물세트 0차",
+   "prize": "광어죽 선물세트 1호 (광어죽 5개)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1700579",
+   "announcedAt": "2026-12-22",
+   "note": "신청 124/10 · 배송형 · 블로그(wkdghals2)로 신청",
+   "keys": [
+    "url:dinnerqueen.net/taste/1700579"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 554
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[청담잔기지떡] 잔기지떡 0차",
+   "prize": "잔기지떡 기본&쑥 반반 中 28개입 (16,000원)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1700548",
+   "announcedAt": "2026-12-22",
+   "note": "신청 195/10 · 배송형 · 블로그(wkdghals2)로 신청",
+   "keys": [
+    "url:dinnerqueen.net/taste/1700548"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 555
   }
  ]
 }
