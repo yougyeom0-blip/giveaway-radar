@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-15T08:42:57+09:00",
+ "generatedAt": "2026-12-15T09:13:29+09:00",
  "today": "2026-12-15",
  "source": "서브폰 2 장부",
- "count": 698,
+ "count": 710,
  "summary": {
-  "total": 698,
+  "total": 710,
   "won": 0,
   "lost": 0,
-  "wait": 698,
-  "withAnnounce": 447,
+  "wait": 710,
+  "withAnnounce": 459,
   "announcePassed": 0
  },
  "byKey": {
@@ -1587,7 +1587,37 @@
   "url:www.youtube.com/watch?v=IQZDM3IYtTE": 694,
   "title:[이벤트] 우리 중에 1등급이 한명쯤은 있겠지 [농업직홍무원 EP.11] (김해시TV)": 694,
   "url:youtube.com/watch?v=C6nv68y1-og": 695,
-  "title:[김조한의 처음 듣는 이야긴데 EP 4] 국립수산과학관 편 (부산영어방송 BeFM)": 695
+  "title:[김조한의 처음 듣는 이야긴데 EP 4] 국립수산과학관 편 (부산영어방송 BeFM)": 695,
+  "url:youtube.com/watch?v=j68nS4e9PWY": 696,
+  "title:[NCAP, 쓰는 순간 답이 된다] 장기렌터카·목돈부담편 | 본편": 696,
+  "url:youtube.com/watch?v=Zh_iLxuPdvc": 697,
+  "title:📖 크리스마스에 책이나 읽죠? (한교동 책 나눔 이벤트)": 697,
+  "url:youtube.com/watch?v=GDLVwQDyc0U": 698,
+  "title:🎁댓글 이벤트🎁 [예고] 대한민국 대표 정통 의학 다큐 ‘명의’가 1,000회라고?": 698,
+  "url:www.youtube.com/watch?v=hjUEiVhv36I": 699,
+  "title:고기본연 하루신선 초성퀴즈 이벤트 (하이포크)": 699,
+  "url:www.youtube.com/watch?v=59agFE2C5xQ": 700,
+  "title:이수엔 다시세움 구독 이벤트 (허벅지 통증·근육 속 혈종)": 700,
+  "url:www.youtube.com/watch?v=3SgeqRfd1Rk": 701,
+  "title:KAIST 고요 속의 랩실 댓글 이벤트": 701,
+  "url:www.youtube.com/watch?v=3E1-4783ggU": 702,
+  "title:신한금융그룹 '25년 뒤 나의 모습은' 이벤트 (장나라 SOL메이트)": 702,
+  "url:www.youtube.com/watch?v=fYyqSyEmOek": 703,
+  "title:청년재단 티킼타카 EP.16 AI 고민상담 댓글 이벤트": 703,
+  "url:www.youtube.com/watch?v=AD2pybCaeC0": 704,
+  "title:농협택배 구독·응원댓글 이벤트": 704,
+  "url:www.youtube.com/watch?v=uqWu1Diz4J8": 705,
+  "title:고용노동부 인텔 K-뉴딜 댓글·구독 이벤트": 705,
+  "url:www.youtube.com/watch?v=3eI3AlnEWMg": 706,
+  "title:언론중재위원회 어니의 크리스마스 트리 점등식 댓글 이벤트": 706,
+  "url:www.youtube.com/watch?v=k6sXakIIenY": 707,
+  "title:쿠키런: 브레이버스 천하무쌍 사령병기전 카드 댓글 이벤트": 707,
+  "url:www.youtube.com/watch?v=twKG-DSwaBU": 708,
+  "title:모두공 김덕관 스마트행정학 파이널 학습 가이드 댓글 이벤트": 708,
+  "url:www.youtube.com/watch?v=ffyx99fmzTI": 709,
+  "title:월드비전 '몰래 온 손님' 박은영 셰프 편 댓글 이벤트": 709,
+  "url:www.youtube.com/watch?v=KLPlvTMy3wQ": 710,
+  "title:모비템 12월 댓글 이벤트 (런 유니버스 페스티벌 편)": 710
  },
  "entries": [
   {
@@ -13666,6 +13696,210 @@
    "keys": [
     "url:youtube.com/watch?v=GDLVwQDyc0U",
     "title:🎁댓글 이벤트🎁 [예고] 대한민국 대표 정통 의학 다큐 ‘명의’가 1,000회라고?"
+   ]
+  },
+  {
+   "no": 699,
+   "appliedAt": "2026-12-15",
+   "title": "고기본연 하루신선 초성퀴즈 이벤트 (하이포크)",
+   "prize": "고기본연 하루신선 돼지불백·제육볶음 세트 (50명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=hjUEiVhv36I",
+   "result": "대기",
+   "announcedAt": "2027-01-04",
+   "note": "구독+좋아요, 정답 '하루신선공법'+불백파 선택 기대평 댓글 게시 확인(0초 전, @gamethreesang). 폼 없음",
+   "keys": [
+    "url:www.youtube.com/watch?v=hjUEiVhv36I",
+    "title:고기본연 하루신선 초성퀴즈 이벤트 (하이포크)"
+   ]
+  },
+  {
+   "no": 700,
+   "appliedAt": "2026-12-15",
+   "title": "이수엔 다시세움 구독 이벤트 (허벅지 통증·근육 속 혈종)",
+   "prize": "신세계 모바일상품권 1만원권 (20명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=59agFE2C5xQ",
+   "result": "대기",
+   "announcedAt": "2027-01-05",
+   "note": "구독+좋아요, 척추·관절·통증 궁금증 댓글 게시 확인. 폼 없음, 고정댓글·답글로 발표",
+   "keys": [
+    "url:www.youtube.com/watch?v=59agFE2C5xQ",
+    "title:이수엔 다시세움 구독 이벤트 (허벅지 통증·근육 속 혈종)"
+   ]
+  },
+  {
+   "no": 701,
+   "appliedAt": "2026-12-15",
+   "title": "KAIST 고요 속의 랩실 댓글 이벤트",
+   "prize": "배스킨라빈스 싱글킹 기프티콘 (10명)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=3SgeqRfd1Rk",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "구독+좋아요, 기억에 남는 부분 댓글 게시 확인. 폼 없음, 답글로 발표",
+   "keys": [
+    "url:www.youtube.com/watch?v=3SgeqRfd1Rk",
+    "title:KAIST 고요 속의 랩실 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 702,
+   "appliedAt": "2026-12-15",
+   "title": "신한금융그룹 '25년 뒤 나의 모습은' 이벤트 (장나라 SOL메이트)",
+   "prize": "투썸플레이스 1만원권 (5명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=3E1-4783ggU",
+   "result": "대기",
+   "announcedAt": "2027-01-04",
+   "note": "구독, 25년 뒤 내 모습 댓글 게시 확인. 폼 없음, 게시물 탭 공지",
+   "keys": [
+    "url:www.youtube.com/watch?v=3E1-4783ggU",
+    "title:신한금융그룹 '25년 뒤 나의 모습은' 이벤트 (장나라 SOL메이트)"
+   ]
+  },
+  {
+   "no": 703,
+   "appliedAt": "2026-12-15",
+   "title": "청년재단 티킼타카 EP.16 AI 고민상담 댓글 이벤트",
+   "prize": "메가커피 메가리카노 기프티콘 (3명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=fYyqSyEmOek",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "구독+좋아요, AI 고민상담 입장과 이유 댓글 게시 확인. 폼 없음, 해당 영상 고정댓글 공지",
+   "keys": [
+    "url:www.youtube.com/watch?v=fYyqSyEmOek",
+    "title:청년재단 티킼타카 EP.16 AI 고민상담 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 704,
+   "appliedAt": "2026-12-15",
+   "title": "농협택배 구독·응원댓글 이벤트",
+   "prize": "갤럭시 버즈4(3명)·쿠쿠 오븐형 에어프라이어 15L(4명)·JBL 스피커(5명)·한일 미니믹서기(8명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=AD2pybCaeC0",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "구독, 접수처 직원 응원+키오스크 개선 의견 댓글 게시 확인. 폼 없음, 게시물 댓글로 발표",
+   "keys": [
+    "url:www.youtube.com/watch?v=AD2pybCaeC0",
+    "title:농협택배 구독·응원댓글 이벤트"
+   ]
+  },
+  {
+   "no": 705,
+   "appliedAt": "2026-12-15",
+   "title": "고용노동부 인텔 K-뉴딜 댓글·구독 이벤트",
+   "prize": "네이버페이 포인트 5천원권 (10명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=uqWu1Diz4J8",
+   "result": "대기",
+   "announcedAt": "2026-12-30",
+   "note": "구독, AI로 해결하고 싶은 불편함 댓글 게시 확인. 폼 없음, 유튜브 게시물 탭 발표",
+   "keys": [
+    "url:www.youtube.com/watch?v=uqWu1Diz4J8",
+    "title:고용노동부 인텔 K-뉴딜 댓글·구독 이벤트"
+   ]
+  },
+  {
+   "no": 706,
+   "appliedAt": "2026-12-15",
+   "title": "언론중재위원회 어니의 크리스마스 트리 점등식 댓글 이벤트",
+   "prize": "메가MGC커피 핫초코 모바일쿠폰 (20명)",
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=3eI3AlnEWMg",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "구독+좋아요, 크리스마스 소원 댓글 게시 확인. 폼 없음, 피드글 발표",
+   "keys": [
+    "url:www.youtube.com/watch?v=3eI3AlnEWMg",
+    "title:언론중재위원회 어니의 크리스마스 트리 점등식 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 707,
+   "appliedAt": "2026-12-15",
+   "title": "쿠키런: 브레이버스 천하무쌍 사령병기전 카드 댓글 이벤트",
+   "prize": "부스터팩 1박스 (5명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=k6sXakIIenY",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "구독+좋아요, 최애 카드와 이유 댓글 게시 확인. 폼 없음, 고정댓글 발표",
+   "keys": [
+    "url:www.youtube.com/watch?v=k6sXakIIenY",
+    "title:쿠키런: 브레이버스 천하무쌍 사령병기전 카드 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 708,
+   "appliedAt": "2026-12-15",
+   "title": "모두공 김덕관 스마트행정학 파이널 학습 가이드 댓글 이벤트",
+   "prize": "투썸플레이스 아메리카노 R (인원 미표기)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=twKG-DSwaBU",
+   "result": "대기",
+   "announcedAt": "2026-12-29",
+   "note": "구독+좋아요, 학습 계획·응원 댓글 게시 확인. 폼 없음, 커뮤니티·대댓글 발표",
+   "keys": [
+    "url:www.youtube.com/watch?v=twKG-DSwaBU",
+    "title:모두공 김덕관 스마트행정학 파이널 학습 가이드 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 709,
+   "appliedAt": "2026-12-15",
+   "title": "월드비전 '몰래 온 손님' 박은영 셰프 편 댓글 이벤트",
+   "prize": "교촌치킨 허니콤보+콜라 1.25L (5명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=ffyx99fmzTI",
+   "result": "대기",
+   "announcedAt": "2027-01-01",
+   "note": "구독+좋아요, 감상 댓글 게시 확인. 폼 없음, 커뮤니티 공지",
+   "keys": [
+    "url:www.youtube.com/watch?v=ffyx99fmzTI",
+    "title:월드비전 '몰래 온 손님' 박은영 셰프 편 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 710,
+   "appliedAt": "2026-12-15",
+   "title": "모비템 12월 댓글 이벤트 (런 유니버스 페스티벌 편)",
+   "prize": "네이버페이 포인트 쿠폰 1만원권 (10명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=KLPlvTMy3wQ",
+   "result": "대기",
+   "announcedAt": "2027-01-08",
+   "note": "구독+좋아요, 시청소감 댓글 게시 확인. 폼 없음, 여러 편 참여 시 확률 상승",
+   "keys": [
+    "url:www.youtube.com/watch?v=KLPlvTMy3wQ",
+    "title:모비템 12월 댓글 이벤트 (런 유니버스 페스티벌 편)"
    ]
   }
  ]
