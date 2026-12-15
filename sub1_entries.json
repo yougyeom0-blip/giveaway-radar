@@ -2,13 +2,13 @@
  "generatedAt": "2026-12-15T10:00:00+09:00",
  "today": "2026-12-15",
  "source": "서브폰 1 장부 441",
- "count": 565,
+ "count": 578,
  "summary": {
-  "total": 565,
+  "total": 578,
   "won": 0,
   "lost": 0,
-  "wait": 559,
-  "withAnnounce": 306,
+  "wait": 572,
+  "withAnnounce": 319,
   "announcePassed": 27
  },
  "byKey": {
@@ -926,7 +926,33 @@
   "insta:Dg8zGBtouni": 564,
   "insta:DgoNB5Fk72n": 565,
   "insta:Dg7G9DWo57b": 566,
-  "insta:Dg87sLaD130": 567
+  "insta:Dg87sLaD130": 567,
+  "url:dinnerqueen.net/taste/1690181": 568,
+  "title:[달보드레기정떡] 기정떡 1BOX(30알) 제공 12차": 568,
+  "url:dinnerqueen.net/taste/1692481": 569,
+  "title:[산초당] 산양산삼앰플+산양삼발효청 6차": 569,
+  "url:dinnerqueen.net/taste/1692420": 570,
+  "title:[메이드바이유 / 위드스탬프] 탯줄도장 or 인감도장 41차": 570,
+  "url:dinnerqueen.net/taste/1700303": 571,
+  "title:[몰랑이수] 사색인절미 0차": 571,
+  "url:dinnerqueen.net/taste/1700507": 572,
+  "title:[고운빛떡방앗간] 도톰 하트 꽃떡국떡 0차": 572,
+  "url:dinnerqueen.net/taste/1700402": 573,
+  "title:[since2020골목양조장] 사과막걸리 0차": 573,
+  "url:dinnerqueen.net/taste/1697791": 574,
+  "title:[릴스][바람뜰농원] 딸기 2차": 574,
+  "url:dinnerqueen.net/taste/1697884": 575,
+  "title:[상진물산] 간고등어 0차": 575,
+  "url:dinnerqueen.net/taste/1697930": 576,
+  "title:[청송설레늄특허사과] 사과 0차": 576,
+  "url:dinnerqueen.net/taste/1697852": 577,
+  "title:[제주물결] 손질 은갈치 0차": 577,
+  "url:dinnerqueen.net/taste/1697854": 578,
+  "title:[웰푸드월드] 손질 고등어 0차": 578,
+  "url:dinnerqueen.net/taste/1697671": 579,
+  "title:[바구니가득농장] 설향딸기 0차": 579,
+  "url:dinnerqueen.net/taste/1697687": 580,
+  "title:[베리라이스카페] 설향딸기 0차": 580
  },
  "entries": [
   {
@@ -10342,6 +10368,214 @@
    "appliedAt": "2026-12-15",
    "result": "대기",
    "no": 567
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[달보드레기정떡] 기정떡 1BOX(30알) 제공 12차",
+   "prize": "기정떡 1BOX(30알) (추가금액 본인부담)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1690181",
+   "announcedAt": "2026-12-16",
+   "note": "신청 1,300/6 · 배송형 · 블로그(wkdghals2)로 신청",
+   "keys": [
+    "url:dinnerqueen.net/taste/1690181"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 568
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[산초당] 산양산삼앰플+산양삼발효청 6차",
+   "prize": "산양산삼앰플 1박스(7개)+산양삼발효청(식초) 1세트 / 9만원 상당",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1692481",
+   "announcedAt": "2026-12-16",
+   "note": "신청 646/14 · 배송형 · 블로그(wkdghals2)로 신청",
+   "keys": [
+    "url:dinnerqueen.net/taste/1692481"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 569
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[메이드바이유 / 위드스탬프] 탯줄도장 or 인감도장 41차",
+   "prize": "인감도장 or 탯줄도장(수제 각인)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1692420",
+   "announcedAt": "2026-12-16",
+   "note": "신청 265/7 · 배송형 · 블로그(wkdghals2)로 신청",
+   "keys": [
+    "url:dinnerqueen.net/taste/1692420"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 570
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[몰랑이수] 사색인절미 0차",
+   "prize": "사색인절미 4개입 16,000원",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1700303",
+   "announcedAt": "2026-12-22",
+   "note": "신청 372/10 · 배송형 · 블로그(wkdghals2)로 신청",
+   "keys": [
+    "url:dinnerqueen.net/taste/1700303"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 571
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[고운빛떡방앗간] 도톰 하트 꽃떡국떡 0차",
+   "prize": "도톰 하트 꽃떡국떡 수량2개 11,800원",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1700507",
+   "announcedAt": "2026-12-22",
+   "note": "신청 269/10 · 배송형 · 블로그(wkdghals2)로 신청",
+   "keys": [
+    "url:dinnerqueen.net/taste/1700507"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 572
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[since2020골목양조장] 사과막걸리 0차",
+   "prize": "사과달쥬 4.5도 750ml 3병 세트",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1700402",
+   "announcedAt": "2026-12-22",
+   "note": "신청 271/10 · 배송형 · 블로그(wkdghals2)로 신청(성인 확인 계정)",
+   "keys": [
+    "url:dinnerqueen.net/taste/1700402"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 573
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[릴스][바람뜰농원] 딸기 2차",
+   "prize": "딸기 400g 1개",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1697791",
+   "announcedAt": "2026-12-22",
+   "note": "신청 91/10 · 인스타 릴스 배송형 · 인스타(@jamesgyeom) 아이디로 신청",
+   "keys": [
+    "url:dinnerqueen.net/taste/1697791"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 574
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[상진물산] 간고등어 0차",
+   "prize": "노르웨이 특대 160-180g (4-5팩) 1kg 17,000원",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1697884",
+   "announcedAt": "2026-12-21",
+   "note": "신청 344/10 · 배송형 · 블로그(wkdghals2)로 신청",
+   "keys": [
+    "url:dinnerqueen.net/taste/1697884"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 575
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[청송설레늄특허사과] 사과 0차",
+   "prize": "부사 과정용 흠과 3kg 소과 / 1개",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1697930",
+   "announcedAt": "2026-12-21",
+   "note": "신청 385/10 · 배송형 · 블로그(wkdghals2)로 신청",
+   "keys": [
+    "url:dinnerqueen.net/taste/1697930"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 576
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[제주물결] 손질 은갈치 0차",
+   "prize": "손질 은갈치 600g, 2개 (91,000원)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1697852",
+   "announcedAt": "2026-12-21",
+   "note": "신청 1,143/10 · 배송형 · 블로그(wkdghals2)로 신청",
+   "keys": [
+    "url:dinnerqueen.net/taste/1697852"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 577
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[웰푸드월드] 손질 고등어 0차",
+   "prize": "순살고등어 가시제거 1kg+1kg(14팩) 49,900원",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1697854",
+   "announcedAt": "2026-12-21",
+   "note": "신청 953/10 · 배송형 · 블로그(wkdghals2)로 신청",
+   "keys": [
+    "url:dinnerqueen.net/taste/1697854"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 578
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[바구니가득농장] 설향딸기 0차",
+   "prize": "설향딸기 800g 24구 / 1개",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1697671",
+   "announcedAt": "2026-12-21",
+   "note": "신청 1,244/10 · 배송형 · 블로그(wkdghals2)로 신청",
+   "keys": [
+    "url:dinnerqueen.net/taste/1697671"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 579
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[베리라이스카페] 설향딸기 0차",
+   "prize": "설향딸기 850g 1팩 / 1개",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1697687",
+   "announcedAt": "2026-12-21",
+   "note": "신청 1,146/10 · 배송형 · 블로그(wkdghals2)로 신청",
+   "keys": [
+    "url:dinnerqueen.net/taste/1697687"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 580
   }
  ]
 }
