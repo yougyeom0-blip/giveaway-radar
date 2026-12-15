@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-15T08:24:58+09:00",
+ "generatedAt": "2026-12-15T10:08:46+09:00",
  "today": "2026-12-15",
  "source": "서브폰 3 장부",
- "count": 254,
+ "count": 259,
  "summary": {
-  "total": 254,
+  "total": 259,
   "won": 0,
   "lost": 4,
-  "wait": 250,
-  "withAnnounce": 146,
+  "wait": 255,
+  "withAnnounce": 144,
   "announcePassed": 12
  },
  "byKey": {
@@ -5149,6 +5149,81 @@
    "keys": [
     "url:youtube.com/watch?v=MS4Nsltj5oM"
    ]
+  },
+  {
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "29 뷰티 루틴 써보고 싶은 뷰티템 댓글 이벤트",
+   "prize": "러쉬 스모어스 샤워젤·설화수 윤조에센스 기획세트·정샘물 아티스트 아이 팔레트 등 (27명)",
+   "deadline": "2026-12-19",
+   "url": "https://www.instagram.com/p/DgtWWDGAW68/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@29cm.official 신규 팔로우 완료(오늘 팔로우 5번째), 댓글 게시 확인(댓글 수 775→776)",
+   "keys": [
+    "insta:DgtWWDGAW68"
+   ],
+   "no": 256
+  },
+  {
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "카카오메이커스 다정한 연말 인사 남기고 춘식이 쿠션 받아가세요",
+   "prize": "춘식이 쿠션 (100명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/DgpDqfdiJDL/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@kakaomakers 팔로우 요구 없음(이미 팔로우 중), 댓글만으로 참여(댓글 수 299→300)",
+   "keys": [
+    "insta:DgpDqfdiJDL"
+   ],
+   "no": 257
+  },
+  {
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "삼천리EV 스타필드 마켓 광명점 BYD 팝업쇼룸 오픈 기념 댓글 이벤트",
+   "prize": "배달의민족 10,000원권 1명, CU 상품권 5,000원권 4명, 메가MGC커피 HOT 아메리카노 15명 (20명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/DgwdctuFPPB/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@byd_samchully 신규 팔로우 완료(오늘 팔로우 6번째), 친구 태그 댓글(@jamesgyeom) 게시 확인(댓글 수 162→163)",
+   "keys": [
+    "insta:DgwdctuFPPB"
+   ],
+   "no": 258
+  },
+  {
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "신제품 피아또 매립세면수전이 출시됐어요!",
+   "prize": "네이버페이 1만원 모바일 포인트쿠폰 (20명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/DgtPh1cEytG/",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "@lauche.official 신규 팔로우 완료(오늘 팔로우 7번째), 3가지 포인트 중 ① 플랫디자인 선택 댓글 게시 확인(댓글 수 1055→1056)",
+   "keys": [
+    "insta:DgtPh1cEytG"
+   ],
+   "no": 259
+  },
+  {
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "네이처스팜 크리스마스 깜짝 선물 팔로우 이벤트",
+   "prize": "마이타민업 5명·토라키즈 젤리 5명·파리바게뜨 케이크 10명 (20명)",
+   "deadline": "2026-12-19",
+   "url": "https://www.instagram.com/p/Dg6U7XgCULi/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "@naturespharm.official 신규 팔로우 완료(오늘 팔로우 8번째·한도 소진), 게시물 좋아요 + 🎄 댓글 게시 확인(댓글 수 658→659)",
+   "keys": [
+    "insta:Dg6U7XgCULi"
+   ],
+   "no": 260
   }
  ]
 }
