@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-15T10:40:00+09:00",
+ "generatedAt": "2026-12-15T10:00:00+09:00",
  "today": "2026-12-15",
  "source": "서브폰 1 장부 441",
- "count": 525,
+ "count": 537,
  "summary": {
-  "total": 525,
+  "total": 537,
   "won": 0,
   "lost": 0,
-  "wait": 525,
-  "withAnnounce": 275,
-  "announcePassed": 0
+  "wait": 537,
+  "withAnnounce": 291,
+  "announcePassed": 27
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -176,7 +176,7 @@
   "insta:DgwAPCcj18A": 78,
   "gform:1FAIpQLSd0YJEF2JgN-pDFwlbwKf7am40NmlIlpJymt89jIKYZLBTfuw": 78,
   "insta:DgwB4aTE2pI": 79,
-  "gform:1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ": 79,
+  "gform:1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ": 539,
   "insta:DgyVB3xzuVE": 80,
   "insta:DgwC5kFj6Xg": 81,
   "insta:Dgt4pvzjzR9": 82,
@@ -317,7 +317,7 @@
   "naverform:DEPwrnAmG82": 190,
   "insta:DgXrVKhzxE5": 191,
   "insta:Df6f3hrkR19": 192,
-  "gform:1FAIpQLSeo82craizMOCtQS21Vx37ewcH2zdgXcuqIfHuTItg6TfPUgw": 384,
+  "gform:1FAIpQLSeo82craizMOCtQS21Vx37ewcH2zdgXcuqIfHuTItg6TfPUgw": 537,
   "url:srv.sthp.kr/survey/20260453/": 193,
   "title:인천항만공사 홈페이지 이용자 만족도 조사": 193,
   "url:srv.sthp.kr/survey/20260454/": 194,
@@ -326,7 +326,7 @@
   "gform:1FAIpQLScEJOLY5vQVwepOBbjfd6VdEf2B02PsOG-DzJPSmZvmkKIR6Q": 197,
   "gform:1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ": 198,
   "gform:1FAIpQLSc99EdUa6fRDl_CaspD-U_s2aanCI6pKRCewkIMXSikVtxFAQ": 199,
-  "gform:1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ": 200,
+  "gform:1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ": 536,
   "gform:1FAIpQLScpgI_s9cbzGdlAOObxvdfWk5GrYiQHL2PDeQ-XiwlhZFUowQ": 201,
   "gform:1FAIpQLSeKubMiPyOxp5IuHZ34MgHrk9Ll3_OfPcGmegdemxCMGgWGNg": 202,
   "gform:1FAIpQLSdSwewX-QML0Vh_s2QHPknZFxi-Uoh3WKBz1mtAG6DOh28IuA": 203,
@@ -576,7 +576,7 @@
   "ytvideo:HlCdMgv9gsw": 343,
   "url:reb.or.kr/r-one/portal/etc/event01/insertBulletinPage.do": 344,
   "url:mogef.go.kr/cp/ocp/cp_ocp_s001d.do?mid=evt800": 345,
-  "gform:1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ": 345,
+  "gform:1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ": 533,
   "url:vo.la/qCeD78L": 346,
   "gform:1FAIpQLScVgzYVYTmpSyla-bxb2UA_U5S-Ai56IBkhIax4LRGH6ChbVA": 346,
   "url:ktc.go.kr/noticeView.do?bbsId=313&menuId=23": 347,
@@ -668,7 +668,7 @@
   "title:촉석루12월호진주능력시험": 381,
   "ig:DgmkFGsk7Iy": 382,
   "title:서울에너지공사의열번째생일을축하해주세요": 382,
-  "gform:1FAIpQLSdC2MxpVigjskfRGYDJH-iuMQombZXOLEFo3luyyHajUh0K5Q": 383,
+  "gform:1FAIpQLSdC2MxpVigjskfRGYDJH-iuMQombZXOLEFo3luyyHajUh0K5Q": 538,
   "title:자동차주행거리통계대국민의견설문조사": 383,
   "title:hoya인스타팔로우이벤트": 384,
   "nform:6LDZK9KhPMO": 385,
@@ -881,7 +881,23 @@
   "insta:DgeNX7DE8xb": 513,
   "insta:DgY4-hxhzje": 514,
   "insta:DgbRVgEn6Tc": 515,
-  "insta:DgtQC4cBfg3": 516
+  "insta:DgtQC4cBfg3": 516,
+  "insta:DgooUTRPsk7": 528,
+  "gform:1FAIpQLSeBEA2iJ0CyNP7k_UtsNHDMUJO3pTj4gT4-JceuGqmOZihF9A": 528,
+  "insta:DgcFzcBPCxu": 529,
+  "gform:1FAIpQLSd3O8wH8_dSbiw6-2bGSq6yJmDdijuRd42C-nvyKN0r4Uq-PQ": 529,
+  "gform:1FAIpQLSextsK-IyWnNwUEPnyl4WN-xvSpbR5g2QPeaGyZHaxthWstCg": 530,
+  "insta:DgglPLKD4A5": 530,
+  "naverform:7iOXcjlskDQ": 531,
+  "insta:Dgod42PjWbi": 531,
+  "gform:1FAIpQLSdN4V48Uu7FZbzPlMogxyxXrI4RCx31qIGQZ5ve9L1_ZxNAsw": 532,
+  "insta:Dgw1a9Ln5jZ": 532,
+  "gshort:qBqAYrDdLrEm7ANK9": 533,
+  "gform:1FAIpQLScYElu26Ul6edLGlHMtM34BigwtiXm6VQPHvNdOB5JoGN6fDQ": 534,
+  "naverform:Ls7MXaHMEvA": 535,
+  "url:gg.go.kr/myggd_hot/user/event26.do": 535,
+  "gshort:muEPYC9Xp81wTVfB8": 536,
+  "gshort:pNj9rxWJKGv9x2Hp7": 538
  },
  "entries": [
   {
@@ -9642,6 +9658,207 @@
     "url:sayview.co.kr/campaigns/19c58650-8a63-4f2b-88f1-2dc4b619e377",
     "title:[재택] 궁합 타로(10장) 2인 궁합상담 무료 체험 (온라인·앱)"
    ]
+  },
+  {
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "한국도로공사 길통이·차로차로 10주년 캐릭터 순서 퍼즐 이벤트",
+   "prize": "10주년 기념 미니키링 인형세트 100명 + 캐릭터 키캡키링 100명",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgooUTRPsk7/",
+   "announcedAt": "2026-12-23",
+   "note": "@koreaexpressway 좋아요·댓글(정답 A-2, B-1, C-3) + 구글폼 제출 완료(응답 기록됨)",
+   "keys": [
+    "insta:DgooUTRPsk7",
+    "gform:1FAIpQLSeBEA2iJ0CyNP7k_UtsNHDMUJO3pTj4gT4-JceuGqmOZihF9A"
+   ],
+   "result": "대기",
+   "no": 528
+  },
+  {
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "한국도로공사 2026 연말결산 댓글 이벤트",
+   "prize": "배달의민족 모바일 상품권 1만원권 15명",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgcFzcBPCxu/",
+   "announcedAt": "2026-12-24",
+   "note": "좋아요·댓글 기존 완료 상태 + 구글폼 제출 완료(중복 응답은 마지막 것 인정)",
+   "keys": [
+    "insta:DgcFzcBPCxu",
+    "gform:1FAIpQLSd3O8wH8_dSbiw6-2bGSq6yJmDdijuRd42C-nvyKN0r4Uq-PQ"
+   ],
+   "result": "대기",
+   "no": 529
+  },
+  {
+   "appliedAt": "2026-12-15",
+   "platform": "구글폼",
+   "title": "[서점ON] 2026 서비스 이용자(일반회원) 만족도 조사",
+   "prize": "다이소 모바일 상품권 5,000원권 100명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSextsK-IyWnNwUEPnyl4WN-xvSpbR5g2QPeaGyZHaxthWstCg/viewform",
+   "announcedAt": "2026-12-28",
+   "note": "7페이지 29문항 제출 완료. 미이용자 경로(알고 있지만 이용경험 없음)로 응답, 지역 경남·30대 남성",
+   "keys": [
+    "gform:1FAIpQLSextsK-IyWnNwUEPnyl4WN-xvSpbR5g2QPeaGyZHaxthWstCg",
+    "insta:DgglPLKD4A5"
+   ],
+   "result": "대기",
+   "no": 530
+  },
+  {
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "서울시교육청 '내 알고리즘에 서울교육 ON' 이벤트",
+   "prize": "네이버페이 5,000원권 200명",
+   "deadline": "2026-12-28",
+   "deadlineTime": "23:30",
+   "url": "https://form.naver.com/response/7iOXcjlskDQ",
+   "announcedAt": "2026-12-30",
+   "note": "@now_seouledu 팔로우·좋아요·댓글 후 DM으로 받은 네이버폼 제출 완료(jamesgyeom)",
+   "keys": [
+    "naverform:7iOXcjlskDQ",
+    "insta:Dgod42PjWbi"
+   ],
+   "result": "대기",
+   "no": 531
+  },
+  {
+   "appliedAt": "2026-12-15",
+   "platform": "구글폼",
+   "title": "2026년 함께학교 이용자 만족도 조사",
+   "prize": "편의점 모바일 상품권 5,000원권 100명",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdN4V48Uu7FZbzPlMogxyxXrI4RCx31qIGQZ5ve9L1_ZxNAsw/viewform",
+   "announcedAt": "2026-12-22",
+   "note": "일반회원·이용경험 없음 경로로 11문항+경품응모(휴대전화) 제출 완료",
+   "keys": [
+    "gform:1FAIpQLSdN4V48Uu7FZbzPlMogxyxXrI4RCx31qIGQZ5ve9L1_ZxNAsw",
+    "insta:Dgw1a9Ln5jZ"
+   ],
+   "result": "대기",
+   "no": 532
+  },
+  {
+   "appliedAt": "2026-12-15",
+   "platform": "구글폼",
+   "title": "2026년도 성평등가족부 대표 누리집 이용 만족도 조사",
+   "prize": "커피·제과 상품권 1만원권 상당 300명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://forms.gle/qBqAYrDdLrEm7ANK9",
+   "announcedAt": "2026-12-24",
+   "note": "16문항 제출 완료(30대 남성·민간기업, 휴대전화 뒷번호 95251069)",
+   "keys": [
+    "gshort:qBqAYrDdLrEm7ANK9",
+    "gform:1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ"
+   ],
+   "result": "대기",
+   "no": 533
+  },
+  {
+   "appliedAt": "2026-12-15",
+   "platform": "구글폼",
+   "title": "「공공디자인 파일럿」 국민수요 발굴 캠페인 (공공장소·서비스 불편 경험 설문)",
+   "prize": "편의점 모바일 금액권 5,000원 150명 + 우수사례 올리브영 5만원권 10명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScYElu26Ul6edLGlHMtM34BigwtiXm6VQPHvNdOB5JoGN6fDQ/viewform",
+   "announcedAt": "2026-12-24",
+   "note": "4페이지 제출 완료(버스정류장 안내·조명 불편 사례). 발표 12-24 공고 기준",
+   "keys": [
+    "gform:1FAIpQLScYElu26Ul6edLGlHMtM34BigwtiXm6VQPHvNdOB5JoGN6fDQ"
+   ],
+   "result": "대기",
+   "no": 534
+  },
+  {
+   "appliedAt": "2026-12-15",
+   "platform": "네이버폼",
+   "title": "경기도 뉴스레터 퀴즈 미션 4주차 (나의 경기도 핫)",
+   "prize": "네이버페이 포인트 5,000원권 (주차별 50명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/Ls7MXaHMEvA",
+   "announcedAt": "2026-12-25",
+   "note": "정답 '국가철도망' 제출 완료. 뉴스레터 구독은 하지 않아 구독자 우대 대상은 아님",
+   "keys": [
+    "naverform:Ls7MXaHMEvA",
+    "url:gg.go.kr/myggd_hot/user/event26.do"
+   ],
+   "result": "대기",
+   "no": 535
+  },
+  {
+   "appliedAt": "2026-12-15",
+   "platform": "구글폼",
+   "title": "2026 지역N문화 만족도 조사 이벤트",
+   "prize": "이디야 아메리카노 100명 + 카카오 선물하기 3만원권 10명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://forms.gle/muEPYC9Xp81wTVfB8",
+   "announcedAt": "2026-12-18",
+   "note": "4페이지 제출 완료(첫 방문·30대 남성)",
+   "keys": [
+    "gshort:muEPYC9Xp81wTVfB8",
+    "gform:1FAIpQLSczztCK1snD_4EMqBkzm75eAcayGNM3DIDdz8A6hJva7y_zeQ"
+   ],
+   "result": "대기",
+   "no": 536
+  },
+  {
+   "appliedAt": "2026-12-15",
+   "platform": "구글폼",
+   "title": "[HOYA] 인스타그램 팔로우 이벤트",
+   "prize": "아웃백 10만원 상품권 10명 + 스타벅스 아메리카노 100명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeo82craizMOCtQS21Vx37ewcH2zdgXcuqIfHuTItg6TfPUgw/viewform",
+   "announcedAt": "2026-12-17",
+   "note": "@hoyalenskorea 기존 팔로우 상태 확인 후 jamesgyeom으로 제출 완료",
+   "keys": [
+    "gform:1FAIpQLSeo82craizMOCtQS21Vx37ewcH2zdgXcuqIfHuTItg6TfPUgw"
+   ],
+   "result": "대기",
+   "no": 537
+  },
+  {
+   "appliedAt": "2026-12-15",
+   "platform": "구글폼",
+   "title": "한국교통안전공단 자동차 주행거리 통계 대국민 의견 설문",
+   "prize": "네이버페이 포인트 5,000원권 100명",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://forms.gle/pNj9rxWJKGv9x2Hp7",
+   "announcedAt": "2026-12-22",
+   "note": "퀴즈(37.8km)·의견 제출 완료",
+   "keys": [
+    "gshort:pNj9rxWJKGv9x2Hp7",
+    "gform:1FAIpQLSdC2MxpVigjskfRGYDJH-iuMQombZXOLEFo3luyyHajUh0K5Q"
+   ],
+   "result": "대기",
+   "no": 538
+  },
+  {
+   "appliedAt": "2026-12-15",
+   "platform": "구글폼",
+   "title": "2026년도 사학연금 홍보성과측정 종합 설문조사",
+   "prize": "투썸플레이스 아이스 아메리카노R 모바일 기프티콘 300명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ/viewform",
+   "announcedAt": "2026-12-22",
+   "note": "5페이지 제출 완료(일반 국민, 블로그·유튜브·인스타 중심 응답)",
+   "keys": [
+    "gform:1FAIpQLSchg0pcHMCJ8rLQErYIEv589vYx5GoSiDFPvHejoCz1wIy0BQ"
+   ],
+   "result": "대기",
+   "no": 539
   }
  ]
 }
