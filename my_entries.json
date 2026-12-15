@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-16T08:11:15+09:00",
+ "generatedAt": "2026-12-16T08:45:00+09:00",
  "today": "2026-12-16",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 763,
+ "count": 769,
  "summary": {
-  "total": 763,
+  "total": 769,
   "won": 2,
   "lost": 18,
-  "wait": 743,
-  "withAnnounce": 267,
+  "wait": 749,
+  "withAnnounce": 269,
   "announcePassed": 40
  },
  "byKey": {
@@ -2741,7 +2741,19 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
-  }
+  },
+  "gform:1faipqlsflt9b2tdy_djk0quqziw4r7yqpcezknzv6sgl6fqlwhj8kqw": 781,
+  "title:대한어머니회계란설문": 781,
+  "url:1894.or.kr/main/?menu=346": 782,
+  "title:동학농민혁명12월홈페이지퀴즈": 782,
+  "url:happyedu.moe.go.kr/happy/happyEventPopup.do": 783,
+  "title:행복한교육겨울호빈칸퀴즈": 783,
+  "naverform:jw5acryrkp9": 784,
+  "title:경기도의회홈페이지만족도": 784,
+  "naverform:6bpfs7ygqoi": 785,
+  "title:대덕라이프십자말풀이": 785,
+  "naverform:4ncnnlpidss": 786,
+  "title:국가어항2차설문조사": 786
  },
  "entries": [
   {
@@ -16002,6 +16014,108 @@
    "keys": [
     "naverform:JjrD6W0OeUR",
     "title:로봇랜드3백만번째고객감사"
+   ]
+  },
+  {
+   "no": 781,
+   "appliedAt": "2026-12-16",
+   "platform": "구글폼",
+   "title": "대한어머니회중앙회 계란 공급·안전관리·가격 인식조사 설문 이벤트",
+   "prize": "3,000원 기프티콘 (2,000명)",
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "6페이지 32문항 완주 · 제출 완료(응답 기록)",
+   "keys": [
+    "gform:1faipqlsflt9b2tdy_djk0quqziw4r7yqpcezknzv6sgl6fqlwhj8kqw",
+    "title:대한어머니회계란설문"
+   ]
+  },
+  {
+   "no": 782,
+   "appliedAt": "2026-12-16",
+   "platform": "자체사이트",
+   "title": "동학농민혁명기념재단 2026년 12월 홈페이지 퀴즈 이벤트",
+   "prize": "네이버페이 1만원 상품권 (추첨)",
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "url": "https://www.1894.or.kr/main/?menu=346&no=23",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "즉석 퀴즈 정답 3번 선택 · 성함·연락처 입력 · '이벤트 참여가 완료되었습니다' 확인",
+   "keys": [
+    "url:1894.or.kr/main/?menu=346",
+    "title:동학농민혁명12월홈페이지퀴즈"
+   ]
+  },
+  {
+   "no": 783,
+   "appliedAt": "2026-12-16",
+   "platform": "자체사이트",
+   "title": "행복한교육 2026년 겨울호 빈칸 퀴즈 (교육부)",
+   "prize": "모바일 상품권 (추첨·인원 미정)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://happyedu.moe.go.kr/happy/happyEventPopup.do",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "정답 '사회정서' · '이벤트가 참여되었습니다' 확인",
+   "keys": [
+    "url:happyedu.moe.go.kr/happy/happyEventPopup.do",
+    "title:행복한교육겨울호빈칸퀴즈"
+   ]
+  },
+  {
+   "no": 784,
+   "appliedAt": "2026-12-16",
+   "platform": "네이버폼",
+   "title": "경기도의회 홈페이지 만족도 설문조사",
+   "prize": "커피 기프티콘 (100명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/JW5aCRYrKp9",
+   "result": "대기",
+   "announcedAt": "2026-12-30",
+   "note": "23문항 완주 · '답변이 제출되었습니다' 확인",
+   "keys": [
+    "naverform:jw5acryrkp9",
+    "title:경기도의회홈페이지만족도"
+   ]
+  },
+  {
+   "no": 785,
+   "appliedAt": "2026-12-16",
+   "platform": "네이버폼",
+   "title": "대덕라이프 2026년 12월호(263호) 십자말풀이 정답입력",
+   "prize": "모바일 기프티콘 (추첨)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "23:30",
+   "url": "https://form.naver.com/response/6bPFs7yGQOI",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "십자말 10단어 입력 · 제출 완료",
+   "keys": [
+    "naverform:6bpfs7ygqoi",
+    "title:대덕라이프십자말풀이"
+   ]
+  },
+  {
+   "no": 786,
+   "appliedAt": "2026-12-16",
+   "platform": "네이버폼",
+   "title": "한국어촌어항공단 2026년 2차 국가어항 인식도 설문조사",
+   "prize": "모바일 커피쿠폰 (30명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "18:00",
+   "url": "https://form.naver.com/response/4NCnNLpiDSS",
+   "result": "대기",
+   "announcedAt": "2026-12-27",
+   "note": "2페이지 17문항 완주 · '답변이 제출되었습니다' 확인",
+   "keys": [
+    "naverform:4ncnnlpidss",
+    "title:국가어항2차설문조사"
    ]
   }
  ]
