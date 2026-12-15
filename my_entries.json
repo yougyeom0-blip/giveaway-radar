@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-15T12:05:54+09:00",
+ "generatedAt": "2026-12-15T06:30:00+00:00",
  "today": "2026-12-15",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 698,
+ "count": 703,
  "summary": {
-  "total": 698,
+  "total": 703,
   "won": 1,
   "lost": 18,
-  "wait": 679,
+  "wait": 684,
   "withAnnounce": 255,
   "announcePassed": 27
  },
@@ -2899,6 +2899,54 @@
   "title:김해시tv우리중에1등급이한명쯤은있겠지농업직홍무원ep11댓글이벤트": {
    "no": 715,
    "title": "[김해시TV] 우리 중에 1등급이 한명쯤은 있겠지 [농업직홍무원 EP.11] 댓글 이벤트",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSehMLOL_GcQKmC3btD9XxXpL467gQZ-LrM2HquaS-ZRCmqUYw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026년로봇산업고객인지도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:nabo.go.kr/ko/fiscalquiz/quiz.do?key=2512040084": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026년12월국회예산정책처재정퀴즈": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgWFfbHhfmT": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:일그램1만팔로워달성축하댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgoMt4qD3Di": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:현대해상다이렉트현대적선택이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:현대해상다이렉트현대적선택event": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLScaT_mHxue-dUsG5zFV1b34nrAZHP5shSD8Sxtz64C3DDU-IA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:AI캠퍼스이벤트프로그래머스와역량양키우기": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:ai캠퍼스이벤트프로그래머스와역량키우기": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -15084,6 +15132,91 @@
     "title:김해시tv우리중에1등급이한명쯤은있겠지농업직홍무원ep11댓글이벤트"
    ],
    "result": "대기"
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026년 로봇산업 고객 인지도 조사",
+   "prize": "추첨 기프티콘 (100명)",
+   "deadline": "2026-12-16",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSehMLOL_GcQKmC3btD9XxXpL467gQZ-LrM2HquaS-ZRCmqUYw/viewform",
+   "note": "7페이지 인식조사. 성별 남성·30대·영남권·구독 채널 유튜브+인스타·구독 6개월 미만, 로봇 인식 리커트 18문항 동의 응답 + 참고 콘텐츠·자유 의견 + 성함·연락처 → \"응답이 기록되었습니다\" 확인",
+   "keys": [
+    "gform:1FAIpQLSehMLOL_GcQKmC3btD9XxXpL467gQZ-LrM2HquaS-ZRCmqUYw",
+    "title:2026년로봇산업고객인지도조사"
+   ],
+   "no": 716,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "자체사이트",
+   "title": "2026년 12월 국회예산정책처 재정퀴즈",
+   "prize": "모바일 커피쿠폰 (정답자 중 추첨)",
+   "deadline": "2026-12-31",
+   "url": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2512040084",
+   "note": "유보통합 완성 목표 시점 3지선다 → 2번 2028년 선택, 성함·휴대전화 등록 → \"응모가 완료되었습니다\" 알림 확인",
+   "keys": [
+    "url:nabo.go.kr/ko/fiscalquiz/quiz.do?key=2512040084",
+    "title:2026년12월국회예산정책처재정퀴즈"
+   ],
+   "no": 717,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "일그램 1만 팔로워 달성 축하 댓글 이벤트",
+   "prize": "커피 쿠폰 (10명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/DgWFfbHhfmT/",
+   "note": "@seoulabor_center 신규 팔로우 + 게시물 좋아요 + 1만 팔로워 축하·노동정보 감사 댓글 게시(@yougyeom0, 댓글 1113→1114 확인). 태그 없음",
+   "keys": [
+    "insta:DgWFfbHhfmT",
+    "title:일그램1만팔로워달성축하댓글이벤트"
+   ],
+   "no": 718,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[현대해상 다이렉트] 현대적 선택 EVENT",
+   "prize": "네이버페이 포인트 1만원 (30명)",
+   "deadline": "2026-12-17",
+   "url": "https://www.instagram.com/p/DgoMt4qD3Di/",
+   "note": "@hyundaimarine 신규 팔로우 + 정답 1번(카카오 안전운전 할인특약) 댓글 게시(@yougyeom0, 댓글 1434→1435 확인). 태그 없음",
+   "keys": [
+    "insta:DgoMt4qD3Di",
+    "title:현대해상다이렉트현대적선택이벤트"
+   ],
+   "no": 719,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "[AI 캠퍼스 이벤트] 프로그래머스와 역량(羊) 키우기",
+   "prize": "배달의민족 5만원 상품권·투썸 아메리카노 등 (13명)",
+   "deadline": "2027-01-10",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScaT_mHxue-dUsG5zFV1b34nrAZHP5shSD8Sxtz64C3DDU-IA/viewform",
+   "note": "1분 설문. 역량 선택·원픽 과정·서술 1문항 + 개인정보·마케팅 동의 → \"AI 캠퍼스 오픈 이벤트 참여 구글폼이 제출되었습니다\" 확인",
+   "keys": [
+    "gform:1FAIpQLScaT_mHxue-dUsG5zFV1b34nrAZHP5shSD8Sxtz64C3DDU-IA",
+    "title:AI캠퍼스이벤트프로그래머스와역량양키우기"
+   ],
+   "no": 720,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
   }
  ]
 }
