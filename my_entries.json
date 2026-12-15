@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 680,
+ "count": 684,
  "summary": {
-  "total": 680,
+  "total": 684,
   "won": 1,
   "lost": 18,
-  "wait": 661,
+  "wait": 665,
   "withAnnounce": 255,
   "announcePassed": 27
  },
@@ -2685,6 +2685,54 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
+  },
+  "url:koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do": {
+   "no": 698,
+   "title": "2026년 장애통계데이터포털 이용자 만족도 및 의견 조사",
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "title:2026년장애통계데이터포털이용자만족도및의견조사": {
+   "no": 698,
+   "title": "2026년 장애통계데이터포털 이용자 만족도 및 의견 조사",
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "gform:1FAIpQLSebkfHZ0LBfUFfdbgPGJCgOKxMQyjkelrEjsurqVpAWXiHe9Q": {
+   "no": 699,
+   "title": "도전! 광업 골든벨 (광업 퀴즈 이벤트)",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:도전광업골든벨광업퀴즈이벤트": {
+   "no": 699,
+   "title": "도전! 광업 골든벨 (광업 퀴즈 이벤트)",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA": {
+   "no": 700,
+   "title": "2026 문화예술 홍보 서포터즈 「문화G기」 시민 만족도 조사 (김포문화재단)",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026문화예술홍보서포터즈문화G기시민만족도조사김포문화재단": {
+   "no": 700,
+   "title": "2026 문화예술 홍보 서포터즈 「문화G기」 시민 만족도 조사 (김포문화재단)",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DguGas-hQXJ": {
+   "no": 701,
+   "title": "카누 디카페인 체크리스트 댓글 이벤트 (동서식품)",
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:카누디카페인체크리스트댓글이벤트동서식품": {
+   "no": 701,
+   "title": "카누 디카페인 체크리스트 댓글 이벤트 (동서식품)",
+   "result": "대기",
+   "announcedAt": "2026-12-18"
   }
  },
  "entries": [
@@ -14562,6 +14610,74 @@
     "naverform:JjrD6W0OeUR",
     "title:로봇랜드3백만번째고객감사"
    ]
+  },
+  {
+   "no": 698,
+   "appliedAt": "2026-12-15",
+   "platform": "자체사이트",
+   "title": "2026년 장애통계데이터포털 이용자 만족도 및 의견 조사",
+   "prize": "모바일 상품권 5,000원 상당 (100명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do/7",
+   "announcedAt": "2026-12-23",
+   "note": "한국장애인개발원 온라인 만족도조사 40문항(방문빈도·활용기능·5점척도 40문항) + 개선·만족·추가서비스 의견 + 성명·휴대전화 → \"설문응답이 정상적으로 처리되었습니다\" 확인",
+   "keys": [
+    "url:koddi.or.kr/stat/html/user/opm/odem/operMngDgstfnExmn.do",
+    "title:2026년장애통계데이터포털이용자만족도및의견조사"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 699,
+   "appliedAt": "2026-12-15",
+   "platform": "구글폼",
+   "title": "도전! 광업 골든벨 (광업 퀴즈 이벤트)",
+   "prize": "1만원 커피쿠폰 (다득점자 중 25명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSebkfHZ0LBfUFfdbgPGJCgOKxMQyjkelrEjsurqVpAWXiHe9Q/viewform",
+   "announcedAt": "",
+   "note": "OX 5문항 정답(1 O · 2 X · 3 석회석 · 4 핵심광물 · 5 광업법) + 이름·핸드폰·소속 + 동의 → \"응답이 기록되었습니다\"",
+   "keys": [
+    "gform:1FAIpQLSebkfHZ0LBfUFfdbgPGJCgOKxMQyjkelrEjsurqVpAWXiHe9Q",
+    "title:도전광업골든벨광업퀴즈이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 700,
+   "appliedAt": "2026-12-15",
+   "platform": "구글폼",
+   "title": "2026 문화예술 홍보 서포터즈 「문화G기」 시민 만족도 조사 (김포문화재단)",
+   "prize": "스타벅스 커피 쿠폰 1만원권 (40명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA/viewform",
+   "announcedAt": "",
+   "note": "7섹션 15문항. 30대·유튜브 채널·몇 번 접함·관심 보통·품질 보통 + 자유 의견 + 개인정보 동의 + 성함·연락처 → \"응답이 기록되었습니다\" 확인",
+   "keys": [
+    "gform:1FAIpQLScX2nrqzgvsZf4jwA3GD9lLhONrRNbaKXcuZ3ts8pFLLuWBsA",
+    "title:2026문화예술홍보서포터즈문화G기시민만족도조사김포문화재단"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 701,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "카누 디카페인 체크리스트 댓글 이벤트 (동서식품)",
+   "prize": "카누 디카페인 오피스 디스펜서 (500명)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DguGas-hQXJ/",
+   "announcedAt": "2026-12-18",
+   "note": "@kanucoffee.official 신규 팔로우 + 체크리스트 5개·연말 야근 동료 응원 댓글 게시(@yougyeom0). 댓글 수 2954→2955로 게시 확인. PLUS 이벤트(프로필 링크 폼)는 링크 확인 불가로 미참여",
+   "keys": [
+    "insta:DguGas-hQXJ",
+    "title:카누디카페인체크리스트댓글이벤트동서식품"
+   ],
+   "result": "대기"
   }
  ]
 }
