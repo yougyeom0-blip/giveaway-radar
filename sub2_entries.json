@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-15T11:05:00+09:00",
- "today": "2026-12-15",
+ "generatedAt": "2026-12-16T09:20:00+09:00",
+ "today": "2026-12-16",
  "source": "서브폰 2 장부",
- "count": 743,
+ "count": 753,
  "summary": {
-  "total": 743,
+  "total": 753,
   "won": 0,
   "lost": 0,
-  "wait": 726,
-  "withAnnounce": 472,
+  "wait": 753,
+  "withAnnounce": 480,
   "announcePassed": 0
  },
  "byKey": {
@@ -1653,7 +1653,23 @@
   "gform:None": 1,
   "gform:1FAIpQLSd6Gwza19WQ2QNQbC_TY1b1_woG3RIZlksPqmna3DaZOCnqlQ": 1,
   "yt:VY6IFvBQ0Ts": 1,
-  "url:youtube.com/watch?v=vy6ifvbq0ts": 1
+  "url:youtube.com/watch?v=vy6ifvbq0ts": 1,
+  "gform:1FAIpQLSfqhGpzJ4-7TtEMEN5UFD3PDBD8iHcHmfr3t9rkuNxVTe9P4A": 1,
+  "yt:EPFvhj1zeW0": 1,
+  "url:youtube.com/watch?v=epfvhj1zew0": 1,
+  "yt:NhdzTQKtgxs": 1,
+  "url:youtube.com/watch?v=nhdztqktgxs": 1,
+  "yt:8ziJv3AWxU4": 1,
+  "url:youtube.com/watch?v=8zijv3awxu4": 1,
+  "gform:1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q": 1,
+  "nform:EP3khT2pyL2": 1,
+  "nform:BFJcwyi3BmW": 1,
+  "yt:M286v8SSWHw": 1,
+  "gshort:M286v8SSWHw": 1,
+  "yt:RJjeKIIDp7w": 1,
+  "url:youtube.com/watch?v=rjjekiidp7w": 1,
+  "yt:IfWAAUhXr1E": 1,
+  "url:youtube.com/watch?v=ifwaauhxr1e": 1
  },
  "entries": [
   {
@@ -14493,6 +14509,172 @@
     "yt:VY6IFvBQ0Ts",
     "url:youtube.com/watch?v=vy6ifvbq0ts"
    ]
+  },
+  {
+   "no": 744,
+   "appliedAt": "2026-12-16",
+   "title": "식약처 안심패밀리 출동! GMO 완전표시제 OX퀴즈",
+   "prize": "편의점 모바일 상품권 5천원권 · 60명",
+   "deadline": "2026-12-17",
+   "deadlineTime": "23:59",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfqhGpzJ4-7TtEMEN5UFD3PDBD8iHcHmfr3t9rkuNxVTe9P4A/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "OX 4문항(O·O·X·X)+개인정보 동의, 인스타 @bigcutyj·휴대폰 기입, 제출 완료",
+   "keys": [
+    "gform:1FAIpQLSfqhGpzJ4-7TtEMEN5UFD3PDBD8iHcHmfr3t9rkuNxVTe9P4A"
+   ]
+  },
+  {
+   "no": 745,
+   "appliedAt": "2026-12-16",
+   "title": "삼성전기피디아 시즌2 EP.3 MLCC 세라믹 편 댓글",
+   "prize": "CGV 1만원 상품권 · 10명",
+   "deadline": "2026-12-16",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=EPFvhj1zeW0",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "기존 구독 유지·좋아요 신규, 일상 과학 궁금증 댓글 게시 @gamethreesang 확인",
+   "keys": [
+    "yt:EPFvhj1zeW0",
+    "url:youtube.com/watch?v=epfvhj1zew0"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 746,
+   "appliedAt": "2026-12-16",
+   "title": "iM뱅크 이계모임 EP.4 댄스 편 댓글",
+   "prize": "네이버페이 포인트 2만원 교환권 · 5명",
+   "deadline": "2026-12-16",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=NhdzTQKtgxs",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "기존 구독·좋아요 처리 확인, 장면 언급 감상 댓글 게시 확인",
+   "keys": [
+    "yt:NhdzTQKtgxs",
+    "url:youtube.com/watch?v=nhdztqktgxs"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 747,
+   "appliedAt": "2026-12-16",
+   "title": "키즈시아(어린이문화원) 12월 소식 댓글",
+   "prize": "네이버페이 2만원권 · 10명",
+   "deadline": "2026-12-16",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=8ziJv3AWxU4",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "기존 구독·좋아요 유지, 뉴스룸 6화 소감 댓글 게시 확인",
+   "keys": [
+    "yt:8ziJv3AWxU4",
+    "url:youtube.com/watch?v=8zijv3awxu4"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 748,
+   "appliedAt": "2026-12-16",
+   "title": "2026년 부산항 10대 성과 대국민 투표",
+   "prize": "커피 기프티콘 · 100명",
+   "deadline": "2026-12-16",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "성과 3개 선택+휴대폰번호, 제출 완료",
+   "keys": [
+    "gform:1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 749,
+   "appliedAt": "2026-12-16",
+   "title": "제4회 광산뮤직ON페스티벌 시민의견수렴 이벤트",
+   "prize": "모바일 커피 쿠폰 1만원 상당 · 150명",
+   "deadline": "2026-12-16",
+   "platform": "네이버폼(비로그인)",
+   "url": "https://form.naver.com/response/EP3khT2pyL2",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "26문항 설문 제출 완료(비로그인 폼)",
+   "keys": [
+    "nform:EP3khT2pyL2"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 750,
+   "appliedAt": "2026-12-16",
+   "title": "인천광역시 안심in 앱 만족도 조사",
+   "prize": "커피 쿠폰 1만원 상당 · 100명",
+   "deadline": "2026-12-16",
+   "platform": "네이버폼(비로그인)",
+   "url": "https://form.naver.com/response/BFJcwyi3BmW",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "12문항 만족도 조사 제출 완료(비로그인 폼)",
+   "keys": [
+    "nform:BFJcwyi3BmW"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 751,
+   "appliedAt": "2026-12-16",
+   "title": "과학기술특신부 2027년 미래 기대 댓글 이벤트",
+   "prize": "네이버페이 포인트 5천원 · 10명",
+   "deadline": "2026-12-16",
+   "platform": "유튜브",
+   "url": "https://youtube.com/shorts/M286v8SSWHw",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "신규 구독·좋아요+2027 기대 댓글 게시 확인(@gamethreesang)",
+   "keys": [
+    "yt:M286v8SSWHw",
+    "gshort:M286v8SSWHw"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 752,
+   "appliedAt": "2026-12-16",
+   "title": "국립민속박물관 세계민속관 사전 토크쇼 EP.1 댓글",
+   "prize": "투썸플레이스 1만원 상당 교환권 · 50명",
+   "deadline": "2026-12-21",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=RJjeKIIDp7w",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "기존 구독 유지·좋아요 신규, 말뚝이 탈·부소 가면 비교 댓글 게시 확인",
+   "keys": [
+    "yt:RJjeKIIDp7w",
+    "url:youtube.com/watch?v=rjjekiidp7w"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 753,
+   "appliedAt": "2026-12-16",
+   "title": "NH농협상호금융 한입금융 EP.8 제세공과금 댓글",
+   "prize": "투썸플레이스 아메리카노 · 30명",
+   "deadline": "2026-12-22",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=IfWAAUhXr1E",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "기존 구독 유지·좋아요 신규, 4가지 중 공식 채널 확인 답 댓글 게시 확인",
+   "keys": [
+    "yt:IfWAAUhXr1E",
+    "url:youtube.com/watch?v=ifwaauhxr1e"
+   ],
+   "deadlineTime": ""
   }
  ]
 }
