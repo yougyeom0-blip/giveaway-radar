@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-15T10:10:28+09:00",
+ "generatedAt": "2026-12-15T11:01:39+09:00",
  "today": "2026-12-15",
  "source": "서브폰 3 장부",
- "count": 260,
+ "count": 261,
  "summary": {
-  "total": 260,
+  "total": 261,
   "won": 0,
   "lost": 4,
-  "wait": 256,
+  "wait": 257,
   "withAnnounce": 148,
   "announcePassed": 12
  },
@@ -5242,6 +5242,23 @@
     "title:로봇산업고객인지도조사"
    ],
    "no": 261
+  },
+  {
+   "no": 262,
+   "appliedAt": "2026-12-15",
+   "platform": "구글폼",
+   "title": "영상물등급위원회 「우리 가족 미디어 서약」 캠페인 설문조사 이벤트",
+   "prize": "네이버페이 포인트 10,000원 (206명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScEnR5A2K11BbPC6IqS9OUfgIMxGrkosXcUm49Gj2ADoSOdug/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "7페이지 설문(연령·성별·캠페인 인지·매체 이용·등급분류 인식·희망 정보) + 이름·휴대전화 제출. 마지막 화면 '설문에 참여해 주셔서 감사합니다. 보내주신 소중한 의견은…' 확인. 30대·남성, 캠페인은 '이번 설문을 통해 처음 알았다', 주 이용 경로는 유튜브·포털·SNS, 희망 정보는 등급분류 정보·등급분류 사유·캠페인 안내 선택.",
+   "keys": [
+    "gform:1FAIpQLScEnR5A2K11BbPC6IqS9OUfgIMxGrkosXcUm49Gj2ADoSOdug",
+    "title:영상물등급위원회우리가족미디어서약캠페인설문조사이벤트"
+   ]
   }
  ]
 }
