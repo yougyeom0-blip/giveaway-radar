@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-15T02:30:00+00:00",
+ "generatedAt": "2026-12-15T05:00:00+00:00",
  "today": "2026-12-15",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 667,
+ "count": 680,
  "summary": {
-  "total": 667,
+  "total": 680,
   "won": 1,
   "lost": 18,
-  "wait": 648,
+  "wait": 661,
   "withAnnounce": 255,
   "announcePassed": 27
  },
@@ -2700,7 +2700,147 @@
   "gshort:TyKqXcDnCNguUNny7": 684,
   "insta:Df6f3hrkR19": 684,
   "title:한국호야렌즈HOYA인스타팔로우이벤트": 684,
-  "title:한국호야렌즈hoya인스타팔로우이벤트": 684
+  "title:한국호야렌즈hoya인스타팔로우이벤트": 684,
+  "gform:1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gshort:qBqAYrDdLrEm7ANK9": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026년도성평등가족부대표누리집이용만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:광주환경공단웹진함께green광주고객만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026용인문화재단5대사업을뽑아주세요": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:AXwqcHBrOdW": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026년양평군군정홍보선호도및실태조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:1zoq55zrvGV": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:함께만드는계양관광계양구관광활성화설문이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:4EXKb3ZB8rA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026년군인공제회온라인채널만족도조사이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:7f6ZRebqA34": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:생생부천과함께하는시민참여부천페이퀴즈이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:6LDZK9KhPMO": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026부산시설공단SNS만족도및2027희망콘텐츠설문조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026부산시설공단sns만족도및2027희망콘텐츠설문조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "naverform:A1WdYQRzA52": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:Df3JbvBE3eX": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:고려대학교병원2만팔로워감사이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSfV1haRempnoo3J0KoejDvK6Tm0IzgmSLI4WcF9olbKWJr_ww": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gshort:jRDpfrnFMfCy5mab8": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:Dgo1ziQD6aj": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026울산광역시의회SNS만족도조사이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026울산광역시의회sns만족도조사이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgwF-mwjXmz": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:프리미엄방문세차카라멜무료세차권이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgglOujGuPN": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:스카비올2027년신제품아이디어댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSdpjF0CdcPDzQZy21wSxPlEQJmj4_E6cYqTfvHDmG_MoLDpYA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gshort:QQ5Bk7FS5X6fJowM6": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:a6QtRGieXzs": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:JTBC골프라운디구독자이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:jtbcgolf라운디일일캐디2부구독자댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  }
  },
  "entries": [
   {
@@ -14346,6 +14486,233 @@
     "title:한국호야렌즈HOYA인스타팔로우이벤트"
    ],
    "no": 684,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026년도 성평등가족부 대표 누리집 이용 만족도 조사",
+   "prize": "모바일 커피·제과 상품권 1만원권 (300명)",
+   "deadline": "2026-12-20",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ/viewform",
+   "note": "13문항 만족도 조사. 방문 빈도·목적·디자인·메뉴·속도·전반 만족 → 자유 의견 + 30대·남성·민간기업 임직원 + 성함·휴대전화 + 동의 → \"응답이 기록되었습니다\" 확인",
+   "keys": [
+    "gform:1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ",
+    "gshort:qBqAYrDdLrEm7ANK9",
+    "title:2026년도성평등가족부대표누리집이용만족도조사"
+   ],
+   "no": 685,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "광주환경공단 웹진 함께 green 광주 고객 만족도 조사",
+   "prize": "메가커피 아메리카노 기프티콘 (40명)",
+   "deadline": "2026-12-19",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA/viewform",
+   "note": "2페이지. 웹진 인지 경로·구독 여부·정보 신속성·탐색 편의·만족 요인·전반 만족 + 자유 의견 + 성별·거주지(기타)·30대 + 성함·연락처 → \"응답이 기록되었습니다\" 확인",
+   "keys": [
+    "gform:1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA",
+    "title:광주환경공단웹진함께green광주고객만족도조사"
+   ],
+   "no": 686,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026 용인문화재단 5대사업을 뽑아주세요!",
+   "prize": "이디야 밀크티 (50명)",
+   "deadline": "2026-12-22",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg/viewform",
+   "note": "5대사업 중 1개 선택(가을 별빛광장) + 성함·연락처 + 동의 → \"응답이 기록되었습니다\" 확인. 거주지 제한 문항 없음",
+   "keys": [
+    "gform:1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg",
+    "title:2026용인문화재단5대사업을뽑아주세요"
+   ],
+   "no": 687,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "네이버폼",
+   "title": "2026년 양평군 군정홍보 선호도 및 실태 조사",
+   "prize": "모바일 편의점 상품권 1만원권 (200명)",
+   "deadline": "2026-12-18",
+   "url": "https://form.naver.com/response/AXwqcHBrOdW",
+   "note": "**무로그인 네이버폼**(사본 폼). 거주지 양평군 외 사실대로·30대·SNS 접한 경로(인터넷 검색)·월 1~2회·미이용 아님·축제·행사 확대 희망·SNS 매체·전광판·콘텐츠 + 자유 의견 + 연락처 → 제출 완료",
+   "keys": [
+    "naverform:AXwqcHBrOdW",
+    "title:2026년양평군군정홍보선호도및실태조사"
+   ],
+   "no": 688,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "네이버폼",
+   "title": "함께 만드는 계양 관광, 계양구 관광 활성화 설문 이벤트",
+   "prize": "네이버페이 1만원(100명)·투썸 아메리카노(200명) · 총 300명",
+   "deadline": "2026-12-16",
+   "url": "https://form.naver.com/response/1zoq55zrvGV",
+   "note": "**무로그인 네이버폼** 8페이지. 거주지 기타·30대·계양아라온 인지도·방문 1~2회·자연경관 감상 + 매력자원·활성화 과제 2개 + 퀴즈 6문항(계양아라온/아라마루 전망대/아라천 디자인큐브/진달래/계양산 장미원/계양산성박물관) + 동의·성함·연락처 → 제출 완료",
+   "keys": [
+    "naverform:1zoq55zrvGV",
+    "title:함께만드는계양관광계양구관광활성화설문이벤트"
+   ],
+   "no": 689,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "네이버폼",
+   "title": "2026년 군인공제회 온라인채널 만족도 조사 이벤트",
+   "prize": "투썸플레이스 떠먹는 화이트 스초생 (200명)",
+   "deadline": "2026-12-20",
+   "url": "https://form.naver.com/response/4EXKb3ZB8rA",
+   "note": "**무로그인 네이버폼** 9페이지. 성별·연령·지역(경남)·회원 여부(아니오)·방문 여부·팔로우·채널·방문 목적·빈도·콘텐츠·이벤트 경험·개선점·만족도 + 희망 콘텐츠·의견 + 성함·연락처 → 제출 완료",
+   "keys": [
+    "naverform:4EXKb3ZB8rA",
+    "title:2026년군인공제회온라인채널만족도조사이벤트"
+   ],
+   "no": 690,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "네이버폼",
+   "title": "생생부천과 함께하는 시민참여 '부천페이' 퀴즈 이벤트",
+   "prize": "모바일 커피 쿠폰(아메리카노 1잔) (100명)",
+   "deadline": "2026-12-20",
+   "url": "https://form.naver.com/response/7f6ZRebqA34",
+   "note": "**무로그인 네이버폼**. 퀴즈 정답(2027년 1월 6일 시행·쓴 만큼 혜택·실시간 캐시백) + 서비스 인지·이용 빈도·만족 요인·불편 개선과제 + 휴대전화·개인정보 2건 동의 → 제출 완료",
+   "keys": [
+    "naverform:7f6ZRebqA34",
+    "title:생생부천과함께하는시민참여부천페이퀴즈이벤트"
+   ],
+   "no": 691,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "네이버폼",
+   "title": "2026 부산시설공단 SNS 만족도 및 2027 희망 콘텐츠 설문조사",
+   "prize": "커피·디저트 모바일 상품권 1만5천원 상당 (100명)",
+   "deadline": "2026-12-15",
+   "url": "https://form.naver.com/response/6LDZK9KhPMO",
+   "note": "**무로그인 네이버폼**. 인지도·이미지·시설·SNS 접촉·선호 형식·채널·경로·만족도 4문항·유익 콘텐츠·개선점·희망 콘텐츠 + 후기 + 이름·연락처 + 동의 → 제출 완료",
+   "keys": [
+    "naverform:6LDZK9KhPMO",
+    "title:2026부산시설공단SNS만족도및2027희망콘텐츠설문조사"
+   ],
+   "no": 692,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "고려대학교병원 2만 팔로워 감사 이벤트",
+   "prize": "생블루베리 요거트 생크림+아메리카노 2잔 (100명)",
+   "deadline": "2026-12-16",
+   "url": "https://form.naver.com/response/A1WdYQRzA52",
+   "note": "@kumedicine_official 팔로우 + 게시물(Df3JbvBE3eX) 축하 댓글 게시(@jangbagunirob) → 인증 네이버폼(무로그인)에 인스타 ID yougyeom0·성함·연락처·동의 제출 완료",
+   "keys": [
+    "naverform:A1WdYQRzA52",
+    "insta:Df3JbvBE3eX",
+    "title:고려대학교병원2만팔로워감사이벤트"
+   ],
+   "no": 693,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램+구글폼",
+   "title": "2026 울산광역시의회 SNS 만족도 조사 이벤트",
+   "prize": "올리브영 1만원권 (5명)",
+   "deadline": "2026-12-16",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfV1haRempnoo3J0KoejDvK6Tm0IzgmSLI4WcF9olbKWJr_ww/viewform",
+   "note": "@ulsan_council 팔로우 + 구글폼 18문항(성별·30대·경남·인스타·만족·구독·방문계기·카드뉴스·유튜브·정보·캐릭터·굿즈) + 자유 의견 + 성함·연락처 → \"응답이 기록되었습니다\" 확인",
+   "keys": [
+    "gform:1FAIpQLSfV1haRempnoo3J0KoejDvK6Tm0IzgmSLI4WcF9olbKWJr_ww",
+    "gshort:jRDpfrnFMfCy5mab8",
+    "insta:Dgo1ziQD6aj",
+    "title:2026울산광역시의회SNS만족도조사이벤트"
+   ],
+   "no": 694,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "프리미엄 방문세차 카라멜 무료 세차권 이벤트",
+   "prize": "카라멜 세차(외부+내부) 1회권 · GS칼텍스 주유쿠폰 5천원 · 메가커피",
+   "deadline": "2026-12-16",
+   "url": "https://www.instagram.com/p/DgwF-mwjXmz/",
+   "note": "@caramel_visit 팔로우 + 게시물 좋아요 + 온수세차 경험·기대 댓글 게시(@jangbagunirob). 태그는 선택 조건이라 달지 않음",
+   "keys": [
+    "insta:DgwF-mwjXmz",
+    "title:프리미엄방문세차카라멜무료세차권이벤트"
+   ],
+   "no": 695,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "스카비올 2027년 신제품 아이디어 댓글 이벤트",
+   "prize": "캡슐샴푸 3일분 세트 (20명)",
+   "deadline": "2026-12-17",
+   "url": "https://www.instagram.com/p/DgglOujGuPN/",
+   "note": "@skabiol 팔로우 + 2027 신제품 아이디어 댓글 게시(쿨링 캡슐샴푸 제안, @jangbagunirob)",
+   "keys": [
+    "insta:DgglOujGuPN",
+    "title:스카비올2027년신제품아이디어댓글이벤트"
+   ],
+   "no": 696,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "JTBC GOLF 라운디 일일캐디 2부 구독자 댓글 이벤트",
+   "prize": "휴버 시그니처 필드에디션 12만원 상당 (10명)",
+   "deadline": "2026-12-18",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdpjF0CdcPDzQZy21wSxPlEQJmj4_E6cYqTfvHDmG_MoLDpYA/viewform",
+   "note": "JTBC GOLF 기존 구독 확인 → 영상(a6QtRGieXzs) 2부 응원 댓글 게시(@jangbagunirob) → 구글폼에 유튜브 핸들·배송정보(마스킹)·남성 왼손 24호·동의 → \"응답이 기록되었습니다\" 확인",
+   "keys": [
+    "gform:1FAIpQLSdpjF0CdcPDzQZy21wSxPlEQJmj4_E6cYqTfvHDmG_MoLDpYA",
+    "gshort:QQ5Bk7FS5X6fJowM6",
+    "yt:a6QtRGieXzs",
+    "title:JTBC골프라운디구독자이벤트"
+   ],
+   "no": 697,
    "appliedAt": "2026-12-15",
    "deadlineTime": "",
    "result": "대기",
