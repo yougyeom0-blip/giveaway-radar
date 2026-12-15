@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-15T10:00:00+09:00",
+ "generatedAt": "2026-12-15T09:26:19+09:00",
  "today": "2026-12-15",
  "source": "서브폰 1 장부 441",
- "count": 504,
+ "count": 508,
  "summary": {
-  "total": 504,
+  "total": 508,
   "won": 0,
   "lost": 0,
-  "wait": 492,
+  "wait": 508,
   "withAnnounce": 275,
   "announcePassed": 0
  },
@@ -9283,6 +9283,75 @@
    "result": "대기",
    "announcedAt": "",
    "no": 506
+  },
+  {
+   "appliedAt": "2026-12-15",
+   "platform": "네이버폼+인스타그램",
+   "title": "[대구상수도사업본부] 겨울철 동파방지 OX퀴즈 이벤트",
+   "prize": "투썸플레이스 아이스 아메리카노 R (20명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/KNGJGVBy05Z",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼은 기제출('이미 참여한 설문입니다' 확인). @daeguwater 팔로우 유지 상태에서 12/7자 이벤트 게시물(p/DgpGEzREdcy, 동절기 급수대책 안내 글)에 정답 X 댓글 게시 완료(12/15 09:06, '지금' 표시 확인). 미완으로 남아 있던 정답 댓글 단계를 마무리함.",
+   "keys": [
+    "naverform:KNGJGVBy05Z",
+    "insta:DgpGEzREdcy",
+    "title:대구상수도사업본부겨울철동파방지OX퀴즈이벤트"
+   ],
+   "no": 507
+  },
+  {
+   "appliedAt": "2026-12-15",
+   "platform": "네이버폼",
+   "title": "2026년 하남시 올해의 뉴스 투표",
+   "prize": "스타벅스 1만원권 (100명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/28uq88DlL2I",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@hanam_city 팔로우 상태 화면 캡처 업로드. 뉴스 5건(위례신사선 하남 연장·한홀중 개교·감일파출소 신설·교산 학교복합시설·위례 파크골프장) 투표, 이름/연락처(01095251069 앞자리 0 유지 확인) 제출.",
+   "keys": [
+    "naverform:28uq88DlL2I",
+    "title:2026년하남시올해의뉴스투표"
+   ],
+   "no": 508
+  },
+  {
+   "appliedAt": "2026-12-15",
+   "platform": "네이버폼",
+   "title": "내 손으로 뽑는 진안군 10대 뉴스 설문조사 이벤트",
+   "prize": "진안고원 행복상품권 5,000원권 (50명)",
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/LUqqecMQIi5",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@jinan_gun 신규 팔로우 후 프로필 '팔로잉' 화면 캡처 업로드(이벤트 게시물 노출). 뉴스 3건(농어촌 기본소득 시범사업·인구 2만5천 회복·진안방문의 해) 투표, 주소검색으로 52779 경남 진주시 상대로143번길 6 대명원룸 301호 입력.",
+   "keys": [
+    "naverform:LUqqecMQIi5",
+    "title:내손으로뽑는진안군10대뉴스설문조사이벤트"
+   ],
+   "no": 509
+  },
+  {
+   "appliedAt": "2026-12-15",
+   "platform": "네이버폼",
+   "title": "[충북나드리] C-투어버스 노선은? 퀴즈 이벤트",
+   "prize": "네이버페이 금액 미표기 (60명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/1PveSPNEAyY",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@chungbuktravel 팔로잉 상태 화면 캡처 첨부. Q1 정답 '무임승차', Q2 정답 '청풍리조트'(청주국제공항→청풍리조트→청풍문화유산단지→단양시외버스터미널) 제출. 1.1MB 원본 캡처는 업로드 실패해 축소본으로 재첨부.",
+   "keys": [
+    "naverform:1PveSPNEAyY",
+    "title:충북나드리C투어버스노선은퀴즈이벤트"
+   ],
+   "no": 510
   }
  ]
 }
