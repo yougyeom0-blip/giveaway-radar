@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T09:43:32+09:00",
+ "generatedAt": "2026-12-15T11:05:00+09:00",
  "today": "2026-12-15",
  "source": "서브폰 2 장부",
- "count": 736,
+ "count": 743,
  "summary": {
-  "total": 726,
+  "total": 743,
   "won": 0,
   "lost": 0,
   "wait": 726,
@@ -1648,7 +1648,12 @@
   "title:교보문고 김재경 작가 '오늘부터 1권' 티저(숏츠) 기대평 이벤트": 724,
   "url:www.youtube.com/watch?v=Tx22tUeS80o": 725,
   "title:교보문고 김재경 작가 '오늘부터 1권' Teaser(롱폼) 기대평 이벤트": 725,
-  "title:2026 한국잡월드 누리집 만족도 조사": 726
+  "title:2026 한국잡월드 누리집 만족도 조사": 726,
+  "gform:1a1noThejoWeFQy6U45XuGOmM3SEOZOtxsRKVPpDJSXM": 1,
+  "gform:None": 1,
+  "gform:1FAIpQLSd6Gwza19WQ2QNQbC_TY1b1_woG3RIZlksPqmna3DaZOCnqlQ": 1,
+  "yt:VY6IFvBQ0Ts": 1,
+  "url:youtube.com/watch?v=vy6ifvbq0ts": 1
  },
  "entries": [
   {
@@ -14375,6 +14380,119 @@
     "title:수도권에서 살기가 왜 이렇게 힘들죠?"
    ],
    "no": 736
+  },
+  {
+   "no": 737,
+   "appliedAt": "2026-12-15",
+   "title": "2026년 로봇산업 고객 인지도 조사",
+   "prize": "추첨 기프티콘(공지 참고) · 100명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/1a1noThejoWeFQy6U45XuGOmM3SEOZOtxsRKVPpDJSXM/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "비로그인 7페이지 설문 제출 완료(성별·연령·영남권·채널·인식문항·건의사항)",
+   "keys": [
+    "gform:1a1noThejoWeFQy6U45XuGOmM3SEOZOtxsRKVPpDJSXM"
+   ]
+  },
+  {
+   "no": 738,
+   "appliedAt": "2026-12-15",
+   "title": "2026 지역N문화 만족도 조사 이벤트",
+   "prize": "이디야 아메리카노 100명·카카오 선물 3만원",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://forms.gle/muEPYC9Xp81wTVfB8",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "비로그인 5페이지 만족도 조사 제출 완료(개선의견 포함)",
+   "keys": [
+    "gform:None"
+   ]
+  },
+  {
+   "no": 739,
+   "appliedAt": "2026-12-15",
+   "title": "2026 대한체육회TV 채널 만족도 조사",
+   "prize": "치킨 · 5명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd6Gwza19WQ2QNQbC_TY1b1_woG3RIZlksPqmna3DaZOCnqlQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "7페이지 만족도 조사 제출 완료(휴대전화 입력)",
+   "keys": [
+    "gform:1FAIpQLSd6Gwza19WQ2QNQbC_TY1b1_woG3RIZlksPqmna3DaZOCnqlQ"
+   ]
+  },
+  {
+   "no": 740,
+   "appliedAt": "2026-12-15",
+   "title": "지방시대위원회 국민 의견 수렴 설문 '우리 지역, 어떤 미래를 꿈꾸나요?'",
+   "prize": "30만원 1명·10만원 3명·5만원 6명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://forms.gle/y8seVd2prmHmaRTo9",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "비로그인 6페이지 설문 제출 완료(부울경 거주 기준, 주관식 3문항 작성)",
+   "keys": [
+    "gform:None"
+   ]
+  },
+  {
+   "no": 741,
+   "appliedAt": "2026-12-15",
+   "title": "파주출판문화정보산업단지 기본계획 수립 및 타당성조사 설문",
+   "prize": "커피 쿠폰 선착순 650명",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://forms.gle/dHzG9Rn2CEpEG6dP7",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "시민 대상 설문 제출 완료(거주지 경남 김해, 연락처 입력)",
+   "keys": [
+    "gform:None"
+   ]
+  },
+  {
+   "no": 742,
+   "appliedAt": "2026-12-15",
+   "title": "월간 [통상] 12월 퀴즈 EVENT",
+   "prize": "커피 기프티콘 · 10명",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://forms.gle/XLTfK7MViU1tvqmx5",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "낱말퍼즐(가로 탄소국경조정제도/CBAM·세로 탄소누출) + 4지선다 제출 완료",
+   "keys": [
+    "gform:None"
+   ]
+  },
+  {
+   "no": 743,
+   "appliedAt": "2026-12-15",
+   "title": "NH농협상호금융 [NH콕뱅크 X 오상욱] 감상평 댓글 이벤트",
+   "prize": "투썸플레이스 모바일 금액권 1만원 · 500명",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=VY6IFvBQ0Ts",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "구독·좋아요 유지 상태에서 감상평 댓글 게시, @gamethreesang 0초 전 확인",
+   "keys": [
+    "yt:VY6IFvBQ0Ts",
+    "url:youtube.com/watch?v=vy6ifvbq0ts"
+   ]
   }
  ]
 }
