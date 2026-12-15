@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-15T09:13:29+09:00",
+ "generatedAt": "2026-12-15T09:43:32+09:00",
  "today": "2026-12-15",
  "source": "서브폰 2 장부",
- "count": 710,
+ "count": 726,
  "summary": {
-  "total": 710,
+  "total": 726,
   "won": 0,
   "lost": 0,
-  "wait": 710,
-  "withAnnounce": 459,
+  "wait": 726,
+  "withAnnounce": 472,
   "announcePassed": 0
  },
  "byKey": {
@@ -1617,7 +1617,38 @@
   "url:www.youtube.com/watch?v=ffyx99fmzTI": 709,
   "title:월드비전 '몰래 온 손님' 박은영 셰프 편 댓글 이벤트": 709,
   "url:www.youtube.com/watch?v=KLPlvTMy3wQ": 710,
-  "title:모비템 12월 댓글 이벤트 (런 유니버스 페스티벌 편)": 710
+  "title:모비템 12월 댓글 이벤트 (런 유니버스 페스티벌 편)": 710,
+  "url:www.youtube.com/watch?v=sjOfsKna_VQ": 711,
+  "title:서울우리소리박물관 민요프로젝트V 하이라이트 '최애 장면' 댓글 이벤트": 711,
+  "url:www.youtube.com/watch?v=3TQ6kW8SxBk": 712,
+  "title:KOBC 뉴스 11월 소식 '댓글 한 마디' 이벤트 (한국해양진흥공사)": 712,
+  "url:www.youtube.com/watch?v=EX5h79fWRTc": 713,
+  "title:오늘의 노란우산 EP.11 김상윤 교수 AI 마케팅 퀴즈 이벤트": 713,
+  "url:www.youtube.com/watch?v=a662bkFMNoQ": 714,
+  "title:고인물 고지식 EP.3 크리에이터 웨이비즘 편 댓글 이벤트 (휴넷)": 714,
+  "url:www.youtube.com/watch?v=S7hbaJXnKkI": 715,
+  "title:SOS 고민말하자 시즌2 X 말자할매 댓글 이벤트 3": 715,
+  "url:www.youtube.com/watch?v=B1wa0ZLhAik": 716,
+  "title:키묘팡 X 쿠지맨 구독자 댓글 이벤트": 716,
+  "url:www.youtube.com/watch?v=e6W2CqXWRkw": 717,
+  "title:은센이의 과몰입 QUIZ #11 밸런스게임 댓글 이벤트 (IBK기업은행)": 717,
+  "url:www.youtube.com/watch?v=kMmCfjOWJUY": 718,
+  "title:톰팡이 제주 1박2일 브이로그 핑크 셀카봉 구독자 이벤트": 718,
+  "url:www.youtube.com/watch?v=3fX2JXYG4u0": 719,
+  "title:민지영TV 캠핑카 145회 '글로우' 삼행시 댓글 이벤트 (셀비전)": 719,
+  "url:www.youtube.com/watch?v=8x01Bie9HdQ": 720,
+  "title:영림 영리한 외근 ep.06 도쿄 출장기 댓글 이벤트": 720,
+  "url:www.youtube.com/watch?v=TxMffiWul3I": 721,
+  "title:모비템 12월 댓글 이벤트 (모비GO ep.12-1 애스턴마틴 발키리 편)": 721,
+  "url:www.youtube.com/watch?v=a1Do_SZvqyA": 722,
+  "title:모비템 12월 댓글 이벤트 (RUF 2026 현장 스케치 편)": 722,
+  "url:www.youtube.com/watch?v=Q_twC8v9-5U": 723,
+  "title:모비템 12월 댓글 이벤트 (모비GO ep.11-2 PLUGROUND 편)": 723,
+  "url:www.youtube.com/shorts/vdYER_mcG0E": 724,
+  "title:교보문고 김재경 작가 '오늘부터 1권' 티저(숏츠) 기대평 이벤트": 724,
+  "url:www.youtube.com/watch?v=Tx22tUeS80o": 725,
+  "title:교보문고 김재경 작가 '오늘부터 1권' Teaser(롱폼) 기대평 이벤트": 725,
+  "title:2026 한국잡월드 누리집 만족도 조사": 726
  },
  "entries": [
   {
@@ -13900,6 +13931,278 @@
    "keys": [
     "url:www.youtube.com/watch?v=KLPlvTMy3wQ",
     "title:모비템 12월 댓글 이벤트 (런 유니버스 페스티벌 편)"
+   ]
+  },
+  {
+   "no": 711,
+   "appliedAt": "2026-12-15",
+   "title": "서울우리소리박물관 민요프로젝트V 하이라이트 '최애 장면' 댓글 이벤트",
+   "prize": "치킨 상품권 (30명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=sjOfsKna_VQ",
+   "result": "대기",
+   "announcedAt": "2026-12-25",
+   "note": "구독+좋아요(66→67), 0:41 '꽃놀이가세' 재생시간+감상평 댓글 게시 확인(@gamethreesang, 0초 전). 폼 없음",
+   "keys": [
+    "url:www.youtube.com/watch?v=sjOfsKna_VQ",
+    "title:서울우리소리박물관 민요프로젝트V 하이라이트 '최애 장면' 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 712,
+   "appliedAt": "2026-12-15",
+   "title": "KOBC 뉴스 11월 소식 '댓글 한 마디' 이벤트 (한국해양진흥공사)",
+   "prize": "투썸플레이스 아메리카노 R (10명)",
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=3TQ6kW8SxBk",
+   "result": "대기",
+   "announcedAt": "2026-12-29",
+   "note": "구독+좋아요(409→410), '바다' 이행시 댓글 게시 확인. 폼 없음, 유튜브 커뮤니티 발표",
+   "keys": [
+    "url:www.youtube.com/watch?v=3TQ6kW8SxBk",
+    "title:KOBC 뉴스 11월 소식 '댓글 한 마디' 이벤트 (한국해양진흥공사)"
+   ]
+  },
+  {
+   "no": 713,
+   "appliedAt": "2026-12-15",
+   "title": "오늘의 노란우산 EP.11 김상윤 교수 AI 마케팅 퀴즈 이벤트",
+   "prize": "네이버페이 5,000원 (5명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=EX5h79fWRTc",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "구독+좋아요(137→138), 퀴즈 정답 '역할' 댓글 게시 확인. 폼 없음",
+   "keys": [
+    "url:www.youtube.com/watch?v=EX5h79fWRTc",
+    "title:오늘의 노란우산 EP.11 김상윤 교수 AI 마케팅 퀴즈 이벤트"
+   ]
+  },
+  {
+   "no": 714,
+   "appliedAt": "2026-12-15",
+   "title": "고인물 고지식 EP.3 크리에이터 웨이비즘 편 댓글 이벤트 (휴넷)",
+   "prize": "메가MGC커피 아메리카노 교환권 (20명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=a662bkFMNoQ",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독+좋아요(93→94), 콘텐츠로 만들고 싶은 이야기 댓글 게시 확인. 폼 없음, 발표일 공지 없음",
+   "keys": [
+    "url:www.youtube.com/watch?v=a662bkFMNoQ",
+    "title:고인물 고지식 EP.3 크리에이터 웨이비즘 편 댓글 이벤트 (휴넷)"
+   ]
+  },
+  {
+   "no": 715,
+   "appliedAt": "2026-12-15",
+   "title": "SOS 고민말하자 시즌2 X 말자할매 댓글 이벤트 3",
+   "prize": "치킨+콜라 기프티콘 (5명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=S7hbaJXnKkI",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "구독·좋아요 상태, 고정댓글 질문(일이 나랑 안 맞는 느낌) 답변 댓글 게시 확인. 폼 없음, 답글로 개별 발표",
+   "keys": [
+    "url:www.youtube.com/watch?v=S7hbaJXnKkI",
+    "title:SOS 고민말하자 시즌2 X 말자할매 댓글 이벤트 3"
+   ]
+  },
+  {
+   "no": 716,
+   "appliedAt": "2026-12-15",
+   "title": "키묘팡 X 쿠지맨 구독자 댓글 이벤트",
+   "prize": "일본판 피거랜드 샴록 성 피규어 (1명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=B1wa0ZLhAik",
+   "result": "대기",
+   "announcedAt": "2026-12-20",
+   "note": "구독+좋아요(70→71), '쿠지맨' 포함 응원 댓글 게시 확인. 폼 없음, 키묘팡 게시물 발표",
+   "keys": [
+    "url:www.youtube.com/watch?v=B1wa0ZLhAik",
+    "title:키묘팡 X 쿠지맨 구독자 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 717,
+   "appliedAt": "2026-12-15",
+   "title": "은센이의 과몰입 QUIZ #11 밸런스게임 댓글 이벤트 (IBK기업은행)",
+   "prize": "메가MGC커피 달콤한 하루 세트 (3명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=e6W2CqXWRkw",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "구독+좋아요(116→117), A(10년 젊어지기) 선택과 이유 댓글 게시 확인. 폼 없음, 대댓글 발표",
+   "keys": [
+    "url:www.youtube.com/watch?v=e6W2CqXWRkw",
+    "title:은센이의 과몰입 QUIZ #11 밸런스게임 댓글 이벤트 (IBK기업은행)"
+   ]
+  },
+  {
+   "no": 718,
+   "appliedAt": "2026-12-15",
+   "title": "톰팡이 제주 1박2일 브이로그 핑크 셀카봉 구독자 이벤트",
+   "prize": "베이비핑크 맥세이프 셀카봉 삼각대 (3명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=kMmCfjOWJUY",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "구독+좋아요(163→164), ①기대평 ②필요한 이유 댓글 게시 확인. 폼 없음, 커뮤니티 공지",
+   "keys": [
+    "url:www.youtube.com/watch?v=kMmCfjOWJUY",
+    "title:톰팡이 제주 1박2일 브이로그 핑크 셀카봉 구독자 이벤트"
+   ]
+  },
+  {
+   "no": 719,
+   "appliedAt": "2026-12-15",
+   "title": "민지영TV 캠핑카 145회 '글로우' 삼행시 댓글 이벤트 (셀비전)",
+   "prize": "콜라겐 마스크팩 1박스 (10명, 약 10만원 상당)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=3fX2JXYG4u0",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독+좋아요(3,277→3,278), '글로우' 삼행시 댓글 게시 확인. 폼 없음, 발표일 공지 없음",
+   "keys": [
+    "url:www.youtube.com/watch?v=3fX2JXYG4u0",
+    "title:민지영TV 캠핑카 145회 '글로우' 삼행시 댓글 이벤트 (셀비전)"
+   ]
+  },
+  {
+   "no": 720,
+   "appliedAt": "2026-12-15",
+   "title": "영림 영리한 외근 ep.06 도쿄 출장기 댓글 이벤트",
+   "prize": "파리바게트 케이크 33,000원 상당 (8명)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=8x01Bie9HdQ",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "구독+좋아요(203→204), 가장 가보고 싶은 공간(itoya) 댓글 게시 확인. 폼 없음, 커뮤니티 안내",
+   "keys": [
+    "url:www.youtube.com/watch?v=8x01Bie9HdQ",
+    "title:영림 영리한 외근 ep.06 도쿄 출장기 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 721,
+   "appliedAt": "2026-12-15",
+   "title": "모비템 12월 댓글 이벤트 (모비GO ep.12-1 애스턴마틴 발키리 편)",
+   "prize": "네이버페이 포인트 쿠폰 1만원권 (10명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=TxMffiWul3I",
+   "result": "대기",
+   "announcedAt": "2027-01-08",
+   "note": "구독+좋아요(23→24), 시청소감 댓글 게시 확인. 폼 없음, 여러 편 참여 시 확률 상승",
+   "keys": [
+    "url:www.youtube.com/watch?v=TxMffiWul3I",
+    "title:모비템 12월 댓글 이벤트 (모비GO ep.12-1 애스턴마틴 발키리 편)"
+   ]
+  },
+  {
+   "no": 722,
+   "appliedAt": "2026-12-15",
+   "title": "모비템 12월 댓글 이벤트 (RUF 2026 현장 스케치 편)",
+   "prize": "네이버페이 포인트 쿠폰 1만원권 (10명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=a1Do_SZvqyA",
+   "result": "대기",
+   "announcedAt": "2027-01-08",
+   "note": "구독+좋아요(146→147), 시청소감 댓글 게시 확인. 폼 없음, 여러 편 참여 시 확률 상승",
+   "keys": [
+    "url:www.youtube.com/watch?v=a1Do_SZvqyA",
+    "title:모비템 12월 댓글 이벤트 (RUF 2026 현장 스케치 편)"
+   ]
+  },
+  {
+   "no": 723,
+   "appliedAt": "2026-12-15",
+   "title": "모비템 12월 댓글 이벤트 (모비GO ep.11-2 PLUGROUND 편)",
+   "prize": "네이버페이 포인트 쿠폰 1만원권 (10명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=Q_twC8v9-5U",
+   "result": "대기",
+   "announcedAt": "2027-01-08",
+   "note": "구독+좋아요(206→207), 시청소감 댓글 게시 확인. 폼 없음, 여러 편 참여 시 확률 상승",
+   "keys": [
+    "url:www.youtube.com/watch?v=Q_twC8v9-5U",
+    "title:모비템 12월 댓글 이벤트 (모비GO ep.11-2 PLUGROUND 편)"
+   ]
+  },
+  {
+   "no": 724,
+   "appliedAt": "2026-12-15",
+   "title": "교보문고 김재경 작가 '오늘부터 1권' 티저(숏츠) 기대평 이벤트",
+   "prize": "김재경 작가 친필 사인본 『뜨개질하는 할머니가 되고 싶어』",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/shorts/vdYER_mcG0E",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "교보문고 구독중 확인, 좋아요(23→24), 기대평 댓글 게시 확인. 발표일은 커뮤니티 공지 기준(영상 설명은 12/28)",
+   "keys": [
+    "url:www.youtube.com/shorts/vdYER_mcG0E",
+    "title:교보문고 김재경 작가 '오늘부터 1권' 티저(숏츠) 기대평 이벤트"
+   ]
+  },
+  {
+   "no": 725,
+   "appliedAt": "2026-12-15",
+   "title": "교보문고 김재경 작가 '오늘부터 1권' Teaser(롱폼) 기대평 이벤트",
+   "prize": "김재경 작가 친필 사인본 『뜨개질하는 할머니가 되고 싶어』",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=Tx22tUeS80o",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "구독+좋아요(92→93), 기대평 댓글 게시 확인. 커뮤니티 공지상 두 영상 모두 댓글 시 확률 상승",
+   "keys": [
+    "url:www.youtube.com/watch?v=Tx22tUeS80o",
+    "title:교보문고 김재경 작가 '오늘부터 1권' Teaser(롱폼) 기대평 이벤트"
+   ]
+  },
+  {
+   "no": 726,
+   "appliedAt": "2026-12-15",
+   "title": "2026 한국잡월드 누리집 만족도 조사",
+   "prize": "올리브영 모바일상품권 20,000원권 (30명 추첨)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://forms.gle/MuyzeYMAJNfoFamU7",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구글폼 4페이지 설문 제출 완료(제출 확인 화면). 이름·휴대전화만 수집, 발표일 공지 없음",
+   "keys": [
+    "url:forms.gle/MuyzeYMAJNfoFamU7",
+    "title:2026 한국잡월드 누리집 만족도 조사"
    ]
   }
  ]
