@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 696,
+ "count": 698,
  "summary": {
-  "total": 696,
+  "total": 698,
   "won": 1,
   "lost": 18,
-  "wait": 677,
+  "wait": 679,
   "withAnnounce": 255,
   "announcePassed": 27
  },
@@ -2877,6 +2877,30 @@
    "title": "MINI 동성모터스 크리스마스 드라이브 댓글 이벤트",
    "result": "대기",
    "announcedAt": "2026-12-18"
+  },
+  "insta:Dgy68mzRggh": {
+   "no": 714,
+   "title": "광주도시관리공사 광도공에게 전하는 따뜻한 한마디",
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:광주도시관리공사광도공에게전하는따뜻한한마디": {
+   "no": 714,
+   "title": "광주도시관리공사 광도공에게 전하는 따뜻한 한마디",
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "yt:IQZDM3IYtTE": {
+   "no": 715,
+   "title": "[김해시TV] 우리 중에 1등급이 한명쯤은 있겠지 [농업직홍무원 EP.11] 댓글 이벤트",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:김해시tv우리중에1등급이한명쯤은있겠지농업직홍무원ep11댓글이벤트": {
+   "no": 715,
+   "title": "[김해시TV] 우리 중에 1등급이 한명쯤은 있겠지 [농업직홍무원 EP.11] 댓글 이벤트",
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -15024,6 +15048,40 @@
    "keys": [
     "insta:DgdyrrMj16D",
     "title:mini동성모터스크리스마스드라이브댓글이벤트"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 714,
+   "appliedAt": "2026-12-15",
+   "platform": "인스타그램",
+   "title": "광주도시관리공사 광도공에게 전하는 따뜻한 한마디",
+   "prize": "메가커피 모바일 금액권 5천원 (30명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgy68mzRggh/",
+   "announcedAt": "2026-12-21",
+   "note": "@gumc_official 팔로우+좋아요 + 응원 메시지 댓글(1249→1250)",
+   "keys": [
+    "insta:Dgy68mzRggh",
+    "title:광주도시관리공사광도공에게전하는따뜻한한마디"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 715,
+   "appliedAt": "2026-12-15",
+   "platform": "유튜브",
+   "title": "[김해시TV] 우리 중에 1등급이 한명쯤은 있겠지 [농업직홍무원 EP.11] 댓글 이벤트",
+   "prize": "이벤트 경품 (135명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=IQZDM3IYtTE",
+   "announcedAt": "",
+   "note": "김해시TV 구독 상태 + 좋아요 + 악력/유연성 답 댓글 게시(@jangbagunirob, 0초 전 확인)",
+   "keys": [
+    "yt:IQZDM3IYtTE",
+    "title:김해시tv우리중에1등급이한명쯤은있겠지농업직홍무원ep11댓글이벤트"
    ],
    "result": "대기"
   }
