@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T05:55:00+00:00",
+ "generatedAt": "2026-12-15T13:57+09:00",
  "today": "2026-12-15",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 718,
+ "count": 729,
  "summary": {
   "total": 718,
   "won": 1,
@@ -3063,6 +3063,94 @@
    "announcedAt": ""
   },
   "title:프렐린올해수고한나에게한마디이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgwrkuEOqMz": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgrHpX1mUoF": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:구스통홈페이지새단장기념이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgwsXEmSDHd": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:페르바도올인원패밀리캡슐세제퀴즈이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgyVB3xzuVE": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:멕시카나최애치킨투표이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:Dgg2X5nAQ2I": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgglM72s6Jn": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:Dgv792Zz0MQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgrRf8rhXq5": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:광동거북원대표님몰래팔로우이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgPN-05vQ5t": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:질병관리청이달의건강소식퀴즈11월항생제내성예방": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSekArpcq-tOjKfJQVPPodKbG8YcW59F3254oAJbMZ2l88NhYA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026서울라이트광화문2027새해소망이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLScr-tGt-EFD78IUS63Uc8-L-0wYa1Z2YDwimwp7WDzdCnXBJg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026년대전시설관리공단올해의뉴스시민투표": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026가장기억에남는순간이벤트케이크": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:컴포즈커피yellowholiday오너먼트이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:산타배송로그크리스마스인사이벤트": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -15584,6 +15672,194 @@
     "title:프렐린올해수고한나에게한마디이벤트"
    ],
    "no": 735,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "2026 가장 기억에 남는 순간 이벤트(케이크)",
+   "prize": "케이크 5명",
+   "deadline": "2026-12-17",
+   "url": "https://www.instagram.com/p/DgwrkuEOqMz/",
+   "note": "게시물 팔로우 + 좋아요(693→694) + 기억에 남는 순간 댓글(@yougyeom0). 댓글 681→682 확인 (브랜드명 미확인)",
+   "keys": [
+    "insta:DgwrkuEOqMz",
+    "title:2026가장기억에남는순간이벤트케이크"
+   ],
+   "no": 736,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "구스통 홈페이지 새단장 기념 이벤트",
+   "prize": "주꾸미볶음 5명",
+   "deadline": "2026-12-17",
+   "url": "https://www.instagram.com/p/DgrHpX1mUoF/",
+   "note": "신규 팔로우 + 소감·바라는 점 댓글(@yougyeom0). '지금' 표시 확인, 댓글 659→660",
+   "keys": [
+    "insta:DgrHpX1mUoF",
+    "title:구스통홈페이지새단장기념이벤트"
+   ],
+   "no": 737,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "페르바도 올인원 패밀리 캡슐세제 퀴즈 이벤트",
+   "prize": "캡슐세제 5명",
+   "deadline": "2026-12-17",
+   "url": "https://www.instagram.com/p/DgwsXEmSDHd/",
+   "note": "신규 팔로우 + 좋아요 + 정답(올인원 패밀리 캡슐세제) 댓글. 댓글 500→501",
+   "keys": [
+    "insta:DgwsXEmSDHd",
+    "title:페르바도올인원패밀리캡슐세제퀴즈이벤트"
+   ],
+   "no": 738,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "멕시카나 최애 치킨 투표 이벤트",
+   "prize": "치킨 100명",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/DgyVB3xzuVE/",
+   "note": "기존 팔로잉·좋아요 유지 상태에서 고추화삭 투표 댓글 추가 게시(2일 전 댓글 있음, 다회 댓글 허용 게시물). 댓글 4778→4779",
+   "keys": [
+    "insta:DgyVB3xzuVE",
+    "title:멕시카나최애치킨투표이벤트"
+   ],
+   "no": 739,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "산타 배송 로그 크리스마스 인사 이벤트",
+   "prize": "경품 공지 참고",
+   "deadline": "2026-12-18",
+   "url": "https://www.instagram.com/p/Dgg2X5nAQ2I/",
+   "note": "신규 팔로우 + 좋아요 + 크리스마스 인사 댓글(@yougyeom0). 댓글 1458→1459 (브랜드명 미확인)",
+   "keys": [
+    "insta:Dgg2X5nAQ2I",
+    "title:산타배송로그크리스마스인사이벤트"
+   ],
+   "no": 740,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "COLOR IN BLOOM 올해의 컬러 이벤트",
+   "prize": "수채화 클래스 등 10명",
+   "deadline": "2026-12-17",
+   "url": "https://www.instagram.com/p/DgglM72s6Jn/",
+   "note": "신규 팔로우 + 좋아요 + 올해의 나를 닮은 컬러 댓글. 댓글 266→267",
+   "keys": [
+    "insta:DgglM72s6Jn",
+    "title:colorinbloom올해의컬러이벤트"
+   ],
+   "no": 741,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "컴포즈커피 Yellow Holiday 오너먼트 이벤트",
+   "prize": "크리스마스 오너먼트",
+   "deadline": "2026-12-17",
+   "url": "https://www.instagram.com/p/Dgv792Zz0MQ/",
+   "note": "기존 팔로잉 + 좋아요 + 원하는 오너먼트 댓글. 댓글 1148→1149",
+   "keys": [
+    "insta:Dgv792Zz0MQ",
+    "title:컴포즈커피yellowholiday오너먼트이벤트"
+   ],
+   "no": 742,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "광동거북원 대표님 몰래 팔로우 이벤트",
+   "prize": "컴포즈 아이스 아메리카노 5명",
+   "deadline": "2026-12-23",
+   "url": "https://www.instagram.com/p/DgrRf8rhXq5/",
+   "note": "신규 팔로우 + 좋아요(727) + '참여완료' 댓글. 댓글 743→744",
+   "keys": [
+    "insta:DgrRf8rhXq5",
+    "title:광동거북원대표님몰래팔로우이벤트"
+   ],
+   "no": 743,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "질병관리청 이달의 건강소식 퀴즈(11월) 항생제 내성 예방",
+   "prize": "기프티콘 30명",
+   "deadline": "2026-12-18",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg/viewform",
+   "note": "IG 게시물(DgPN-05vQ5t)에 4일 전 댓글 있음 → 구글폼 미제출 상태 확인 후 제출. 이름·연락처·인스타그램 yougyeom0·정답 4번·동의 → '응답이 기록되었습니다'",
+   "keys": [
+    "gform:1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg",
+    "insta:DgPN-05vQ5t",
+    "title:질병관리청이달의건강소식퀴즈11월항생제내성예방"
+   ],
+   "no": 744,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026 서울라이트 광화문 2027 새해 소망 이벤트",
+   "prize": "모바일 커피 쿠폰 100명",
+   "deadline": "2026-12-15",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSekArpcq-tOjKfJQVPPodKbG8YcW59F3254oAJbMZ2l88NhYA/viewform",
+   "note": "소망 40자 + 닉네임 '진호'(전광판 표시 가능 이름) + 연락처 + 메시지 활용·개인정보 동의 → '응답이 기록되었습니다'",
+   "keys": [
+    "gform:1FAIpQLSekArpcq-tOjKfJQVPPodKbG8YcW59F3254oAJbMZ2l88NhYA",
+    "title:2026서울라이트광화문2027새해소망이벤트"
+   ],
+   "no": 745,
+   "appliedAt": "2026-12-15",
+   "deadlineTime": "",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026년 대전시설관리공단 올해의 뉴스 시민투표",
+   "prize": "스타벅스 기프티콘 10명",
+   "deadline": "2026-12-20",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScr-tGt-EFD78IUS63Uc8-L-0wYa1Z2YDwimwp7WDzdCnXBJg/viewform",
+   "note": "이름·연락처 + 뉴스 3개 투표(튼튼머니·이동세탁소·디지털 트윈) + 건의사항 + 개인정보 동의 → '응답이 기록되었습니다'",
+   "keys": [
+    "gform:1FAIpQLScr-tGt-EFD78IUS63Uc8-L-0wYa1Z2YDwimwp7WDzdCnXBJg",
+    "title:2026년대전시설관리공단올해의뉴스시민투표"
+   ],
+   "no": 746,
    "appliedAt": "2026-12-15",
    "deadlineTime": "",
    "result": "대기",
