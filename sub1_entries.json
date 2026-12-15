@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-15T21:09:53+09:00",
+ "generatedAt": "2026-12-15T21:11:22+09:00",
  "today": "2026-12-15",
  "source": "서브폰 1 장부 441",
- "count": 558,
+ "count": 559,
  "summary": {
-  "total": 558,
+  "total": 559,
   "won": 0,
   "lost": 0,
-  "wait": 558,
-  "withAnnounce": 305,
+  "wait": 559,
+  "withAnnounce": 306,
   "announcePassed": 27
  },
  "byKey": {
@@ -918,7 +918,9 @@
   "url:form.naver.com/response/AZD56H6v5ni": 559,
   "title:[가톨릭 POLL] 연말, 누구에게 따뜻한 마음을 전하고 싶으신가요?": 559,
   "url:docs.google.com/forms/d/e/1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw/viewform": 560,
-  "title:대한어머니회중앙회 계란 공급·안전관리·가격 인식조사 설문 이벤트": 560
+  "title:대한어머니회중앙회 계란 공급·안전관리·가격 인식조사 설문 이벤트": 560,
+  "url:form.naver.com/response/6HNYBNx9kx1": 561,
+  "title:2026년 12월 제주 관광 데이터 한 판! 설문 데이터로 만나는 제주 여행 이야기": 561
  },
  "entries": [
   {
@@ -10222,6 +10224,22 @@
    "appliedAt": "2026-12-15",
    "result": "대기",
    "no": 560
+  },
+  {
+   "platform": "네이버폼",
+   "title": "2026년 12월 제주 관광 데이터 한 판! 설문 데이터로 만나는 제주 여행 이야기",
+   "prize": "네이버페이 포인트 1만원 · 50명(퀴즈 만점자 추첨)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/6HNYBNx9kx1",
+   "announcedAt": "2026-12-28",
+   "note": "퀴즈 5문항(정답 추정: 자연경관 감상·가족/친지·일반 렌터카·3.75일·식도락)+설문 2문항 제출 완료",
+   "keys": [
+    "url:form.naver.com/response/6HNYBNx9kx1"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 561
   }
  ]
 }
