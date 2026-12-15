@@ -2,13 +2,13 @@
  "generatedAt": "2026-12-15T10:00:00+09:00",
  "today": "2026-12-15",
  "source": "서브폰 1 장부 441",
- "count": 553,
+ "count": 554,
  "summary": {
-  "total": 553,
+  "total": 554,
   "won": 0,
   "lost": 0,
-  "wait": 545,
-  "withAnnounce": 299,
+  "wait": 546,
+  "withAnnounce": 300,
   "announcePassed": 27
  },
  "byKey": {
@@ -10134,6 +10134,22 @@
    "appliedAt": "2026-12-15",
    "result": "대기",
    "no": 555
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[종가시루떡집 답례떡] 답례떡 0차",
+   "prize": "일반 답례 5호 수량2개 (11,700원)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1700484",
+   "announcedAt": "2026-12-22",
+   "note": "신청 247/10 · 배송형 · 블로그(wkdghals2)로 신청",
+   "keys": [
+    "url:dinnerqueen.net/taste/1700484"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 556
   }
  ]
 }
