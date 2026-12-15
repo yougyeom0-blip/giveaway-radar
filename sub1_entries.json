@@ -2,9 +2,9 @@
  "generatedAt": "2026-12-15T10:00:00+09:00",
  "today": "2026-12-15",
  "source": "서브폰 1 장부 441",
- "count": 538,
+ "count": 546,
  "summary": {
-  "total": 538,
+  "total": 546,
   "won": 0,
   "lost": 0,
   "wait": 538,
@@ -340,7 +340,7 @@
   "naverform:1zoq55zrvGV": 211,
   "naverform:LHr6TKmacam": 212,
   "naverform:Bk9LZClM5EE": 213,
-  "gform:1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q": 214,
+  "gform:1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q": 544,
   "url:imap.incheon.go.kr/sgp/ias/publicSrvy/start": 215,
   "insta:Dgge8Cnj1aH": 216,
   "gform:1FAIpQLSfH1YVxIwTbEhfyWWR_k4Gh5xkxGtcKhYjxsqY1ynpicGAxIg": 216,
@@ -821,7 +821,7 @@
   "title:송파구청 SNS 이용자 설문조사": 478,
   "gform:1FAIpQLSeFcB1horrPiU3bhkKARN7Gvfn9dUa8AzjR3nyW7X-P4eK8bg": 479,
   "title:전남광주경제자유구역청 연말 응원": 479,
-  "gform:1FAIpQLSfDfT8iKLmy9kNDkvqjNjTofcCr0Ek-CArHgV8e3HPdqWHq5A": 480,
+  "gform:1FAIpQLSfDfT8iKLmy9kNDkvqjNjTofcCr0Ek-CArHgV8e3HPdqWHq5A": 546,
   "title:동래구 평생학습 수요조사": 480,
   "naverform:4EXKb3ZB8rA": 481,
   "title:군인공제회 온라인채널 만족도 조사": 481,
@@ -899,7 +899,18 @@
   "gshort:muEPYC9Xp81wTVfB8": 536,
   "gshort:pNj9rxWJKGv9x2Hp7": 538,
   "naverform:JW5aCRYrKp9": 540,
-  "url:ggc.go.kr/site/regional/communicate/view/19630": 540
+  "url:ggc.go.kr/site/regional/communicate/view/19630": 540,
+  "url:mvoting.seoul.go.kr/99953": 541,
+  "naverform:U5jXn9p7Uj": 542,
+  "nblog:kecoprumy/224515796822": 542,
+  "gform:1FAIpQLSehMLOL_GcQKmC3btD9XxXpL467gQZ-LrM2HquaS-ZRCmqUYw": 543,
+  "insta:DgoF9TQkyxa": 543,
+  "url:m.site.naver.com/2mstw": 544,
+  "url:mediastat.or.kr/kor/event/EventPage.html": 545,
+  "insta:DgwlDQCzCCl": 546,
+  "insta:Dgi8Xd1kjl4": 547,
+  "gform:1FAIpQLSd5q2lZMHs0dUI_o7hBYrObC9GssxSvyCvvV5OCrUm1_MSbOQ": 547,
+  "url:instagram.com/reels/Dgex2Hxvpw6/": 548
  },
  "entries": [
   {
@@ -9878,6 +9889,139 @@
    ],
    "result": "대기",
    "no": 540
+  },
+  {
+   "platform": "서울시 엠보팅",
+   "title": "2026 서울시 10대 뉴스 투표",
+   "prize": "BBQ 치킨 기프티콘 50명 + 투썸 아메리카노 300명 (총 350명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "23:59",
+   "url": "https://mvoting.seoul.go.kr/99953",
+   "announcedAt": "2026-12-24",
+   "note": "정책 3개(서울 아이동행·120 동행 콜택시·한강 드론라이트쇼) 선택 → 성별/연령(남·30대) → 약관 전체동의 → 휴대폰 010-9525-1069 5자리 인증 → '투표에 참여해주셔서 감사합니다' 확인. 투표 수 6,551",
+   "keys": [
+    "url:mvoting.seoul.go.kr/99953"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 541
+  },
+  {
+   "platform": "네이버폼",
+   "title": "한국환경공단 미션 퀴즈 이벤트 (지속가능한 미래, 함께 누리는 환경)",
+   "prize": "케이크 쿠폰 15명 / 커피 쿠폰 85명 (100명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "23:30",
+   "url": "https://form.naver.com/response/U5jXn9p7Uj",
+   "announcedAt": "",
+   "note": "퀴즈 ② 제출. @kecoprumy 이웃추가 인증샷 + 해당 게시물 공감 인증샷(377, 하트 눌림 상태 캡처) 2장 jpg 첨부 후 제출 완료('답변이 제출되었습니다')",
+   "keys": [
+    "naverform:U5jXn9p7Uj",
+    "nblog:kecoprumy/224515796822"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 542
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026년 로봇산업 고객 인지도 조사 (한국로봇산업진흥원)",
+   "prize": "모바일 기프티콘 100명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/1a1noThejoWeFQy6U45XuGOmM3SEOZOtxsRKVPpDJSXM/viewform",
+   "announcedAt": "2026-12-21",
+   "note": "7페이지 제출(30대 남성·영남권·유튜브+인스타 구독, 만족도 최고등급 위주, 의견 1건). 같은 폼이 @robotlogin 프로필 링크와 동일 → 인스타 팔로우·좋아요·'참여 완료' 댓글까지 완료",
+   "keys": [
+    "gform:1FAIpQLSehMLOL_GcQKmC3btD9XxXpL467gQZ-LrM2HquaS-ZRCmqUYw",
+    "insta:DgoF9TQkyxa"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 543
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026년도 부산항 10대 성과 대국민 투표",
+   "prize": "부산항만공사 기념품(네이버페이 등) 100명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q/viewform",
+   "announcedAt": "",
+   "note": "성과 3개 선택+휴대폰 번호 제출 완료",
+   "keys": [
+    "url:m.site.naver.com/2mstw",
+    "gform:1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 544
+  },
+  {
+   "platform": "자체사이트",
+   "title": "방송통계포털 12월 OX 퀴즈 이벤트",
+   "prize": "모바일 커피 쿠폰 (204명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://mediastat.or.kr/kor/event/EventPage.html",
+   "announcedAt": "2026-12-23",
+   "note": "정답 O(방송프로그램 수출액>수입액). 개인정보 동의·이름·휴대폰 입력 후 응모 완료",
+   "keys": [
+    "url:mediastat.or.kr/kor/event/EventPage.html"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 545
+  },
+  {
+   "platform": "구글폼",
+   "title": "동래구 평생학습 수요조사",
+   "prize": "커피 기프티콘 등 (300명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://forms.gle/F9hLTra2UvXDC3FC9",
+   "announcedAt": "",
+   "note": "5페이지 31문항 제출(30~39세 남성·동래구 외 거주·평생학습 관심). @dongnae_official 게시물 안내 링크로 진입",
+   "keys": [
+    "insta:DgwlDQCzCCl",
+    "gform:1FAIpQLSfDfT8iKLmy9kNDkvqjNjTofcCr0Ek-CArHgV8e3HPdqWHq5A"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 546
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026 서울문화재단 『문화+서울』 독자 설문조사 (기간 연장)",
+   "prize": "올리브영 기프트카드 5천원권 111명",
+   "deadline": "2026-12-18",
+   "deadlineTime": "23:59",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd5q2lZMHs0dUI_o7hBYrObC9GssxSvyCvvV5OCrUm1_MSbOQ/viewform",
+   "announcedAt": "2026-12-23",
+   "note": "5페이지 설문 제출(인스타그램 ID jamesgyeom). @monthly_sfac 팔로우·좋아요·'참여완료' 댓글은 1주 전에 이미 완료된 상태(중복 응답 1회 발생)",
+   "keys": [
+    "insta:Dgi8Xd1kjl4",
+    "gform:1FAIpQLSd5q2lZMHs0dUI_o7hBYrObC9GssxSvyCvvV5OCrUm1_MSbOQ"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 547
+  },
+  {
+   "platform": "인스타그램",
+   "title": "북촌무궁화(@bookchon.m) 연말 커피 기프티콘 이벤트",
+   "prize": "커피 기프티콘 (인원 미표기)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgex2Hxvpw6/",
+   "announcedAt": "",
+   "note": "@jamesgyeom 새로 팔로우·좋아요(789)·댓글(겨울 커피 응원) 완료",
+   "keys": [
+    "url:instagram.com/reels/Dgex2Hxvpw6/"
+   ],
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "no": 548
   }
  ]
 }
