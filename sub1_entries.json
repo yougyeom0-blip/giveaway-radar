@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T09:55:00+09:00",
+ "generatedAt": "2026-12-15T10:00:00+09:00",
  "today": "2026-12-15",
  "source": "서브폰 1 장부 441",
- "count": 492,
+ "count": 500,
  "summary": {
-  "total": 492,
+  "total": 500,
   "won": 0,
   "lost": 0,
   "wait": 492,
@@ -851,7 +851,23 @@
   "naverform:7f6ZRebqA34": 493,
   "title:생생부천과함께하는시민참여부천페이퀴즈이벤트": 493,
   "gform:1FAIpQLSfb6L46RLEPiC2uz_7Ztna0Bs-S5PGouR_qCChmIweQ5ateYA": 494,
-  "title:2026년안성을빛낸10대뉴스투표": 494
+  "title:2026년안성을빛낸10대뉴스투표": 494,
+  "dinnerqueen:1688691": 495,
+  "url:dinnerqueen.net/taste/1688691": 495,
+  "dinnerqueen:1697107": 496,
+  "url:dinnerqueen.net/taste/1697107": 496,
+  "dinnerqueen:1684314": 497,
+  "url:dinnerqueen.net/taste/1684314": 497,
+  "dinnerqueen:1697732": 498,
+  "url:dinnerqueen.net/taste/1697732": 498,
+  "dinnerqueen:1697787": 499,
+  "url:dinnerqueen.net/taste/1697787": 499,
+  "dinnerqueen:1697811": 500,
+  "url:dinnerqueen.net/taste/1697811": 500,
+  "insta:DgggmbaHwRc": 501,
+  "url:instagram.com/p/DgggmbaHwRc": 501,
+  "insta:DgzI7D-HT6Y": 502,
+  "url:instagram.com/p/DgzI7D-HT6Y": 502
  },
  "entries": [
   {
@@ -9043,6 +9059,150 @@
    ],
    "appliedAt": "2026-12-15",
    "no": 494
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[프리미엄][보해양조] 매취순쇼츠 4종 과실주 1차 (블로그)",
+   "prize": "매취순쇼츠 4종 과실주 세트(주류 19세 확인)",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1688691",
+   "note": "블로그 배송형. 수령인 장대겸·52779·진주 주소 입력, 약관 모두 동의 후 블로그 아이디로 신청 → 신청완료 rel=success. 신청 903/모집 40 · 발표 12-16",
+   "keys": [
+    "dinnerqueen:1688691",
+    "url:dinnerqueen.net/taste/1688691"
+   ],
+   "announce": "2026-12-16",
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "announcedAt": "",
+   "no": 495
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[릴스][비타민마을] 모노밀 유산균 + 곡물 효소 프로바이오틱스 2차",
+   "prize": "모노밀 유산균+곡물효소 프로바이오틱스",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1697107",
+   "note": "인스타 릴스 배송형. 약관 모두 동의 후 인스타 아이디로 신청 → 신청완료 rel=success. 신청 84/모집 95(선정확률 높음) · 발표 12-21",
+   "keys": [
+    "dinnerqueen:1697107",
+    "url:dinnerqueen.net/taste/1697107"
+   ],
+   "announce": "2026-12-21",
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "announcedAt": "",
+   "no": 496
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[푸드올로지] 콜레올로지 컷 다이어트 유산균 22차 (블로그)",
+   "prize": "콜레올로지 컷 다이어트 유산균",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1684314",
+   "note": "블로그 배송형. '기간 내 리뷰등록 가능' 문항 '확인, 가능' 기재, 약관 모두 동의 후 블로그 아이디로 신청 → 신청완료 rel=success. 신청 115/모집 30 · 발표 12-22",
+   "keys": [
+    "dinnerqueen:1684314",
+    "url:dinnerqueen.net/taste/1684314"
+   ],
+   "announce": "2026-12-22",
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "announcedAt": "",
+   "no": 497
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[토이밀하우스] 5일 토핑 이유식 패키지 0차 (블로그)",
+   "prize": "5일 토핑 이유식 패키지",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1697732",
+   "note": "블로그 배송형. 약관 동의 후 블로그 아이디로 신청 → 신청완료 rel=success. 신청 44/모집 10 · 발표 12-17",
+   "keys": [
+    "dinnerqueen:1697732",
+    "url:dinnerqueen.net/taste/1697732"
+   ],
+   "announce": "2026-12-17",
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "announcedAt": "",
+   "no": 498
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[농업회사법인 주식회사 팜무화] 차수국 음료 0차 (블로그)",
+   "prize": "차수국 음료(34,000원 상당)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1697787",
+   "note": "블로그 배송형. 약관 동의 후 블로그 아이디로 신청 → '신청이 완료되었어요' 확인. 신청 120/모집 10 · 발표 12-21",
+   "keys": [
+    "dinnerqueen:1697787",
+    "url:dinnerqueen.net/taste/1697787"
+   ],
+   "announce": "2026-12-21",
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "announcedAt": "",
+   "no": 499
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[압구정곱창] 한우 곱창 전골 밀키트 0차 (블로그)",
+   "prize": "한우 곱창 전골 밀키트 2인분",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1697811",
+   "note": "블로그 배송형. 약관 동의 후 블로그 아이디로 신청 → '체험단 신청이 완료되었어요!' 확인. 신청 507/모집 10 · 발표 12-21",
+   "keys": [
+    "dinnerqueen:1697811",
+    "url:dinnerqueen.net/taste/1697811"
+   ],
+   "announce": "2026-12-21",
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "announcedAt": "",
+   "no": 500
+  },
+  {
+   "platform": "인스타그램",
+   "title": "경남교육청 SNS 게시글 속 키워드를 찾아라 이벤트",
+   "prize": "네이버페이 1만원권 240명 외",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgggmbaHwRc/",
+   "note": "@jamesgyeom 팔로우+좋아요+댓글('정답은 경남교육') 완료. 단 10개 게시물 댓글+구글폼(캡처 제출)은 미완 — 부분 참여",
+   "keys": [
+    "insta:DgggmbaHwRc",
+    "url:instagram.com/p/DgggmbaHwRc"
+   ],
+   "announce": "",
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "announcedAt": "",
+   "no": 501
+  },
+  {
+   "platform": "인스타그램",
+   "title": "기획예산처 인스타그램 팔로우 이벤트 (2027년 예산 의견)",
+   "prize": "마샬 헤드셋·블루보틀 텀블러·네이버페이 3만원 등 200명",
+   "deadline": "2026-12-15",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgzI7D-HT6Y/",
+   "note": "@jamesgyeom 팔로우+좋아요+댓글 완료. 구글폼(댓글 캡처 첨부) 제출은 미완 — 부분 참여",
+   "keys": [
+    "insta:DgzI7D-HT6Y",
+    "url:instagram.com/p/DgzI7D-HT6Y"
+   ],
+   "announce": "",
+   "appliedAt": "2026-12-15",
+   "result": "대기",
+   "announcedAt": "",
+   "no": 502
   }
  ]
 }
