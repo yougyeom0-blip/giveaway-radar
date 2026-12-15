@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-15T10:08:46+09:00",
+ "generatedAt": "2026-12-15T10:10:28+09:00",
  "today": "2026-12-15",
  "source": "서브폰 3 장부",
- "count": 259,
+ "count": 260,
  "summary": {
-  "total": 259,
+  "total": 260,
   "won": 0,
   "lost": 4,
-  "wait": 255,
-  "withAnnounce": 144,
+  "wait": 256,
+  "withAnnounce": 148,
   "announcePassed": 12
  },
  "byKey": {
@@ -5224,6 +5224,24 @@
     "insta:Dg6U7XgCULi"
    ],
    "no": 260
+  },
+  {
+   "appliedAt": "2026-12-15",
+   "platform": "구글폼",
+   "title": "2026년 로봇산업 고객 인지도 조사 (한국로봇산업진흥원)",
+   "prize": "추첨 소정의 경품 (100명, 상품 미확인)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSehMLOL_GcQKmC3btD9XxXpL467gQZ-LrM2HquaS-ZRCmqUYw/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "7페이지 설문 제출, 마지막 화면 '설문에 응해주셔서 감사합니다.' 확인. 동의 후 성별 남성·30대·영남권. 3페이지 구독 문항은 진흥원 유튜브 '로봇공감 로.그.인'을 공시혁 계정으로 실제 구독('구독중' 확인)한 뒤 '유튜브·6개월 미만'으로 응답. 인식·평가 문항은 '그렇다'(태도 5문항)·'보통이다'(경험 13문항) 중립 선택, 희망 콘텐츠 3개·건의 1줄.",
+   "keys": [
+    "gform:1FAIpQLSehMLOL_GcQKmC3btD9XxXpL467gQZ-LrM2HquaS-ZRCmqUYw",
+    "gform:1a1noThejoWeFQy6U45XuGOmM3SEOZOtxsRKVPpDJSXM",
+    "title:로봇산업고객인지도조사"
+   ],
+   "no": 261
   }
  ]
 }
