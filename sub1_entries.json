@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T09:30:00+09:00",
+ "generatedAt": "2026-12-16T09:15:00+09:00",
  "today": "2026-12-16",
  "source": "서브폰 1 장부 441",
- "count": 591,
+ "count": 594,
  "summary": {
-  "total": 583,
+  "total": 594,
   "won": 0,
   "lost": 0,
-  "wait": 577,
-  "withAnnounce": 319,
+  "wait": 594,
+  "withAnnounce": 331,
   "announcePassed": 27
  },
  "byKey": {
@@ -953,11 +953,11 @@
   "title:[바구니가득농장] 설향딸기 0차": 579,
   "url:dinnerqueen.net/taste/1697687": 580,
   "title:[베리라이스카페] 설향딸기 0차": 580,
-  "insta:Dg7BLAZGIsu": 1,
-  "insta:Dg8zFOBoM4p": 1,
-  "insta:Dg6-M__k4N3": 1,
-  "insta:Dg6YYW0k_LV": 1,
-  "insta:Dg63Z15IxU_": 1,
+  "insta:Dg7BLAZGIsu": 581,
+  "insta:Dg8zFOBoM4p": 582,
+  "insta:Dg6-M__k4N3": 583,
+  "insta:Dg6YYW0k_LV": 584,
+  "insta:Dg63Z15IxU_": 585,
   "url:dinnerqueen.net/taste/1702549": 586,
   "title:[리리커피로스터리 랩][릴스] 굿애프터눈 14차": 586,
   "insta:DgrOHWsmHqv": 587,
@@ -966,7 +966,49 @@
   "insta:Dg6ywaMk31E": 590,
   "insta:Dg6KmKCztIZ": 591,
   "insta:DguIqdjkUlR": 592,
-  "insta:DgmkFGsk7Iy": 593
+  "insta:DgmkFGsk7Iy": 593,
+  "naverform:KNGJGVBy05Z": 507,
+  "insta:DgpGEzREdcy": 507,
+  "title:대구상수도사업본부겨울철동파방지OX퀴즈이벤트": 507,
+  "naverform:28uq88DlL2I": 508,
+  "title:2026년하남시올해의뉴스투표": 508,
+  "naverform:LUqqecMQIi5": 509,
+  "title:내손으로뽑는진안군10대뉴스설문조사이벤트": 509,
+  "naverform:1PveSPNEAyY": 510,
+  "title:충북나드리C투어버스노선은퀴즈이벤트": 510,
+  "url:sayview.co.kr/campaigns/a05ee0fe-343d-4317-b07a-5c990feaaef9": 517,
+  "title:[재택] 닥터 덴트레이 원샷 가글 (배송형)": 517,
+  "url:sayview.co.kr/campaigns/bb7344db-1d3e-40c0-964d-c8423fcbe531": 518,
+  "title:[재택] 블랙서 A019 와이드 스터드 벨트 (배송형)": 518,
+  "url:sayview.co.kr/campaigns/28c7dd90-7030-4284-bdf2-6f078007138b": 519,
+  "title:[재택] 블랙서 A018 믹스 스터드 벨트 (배송형)": 519,
+  "url:sayview.co.kr/campaigns/09d0e4ce-ae21-4ae7-a110-ab89d0262c5b": 520,
+  "title:[재택] 블랙서 A020 오벌 버클 벨트 (배송형)": 520,
+  "url:sayview.co.kr/campaigns/d1d50ab4-736f-4027-a78f-3c7d084da751": 521,
+  "title:[재택] 블랙서 A017 데이지 콘초 벨트 (배송형)": 521,
+  "url:sayview.co.kr/campaigns/fcfb5e1a-5b97-498a-9dc4-572b800cad12": 522,
+  "title:[재택] 블랙서 A012 빈티지 스퀘어 벨트 (배송형)": 522,
+  "url:sayview.co.kr/campaigns/0f40625f-e573-49d7-94ba-91465a32e03d": 523,
+  "title:[재택] 블로그 키워드 분석 사이트 2주 (온라인·앱)": 523,
+  "url:sayview.co.kr/campaigns/17924e57-ad7e-4239-9c21-2ab869cb4264": 524,
+  "title:[재택] 여명타로여행 질문 4개 무료 체험 (온라인·앱)": 524,
+  "url:sayview.co.kr/campaigns/bb6a9d4a-89a3-41c0-9b5b-626a73fbd041": 525,
+  "title:[재택] 2027년 신년운세 일년신수 타로 13장 (온라인·앱)": 525,
+  "url:sayview.co.kr/campaigns/91952946-6ed9-4e4f-aa01-18dad591cd73": 526,
+  "title:[재택] 일반 타로(7장) 1회 무료 체험 (온라인·앱)": 526,
+  "url:sayview.co.kr/campaigns/19c58650-8a63-4f2b-88f1-2dc4b619e377": 527,
+  "title:[재택] 궁합 타로(10장) 2인 궁합상담 무료 체험 (온라인·앱)": 527,
+  "url:sayview.co.kr/campaigns/a6d1f59c-7fd3-4268-a915-8a23539a06d0": 549,
+  "url:dinnerqueen.net/taste/1700355": 550,
+  "url:dinnerqueen.net/taste/1700527": 551,
+  "url:dinnerqueen.net/taste/1700596": 552,
+  "url:dinnerqueen.net/taste/1700543": 553,
+  "url:dinnerqueen.net/taste/1700579": 554,
+  "url:dinnerqueen.net/taste/1700548": 555,
+  "url:dinnerqueen.net/taste/1700484": 556,
+  "naverform:7hrfN6Z03Az": 594,
+  "naverform:DlenPM4Kr9i": 595,
+  "naverform:ITbOPNtQk3x": 596
  },
  "entries": [
   {
@@ -10799,6 +10841,54 @@
    "appliedAt": "2026-12-16",
    "result": "대기",
    "no": 593
+  },
+  {
+   "platform": "네이버폼",
+   "title": "시정소식지 「통영마당」 표지 투표 이벤트",
+   "prize": "맘스터치 싸이버거 세트 모바일 쿠폰 (200명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/7hrfN6Z03Az",
+   "announcedAt": "",
+   "note": "1번 표지 선택·소식지 구독 예정·개인정보 동의 후 제출",
+   "keys": [
+    "naverform:7hrfN6Z03Az"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 594
+  },
+  {
+   "platform": "네이버폼",
+   "title": "[공공누리] 2027 공공누리 SNS 기대평 이벤트",
+   "prize": "이디야 커피 아이스아메리카노 쿠폰 (100명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/DlenPM4Kr9i",
+   "announcedAt": "2026-12-22",
+   "note": "이름·연락처·기대평 작성 제출 완료",
+   "keys": [
+    "naverform:DlenPM4Kr9i"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 595
+  },
+  {
+   "platform": "네이버폼",
+   "title": "[투표] 2026 정책 어워즈 올해의 Best 10 투표 이벤트",
+   "prize": "디지털 온누리상품권 3만원권 (100명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/ITbOPNtQk3x",
+   "announcedAt": "2026-12-23",
+   "note": "2·5·11번 정책 선택, 선택 이유 작성 제출",
+   "keys": [
+    "naverform:ITbOPNtQk3x"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 596
   }
  ]
 }
