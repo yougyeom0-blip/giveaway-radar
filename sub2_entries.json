@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-16T22:55:00+09:00",
- "today": "2026-12-16",
+ "generatedAt": "2026-12-17T08:55:00+09:00",
+ "today": "2026-12-17",
  "source": "서브폰 2 장부",
  "count": 851,
  "summary": {
   "total": 851,
   "won": 0,
-  "lost": 0,
-  "wait": 851,
+  "lost": 1,
+  "wait": 850,
   "withAnnounce": 524,
   "announcePassed": 0
  },
@@ -13975,9 +13975,9 @@
    "deadlineTime": "23:59",
    "platform": "유튜브",
    "url": "https://www.youtube.com/watch?v=Zh_iLxuPdvc",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-16",
-   "note": "신규 구독+좋아요(259→260), 📖 이모지 포함 소감 댓글 게시 확인(0초 전). 12/16 커뮤니티 발표",
+   "note": "신규 구독+좋아요(259→260), 📖 이모지 포함 소감 댓글 게시 확인(0초 전). 12/16 커뮤니티 발표 → 12/17 대조: 우리 ウリ 커뮤니티 당첨자 5명(@CloudLit29·@안녕-t4h2l·@진희-s1m·@Gyodon교동·@강지수-s3n)+미니북 2명(보경·하은) 명단에 @gamethreesang/게임세상 없음",
    "keys": [
     "url:youtube.com/watch?v=Zh_iLxuPdvc",
     "title:📖 크리스마스에 책이나 읽죠? (한교동 책 나눔 이벤트)"
