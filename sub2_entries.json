@@ -2,7 +2,7 @@
  "generatedAt": "2026-12-16T13:30:00+09:00",
  "today": "2026-12-16",
  "source": "서브폰 2 장부",
- "count": 800,
+ "count": 802,
  "summary": {
   "total": 799,
   "won": 0,
@@ -15599,6 +15599,46 @@
    "no": 800,
    "appliedAt": "2026-12-16",
    "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "title": "순풍 선우용여 〈강원도 당일치기 6그릇〉 선우용여 맛집 댓글 이벤트",
+   "prize": "매일바이오 TO-GO 플레인·허니 3입 세트 · 10명",
+   "deadline": "2026-12-16",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=I-yBJo-R_C8",
+   "note": "구독 유지·좋아요(기존)·인제 옹심이/황태구이 감상평 댓글 게시 확인(@gamethreesang 0초 전)",
+   "announcedAt": "",
+   "no": 801,
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "keys": [
+    "url:https://www.youtube.com/watch?v=i-ybjo-r_c8",
+    "url:www.youtube.com/watch?v=i-ybjo-r_c8",
+    "url:https://youtube.com/watch?v=i-ybjo-r_c8",
+    "title:순풍선우용여강원도당일치기6그릇선우용여맛집댓글이벤트",
+    "yt:i-ybjo-r_c8"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "title": "탱팡의 하루 구독자 500명 피규어 이벤트",
+   "prize": "피규어(목표 달성 시 증정, 목표 초과 시 추가)",
+   "deadline": "2026-12-17",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=_wEuwn4ImZo",
+   "note": "기존 구독 유지·좋아요 새로 표시(31)·구독+기대 댓글 게시(@gamethreesang 0초 전). 인스타 팔로워 300명 조건은 별도 채널",
+   "announcedAt": "",
+   "no": 802,
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "keys": [
+    "url:https://www.youtube.com/watch?v=_weuwn4imzo",
+    "url:www.youtube.com/watch?v=_weuwn4imzo",
+    "url:https://youtube.com/watch?v=_weuwn4imzo",
+    "title:탱팡의하루구독자500명피규어이벤트",
+    "yt:_weuwn4imzo"
+   ],
    "deadlineTime": ""
   }
  ]
