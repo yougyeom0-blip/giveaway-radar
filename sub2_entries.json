@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16T22:30:00+09:00",
+ "generatedAt": "2026-12-16T21:45:00+09:00",
  "today": "2026-12-16",
  "source": "서브폰 2 장부",
- "count": 835,
+ "count": 838,
  "summary": {
   "total": 835,
   "won": 0,
@@ -16399,6 +16399,54 @@
    ],
    "appliedAt": "2026-12-16",
    "no": 835,
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "title": "용산구청 용산설화 EP.2 「다시 걷는 청파동의 새벽」 댓글 이벤트",
+   "prize": "CJ 통합 기프트카드 4만원권(3명)·쿠팡포인트 5천원권(30명)·용산동행 담요(25명)",
+   "deadline": "2026-12-18",
+   "announcedAt": "2026-12-28",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=WlK8Xf-uYMw",
+   "note": "장부 누락 소급 — 영상 댓글창에 @gamethreesang 감상평 댓글 '9일 전' 게시 확인(겨울길 아찔했던 경험·안전습관). 구독자 대상 댓글 응모",
+   "keys": [
+    "yt:WlK8Xf-uYMw"
+   ],
+   "no": 836,
+   "appliedAt": "2026-12-07",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "title": "배민아카데미 「메뉴eat수다 EP.5」 원디쉬·원핸드 푸드 댓글 이벤트",
+   "prize": "배민상품권 1만원권 · 10명",
+   "deadline": "2026-12-25",
+   "announcedAt": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=p90K1tz-ITg",
+   "note": "구독 유지·좋아요 신규, 메뉴 개발 Tip 댓글 게시 확인(@gamethreesang 0초 전). 공개 구독 상태 필요",
+   "keys": [
+    "yt:p90K1tz-ITg"
+   ],
+   "no": 837,
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "title": "교보문고 「영감의 땔감」 성해나 작가 편 댓글 이벤트",
+   "prize": "솔테라이브러리 혼모노 오 드 퍼퓸 50ml · 20명",
+   "deadline": "2026-12-28",
+   "announcedAt": "2027-01-05",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=0SOhN7nvyc0",
+   "note": "구독 유지·좋아요 신규·하이프 100점 적립, 감상 댓글 게시 확인(@gamethreesang 0초 전). 구독 정보 공개 설정 필요",
+   "keys": [
+    "yt:0SOhN7nvyc0"
+   ],
+   "no": 838,
+   "appliedAt": "2026-12-16",
    "result": "대기",
    "deadlineTime": ""
   }
