@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16T10:40:00+09:00",
+ "generatedAt": "2026-12-16T10:20:00+09:00",
  "today": "2026-12-16",
  "source": "서브폰 2 장부",
- "count": 773,
+ "count": 779,
  "summary": {
   "total": 773,
   "won": 0,
@@ -1681,7 +1681,24 @@
   "yt:VxX0Cb2WvAM": 770,
   "gform:1FAIpQLScnrvaqq-wjelfeJ53YPrQrDQRKMIWcBOvY_xCvhhvHOEQauw": 771,
   "gform:1FAIpQLSdD2wJFjaMRCBYGZ_iV0GRqnH9alv7943j5bpcsoavk7TjopQ": 772,
-  "gform:1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA": 773
+  "gform:1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA": 773,
+  "gform:1FAIpQLSfZU0N-5wJMGhBwvSsiHBTXvq81TSuWVTFRfmBJthK_C80Xow": 774,
+  "title:2026년시흥시민역량진단및평생학습수요조사": 774,
+  "post:UgkxooKzxg5QCMhUUVuyAe8kkq7-u8VmHsaA": 775,
+  "yt:d1yPGuxlvjg": 775,
+  "url:www.youtube.com/post/ugkxookz-xg5qcmhuuvyae8kkq7-u8vmhsaa": 775,
+  "yt:aN2Y8L4sE78": 776,
+  "url:www.youtube.com/watch?v=an2y8l4se78": 776,
+  "title:댓글이벤트23년차삼성맨무대를찢는베이시스트": 776,
+  "yt:KFyhStLu8Sw": 777,
+  "url:www.youtube.com/watch?v=kfyhstlu8sw": 777,
+  "title:커피상품권한화솔루션유튜브댓글달기": 777,
+  "yt:eRaTLiTNKTI": 778,
+  "url:www.youtube.com/watch?v=eratlitnkti": 778,
+  "title:event여러분의최애블루푸드는슬기로운부산생활ep6": 778,
+  "yt:7v6-dmBJ3no": 779,
+  "url:www.youtube.com/watch?v=7v6-dmbj3no": 779,
+  "title:애큐온저축은행이벤트애큐온easy실물경제vs금융경제한눈에정리": 779
  },
  "entries": [
   {
@@ -15008,6 +15025,113 @@
     "gform:1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA"
    ],
    "deadlineTime": ""
+  },
+  {
+   "no": 774,
+   "appliedAt": "2026-12-16",
+   "title": "2026년 시흥시민 역량진단 및 평생학습 수요조사",
+   "prize": "메가커피 아메리카노 기프티콘 (200명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfZU0N-5wJMGhBwvSsiHBTXvq81TSuWVTFRfmBJthK_C80Xow/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "시흥시 거주 선택(지역 유도리) 후 생활역량+시민역량 선택, 12문항 진단·문3·문4·문5 문항·문21·22·24~28·응답자 특성까지 제출 완료(박사전화번호 입력)",
+   "keys": [
+    "gform:1FAIpQLSfZU0N-5wJMGhBwvSsiHBTXvq81TSuWVTFRfmBJthK_C80Xow",
+    "title:2026년시흥시민역량진단및평생학습수요조사"
+   ]
+  },
+  {
+   "no": 775,
+   "appliedAt": "2026-12-16",
+   "title": "마사회TV 〈우리끼리 얘긴데 EP.02〉 감상평 이벤트",
+   "prize": "[투썸플레이스] 아메리카노 (20명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/post/UgkxooKzxg5QCMhUUVuyAe8kkq7-u8VmHsaA",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "채널 구독 유지 확인·본편 영상(d1yPGuxlvjg) 좋아요(191) 및 감상평 댓글 0초 전(@gamethreesang) 게시, 인상 깊은 댓글 1건 좋아요",
+   "keys": [
+    "post:UgkxooKzxg5QCMhUUVuyAe8kkq7-u8VmHsaA",
+    "yt:d1yPGuxlvjg",
+    "url:www.youtube.com/post/ugkxookz-xg5qcmhuuvyae8kkq7-u8vmhsaa"
+   ]
+  },
+  {
+   "no": 776,
+   "appliedAt": "2026-12-16",
+   "title": "[댓글 이벤트] 프로들의 이중생활 Ep.5 - 23년 차 삼성맨, 베이시스트 허대범 팀장님",
+   "prize": "경품 공지 참고(댓글 추첨)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=aN2Y8L4sE78",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "기존 구독 유지·좋아요 신규(120)·2027년 목표 댓글 0초 전 게시",
+   "keys": [
+    "yt:aN2Y8L4sE78",
+    "url:www.youtube.com/watch?v=an2y8l4se78",
+    "title:댓글이벤트23년차삼성맨무대를찢는베이시스트"
+   ]
+  },
+  {
+   "no": 777,
+   "appliedAt": "2026-12-16",
+   "title": "한화솔루션 X 사랑의열매 공유우산 댓글 이벤트",
+   "prize": "커피 모바일 상품권",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=KFyhStLu8Sw",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "좋아요(205)·구독 유지, 공유우산 한마디 질문 답변 댓글 1초 전 게시",
+   "keys": [
+    "yt:KFyhStLu8Sw",
+    "url:www.youtube.com/watch?v=kfyhstlu8sw",
+    "title:커피상품권한화솔루션유튜브댓글달기"
+   ]
+  },
+  {
+   "no": 778,
+   "appliedAt": "2026-12-16",
+   "title": "[EVENT] 여러분의 최애 블루푸드는? - 슬기로운 부산생활 EP.6",
+   "prize": "다이소 모바일 상품권 1만원권 (10명)",
+   "deadline": "2026-12-28",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=eRaTLiTNKTI",
+   "result": "대기",
+   "announcedAt": "2026-12-31",
+   "note": "부산튜브 구독 유지·좋아요 신규(440)·톳 조합 댓글 0초 전 게시",
+   "keys": [
+    "yt:eRaTLiTNKTI",
+    "url:www.youtube.com/watch?v=eratlitnkti",
+    "title:event여러분의최애블루푸드는슬기로운부산생활ep6"
+   ]
+  },
+  {
+   "no": 779,
+   "appliedAt": "2026-12-16",
+   "title": "[애큐온저축은행] 애큐온EASY 실물경제 VS 금융경제 퀴즈",
+   "prize": "네이버페이 상품권 5,000원권 (5명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=7v6-dmBJ3no",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "구독 유지·좋아요 신규(148)·정답 A. 금융경제 댓글 0초 전 게시",
+   "keys": [
+    "yt:7v6-dmBJ3no",
+    "url:www.youtube.com/watch?v=7v6-dmbj3no",
+    "title:애큐온저축은행이벤트애큐온easy실물경제vs금융경제한눈에정리"
+   ]
   }
  ]
 }
