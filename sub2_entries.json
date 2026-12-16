@@ -6,8 +6,8 @@
  "summary": {
   "total": 851,
   "won": 1,
-  "lost": 1,
-  "wait": 849,
+  "lost": 2,
+  "wait": 848,
   "withAnnounce": 524,
   "announcePassed": 0
  },
@@ -11491,9 +11491,9 @@
    "deadlineTime": "",
    "platform": "유튜브",
    "url": "https://www.youtube.com/watch?v=Z8NAslq4BGw",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-17",
-   "note": "댓글 게시 확인. 네이버폼(naver.me/xIFT3XWs)은 네이버 로그인 요구로 미제출 → 응모 미완 상태",
+   "note": "댓글 게시 확인. 네이버폼(naver.me/xIFT3XWs)은 네이버 로그인 요구로 미제출 → 응모 미완 상태 → 12/17 확인: 미래에셋 커뮤니티 당첨자 80명 명단(버거킹 몬스터와퍼세트)에 @gamethreesang 없음(응모도 네이버폼 미제출로 불성립)",
    "keys": [
     "url:www.youtube.com/watch",
     "title:미래에셋 스마트머니 [두 친구] EP.2 '나만의 투자 기준' 댓글 이벤트"
