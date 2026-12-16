@@ -1,19 +1,79 @@
 {
- "generatedAt": "2026-12-16T17:13:52+09:00",
+ "generatedAt": "2026-12-16T17:41:42+09:00",
  "today": "2026-12-16",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 810,
+ "count": 815,
  "summary": {
-  "total": 810,
+  "total": 815,
   "won": 2,
   "lost": 18,
-  "wait": 790,
-  "withAnnounce": 283,
+  "wait": 795,
+  "withAnnounce": 287,
   "announcePassed": 40
  },
  "byKey": {
+  "yt:d1ypguxlvjg": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "ytpost:ugkxookzxg5qcmhuuvuyae8kkq7-u8vmhsaa": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "title:마사회tv우리끼리얘긴데ep02감상평이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "yt:vlmzww_pmmk": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "gform:1faipqlsdtn0si4ipmqieivfr4ebanajq_0a1dqsxxszsg2e99de_rlq": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "gle:zhdfxkxixj6tedqga": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "title:국민권익위원회110로고송챌린지나의원픽을찾아라": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "yt:w1q_49j9lxc": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "gform:1faipqlscgfqzpq8xwfxjvh8whmbpwe_pw6hvvpd499t38pf16rklmow": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "gle:e8fxweiwssquek6vu5": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "title:중앙사회서비스원걸어서돌봄속으로ep4전북완주편퀴즈이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "yt:o-husconul8": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "gform:1faipqlsct2ik7clqocoxcyq1nuxhyak60z0nzir168z8trfoubgrewr_w": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "gle:eeswhesot1ymxvdua": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "title:광명시K컬처돔구장응원댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
   "naverform:khum4jnbyck": {
    "result": "대기",
    "announcedAt": "2027-02-08"
@@ -2884,6 +2944,100 @@
   }
  },
  "entries": [
+  {
+   "no": 832,
+   "platform": "유튜브",
+   "title": "마사회TV 〈우리끼리 얘긴데〉 EP.02 감상평 이벤트",
+   "prize": "[투썸플레이스] 아메리카노 (20명) · 12/20",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=d1yPGuxlvjg",
+   "announcedAt": "2026-12-22",
+   "note": "마사회TV 기존 구독·좋아요(218→219)+정시 퇴근 눈치 게임 공감 댓글 0초 전(@jangbagunirob) · 게시물(커뮤니티) 이벤트",
+   "keys": [
+    "yt:d1ypguxlvjg",
+    "ytpost:ugkxookzxg5qcmhuuvuyae8kkq7-u8vmhsaa",
+    "title:마사회tv우리끼리얘긴데ep02감상평이벤트"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기"
+  },
+  {
+   "no": 831,
+   "platform": "유튜브+구글폼",
+   "title": "국민권익위원회 110 로고송 챌린지 나의 원픽을 찾아라 이벤트",
+   "prize": "CGV 영화관람권 3만원(40명)·교촌치킨 세트(35명)·투썸 음료권(35명) · 12/22",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdTN0si4iPmqiEiVfR4eBaNaJQ_0A1dQSXXsZsg2E99de_RlQ/viewform",
+   "announcedAt": "2026-12-24",
+   "note": "국민권익위 기존 구독·좋아요(1,041)+6번 원픽 응원 댓글 0초 전(@jangbagunirob) + 구글폼(유튜브·핸들·성함·연락처·동의) → \"응답이 기록되었습니다\"",
+   "keys": [
+    "yt:vlmzww_pmmk",
+    "gform:1faipqlsdtn0si4ipmqieivfr4ebanajq_0a1dqsxxszsg2e99de_rlq",
+    "gle:zhdfxkxixj6tedqga",
+    "title:국민권익위원회110로고송챌린지나의원픽을찾아라"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기"
+  },
+  {
+   "no": 830,
+   "platform": "유튜브+구글폼",
+   "title": "중앙사회서비스원 걸어서 돌봄속으로 EP.4 전북 완주편 퀴즈 이벤트",
+   "prize": "[투썸플레이스] 떠먹는 스트로베리 초콜릿 생크림 + 아메리카노 (20명) · 12/17",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScGfqzPQ8xwfxJVh8WHMbpwEp-w6HVvPd499t38pf16RKlmow/viewform",
+   "announcedAt": "2026-12-24",
+   "note": "구독(기존)·좋아요(1,417)+\"참여 완료\" 감상 댓글 0초 전(@jangbagunirob) + 구독 인증샷 업로드 · 정답 '먹거리 돌봄' · 만족도 4문항+동의 → \"응답이 기록되었습니다\"",
+   "keys": [
+    "yt:w1q_49j9lxc",
+    "gform:1faipqlscgfqzpq8xwfxjvh8whmbpwe_pw6hvvpd499t38pf16rklmow",
+    "gle:e8fxweiwssquek6vu5",
+    "title:중앙사회서비스원걸어서돌봄속으로ep4전북완주편퀴즈이벤트"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기"
+  },
+  {
+   "no": 829,
+   "platform": "유튜브+구글폼",
+   "title": "리베르x김켄지 사이컬렉션 이벤트 1차 (문득 내가 생각났으면 좋겠어)",
+   "prize": "[김켄지 친필 사인/연애부적 포카] 사이 컬렉션 75ML 2종 박스·퍼퓸 핸드크림 스노우 사이 50ML (25명) · 12/17",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdco0bciUkKGq8YQzE11-0vQ3JYGmHTU2qL6iB9L4S4s7EW3Q/viewform",
+   "announcedAt": "",
+   "note": "김켄지 기존 구독·좋아요(1,338)+기대 댓글 0초 전(@jangbagunirob) + 댓글 캡처 업로드·핸들·성함·연락처·주소·우편번호·동의 → \"응답이 기록되었습니다\"",
+   "keys": [
+    "yt:9hy8jyg9kfa",
+    "gform:1faipqlsdco0bciukkgq8yqze11-0vq3jygmhtu2ql6ib9l4s4s7ew3q",
+    "gle:tpi4cb2qxi6xi7b16",
+    "title:리베르x김켄지사이컬렉션이벤트1차"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기"
+  },
+  {
+   "no": 828,
+   "platform": "유튜브+구글폼",
+   "title": "광명시 K컬처 돔구장 응원 댓글 이벤트 (댕냥이도 반한 돔구장, 광명으로!)",
+   "prize": "네이버페이 포인트 1만원권 (35명) · 12/25",
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScT2Ik7cLqOcoxcYq1NuxhYAk60z0NZiR168z8trfoUBgReRw/viewform",
+   "announcedAt": "2026-12-29",
+   "note": "광명시 기존 구독·좋아요(88→89)+응원 댓글 재등록 0초 전(@jangbagunirob) + 댓글·구독 인증샷 2장 업로드·핸들·성함·연락처·동의 → \"응답이 기록되었습니다\"",
+   "keys": [
+    "yt:o-husconul8",
+    "gform:1faipqlsct2ik7clqocoxcyq1nuxhyak60z0nzir168z8trfoubgrewr_w",
+    "gle:eeswhesot1ymxvdua",
+    "title:광명시K컬처돔구장응원댓글이벤트"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기"
+  },
   {
    "no": 827,
    "platform": "유튜브",
