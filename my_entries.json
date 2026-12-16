@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-16T12:08:03+09:00",
+ "generatedAt": "2026-12-16T14:53:00+09:00",
  "today": "2026-12-16",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 788,
+ "count": 804,
  "summary": {
-  "total": 788,
+  "total": 804,
   "won": 2,
   "lost": 18,
-  "wait": 768,
-  "withAnnounce": 271,
+  "wait": 784,
+  "withAnnounce": 283,
   "announcePassed": 40
  },
  "byKey": {
@@ -2773,9 +2773,434 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
+  },
+  "naverform:khum4jnbyck": {
+   "result": "대기",
+   "announcedAt": "2027-02-08"
+  },
+  "title:강동경희대학교병원foryou겨울호퀴즈이벤트": {
+   "result": "대기",
+   "announcedAt": "2027-02-08"
+  },
+  "url:foodlife-edu.or.kr/flti/about": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "url:foodlife-edu.or.kr/notice/events/view/39dedf72e017447194196eb3d07acd43": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "title:2026식생활교실홈페이지리뉴얼기념flti식생활유형진단이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "yt:iyqm4efqklg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "g:1faipqlsfcpjy_ge4q9y43br_bm1hcwib9x_f9m2fke8mn-s3_pofgxg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:엘라비에코스메틱x채정안tv구독자이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:yx8obx7k5je": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "g:1faipqlsduxqf5o-2ez1wsbn-wbnxemyqbttilbkbfbdwfdkzskgmbsq": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:이누베이x피캄구독자댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "yt:1vcr-kiloag": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:다큰어른들의kpop앨범깡xinchainreaction구독자댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:ehistory.cafe24.com/wp/bio202612": {
+   "result": "대기",
+   "announcedAt": "2027-03-15"
+  },
+  "url:biowebzine.com/webzine/vol18": {
+   "result": "대기",
+   "announcedAt": "2027-03-15"
+  },
+  "title:2026생물지기겨울호이모지퀴즈": {
+   "result": "대기",
+   "announcedAt": "2027-03-15"
+  },
+  "url:smdnewsroom.co.kr/spc-event-2026-1210": {
+   "result": "대기",
+   "announcedAt": "2027-01-07"
+  },
+  "title:상미당뉴스룸가로세로낱말퍼즐이벤트": {
+   "result": "대기",
+   "announcedAt": "2027-01-07"
+  },
+  "url:only1.co.kr/promotion/lecture/2026/1201_12030/index.asp": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  },
+  "title:최태성한국사기대평남기고지원금5만원타자이벤트": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  },
+  "url:kyowonedu.com/kep/evt/2026/wintercode.jsp": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:교원빨간펜겨울독서이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:dtaq-media.kr/events?id=18": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "title:dtaq연말구독이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "url:airkorea.or.kr/web/eventpopup": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  },
+  "title:2026년에어코리아고객만족도조사": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  },
+  "url:eventworld.co.kr/ulsantv_50k": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "title:울산시청tv구독자5만응원이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "yt:8qgkxyd48xm": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "g:1faipqlsd7zxwyvyiuqw07yhcqqcrbmew4d6ab4gh-pv3ygnj0m8me7g": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:정인성의커피생활한국1위로스터에게화력을줄여야할지물어보았습니다구독자이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1faipqlsced2wrzv07p-0ur0o0ubrrnfekvxvexkitsqrjkcckvspqxq": {
+   "result": "대기",
+   "announcedAt": "2027-01-04"
+  },
+  "title:한국수산자원공단fira콘텐츠만족도조사": {
+   "result": "대기",
+   "announcedAt": "2027-01-04"
+  },
+  "yt:ztsm43b7x18": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "title:ch이노엔크리스마스널접수하겠어댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "yt:phj01rbzkw": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "title:신세계까사restheresanta크리스마스따뜻한한마디댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
   }
  },
  "entries": [
+  {
+   "no": 821,
+   "appliedAt": "2026-12-16",
+   "platform": "네이버폼",
+   "title": "강동경희대학교병원 <FOR YOU+> 겨울호 퀴즈 이벤트",
+   "prize": "커피 기프티콘 (10명)",
+   "deadline": "2027-01-31",
+   "deadlineTime": "23:30",
+   "url": "https://form.naver.com/response/KhUm4JnbYck",
+   "result": "대기",
+   "announcedAt": "2027-02-08",
+   "note": "정답 심근경색·관상동맥우회술·부정맥 + 이름·연락처·주소검색·동의 → '답변이 제출되었습니다'",
+   "keys": [
+    "naverform:khum4jnbyck",
+    "title:강동경희대학교병원foryou겨울호퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 820,
+   "appliedAt": "2026-12-16",
+   "platform": "자체사이트",
+   "title": "2026 식생활교실 홈페이지 리뉴얼 기념 FLTI 식생활유형진단 이벤트",
+   "prize": "신세계상품권 1만원 (300명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://foodlife-edu.or.kr/flti/about",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "FLTI 진단 20문항 완료(즉흥 미식 탐험가 FTEI)·결과 화면 캡처 첨부 + formlow 접수번호 26687231",
+   "keys": [
+    "url:foodlife-edu.or.kr/flti/about",
+    "url:foodlife-edu.or.kr/notice/events/view/39dedf72e017447194196eb3d07acd43",
+    "title:2026식생활교실홈페이지리뉴얼기념flti식생활유형진단이벤트"
+   ]
+  },
+  {
+   "no": 819,
+   "appliedAt": "2026-12-16",
+   "platform": "유튜브+구글폼",
+   "title": "엘라비에코스메틱 X 채정안TV 구독자 이벤트",
+   "prize": "멜라리턴 기미쿠션 홀리데이에디션 set (5명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "23:59",
+   "url": "https://www.youtube.com/watch?v=IYqm4eFqkLg",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독·좋아요(1090)+댓글 0초 전 + 구글폼(유튜브 ID·21호·주소) 제출 · 폼 발표일 '26.10.22' 오기(12/22 추정)",
+   "keys": [
+    "yt:iyqm4efqklg",
+    "g:1faipqlsfcpjy_ge4q9y43br_bm1hcwib9x_f9m2fke8mn-s3_pofgxg",
+    "title:엘라비에코스메틱x채정안tv구독자이벤트"
+   ]
+  },
+  {
+   "no": 818,
+   "appliedAt": "2026-12-16",
+   "platform": "유튜브+구글폼",
+   "title": "이누베이 x 피캄 구독자 댓글 이벤트",
+   "prize": "피캄 레티놀콜라겐 앰플 (20명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "23:59",
+   "url": "https://www.youtube.com/watch?v=Yx8OBX7K5JE",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "구독·좋아요(1465)+댓글(클리어프로+선물 대상·이유) 0초 전 + 구글폼(댓글 캡처 첨부·주소) 제출",
+   "keys": [
+    "yt:yx8obx7k5je",
+    "g:1faipqlsduxqf5o-2ez1wsbn-wbnxemyqbttilbkbfbdwfdkzskgmbsq",
+    "title:이누베이x피캄구독자댓글이벤트"
+   ]
+  },
+  {
+   "no": 817,
+   "appliedAt": "2026-12-16",
+   "platform": "유튜브",
+   "title": "다 큰 어른들의 K-POP 앨범깡 X:IN 'Chain Reaction' 구독자 댓글 이벤트",
+   "prize": "X:IN 'Chain Reaction' 앨범 (2명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=1vcr-kiloAg",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독·좋아요(160)+댓글 0초 전 · 앨범 언박싱 감상평",
+   "keys": [
+    "yt:1vcr-kiloag",
+    "title:다큰어른들의kpop앨범깡xinchainreaction구독자댓글이벤트"
+   ]
+  },
+  {
+   "no": 816,
+   "appliedAt": "2026-12-16",
+   "platform": "자체사이트",
+   "title": "2026 생물지기 겨울호 이모지 퀴즈",
+   "prize": "컬쳐랜드 전국편의점금액권 2만원 (15명)",
+   "deadline": "2027-02-26",
+   "deadlineTime": "",
+   "url": "https://ehistory.cafe24.com/wp/bio202612/",
+   "result": "대기",
+   "announcedAt": "2027-03-15",
+   "note": "이모지 퀴즈 정답 '전나무' + 이름·연락처 입력 → 응모 제출",
+   "keys": [
+    "url:ehistory.cafe24.com/wp/bio202612",
+    "url:biowebzine.com/webzine/vol18",
+    "title:2026생물지기겨울호이모지퀴즈"
+   ]
+  },
+  {
+   "no": 815,
+   "appliedAt": "2026-12-16",
+   "platform": "자체사이트",
+   "title": "상미당 뉴스룸 가로세로 낱말 퍼즐 이벤트",
+   "prize": "해피콘 2만원권(5명)·1만원권(10명)·해피콘 폭탄 패키지(3명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://smdnewsroom.co.kr/spc-event-2026-1210/",
+   "result": "대기",
+   "announcedAt": "2027-01-07",
+   "note": "정답 알파쉽·푸드뱅크·베리밤파티·레드루돌프 입력 + 이름·전화번호 → '이벤트에 참가하셨습니다'",
+   "keys": [
+    "url:smdnewsroom.co.kr/spc-event-2026-1210",
+    "title:상미당뉴스룸가로세로낱말퍼즐이벤트"
+   ]
+  },
+  {
+   "no": 814,
+   "appliedAt": "2026-12-16",
+   "platform": "자체사이트",
+   "title": "최태성 한국사 기대평 남기고 지원금 5만원 타자 이벤트",
+   "prize": "한국사 나들이 지원금 5만원·편의점 상품권 5천원 (120명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://only1.co.kr/promotion/lecture/2026/1201_12030/index.asp?ck=IN_12030_794907&vk=9745",
+   "result": "대기",
+   "announcedAt": "2027-01-08",
+   "note": "기대평 등록 + 이름·휴대폰 → '기대평이 등록되었습니다'",
+   "keys": [
+    "url:only1.co.kr/promotion/lecture/2026/1201_12030/index.asp",
+    "title:최태성한국사기대평남기고지원금5만원타자이벤트"
+   ]
+  },
+  {
+   "no": 813,
+   "appliedAt": "2026-12-16",
+   "platform": "자체사이트",
+   "title": "교원 빨간펜 겨울독서 이벤트(검색 결과 숫자 퀴즈)",
+   "prize": "도미노 포테이토 피자+콜라(10명)·투썸 스트로베리 초코 생크림(5명)·스타벅스 카페라떼(20명)",
+   "deadline": "2027-01-10",
+   "deadlineTime": "",
+   "url": "https://www.kyowonedu.com/KEP/EVT/2026/WINTERCODE.jsp",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "검색결과 숫자 정답(겨울방학 2·스웨터 5·새해 2) + 이름·휴대폰 → '이벤트 응모가 완료되었습니다'",
+   "keys": [
+    "url:kyowonedu.com/kep/evt/2026/wintercode.jsp",
+    "title:교원빨간펜겨울독서이벤트"
+   ]
+  },
+  {
+   "no": 812,
+   "appliedAt": "2026-12-16",
+   "platform": "자체사이트",
+   "title": "DTaQ 연말 구독 이벤트",
+   "prize": "네이버페이 3만원(1명)·배달의민족 1만원(3명)·GS25 5천원(36명) 총 40명",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://dtaq-media.kr/events?id=18",
+   "result": "대기",
+   "announcedAt": "2026-12-30",
+   "note": "국방기술품질원 유튜브 구독+구독 화면 캡처 첨부·미디어룸 구독신청 폼 제출 → '이벤트 참가 신청이 완료되었습니다'",
+   "keys": [
+    "url:dtaq-media.kr/events?id=18",
+    "title:dtaq연말구독이벤트"
+   ]
+  },
+  {
+   "no": 811,
+   "appliedAt": "2026-12-16",
+   "platform": "자체사이트",
+   "title": "2026년 에어코리아 고객만족도 조사",
+   "prize": "GS25 모바일 상품권 5천원 (200명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://airkorea.or.kr/web/eventPopup",
+   "result": "대기",
+   "announcedAt": "2027-01-08",
+   "note": "누리집·앱 만족도·대기환경 인식도·에어코리아 이용 경험·기본정보·동의 설문 제출",
+   "keys": [
+    "url:airkorea.or.kr/web/eventpopup",
+    "title:2026년에어코리아고객만족도조사"
+   ]
+  },
+  {
+   "no": 810,
+   "appliedAt": "2026-12-16",
+   "platform": "자체사이트",
+   "title": "울산시청TV 구독자 5만 응원 이벤트(스노우볼 5만 격파)",
+   "prize": "교촌 허니한마리+콜라(20명)·배스킨라빈스 파인트(60명)·투썸 아메리카노(120명)·CU 3,000원(300명) 총 500명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://eventworld.co.kr/ulsanTV_50k",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "울산시청TV 구독·게임 5만 퍼펙트(50,000)·이름·연락처·동의 제출 → '성공적으로 등록 완료되었습니다'",
+   "keys": [
+    "url:eventworld.co.kr/ulsantv_50k",
+    "title:울산시청tv구독자5만응원이벤트"
+   ]
+  },
+  {
+   "no": 809,
+   "appliedAt": "2026-12-16",
+   "platform": "유튜브+구글폼",
+   "title": "정인성의 커피생활 한국 1위 로스터에게 화력을 줄여야 할지 물어보았습니다 구독자 이벤트",
+   "prize": "에티오피아·콜롬비아 화력조절 O,X 커피 4종 (15명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "23:59",
+   "url": "https://www.youtube.com/watch?v=8qgKXYD48xM",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독(정인성의 커피생활·일팔공대장)·좋아요(223)+댓글 0초 전 + 구글폼 제출",
+   "keys": [
+    "yt:8qgkxyd48xm",
+    "g:1faipqlsd7zxwyvyiuqw07yhcqqcrbmew4d6ab4gh-pv3ygnj0m8me7g",
+    "title:정인성의커피생활한국1위로스터에게화력을줄여야할지물어보았습니다구독자이벤트"
+   ]
+  },
+  {
+   "no": 808,
+   "appliedAt": "2026-12-16",
+   "platform": "구글폼",
+   "title": "한국수산자원공단(FIRA) 콘텐츠 만족도 조사",
+   "prize": "기프티콘 커피 쿠폰 (30명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScEd2wRZv07p-0UR0O0ubrRNfEkvxvEXkItsqRJkCCKVSPQxQ/viewform",
+   "result": "대기",
+   "announcedAt": "2027-01-04",
+   "note": "5페이지 완주(성별·연령·직업 기타 일반인·경상권·FIRA 인지도·만족도) → 응답 기록 확인",
+   "keys": [
+    "gform:1faipqlsced2wrzv07p-0ur0o0ubrrnfekvxvexkitsqrjkcckvspqxq",
+    "title:한국수산자원공단fira콘텐츠만족도조사"
+   ]
+  },
+  {
+   "no": 807,
+   "appliedAt": "2026-12-16",
+   "platform": "유튜브",
+   "title": "CH.이노엔 크리스마스 플레이리스트 '크리스마스 널 접수하겠어' 댓글 이벤트",
+   "prize": "올리브영 모바일 상품권 5천원 (10명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=zTSm43b7X18",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "구독 유지·좋아요(176)+댓글 0초 전 · 연말 추천곡과 이유",
+   "keys": [
+    "yt:ztsm43b7x18",
+    "title:ch이노엔크리스마스널접수하겠어댓글이벤트"
+   ]
+  },
+  {
+   "no": 806,
+   "appliedAt": "2026-12-16",
+   "platform": "유튜브",
+   "title": "신세계까사 REST HERE, SANTA 크리스마스 따뜻한 한마디 댓글 이벤트",
+   "prize": "신세계상품권 3만원(5명)·네이버페이 1만원(15명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=Phj01RBzkKw",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "구독·좋아요(241)+댓글 0초 전 · 크리스마스에 전하고 싶은 따뜻한 한마디",
+   "keys": [
+    "yt:phj01rbzkw",
+    "title:신세계까사restheresanta크리스마스따뜻한한마디댓글이벤트"
+   ]
+  },
   {
    "no": 805,
    "appliedAt": "2026-12-16",
