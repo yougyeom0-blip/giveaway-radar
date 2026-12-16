@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T22:10:00+09:00",
+ "generatedAt": "2026-12-16T22:55:00+09:00",
  "today": "2026-12-16",
  "source": "서브폰 2 장부",
- "count": 846,
+ "count": 851,
  "summary": {
-  "total": 846,
+  "total": 851,
   "won": 0,
   "lost": 0,
-  "wait": 846,
-  "withAnnounce": 519,
+  "wait": 851,
+  "withAnnounce": 524,
   "announcePassed": 0
  },
  "byKey": {
@@ -1911,7 +1911,15 @@
   "url:https://docs.google.com/forms/d/e/1faipqlsci7sdmz9f9cwubolk0xolb9kfsliz9jpuikhdvoy1fs7m1na/viewform": 825,
   "title:용인문화재단20265대사업을뽑아주세요이벤트": 826,
   "url:docs.google.com/forms/d/e/1faipqlsfp2ezc7thlffwekjujoiilkqkfc65vwmen-yojp9_5awknbg/viewform?usp=send_form": 826,
-  "url:https://docs.google.com/forms/d/e/1faipqlsfp2ezc7thlffwekjujoiilkqkfc65vwmen-yojp9_5awknbg/viewform?usp=send_form": 826
+  "url:https://docs.google.com/forms/d/e/1faipqlsfp2ezc7thlffwekjujoiilkqkfc65vwmen-yojp9_5awknbg/viewform?usp=send_form": 826,
+  "yt:UgkxMD2NTRJyj18iTBRcbj7wY8IwE-xZROWJ": 847,
+  "yt:xB0LbOXQ9AM": 847,
+  "yt:rd8cizZEsZU": 847,
+  "gform:1FAIpQLSeSNVCUFIXEHeZe5pExv4zydh85ig4mkD3LY1siDYhdURxwUQ": 847,
+  "yt:Phj01RBzkKw": 848,
+  "yt:fpFmylGFprI": 849,
+  "yt:fEbivPlXakE": 850,
+  "yt:ymEfWX1XITI": 851
  },
  "entries": [
   {
@@ -16577,6 +16585,89 @@
    "appliedAt": "2026-12-16",
    "result": "대기",
    "deadlineTime": ""
+  },
+  {
+   "no": 847,
+   "appliedAt": "2026-12-16",
+   "title": "산업연구원 「산업연구원이 바라보는 2027 경제산업전망」 기대평 이벤트",
+   "prize": "네이버페이 포인트 1만원 모바일쿠폰 · 15명",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/post/UgkxMD2NTRJyj18iTBRcbj7wY8IwE-xZROWJ",
+   "announcedAt": "2026-12-21",
+   "note": "구독 신규(구독중 확인)·좋아요, 2편(xB0LbOXQ9AM·rd8cizZEsZU) 기대평 댓글 게시 확인(@gamethreesang 0초 전). 구글폼에 댓글 캡처(85KB PNG, 1MB 이내) 업로드 후 제출 완료(\"응답이 기록되었습니다\")",
+   "keys": [
+    "yt:UgkxMD2NTRJyj18iTBRcbj7wY8IwE-xZROWJ",
+    "yt:xB0LbOXQ9AM",
+    "yt:rd8cizZEsZU",
+    "gform:1FAIpQLSeSNVCUFIXEHeZe5pExv4zydh85ig4mkD3LY1siDYhdURxwUQ"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 848,
+   "appliedAt": "2026-12-16",
+   "title": "신세계까사 「REST HERE, SANTA」 따뜻한 한마디 댓글 이벤트",
+   "prize": "신세계상품권 3만원·네이버페이 1만원 · 20명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=Phj01RBzkKw",
+   "announcedAt": "2026-12-22",
+   "note": "구독 신규(구독중 확인)·좋아요, 사랑하는 사람에게 전하고 싶은 한마디 댓글 게시 확인(@gamethreesang 0초 전)",
+   "keys": [
+    "yt:Phj01RBzkKw"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 849,
+   "appliedAt": "2026-12-16",
+   "title": "대전TV 구독하고 크리스마스 선물 받는 법 이벤트",
+   "prize": "투썸 케이크 3만원권 33명·꿈돌이 굿즈",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=fpFmylGFprI",
+   "announcedAt": "2026-12-22",
+   "note": "구독 신규(구독중 확인)·좋아요, 올해 최고 영상(급식이 체질) 언급 댓글 게시 확인(@gamethreesang 0초 전)",
+   "keys": [
+    "yt:fpFmylGFprI"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 850,
+   "appliedAt": "2026-12-16",
+   "title": "용인시 조아용TV 용인FC 최고의 순간 댓글 이벤트",
+   "prize": "이삭토스트 1만원권 · 20명",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=fEbivPlXakE",
+   "announcedAt": "2026-12-23",
+   "note": "구독 신규(구독중 확인)·좋아요, 올해 최고의 순간 댓글 게시 확인(@gamethreesang 0초 전)",
+   "keys": [
+    "yt:fEbivPlXakE"
+   ],
+   "result": "대기"
+  },
+  {
+   "no": 851,
+   "appliedAt": "2026-12-16",
+   "title": "기상청 디지털 중기예보 댓글 이벤트",
+   "prize": "치킨 · 20명",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=ymEfWX1XITI",
+   "announcedAt": "2026-12-23",
+   "note": "구독 신규(구독중 확인)·좋아요, 중기예보 활용 경험(김해·창원 강수 차이) 댓글 게시 확인(@gamethreesang 0초 전). 발표 12/23은 고정댓글 기준",
+   "keys": [
+    "yt:ymEfWX1XITI"
+   ],
+   "result": "대기"
   }
  ]
 }
