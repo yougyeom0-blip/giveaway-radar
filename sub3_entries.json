@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-16T10:55:00+09:00",
- "today": "2026-12-16",
+ "generatedAt": "2026-12-17T08:20:00+09:00",
+ "today": "2026-12-17",
  "source": "서브폰 3 장부",
- "count": 299,
+ "count": 306,
  "summary": {
-  "total": 299,
+  "total": 306,
   "won": 1,
   "lost": 15,
-  "wait": 283,
+  "wait": 290,
   "withAnnounce": 160,
   "announcePassed": 33
  },
@@ -5917,6 +5917,118 @@
     "insta:matzipnote1",
     "insta:Dgyf6K7Cr3M",
     "title:중앙취업지원센터 OX 퀴즈"
+   ]
+  },
+  {
+   "no": 301,
+   "appliedAt": "2026-12-17",
+   "platform": "인스타그램",
+   "title": "아크 레이더스 셀카 속 숨은 꼬꼬를 찾아라 이벤트",
+   "prize": "네이버페이 포인트 1만 원권 · 20명",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DghWJJkMcDq/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "댓글 노출 확인(내 활동) · 팔로우 완료 · 좋아요 완료 · 태그 @jamesgyeom · 댓글 1436→1437 · 정답 7마리",
+   "keys": [
+    "insta:DghWJJkMcDq"
+   ]
+  },
+  {
+   "no": 302,
+   "appliedAt": "2026-12-17",
+   "platform": "인스타그램",
+   "title": "대한체육회 스포츠클럽 2027 새해 목표 댓글 이벤트",
+   "prize": "맥도날드 빅맥 세트 · 20명",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgzaFDkhsIj/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "댓글 노출 확인(내 활동) · 팔로우 완료 · 댓글 1838→1839",
+   "keys": [
+    "insta:DgzaFDkhsIj"
+   ]
+  },
+  {
+   "no": 303,
+   "appliedAt": "2026-12-17",
+   "platform": "인스타그램",
+   "title": "솔브 서른 살 생일 이벤트 — 숨은 숫자 30 찾기",
+   "prize": "올리브영 모바일 상품권 1만원권 · 20명",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgwa7Cxkijf/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "댓글 노출 확인(내 활동) · 팔로우 완료 · 태그 @juho_jang91 · 댓글 1494→1495 · 정답 7개",
+   "keys": [
+    "insta:Dgwa7Cxkijf"
+   ]
+  },
+  {
+   "no": 304,
+   "appliedAt": "2026-12-17",
+   "platform": "인스타그램",
+   "title": "보상나라 산타 밸런스 게임 댓글 이벤트",
+   "prize": "투썸 스초생 홀케이크 1명 · 뚜레쥬르 2만원권 5명 · 메가MGC커피 5천원권 10명",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrnwxFoHH4/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "댓글 노출 확인(내 활동) · 팔로우 완료 · 댓글 2430→2431 · 선택 A-B-A",
+   "keys": [
+    "insta:DgrnwxFoHH4"
+   ]
+  },
+  {
+   "no": 305,
+   "appliedAt": "2026-12-17",
+   "platform": "인스타그램",
+   "title": "아윤채 홀리데이 기프트 댓글 이벤트",
+   "prize": "아윤채 홀리데이 기프트 + 리본 쇼핑백 · 15명",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgymx7AjBzq/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "댓글 노출 확인(내 활동) · 팔로우 완료 · 좋아요 완료 · 태그 @yougyeom0 · 댓글 1501→1502",
+   "keys": [
+    "insta:Dgymx7AjBzq"
+   ]
+  },
+  {
+   "no": 306,
+   "appliedAt": "2026-12-17",
+   "platform": "인스타그램",
+   "title": "꽁떼르씨엘 산타 걱정인형 댓글 이벤트",
+   "prize": "산타 걱정인형 · 10명",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/reel/Dg43aEMy_2H/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "댓글 노출 확인(내 활동·릴스 댓글창) · 팔로우 완료 · 댓글 154→155",
+   "keys": [
+    "insta:Dg43aEMy_2H"
+   ]
+  },
+  {
+   "no": 307,
+   "appliedAt": "2026-12-17",
+   "platform": "인스타그램",
+   "title": "닥터제코리 연말 선물 이벤트 — 응원메시지 댓글",
+   "prize": "닥터제코리 바디컨투어링 바디로션 · 10명",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/reel/DgwKo34tv0e/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "댓글 노출 확인(내 활동·릴스 댓글창) · 팔로우 조건 없음 · 댓글 212→213",
+   "keys": [
+    "insta:DgwKo34tv0e"
    ]
   }
  ]
