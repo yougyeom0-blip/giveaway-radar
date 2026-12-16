@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16T09:55:00+09:00",
+ "generatedAt": "2026-12-16T13:50:00+09:00",
  "today": "2026-12-16",
  "source": "서브폰 1 장부 441",
- "count": 601,
+ "count": 607,
  "summary": {
   "total": 601,
   "won": 0,
@@ -11014,6 +11014,104 @@
    "appliedAt": "2026-12-16",
    "result": "대기",
    "no": 601
+  },
+  {
+   "platform": "구글폼",
+   "title": "중앙대학교의료원 인스타그램 팔로우 이벤트",
+   "prize": "다이슨 에어랩 등 (1등 1·2등 2·3등 400명)",
+   "deadline": "2027-01-14",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dg6TGM4ymVI",
+   "announcedAt": "2027-01-18",
+   "note": "@cauhospital 팔로우 + 팔로우 화면 캡처를 구글폼(forms.gle/KWtpgFiMmzLHx17V6)에 첨부하고 성함·인스타ID·핸드폰·개인정보 동의·제세공과금 동의 제출. 제출 완료 확인",
+   "keys": [
+    "ig:Dg6TGM4ymVI",
+    "gform:1FAIpQLSc_lqpCCUxHkz9d8jR4mI6KIDy6rf1z-SvG_-OWCcq7Ph5KGA"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 602
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[티엘푸드] 찐병아리콩 21차",
+   "prize": "찐병아리콩 10팩 (배송형)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1700684",
+   "announcedAt": "2026-12-23",
+   "note": "배송 체험 신청 완료(인스타 아이디 jamesgyeom). 수령인 장대겸/52779/경남 진주시 상대로143번길 6 대명원룸 301호",
+   "keys": [
+    "dinnerqueen:1700684"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 603
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[온밥엔] 떡갈비 14차",
+   "prize": "떡갈비 500g 1팩(순한맛/매콤한맛 랜덤) (배송형)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1700673",
+   "announcedAt": "2026-12-23",
+   "note": "배송 체험 신청 완료(인스타 아이디). 수령인 장대겸/52779/경남 진주시 상대로143번길 6 대명원룸 301호",
+   "keys": [
+    "dinnerqueen:1700673"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 604
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[티엘푸드] 현미 곤약밥 20차",
+   "prize": "현미곤약밥 150g 10개 (배송형)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1700681",
+   "announcedAt": "2026-12-23",
+   "note": "배송 체험 신청 완료(인스타 아이디). 수령인 장대겸/52779/경남 진주시 상대로143번길 6 대명원룸 301호",
+   "keys": [
+    "dinnerqueen:1700681"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 605
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[닥터아람몰] 제주 말연골 콘드로이친1200 1차",
+   "prize": "콘드로이친 1200 60정 2개(38,900원 상당, 배송형)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1700682",
+   "announcedAt": "2026-12-23",
+   "note": "배송 체험 신청 완료(인스타 아이디). 수령인 장대겸/52779/경남 진주시 상대로143번길 6 대명원룸 301호",
+   "keys": [
+    "dinnerqueen:1700682"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 606
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026 핫둘핫둘서울 SNS 만족도 조사 이벤트",
+   "prize": "카페라떼 1잔 (150명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://forms.gle/tE8AJrWukgkJeVjR8",
+   "announcedAt": "2026-12-24",
+   "note": "@hot2seoul 팔로우 후 4페이지 설문 제출(성함·연락처·개인정보 동의 포함). 응답 기록 확인",
+   "keys": [
+    "gshort:tE8AJrWukgkJeVjR8",
+    "ig:hot2seoul"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 607
   }
  ]
 }
