@@ -2,7 +2,7 @@
  "generatedAt": "2026-12-16T13:50:00+09:00",
  "today": "2026-12-16",
  "source": "서브폰 1 장부 441",
- "count": 607,
+ "count": 606,
  "summary": {
   "total": 601,
   "won": 0,
@@ -11095,23 +11095,6 @@
    "appliedAt": "2026-12-16",
    "result": "대기",
    "no": 606
-  },
-  {
-   "platform": "구글폼",
-   "title": "2026 핫둘핫둘서울 SNS 만족도 조사 이벤트",
-   "prize": "카페라떼 1잔 (150명)",
-   "deadline": "2026-12-21",
-   "deadlineTime": "",
-   "url": "https://forms.gle/tE8AJrWukgkJeVjR8",
-   "announcedAt": "2026-12-24",
-   "note": "@hot2seoul 팔로우 후 4페이지 설문 제출(성함·연락처·개인정보 동의 포함). 응답 기록 확인",
-   "keys": [
-    "gshort:tE8AJrWukgkJeVjR8",
-    "ig:hot2seoul"
-   ],
-   "appliedAt": "2026-12-16",
-   "result": "대기",
-   "no": 607
   }
  ]
 }
