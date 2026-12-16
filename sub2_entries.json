@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16T09:40:00+09:00",
+ "generatedAt": "2026-12-16T09:55:00+09:00",
  "today": "2026-12-16",
  "source": "서브폰 2 장부",
- "count": 760,
+ "count": 761,
  "summary": {
   "total": 753,
   "won": 0,
@@ -14787,6 +14787,22 @@
    "no": 760,
    "appliedAt": "2026-12-16",
    "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "no": 761,
+   "appliedAt": "2026-12-16",
+   "title": "AND-TCG 포켓몬카드 파동시커 42회차 박스나눔 이벤트",
+   "prize": "포켓몬 카드(파동시커 SR 초 에너지) 1명",
+   "deadline": "2026-12-16",
+   "announcedAt": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=T7DnsdSmNn4",
+   "result": "대기",
+   "note": "구독 유지·좋아요 신규(133), SR 초 에너지 신청 댓글 게시 확인(@gamethreesang 0초 전)",
+   "keys": [
+    "yt:T7DnsdSmNn4"
+   ],
    "deadlineTime": ""
   }
  ]
