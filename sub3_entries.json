@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-16T10:04:00+09:00",
+ "generatedAt": "2026-12-16T10:55:00+09:00",
  "today": "2026-12-16",
  "source": "서브폰 3 장부",
- "count": 287,
+ "count": 299,
  "summary": {
-  "total": 287,
+  "total": 299,
   "won": 1,
   "lost": 15,
-  "wait": 271,
-  "withAnnounce": 155,
-  "announcePassed": 13
+  "wait": 283,
+  "withAnnounce": 160,
+  "announcePassed": 33
  },
  "byKey": {
   "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366": {
@@ -5707,6 +5707,216 @@
    "keys": [
     "insta:DgJoQwzknzP",
     "title:크보스토어 KBO STORE 이사"
+   ]
+  },
+  {
+   "no": 289,
+   "appliedAt": "2026-12-16",
+   "platform": "인스타그램",
+   "title": "함양군 2027 함양 방문의 해 맞이 이벤트",
+   "prize": "치킨 기프티콘 · 50명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgt7PTHEyCp/",
+   "result": "대기",
+   "announcedAt": "2026-12-16",
+   "note": "@hamyang_korea 신규 팔로우(오늘 6번째)·게시물 좋아요·친구 태그 댓글(@jubi0514), 댓글 3221→3222 및 내 활동 댓글 목록에서 노출 확인",
+   "keys": [
+    "insta:Dgt7PTHEyCp",
+    "title:함양군 2027 함양 방문의 해 맞이 이벤트"
+   ]
+  },
+  {
+   "no": 290,
+   "appliedAt": "2026-12-16",
+   "platform": "인스타그램",
+   "title": "페리미츠 공식 인스타그램 오픈 팔로우 이벤트",
+   "prize": "프라다 립밤 · 메가MGC커피 아메리카노 · 32명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "23:59",
+   "url": "https://www.instagram.com/p/DgwunDbCfAS/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "@perimitz_official 신규 팔로우(오늘 7번째)·보고 싶은 콘텐츠 댓글, 댓글 1056→1057 및 내 활동 댓글 목록에서 노출 확인",
+   "keys": [
+    "insta:DgwunDbCfAS",
+    "title:페리미츠 공식 인스타그램 오픈 팔로우 이벤트"
+   ]
+  },
+  {
+   "no": 291,
+   "appliedAt": "2026-12-16",
+   "platform": "인스타그램",
+   "title": "프리미엄 방문세차 카라멜 무료 세차권 이벤트",
+   "prize": "카라멜 세차(외부+내부) 1회권 · GS칼텍스 주유쿠폰 5천원 · 메가MGC커피 아메리카노 · 14명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgwF-mwjXmz/",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "@car.amel_official 신규 팔로우(오늘 8번째·한도 소진)·게시물 좋아요·친구 태그 댓글(@mychoinki_88), 댓글 1048→1049 및 내 활동 댓글 목록에서 노출 확인",
+   "keys": [
+    "insta:DgwF-mwjXmz",
+    "title:프리미엄 방문세차 카라멜 무료 세차권 이벤트"
+   ]
+  },
+  {
+   "no": 292,
+   "appliedAt": "2026-12-16",
+   "platform": "유튜브",
+   "title": "국립민속박물관 [댓글 이벤트] 세계민속관 사전 토크쇼 EP.1",
+   "prize": "경품 공지 참고",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=RJjeKIIDp7w",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "공시혁 계정 · 구독(기존)·좋아요·댓글 게시, 댓글 노출 확인",
+   "keys": [
+    "youtube:RJjeKIIDp7w",
+    "title:국립민속박물관 세계민속관 사전 토크쇼 EP.1"
+   ]
+  },
+  {
+   "no": 293,
+   "appliedAt": "2026-12-16",
+   "platform": "유튜브",
+   "title": "부산영어방송 [김조한의 처음 듣는 이야기 EP4] 국립수산과학관",
+   "prize": "커피 기프티콘 30명",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=C6nv68y1-og",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "공시혁 계정 · 신규 구독·좋아요·퀴즈정답 댓글 + 구글폼 제출 완료('Thanks for submitting your contact info!')",
+   "keys": [
+    "youtube:C6nv68y1-og",
+    "title:부산영어방송 김조한 EP4 국립수산과학관",
+    "gform:1FAIpQLSesr8cE3ZM5guExn31MTFqULLkVtY3ckyNi_R46xvNm6ktfcw"
+   ]
+  },
+  {
+   "no": 294,
+   "appliedAt": "2026-12-16",
+   "platform": "유튜브",
+   "title": "인천광역시의회 [댓글 이벤트] 시민께 드리는 4가지 약속",
+   "prize": "경품 공지 참고",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=bS120OdKGyY",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "공시혁 계정 · 구독(기존)·좋아요·댓글 노출 확인",
+   "keys": [
+    "youtube:bS120OdKGyY",
+    "title:인천광역시의회 시민께 드리는 4가지 약속"
+   ]
+  },
+  {
+   "no": 295,
+   "appliedAt": "2026-12-16",
+   "platform": "유튜브",
+   "title": "NH농협상호금융 [한입금융 EP.8] 제세공과금",
+   "prize": "네이버페이 1만원권·배민 3만원권 (6명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=IfWAAUhXr1E",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "공시혁 계정 · 구독(기존)·좋아요·댓글 노출 확인",
+   "keys": [
+    "youtube:IfWAAUhXr1E",
+    "title:NH농협상호금융 한입금융 EP.8 제세공과금"
+   ]
+  },
+  {
+   "no": 296,
+   "appliedAt": "2026-12-16",
+   "platform": "유튜브",
+   "title": "국립민속박물관 「함께해, 양!」 특별전시 비하인드",
+   "prize": "경품 공지 참고",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=Y1zwwFMylsE",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "공시혁 계정 · 구독(기존)·좋아요·댓글 노출 확인",
+   "keys": [
+    "youtube:Y1zwwFMylsE",
+    "title:국립민속박물관 함께해 양 특별전시 비하인드"
+   ]
+  },
+  {
+   "no": 297,
+   "appliedAt": "2026-12-16",
+   "platform": "구글폼",
+   "title": "[제주개발공사] JPDC가 바꾼 엔딩 4화 댓글 이벤트",
+   "prize": "1만원 상당 상품 10명",
+   "deadline": "2026-12-16",
+   "deadlineTime": "23:59",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSenS18CM_WIn76cthiIqGQfpzJjp2MMl3abPJpv4827DVq8Qg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "유튜브 f3Gm_f2JxRk 구독·좋아요·퀴즈 댓글 후 캡처 업로드, 폼 '응답이 기록되었습니다' 확인",
+   "keys": [
+    "gform:1FAIpQLSenS18CM_WIn76cthiIqGQfpzJjp2MMl3abPJpv4827DVq8Qg",
+    "youtube:f3Gm_f2JxRk",
+    "title:제주개발공사 JPDC가 바꾼 엔딩 4화"
+   ]
+  },
+  {
+   "no": 298,
+   "appliedAt": "2026-12-16",
+   "platform": "구글폼",
+   "title": "[중앙사회서비스원] 걸어서 돌봄속으로 Ep.4 전북 완주편",
+   "prize": "투썸플레이스 케이크 20명",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScGfqzPQ8xwfxJVh8WHMbpwEp-w6HVvPd499t38pf16RKlmow/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "유튜브 W1q_49j9lXc 구독·좋아요·'참여 완료' 댓글 후 캡처 업로드, 퀴즈 정답 제출, 폼 '응답이 기록되었습니다' 확인",
+   "keys": [
+    "gform:1FAIpQLScGfqzPQ8xwfxJVh8WHMbpwEp-w6HVvPd499t38pf16RKlmow",
+    "youtube:W1q_49j9lXc",
+    "title:중앙사회서비스원 걸어서 돌봄속으로 EP.4"
+   ]
+  },
+  {
+   "no": 299,
+   "appliedAt": "2026-12-16",
+   "platform": "구글폼",
+   "title": "[HSAD] 지구반상회 EP.3 댓글 이벤트",
+   "prize": "네이버페이 1만원권 15명",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfkgo05jUmp1HzmX6kGiJIusE38waRezAXqaXTOlS4bFN_mYA/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "유튜브 lX8NEJfffr8 구독·좋아요·댓글 후 참여화면 캡처 업로드, 폼 '응답이 기록되었습니다' 확인",
+   "keys": [
+    "gform:1FAIpQLSfkgo05jUmp1HzmX6kGiJIusE38waRezAXqaXTOlS4bFN_mYA",
+    "youtube:lX8NEJfffr8",
+    "title:HSAD 지구반상회 EP.3"
+   ]
+  },
+  {
+   "no": 300,
+   "appliedAt": "2026-12-16",
+   "platform": "구글폼",
+   "title": "[중앙취업지원센터] 직업계고 알기 OX 퀴즈",
+   "prize": "배스킨라빈스 싱글레귤러 20명",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdolMKdmCBhcayXV1vkW3_KkAKMBwj1S5yT9tgSoqCWBGtuag/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "인스타 @matzipnote1 팔로우(@moe_centralwork)+응원 댓글 후 팔로잉 캡처 업로드, 정답 X, 폼 '응답이 기록되었습니다' 확인",
+   "keys": [
+    "gform:1FAIpQLSdolMKdmCBhcayXV1vkW3_KkAKMBwj1S5yT9tgSoqCWBGtuag",
+    "insta:matzipnote1",
+    "insta:Dgyf6K7Cr3M",
+    "title:중앙취업지원센터 OX 퀴즈"
    ]
   }
  ]
