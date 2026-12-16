@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-16T21:35:00+09:00",
+ "generatedAt": "2026-12-16T22:30:00+09:00",
  "today": "2026-12-16",
  "source": "서브폰 2 장부",
- "count": 826,
+ "count": 835,
  "summary": {
-  "total": 826,
+  "total": 835,
   "won": 0,
   "lost": 0,
-  "wait": 826,
+  "wait": 835,
   "withAnnounce": 510,
   "announcePassed": 0
  },
@@ -16255,6 +16255,151 @@
     "url:docs.google.com/forms/d/e/1faipqlsfp2ezc7thlffwekjujoiilkqkfc65vwmen-yojp9_5awknbg/viewform?usp=send_form",
     "url:https://docs.google.com/forms/d/e/1faipqlsfp2ezc7thlffwekjujoiilkqkfc65vwmen-yojp9_5awknbg/viewform?usp=send_form"
    ],
+   "deadlineTime": ""
+  },
+  {
+   "title": "2026년도 부산항 10대 성과 대국민 투표",
+   "prize": "모바일 커피 쿠폰 · 100명",
+   "deadline": "2026-12-16",
+   "announcedAt": "2026-12-21",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q/viewform",
+   "note": "부산항만공사 투표 15개 중 3개 선택 + 휴대폰 번호 입력, 제출 \"기록되었습니다\"(발표 12/21 개별 발송)",
+   "keys": [
+    "gform:1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q"
+   ],
+   "appliedAt": "2026-12-16",
+   "no": 827,
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "title": "180 커피 로스터스 & 정인성의 커피생활 구독자 이벤트",
+   "prize": "에티오피아·콜롬비아 원두 4종",
+   "deadline": "2026-12-16",
+   "announcedAt": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd7zXWyVyIUqW07YHcQqCRBMEw4D6ab4gh-PV3ygnj0M8me7g/viewform",
+   "note": "구독 완료 선택·성함·유튜브 닉네임(@gamethreesang)·연락처 기재, 제출 \"기록되었습니다\"",
+   "keys": [
+    "gform:1FAIpQLSd7zXWyVyIUqW07YHcQqCRBMEw4D6ab4gh-PV3ygnj0M8me7g"
+   ],
+   "appliedAt": "2026-12-16",
+   "no": 828,
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "title": "외교부 「장어가 맺어준 사이」 댓글 이벤트",
+   "prize": "네이버페이 포인트 1만원 기프티콘 · 10명",
+   "deadline": "2026-12-16",
+   "announcedAt": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=ly7ZUaI1Vjw",
+   "note": "외교부 X 해양수산부 협업 영상 감상평 댓글 게시 확인(@gamethreesang)",
+   "keys": [
+    "yt:ly7ZUaI1Vjw"
+   ],
+   "appliedAt": "2026-12-16",
+   "no": 829,
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "title": "NH농협상호금융 「NH지갑참견 EP.2」 사연모집 댓글 이벤트",
+   "prize": "투썸플레이스 아메리카노(R) · 100명",
+   "deadline": "2026-12-16",
+   "announcedAt": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=M6s9-oB1Tqo",
+   "note": "장부 누락분 소급 — 댓글창에 @gamethreesang 댓글 '9일 전'(12/7경) 게시 확인",
+   "keys": [
+    "yt:M6s9-oB1Tqo"
+   ],
+   "appliedAt": "2026-12-07",
+   "no": 830,
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "title": "한국해양진흥공사 제2회 KOBC 오션 아카데미 하이라이트 영상 시청 이벤트",
+   "prize": "투썸플레이스 떠먹는 스초생 · 30명",
+   "deadline": "2026-12-16",
+   "announcedAt": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=0jBK42uGF-w",
+   "note": "장부 누락분 소급 — 댓글창에 @gamethreesang 댓글 '7일 전'(12/9경) 게시 확인",
+   "keys": [
+    "yt:0jBK42uGF-w"
+   ],
+   "appliedAt": "2026-12-09",
+   "no": 831,
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "title": "안양산업진흥원 「안양시 1호 영업사원이 알려주는 기업 지원 200% 활용법」 댓글 이벤트",
+   "prize": "경품 공지 참고 · 10명",
+   "deadline": "2026-12-16",
+   "announcedAt": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=GCiaYs6mJlo",
+   "note": "장부 누락분 소급 — 12/16 09:01 댓글 기록 확인",
+   "keys": [
+    "yt:GCiaYs6mJlo"
+   ],
+   "appliedAt": "2026-12-16",
+   "no": 832,
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "title": "2026 네이버웹툰 고등최강자전 수상작 트레일러 공개(한국만화영상진흥원)",
+   "prize": "아메리카노 커피 쿠폰 · 20명",
+   "deadline": "2026-12-16",
+   "announcedAt": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=77zPyqm7jgY",
+   "note": "장부 누락분 소급 — 12/12 14:20 댓글 기록 확인",
+   "keys": [
+    "yt:77zPyqm7jgY"
+   ],
+   "appliedAt": "2026-12-12",
+   "no": 833,
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "title": "링케 겨울 선물 5종 세트 구독자 이벤트",
+   "prize": "링케 겨울 선물 5종 세트 · 30명",
+   "deadline": "2026-12-16",
+   "announcedAt": "",
+   "platform": "유튜브+구글폼",
+   "url": "https://www.youtube.com/watch?v=lhWfhFPvHa4",
+   "note": "장부 누락분 소급 — 12/13 04:29 댓글 기록 + 짝 구글폼 '이미 응답' 확인",
+   "keys": [
+    "yt:lhWfhFPvHa4",
+    "gform:1FAIpQLSdQ5s49qVOr2U5Jrqds5EyaowTrSiuuss-Jgt8IekMOeAMMJQ"
+   ],
+   "appliedAt": "2026-12-13",
+   "no": 834,
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "title": "한국에너지정보문화재단 에너지정책소통센터·E2U 퀴즈 이벤트",
+   "prize": "맥북 네오 256GB(1명)·에어팟 프로 3 등 · 313명",
+   "deadline": "2026-12-17",
+   "announcedAt": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScLztr4URwK2rsCo-l7n1FreX-KGXjp5kkZ9JuEHxq1Vy3gUg/viewform",
+   "note": "장부 누락분 소급 — 폼 '이미 응답했습니다' 확인(이전 회차 제출분)",
+   "keys": [
+    "gform:1FAIpQLScLztr4URwK2rsCo-l7n1FreX-KGXjp5kkZ9JuEHxq1Vy3gUg"
+   ],
+   "appliedAt": "2026-12-16",
+   "no": 835,
+   "result": "대기",
    "deadlineTime": ""
   }
  ]
