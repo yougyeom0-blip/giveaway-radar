@@ -395,6 +395,47 @@
 "prize": "총 1억 · 1등 3,000만원",
 "who": "기타"
 },
+"112906": {
+"at": "2026-12-17T08:06:45+09:00",
+"deadline": "2026-12-31",
+"home": "https://yewon.ac.kr/main/?menu=191&mode=view&no=2360",
+"host": "예원예술대학교",
+"prize": "총 1천만원이하 · 1등 50만원",
+"who": "기타"
+},
+"112907": {
+"at": "2026-12-17T08:06:45+09:00",
+"award": "총 상금 425만원 / 총 9점",
+"deadline": "2026-12-25",
+"home": "https://www.ycc.ac.kr/kor/CMS/Board/Board.do?mCode=MN198&mode=view&mgr_seq=31&board_seq=55600",
+"host": "영진사이버대학교",
+"prize": "총 1천만원이하 · 1등 200만원",
+"who": "제한없음"
+},
+"112909": {
+"at": "2026-12-17T08:06:45+09:00",
+"deadline": "2027-02-04",
+"home": "https://www.insper.co.kr/award/intro.do",
+"host": "한솔제지",
+"prize": "1등 1,000만원",
+"who": "일반인, 대학생, 기타"
+},
+"112912": {
+"at": "2026-12-17T08:06:45+09:00",
+"deadline": "2026-12-30",
+"home": "https://gmsanpad.com/news/파워그래핀동전패치-단상자-디자인-공모전/",
+"host": "금산패드",
+"prize": "총 1천만원이하 · 1등 100만원",
+"who": "일반인, 대학생"
+},
+"112913": {
+"at": "2026-12-17T08:06:45+09:00",
+"deadline": "2027-01-15",
+"home": "https://bs-anchor.re.kr/bbs/104010/1701?page=0&size=10&order=createdAt&sort=desc&cmtPage=0",
+"host": "부산앵커센터",
+"prize": "총 1천만원이하 · 1등 200만원",
+"who": "기타"
+},
 "112925": {
 "at": "2026-12-16T08:09:27+09:00",
 "deadline": "2026-12-21",
@@ -409,5 +450,13 @@
 "host": "한국토요타자동차",
 "prize": "총 3천만원~1천만원 · 1등 200만원",
 "who": "청소년, 어린이"
+},
+"112945": {
+"at": "2026-12-17T08:06:45+09:00",
+"deadline": "2026-12-30",
+"home": "https://studio.dobogo.app/awards/ko/?utm_source=wevity&utm_medium=community&utm_campaign=awards_director_kr",
+"host": "Dobogo (Fana AI)",
+"prize": "총 5천만원~3천만원 · 1등 15,000달러",
+"who": "일반인, 대학생"
 }
 }

@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-16T18:18:06+09:00",
- "today": "2026-12-16",
+ "generatedAt": "2026-12-17T08:07:56+09:00",
+ "today": "2026-12-17",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
@@ -11,7 +11,7 @@
   "lost": 27,
   "wait": 785,
   "withAnnounce": 288,
-  "announcePassed": 36
+  "announcePassed": 67
  },
  "byKey": {
   "yt:d1ypguxlvjg": {
