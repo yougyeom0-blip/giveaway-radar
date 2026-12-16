@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16T13:50:00+09:00",
+ "generatedAt": "2026-12-16T15:20:00+09:00",
  "today": "2026-12-16",
  "source": "서브폰 1 장부 441",
- "count": 606,
+ "count": 607,
  "summary": {
   "total": 601,
   "won": 0,
@@ -11095,6 +11095,23 @@
    "appliedAt": "2026-12-16",
    "result": "대기",
    "no": 606
+  },
+  {
+   "platform": "설문",
+   "title": "2026 한국의료기기안전정보원 SNS 만족도 조사",
+   "prize": "투썸플레이스 아메리카노 모바일 교환권 (200명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dg7I_W2ACBI",
+   "announcedAt": "2026-12-23",
+   "note": "@nids_korea 팔로우 + 팔로우 화면 캡처 첨부. 20문항 만족도 설문(인스타그램 이용자·주1회·카드뉴스 선호) 제출 완료. 아이디 jamesgyeom·01095251069 입력. 발표는 인스타 게시글",
+   "keys": [
+    "ig:Dg7I_W2ACBI",
+    "survey:nids2026"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 607
   }
  ]
 }
