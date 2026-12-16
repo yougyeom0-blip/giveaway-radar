@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T08:55:00+09:00",
+ "generatedAt": "2026-12-17T08:40:00+09:00",
  "today": "2026-12-17",
  "source": "서브폰 2 장부",
  "count": 851,
  "summary": {
   "total": 851,
-  "won": 0,
+  "won": 1,
   "lost": 1,
-  "wait": 850,
+  "wait": 849,
   "withAnnounce": 524,
   "announcePassed": 0
  },
@@ -11298,9 +11298,9 @@
    "deadlineTime": "",
    "platform": "유튜브",
    "url": "https://www.youtube.com/watch?v=ggwaSxkc5d8",
-   "result": "대기",
+   "result": "당첨",
    "announcedAt": "2026-12-16",
-   "note": "좋아요+응원 댓글 게시 확인(@gamethreesang, 12/14, 구독 조건 없음)",
+   "note": "좋아요+응원 댓글 게시 확인(@gamethreesang, 12/14, 구독 조건 없음) → 12/17 08:55 확인: 채널이 내 댓글에 답글(12/16 20시경)로 당첨 안내 — 성함·연락처·주소+유튜브 프로필 캡처를 semofind@gmail.com([당첨자])로 12/23까지 제출, 우편 발송(배송비 운영자 부담). 지메일 임시보관함에 초안 작성해 두고 발송 보류(배송지 제출은 주호님 확인 대기).",
    "keys": [
     "url:youtube.com/watch",
     "title:세모의다른그림찾기구독자222명돌파기념댓글이벤트",
