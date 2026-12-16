@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-15T10:00:00+09:00",
- "today": "2026-12-15",
+ "generatedAt": "2026-12-16T09:30:00+09:00",
+ "today": "2026-12-16",
  "source": "서브폰 1 장부 441",
- "count": 583,
+ "count": 591,
  "summary": {
   "total": 583,
   "won": 0,
@@ -957,7 +957,16 @@
   "insta:Dg8zFOBoM4p": 1,
   "insta:Dg6-M__k4N3": 1,
   "insta:Dg6YYW0k_LV": 1,
-  "insta:Dg63Z15IxU_": 1
+  "insta:Dg63Z15IxU_": 1,
+  "url:dinnerqueen.net/taste/1702549": 586,
+  "title:[리리커피로스터리 랩][릴스] 굿애프터눈 14차": 586,
+  "insta:DgrOHWsmHqv": 587,
+  "insta:Dgg4YPrGFvG": 588,
+  "insta:Dg6zLwRpUrg": 589,
+  "insta:Dg6ywaMk31E": 590,
+  "insta:Dg6KmKCztIZ": 591,
+  "insta:DguIqdjkUlR": 592,
+  "insta:DgmkFGsk7Iy": 593
  },
  "entries": [
   {
@@ -10661,6 +10670,135 @@
    "appliedAt": "2026-12-15",
    "result": "대기",
    "no": 585
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[리리커피로스터리 랩][릴스] 굿애프터눈 14차",
+   "prize": "굿애프터눈 커피 (배송형)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1702549",
+   "announcedAt": "2026-12-23",
+   "note": "[릴스] 배송형 · 신청 21/2명 · 인스타 아이디로 신청(rel=success 확인) · 수령인/배송지 입력",
+   "keys": [
+    "url:dinnerqueen.net/taste/1702549",
+    "title:[리리커피로스터리 랩][릴스] 굿애프터눈 14차"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 586
+  },
+  {
+   "platform": "인스타그램",
+   "title": "크리스마스 댓글 이벤트",
+   "prize": "스타벅스 아메리카노 (5명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgrOHWsmHqv",
+   "announcedAt": "2026-12-21",
+   "note": "@momeng.maknae 팔로우+게시물 좋아요+받고 싶은 선물 댓글+친구 태그 완료",
+   "keys": [
+    "insta:DgrOHWsmHqv"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 587
+  },
+  {
+   "platform": "인스타그램",
+   "title": "HOLIDAY MAGIC WITH ELF",
+   "prize": "신세계백화점 상품권 3만원권 (100명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dgg4YPrGFvG",
+   "announcedAt": "",
+   "note": "팔로우+좋아요+댓글 완료 · 스토리 업로드(앱 엘프 캡처) 미완",
+   "keys": [
+    "insta:Dgg4YPrGFvG"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 588
+  },
+  {
+   "platform": "인스타그램",
+   "title": "연말 파티 지원금 댓글 이벤트 (14F)",
+   "prize": "배달의민족 상품권 5만원(10명)·3만원(20명)·1만원(70명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dg6zLwRpUrg",
+   "announcedAt": "2026-12-21",
+   "note": "@14f.view 팔로우+좋아요+댓글 완료 (스토리 공유는 선택)",
+   "keys": [
+    "insta:Dg6zLwRpUrg"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 589
+  },
+  {
+   "platform": "인스타그램",
+   "title": "ACC재단 SNS 팔로우 EVENT",
+   "prize": "네이버페이 5만원(5명)·3만원(15명)·1만원(80명) 총 100명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dg6ywaMk31E",
+   "announcedAt": "2026-12-21",
+   "note": "팔로우+좋아요+댓글 완료 · 네이버폼(naver.me/FRoS34RE) 인증샷 제출 미완",
+   "keys": [
+    "insta:Dg6ywaMk31E"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 590
+  },
+  {
+   "platform": "인스타그램",
+   "title": "진로교육 강의명 초성 퀴즈",
+   "prize": "컴포즈커피 핫 아메리카노 (600명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dg6KmKCztIZ",
+   "announcedAt": "",
+   "note": "팔로우+좋아요 완료 · 구글폼 초성퀴즈 정답 제출 미완",
+   "keys": [
+    "insta:Dg6KmKCztIZ"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 591
+  },
+  {
+   "platform": "인스타그램",
+   "title": "내가 뽑은 정책소통K 4분기 국민심사",
+   "prize": "갤럭시 워치9(1명)·아이스 아메리카노(700명)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DguIqdjkUlR",
+   "announcedAt": "2026-12-29",
+   "note": "12-15 네이버폼(4xuXAnzHhCB) 제출 완료 확인(오늘 재확인 시 '이미 참여한 설문')",
+   "keys": [
+    "insta:DguIqdjkUlR"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 592
+  },
+  {
+   "platform": "인스타그램",
+   "title": "서울에너지공사 열 번째 생일 축하 댓글",
+   "prize": "네이버페이 등 모바일 상품권 (252명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DgmkFGsk7Iy",
+   "announcedAt": "",
+   "note": "12-14 팔로우+좋아요+댓글 완료 확인(오늘 재확인)",
+   "keys": [
+    "insta:DgmkFGsk7Iy"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 593
   }
  ]
 }
