@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T09:55:00+09:00",
+ "generatedAt": "2026-12-16T10:40:00+09:00",
  "today": "2026-12-16",
  "source": "서브폰 2 장부",
- "count": 761,
+ "count": 773,
  "summary": {
-  "total": 753,
+  "total": 773,
   "won": 0,
   "lost": 0,
-  "wait": 753,
-  "withAnnounce": 480,
+  "wait": 773,
+  "withAnnounce": 484,
   "announcePassed": 0
  },
  "byKey": {
@@ -1669,7 +1669,19 @@
   "yt:RJjeKIIDp7w": 1,
   "url:youtube.com/watch?v=rjjekiidp7w": 1,
   "yt:IfWAAUhXr1E": 1,
-  "url:youtube.com/watch?v=ifwaauhxr1e": 1
+  "url:youtube.com/watch?v=ifwaauhxr1e": 1,
+  "yt:cTHknzBH6Jg": 762,
+  "yt:ROelJFhe3H4": 763,
+  "yt:PICwG5GtlIc": 764,
+  "yt:1PbEGWZR4UM": 765,
+  "gform:1FAIpQLSfb6L46RLEPiC2uz_7Ztna0Bs-S5PGouR_qCChmIweQ5ateYA": 766,
+  "gform:1FAIpQLScr-tGt-EFD78IUS63Uc8-L-0wYa1Z2YDwimwp7WDzdCnXBJg": 767,
+  "yt:5re0rCRV1ac": 768,
+  "gform:1FAIpQLScOnW3xys3HdnMbbLmEPsfjemUeR-AeHGpK2WkqHhEvIYTkGw": 769,
+  "yt:VxX0Cb2WvAM": 770,
+  "gform:1FAIpQLScnrvaqq-wjelfeJ53YPrQrDQRKMIWcBOvY_xCvhhvHOEQauw": 771,
+  "gform:1FAIpQLSdD2wJFjaMRCBYGZ_iV0GRqnH9alv7943j5bpcsoavk7TjopQ": 772,
+  "gform:1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA": 773
  },
  "entries": [
   {
@@ -14802,6 +14814,198 @@
    "note": "구독 유지·좋아요 신규(133), SR 초 에너지 신청 댓글 게시 확인(@gamethreesang 0초 전)",
    "keys": [
     "yt:T7DnsdSmNn4"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 762,
+   "appliedAt": "2026-12-16",
+   "title": "포스코이앤씨 「광양의 새로운 랜드마크 파노라마 워크」 구독자 이벤트",
+   "prize": "투썸플레이스 스초생 케이크(3명), 투썸플레이스 아메리카노 R(50명)",
+   "deadline": "2026-12-18",
+   "announcedAt": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=cTHknzBH6Jg",
+   "result": "대기",
+   "note": "구독 유지·좋아요 기존 반영, 댓글 게시 확인(@gamethreesang 0초 전) — 야간 조명 문의형",
+   "keys": [
+    "yt:cTHknzBH6Jg"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 763,
+   "appliedAt": "2026-12-16",
+   "title": "대구중구 「메리 구독마스! 산타 근대로의 선물」",
+   "prize": "투썸플레이스 1만원권 · 50명",
+   "deadline": "2026-12-18",
+   "announcedAt": "2026-12-21",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=ROelJFhe3H4",
+   "result": "대기",
+   "note": "좋아요 기존, 댓글 게시 확인(0초 전) — 자동재생 취소 후 게시",
+   "keys": [
+    "yt:ROelJFhe3H4"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 764,
+   "appliedAt": "2026-12-16",
+   "title": "DDDD_official 「브리핑, 어떤 가방을 골라야 할까」 구독자 이벤트",
+   "prize": "브리핑 프로텍션 토트(PROTECTION TOTE MW GEN 3) 블랙 1개",
+   "deadline": "2026-12-16",
+   "announcedAt": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=PICwG5GtlIc",
+   "result": "대기",
+   "note": "구독 유지·좋아요 신규(335)·댓글 0초 전 확인",
+   "keys": [
+    "yt:PICwG5GtlIc"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 765,
+   "appliedAt": "2026-12-16",
+   "title": "오유키 OUKEY 「에포메이커 Galaxy100 LITE」 구독자 이벤트",
+   "prize": "에포메이커 GALAXY100 LITE 키보드 1대",
+   "deadline": "2026-12-16",
+   "announcedAt": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=1PbEGWZR4UM",
+   "result": "대기",
+   "note": "구독 신규·좋아요 신규(539)·[에포메이커] 포함 댓글 0초 전 확인",
+   "keys": [
+    "yt:1PbEGWZR4UM"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 766,
+   "appliedAt": "2026-12-16",
+   "title": "안성 「2026년 안성을 빛낸 10대 뉴스 투표」",
+   "prize": "네이버페이 1만원권 (100명)",
+   "deadline": "2026-12-20",
+   "announcedAt": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfb6L46RLEPiC2uz_7Ztna0Bs-S5PGouR_qCChmIweQ5ateYA/viewform",
+   "result": "대기",
+   "note": "뉴스 3건 선택·이름·연락처·동의 제출(\"응답이 기록되었습니다\")",
+   "keys": [
+    "gform:1FAIpQLSfb6L46RLEPiC2uz_7Ztna0Bs-S5PGouR_qCChmIweQ5ateYA"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 767,
+   "appliedAt": "2026-12-16",
+   "title": "대전시설관리공단 「2026년 시민참여 이벤트」",
+   "prize": "스타벅스 기프티콘 (10명)",
+   "deadline": "2026-12-20",
+   "announcedAt": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScr-tGt-EFD78IUS63Uc8-L-0wYa1Z2YDwimwp7WDzdCnXBJg/viewform",
+   "result": "대기",
+   "note": "대표사업 3개 선택·이름·연락처·동의 제출 완료",
+   "keys": [
+    "gform:1FAIpQLScr-tGt-EFD78IUS63Uc8-L-0wYa1Z2YDwimwp7WDzdCnXBJg"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 768,
+   "appliedAt": "2026-12-16",
+   "title": "과학기술정보통신부 「12월 15일, 우리 모두의 일상에 선물 같은 변화」",
+   "prize": "",
+   "deadline": "2026-12-17",
+   "announcedAt": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=5re0rCRV1ac",
+   "result": "대기",
+   "note": "구독 신규·좋아요 신규(935)·댓글 0초 전 확인",
+   "keys": [
+    "yt:5re0rCRV1ac"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 769,
+   "appliedAt": "2026-12-16",
+   "title": "월간 [통상] 12월 퀴즈 EVENT",
+   "prize": "",
+   "deadline": "2026-12-31",
+   "announcedAt": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScOnW3xys3HdnMbbLmEPsfjemUeR-AeHGpK2WkqHhEvIYTkGw/viewform",
+   "result": "대기",
+   "note": "낱말퍼즐(CBAM·탄소누출)·4지선다·이름·연락처·동의 2건 제출 완료",
+   "keys": [
+    "gform:1FAIpQLScOnW3xys3HdnMbbLmEPsfjemUeR-AeHGpK2WkqHhEvIYTkGw"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 770,
+   "appliedAt": "2026-12-16",
+   "title": "포스코이앤씨TV 「리모델링, 가장 섬세한 기술로 더 튼튼하게」 구독자 이벤트",
+   "prize": "투썸플레이스 스초생 케이크(3명), 아메리카노 R(50명)",
+   "deadline": "2026-12-31",
+   "announcedAt": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=VxX0Cb2WvAM",
+   "result": "대기",
+   "note": "구독 신규·좋아요 신규(480)·댓글 0초 전 확인",
+   "keys": [
+    "yt:VxX0Cb2WvAM"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 771,
+   "appliedAt": "2026-12-16",
+   "title": "웹진 달팽이 95호 독자 퀴즈",
+   "prize": "쿠폰 (15명)",
+   "deadline": "2026-12-16",
+   "announcedAt": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScnrvaqq-wjelfeJ53YPrQrDQRKMIWcBOvY_xCvhhvHOEQauw/viewform",
+   "result": "대기",
+   "note": "퀴즈·구독이유·성별·연령·이름·연락처 제출 완료",
+   "keys": [
+    "gform:1FAIpQLScnrvaqq-wjelfeJ53YPrQrDQRKMIWcBOvY_xCvhhvHOEQauw"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 772,
+   "appliedAt": "2026-12-16",
+   "title": "2026년도 군포시청소년재단 온라인 소통채널(SNS) 2차 만족도 조사",
+   "prize": "온누리 모바일상품권 1만원권 (30명)",
+   "deadline": "2026-12-27",
+   "announcedAt": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdD2wJFjaMRCBYGZ_iV0GRqnH9alv7943j5bpcsoavk7TjopQ/viewform",
+   "result": "대기",
+   "note": "3페이지 만족도 조사 제출 완료(휴대폰은 숫자만 입력)",
+   "keys": [
+    "gform:1FAIpQLSdD2wJFjaMRCBYGZ_iV0GRqnH9alv7943j5bpcsoavk7TjopQ"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 773,
+   "appliedAt": "2026-12-16",
+   "title": "서울시자살예방센터 「노년 자살예방 영상 내 일상의 따뜻한 연결」 퀴즈",
+   "prize": "다이소 5,000원 기프티콘 (300명)",
+   "deadline": "2026-12-28",
+   "announcedAt": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA/viewform",
+   "result": "대기",
+   "note": "퀴즈 정답·개인정보 동의·이름·연락처 제출 완료, 「생명사랑 마음이음 방송」 구독 완료",
+   "keys": [
+    "gform:1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA"
    ],
    "deadlineTime": ""
   }
