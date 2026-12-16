@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T21:30:00+09:00",
+ "generatedAt": "2026-12-16T21:35:00+09:00",
  "today": "2026-12-16",
  "source": "서브폰 2 장부",
- "count": 824,
+ "count": 826,
  "summary": {
-  "total": 824,
+  "total": 826,
   "won": 0,
   "lost": 0,
-  "wait": 824,
-  "withAnnounce": 509,
+  "wait": 826,
+  "withAnnounce": 510,
   "announcePassed": 0
  },
  "byKey": {
@@ -1905,7 +1905,13 @@
   "title:지니뿡이벤트요즘자석축미쳤네요청량한도각도각atkrs8air": 824,
   "url:https://www.youtube.com/watch?v=91mr9xmkdzi": 824,
   "url:youtube.com/watch?v=91mr9xmkdzi": 824,
-  "yt:91mr9xmkdzi": 824
+  "yt:91mr9xmkdzi": 824,
+  "title:광주환경공단2026sns만족도조사": 825,
+  "url:docs.google.com/forms/d/e/1faipqlsci7sdmz9f9cwubolk0xolb9kfsliz9jpuikhdvoy1fs7m1na/viewform": 825,
+  "url:https://docs.google.com/forms/d/e/1faipqlsci7sdmz9f9cwubolk0xolb9kfsliz9jpuikhdvoy1fs7m1na/viewform": 825,
+  "title:용인문화재단20265대사업을뽑아주세요이벤트": 826,
+  "url:docs.google.com/forms/d/e/1faipqlsfp2ezc7thlffwekjujoiilkqkfc65vwmen-yojp9_5awknbg/viewform?usp=send_form": 826,
+  "url:https://docs.google.com/forms/d/e/1faipqlsfp2ezc7thlffwekjujoiilkqkfc65vwmen-yojp9_5awknbg/viewform?usp=send_form": 826
  },
  "entries": [
   {
@@ -16208,6 +16214,46 @@
     "url:https://www.youtube.com/watch?v=91mr9xmkdzi",
     "url:youtube.com/watch?v=91mr9xmkdzi",
     "yt:91mr9xmkdzi"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "title": "광주환경공단 2026 SNS 만족도 조사",
+   "prize": "모바일 커피 쿠폰 (40명)",
+   "deadline": "2026-12-19",
+   "platformLabel": "구글폼",
+   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA/viewform",
+   "announcedAt": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA/viewform",
+   "note": "광주환경공단 웹진 '함께 green 광주' 고객 만족도 조사 — 2페이지 설문 제출 \"응답이 기록되었습니다\"(경품: 모바일 커피 쿠폰 40명)",
+   "no": 825,
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "keys": [
+    "title:광주환경공단2026sns만족도조사",
+    "url:docs.google.com/forms/d/e/1faipqlsci7sdmz9f9cwubolk0xolb9kfsliz9jpuikhdvoy1fs7m1na/viewform",
+    "url:https://docs.google.com/forms/d/e/1faipqlsci7sdmz9f9cwubolk0xolb9kfsliz9jpuikhdvoy1fs7m1na/viewform"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "title": "용인문화재단 2026 5대사업을 뽑아주세요 이벤트",
+   "prize": "이디야 밀크티 (50명)",
+   "deadline": "2026-12-22",
+   "platformLabel": "구글폼",
+   "entryUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg/viewform?usp=send_form",
+   "announcedAt": "2026-12-22",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg/viewform?usp=send_form",
+   "note": "용인문화재단 5대사업 투표 — 가을 별빛광장 선택·개인정보 동의, 제출 \"참여해주셔서 감사합니다\"(이디야 밀크티 50명, 발표 12/28)",
+   "no": 826,
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "keys": [
+    "title:용인문화재단20265대사업을뽑아주세요이벤트",
+    "url:docs.google.com/forms/d/e/1faipqlsfp2ezc7thlffwekjujoiilkqkfc65vwmen-yojp9_5awknbg/viewform?usp=send_form",
+    "url:https://docs.google.com/forms/d/e/1faipqlsfp2ezc7thlffwekjujoiilkqkfc65vwmen-yojp9_5awknbg/viewform?usp=send_form"
    ],
    "deadlineTime": ""
   }
