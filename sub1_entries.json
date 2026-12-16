@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-16T15:20:00+09:00",
- "today": "2026-12-16",
+ "generatedAt": "2026-12-17T09:20:00+09:00",
+ "today": "2026-12-17",
  "source": "서브폰 1 장부 441",
- "count": 617,
+ "count": 623,
  "summary": {
-  "total": 617,
+  "total": 623,
   "won": 0,
   "lost": 0,
-  "wait": 617
+  "wait": 623
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1018,7 +1018,13 @@
   "gshort:E2SxQx3fVRn9ekYd8": 600,
   "title:노원구 2027년 새해 소망 댓글 이벤트(새해 나는 이렇게 될거양)": 600,
   "naverform:5NtdiPctgTo": 601,
-  "title:코레일유통 통합 100일 고객감사 댓글 이벤트": 601
+  "title:코레일유통 통합 100일 고객감사 댓글 이벤트": 601,
+  "dinnerqueen:1700674": 618,
+  "dinnerqueen:1681758": 619,
+  "dinnerqueen:1700707": 620,
+  "dinnerqueen:1700553": 621,
+  "dinnerqueen:1688375": 622,
+  "dinnerqueen:1700537": 623
  },
  "entries": [
   {
@@ -11280,6 +11286,102 @@
     "naverform:E0yiMdrUazm"
    ],
    "no": 617
+  },
+  {
+   "appliedAt": "2026-12-16",
+   "platform": "디너의여왕 체험단",
+   "title": "[정원식품]새알오알 메추리알 0차",
+   "prize": "정원식품 새알오알 메추리알 제품",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1700674",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "12.16 신청 · 신청내역에서 접수 확인(12.17) · 배송형 · 리뷰 2026-12-24~2027-01-07 · 블로그 800자↑·사진 15장↑·영상 1개",
+   "keys": [
+    "dinnerqueen:1700674"
+   ],
+   "no": 618
+  },
+  {
+   "appliedAt": "2026-12-16",
+   "platform": "디너의여왕 체험단",
+   "title": "[스낵큐] 저당 흑미비스킷 0차",
+   "prize": "스낵큐 저당 흑미비스킷 제품",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1681758",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "12.16 신청 · 신청내역에서 접수 확인(12.17) · 배송형 · 리뷰 2026-12-24~2027-01-07 · 블로그 800자↑·사진 15장↑·영상 1개",
+   "keys": [
+    "dinnerqueen:1681758"
+   ],
+   "no": 619
+  },
+  {
+   "appliedAt": "2026-12-16",
+   "platform": "디너의여왕 체험단",
+   "title": "[UTHTOPIA] 취트키 숙취해소제 0차",
+   "prize": "취트키 숙취해소제 제품",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1700707",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "12.16 신청 · 신청내역에서 접수 확인(12.17) · 배송형 · 리뷰 2026-12-24~2027-01-07 · 블로그 800자↑·사진 15장↑·영상 1개",
+   "keys": [
+    "dinnerqueen:1700707"
+   ],
+   "no": 620
+  },
+  {
+   "appliedAt": "2026-12-16",
+   "platform": "디너의여왕 체험단",
+   "title": "[오스타팜] 블루베리 동결건조 과일칩 0차",
+   "prize": "블루베리 동결건조 과일칩 제품",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1700553",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "12.16 신청 · 신청내역에서 접수 확인(12.17) · 배송형 · 리뷰 2026-12-24~2027-01-07 · 블로그 800자↑·사진 15장↑·영상 1개",
+   "keys": [
+    "dinnerqueen:1700553"
+   ],
+   "no": 621
+  },
+  {
+   "appliedAt": "2026-12-16",
+   "platform": "디너의여왕 체험단",
+   "title": "[테이블코치] 스틱형 채소토핑 18차",
+   "prize": "테이블코치 스틱형 채소토핑 6g×14개(1박스) · 신청 247/10명",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1688375",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "12.16 신청 · 신청내역에서 접수 확인(12.17) · 배송형 · 리뷰 2026-12-24~2027-01-07 · 블로그 800자↑·사진 15장↑·영상 1개",
+   "keys": [
+    "dinnerqueen:1688375"
+   ],
+   "no": 622
+  },
+  {
+   "appliedAt": "2026-12-16",
+   "platform": "디너의여왕 체험단",
+   "title": "[777영어학습지] 온라인 영어학습지 4차",
+   "prize": "밀가루쌤영어 2개월 수강권(초급·중급·실전 택1) · 신청 42/10명",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1700537",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "12.16 신청 · 신청내역에서 접수 확인(12.17) · 배송형 · 리뷰 2026-12-24~2027-01-07 · 블로그 800자↑·사진 15장↑·영상 1개",
+   "keys": [
+    "dinnerqueen:1700537"
+   ],
+   "no": 623
   }
  ]
 }
