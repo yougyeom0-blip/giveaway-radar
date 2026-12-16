@@ -2,12 +2,12 @@
  "generatedAt": "2026-12-16T10:51:32+09:00",
  "today": "2026-12-16",
  "source": "서브폰 2 장부",
- "count": 796,
+ "count": 799,
  "summary": {
-  "total": 796,
+  "total": 799,
   "won": 0,
   "lost": 0,
-  "wait": 796,
+  "wait": 799,
   "withAnnounce": 495,
   "announcePassed": 0
  },
@@ -1782,7 +1782,15 @@
   "yt:tU3swmm48Og": 796,
   "url:www.youtube.com/watch?v=tU3swmm48Og": 796,
   "gform:1FAIpQLSezrWRzMWiOJlL1028IrykwuchciRkLipHhKfU-nSdJ_1F2uw": 796,
-  "title:인천광역시의회교육위원회댓글이벤트한아이의오늘은어떤내일이될까요": 796
+  "title:인천광역시의회교육위원회댓글이벤트한아이의오늘은어떤내일이될까요": 796,
+  "yt:zjDCpLwfqQA": 797,
+  "url:www.youtube.com/watch?v=zjDCpLwfqQA": 797,
+  "title:득보는경제이야기연말정산감상평이벤트문화비소득공제": 797,
+  "yt:qEJdhsMpTY4": 798,
+  "url:www.youtube.com/watch?v=qEJdhsMpTY4": 798,
+  "title:경남tv미션홍보해봐서블ep11산청삼장가사과댓글이벤트": 798,
+  "yt:auYjzOKlK0k": 799,
+  "title:국가아동권리보장원사연잇는사이ep1자립준비청년응원댓글이벤트": 799
  },
  "entries": [
   {
@@ -15138,7 +15146,7 @@
    "url": "https://www.youtube.com/post/UgkxooKzxg5QCMhUUVuyAe8kkq7-u8VmHsaA",
    "result": "대기",
    "announcedAt": "",
-   "note": "채널 구독 유지 확인·본편 영상(d1yPGuxlvjg) 좋아요(191) 및 감상평 댓글 0초 전(@gamethreesang) 게시, 인상 깊은 댓글 1건 좋아요",
+   "note": "채널 구독 유지 확인·본편 영상(d1yPGuxlvjg) 좋아요(191) 및 감상평 댓글 0초 전(@gamethreesang) 게시, 인상 깊은 댓글 1건 좋아요; 12/16 5차: 본편 영상 d1yPGuxlvjg에 감상평 댓글 게시(@gamethreesang 0초 전 확인), 댓글 좋아요 1건",
    "keys": [
     "post:UgkxooKzxg5QCMhUUVuyAe8kkq7-u8VmHsaA",
     "yt:d1yPGuxlvjg",
@@ -15521,6 +15529,57 @@
     "url:www.youtube.com/watch?v=tU3swmm48Og",
     "gform:1FAIpQLSezrWRzMWiOJlL1028IrykwuchciRkLipHhKfU-nSdJ_1F2uw",
     "title:인천광역시의회교육위원회댓글이벤트한아이의오늘은어떤내일이될까요"
+   ]
+  },
+  {
+   "no": 797,
+   "appliedAt": "2026-12-10",
+   "title": "득 보는 경제이야기 연말정산 감상평 이벤트 (문화비 소득공제)",
+   "prize": "네이버페이 5,000원 쿠폰 100명",
+   "deadline": "2026-12-18",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=zjDCpLwfqQA",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "12/16 5차에서 확인: 12/10에 이미 @gamethreesang 감상평 댓글 게시돼 있어 중복 게시 안 함(영상 댓글만으로 참여 성립)",
+   "keys": [
+    "yt:zjDCpLwfqQA",
+    "url:www.youtube.com/watch?v=zjDCpLwfqQA",
+    "title:득보는경제이야기연말정산감상평이벤트문화비소득공제"
+   ]
+  },
+  {
+   "no": 798,
+   "appliedAt": "2026-12-16",
+   "title": "경남TV 미션! 홍보해봐서블 EP.11 산청 삼장가 사과 댓글 이벤트",
+   "prize": "산청 삼장가 사과",
+   "deadline": "2026-12-20",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=qEJdhsMpTY4",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "구독 유지·좋아요·감상평 댓글(@gamethreesang 0초 전 확인), 발표 12/23 커뮤니티",
+   "keys": [
+    "yt:qEJdhsMpTY4",
+    "url:www.youtube.com/watch?v=qEJdhsMpTY4",
+    "title:경남tv미션홍보해봐서블ep11산청삼장가사과댓글이벤트"
+   ]
+  },
+  {
+   "no": 799,
+   "appliedAt": "2026-12-16",
+   "title": "국가아동권리보장원 사연잇는사이 EP1 자립준비청년 응원 댓글 이벤트",
+   "prize": "올리브영 1만원(20명)·네이버페이 3천원(100명)",
+   "deadline": "2026-12-30",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=auYjzOKlK0k",
+   "result": "대기",
+   "announcedAt": "2027-01-06",
+   "note": "구독·좋아요·응원 댓글(@gamethreesang 1초 전 확인), 발표 2027-01-06 커뮤니티",
+   "keys": [
+    "yt:auYjzOKlK0k",
+    "url:www.youtube.com/watch?v=auYjzOKlK0k",
+    "title:국가아동권리보장원사연잇는사이ep1자립준비청년응원댓글이벤트"
    ]
   }
  ]
