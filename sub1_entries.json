@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-16T09:15:00+09:00",
+ "generatedAt": "2026-12-16T09:55:00+09:00",
  "today": "2026-12-16",
  "source": "서브폰 1 장부 441",
- "count": 594,
+ "count": 601,
  "summary": {
-  "total": 594,
+  "total": 601,
   "won": 0,
   "lost": 0,
-  "wait": 594,
-  "withAnnounce": 331,
-  "announcePassed": 27
+  "wait": 601,
+  "withAnnounce": 336,
+  "announcePassed": 59
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -310,7 +310,7 @@
   "insta:Dfje3k5E2XL": 187,
   "naverform:DuZ8xVwlfPP": 187,
   "insta:DgwqF9bPfCy": 188,
-  "gform:1FAIpQLSdc66XHRywx-BC5C0fNll3BcLayDICxQ7Vsk2e0onlhCxi4Vg": 188,
+  "gform:1FAIpQLSdc66XHRywx-BC5C0fNll3BcLayDICxQ7Vsk2e0onlhCxi4Vg": 598,
   "insta:DgypTh7GwTO": 189,
   "naverform:JrXZLp8092S": 189,
   "insta:Dgv5PChn1F7": 190,
@@ -963,8 +963,8 @@
   "insta:DgrOHWsmHqv": 587,
   "insta:Dgg4YPrGFvG": 588,
   "insta:Dg6zLwRpUrg": 589,
-  "insta:Dg6ywaMk31E": 590,
-  "insta:Dg6KmKCztIZ": 591,
+  "insta:Dg6ywaMk31E": 596,
+  "insta:Dg6KmKCztIZ": 595,
   "insta:DguIqdjkUlR": 592,
   "insta:DgmkFGsk7Iy": 593,
   "naverform:KNGJGVBy05Z": 507,
@@ -1008,7 +1008,19 @@
   "url:dinnerqueen.net/taste/1700484": 556,
   "naverform:7hrfN6Z03Az": 594,
   "naverform:DlenPM4Kr9i": 595,
-  "naverform:ITbOPNtQk3x": 596
+  "naverform:ITbOPNtQk3x": 596,
+  "title:사이버진로교육센터 진로교육 강의명 초성 퀴즈": 595,
+  "title:ACC재단(국립아시아문화전당재단) SNS 팔로우 EVENT": 596,
+  "gform:1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA": 597,
+  "title:서울시자살예방센터 노년 자살예방 영상 「내 일상의 따뜻한 연결」 퀴즈": 597,
+  "gshort:Y774Z44MttPHuhR59": 598,
+  "title:한국고용정보원 임금직업포털 초성 퀴즈 이벤트": 598,
+  "gshort:TyKqXcDnCNguUNny7": 599,
+  "title:한국호야렌즈 인스타 팔로우 이벤트": 599,
+  "gshort:E2SxQx3fVRn9ekYd8": 600,
+  "title:노원구 2027년 새해 소망 댓글 이벤트(새해 나는 이렇게 될거양)": 600,
+  "naverform:5NtdiPctgTo": 601,
+  "title:코레일유통 통합 100일 고객감사 댓글 이벤트": 601
  },
  "entries": [
   {
@@ -10889,6 +10901,119 @@
    "appliedAt": "2026-12-16",
    "result": "대기",
    "no": 596
+  },
+  {
+   "platform": "인스타그램",
+   "title": "사이버진로교육센터 진로교육 강의명 초성 퀴즈",
+   "prize": "컴포즈커피 핫 아메리카노 (600명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScIisgsHO3sm58PfM0y_kZIuxIs-qqfWbW5styFbaO-AFb4ng/viewform",
+   "announcedAt": "2026-12-23",
+   "note": "팔로우·좋아요 기완료 + 구글폼 정답 '진로의사결정' 제출(jamesgyeom/장대겸/010-9525-1069). 폼은 프로필 링크(forms.gle/X1JEV7Hh7F7SMjYb7)",
+   "keys": [
+    "insta:Dg6KmKCztIZ"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 595
+  },
+  {
+   "platform": "네이버폼",
+   "title": "ACC재단(국립아시아문화전당재단) SNS 팔로우 EVENT",
+   "prize": "네이버페이 상품권 5만·3만·1만원권 총 200명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/BUH8ZQ3S29b",
+   "announcedAt": "",
+   "note": "팔로우·좋아요·친구소환 댓글 + 인증샷 2장(팔로우 캡처·댓글 캡처) 첨부 제출. 팔로우 채널 1개(인스타)",
+   "keys": [
+    "insta:Dg6ywaMk31E"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 596
+  },
+  {
+   "platform": "구글폼",
+   "title": "서울시자살예방센터 노년 자살예방 영상 「내 일상의 따뜻한 연결」 퀴즈",
+   "prize": "다이소 5,000원 기프티콘 (300명)",
+   "deadline": "2026-12-28",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA/viewform",
+   "announcedAt": "2026-12-29",
+   "note": "생명사랑 마음이음 방송 유튜브 구독(돈되는생활팁 계정으로 처리됨) + 영상 시청·퀴즈 ① 선택 + 동의 제출",
+   "keys": [
+    "gform:1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 597
+  },
+  {
+   "platform": "구글폼",
+   "title": "한국고용정보원 임금직업포털 초성 퀴즈 이벤트",
+   "prize": "갤럭시워치9 40mm(1명)·에어팟 프로3(2명)·네이버페이 5천(150명)",
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdc66XHRywx-BC5C0fNll3BcLayDICxQ7Vsk2e0onlhCxi4Vg/viewform",
+   "announcedAt": "2026-12-22",
+   "note": "팔로우·좋아요·정답 댓글(로봇공학기술자) + 팔로우/댓글 캡처 2장 첨부 제출",
+   "keys": [
+    "gshort:Y774Z44MttPHuhR59",
+    "gform:1FAIpQLSdc66XHRywx-BC5C0fNll3BcLayDICxQ7Vsk2e0onlhCxi4Vg"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 598
+  },
+  {
+   "platform": "구글폼",
+   "title": "한국호야렌즈 인스타 팔로우 이벤트",
+   "prize": "아웃백 10만원권(10명)·스타벅스 아메리카노 T(100명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeo82craizMOCtQS21Vx37ewcH2zdgXcuqIfHuTItg6TfPUgw/viewform",
+   "announcedAt": "2026-12-23",
+   "note": "@hoyalenskorea 팔로우 상태 확인 후 아이디·성함·연락처 제출",
+   "keys": [
+    "gshort:TyKqXcDnCNguUNny7"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 599
+  },
+  {
+   "platform": "구글폼",
+   "title": "노원구 2027년 새해 소망 댓글 이벤트(새해 나는 이렇게 될거양)",
+   "prize": "커피 교환권 5,000원 (250명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "20:00",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd2ab50veCTuf3-8SYUBzAz1A49ffgzQn5HGDUxULo2ZoqAMQ/viewform",
+   "announcedAt": "2026-12-18",
+   "note": "@nowongu_official 팔로우·좋아요·새해소망 댓글 확인 + 캡처 2장(팔로우 화면·댓글 화면) 첨부 제출. 발표는 노원NOW 유튜브 게시글",
+   "keys": [
+    "gshort:E2SxQx3fVRn9ekYd8"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 600
+  },
+  {
+   "platform": "네이버폼",
+   "title": "코레일유통 통합 100일 고객감사 댓글 이벤트",
+   "prize": "스토리웨이플러스 포인트 총 500만P (221명, 최우수 30만P)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "23:30",
+   "url": "https://form.naver.com/response/5NtdiPctgTo",
+   "announcedAt": "",
+   "note": "@korailretail_official 팔로우·응원 댓글 작성 후 O/인스타그램/jamesgyeom 제출. 포인트 2027-01-15 지급 예정, 2027-01-05까지 스토리웨이플러스 앱 가입 필요",
+   "keys": [
+    "naverform:5NtdiPctgTo"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "no": 601
   }
  ]
 }
