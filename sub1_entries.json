@@ -2,14 +2,12 @@
  "generatedAt": "2026-12-16T15:20:00+09:00",
  "today": "2026-12-16",
  "source": "서브폰 1 장부 441",
- "count": 607,
+ "count": 617,
  "summary": {
-  "total": 601,
+  "total": 617,
   "won": 0,
   "lost": 0,
-  "wait": 601,
-  "withAnnounce": 336,
-  "announcePassed": 59
+  "wait": 617
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -11112,6 +11110,176 @@
    "appliedAt": "2026-12-16",
    "result": "대기",
    "no": 607
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026년 TS매거진 겨울호 오늘도 무사고 안전수칙 퀴즈",
+   "prize": "TS 여행용 파우치 (50명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg/viewform",
+   "announcedAt": "2027-01-05",
+   "note": "구글폼 제출 완료. 정답 과속/횡단/몸비/휴식/벨트/점검, 이름·이메일 입력. 당첨 안내는 응모 메일로 개별 발송",
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "keys": [
+    "gform:1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg",
+    "title:TS매거진 겨울호 안전수칙 퀴즈"
+   ],
+   "no": 608
+  },
+  {
+   "platform": "네이버폼",
+   "title": "한국수산회 어식백세 SNS 팔로우 이벤트",
+   "prize": "네이버페이 포인트 1만원권 (30명)",
+   "deadline": "2026-12-28",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/7PKc3JB2SGO",
+   "announcedAt": "2026-12-30",
+   "note": "@korea_seafood_info 팔로우 후 팔로우 화면 캡처 첨부, 닉네임 jamesgyeom·성명·01095251069 제출. 발표는 인스타 게시글",
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "keys": [
+    "naverform:7PKc3JB2SGO",
+    "insta:DgzmfD9kq1d",
+    "title:한국수산회 SNS 팔로우 이벤트"
+   ],
+   "no": 609
+  },
+  {
+   "platform": "네이버폼",
+   "title": "충청북도의회 고마움을 전하는 연말 우체통 이벤트",
+   "prize": "커피쿠폰 (50명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "23:59",
+   "url": "https://form.naver.com/response/22k6TgGYdoI",
+   "announcedAt": "",
+   "note": "@cbcouncil 팔로우·좋아요·감사 메시지 댓글 후 댓글 캡처+팔로우 캡처 2장 첨부 제출",
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "keys": [
+    "naverform:22k6TgGYdoI",
+    "insta:Dgv40wkCOXn",
+    "title:충청북도의회 연말 우체통"
+   ],
+   "no": 610
+  },
+  {
+   "platform": "네이버폼",
+   "title": "서울경제진흥원 존중의 목소리 인권 응원 한마디 댓글 이벤트",
+   "prize": "메가MGC커피 더블 아아 세트 모바일쿠폰 (30명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "23:59",
+   "url": "https://form.naver.com/response/HGtoDTl3wNO",
+   "announcedAt": "2026-12-23",
+   "note": "@sbaseoul 팔로우·좋아요·인권 응원 댓글 후 댓글 캡처 1장 첨부 제출",
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "keys": [
+    "naverform:HGtoDTl3wNO",
+    "insta:DgwM1crElC0",
+    "title:서울경제진흥원 인권 응원"
+   ],
+   "no": 611
+  },
+  {
+   "platform": "네이버폼",
+   "title": "의정부문화관광재단 인스타그램 팔로우 이벤트",
+   "prize": "투썸플레이스 5,000원권 (40명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/Cpn9oTnfMNc",
+   "announcedAt": "2026-12-23",
+   "note": "@uctf_official 팔로우·좋아요·연말 인사 댓글 후 댓글 캡처 첨부 제출",
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "keys": [
+    "naverform:Cpn9oTnfMNc",
+    "insta:Dg19xUJgVZS",
+    "title:의정부문화관광재단 인스타그램 팔로우"
+   ],
+   "no": 612
+  },
+  {
+   "platform": "네이버폼",
+   "title": "12월 이달의 수산물 굿즈 증정 이벤트",
+   "prize": "이달수·어백이 키링과 마그넷 (30명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/Ef8ra5T0wH",
+   "announcedAt": "2026-12-22",
+   "note": "네이버 아이디·배송지(52779 진주 상대로143번길 6 대명원룸 301호)·연락처 제출. 12/23 일괄 발송 예정",
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "keys": [
+    "naverform:Ef8ra5T0wH",
+    "title:12월 이달의 수산물 굿즈"
+   ],
+   "no": 613
+  },
+  {
+   "platform": "구글폼",
+   "title": "[소곳소곳 김포] 플랫폼 만족도 조사",
+   "prize": "1만원 상당 모바일 교환권 (10명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc51Z5hKoo-V91X-IIIMLtzxcB3a8NHiPCa_t75WMttOJDPHA/viewform",
+   "announcedAt": "2026-12-22",
+   "note": "구글폼 만족도 조사 제출 완료(30대·경남 진주 거주·플랫폼 개선 의견 기재)",
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "keys": [
+    "gform:1FAIpQLSc51Z5hKoo-V91X-IIIMLtzxcB3a8NHiPCa_t75WMttOJDPHA"
+   ],
+   "no": 614
+  },
+  {
+   "platform": "구글폼",
+   "title": "월간 통상 12월 퀴즈 이벤트",
+   "prize": "커피 기프티콘 (10명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScOnW3xys3HdnMbbLmEPsfjemUeR-AeHGpK2WkqHhEvIYTkGw/viewform",
+   "announcedAt": "2027-01-05",
+   "note": "십자말풀이 가로 탄소국경조정제도·세로 탄소누출, 4지선다 ➍ 제출",
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "keys": [
+    "gform:1FAIpQLScOnW3xys3HdnMbbLmEPsfjemUeR-AeHGpK2WkqHhEvIYTkGw"
+   ],
+   "no": 615
+  },
+  {
+   "platform": "구글폼",
+   "title": "프로그래머스 AI 캠퍼스 오픈 기념 이벤트",
+   "prize": "배달의민족 5만원 상품권·투썸 아메리카노·전원 포트폴리오 가이드 (13명)",
+   "deadline": "2027-01-10",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScaT_mHxue-dUsG5zFV1b34nrAZHP5shSD8Sxtz64C3DDU-IA/viewform",
+   "announcedAt": "2027-01-12",
+   "note": "AI 역량·원픽 과정 선택 + 나만의 역량 의견 제출 완료",
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "keys": [
+    "gform:1FAIpQLScaT_mHxue-dUsG5zFV1b34nrAZHP5shSD8Sxtz64C3DDU-IA"
+   ],
+   "no": 616
+  },
+  {
+   "platform": "네이버폼",
+   "title": "2026 소식지 「녹두꽃」 만족도 조사 이벤트",
+   "prize": "맘스터치 싸이버거 세트 (15명)",
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/E0yiMdrUazm",
+   "announcedAt": "2026-12-26",
+   "note": "동학농민혁명기념재단 소식지 만족도 5페이지 설문 제출(개선 의견 기재)",
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "keys": [
+    "naverform:E0yiMdrUazm"
+   ],
+   "no": 617
   }
  ]
 }
