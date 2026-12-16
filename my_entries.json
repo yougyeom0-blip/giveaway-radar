@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T17:41:42+09:00",
+ "generatedAt": "2026-12-16T18:18:06+09:00",
  "today": "2026-12-16",
  "source": "경품응모_장부.csv",
  "private": false,
@@ -7,11 +7,11 @@
  "count": 815,
  "summary": {
   "total": 815,
-  "won": 2,
-  "lost": 18,
-  "wait": 795,
-  "withAnnounce": 287,
-  "announcePassed": 40
+  "won": 3,
+  "lost": 27,
+  "wait": 785,
+  "withAnnounce": 288,
+  "announcePassed": 36
  },
  "byKey": {
   "yt:d1ypguxlvjg": {
@@ -783,15 +783,15 @@
    "announcedAt": "2026-12-18"
   },
   "yt:t-JgjGyf-mg": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-15"
   },
   "url:youtube.com/watch?v=t-JgjGyf-mg": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-15"
   },
   "title:맘맘이야구독자이벤트크리스마스선물모음": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-15"
   },
   "yt:7ht1cmFIMTA": {
@@ -843,15 +843,15 @@
    "announcedAt": "2026-12-22"
   },
   "yt:1MYKx9LO9BA": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-15"
   },
   "url:youtube.com/watch?v=1MYKx9LO9BA": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-15"
   },
   "title:포천시청왔다이장님6편초가팔2리응원댓글이벤트": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-15"
   },
   "yt:yrQEhfOH7sA": {
@@ -1423,15 +1423,15 @@
    "announcedAt": "2026-12-19"
   },
   "yt:RgK-I1qpIG8": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-16"
   },
   "url:youtube.com/watch?v=RgK-I1qpIG8": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-16"
   },
   "title:하나TV하나증권브이챗ep1투자정보통합검색퀴즈이벤트": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-16"
   },
   "insta:DgosW4tvJQb": {
@@ -1552,6 +1552,18 @@
   },
   "title:월간맥심직송연말감사편원두증정": {
    "result": "대기",
+   "announcedAt": "2026-12-16"
+  },
+  "insta:DgwZthshTKd": {
+   "result": "당첨",
+   "announcedAt": "2026-12-16"
+  },
+  "url:instagram.com/p/DgwZthshTKd": {
+   "result": "당첨",
+   "announcedAt": "2026-12-16"
+  },
+  "title:부산시설공단여자핸드볼팀응원댓글이벤트": {
+   "result": "당첨",
    "announcedAt": "2026-12-16"
   },
   "youtube:WlK8Xf-uYMw": {
@@ -2119,19 +2131,19 @@
    "announcedAt": "2026-12-18"
   },
   "url:dinnerqueen.net/taste/1670255": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-16"
   },
   "title:저당귀리비스킷": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-16"
   },
   "url:dinnerqueen.net/taste/1670269": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-16"
   },
   "title:저당녹두비스킷": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-16"
   },
   "url:dinnerqueen.net/taste/1681769": {
@@ -2151,12 +2163,12 @@
    "announcedAt": "2026-12-17"
   },
   "url:dinnerqueen.net/taste/1693760": {
-   "result": "대기",
-   "announcedAt": "2026-12-17"
+   "result": "미당첨",
+   "announcedAt": "2026-12-15"
   },
   "title:쌍화차율무차": {
-   "result": "대기",
-   "announcedAt": "2026-12-17"
+   "result": "미당첨",
+   "announcedAt": "2026-12-15"
   },
   "url:dinnerqueen.net/taste/1693857": {
    "result": "대기",
@@ -2167,11 +2179,11 @@
    "announcedAt": "2026-12-17"
   },
   "url:dinnerqueen.net/taste/1685685": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-15"
   },
   "title:심플리프로즌김페스토매운맛": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-15"
   },
   "url:dinnerqueen.net/taste/1681907": {
@@ -2203,11 +2215,11 @@
    "announcedAt": "2026-12-18"
   },
   "url:youtube.com/watch?v=HiCV9bDG4KU": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-15"
   },
   "title:제철대첩파이널구독댓글": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-15"
   },
   "insta:DgY3vtWD2ZP": {
@@ -2347,11 +2359,11 @@
    "announcedAt": "2026-12-28"
   },
   "url:sayview.co.kr/campaigns/c4dfbe57-ef0b-4de0-a0fc-3e28f5b56ac2": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-23"
   },
   "title:더미스랩브라이트포텐셜크림100ml": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-23"
   },
   "url:sayview.co.kr/campaigns/0fc4ad6b-8011-446e-8860-1a21a338b1f6": {
@@ -7664,9 +7676,9 @@
    "deadline": "2026-12-14",
    "deadlineTime": "",
    "url": "https://www.youtube.com/watch?v=t-JgjGyf-mg",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-15",
-   "note": "맘맘이야 구독 + 좋아요(490→491) + 제품명·옵션 댓글('[밸런스스톤 / 1세트] 조카가…')",
+   "note": "맘맘이야 구독 + 좋아요(490→491) + 제품명·옵션 댓글('[밸런스스톤 / 1세트] 조카가…') · 12/16 확인, 유튜브 커뮤니티 공지(12/15) 당첨자 10명 명단에 @jangbagunirob 없음 — 미당첨 확정",
    "keys": [
     "yt:t-JgjGyf-mg",
     "url:youtube.com/watch?v=t-JgjGyf-mg",
@@ -7739,9 +7751,9 @@
    "deadline": "2026-12-14",
    "deadlineTime": "",
    "url": "https://www.youtube.com/watch?v=1MYKx9LO9BA",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-15",
-   "note": "포천시청 신규 구독 + 좋아요(624→625) + 소감 댓글(0초 전 확인)",
+   "note": "포천시청 신규 구독 + 좋아요(624→625) + 소감 댓글(0초 전 확인) · 12/16 확인, 영상 고정댓글(포천시청, 12/16) 당첨자 30명 명단에 @jangbagunirob 없음 — 미당첨 확정",
    "keys": [
     "yt:1MYKx9LO9BA",
     "url:youtube.com/watch?v=1MYKx9LO9BA",
@@ -8986,9 +8998,9 @@
    "deadline": "2026-12-15",
    "deadlineTime": "",
    "url": "https://www.youtube.com/watch?v=RgK-I1qpIG8",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-16",
-   "note": "좋아요(467→468)+정답 '통합' 댓글 게시(@jangbagunirob 확인)",
+   "note": "좋아요(467→468)+정답 '통합' 댓글 게시(@jangbagunirob 확인) · 12/16 확인, 영상 고정댓글(하나증권, 12/16) 당첨자 10명 명단에 @jangbagunirob 없음 — 미당첨 확정",
    "keys": [
     "yt:RgK-I1qpIG8",
     "url:youtube.com/watch?v=RgK-I1qpIG8",
@@ -9274,9 +9286,9 @@
    "deadline": "2026-12-15",
    "deadlineTime": "",
    "url": "https://www.instagram.com/p/DgwZthshTKd/",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "@bisco_ig 응원 댓글 게시(1420→1421)",
+   "result": "당첨",
+   "announcedAt": "2026-12-16",
+   "note": "@bisco_ig 응원 댓글 게시(1420→1421) · 12/16 18:02 인스타 메시지 요청(@bisco_ig) 당첨 통보(치킨 기프티콘) — 12/17 오전까지 성함·휴대전화 회신 요청, 12/16 18:07 DM으로 회신 완료",
    "keys": [
     "insta:DgwZthshTKd",
     "url:instagram.com/p/DgwZthshTKd",
@@ -11069,7 +11081,7 @@
    "url": "https://form.naver.com/response/ABc3sS8FLAG",
    "result": "대기",
    "announcedAt": "2026-12-14",
-   "note": "네이버 로그인 없이 폼 열림(4페이지). 인스타 @kgs_safety 팔로우 후 응답: 남성·30대·자영업자·소상공인, 인스타·블로그 이용/인스타 구독/월1회 방문, 만족도 3~4점 → \"답변이 제출되었습니다\" 확인(14:29) · 발표 12/14 · 12/14 18:15 확인, 공식 계정 신규 게시물·DM 없음(발표 전)",
+   "note": "네이버 로그인 없이 폼 열림(4페이지). 인스타 @kgs_safety 팔로우 후 응답: 남성·30대·자영업자·소상공인, 인스타·블로그 이용/인스타 구독/월1회 방문, 만족도 3~4점 → \"답변이 제출되었습니다\" 확인(14:29) · 발표 12/14 · 12/14 18:15 확인, 공식 계정 신규 게시물·DM 없음(발표 전) · 12/16 확인, DM 없음(대기 유지)",
    "keys": [
     "naverform:ABc3sS8FLAG",
     "title:한국가스안전공사sns만족도조사"
@@ -11118,9 +11130,9 @@
    "deadline": "2026-12-15",
    "deadlineTime": "",
    "url": "https://dinnerqueen.net/taste/1670255",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-16",
-   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/16 · 신청 65/10 · 릴스 확인란 '네'",
+   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/16 · 신청 65/10 · 릴스 확인란 '네' · 12/16 확인, 디너의여왕 캠페인 상세 \"아쉽게 선정되지 못했어요\" — 미선정 확정(발표 12/16)",
    "keys": [
     "url:dinnerqueen.net/taste/1670255",
     "title:저당귀리비스킷"
@@ -11135,9 +11147,9 @@
    "deadline": "2026-12-15",
    "deadlineTime": "",
    "url": "https://dinnerqueen.net/taste/1670269",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-16",
-   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/16 · 신청 56/10 · 릴스 확인란 '네'",
+   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/16 · 신청 56/10 · 릴스 확인란 '네' · 12/16 확인, 디너의여왕 캠페인 상세 \"아쉽게 선정되지 못했어요\" — 미선정 확정(발표 12/16)",
    "keys": [
     "url:dinnerqueen.net/taste/1670269",
     "title:저당녹두비스킷"
@@ -11186,9 +11198,9 @@
    "deadline": "2026-12-16",
    "deadlineTime": "",
    "url": "https://dinnerqueen.net/taste/1693760",
-   "result": "대기",
-   "announcedAt": "2026-12-17",
-   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/17 · 신청 89/30",
+   "result": "미당첨",
+   "announcedAt": "2026-12-15",
+   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/15 · 신청 89/30 · 12/16 확인, 디너의여왕 캠페인 상세 \"아쉽게 선정되지 못했어요\" — 미선정 확정(사이트 표시 발표일 12/15)",
    "keys": [
     "url:dinnerqueen.net/taste/1693760",
     "title:쌍화차율무차"
@@ -11220,9 +11232,9 @@
    "deadline": "2026-12-14",
    "deadlineTime": "",
    "url": "https://dinnerqueen.net/taste/1685685",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-15",
-   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/15 · 신청 86/50 · 12/15 18:30 디너의여왕 '발표중...' — 아직 발표 전",
+   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/15 · 신청 86/50 · 12/15 18:30 디너의여왕 '발표중...' — 아직 발표 전 · 12/16 확인, 디너의여왕 캠페인 상세 \"아쉽게 선정되지 못했어요\" — 미선정 확정(발표 12/15)",
    "keys": [
     "url:dinnerqueen.net/taste/1685685",
     "title:심플리프로즌김페스토매운맛"
@@ -12266,9 +12278,9 @@
    "deadline": "2026-12-10",
    "deadlineTime": "",
    "url": "https://www.youtube.com/watch?v=HiCV9bDG4KU",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-15",
-   "note": "농협중앙회 공식 유튜브 구독('구독중' 18:52)·좋아요 없이 퀴즈 '순무청' 정답+시청소감 댓글(@jangbagunirob 18:33) 게시 확인. 발표 12/15 · 12/15 확인, 발표는 이벤트 게시물 댓글로 예정 — 댓글 명단 확인 못함(대기 유지)",
+   "note": "농협중앙회 공식 유튜브 구독('구독중' 18:52)·좋아요 없이 퀴즈 '순무청' 정답+시청소감 댓글(@jangbagunirob 18:33) 게시 확인. 발표 12/15 · 12/15 확인, 발표는 이벤트 게시물 댓글로 예정 — 댓글 명단 확인 못함(대기 유지) · 12/16 확인, 영상 고정댓글(농협중앙회, 12/15) 당첨자 50명 명단에 @jangbagunirob 없음 — 미당첨 확정",
    "keys": [
     "url:youtube.com/watch?v=HiCV9bDG4KU",
     "title:제철대첩파이널구독댓글"
@@ -12574,7 +12586,7 @@
    "url": "https://sayview.co.kr/campaigns/787b4597-4c12-4583-8508-b3ec17246ce6",
    "result": "대기",
    "announcedAt": "2027-01-04",
-   "note": "체험단·배송형·후기기한 2027/1/4 (발표 12/15·구글폼 후기·포토리뷰 시 카페 5천원권) · 12/12 세이뷰 '선정 0건(신청완료)'",
+   "note": "체험단·배송형·후기기한 2027/1/4 (발표 12/15·구글폼 후기·포토리뷰 시 카페 5천원권) · 12/12 세이뷰 '선정 0건(신청완료)' · 12/16 18:10 세이뷰 결과 없음(발표 지연, 신청완료 유지) — 12/18 자동취소 한도",
    "keys": [
     "url:sayview.co.kr/campaigns/787b4597-4c12-4583-8508-b3ec17246ce6",
     "title:pdrnegf"
@@ -12591,7 +12603,7 @@
    "url": "https://sayview.co.kr/campaigns/c82f3d4b-3d81-4e3a-b6cb-5535c736bc12",
    "result": "대기",
    "announcedAt": "2026-12-27",
-   "note": "체험단·배송형·후기기한 12/27 (발표 12/14·유튜브 쇼츠 선택·배송비 무료) · 12/12 세이뷰 '선정 0건(신청완료)' · 12/14 발표일, 18:10 세이뷰 결과 없음(신청완료)",
+   "note": "체험단·배송형·후기기한 12/27 (발표 12/14·유튜브 쇼츠 선택·배송비 무료) · 12/12 세이뷰 '선정 0건(신청완료)' · 12/14 발표일, 18:10 세이뷰 결과 없음(신청완료) · 12/16 18:10 세이뷰 결과 없음(신청완료 유지) — 12/17 자동취소 한도",
    "keys": [
     "url:sayview.co.kr/campaigns/c82f3d4b-3d81-4e3a-b6cb-5535c736bc12",
     "title:황치즈찹쌀누룽지24g30개숏폼체험단"
@@ -12608,7 +12620,7 @@
    "url": "https://sayview.co.kr/campaigns/47d0a949-8f1c-48c3-848f-09456670091d",
    "result": "대기",
    "announcedAt": "2026-12-28",
-   "note": "체험단·배송형·후기기한 12/28 (발표 12/12·유튜브 쇼츠) · 12/12 세이뷰 '선정 0건(신청완료)' — 발표일(12/12) 당일 결과 없음 · 12/14 세이뷰 지연 알림: 12/15까지 결과 없으면 자동 취소",
+   "note": "체험단·배송형·후기기한 12/28 (발표 12/12·유튜브 쇼츠) · 12/12 세이뷰 '선정 0건(신청완료)' — 발표일(12/12) 당일 결과 없음 · 12/14 세이뷰 지연 알림: 12/15까지 결과 없으면 자동 취소 · 12/16 09시경 세이뷰 알림 \"체험단이 취소됐어요(광고주가 선정을 진행하지 않음)\" — 자동취소 확정(불이익·미선정 기록 없음)",
    "keys": [
     "url:sayview.co.kr/campaigns/47d0a949-8f1c-48c3-848f-09456670091d",
     "title:아노드국내산헤링본진동방지패드유튜브쇼츠체험단"
@@ -12623,9 +12635,9 @@
    "deadline": "2026-12-12",
    "deadlineTime": "",
    "url": "https://sayview.co.kr/campaigns/c4dfbe57-ef0b-4de0-a0fc-3e28f5b56ac2",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-23",
-   "note": "체험단·배송형·후기기한 12/23 (발표 12/13·네이버 블로그) · 12/12 세이뷰 '선정 0건(신청완료)' · 12/14 세이뷰 지연 알림: 12/16까지 결과 없으면 자동 취소",
+   "note": "체험단·배송형·후기기한 12/23 (발표 12/13·네이버 블로그) · 12/12 세이뷰 '선정 0건(신청완료)' · 12/14 세이뷰 지연 알림: 12/16까지 결과 없으면 자동 취소 · 12/16 확인, 세이뷰 알림 \"선정되지 않았어요\"(더미스랩) — 미선정 확정",
    "keys": [
     "url:sayview.co.kr/campaigns/c4dfbe57-ef0b-4de0-a0fc-3e28f5b56ac2",
     "title:더미스랩브라이트포텐셜크림100ml"
@@ -13174,7 +13186,7 @@
    "url": "https://www.instagram.com/p/Dgb8BPeCY8f/",
    "result": "대기",
    "announcedAt": "2026-12-15",
-   "note": "@lghellovision_official 팔로우 + 게시물에 과자 이름 활용 통신비 절약 드립 댓글 작성([계정 비공개] 명의, 16:41). 별도 폼 없음 → 댓글 게시 확인. 발표 12/15 DM · 12/15 확인, 게시물 본문 '당첨자 발표 12/15 개별 안내' · DM·요청함 모두 없음",
+   "note": "@lghellovision_official 팔로우 + 게시물에 과자 이름 활용 통신비 절약 드립 댓글 작성([계정 비공개] 명의, 16:41). 별도 폼 없음 → 댓글 게시 확인. 발표 12/15 DM · 12/15 확인, 게시물 본문 '당첨자 발표 12/15 개별 안내' · DM·요청함 모두 없음 · 12/16 확인, DM·요청함 없음(대기 유지)",
    "keys": [
     "insta:Dgb8BPeCY8f",
     "title:lg헬로비전과자드립"
@@ -14651,7 +14663,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLScybR0BC5lEz3HercTjxOp2A3drq7p2Rz-41JSafvozcJkpEQ/viewform",
    "result": "대기",
    "announcedAt": "2026-12-15",
-   "note": "7페이지 20문항·일반 시민·네이버 블로그 구독·개인정보 동의·응모자·***-****-****·구독 계정 [계정 비공개], 제출 완료 확인(03:05) · 발표예정 12/15 · 12/15 확인, 인스타 @bepa_official 이벤트 — 발표 게시물·DM 확인 못함(대기 유지)",
+   "note": "7페이지 20문항·일반 시민·네이버 블로그 구독·개인정보 동의·응모자·***-****-****·구독 계정 [계정 비공개], 제출 완료 확인(03:05) · 발표예정 12/15 · 12/15 확인, 인스타 @bepa_official 이벤트 — 발표 게시물·DM 확인 못함(대기 유지) · 12/16 확인, 부산경제진흥원 발표 게시물·DM 확인 못함(대기 유지)",
    "keys": [
     "gform:1FAIpQLScybR0BC5lEz3HercTjxOp2A3drq7p2Rz-41JSafvozcJkpEQ",
     "title:부산경제진흥원sns만족도조사"
@@ -14685,7 +14697,7 @@
    "url": "https://tame-learning-b2c.notion.site/2b662a870dc5827ea83f81901eca953d",
    "result": "대기",
    "announcedAt": "2026-12-15",
-   "note": "비정기 방문(타지역)·미구독·설문으로 처음 접함·9문항 8점·개선의견 작성·응모자·***-****-****, \"답변이 제출되었습니다\" 확인(02:14) · 발표예정 12/15 · 12/15 확인, 과천도시공사 홈페이지에 당첨자 공지·명단 게시 없음(발표일 당일, 판정 보류)",
+   "note": "비정기 방문(타지역)·미구독·설문으로 처음 접함·9문항 8점·개선의견 작성·응모자·***-****-****, \"답변이 제출되었습니다\" 확인(02:14) · 발표예정 12/15 · 12/15 확인, 과천도시공사 홈페이지에 당첨자 공지·명단 게시 없음(발표일 당일, 판정 보류) · 12/16 확인, 과천도시공사 홈페이지·정책자료실에 당첨자 공지 없음(대기 유지)",
    "keys": [
     "url:tame-learning-b2c.notion.site/2b662a870dc5827ea83f81901eca953d",
     "title:과천도시공사제61호독자설문"
