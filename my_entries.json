@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-16T16:09:43+09:00",
+ "generatedAt": "2026-12-16T17:13:52+09:00",
  "today": "2026-12-16",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 804,
+ "count": 810,
  "summary": {
-  "total": 804,
+  "total": 810,
   "won": 2,
   "lost": 18,
-  "wait": 784,
+  "wait": 790,
   "withAnnounce": 283,
   "announcePassed": 40
  },
@@ -2884,6 +2884,108 @@
   }
  },
  "entries": [
+  {
+   "no": 827,
+   "platform": "유튜브",
+   "title": "제13대 전북특별자치도의회 구독자 이벤트",
+   "prize": "네이버페이 10만원권 1명·배달의민족 5만원권 3명·커피 쿠폰 25명",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=O47GYu3F_wo",
+   "announcedAt": "",
+   "note": "구독(기존)·좋아요(547)+댓글 0초 전 · 2027년 도의회에 바라는 점",
+   "keys": [
+    "yt:o47gyu3f_wo",
+    "title:제13대전북특별자치도의회구독자이벤트"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기"
+  },
+  {
+   "no": 826,
+   "platform": "유튜브",
+   "title": "궁금한은 | 한국은행이 국내에서 금을 사는 이유 O/X 댓글 이벤트",
+   "prize": "메가커피 모바일상품권 1만원권 (50명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=rbFyuEBoplk",
+   "announcedAt": "",
+   "note": "구독(기존)·좋아요(440)+댓글 0초 전 · 정답 X/X/X + 풀이. 당첨 시 구독·댓글 인증샷 요구(추후 제출)",
+   "keys": [
+    "yt:rbfyueboplk",
+    "title:궁금한은한국은행이국내에서금을사는이유ox댓글이벤트"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기"
+  },
+  {
+   "no": 825,
+   "platform": "자체사이트",
+   "title": "조선대학교 CSU 트리에 거는 소원 이벤트",
+   "prize": "인스탁스 미니 필름카메라·오쏘몰 등 (39명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://wishtree-97f07.web.app/",
+   "announcedAt": "",
+   "note": "소원 문구+인스타 아이디([계정 비공개]) 입력 → \"소원이 트리에 걸렸어요!\"",
+   "keys": [
+    "site:wishtree-97f07webapp",
+    "title:조선대학교csu트리에거는소원이벤트"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기"
+  },
+  {
+   "no": 824,
+   "platform": "구글폼",
+   "title": "프로그래머스 AI 캠퍼스 오픈 기념 이벤트 「프로그래머스와 역량(羊) 키우기」",
+   "prize": "배달의민족 5만원 상품권·투썸 아메리카노 등 (13명)",
+   "deadline": "2027-01-10",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScaT_mHxue-dUsG5zFV1b34nrAZHP5shSD8Sxtz64C3DDU-IA/viewform",
+   "announcedAt": "",
+   "note": "이름·연락처·이메일·역량 선택·원픽 과정·서술·동의 2건 → 제출 완료",
+   "keys": [
+    "gform:1faipqlscat_mhxue-dusg5zfv1b34nrazhp5shsd8sxtz64c3ddu-ia",
+    "title:프로그래머스ai캠퍼스오픈기념이벤트프로그래머스와역량양키우기"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기"
+  },
+  {
+   "no": 823,
+   "platform": "구글폼",
+   "title": "월간 [통상] 12월 퀴즈 EVENT",
+   "prize": "커피 기프티콘 (10명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScOnW3xys3HdnMbbLmEPsfjemUeR-AeHGpK2WkqHhEvIYTkGw/viewform",
+   "announcedAt": "",
+   "note": "낱말퍼즐 가로 탄소국경조정제도(CBAM)·세로 탄소누출 + 4지선다 ➌ + 성함·휴대폰·동의 2건 → \"응답이 기록되었습니다\"",
+   "keys": [
+    "gform:1faipqlsconw3xys3hdnmbblmepsfjemuer_aehgpk2wkqhhEviytkgw",
+    "title:월간통상12월퀴즈이벤트"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기"
+  },
+  {
+   "no": 822,
+   "platform": "구글폼",
+   "title": "지방시대위원회 국민 의견 수렴 설문 「우리 지역, 어떤 미래를 꿈꾸나요?」",
+   "prize": "30만원 1명·10만원 3명·5만원 6명·네이버페이 5천원 10명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw/viewform",
+   "announcedAt": "",
+   "note": "4페이지 완주(성별·연령·부울경 거주·직업·관심분야·지역 발전방향 서술 3문항·휴대폰·동의) → \"응답이 기록되었습니다\"",
+   "keys": [
+    "gform:1faipqlseqrh33vvjrhuv5udac7sxzptkx8pthxkqvutk0tvs08ptkmw",
+    "title:지방시대위원회국민의견수렴설문우리지역어떤미래를꿈꾸나요"
+   ],
+   "appliedAt": "2026-12-16",
+   "result": "대기"
+  },
   {
    "no": 821,
    "appliedAt": "2026-12-16",
