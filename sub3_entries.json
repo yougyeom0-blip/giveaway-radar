@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T08:20:00+09:00",
+ "generatedAt": "2026-12-17T08:36:00+09:00",
  "today": "2026-12-17",
  "source": "서브폰 3 장부",
- "count": 306,
+ "count": 308,
  "summary": {
-  "total": 306,
+  "total": 308,
   "won": 1,
   "lost": 15,
-  "wait": 290,
+  "wait": 292,
   "withAnnounce": 160,
   "announcePassed": 33
  },
@@ -6029,6 +6029,41 @@
    "note": "댓글 노출 확인(내 활동·릴스 댓글창) · 팔로우 조건 없음 · 댓글 212→213",
    "keys": [
     "insta:DgwKo34tv0e"
+   ]
+  },
+  {
+   "no": 308,
+   "appliedAt": "2026-12-17",
+   "platform": "네이버폼",
+   "title": "2026 예산 절감 우수사례 국민투표 「당신이 심사위원! 올해의 한국관광공사 최고 예산절감 사례는?」",
+   "prize": "네이버페이 포인트 5,000원 (최대 100명)",
+   "deadline": "2026-12-17 10:00",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/6Ej5aOo90Sa",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "방문기념품 페이지가 네이버폼으로 넘어감(로그인 벽 없음). 사례 3개 선택 후 '답변이 제출되었습니다' 확인",
+   "keys": [
+    "naverform:6Ej5aOo90Sa",
+    "url:korean.visitkorea.or.kr/detail/event_detail.do?cotid=bd186dab-4aeb-422c-854b-fbc090b9d2df"
+   ]
+  },
+  {
+   "no": 309,
+   "appliedAt": "2026-12-17",
+   "platform": "유튜브",
+   "title": "과학기술정보통신부 — 12월 15일, 우리 모두의 일상에 찾아오는 선물 같은 변화 (모두의 AI 이벤트)",
+   "prize": "네이버페이 포인트 5,000원 (10명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=5re0rCRV1ac",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독 상태 확인, 좋아요 누름, 댓글 게시 확인(@공시혁-u8v 0초 전)",
+   "keys": [
+    "yt:5re0rCRV1ac",
+    "youtube:5re0rCRV1ac",
+    "youtube:5re0rCRV1ac"
    ]
   }
  ]
