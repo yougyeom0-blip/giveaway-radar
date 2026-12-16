@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-16T11:15:00+09:00",
+ "generatedAt": "2026-12-16T11:35:00+09:00",
  "today": "2026-12-16",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 774,
+ "count": 775,
  "summary": {
-  "total": 774,
+  "total": 775,
   "won": 2,
   "lost": 18,
-  "wait": 754,
+  "wait": 755,
   "withAnnounce": 269,
   "announcePassed": 40
  },
@@ -2771,6 +2771,10 @@
    "announcedAt": "2026-12-18"
   },
   "yt:rjjekiidp7w": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:ad2pybcaec0": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -16221,6 +16225,23 @@
    "keys": [
     "yt:rjjekiidp7w",
     "title:국립민속박물관세계민속관토크쇼ep1"
+   ]
+  },
+  {
+   "no": 792,
+   "appliedAt": "2026-12-16",
+   "platform": "유튜브",
+   "title": "[구독&댓글] 농협택배, 재밌네...(택배 접수처 응원 댓글 이벤트)",
+   "prize": "갤럭시 버즈4(3명)·에어프라이어 등 (20명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=AD2pybCaeC0",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "12/15 댓글 등록분이 장부에 없어 보정 기록(현재 페이지에서 @jangbagunirob 20시간 전 댓글 확인, 좋아요·구독 유지)",
+   "keys": [
+    "yt:ad2pybcaec0",
+    "title:농협택배재밌네응원댓글"
    ]
   }
  ]
