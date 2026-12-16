@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16T10:51:32+09:00",
+ "generatedAt": "2026-12-16T13:30:00+09:00",
  "today": "2026-12-16",
  "source": "서브폰 2 장부",
- "count": 799,
+ "count": 800,
  "summary": {
   "total": 799,
   "won": 0,
@@ -1790,7 +1790,9 @@
   "url:www.youtube.com/watch?v=qEJdhsMpTY4": 798,
   "title:경남tv미션홍보해봐서블ep11산청삼장가사과댓글이벤트": 798,
   "yt:auYjzOKlK0k": 799,
-  "title:국가아동권리보장원사연잇는사이ep1자립준비청년응원댓글이벤트": 799
+  "title:국가아동권리보장원사연잇는사이ep1자립준비청년응원댓글이벤트": 799,
+  "yt:imXivjzI5Nw": 800,
+  "url:www.youtube.com/watch?v=imXivjzI5Nw": 800
  },
  "entries": [
   {
@@ -13746,7 +13748,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfrumMtReljgD4VmFF-7S0APoPVxOVcVWTyRk_-O1bQH5QijQ/viewform",
    "result": "대기",
    "announcedAt": "2026-12-22",
-   "note": "가오리 편 쇼츠(ZlXkP-g1hxM)에 캐릭터·소감 댓글 게시 후 구글폼(유튜브 닉네임·댓글 내용) 제출 \"응답이 기록되었습니다\" 확인",
+   "note": "12/15 가오리 편(ZlXkP-g1hxM) 댓글+폼 제출 → 12/16 해파리 편(5h7x4-2piUo)에도 감상평 댓글 추가 게시(@gamethreesang 0초 전). 1인 1회 당첨이라 중복 응모 성격, 폼은 12/16 재제출함",
    "keys": [
     "url:docs.google.com/forms/d/e/1FAIpQLSfrumMtReljgD4VmFF-7S0APoPVxOVcVWTyRk_-O1bQH5QijQ/viewform",
     "title:수입수산물 위생약정 쇼츠 댓글 이벤트 (식품의약품안전처)"
@@ -14086,7 +14088,7 @@
    "url": "https://www.youtube.com/watch?v=sjOfsKna_VQ",
    "result": "대기",
    "announcedAt": "2026-12-25",
-   "note": "구독+좋아요(66→67), 0:41 '꽃놀이가세' 재생시간+감상평 댓글 게시 확인(@gamethreesang, 0초 전). 폼 없음",
+   "note": "12/15 하이라이트(sjOfsKna_VQ) 0:41 댓글 → 12/16 〈새야 새야〉 뮤직비디오(UHgHqd-UVTU)에도 최애 장면 4:12+감상평 댓글 추가 게시(0초 전). 이벤트가 3편 각각 참여 허용(중복 당첨 불가)",
    "keys": [
     "url:www.youtube.com/watch?v=sjOfsKna_VQ",
     "title:서울우리소리박물관 민요프로젝트V 하이라이트 '최애 장면' 댓글 이벤트"
@@ -15581,6 +15583,23 @@
     "url:www.youtube.com/watch?v=auYjzOKlK0k",
     "title:국가아동권리보장원사연잇는사이ep1자립준비청년응원댓글이벤트"
    ]
+  },
+  {
+   "title": "Sh수협은행 〈출근했수협〉EP.02 양화갈매기 댓글 이벤트",
+   "prize": "배달플랫폼 3만원권 상품권 · 3명",
+   "deadline": "2026-12-18",
+   "announcedAt": "2026-12-21",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=imXivjzI5Nw",
+   "note": "구독 유지, 영상 장면 타임라인(9:16)+감상평 댓글 게시 확인(@gamethreesang 0초 전). 발표 12/21 유튜브 커뮤니티",
+   "keys": [
+    "yt:imXivjzI5Nw",
+    "url:www.youtube.com/watch?v=imXivjzI5Nw"
+   ],
+   "no": 800,
+   "appliedAt": "2026-12-16",
+   "result": "대기",
+   "deadlineTime": ""
   }
  ]
 }
