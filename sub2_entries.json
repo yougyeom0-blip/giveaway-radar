@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T10:20:00+09:00",
+ "generatedAt": "2026-12-16T10:51:32+09:00",
  "today": "2026-12-16",
  "source": "서브폰 2 장부",
- "count": 779,
+ "count": 791,
  "summary": {
-  "total": 773,
+  "total": 791,
   "won": 0,
   "lost": 0,
-  "wait": 773,
-  "withAnnounce": 484,
+  "wait": 785,
+  "withAnnounce": 495,
   "announcePassed": 0
  },
  "byKey": {
@@ -1698,7 +1698,43 @@
   "title:event여러분의최애블루푸드는슬기로운부산생활ep6": 778,
   "yt:7v6-dmBJ3no": 779,
   "url:www.youtube.com/watch?v=7v6-dmbj3no": 779,
-  "title:애큐온저축은행이벤트애큐온easy실물경제vs금융경제한눈에정리": 779
+  "title:애큐온저축은행이벤트애큐온easy실물경제vs금융경제한눈에정리": 779,
+  "yt:gQvyBEkOtu8": 1,
+  "url:www.youtube.com/watch?v=gqvybekotu8": 1,
+  "title:돈쉐프리치햄힙성첨가물제로제이레시피": 1,
+  "yt:Yaj-EQQGz6M": 1,
+  "url:www.youtube.com/watch?v=yaj-eqqgz6m": 1,
+  "title:싱크볼바꿨더니수전이2개알림댓글이벤트": 1,
+  "yt:KhG14zZE1iE": 1,
+  "url:www.youtube.com/watch?v=khg14zze1ie": 1,
+  "title:김숙티비홍윤화망원동먹투어댓글이벤트": 1,
+  "yt:C6fdzHUFnVo": 1,
+  "url:www.youtube.com/watch?v=c6fdzhufnvo": 1,
+  "title:장윤슬뷰티시스앰플사연댓글이벤트": 1,
+  "yt:2OmPkJFiVEE": 1,
+  "url:www.youtube.com/watch?v=2ompkjfivee": 1,
+  "title:모모다꾸2주년구독자이벤트": 1,
+  "yt:Jv9vJjVLMYY": 1,
+  "url:www.youtube.com/watch?v=jv9vjjvlmyy": 1,
+  "title:소예지x카인다바이트구독자댓글이벤트": 1,
+  "yt:AMRIUiHPj1k": 1,
+  "url:www.youtube.com/watch?v=amriuihpj1k": 1,
+  "title:안소희파리브이로그구독자선물댓글이벤트": 1,
+  "yt:9jFDBPWC7UI": 1,
+  "url:www.youtube.com/watch?v=9jfdbpwc7ui": 1,
+  "title:흐린blurriing쿠지스테이션구독자댓글이벤트": 1,
+  "yt:s_Bbi6JojKM": 1,
+  "url:www.youtube.com/watch?v=s_bbi6jojkm": 1,
+  "title:fa김주성구독자애칭모집이벤트": 1,
+  "yt:L9Ry-FGi_5I": 1,
+  "url:www.youtube.com/watch?v=l9ry-fgi_5i": 1,
+  "title:거긴갈수없다abko시청자댓글이벤트": 1,
+  "yt:b88rDdvC978": 1,
+  "url:www.youtube.com/watch?v=b88rddvc978": 1,
+  "title:배민쪽집게ep5댓글이벤트배민외식업광장": 1,
+  "yt:i7fqk2qxxQQ": 1,
+  "url:www.youtube.com/watch?v=i7fqk2qxxqq": 1,
+  "title:뽀꾸pokookey나눔이벤트yunziic21": 1
  },
  "entries": [
   {
@@ -15131,6 +15167,222 @@
     "yt:7v6-dmBJ3no",
     "url:www.youtube.com/watch?v=7v6-dmbj3no",
     "title:애큐온저축은행이벤트애큐온easy실물경제vs금융경제한눈에정리"
+   ]
+  },
+  {
+   "no": 780,
+   "appliedAt": "2026-12-16",
+   "title": "[알림댓글이벤트] 돈쉐프 리치햄 힙성첨가물 제로 (제이레시피)",
+   "prize": "돈쉐프 리치햄 3캔 (3명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=gQvyBEkOtu8",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "제이레시피 구독+좋아요+댓글, 게시 후 0초 전 확인",
+   "keys": [
+    "yt:gQvyBEkOtu8",
+    "url:www.youtube.com/watch?v=gqvybekotu8",
+    "title:돈쉐프리치햄힙성첨가물제로제이레시피"
+   ]
+  },
+  {
+   "no": 781,
+   "appliedAt": "2026-12-16",
+   "title": "[영양사언니] 싱크볼 바꿨더니 수전이 2개! 알림 댓글 이벤트",
+   "prize": "네이버페이 상품권 3만원권 (5명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=Yaj-EQQGz6M",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "영양사언니 구독+좋아요+알림 댓글, 0초 전 확인",
+   "keys": [
+    "yt:Yaj-EQQGz6M",
+    "url:www.youtube.com/watch?v=yaj-eqqgz6m",
+    "title:싱크볼바꿨더니수전이2개알림댓글이벤트"
+   ]
+  },
+  {
+   "no": 782,
+   "appliedAt": "2026-12-16",
+   "title": "김숙티비 홍윤화 망원동 먹투어 댓글 이벤트",
+   "prize": "비피젠 퓨어 비피더스 프리미엄 30입 (10명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=KhG14zZE1iE",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "김숙티비 구독+좋아요+시청 소감 댓글, 0초 전 확인",
+   "keys": [
+    "yt:KhG14zZE1iE",
+    "url:www.youtube.com/watch?v=khg14zze1ie",
+    "title:김숙티비홍윤화망원동먹투어댓글이벤트"
+   ]
+  },
+  {
+   "no": 783,
+   "appliedAt": "2026-12-16",
+   "title": "장윤슬 뷰티시스 앰플 사연 댓글 이벤트",
+   "prize": "뷰티시스 앰플 4종 트라이얼 키트 (10명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=C6fdzHUFnVo",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "장윤슬 앰플 사연 댓글, 0초 전 확인",
+   "keys": [
+    "yt:C6fdzHUFnVo",
+    "url:www.youtube.com/watch?v=c6fdzhufnvo",
+    "title:장윤슬뷰티시스앰플사연댓글이벤트"
+   ]
+  },
+  {
+   "no": 784,
+   "appliedAt": "2026-12-16",
+   "title": "모모다꾸 2주년 구독자 이벤트",
+   "prize": "화라상점 크리스마스 패키지 + 소장 다꾸템 (2명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "15:00",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=2OmPkJFiVEE",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "모모다꾸 구독+좋아요+[2주년축하] 말머리 댓글, 0초 전 확인",
+   "keys": [
+    "yt:2OmPkJFiVEE",
+    "url:www.youtube.com/watch?v=2ompkjfivee",
+    "title:모모다꾸2주년구독자이벤트"
+   ]
+  },
+  {
+   "no": 785,
+   "appliedAt": "2026-12-16",
+   "title": "소예지 X 카인다바이트 구독자 댓글 이벤트",
+   "prize": "곡물맛+초코맛 단백질쉐이크 2종 (10명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=Jv9vJjVLMYY",
+   "result": "대기",
+   "announcedAt": "2026-12-19",
+   "note": "소예지 구독+좋아요+식단 팁 댓글, 0초 전 확인",
+   "keys": [
+    "yt:Jv9vJjVLMYY",
+    "url:www.youtube.com/watch?v=jv9vjjvlmyy",
+    "title:소예지x카인다바이트구독자댓글이벤트"
+   ]
+  },
+  {
+   "no": 786,
+   "appliedAt": "2026-12-16",
+   "title": "안소희 파리 브이로그 구독자 선물 댓글 이벤트",
+   "prize": "파리에서 고른 크리스마스 선물 (5명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=AMRIUiHPj1k",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "안소희 구독+좋아요+타임코드 댓글, 0초 전 확인",
+   "keys": [
+    "yt:AMRIUiHPj1k",
+    "url:www.youtube.com/watch?v=amriuihpj1k",
+    "title:안소희파리브이로그구독자선물댓글이벤트"
+   ]
+  },
+  {
+   "no": 787,
+   "appliedAt": "2026-12-16",
+   "title": "흐린 blurriing 쿠지스테이션 구독자 댓글 이벤트",
+   "prize": "치이카와 우사기 인형 키링 (1명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "00:00",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=9jFDBPWC7UI",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "흐린 댓글형(흐린 포함) 이벤트, 0초 전 확인",
+   "keys": [
+    "yt:9jFDBPWC7UI",
+    "url:www.youtube.com/watch?v=9jfdbpwc7ui",
+    "title:흐린blurriing쿠지스테이션구독자댓글이벤트"
+   ]
+  },
+  {
+   "no": 788,
+   "appliedAt": "2026-12-16",
+   "title": "FA김주성 구독자 애칭 모집 이벤트",
+   "prize": "애칭 선정 소정의 선물",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=s_Bbi6JojKM",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "FA김주성 채널 애칭 제안 댓글('주성반'), 0초 전 확인",
+   "keys": [
+    "yt:s_Bbi6JojKM",
+    "url:www.youtube.com/watch?v=s_bbi6jojkm",
+    "title:fa김주성구독자애칭모집이벤트"
+   ]
+  },
+  {
+   "no": 789,
+   "appliedAt": "2026-12-16",
+   "title": "거긴갈수없다 ABKO 시청자 댓글 이벤트",
+   "prize": "ABKO AM108 HE / AM87 HE 키보드 (3명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "23:59",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=L9Ry-FGi_5I",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "거긴갈수없다 구독+좋아요+기대평 댓글, 0초 전 확인",
+   "keys": [
+    "yt:L9Ry-FGi_5I",
+    "url:www.youtube.com/watch?v=l9ry-fgi_5i",
+    "title:거긴갈수없다abko시청자댓글이벤트"
+   ]
+  },
+  {
+   "no": 790,
+   "appliedAt": "2026-12-16",
+   "title": "배민쪽집게 Ep.5 댓글 이벤트 (배민외식업광장)",
+   "prize": "커피 상품권 1만원권 (10명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=b88rDdvC978",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "배민외식업광장 기존 구독+좋아요+시청 소감 댓글, 0초 전 확인",
+   "keys": [
+    "yt:b88rDdvC978",
+    "url:www.youtube.com/watch?v=b88rddvc978",
+    "title:배민쪽집게ep5댓글이벤트배민외식업광장"
+   ]
+  },
+  {
+   "no": 791,
+   "appliedAt": "2026-12-16",
+   "title": "뽀꾸 PokooKey 나눔 이벤트 YUNZII C21",
+   "prize": "YUNZII C21 넘패드 1대 (1명)",
+   "deadline": "2026-12-16",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=i7fqk2qxxQQ",
+   "result": "대기",
+   "announcedAt": "2026-12-17",
+   "note": "뽀꾸 신규 구독+좋아요+댓글, 0초 전 확인",
+   "keys": [
+    "yt:i7fqk2qxxQQ",
+    "url:www.youtube.com/watch?v=i7fqk2qxxqq",
+    "title:뽀꾸pokookey나눔이벤트yunziic21"
    ]
   }
  ]
