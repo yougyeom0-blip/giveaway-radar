@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T16:48:41+09:00",
+ "generatedAt": "2026-12-17T16:49:28+09:00",
  "today": "2026-12-17",
  "source": "서브폰 1 장부 441",
- "count": 661,
+ "count": 662,
  "summary": {
-  "total": 661,
+  "total": 662,
   "won": 0,
   "lost": 0,
-  "wait": 661
+  "wait": 662
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1067,7 +1067,9 @@
   "yt:ZrdZn-59Bwg": 660,
   "url:youtube.com/watch?v=ZrdZn-59Bwg": 660,
   "yt:auYjzOKlK0k": 661,
-  "url:youtube.com/watch?v=auYjzOKlK0k": 661
+  "url:youtube.com/watch?v=auYjzOKlK0k": 661,
+  "yt:O47GYu3F_wo": 662,
+  "url:youtube.com/watch?v=O47GYu3F_wo": 662
  },
  "entries": [
   {
@@ -12056,6 +12058,23 @@
     "url:youtube.com/watch?v=auYjzOKlK0k"
    ],
    "no": 661,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[전북특별자치도의회] 제13대 구독자 이벤트 (2027년 한마디)",
+   "prize": "네이버페이 10만원권(1명)·배민 5만원권(3명)·커피 1만원권(25명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=O47GYu3F_wo",
+   "announcedAt": "2026-12-29",
+   "note": "허니팁 구독·좋아요 + 2027년 도의회에 바라는 점 댓글 등록 (폼 없음)",
+   "keys": [
+    "yt:O47GYu3F_wo",
+    "url:youtube.com/watch?v=O47GYu3F_wo"
+   ],
+   "no": 662,
    "appliedAt": "2026-12-17",
    "result": "대기"
   }
