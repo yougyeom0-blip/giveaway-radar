@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T12:13:36+09:00",
+ "generatedAt": "2026-12-17T16:07:32+09:00",
  "today": "2026-12-17",
  "source": "경품응모_장부.csv",
  "private": false,
@@ -480,11 +480,11 @@
   },
   "gle:XLTfK7MViU1tvqmx5": {
    "result": "대기",
-   "announcedAt": ""
+   "announcedAt": "2027-01-05"
   },
   "gform:1FAIpQLScOnW3xys3HdnMbbLmEPsfjemUeR-AeHGpK2WkqHhEvIYTkGw": {
    "result": "대기",
-   "announcedAt": ""
+   "announcedAt": "2027-01-05"
   },
   "title:월간통상12월퀴즈event": {
    "result": "대기",
@@ -2965,77 +2965,178 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
-  },
-  "gform:1FAIpQLSeXRbvFr8heRtgEx_k_ZfJz7gYQCp9Lswb492-20hqnld80iQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "yt:EP8HSD1hjFk": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSdtLzsRyYRhUXBAevyZvZyii1KCQRlmCeeomelvZ2vTZkIP2Q": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "form:kFjCi3ZTLqkuGzFL6": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "yt:PKiSR9l3818": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSdfCFYG3AwVKAZM7yn-3Jg0KDfBKuru58Uv5YXhfl1r2AtAqA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "form:xo7Vy3aEQ4ndHyCi7": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "yt:JLemgRz8U5E": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:기술사tv선한댓글이벤트": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "yt:NpfMw2d6Tyw": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:요리할건강ep4연말홈파티": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "yt:Vt8UsfA1r7c": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:사랑도베팅이되나요ep1": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gle:344j7YEDPpdFkzAeA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:DgzWvi0yhBT": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg": {
-   "result": "대기",
-   "announcedAt": ""
   }
  },
  "entries": [
+  {
+   "platform": "구글폼",
+   "title": "2026 용인문화재단 5대사업을 뽑아주세요!",
+   "prize": "이디야 밀크티 (50명)",
+   "deadline": "2026-12-22",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg/viewform",
+   "keys": [
+    "gform:1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg"
+   ],
+   "note": "2026 조아용 시민퍼레이드 선택 · 응모자·***-****-****·3자 동의 → \"참여해주셔서 감사합니다\"",
+   "no": 882,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "월간 [통상] 12월 퀴즈 EVENT",
+   "prize": "커피 기프티콘 (10명)",
+   "deadline": "2026-12-31",
+   "url": "https://forms.gle/XLTfK7MViU1tvqmx5",
+   "keys": [
+    "gle:XLTfK7MViU1tvqmx5",
+    "gform:1FAIpQLScOnW3xys3HdnMbbLmEPsfjemUeR-AeHGpK2WkqHhEvIYTkGw"
+   ],
+   "note": "낱말퍼즐 가로 탄소국경조정제도(CBAM)/세로 탄소누출 · 4지선다 ➍(미국산 철강·알루미늄 수입 확대) · 동의 2건 → 응답 기록",
+   "no": 881,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "하겐다즈 크리스마스 한정판 소원 댓글 이벤트",
+   "prize": "크리스마스 케이크 등 (5명)",
+   "deadline": "2026-12-17",
+   "url": "https://www.instagram.com/p/DgzWvi0yhBT/",
+   "keys": [
+    "insta:DgzWvi0yhBT"
+   ],
+   "note": "@hagendazskr 팔로우·게시물 좋아요(2,562) · 새해 소원 댓글 0초 전, 태그는 선택이라 생략",
+   "no": 880,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026 남원 IC 명칭 변경 시민 의견 수렴 이벤트",
+   "prize": "다이소 모바일 금액권 5천원권(55명)·메가커피 아메리카노(100명)",
+   "deadline": "2026-12-21",
+   "url": "https://forms.gle/344j7YEDPpdFkzAeA",
+   "keys": [
+    "gle:344j7YEDPpdFkzAeA",
+    "gform:1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA"
+   ],
+   "note": "찬성(국보 승격 기념·길찾기 편의) 선택 + 표지·내비 안내 의견 · 거주지 경상남도 진주시 사실대로 → 응답 기록",
+   "no": 879,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "강원랜드 X GKL 사랑도 베팅이 되나요 EP.1 댓글 이벤트",
+   "prize": "롯데리아 모바일 금액권 1만원 (5명)",
+   "deadline": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=Vt8UsfA1r7c",
+   "keys": [
+    "yt:Vt8UsfA1r7c",
+    "title:사랑도베팅이되나요ep1"
+   ],
+   "note": "예상 커플 매칭(이상국·박소영) 댓글 0초 전, 공유는 선택이라 생략",
+   "no": 878,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[일동제약그룹] 요리할건강 EP.4 연말 홈파티 구독자 이벤트",
+   "prize": "치킨 기프티콘 (5명)",
+   "deadline": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=NpfMw2d6Tyw",
+   "keys": [
+    "yt:NpfMw2d6Tyw",
+    "title:요리할건강ep4연말홈파티"
+   ],
+   "note": "구독·본 영상 시청 · 연말 계획(가족과 저녁, 티톡티 칵테일) 댓글 0초 전, 폼 없음",
+   "no": 877,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "기술사TV 선한 댓글 이벤트 (홍종철 기술사 10관왕)",
+   "prize": "커피 쿠폰 (10명)",
+   "deadline": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=JLemgRz8U5E",
+   "keys": [
+    "yt:JLemgRz8U5E",
+    "title:기술사tv선한댓글이벤트"
+   ],
+   "note": "구독 기존 · 16년 9개월 도전·10관왕 소감 댓글 0초 전(@jangbagunirob), 폼 없음",
+   "no": 876,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[스튜디오 초록바나나] 다산다 컴퍼니 EP.05 구독자 감사 이벤트",
+   "prize": "후라이드참잘하는집 모바일 상품권 2만원권 (150명)",
+   "deadline": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=PKiSR9l3818",
+   "keys": [
+    "yt:PKiSR9l3818",
+    "gform:1FAIpQLSdfCFYG3AwVKAZM7yn-3Jg0KDfBKuru58Uv5YXhfl1r2AtAqA",
+    "form:xo7Vy3aEQ4ndHyCi7"
+   ],
+   "note": "구독·좋아요(4,159) · 다음 아이디어 추천 댓글 0초 전 + 댓글·아이디 캡처 업로드 → 응답 기록",
+   "no": 875,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[신협중앙회] 우리 일상의 히어로! 신협 어부바즈 CF 론칭 이벤트",
+   "prize": "커피 모바일 쿠폰 (100명)",
+   "deadline": "2026-12-27",
+   "url": "https://www.youtube.com/watch?v=EP8HSD1hjFk",
+   "keys": [
+    "yt:EP8HSD1hjFk",
+    "gform:1FAIpQLSdtLzsRyYRhUXBAevyZvZyii1KCQRlmCeeomelvZ2vTZkIP2Q",
+    "form:kFjCi3ZTLqkuGzFL6"
+   ],
+   "note": "본편 15s 시청 · 신협중앙회 구독·좋아요(224) · 일상의 히어로 댓글 0초 전 + 구독/댓글 캡처 2장 업로드·@jangbagunirob·응모자·***-****-**** → 응답 기록",
+   "no": 874,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "쟌뭉레코드 『관계 근력』 도서 증정 이벤트",
+   "prize": "도서 『관계 근력』 (10명)",
+   "deadline": "2026-12-17",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeXRbvFr8heRtgEx_k_ZfJz7gYQCp9Lswb492-20hqnld80iQ/viewform",
+   "keys": [
+    "gform:1FAIpQLSeXRbvFr8heRtgEx_k_ZfJz7gYQCp9Lswb492-20hqnld80iQ"
+   ],
+   "note": "유튜브 @jangbagunirob·[계정 비공개]@naver.com 폼 응답 기록 + 쟌뭉레코드 「연말의 문구 일상」 영상(nxKN8JBD-ko) 댓글 1초 전 확인",
+   "no": 873,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
   {
    "platform": "유튜브",
    "title": "SOS 고민말하자 시즌2 댓글이벤트3 (말자할매)",
@@ -3231,7 +3332,7 @@
     "gle:X1JEV7Hh7F7SMjYb7",
     "gform:1FAIpQLScIisgsHO3sm58PfM0y_kZIuxIs-qqfWbW5styFbaO-AFb4ng"
    ],
-   "note": "정답 \"진로의사결정\"·인스타 [계정 비공개]·응모자·***-****-****·동의 → \"응답이 기록되었습니다\".  | 12/17 보완: @cyberedu_keis 이벤트 게시물(Dg6KmKCztIZ) 좋아요 완료",
+   "note": "정답 \"진로의사결정\"·인스타 [계정 비공개]·응모자·***-****-****·동의 → \"응답이 기록되었습니다\". | 12/17 보완: @cyberedu_keis 이벤트 게시물(Dg6KmKCztIZ) 좋아요 완료",
    "no": 861,
    "appliedAt": "2026-12-17",
    "result": "대기",
@@ -17864,175 +17965,6 @@
     "naverform:JjrD6W0OeUR",
     "title:로봇랜드3백만번째고객감사"
    ]
-  },
-  {
-   "platform": "구글폼",
-   "title": "쟌뭉레코드 『관계 근력』 도서 증정 이벤트",
-   "prize": "도서 『관계 근력』 (10명)",
-   "deadline": "2026-12-17",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeXRbvFr8heRtgEx_k_ZfJz7gYQCp9Lswb492-20hqnld80iQ/viewform",
-   "keys": [
-    "gform:1FAIpQLSeXRbvFr8heRtgEx_k_ZfJz7gYQCp9Lswb492-20hqnld80iQ"
-   ],
-   "note": "유튜브 @jangbagunirob·homin1069@naver.com 폼 응답 기록 + 쟌뭉레코드 「연말의 문구 일상」 영상(nxKN8JBD-ko) 댓글 1초 전 확인",
-   "no": 873,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브+구글폼",
-   "title": "[신협중앙회] 우리 일상의 히어로! 신협 어부바즈 CF 론칭 이벤트",
-   "prize": "커피 모바일 쿠폰 (100명)",
-   "deadline": "2026-12-27",
-   "url": "https://www.youtube.com/watch?v=EP8HSD1hjFk",
-   "keys": [
-    "yt:EP8HSD1hjFk",
-    "gform:1FAIpQLSdtLzsRyYRhUXBAevyZvZyii1KCQRlmCeeomelvZ2vTZkIP2Q",
-    "form:kFjCi3ZTLqkuGzFL6"
-   ],
-   "note": "본편 15s 시청 · 신협중앙회 구독·좋아요(224) · 일상의 히어로 댓글 0초 전 + 구독/댓글 캡처 2장 업로드·@jangbagunirob·이진호·010-5855-5709 → 응답 기록",
-   "no": 874,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브+구글폼",
-   "title": "[스튜디오 초록바나나] 다산다 컴퍼니 EP.05 구독자 감사 이벤트",
-   "prize": "후라이드참잘하는집 모바일 상품권 2만원권 (150명)",
-   "deadline": "2026-12-23",
-   "url": "https://www.youtube.com/watch?v=PKiSR9l3818",
-   "keys": [
-    "yt:PKiSR9l3818",
-    "gform:1FAIpQLSdfCFYG3AwVKAZM7yn-3Jg0KDfBKuru58Uv5YXhfl1r2AtAqA",
-    "form:xo7Vy3aEQ4ndHyCi7"
-   ],
-   "note": "구독·좋아요(4,159) · 다음 아이디어 추천 댓글 0초 전 + 댓글·아이디 캡처 업로드 → 응답 기록",
-   "no": 875,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "기술사TV 선한 댓글 이벤트 (홍종철 기술사 10관왕)",
-   "prize": "커피 쿠폰 (10명)",
-   "deadline": "2026-12-17",
-   "url": "https://www.youtube.com/watch?v=JLemgRz8U5E",
-   "keys": [
-    "yt:JLemgRz8U5E",
-    "title:기술사tv선한댓글이벤트"
-   ],
-   "note": "구독 기존 · 16년 9개월 도전·10관왕 소감 댓글 0초 전(@jangbagunirob), 폼 없음",
-   "no": 876,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "[일동제약그룹] 요리할건강 EP.4 연말 홈파티 구독자 이벤트",
-   "prize": "치킨 기프티콘 (5명)",
-   "deadline": "2026-12-17",
-   "url": "https://www.youtube.com/watch?v=NpfMw2d6Tyw",
-   "keys": [
-    "yt:NpfMw2d6Tyw",
-    "title:요리할건강ep4연말홈파티"
-   ],
-   "note": "구독·본 영상 시청 · 연말 계획(가족과 저녁, 티톡티 칵테일) 댓글 0초 전, 폼 없음",
-   "no": 877,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "강원랜드 X GKL 사랑도 베팅이 되나요 EP.1 댓글 이벤트",
-   "prize": "롯데리아 모바일 금액권 1만원 (5명)",
-   "deadline": "2026-12-17",
-   "url": "https://www.youtube.com/watch?v=Vt8UsfA1r7c",
-   "keys": [
-    "yt:Vt8UsfA1r7c",
-    "title:사랑도베팅이되나요ep1"
-   ],
-   "note": "예상 커플 매칭(이상국·박소영) 댓글 0초 전, 공유는 선택이라 생략",
-   "no": 878,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "구글폼",
-   "title": "2026 남원 IC 명칭 변경 시민 의견 수렴 이벤트",
-   "prize": "다이소 모바일 금액권 5천원권(55명)·메가커피 아메리카노(100명)",
-   "deadline": "2026-12-21",
-   "url": "https://forms.gle/344j7YEDPpdFkzAeA",
-   "keys": [
-    "gle:344j7YEDPpdFkzAeA",
-    "gform:1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA"
-   ],
-   "note": "찬성(국보 승격 기념·길찾기 편의) 선택 + 표지·내비 안내 의견 · 거주지 경상남도 진주시 사실대로 → 응답 기록",
-   "no": 879,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "인스타그램",
-   "title": "하겐다즈 크리스마스 한정판 소원 댓글 이벤트",
-   "prize": "크리스마스 케이크 등 (5명)",
-   "deadline": "2026-12-17",
-   "url": "https://www.instagram.com/p/DgzWvi0yhBT/",
-   "keys": [
-    "insta:DgzWvi0yhBT"
-   ],
-   "note": "@hagendazskr 팔로우·게시물 좋아요(2,562) · 새해 소원 댓글 0초 전, 태그는 선택이라 생략",
-   "no": 880,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "구글폼",
-   "title": "월간 [통상] 12월 퀴즈 EVENT",
-   "prize": "커피 기프티콘 (10명)",
-   "deadline": "2026-12-31",
-   "url": "https://forms.gle/XLTfK7MViU1tvqmx5",
-   "keys": [
-    "gle:XLTfK7MViU1tvqmx5",
-    "gform:1FAIpQLScOnW3xys3HdnMbbLmEPsfjemUeR-AeHGpK2WkqHhEvIYTkGw"
-   ],
-   "note": "낱말퍼즐 가로 탄소국경조정제도(CBAM)/세로 탄소누출 · 4지선다 ➍(미국산 철강·알루미늄 수입 확대) · 동의 2건 → 응답 기록",
-   "no": 881,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "구글폼",
-   "title": "2026 용인문화재단 5대사업을 뽑아주세요!",
-   "prize": "이디야 밀크티 (50명)",
-   "deadline": "2026-12-22",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg/viewform",
-   "keys": [
-    "gform:1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg"
-   ],
-   "note": "2026 조아용 시민퍼레이드 선택 · 이진호·010-5855-5709·3자 동의 → \"참여해주셔서 감사합니다\"",
-   "no": 882,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
   }
  ]
 }
