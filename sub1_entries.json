@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T17:34:36+09:00",
+ "generatedAt": "2026-12-17T17:51:12+09:00",
  "today": "2026-12-17",
  "source": "서브폰 1 장부 441",
- "count": 677,
+ "count": 684,
  "summary": {
-  "total": 677,
+  "total": 684,
   "won": 0,
   "lost": 0,
-  "wait": 677
+  "wait": 684
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -888,7 +888,7 @@
   "insta:DgglPLKD4A5": 530,
   "naverform:7iOXcjlskDQ": 531,
   "insta:Dgod42PjWbi": 531,
-  "gform:1FAIpQLSdN4V48Uu7FZbzPlMogxyxXrI4RCx31qIGQZ5ve9L1_ZxNAsw": 532,
+  "gform:1FAIpQLSdN4V48Uu7FZbzPlMogxyxXrI4RCx31qIGQZ5ve9L1_ZxNAsw": 684,
   "insta:Dgw1a9Ln5jZ": 532,
   "gshort:qBqAYrDdLrEm7ANK9": 533,
   "gform:1FAIpQLScYElu26Ul6edLGlHMtM34BigwtiXm6VQPHvNdOB5JoGN6fDQ": 534,
@@ -1097,7 +1097,19 @@
   "googleform:1FAIpQLSfb6L46RLEPiC2uz_7Ztna0Bs-S5PGouR_qCChmIweQ5ateYA": 675,
   "googleform:1FAIpQLSeEYrrZ_2rwYu4po2arQzzebjNNelo8KTmN0jok4DdItQEhtg": 676,
   "googleform:1FAIpQLScCKeV1HJFHnMS8i1XMcCROj0U4LR5oI9SA1ca5zirl8h5UPw": 677,
-  "yt:Y8Cbs5cMLHN6YB987": 677
+  "yt:Y8Cbs5cMLHN6YB987": 677,
+  "gform:1FAIpQLSezrWRzMWiOJlL1028IrykwuchciRkLipHhKfU-nSdJ_1F2uw": 684,
+  "yt:tU3swmm48Og": 684,
+  "naverform:8MZlEGd4mAN": 684,
+  "yt:kTKFrZbr2hM": 684,
+  "gform:1FAIpQLSd1u53ugpPI2wfErKGsVzKOJp8UIFQyeyPCmlj8HE9EKsICRA": 684,
+  "yt:0oYRsl0b6Qc": 684,
+  "naverform:BYiOG26JTJ9": 684,
+  "insta:DhCJYrAj_Qc": 684,
+  "gform:1FAIpQLSd4JUL-GG-4L6B3aa1yy7zN-vXyFhnT0Cx2BZIYCziCfsfq9A": 684,
+  "yt:UgkxL18-fERZ5bx3Da6ThCP_iBme-LOLdzcH": 684,
+  "naverform:7H33GSUywJ9": 684,
+  "insta:DhAJdljk-0x": 684
  },
  "entries": [
   {
@@ -12365,6 +12377,117 @@
    "no": 677,
    "appliedAt": "2026-12-17",
    "result": "대기"
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[인천광역시의회 교육위원회] 한 아이의 오늘은 어떤 내일이 될까요? 댓글 이벤트",
+   "prize": "KKD 세트 3명·메가커피 20명",
+   "deadline": "2026-12-21",
+   "url": "https://forms.gle/duw8SQAJdmCHdxLMA",
+   "note": "허니팁(@허니팁들) 구독·좋아요 + '배움' 빈칸 답 댓글 → 구글폼 제출",
+   "keys": [
+    "gform:1FAIpQLSezrWRzMWiOJlL1028IrykwuchciRkLipHhKfU-nSdJ_1F2uw",
+    "yt:tU3swmm48Og"
+   ],
+   "no": 678,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "한국마사회 유캔센터 건전ON 연말 댓글 이벤트 ([6번] 미끼)",
+   "prize": "배민 5만원·BBQ 황금올리브·스타벅스 등 총 104명",
+   "deadline": "2026-12-20",
+   "url": "https://form.naver.com/response/8MZlEGd4mAN",
+   "note": "허니팁 구독·좋아요 + 우수 댓글 응모(낚싯줄/구명줄) → 네이버폼 제출",
+   "keys": [
+    "naverform:8MZlEGd4mAN",
+    "yt:kTKFrZbr2hM"
+   ],
+   "no": 679,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[한국투자증권] 워런 버핏 추모기획전 도서 퀴즈",
+   "prize": "도서 『위대한 기업에 투자하라』 200명",
+   "deadline": "2026-12-18",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd1u53ugpPI2wfErKGsVzKOJp8UIFQyeyPCmlj8HE9EKsICRA/viewform",
+   "note": "허니팁 구독·좋아요 + 정답 1번(코카콜라) 댓글 → 구독 인증 스크린샷 첨부 제출",
+   "keys": [
+    "gform:1FAIpQLSd1u53ugpPI2wfErKGsVzKOJp8UIFQyeyPCmlj8HE9EKsICRA",
+    "yt:0oYRsl0b6Qc"
+   ],
+   "no": 680,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026년 함께학교 이용자 만족도 조사",
+   "prize": "편의점 모바일 상품권 5,000원·100명",
+   "deadline": "2026-12-21",
+   "url": "https://forms.gle/SUYaGLNx97i1nQwBA",
+   "note": "설문 11문항 최고등급+의견, 휴대폰 기재 제출",
+   "keys": [
+    "gform:1FAIpQLSdN4V48Uu7FZbzPlMogxyxXrI4RCx31qIGQZ5ve9L1_ZxNAsw"
+   ],
+   "no": 681,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "독립기념관 홈페이지 만족도 조사 이벤트",
+   "prize": "커피 모바일 기프티콘 300명",
+   "deadline": "2026-12-22",
+   "url": "https://form.naver.com/response/BYiOG26JTJ9",
+   "note": "@jamesgyeom 팔로우·좋아요 + 참여완료 댓글 → 네이버폼 18문항 최고등급 제출",
+   "keys": [
+    "naverform:BYiOG26JTJ9",
+    "insta:DhCJYrAj_Qc"
+   ],
+   "no": 682,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[한국농수산식품유통공사] 알아두면 좋은 aTMI 영상 퀴즈",
+   "prize": "뚜레쥬르 모바일쿠폰 1만원권 200명",
+   "deadline": "2026-12-28",
+   "url": "https://forms.gle/TPYXSkG5xMyVCcvr9",
+   "note": "허니팁 구독·좋아요 + 정답 '농수산물 온라인 도매시장' → 채널 구독중 캡처 첨부 제출",
+   "keys": [
+    "gform:1FAIpQLSd4JUL-GG-4L6B3aa1yy7zN-vXyFhnT0Cx2BZIYCziCfsfq9A",
+    "yt:UgkxL18-fERZ5bx3Da6ThCP_iBme-LOLdzcH"
+   ],
+   "no": 683,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "[계양전기] EVO+ 신제품 출시 기념 댓글 이벤트",
+   "prize": "커피 100·치킨 10·후드집업 10·공구 5",
+   "deadline": "2026-12-24",
+   "url": "https://form.naver.com/response/7H33GSUywJ9",
+   "note": "@jamesgyeom 팔로우 + DW20BLHE-350 댓글 → 네이버폼(주소 포함) 제출",
+   "keys": [
+    "naverform:7H33GSUywJ9",
+    "insta:DhAJdljk-0x"
+   ],
+   "no": 684,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
   }
  ]
 }
