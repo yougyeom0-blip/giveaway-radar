@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T19:15:00+09:00",
+ "generatedAt": "2026-12-17T20:30:00+09:00",
  "today": "2026-12-17",
- "source": "서브폰 1 장부 727",
- "count": 727,
+ "source": "서브폰 1 장부 732",
+ "count": 732,
  "summary": {
-  "total": 727,
+  "total": 732,
   "won": 0,
   "lost": 0,
-  "wait": 727
+  "wait": 732
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1172,7 +1172,15 @@
   "insta:Dg9jvkWAbIL": 726,
   "gform:1FAIpQLScWoAJyY0VoejJmmODEpIT2EN5RULux1pDaTYilMXK6Ih1-bw": 727,
   "youtube:ZGJeV_R0fno": 727,
-  "insta:Dg9ohFDzBMh": 727
+  "insta:Dg9ohFDzBMh": 727,
+  "insta:Dg9LLxRka3A": 728,
+  "naverform:IMG7wP92VsG": 728,
+  "url:mpb.opentest.kr/": 729,
+  "insta:DhABg3Rhsx0": 730,
+  "insta:DhAIPLWkzs9": 731,
+  "naverform:A8HJemhHZ8B": 731,
+  "insta:Dg9IWsjxKU6": 732,
+  "naverform:7o1DYzeorf9": 732
  },
  "entries": [
   {
@@ -13215,6 +13223,84 @@
    "result": "대기",
    "announcedAt": "2026-12-28",
    "no": 727,
+   "appliedAt": "2026-12-17"
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "[서울주택도시개발공사] SH 청렴일보 도전! 시민 팩트체커 퀴즈",
+   "prize": "커피 기프티콘 (100명)",
+   "deadline": "2026-12-23",
+   "url": "https://www.instagram.com/p/Dg9LLxRka3A/",
+   "note": "청렴일보 읽고 퀴즈 3문제(부패방지경영시스템 ISO37001·규범준수경영시스템 ISO37301 → 부패방지 및 규범준수 국제표준 통합인증 / 연 2회 시민 의견 청취 → 모바일 청렴 클린콜 / 퇴직 이후 청렴 → SH 퇴직자의 윤리적 행동지침) 정답 선택 + 개선의견 작성 → 네이버폼(IMG7wP92VsG) 제출 완료. 인스타 좋아요+댓글 등록",
+   "keys": [
+    "insta:Dg9LLxRka3A",
+    "naverform:IMG7wP92VsG"
+   ],
+   "result": "대기",
+   "announcedAt": "",
+   "no": 728,
+   "appliedAt": "2026-12-17"
+  },
+  {
+   "platform": "자체사이트",
+   "title": "[기획예산처] 2026 국민의 선택 - 정책 MVP 투표",
+   "prize": "모바일 커피 쿠폰 2만원 상당 (100명)",
+   "deadline": "2026-12-24",
+   "url": "https://mpb.opentest.kr/",
+   "note": "투표하기 → 정책 3개(청년예산 언박싱·일자리 양극화 극복 프로젝트·손님·사장님이 함께 체감하는 민생지원 3종 세트) 선택 → 성함·연락처·개인정보 동의 후 '참여 완료' 제출",
+   "keys": [
+    "url:mpb.opentest.kr/"
+   ],
+   "result": "대기",
+   "announcedAt": "",
+   "no": 729,
+   "appliedAt": "2026-12-17"
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[화성국가지질공원] 교육관광 SNS 댓글 이벤트",
+   "prize": "화성국가지질공원 네임텍 (100명)",
+   "deadline": "2026-12-23",
+   "url": "https://www.instagram.com/p/DhABg3Rhsx0/",
+   "note": "좋아요 + '5) 제부도' 선택 댓글(바닷길·지층·우음도 에코락 언급) + @hs.ecotour·@hwaseong.geopark 팔로우",
+   "keys": [
+    "insta:DhABg3Rhsx0"
+   ],
+   "result": "대기",
+   "announcedAt": "",
+   "no": 730,
+   "appliedAt": "2026-12-17"
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "[은평구] 2026 은평구 올해의 콘텐츠 댓글 이벤트",
+   "prize": "네이버페이 10만원권 / 투썸 3만원권 / CU 5천원권 (54명)",
+   "deadline": "2026-12-27",
+   "url": "https://www.instagram.com/p/DhAIPLWkzs9/",
+   "note": "팔로우·좋아요 + 최애 콘텐츠(은평한옥마을 가을) 댓글(친구 태그 @yougyeom0 @juho_jang91) + 내 팔로잉 목록에서 은평구청 팔로잉 캡처 → 네이버폼(A8HJemhHZ8B) 제출. 캡처 browser/eunpyeong_followlist-2026-12-17-192253.png",
+   "keys": [
+    "insta:DhAIPLWkzs9",
+    "naverform:A8HJemhHZ8B"
+   ],
+   "result": "대기",
+   "announcedAt": "",
+   "no": 731,
+   "appliedAt": "2026-12-17"
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "[국가유산진흥원] 무형유산 초성퀴즈 맞히고 편의점상품권 받자",
+   "prize": "편의점 상품권 1만원권 (50명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.instagram.com/p/Dg9IWsjxKU6/",
+   "note": "팔로우·좋아요 + 정답 '무형유산 징검다리 교실 지원사업' 댓글 → 네이버폼(7o1DYzeorf9)에 참여 ID(@jamesgyeom)·연락처·동의 제출 완료",
+   "keys": [
+    "insta:Dg9IWsjxKU6",
+    "naverform:7o1DYzeorf9"
+   ],
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "no": 732,
    "appliedAt": "2026-12-17"
   }
  ]
