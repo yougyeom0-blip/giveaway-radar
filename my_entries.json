@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 823,
+ "count": 824,
  "summary": {
-  "total": 823,
+  "total": 824,
   "won": 3,
   "lost": 27,
-  "wait": 793,
+  "wait": 794,
   "withAnnounce": 288,
   "announcePassed": 67
  },
@@ -2953,9 +2953,34 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
+  },
+  "yt:4rfakzqzyqny": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:올구례최고의영상여러분이뽑아주세요": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
+  {
+   "no": 841,
+   "appliedAt": "2026-12-17",
+   "platform": "유튜브",
+   "title": "올 구례 최고의 영상, 여러분이 뽑아주세요! 구독자 이벤트",
+   "prize": "치킨 기프티콘 (80명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=4RFaKZqZqNY",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구례군 구독+좋아요(392)+베스트 영상 댓글 0초 전 확인",
+   "keys": [
+    "yt:4rfakzqzyqny",
+    "title:올구례최고의영상여러분이뽑아주세요"
+   ]
+  },
   {
    "no": 840,
    "appliedAt": "2026-12-17",
