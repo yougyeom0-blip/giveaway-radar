@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T21:20:00+09:00",
+ "generatedAt": "2026-12-17T21:05:00+09:00",
  "today": "2026-12-17",
- "source": "서브폰 1 장부 756",
- "count": 756,
+ "source": "서브폰 1 장부 759",
+ "count": 759,
  "summary": {
-  "total": 756,
+  "total": 759,
   "won": 0,
   "lost": 0,
-  "wait": 756
+  "wait": 759
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1218,7 +1218,12 @@
   "title:대신 전해드립니다": 754,
   "url:dtaq-media.kr/events": 755,
   "ig:Dg9rQQNNUBc": 756,
-  "yt:TV-lp9mv": 756
+  "yt:TV-lp9mv": 756,
+  "moaform:aU4JHQ": 757,
+  "url:moaform.com/q/aU4JHQ": 757,
+  "gform:Pe8sqNGscpeH57aeA": 758,
+  "url:archiveb.kr/newsletter": 758,
+  "naverform:nUjxHIzs1v": 759
  },
  "entries": [
   {
@@ -13726,6 +13731,56 @@
    "keys": [
     "ig:Dg9rQQNNUBc",
     "yt:TV-lp9mv"
+   ]
+  },
+  {
+   "no": 757,
+   "appliedAt": "2026-12-17",
+   "platform": "모아폼",
+   "title": "2026년 양평군 10대 뉴스를 뽑아 주세요!",
+   "prize": "기프티콘 (100명 추첨)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://moaform.com/q/aU4JHQ",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "10대 뉴스 7개 선택(경기정원문화박람회·서울-양평 고속도로·체육센터 개장·통학버스 아저씽·군립병원 설립·양평-김포공항 직행버스·용문산 산나물축제) + 개인정보 동의 제출. 주민 대상 아님(누구나)",
+   "keys": [
+    "moaform:aU4JHQ",
+    "url:moaform.com/q/aU4JHQ"
+   ]
+  },
+  {
+   "no": 758,
+   "appliedAt": "2026-12-17",
+   "platform": "구글폼",
+   "title": "반도건설 연말 회식비 지원 EVENT (웹진 ARCHIVE B.)",
+   "prize": "백화점 상품권 50만원(심사 1명) · 커피 5,000원(100명 추첨)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://forms.gle/Pe8sqNGscpeH57aeA",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "archiveb.kr 뉴스레터 구독(wkdghals5@gmail.com) 완료 후 구글폼 제출 — 고마운 사람 '어머니', 늦게 들어간 날 국 끓여 두신 밤, 30자 감사 메시지",
+   "keys": [
+    "gform:Pe8sqNGscpeH57aeA",
+    "url:archiveb.kr/newsletter"
+   ]
+  },
+  {
+   "no": 759,
+   "appliedAt": "2026-12-17",
+   "platform": "네이버폼",
+   "title": "2026년 광진구시설관리공단 우리가 먼저 챌린지 대고객 심사",
+   "prize": "커피쿠폰 (100명 추첨)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/nUjxHIzs1v",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "우수 영상 2개(6번 광진문화예술회관·1번 PR커뮤니케이터) 선정 + 이름·연락처·동의 제출. 링크는 litt.ly/gjfmc 경유",
+   "keys": [
+    "naverform:nUjxHIzs1v"
    ]
   }
  ]
