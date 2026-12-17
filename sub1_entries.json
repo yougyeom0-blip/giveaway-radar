@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T17:52:10+09:00",
+ "generatedAt": "2026-12-17T18:20:42+09:00",
  "today": "2026-12-17",
  "source": "서브폰 1 장부 441",
- "count": 685,
+ "count": 701,
  "summary": {
-  "total": 685,
+  "total": 701,
   "won": 0,
   "lost": 0,
-  "wait": 685
+  "wait": 701
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1110,7 +1110,30 @@
   "yt:UgkxL18-fERZ5bx3Da6ThCP_iBme-LOLdzcH": 684,
   "naverform:7H33GSUywJ9": 684,
   "insta:DhAJdljk-0x": 684,
-  "insta:Dgy9Ho9JQo6": 685
+  "insta:Dgy9Ho9JQo6": 685,
+  "insta:Dg6_D7ykkmQ": 686,
+  "googleform:1FAIpQLScVPBbGJwrbF6hQ5koX2v4fNwsnHygb3CoV9PTNojDib8DhSg": 686,
+  "insta:Dg6LIXPCIrL": 687,
+  "yt:kOOMtUgpb5A": 687,
+  "googleform:1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA": 687,
+  "insta:DhAIuaABpSx": 688,
+  "googleform:1FAIpQLSe3Fgs2if48_7-s_5-eyyC0pBAfEWrOfhwn06wM7THNB0HytA": 688,
+  "naverform:A6zVYfhNTMr": 689,
+  "naverform:HGQqXKsPLip": 690,
+  "insta:Dg_fEFuBGLP": 690,
+  "insta:DgozfQYJfuG": 691,
+  "naverform:HwhoIpCVewi": 691,
+  "naverform:1clEHgZ6lg2": 692,
+  "insta:DgZOls8IF2-": 693,
+  "insta:Dg6-LNuK7Hl": 694,
+  "insta:Dg7FPnTQU1i": 695,
+  "insta:Dg7R0UNBKxk": 696,
+  "insta:Dg9l6KeHwm3": 697,
+  "insta:DhAO5DNn9By": 698,
+  "insta:Dg850LEj1e9": 699,
+  "googleform:1FAIpQLSc7asQvzhjBb41nTLtPTaPd155TN7KJMKMCC3aTvaLMxh-uQA": 699,
+  "insta:Dg_XYDQI8g7": 700,
+  "insta:Dg1mthbEgRL": 701
  },
  "entries": [
   {
@@ -12501,6 +12524,253 @@
     "insta:Dgy9Ho9JQo6"
    ],
    "no": 685,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램+구글폼",
+   "title": "[닥터피엘] 소중한 사람 칭찬 사연 쓰고 놀이키트 받자 이벤트",
+   "prize": "생활용품 닥터피엘 연말 한정 플레이풀 키트 (200명)",
+   "deadline": "2026-12-27",
+   "url": "https://www.instagram.com/p/Dg6_D7ykkmQ/",
+   "note": "@jamesgyeom 팔로우·좋아요 + 댓글 + 프로필 링크 구글폼 사연 신청(아버지 '든든한 기둥상') 제출",
+   "keys": [
+    "insta:Dg6_D7ykkmQ",
+    "googleform:1FAIpQLScVPBbGJwrbF6hQ5koX2v4fNwsnHygb3CoV9PTNojDib8DhSg"
+   ],
+   "no": 686,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램+구글폼",
+   "title": "[서울시자살예방센터] 노년 자살예방 영상 '내 일상의 따뜻한 연결' 퀴즈 이벤트",
+   "prize": "다이소 5,000원 기프티콘 (300명)",
+   "deadline": "2026-12-28",
+   "url": "https://www.instagram.com/p/Dg6LIXPCIrL/",
+   "note": "@jamesgyeom 팔로우 + 허니팁 계정으로 유튜브 '생명사랑 마음이음 방송' 구독·영상 좋아요 + 구글폼 퀴즈(시청·실천방법·구독) 제출",
+   "keys": [
+    "insta:Dg6LIXPCIrL",
+    "yt:kOOMtUgpb5A",
+    "googleform:1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA"
+   ],
+   "no": 687,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램+구글폼",
+   "title": "[친환경농산물자조금관리위원회] 친환경농업 인식도 설문하고 유기농쌀 받자 이벤트",
+   "prize": "유기농 백미 1kg+유기농 찰보리 500g (230명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.instagram.com/p/DhAIuaABpSx/",
+   "note": "@jamesgyeom 팔로우·좋아요 + 댓글 + 프로필 링크 소비자 설문조사(구글폼 6페이지) 제출",
+   "keys": [
+    "insta:DhAIuaABpSx",
+    "googleform:1FAIpQLSe3Fgs2if48_7-s_5-eyyC0pBAfEWrOfhwn06wM7THNB0HytA"
+   ],
+   "no": 688,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "[남원시] 올해의 나를 한 단어로 표현한다면 이벤트",
+   "prize": "네이버페이 포인트 2만원 모바일 쿠폰 (50명)",
+   "deadline": "2026-12-21",
+   "url": "https://form.naver.com/response/A6zVYfhNTMr",
+   "note": "남원시 공식 블로그 이웃추가 + 블로그 댓글('버팀') 작성 + 캡처 2장 첨부 제출",
+   "keys": [
+    "naverform:A6zVYfhNTMr"
+   ],
+   "no": 689,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "[청년미래센터] 브랜드(BI·캐릭터) 디자인 선호도 조사",
+   "prize": "커피 쿠폰 1만원 상당 500명·경품 최대 20만원 상당 3명",
+   "deadline": "2026-12-18",
+   "url": "https://form.naver.com/response/HGQqXKsPLip",
+   "note": "인스타 카드뉴스 QR 설문(네이버폼)에서 BI·캐릭터 B안 선택 7문항 제출",
+   "keys": [
+    "naverform:HGQqXKsPLip",
+    "insta:Dg_fEFuBGLP"
+   ],
+   "no": 690,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "[강원톡] 알고 싶은 강원특별자치도 정책 댓글 이벤트",
+   "prize": "강원더몰 2만원 상품권 40명·치킨 세트 20명·네이버페이 상품권 78명 (총 138명)",
+   "deadline": "2026-12-18",
+   "url": "https://www.instagram.com/p/DgozfQYJfuG/",
+   "note": "@jamesgyeom 팔로우·좋아요 + 정책 질문 댓글 + 팔로우·댓글 캡처 2장 제출",
+   "keys": [
+    "insta:DgozfQYJfuG",
+    "naverform:HwhoIpCVewi"
+   ],
+   "no": 691,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "2026 광진구시설관리공단 인스타그램 팔로우 이벤트",
+   "prize": "마샬 헤드셋·블루보틀 텀블러·네이버페이 3만원권·편의점 5천원권 (26명)",
+   "deadline": "2026-12-20",
+   "url": "https://form.naver.com/response/1clEHgZ6lg2",
+   "note": "@gwangjinfmc 팔로우 + 팔로잉 화면 캡처 첨부 제출",
+   "keys": [
+    "naverform:1clEHgZ6lg2"
+   ],
+   "no": 692,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[사람인] 2026 나의 하이라이트 댓글 이벤트",
+   "prize": "경품 최대 30만원 상당 (25명)",
+   "deadline": "2026-12-21",
+   "url": "https://www.instagram.com/p/DgZOls8IF2-/",
+   "note": "@jamesgyeom 팔로우·좋아요 + 올해의 하이라이트 댓글",
+   "keys": [
+    "insta:DgZOls8IF2-"
+   ],
+   "no": 693,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[리쥬란] 크리스마스 받고 싶은 선물 적고 호텔 케이크 타자 이벤트",
+   "prize": "호텔 케이크 등 최대 7만원 상당 (15명)",
+   "deadline": "2026-12-21",
+   "url": "https://www.instagram.com/p/Dg6-LNuK7Hl/",
+   "note": "@jamesgyeom 팔로우·좋아요 + 친구 태그 + 크리스마스 선물 댓글",
+   "keys": [
+    "insta:Dg6-LNuK7Hl"
+   ],
+   "no": 694,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[JB금융그룹] 동료에게 받고 싶은 상품권 댓글 이벤트",
+   "prize": "상품권 5만원 상당 (20명)",
+   "deadline": "2026-12-21",
+   "url": "https://www.instagram.com/p/Dg7FPnTQU1i/",
+   "note": "@jamesgyeom 좋아요 + 'D 신세계상품권' 이유 댓글(친구 태그)",
+   "keys": [
+    "insta:Dg7FPnTQU1i"
+   ],
+   "no": 695,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[대한민국 정부] 마약 예방 캠페인 퀴즈 이벤트",
+   "prize": "영양제 구독 금액권 3만원·도서교환권 1만원 (30명)",
+   "deadline": "2026-12-21",
+   "url": "https://www.instagram.com/p/Dg7R0UNBKxk/",
+   "note": "@jamesgyeom 좋아요 + 정답 1342 댓글",
+   "keys": [
+    "insta:Dg7R0UNBKxk"
+   ],
+   "no": 696,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[HS화성] 크리스마스 퀴즈 댓글 이벤트",
+   "prize": "쿠팡상품권 5만원 상당 (28명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.instagram.com/p/Dg9l6KeHwm3/",
+   "note": "@jamesgyeom 팔로우·좋아요 + 정답(1번 4·2번 1) 댓글(친구 태그)",
+   "keys": [
+    "insta:Dg9l6KeHwm3"
+   ],
+   "no": 697,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[토스] 올해의 나를 칭찬하고 배스킨라빈스 3만원 받자 이벤트",
+   "prize": "배스킨라빈스 3만원 (20명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.instagram.com/p/DhAO5DNn9By/",
+   "note": "@jamesgyeom 좋아요 + 자기 칭찬 댓글(친구 태그)",
+   "keys": [
+    "insta:DhAO5DNn9By"
+   ],
+   "no": 698,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램+구글폼",
+   "title": "[한국지역난방공사] 2026 결산 퀴즈 이벤트",
+   "prize": "신세계상품권 10만원 1명·투썸플레이스 케이크 24명",
+   "deadline": "2026-12-25",
+   "url": "https://www.instagram.com/p/Dg850LEj1e9/",
+   "note": "@jamesgyeom 팔로우·좋아요 + 퀴즈 정답(1-② 굳티튜드, 2-① 손꾸, 3-② 기후 시민증) 댓글 + 인증샷 2장 구글폼 제출",
+   "keys": [
+    "insta:Dg850LEj1e9",
+    "googleform:1FAIpQLSc7asQvzhjBb41nTLtPTaPd155TN7KJMKMCC3aTvaLMxh-uQA"
+   ],
+   "no": 699,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[강원이&특별이] 크리스마스 선물 이벤트",
+   "prize": "파리바게뜨 3만원 10명·메가커피 5천원 40명 (50명)",
+   "deadline": "2026-12-25",
+   "url": "https://www.instagram.com/p/Dg_XYDQI8g7/",
+   "note": "@jamesgyeom 팔로우·좋아요 + 친구 태그·크리스마스 인사 댓글",
+   "keys": [
+    "insta:Dg_XYDQI8g7"
+   ],
+   "no": 700,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[골든악기사] 산타가 골든악기사에 온다면 2",
+   "prize": "골든악기사 상품권 10만원권 2명·활털 교환권 6명·댐핏 5명·맙사송진 20명 (33명)",
+   "deadline": "2026-12-26",
+   "url": "https://www.instagram.com/p/Dg1mthbEgRL/",
+   "note": "@jamesgyeom 팔로우·좋아요 + '골든' 포함 댓글",
+   "keys": [
+    "insta:Dg1mthbEgRL"
+   ],
+   "no": 701,
    "appliedAt": "2026-12-17",
    "result": "대기",
    "announcedAt": ""
