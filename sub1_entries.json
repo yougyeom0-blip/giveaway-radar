@@ -6,8 +6,8 @@
  "summary": {
   "total": 761,
   "won": 0,
-  "lost": 0,
-  "wait": 761
+  "lost": 5,
+  "wait": 756
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -3281,8 +3281,8 @@
    "deadline": "2026-12-16",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q/viewform",
    "result": "대기",
-   "announcedAt": "2026-12-18",
-   "note": "3개 성과 선택 + 휴대폰번호 제출 완료",
+   "announcedAt": "2026-12-21",
+   "note": "3개 성과 선택 + 휴대폰번호 제출 완료 · 12/18 확인: 공고상 12/21 추첨·개별 발송(당첨자 명단 비공개)",
    "keys": [
     "title:2026년부산항10대성과온라인투표"
    ],
@@ -4489,7 +4489,7 @@
    "deadlineTime": "",
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ/viewform",
    "announcedAt": "2026-12-18",
-   "note": "만족도·SNS 채널 평가, 국민여행조사·외래관광객조사·관광산업조사는 '이용 경험 없음'으로 응답, 성명·연락처·동의 제출 확인",
+   "note": "만족도·SNS 채널 평가, 국민여행조사·외래관광객조사·관광산업조사는 '이용 경험 없음'으로 응답, 성명·연락처·동의 제출 확인 · 12/18 확인: 12/15 당첨자 발표 공지 게시(명단 비공개, 휴대폰 개별 발송)",
    "keys": [
     "gform:1FAIpQLSfWo_J3qiUvGFjuQ7urk0ihGiQthGg10hpxIby9WOUnA6UnUQ"
    ],
@@ -4876,11 +4876,11 @@
    "deadlineTime": "",
    "url": "https://www.instagram.com/p/Df0v_uGTuIC/",
    "announcedAt": "2026-12-18",
-   "note": "@kicj.kr 신규 팔로우 + 좋아요 + 댓글 게시 / 설문(surveys.kr)은 첫 화면에 'AI 등 자동화 도구 응답 금지' 명시되어 미참여(정책상 제외)",
+   "note": "@kicj.kr 신규 팔로우 + 좋아요 + 댓글 게시 / 설문(surveys.kr)은 첫 화면에 'AI 등 자동화 도구 응답 금지' 명시되어 미참여(정책상 제외) · 12/18 확인: 설문 미참여(AI 자동화 금지 문구)로 응모 불성립",
    "keys": [
     "insta:Df0v_uGTuIC"
    ],
-   "result": "대기"
+   "result": "미당첨"
   },
   {
    "no": 223,
@@ -5418,8 +5418,8 @@
    "deadlineTime": "",
    "url": "https://www.instagram.com/p/Dgra_rWP1Nf/",
    "announcedAt": "2026-12-16",
-   "result": "대기",
-   "note": "기존 팔로잉·좋아요 + '단양 도담삼봉' 댓글 게시 / 온라인 폼이 카카오채널(pf.kakao.com/_xoEiSG) 경유라 링크 미확보 → 폼 미제출(댓글 캡처 재촬영 필요)",
+   "result": "미당첨",
+   "note": "기존 팔로잉·좋아요 + '단양 도담삼봉' 댓글 게시 / 온라인 폼이 카카오채널(pf.kakao.com/_xoEiSG) 경유라 링크 미확보 → 폼 미제출(댓글 캡처 재촬영 필요) · 12/18 확인: 온라인 폼 미제출로 응모 불성립",
    "keys": [
     "insta:Dgra_rWP1Nf"
    ]
@@ -9069,9 +9069,9 @@
    "deadline": "2026-12-15",
    "deadlineTime": "",
    "url": "https://www.instagram.com/p/DgtWWJOEtar/",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-17",
-   "note": "@seoul_library 팔로우+좋아요+\"참여완료\" 댓글 게시. 프로필 링크의 모아폼 설문은 봇 차단(Cloudflare Turnstile)으로 미제출 — 폰에서 1분 설문 필요",
+   "note": "@seoul_library 팔로우+좋아요+\"참여완료\" 댓글 게시. 프로필 링크의 모아폼 설문은 봇 차단(Cloudflare Turnstile)으로 미제출 — 폰에서 1분 설문 필요 · 12/18 08시 확인: 설문 미제출(Turnstile 차단)로 응모 불성립, 서울도서관 DM 없음",
    "keys": [
     "insta:DgtWWJOEtar",
     "title:서울도서관 SNS 만족도 설문조사"
@@ -9744,12 +9744,12 @@
    "deadlineTime": "",
    "url": "https://www.instagram.com/p/DgeNX7DE8xb/",
    "announcedAt": "2026-12-17",
-   "note": "@jamesgyeom 팔로우·좋아요·댓글. 1번 메인트리 선택 이유 댓글 작성.",
+   "note": "@jamesgyeom 팔로우·좋아요·댓글. 1번 메인트리 선택 이유 댓글 작성. · 12/18 08시 확인: 인스타 @bsjunggu 당첨자 발표 게시물 명단에 jamesgyeom 없음(미당첨 확정) → 팔로우 취소 완료",
    "keys": [
     "insta:DgeNX7DE8xb"
    ],
    "appliedAt": "2026-12-15",
-   "result": "대기",
+   "result": "미당첨",
    "no": 513
   },
   {
@@ -9793,12 +9793,12 @@
    "deadlineTime": "",
    "url": "https://www.instagram.com/p/DgtQC4cBfg3",
    "announcedAt": "2026-12-16",
-   "note": "팔로우·좋아요·댓글만 완료. 스티비 구독폼(331543)은 reCAPTCHA '로봇이 아닙니다' 차단으로 구독 미완.",
+   "note": "팔로우·좋아요·댓글만 완료. 스티비 구독폼(331543)은 reCAPTCHA '로봇이 아닙니다' 차단으로 구독 미완. · 12/18 확인: 뉴스레터 구독폼 미완(reCAPTCHA)으로 응모 불성립",
    "keys": [
     "insta:DgtQC4cBfg3"
    ],
    "appliedAt": "2026-12-15",
-   "result": "대기",
+   "result": "미당첨",
    "no": 516
   },
   {
