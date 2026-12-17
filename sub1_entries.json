@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T09:20:00+09:00",
+ "generatedAt": "2026-12-17T09:26:13+09:00",
  "today": "2026-12-17",
  "source": "서브폰 1 장부 441",
- "count": 623,
+ "count": 632,
  "summary": {
-  "total": 623,
+  "total": 632,
   "won": 0,
   "lost": 0,
-  "wait": 623
+  "wait": 632
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1024,7 +1024,16 @@
   "dinnerqueen:1700707": 620,
   "dinnerqueen:1700553": 621,
   "dinnerqueen:1688375": 622,
-  "dinnerqueen:1700537": 623
+  "dinnerqueen:1700537": 623,
+  "naverform:4cZ5ybWvvti": 624,
+  "naverform:7Kq4ofK0DdA": 625,
+  "naverform:CPmFNbo2OyF": 626,
+  "dinnerqueen:1700199": 627,
+  "dinnerqueen:1705506": 628,
+  "dinnerqueen:1700549": 629,
+  "dinnerqueen:1705409": 630,
+  "dinnerqueen:1705426": 631,
+  "insta:DgwejCVAJVB": 632
  },
  "entries": [
   {
@@ -11382,6 +11391,150 @@
     "dinnerqueen:1700537"
    ],
    "no": 623
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "네이버폼",
+   "title": "내게 딱 맞는 김치톡톡 고객 선호도 설문조사",
+   "prize": "배달의민족 상품권 5,000원권 · 100명",
+   "deadline": "2026-12-17",
+   "deadlineTime": "23:30",
+   "url": "https://form.naver.com/response/4cZ5ybWvvti",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼 비로그인 제출 완료('답변이 제출되었습니다') · 김치냉장고 구매 고객 선호도 설문 9문항",
+   "keys": [
+    "naverform:4cZ5ybWvvti"
+   ],
+   "no": 624
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "네이버폼",
+   "title": "건강ON안양 챌린지 4탄 건강 연말정산 이벤트",
+   "prize": "모바일 편의점 상품권 5,000원 (300명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/7Kq4ofK0DdA",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼 4단계 9문항 제출 완료 · 거주지 '타시 거주(안양지역 활동자)' 선택 · ※채널 '친구 추가자' 한정 추첨(카카오 친구추가 미완)",
+   "keys": [
+    "naverform:7Kq4ofK0DdA"
+   ],
+   "no": 625
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "네이버폼",
+   "title": "2026 의정부시 유튜브 채널 만족도 조사",
+   "prize": "의돌이 · 랑이 텀블러 세트 · 50명",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/CPmFNbo2OyF",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼 설문 13문항 제출 완료 · 유튜브 계정란 '허니팁(@허니팁들)' 기재 · 첫 제출 네트워크 오류 후 재제출 완료",
+   "keys": [
+    "naverform:CPmFNbo2OyF"
+   ],
+   "no": 626
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "디너의여왕 체험단",
+   "title": "[디앤피스피리츠] 파쏘아 리큐르&볼스 리치 리큐르 56차",
+   "prize": "파쏘아 패션프루트 리큐르 700ml 1병 + 볼스 리치 리큐르 700ml 1병 (신제품) · 20명",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1700199",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "12.17 신청(rel=success, 220/20명) · 배송형 · 블로그(wkdghals2)로 신청 · 19세 이상 · 리뷰 2026-12-24~2027-01-07 · 영상 1개·사진 15장↑",
+   "keys": [
+    "dinnerqueen:1700199"
+   ],
+   "no": 627
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "디너의여왕 체험단",
+   "title": "[시골손맛]쑥인절미 0차",
+   "prize": "쑥인절미 1.3kg 16개 30,000원 (10명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1705506",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "12.17 신청(rel=success) · 배송형 · 블로그(wkdghals2)로 신청 · 25,000원 초과(30,000원)",
+   "keys": [
+    "dinnerqueen:1705506"
+   ],
+   "no": 628
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "디너의여왕 체험단",
+   "title": "[별별식탁] 원주토토미 닭강정 7차",
+   "prize": "반반 또는 불닭 닭강정 중 택 1 대 800g (26,000원 상당) · 10명",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1700549",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "12.17 신청(rel=success) · 배송형 · 블로그(wkdghals2)로 신청 · 반반 선택 · 25,000원 초과(26,000원)",
+   "keys": [
+    "dinnerqueen:1700549"
+   ],
+   "no": 629
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "디너의여왕 체험단",
+   "title": "[닥터아람몰] 제주 말연골 콘드로이친1200 2차",
+   "prize": "제주 말연골 콘드로이친 1200 60정 1개 (38,900원 상당) · 10명",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1705409",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "12.17 신청(rel=success) · 배송형 · 블로그(wkdghals2)로 신청 · 25,000원 초과(38,900원)",
+   "keys": [
+    "dinnerqueen:1705409"
+   ],
+   "no": 630
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "디너의여왕 체험단",
+   "title": "[마시즘] 붐샷 에너지 부스터 0차",
+   "prize": "붐샷 에너지 부스터 90ml X 30팩 (10명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1705426",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "12.17 신청(rel=success) · 배송형 · 블로그(wkdghals2)로 신청 · 30팩 구성(25,000원 초과 추정)",
+   "keys": [
+    "dinnerqueen:1705426"
+   ],
+   "no": 631
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "인스타그램",
+   "title": "골목골목 초성퀴즈 이벤트(행정안전부)",
+   "prize": "디지털 상품권 10,000원권 (30명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "23:59",
+   "url": "https://www.instagram.com/p/DgwejCVAJVB",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "@jamesgyeom 좋아요+정답 댓글 게시('지역사랑 상품권') · @withyou3542 팔로우 상태 · 발표 12.18",
+   "keys": [
+    "insta:DgwejCVAJVB"
+   ],
+   "no": 632
   }
  ]
 }
