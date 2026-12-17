@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T17:20:00+09:00",
+ "generatedAt": "2026-12-17T18:05:00+09:00",
  "today": "2026-12-17",
  "source": "서브폰 1 장부 441",
- "count": 643,
+ "count": 644,
  "summary": {
-  "total": 643,
+  "total": 644,
   "won": 0,
   "lost": 0,
-  "wait": 643
+  "wait": 644
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -11724,6 +11724,23 @@
    "no": 643,
    "appliedAt": "2026-12-17",
    "result": "대기"
+  },
+  {
+   "platform": "인스타그램",
+   "title": "대한민국 정부 인스타그램 20만 팔로워 감사 댓글 이벤트",
+   "prize": "디지털 온누리상품권 5,000원 (200명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dg9o7qDh1f-/",
+   "announcedAt": "2026-12-31",
+   "note": "@jamesgyeom 팔로우 유지 + 좋아요 + 일상에 도움된 경험 댓글 등록(게시 확인)",
+   "keys": [
+    "ig:Dg9o7qDh1f-",
+    "url:instagram.com/p/Dg9o7qDh1f-"
+   ],
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "no": 644
   }
  ]
 }
