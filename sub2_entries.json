@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T17:45:00+09:00",
- "today": "2026-12-17",
- "source": "서브폰 2 장부",
- "count": 930,
+ "generatedAt": "2026-12-18T08:40:00+09:00",
+ "today": "2026-12-18",
+ "source": "서브폰 2 장부 941",
+ "count": 941,
  "summary": {
-  "total": 915,
+  "total": 926,
   "won": 1,
   "lost": 2,
-  "wait": 899,
+  "wait": 910,
   "withAnnounce": 548,
   "announcePassed": 0
  },
@@ -2114,7 +2114,29 @@
   "url:instagram.com/p/dgyfxqvvbkd": 901,
   "insta:DgzT5kduuju": 902,
   "insta:DgzT5rXEpHY": 902,
-  "url:instagram.com/reel/dgzt5kduuju": 902
+  "url:instagram.com/reel/dgzt5kduuju": 902,
+  "url:https://www.youtube.com/post/Ugkx8KK0TiYmdjZ5pHr3PHP_OfK3cKf69kBg": 931,
+  "title:울산시청TV 구독 이벤트 - 꽁꽁 얼어붙은 5만 격파 달려라 스노우볼": 931,
+  "url:https://www.youtube.com/watch?v=d1yPGuxlvjg": 932,
+  "title:마사회TV 〈우리끼리 얘긴데 2화〉 감상평 이벤트": 932,
+  "url:https://www.youtube.com/watch?v=cEgjHEyFOOY": 933,
+  "title:부탁캐요 EP.03 댓글 이벤트": 933,
+  "url:https://www.youtube.com/watch?v=zkE5DiLDypo": 934,
+  "title:교보증권 머니텐 Money10 연준 기준금리 편 댓글 이벤트": 934,
+  "url:https://www.youtube.com/watch?v=m1dpKYlXW3Y": 935,
+  "title:자담치킨 치중진담 EP.02 댓글 이벤트": 935,
+  "url:https://www.youtube.com/watch?v=nNcnKhHTmnQ": 936,
+  "title:우의미 연말 북큐레이션 구독자 선물 이벤트": 936,
+  "url:https://www.instagram.com/p/Dg8NGrQyjP5/": 937,
+  "title:erezodo 겨울 커피 이벤트(좋아하는 커피 메뉴 댓글)": 937,
+  "url:https://www.instagram.com/p/DhASXYJE_O7/": 938,
+  "title:전주대학교 2026 콘텐츠 어워즈 댓글 이벤트": 938,
+  "url:https://www.instagram.com/p/Dg6RYBanwfP/": 939,
+  "title:닥터클라우더 크리스마스 시크릿 BOX 이벤트": 939,
+  "url:https://www.instagram.com/p/Dg85U-oku2-/": 940,
+  "title:요기요 연말 댓글 이벤트": 940,
+  "url:https://www.instagram.com/p/Dg6V1WHz0j-/": 941,
+  "title:청룡어워즈 〈고딩형사〉 무대인사 시사회 초대 이벤트": 941
  },
  "entries": [
   {
@@ -18255,6 +18277,193 @@
    "keys": [
     "url:https://www.instagram.com/p/DgzO-caj1kg/",
     "title:서울문화재단 경품 이벤트 (올해의 저장각 콘텐츠 투표)"
+   ]
+  },
+  {
+   "no": 931,
+   "appliedAt": "2026-12-18",
+   "title": "울산시청TV 구독 이벤트 - 꽁꽁 얼어붙은 5만 격파 달려라 스노우볼",
+   "prize": "교촌 허니한마리+콜라 20명·배스킨라빈스 파인트 60명·투썸 아메리카노 등",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/post/Ugkx8KK0TiYmdjZ5pHr3PHP_OfK3cKf69kBg",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "커뮤니티 게시물 좋아요·구독 상태에서 댓글 게시(@gamethreesang 0초 전 확인), eventworld 게임 링크는 별도 응모",
+   "keys": [
+    "url:https://www.youtube.com/post/Ugkx8KK0TiYmdjZ5pHr3PHP_OfK3cKf69kBg",
+    "title:울산시청TV 구독 이벤트 - 꽁꽁 얼어붙은 5만 격파 달려라 스노우볼"
+   ]
+  },
+  {
+   "no": 932,
+   "appliedAt": "2026-12-18",
+   "title": "마사회TV 〈우리끼리 얘긴데 2화〉 감상평 이벤트",
+   "prize": "투썸플레이스 아메리카노 20명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=d1yPGuxlvjg",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독·좋아요 후 감상평 댓글 게시(@gamethreesang 0초 전 확인)",
+   "keys": [
+    "url:https://www.youtube.com/watch?v=d1yPGuxlvjg",
+    "title:마사회TV 〈우리끼리 얘긴데 2화〉 감상평 이벤트"
+   ]
+  },
+  {
+   "no": 933,
+   "appliedAt": "2026-12-18",
+   "title": "부탁캐요 EP.03 댓글 이벤트",
+   "prize": "롯데백화점 모바일상품권 1만원 10명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=cEgjHEyFOOY",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독·좋아요 완료 댓글 게시(@gamethreesang 확인)",
+   "keys": [
+    "url:https://www.youtube.com/watch?v=cEgjHEyFOOY",
+    "title:부탁캐요 EP.03 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 934,
+   "appliedAt": "2026-12-18",
+   "title": "교보증권 머니텐 Money10 연준 기준금리 편 댓글 이벤트",
+   "prize": "도서 『재무제표 핵심 투자수업』 5명",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=zkE5DiLDypo",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독·좋아요 후 응원 댓글 게시(@gamethreesang 확인)",
+   "keys": [
+    "url:https://www.youtube.com/watch?v=zkE5DiLDypo",
+    "title:교보증권 머니텐 Money10 연준 기준금리 편 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 935,
+   "appliedAt": "2026-12-18",
+   "title": "자담치킨 치중진담 EP.02 댓글 이벤트",
+   "prize": "자담치킨 주문앱 2만원 쿠폰 3명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=m1dpKYlXW3Y",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "좋아요·댓글 게시(@gamethreesang 확인)",
+   "keys": [
+    "url:https://www.youtube.com/watch?v=m1dpKYlXW3Y",
+    "title:자담치킨 치중진담 EP.02 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 936,
+   "appliedAt": "2026-12-18",
+   "title": "우의미 연말 북큐레이션 구독자 선물 이벤트",
+   "prize": "캐시미어 머플러 3개·캐시미어 비니 3개(6명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=nNcnKhHTmnQ",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "댓글 게시(@gamethreesang 0초 전 확인)",
+   "keys": [
+    "url:https://www.youtube.com/watch?v=nNcnKhHTmnQ",
+    "title:우의미 연말 북큐레이션 구독자 선물 이벤트"
+   ]
+  },
+  {
+   "no": 937,
+   "appliedAt": "2026-12-18",
+   "title": "erezodo 겨울 커피 이벤트(좋아하는 커피 메뉴 댓글)",
+   "prize": "커피 5명",
+   "deadline": "",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg8NGrQyjP5/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우·좋아요 후 커피 취향 댓글(@bigcutyj 확인, 댓글 140→141)",
+   "keys": [
+    "url:https://www.instagram.com/p/Dg8NGrQyjP5/",
+    "title:erezodo 겨울 커피 이벤트(좋아하는 커피 메뉴 댓글)"
+   ]
+  },
+  {
+   "no": 938,
+   "appliedAt": "2026-12-18",
+   "title": "전주대학교 2026 콘텐츠 어워즈 댓글 이벤트",
+   "prize": "배민 5만원·교촌 허니콤보·배라 파인트·스타벅스 등 204명",
+   "deadline": "2026-12-29",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DhASXYJE_O7/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@jjuniv 팔로우·좋아요 후 감상 댓글(@bigcutyj 확인)",
+   "keys": [
+    "url:https://www.instagram.com/p/DhASXYJE_O7/",
+    "title:전주대학교 2026 콘텐츠 어워즈 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 939,
+   "appliedAt": "2026-12-18",
+   "title": "닥터클라우더 크리스마스 시크릿 BOX 이벤트",
+   "prize": "할인쿠폰 또는 사료 본품 2개 50명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg6RYBanwfP/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우·좋아요 후 3번 상자 댓글(@bigcutyj 확인)",
+   "keys": [
+    "url:https://www.instagram.com/p/Dg6RYBanwfP/",
+    "title:닥터클라우더 크리스마스 시크릿 BOX 이벤트"
+   ]
+  },
+  {
+   "no": 940,
+   "appliedAt": "2026-12-18",
+   "title": "요기요 연말 댓글 이벤트",
+   "prize": "요기요 포인트 5,000P 20명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg85U-oku2-/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "올해 요기요 기억 댓글 게시(@bigcutyj 확인)",
+   "keys": [
+    "url:https://www.instagram.com/p/Dg85U-oku2-/",
+    "title:요기요 연말 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 941,
+   "appliedAt": "2026-12-18",
+   "title": "청룡어워즈 〈고딩형사〉 무대인사 시사회 초대 이벤트",
+   "prize": "시사회 초대권 1인 2매 30명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg6V1WHz0j-/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@bluedragonawards 팔로우·좋아요 후 기대평 댓글(@bigcutyj 3초 전 확인)",
+   "keys": [
+    "url:https://www.instagram.com/p/Dg6V1WHz0j-/",
+    "title:청룡어워즈 〈고딩형사〉 무대인사 시사회 초대 이벤트"
    ]
   }
  ]
