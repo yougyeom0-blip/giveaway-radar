@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T16:47:03+09:00",
+ "generatedAt": "2026-12-17T16:48:41+09:00",
  "today": "2026-12-17",
  "source": "서브폰 1 장부 441",
- "count": 660,
+ "count": 661,
  "summary": {
-  "total": 660,
+  "total": 661,
   "won": 0,
   "lost": 0,
-  "wait": 660
+  "wait": 661
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1065,7 +1065,9 @@
   "url:youtube.com/watch?v=RJjeKIIDp7w": 659,
   "naverform:8j7Ga4N2XDa": 660,
   "yt:ZrdZn-59Bwg": 660,
-  "url:youtube.com/watch?v=ZrdZn-59Bwg": 660
+  "url:youtube.com/watch?v=ZrdZn-59Bwg": 660,
+  "yt:auYjzOKlK0k": 661,
+  "url:youtube.com/watch?v=auYjzOKlK0k": 661
  },
  "entries": [
   {
@@ -12037,6 +12039,23 @@
     "url:youtube.com/watch?v=ZrdZn-59Bwg"
    ],
    "no": 660,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[국가아동권리보장원] 사연잇는사이 EP1 | 자립준비청년의 진짜 자립 응원 댓글 이벤트",
+   "prize": "올리브영 1만원권(20명) · 네이버페이 3천원(100명)",
+   "deadline": "2026-12-30",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=auYjzOKlK0k",
+   "announcedAt": "2027-01-06",
+   "note": "허니팁 구독·좋아요 + 응원 댓글 등록 (폼 없음)",
+   "keys": [
+    "yt:auYjzOKlK0k",
+    "url:youtube.com/watch?v=auYjzOKlK0k"
+   ],
+   "no": 661,
    "appliedAt": "2026-12-17",
    "result": "대기"
   }
