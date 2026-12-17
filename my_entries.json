@@ -1,19 +1,31 @@
 {
- "generatedAt": "2026-12-17T09:11:01+09:00",
+ "generatedAt": "2026-12-17T10:00:43+09:00",
  "today": "2026-12-17",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 824,
+ "count": 830,
  "summary": {
-  "total": 824,
+  "total": 830,
   "won": 3,
   "lost": 27,
-  "wait": 794,
-  "withAnnounce": 288,
+  "wait": 800,
+  "withAnnounce": 289,
   "announcePassed": 67
  },
  "byKey": {
+  "yt:-pspj6odnqe": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "1faipqlsc0afvt0ycdaott5gqtsg08rv0-ms-_ektefzdrlar_kyawjw": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
+  "title:고소영김치토렴국편몬트리올스테이크시즈닝구독자이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-18"
+  },
   "yt:d1ypguxlvjg": {
    "result": "대기",
    "announcedAt": "2026-12-22"
@@ -2953,17 +2965,112 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
-  },
-  "yt:4rfakzqzyqny": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:올구례최고의영상여러분이뽑아주세요": {
-   "result": "대기",
-   "announcedAt": ""
   }
  },
  "entries": [
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "유튜브",
+   "title": "청주시의회 댓글 이벤트 나만 알고 싶은 청주 찐 맛집 당신의 원픽은",
+   "prize": "SPC 통합 모바일상품권 1만원권 (50명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=OrNwWzdOqug",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독(기존)·좋아요+원픽 댓글 등록 완료",
+   "keys": [
+    "yt:ornwwzdoqug",
+    "title:청주시의회댓글이벤트나만알고싶은청주찐맛집당신의원픽은"
+   ],
+   "no": 847
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "구글폼",
+   "title": "대한어머니회중앙회 계란 공급·안전관리·가격 인식조사 설문 이벤트",
+   "prize": "3,000원 기프티콘 (선착순 800명·추첨 200명)",
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "url": "https://forms.gle/qfMacQre4qAkziS49",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "6페이지 32문항 설문 제출 완료",
+   "keys": [
+    "1faipqlsflt9b2tdy_djk0quqziw4r7yqpcezknzv6sgl6fqlwhj8kqw",
+    "title:대한어머니회중앙회계란공급안전관리가격인식조사"
+   ],
+   "no": 846
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "구글폼",
+   "title": "영상물등급위원회 우리 가족 미디어 서약 캠페인 설문조사 이벤트",
+   "prize": "네이버페이 포인트 1만원권 (206명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://forms.gle/tWYakqCELAPmEnxn7",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "7페이지 설문(30대·남성) 제출 완료 · 당첨 개별 안내",
+   "keys": [
+    "1faipqlscenr5a2k11bbpc6iqs9oufgimxgrkosxcum49gj2adosodug",
+    "title:영상물등급위원회우리가족미디어서약캠페인설문조사이벤트"
+   ],
+   "no": 845
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "유튜브",
+   "title": "곱창고 초성 퀴즈 이벤트",
+   "prize": "한우곱창 (3명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=KfzY5C6LyXk",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독(기존)·좋아요+정답 마켓스페이스 댓글 등록 · 인스타그램 팔로우 조건은 계정 핸들 미확인으로 미이행",
+   "keys": [
+    "yt:kfzy5c6lyxk",
+    "title:곱창고초성퀴즈이벤트"
+   ],
+   "no": 844
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "유튜브",
+   "title": "생생병원 크리스마스 댓글 이벤트",
+   "prize": "파리바게트 케이크 (5명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=kI56GrzjUAA",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독(기존)·좋아요+영상 주제 제안 댓글 등록 완료",
+   "keys": [
+    "yt:ki56grzjuaa",
+    "title:생생병원크리스마스댓글이벤트"
+   ],
+   "no": 843
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "유튜브+구글폼",
+   "title": "[고소영] 김치토렴국 편 몬트리올 스테이크 시즈닝 구독자 이벤트",
+   "prize": "몬트리올 스테이크 시즈닝 (30명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=-pspJ6oDnqE",
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "note": "구독·좋아요+감상평 댓글+구글폼(구독 인증샷) 제출 완료 · 발표 12/18 개별 안내",
+   "keys": [
+    "yt:-pspj6odnqe",
+    "1faipqlsc0afvt0ycdaott5gqtsg08rv0-ms-_ektefzdrlar_kyawjw",
+    "title:고소영김치토렴국편몬트리올스테이크시즈닝구독자이벤트"
+   ],
+   "no": 842
+  },
   {
    "no": 841,
    "appliedAt": "2026-12-17",
