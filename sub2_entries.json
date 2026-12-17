@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-18T08:40:00+09:00",
+ "generatedAt": "2026-12-18T09:00:00+09:00",
  "today": "2026-12-18",
- "source": "서브폰 2 장부 941",
- "count": 941,
+ "source": "서브폰 2 장부 942",
+ "count": 942,
  "summary": {
-  "total": 926,
+  "total": 927,
   "won": 1,
   "lost": 2,
-  "wait": 910,
+  "wait": 911,
   "withAnnounce": 548,
   "announcePassed": 0
  },
@@ -2136,7 +2136,9 @@
   "url:https://www.instagram.com/p/Dg85U-oku2-/": 940,
   "title:요기요 연말 댓글 이벤트": 940,
   "url:https://www.instagram.com/p/Dg6V1WHz0j-/": 941,
-  "title:청룡어워즈 〈고딩형사〉 무대인사 시사회 초대 이벤트": 941
+  "title:청룡어워즈 〈고딩형사〉 무대인사 시사회 초대 이벤트": 941,
+  "url:https://www.instagram.com/p/DgoZN7KO2P4/": 942,
+  "title:라사본느리드니옹 ÉCLAT HOLIDAY GIVE AWAY": 942
  },
  "entries": [
   {
@@ -18306,7 +18308,7 @@
    "platform": "유튜브",
    "url": "https://www.youtube.com/watch?v=d1yPGuxlvjg",
    "result": "대기",
-   "announcedAt": "",
+   "announcedAt": "2026-12-22",
    "note": "구독·좋아요 후 감상평 댓글 게시(@gamethreesang 0초 전 확인)",
    "keys": [
     "url:https://www.youtube.com/watch?v=d1yPGuxlvjg",
@@ -18425,7 +18427,7 @@
    "platform": "인스타그램",
    "url": "https://www.instagram.com/p/Dg6RYBanwfP/",
    "result": "대기",
-   "announcedAt": "",
+   "announcedAt": "2026-12-21",
    "note": "팔로우·좋아요 후 3번 상자 댓글(@bigcutyj 확인)",
    "keys": [
     "url:https://www.instagram.com/p/Dg6RYBanwfP/",
@@ -18442,7 +18444,7 @@
    "platform": "인스타그램",
    "url": "https://www.instagram.com/p/Dg85U-oku2-/",
    "result": "대기",
-   "announcedAt": "",
+   "announcedAt": "2026-12-21",
    "note": "올해 요기요 기억 댓글 게시(@bigcutyj 확인)",
    "keys": [
     "url:https://www.instagram.com/p/Dg85U-oku2-/",
@@ -18459,11 +18461,28 @@
    "platform": "인스타그램",
    "url": "https://www.instagram.com/p/Dg6V1WHz0j-/",
    "result": "대기",
-   "announcedAt": "",
+   "announcedAt": "2026-12-21",
    "note": "@bluedragonawards 팔로우·좋아요 후 기대평 댓글(@bigcutyj 3초 전 확인)",
    "keys": [
     "url:https://www.instagram.com/p/Dg6V1WHz0j-/",
     "title:청룡어워즈 〈고딩형사〉 무대인사 시사회 초대 이벤트"
+   ]
+  },
+  {
+   "no": 942,
+   "appliedAt": "2026-12-18",
+   "title": "라사본느리드니옹 ÉCLAT HOLIDAY GIVE AWAY",
+   "prize": "에끌라 기프트 세트 20명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgoZN7KO2P4/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "팔로우·좋아요 후 5SET 선택 + 친구 태그 댓글(태그 필수 요건이라 @thehappier5 1명 태그, 댓글 651→652 확인)",
+   "keys": [
+    "url:https://www.instagram.com/p/DgoZN7KO2P4/",
+    "title:라사본느리드니옹 ÉCLAT HOLIDAY GIVE AWAY"
    ]
   }
  ]
