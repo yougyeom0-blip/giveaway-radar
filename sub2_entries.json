@@ -17979,7 +17979,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdC2MxpVigjskfRGYDJH-iuMQombZXOLEFo3luyyHajUh0K5Q/viewform",
    "result": "대기",
    "announcedAt": "",
-   "note": "퀴즈·의견 문항 응답 후 성명·연락처 입력, '응답이 기록되었습니다' 확인",
+   "note": "퀴즈·의견 응답 후 성명·연락처 입력, '응답이 기록되었습니다' 확인 — 단 #684와 같은 폼(교통안전공단 주행거리통계 설문)의 재제출이라 신규 응모로 보지 말 것(폼이 중복 응답 허용)",
    "keys": [
     "url:https://docs.google.com/forms/d/e/1FAIpQLSdC2MxpVigjskfRGYDJH-iuMQombZXOLEFo3luyyHajUh0K5Q/viewform",
     "title:자동차 주행거리 통계에 이런 항목이 생겼으면! 이벤트"
