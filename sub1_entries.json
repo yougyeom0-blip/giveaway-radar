@@ -2,12 +2,12 @@
  "generatedAt": "2026-12-17T20:30:00+09:00",
  "today": "2026-12-17",
  "source": "서브폰 1 장부 732",
- "count": 732,
+ "count": 742,
  "summary": {
-  "total": 732,
+  "total": 742,
   "won": 0,
   "lost": 0,
-  "wait": 732
+  "wait": 742
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1180,7 +1180,20 @@
   "insta:DhAIPLWkzs9": 731,
   "naverform:A8HJemhHZ8B": 731,
   "insta:Dg9IWsjxKU6": 732,
-  "naverform:7o1DYzeorf9": 732
+  "naverform:7o1DYzeorf9": 732,
+  "insta:Dgzje9tE0wu": 733,
+  "insta:DhB9_ZfCtcV": 734,
+  "insta:Dgyetwyx1SE": 735,
+  "insta:Dgyf5kOI9_E": 736,
+  "insta:Dgwa7Cxkijf": 737,
+  "yt:W1q_49j9lXc": 738,
+  "gform:1FAIpQLScGfqzPQ8xwfxJVh8WHMbpwEp-w6HVvPd499t38pf16RKlmow": 738,
+  "gform:1FAIpQLSebkfHZ0LBfUFfdbgPGJCgOKxMQyjkelrEjsurqVpAWXiHe9Q": 739,
+  "insta:DgoyXgINm5_": 740,
+  "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg": 740,
+  "insta:DgzVJJ0RU96": 741,
+  "naverform:5Io64kjBrTr": 742,
+  "insta:changwontour": 742
  },
  "entries": [
   {
@@ -13301,6 +13314,159 @@
    "result": "대기",
    "announcedAt": "2026-12-23",
    "no": 732,
+   "appliedAt": "2026-12-17"
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[LG유플러스] Simple.Lab 일상 혜택 댓글 이벤트",
+   "prize": "예스24 크레마 팔레트(2명)·리드볼트 오딧 플립 캐리어(2명)·네이버페이 1만원권(50명)",
+   "deadline": "2026-12-17",
+   "url": "https://www.instagram.com/p/Dgzje9tE0wu/",
+   "note": "팔로우 유지 + 좋아요 + 2번(매일 즐기는 데일리 혜택) 선택 이유 댓글(친구 태그) 등록",
+   "keys": [
+    "insta:Dgzje9tE0wu"
+   ],
+   "result": "대기",
+   "announcedAt": "",
+   "no": 733,
+   "appliedAt": "2026-12-17"
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[KT] 이음큐브 출시 기념 질문 댓글 이벤트",
+   "prize": "네이버페이 5만원(5명)·투썸 5천원(50명) 추정",
+   "deadline": "2026-12-27",
+   "url": "https://www.instagram.com/kt.corp/reel/DhB9_ZfCtcV/",
+   "note": "팔로우 유지 + 좋아요 + 이음큐브에게 묻고 싶은 질문 댓글 등록",
+   "keys": [
+    "insta:DhB9_ZfCtcV"
+   ],
+   "result": "대기",
+   "announcedAt": "",
+   "no": 734,
+   "appliedAt": "2026-12-17"
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[내츄럴플러스·굿앤키즈] 산타할아버지에게 소원을 빌면",
+   "prize": "배민 5만원권(3)·굽네 세트(3)·배라 패밀리(1)·네이버페이 1천원(10)·레몬생강즙(5)",
+   "deadline": "2026-12-17",
+   "url": "https://www.instagram.com/p/Dgyetwyx1SE/",
+   "note": "좋아요 + 크리스마스 소원 댓글(친구 태그) 등록. 두 계정 팔로우 상태는 미확인",
+   "keys": [
+    "insta:Dgyetwyx1SE"
+   ],
+   "result": "대기",
+   "announcedAt": "",
+   "no": 735,
+   "appliedAt": "2026-12-17"
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[유니클로] HOLIDAY WEEK 선물 준비 이벤트",
+   "prize": "유니클로 모바일 상품권 3만원권 (10명)",
+   "deadline": "2026-12-17",
+   "url": "https://www.instagram.com/p/Dgyf5kOI9_E/",
+   "note": "좋아요 + 선물 계획·특별가 기간 언급 댓글(친구 태그) 등록",
+   "keys": [
+    "insta:Dgyf5kOI9_E"
+   ],
+   "result": "대기",
+   "announcedAt": "",
+   "no": 736,
+   "appliedAt": "2026-12-17"
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[솔브] 30주년 숨은 숫자 30 찾기 이벤트",
+   "prize": "올리브영 1만원권 (20명)",
+   "deadline": "2026-12-17",
+   "url": "https://www.instagram.com/p/Dgwa7Cxkijf/",
+   "note": "팔로우 유지 + 좋아요 + 정답 '7개'+축하 댓글 등록",
+   "keys": [
+    "insta:Dgwa7Cxkijf"
+   ],
+   "result": "대기",
+   "announcedAt": "",
+   "no": 737,
+   "appliedAt": "2026-12-17"
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[중앙사회서비스원] 걸어서 돌봄속으로 Ep.4 전북 완주편 퀴즈",
+   "prize": "투썸 떠먹는 스트로베리 초콜릿 생크림+아메리카노 (20명)",
+   "deadline": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=W1q_49j9lXc",
+   "note": "허니팁으로 채널 구독(캡처)·영상 좋아요·감상평 댓글 → 구글폼 정답 ①먹거리 돌봄 + 구독 인증샷 + 만족도 5문항 제출 완료",
+   "keys": [
+    "yt:W1q_49j9lXc",
+    "gform:1FAIpQLScGfqzPQ8xwfxJVh8WHMbpwEp-w6HVvPd499t38pf16RKlmow"
+   ],
+   "result": "대기",
+   "announcedAt": "",
+   "no": 738,
+   "appliedAt": "2026-12-17"
+  },
+  {
+   "platform": "구글폼",
+   "title": "[한국광해광업공단 KOMIR] 도전! 광업 골든벨",
+   "prize": "1만원 커피쿠폰 (다득점자 중 25명)",
+   "deadline": "2026-12-18",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSebkfHZ0LBfUFfdbgPGJCgOKxMQyjkelrEjsurqVpAWXiHe9Q/viewform",
+   "note": "5문항 정답 제출(광물자원 O·모두 금속광물 X·석회석·핵심광물·광업법). 이름·연락처·동의 포함 제출 완료",
+   "keys": [
+    "gform:1FAIpQLSebkfHZ0LBfUFfdbgPGJCgOKxMQyjkelrEjsurqVpAWXiHe9Q"
+   ],
+   "result": "대기",
+   "announcedAt": "",
+   "no": 739,
+   "appliedAt": "2026-12-17"
+  },
+  {
+   "platform": "인스타그램+유튜브+구글폼",
+   "title": "[제주시] 공식 SNS 채널 구독하고 쿠팡이츠 받자",
+   "prize": "쿠팡이츠 3만원 모바일 상품권 (50명)",
+   "deadline": "2026-12-17",
+   "url": "https://www.instagram.com/p/DgoyXgINm5_/",
+   "note": "인스타 @wowjejusi 팔로우(캡처) + 유튜브 제주시 채널 허니팁 구독(캡처) → 구글폼에 아이디·유튜브 닉네임·이름·연락처·인증샷 2장 제출 완료",
+   "keys": [
+    "insta:DgoyXgINm5_",
+    "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg"
+   ],
+   "result": "대기",
+   "announcedAt": "2026-12-18",
+   "no": 740,
+   "appliedAt": "2026-12-17"
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[코웨이 사회공헌] 팔로워 1만 달성 감사 이벤트",
+   "prize": "투썸플레이스 1만원권 (10명)",
+   "deadline": "2026-12-17",
+   "url": "https://www.instagram.com/p/DgzVJJ0RU96/",
+   "note": "팔로우 유지 + 좋아요 + 축하·응원 댓글 등록",
+   "keys": [
+    "insta:DgzVJJ0RU96"
+   ],
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "no": 741,
+   "appliedAt": "2026-12-17"
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "[창원관광] 창원 빛의거리 장소 퀴즈 이벤트",
+   "prize": "맥도날드 불고기버거 세트 (50명)",
+   "deadline": "2026-12-20",
+   "url": "https://form.naver.com/response/5Io64kjBrTr",
+   "note": "네이버폼 제출(이름·연락처·동의). 단 정답을 '마산 문화광장'으로 넣었으나 실제 정답은 '오동동 문화광장'으로 보임 → 오답 가능성 높음. @changwontour 팔로우는 제출 후 완료(현재 팔로잉)",
+   "keys": [
+    "naverform:5Io64kjBrTr",
+    "insta:changwontour"
+   ],
+   "result": "대기",
+   "announcedAt": "",
+   "no": 742,
    "appliedAt": "2026-12-17"
   }
  ]
