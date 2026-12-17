@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-17T18:55:00+09:00",
+ "generatedAt": "2026-12-17T18:19:34+09:00",
  "today": "2026-12-17",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 886,
+ "count": 891,
  "summary": {
-  "total": 886,
+  "total": 891,
   "won": 3,
   "lost": 31,
-  "wait": 852,
+  "wait": 857,
   "withAnnounce": 289,
   "announcePassed": 67
  },
@@ -620,7 +620,7 @@
   },
   "title:사이버진로교육센터강의명초성퀴즈이벤트": {
    "result": "대기",
-   "announcedAt": "2026-12-23"
+   "announcedAt": ""
   },
   "gform:1FAIpQLSdC2MxpVigjskfRGYDJH-iuMQombZXOLEFo3luyyHajUh0K5Q": {
    "result": "대기",
@@ -3119,6 +3119,58 @@
    "announcedAt": ""
   },
   "title:to나의선생님께메시지이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:BYiOG26JTJ9": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:dhcjyraj_qc": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026년독립기념관홈페이지만족도조사이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:RXfQnWaWGJy7AWAx8": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:dg6_d7ykkmq": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:닥터피엘행복다락방소중한사람칭찬사연이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:X1JEV7Hh7F7SMjYb7": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:dg6kmkcztiz": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:F9hLTra2UvXDC3FC9": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:dgwldqczccl": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:동래구평생학습수요조사이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "ytpost:Ugkx8KK0TiYmdjZ5pHr3PHP_OfK3cKf69kBg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:울산시청TV구독이벤트꽁꽁얼어붙은5만격파달려라스노우볼": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -18476,6 +18528,95 @@
     "title:to나의선생님께메시지이벤트"
    ],
    "no": 903
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "인스타그램+네이버폼",
+   "title": "2026년 독립기념관 홈페이지 만족도 조사 이벤트",
+   "prize": "커피 모바일 기프티콘 (300명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/BYiOG26JTJ9",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "naver.me/xfb2S7bA→form.naver.com/response/BYiOG26JTJ9 가 로그인 없이 열려 18문항(만족도 14문항+의견)+동의·이진호·010-5855-5709 제출 완료 · @koreai815 참여완료 댓글 등록(339→340)",
+   "keys": [
+    "gform:BYiOG26JTJ9",
+    "insta:dhcjyraj_qc",
+    "title:2026년독립기념관홈페이지만족도조사이벤트"
+   ],
+   "no": 904
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "인스타그램+구글폼",
+   "title": "닥터피엘 행복다락방 소중한 사람 칭찬 사연 이벤트",
+   "prize": "플레이풀 키트(종이왕관·미니상장·세면대필터·크레용) (200명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://forms.gle/RXfQnWaWGJy7AWAx8",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@dr.piel_official 신규 팔로우 · 사연 3문항(어머니·우리집 새벽불 끄는 대장상·사연)+동의·이진호·010-5855-5709·주소·yougyeom0·팔로우 완료 → 응답 기록 · 인스타 댓글 등록(50→51)",
+   "keys": [
+    "gform:RXfQnWaWGJy7AWAx8",
+    "insta:dg6_d7ykkmq",
+    "title:닥터피엘행복다락방소중한사람칭찬사연이벤트"
+   ],
+   "no": 905
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "인스타그램+구글폼",
+   "title": "사이버진로교육센터 강의명 초성 퀴즈 이벤트 (한국고용정보원)",
+   "prize": "컴포즈커피 핫 아메리카노 (600명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://forms.gle/X1JEV7Hh7F7SMjYb7",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "포스터 초성 'ㅈㄹㅇㅅㄱㅈ' → 정답 '진로의사결정' · @cyberedu_keis 좋아요 완료 · 폼(yougyeom0·이진호·010-5855-5709·정답·동의) → 응답 기록 (work.go.kr은 이 환경에서 접속 차단이라 사이트 검색 대신 포스터 초성으로 판단)",
+   "keys": [
+    "gform:X1JEV7Hh7F7SMjYb7",
+    "insta:dg6kmkcztiz",
+    "title:사이버진로교육센터강의명초성퀴즈이벤트"
+   ],
+   "no": 906
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "인스타그램+구글폼",
+   "title": "동래구 평생학습 수요조사 이벤트",
+   "prize": "커피쿠폰 (300명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://forms.gle/F9hLTra2UvXDC3FC9",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@dongnae_official 신규 팔로우 · 30문항 5페이지 완주(30대·남·'동래구 외 거주'·자영업·AI 실습 희망)+동의 2건·010-5855-5709 → 응답 기록",
+   "keys": [
+    "gform:F9hLTra2UvXDC3FC9",
+    "insta:dgwldqczccl",
+    "title:동래구평생학습수요조사이벤트"
+   ],
+   "no": 907
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "유튜브",
+   "title": "울산시청TV 구독 이벤트 꽁꽁 얼어붙은 5만 격파 달려라 스노우볼",
+   "prize": "교촌 허니한마리+콜라(20명)·베라 파인트(60명)·투썸 아메리카노(120명) 등 (500명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/post/Ugkx8KK0TiYmdjZ5pHr3PHP_OfK3cKf69kBg",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "커뮤니티 게시물 좋아요 상태(197 포함) · 눈덩이 게임 소감 댓글 0초 전 등록 · 채널 구독 여부는 크레딧 소진으로 미확인",
+   "keys": [
+    "ytpost:Ugkx8KK0TiYmdjZ5pHr3PHP_OfK3cKf69kBg",
+    "title:울산시청TV구독이벤트꽁꽁얼어붙은5만격파달려라스노우볼"
+   ],
+   "no": 908
   }
  ]
 }
