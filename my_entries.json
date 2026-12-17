@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 855,
+ "count": 858,
  "summary": {
-  "total": 855,
+  "total": 858,
   "won": 3,
   "lost": 31,
-  "wait": 821,
+  "wait": 824,
   "withAnnounce": 289,
   "announcePassed": 67
  },
@@ -2965,6 +2965,34 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
+  },
+  "gform:1FAIpQLSeXRbvFr8heRtgEx_k_ZfJz7gYQCp9Lswb492-20hqnld80iQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:EP8HSD1hjFk": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSdtLzsRyYRhUXBAevyZvZyii1KCQRlmCeeomelvZ2vTZkIP2Q": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "form:kFjCi3ZTLqkuGzFL6": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:PKiSR9l3818": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSdfCFYG3AwVKAZM7yn-3Jg0KDfBKuru58Uv5YXhfl1r2AtAqA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "form:xo7Vy3aEQ4ndHyCi7": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -17796,6 +17824,58 @@
     "naverform:JjrD6W0OeUR",
     "title:로봇랜드3백만번째고객감사"
    ]
+  },
+  {
+   "platform": "구글폼",
+   "title": "쟌뭉레코드 『관계 근력』 도서 증정 이벤트",
+   "prize": "도서 『관계 근력』 (10명)",
+   "deadline": "2026-12-17",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeXRbvFr8heRtgEx_k_ZfJz7gYQCp9Lswb492-20hqnld80iQ/viewform",
+   "keys": [
+    "gform:1FAIpQLSeXRbvFr8heRtgEx_k_ZfJz7gYQCp9Lswb492-20hqnld80iQ"
+   ],
+   "note": "유튜브 @jangbagunirob·homin1069@naver.com 폼 응답 기록 + 쟌뭉레코드 「연말의 문구 일상」 영상(nxKN8JBD-ko) 댓글 1초 전 확인",
+   "no": 873,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[신협중앙회] 우리 일상의 히어로! 신협 어부바즈 CF 론칭 이벤트",
+   "prize": "커피 모바일 쿠폰 (100명)",
+   "deadline": "2026-12-27",
+   "url": "https://www.youtube.com/watch?v=EP8HSD1hjFk",
+   "keys": [
+    "yt:EP8HSD1hjFk",
+    "gform:1FAIpQLSdtLzsRyYRhUXBAevyZvZyii1KCQRlmCeeomelvZ2vTZkIP2Q",
+    "form:kFjCi3ZTLqkuGzFL6"
+   ],
+   "note": "본편 15s 시청 · 신협중앙회 구독·좋아요(224) · 일상의 히어로 댓글 0초 전 + 구독/댓글 캡처 2장 업로드·@jangbagunirob·이진호·010-5855-5709 → 응답 기록",
+   "no": 874,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[스튜디오 초록바나나] 다산다 컴퍼니 EP.05 구독자 감사 이벤트",
+   "prize": "후라이드참잘하는집 모바일 상품권 2만원권 (150명)",
+   "deadline": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=PKiSR9l3818",
+   "keys": [
+    "yt:PKiSR9l3818",
+    "gform:1FAIpQLSdfCFYG3AwVKAZM7yn-3Jg0KDfBKuru58Uv5YXhfl1r2AtAqA",
+    "form:xo7Vy3aEQ4ndHyCi7"
+   ],
+   "note": "구독·좋아요(4,159) · 다음 아이디어 추천 댓글 0초 전 + 댓글·아이디 캡처 업로드 → 응답 기록",
+   "no": 875,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
   }
  ]
 }
