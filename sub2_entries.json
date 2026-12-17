@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-18T08:58:00+09:00",
+ "generatedAt": "2026-12-18T09:12:00+09:00",
  "today": "2026-12-18",
  "source": "서브폰 2 장부 944",
- "count": 962,
+ "count": 963,
  "summary": {
-  "total": 962,
+  "total": 963,
   "won": 1,
   "lost": 2,
-  "wait": 959,
+  "wait": 960,
   "withAnnounce": 587,
   "announcePassed": 0
  },
@@ -2178,7 +2178,9 @@
   "url:https://www.instagram.com/p/Dg7FjmECghk/": 1,
   "title:듀댑 크리스마스 듀톡스 댓글 이벤트": 1,
   "url:https://www.instagram.com/reel/Dg7F2zYuiDD/": 1,
-  "title:아인드 크리스마스 핸드크림 향 선택 댓글 이벤트": 1
+  "title:아인드 크리스마스 핸드크림 향 선택 댓글 이벤트": 1,
+  "url:https://www.instagram.com/p/DhARzjQObnC/": 1,
+  "title:문장군 밸런스게임 댓글 이벤트 (중문 vs 방문 교체) (~12/27)": 1
  },
  "entries": [
   {
@@ -18863,6 +18865,23 @@
    "keys": [
     "url:https://www.instagram.com/reel/Dg7F2zYuiDD/",
     "title:아인드 크리스마스 핸드크림 향 선택 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 963,
+   "appliedAt": "2026-12-18",
+   "title": "문장군 밸런스게임 댓글 이벤트 (중문 vs 방문 교체) (~12/27)",
+   "prize": "아메리카노 기프티콘 (5명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DhARzjQObnC/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우·좋아요 후 'B. 방문 교체' 선택+이유 댓글 게시(@bigcutyj 지금, 댓글 192→193 확인)",
+   "keys": [
+    "url:https://www.instagram.com/p/DhARzjQObnC/",
+    "title:문장군 밸런스게임 댓글 이벤트 (중문 vs 방문 교체) (~12/27)"
    ]
   }
  ]
