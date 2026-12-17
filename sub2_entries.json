@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T19:10:00+09:00",
+ "generatedAt": "2026-12-17T19:50:00+09:00",
  "today": "2026-12-17",
  "source": "서브폰 2 장부",
- "count": 901,
+ "count": 902,
  "summary": {
-  "total": 901,
+  "total": 902,
   "won": 1,
   "lost": 2,
-  "wait": 898,
+  "wait": 899,
   "withAnnounce": 548,
   "announcePassed": 0
  },
@@ -2111,7 +2111,10 @@
   "insta:DguhY8qsRku": 900,
   "url:instagram.com/p/dguhy8qsrku": 900,
   "insta:DgyfXQVBBkD": 901,
-  "url:instagram.com/p/dgyfxqvvbkd": 901
+  "url:instagram.com/p/dgyfxqvvbkd": 901,
+  "insta:DgzT5kduuju": 902,
+  "insta:DgzT5rXEpHY": 902,
+  "url:instagram.com/reel/dgzt5kduuju": 902
  },
  "entries": [
   {
@@ -17757,6 +17760,24 @@
    "announcedAt": "",
    "deadlineTime": "",
    "no": 901,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "인스타그램",
+   "title": "경산고용복지+센터 〈고드래곤의 오늘도 괜찮은 날〉 Ep.2 공감 댓글 이벤트",
+   "prize": "굽네치킨 세트 2명·투썸 케이크 18명",
+   "deadline": "2026-12-17",
+   "url": "https://www.instagram.com/gyeongsangoyong/reel/DgzT5kduuju/",
+   "keys": [
+    "insta:DgzT5kduuju",
+    "insta:DgzT5rXEpHY",
+    "url:instagram.com/reel/dgzt5kduuju"
+   ],
+   "note": "센터 팔로우+Ep.2 릴스(카드뉴스 아님) 좋아요(388→389)+쉼에 대한 사연 댓글(@bigcutyj 지금) — 발표 12/18",
+   "announcedAt": "2026-12-18",
+   "deadlineTime": "",
+   "no": 902,
    "appliedAt": "2026-12-17",
    "result": "대기"
   }
