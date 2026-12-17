@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-17T18:47:00+09:00",
+ "generatedAt": "2026-12-17T18:55:00+09:00",
  "today": "2026-12-17",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 882,
+ "count": 886,
  "summary": {
-  "total": 882,
+  "total": 886,
   "won": 3,
   "lost": 31,
-  "wait": 848,
+  "wait": 852,
   "withAnnounce": 289,
   "announcePassed": 67
  },
@@ -3083,6 +3083,42 @@
    "announcedAt": ""
   },
   "gform:1FAIpQLSf9y29lrsF2QpPkBiu3j5f0kwpPaRRD6vOjMYAcI4tF80yqEg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:dhcq5c1ihkn": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  },
+  "naverform:1smou0zbst3": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  },
+  "title:올해코레일최고의서비스투표하고커피받자이벤트": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  },
+  "insta:dg9o7qdh1f-": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "title:정부SNS도움받은경험적고온누리상품권받자이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "insta:dhasxyje_o7": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:전주대학교2026콘텐츠어워즈댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:gtgm3saebc8": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:to나의선생님께메시지이벤트": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -18371,6 +18407,75 @@
    "result": "대기",
    "announcedAt": "",
    "deadlineTime": ""
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "인스타그램+네이버폼",
+   "title": "올해 코레일 최고의 서비스 투표하고 커피 받자 이벤트",
+   "prize": "아메리카노 기프티콘 (500명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DhCQ5C1ihkN",
+   "result": "대기",
+   "announcedAt": "2027-01-08",
+   "note": "@korail_official_ 신규 팔로우 · 프로필 링크 → form.naver.com/response/1sMoU0ZbSt3 (로그인 없이 열림) · 2026 베스트 서비스 3개 선택(코레일+ 통합앱·10분 이내 무위약금 환불·수도권 15분 재승차 면제) + 동의·이진호·010-5855-5709 → \"답변이 제출되었습니다\"",
+   "keys": [
+    "insta:dhcq5c1ihkn",
+    "naverform:1smou0zbst3",
+    "title:올해코레일최고의서비스투표하고커피받자이벤트"
+   ],
+   "no": 900
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "인스타그램",
+   "title": "[대한민국 정부] 20만 팔로워 감사 댓글 이벤트",
+   "prize": "디지털 온누리상품권 5천원권 (200명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dg9o7qDh1f-",
+   "result": "대기",
+   "announcedAt": "2026-12-31",
+   "note": "@gov_korea 신규 팔로우·좋아요 2106→2107 · \"청년 지원금 신청 기간을 카드뉴스에서 처음 알았어요…20만 팔로워 축하드려요!\" 댓글 2초 전 등록",
+   "keys": [
+    "insta:dg9o7qdh1f-",
+    "title:정부SNS도움받은경험적고온누리상품권받자이벤트"
+   ],
+   "no": 901
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "인스타그램",
+   "title": "전주대학교 2026 콘텐츠 어워즈 댓글 이벤트",
+   "prize": "배민 5만원권·교촌 허니콤보·배라 파인트·스타벅스 등 (204명)",
+   "deadline": "2026-12-29",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DhASXYJE_O7",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@jjuniv 신규 팔로우·좋아요 196→197 · 후보작 \"친구가 없는 나\" 감상평 댓글 2초 전 등록 (폼 없음)",
+   "keys": [
+    "insta:dhasxyje_o7",
+    "title:전주대학교2026콘텐츠어워즈댓글이벤트"
+   ],
+   "no": 902
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "유튜브",
+   "title": "To. 나의 선생님께 메시지 이벤트 (더케이한국교직원공제회)",
+   "prize": "네이버페이 1만원권 (200명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=gTgM3SaeBc8",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "더케이한국교직원공제회 구독(기존)·좋아요 333→334 · 선생님께 감사 메시지 댓글 0초 전 등록 (폼 없음)",
+   "keys": [
+    "yt:gtgm3saebc8",
+    "title:to나의선생님께메시지이벤트"
+   ],
+   "no": 903
   }
  ]
 }
