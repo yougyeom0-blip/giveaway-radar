@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T11:55:09+09:00",
+ "generatedAt": "2026-12-17T13:10:00+09:00",
  "today": "2026-12-17",
  "source": "서브폰 2 장부",
- "count": 891,
+ "count": 894,
  "summary": {
-  "total": 891,
+  "total": 894,
   "won": 1,
   "lost": 2,
-  "wait": 888,
+  "wait": 891,
   "withAnnounce": 548,
   "announcePassed": 0
  },
@@ -1691,7 +1691,10 @@
   "yt:IfWAAUhXr1E": 1,
   "url:youtube.com/watch?v=ifwaauhxr1e": 1,
   "yt:LzZ2Y1xH8Ag": 1,
-  "gform:1FAIpQLSeXRbvFr8heRtgEx_k_ZfJz7gYQCp9Lswb492-20hqnld80iQ": 1,
+  "gform:1FAIpQLSeXRbvFr8heRtgEx_k_ZfJz7gYQCp9Lswb492-20hqnld80iQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
   "gform:1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw": 1,
   "gform:1FAIpQLSeo82craizMOCtQS21Vx37ewcH2zdgXcuqIfHuTItg6TfPUgw": 1,
   "yt:zXhhr6jT7e4": 1,
@@ -1786,12 +1789,18 @@
   "yt:zjDCpLwfqQA": 1,
   "url:www.youtube.com/watch?v=zjDCpLwfqQA": 1,
   "title:득보는경제이야기연말정산감상평이벤트문화비소득공제": 1,
-  "yt:qEJdhsMpTY4": 1,
+  "yt:qEJdhsMpTY4": {
+   "result": "대기",
+   "announcedAt": ""
+  },
   "url:www.youtube.com/watch?v=qEJdhsMpTY4": 1,
   "title:경남tv미션홍보해봐서블ep11산청삼장가사과댓글이벤트": 1,
   "yt:auYjzOKlK0k": 1,
   "title:국가아동권리보장원사연잇는사이ep1자립준비청년응원댓글이벤트": 1,
-  "yt:imXivjzI5Nw": 1,
+  "yt:imXivjzI5Nw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
   "url:www.youtube.com/watch?v=imXivjzI5Nw": 1,
   "url:https://www.youtube.com/watch?v=i-ybjo-r_c8": 1,
   "url:www.youtube.com/watch?v=i-ybjo-r_c8": 1,
@@ -1946,7 +1955,10 @@
   "yt:gftqgap-o-s": 1,
   "url:youtube.com/watch?v=27q1trufp3q": 1,
   "yt:27q1trufp3q": 1,
-  "url:youtube.com/watch?v=imxivjzi5nw": 1,
+  "url:youtube.com/watch?v=imxivjzi5nw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
   "yt:imxivjzi5nw": 1,
   "gs:pnj9rxwjkgv9x2hp7": 1,
   "url:forms.gle/pnj9rxwjkgv9x2hp7": 1,
@@ -2065,7 +2077,27 @@
   "url:youtube.com/watch?v=CPmAo6r5KWg": 1,
   "url:www.youtube.com/watch?v=CPmAo6r5KWg": 1,
   "gform:1FAIpQLSdtLzsRyYRhUXBAevyZvZyii1KCQRlmCeeomelvZ2vTZkIP2Q": 1,
-  "title:[신협중앙회] [이벤트 진행 중] 우리 일상의 든든한 힘! 💙 신협 어부바즈 | 본편 15s #신협 #shorts": 1
+  "title:[신협중앙회] [이벤트 진행 중] 우리 일상의 든든한 힘! 💙 신협 어부바즈 | 본편 15s #신협 #shorts": 1,
+  "url:www.youtube.com/watch?v=imxivjzi5nw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:UgkxIuj_5Zn7QQ8xr4Ggbrnc5TWnJtUa5nc7": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=qejdhsmpty4": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:nxKN8JBD-ko": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=nxkn8jbd-ko": {
+   "result": "대기",
+   "announcedAt": ""
+  }
  },
  "entries": [
   {
@@ -17540,6 +17572,60 @@
     "gform:1FAIpQLSdtLzsRyYRhUXBAevyZvZyii1KCQRlmCeeomelvZ2vTZkIP2Q",
     "title:[신협중앙회] [이벤트 진행 중] 우리 일상의 든든한 힘! 💙 신협 어부바즈 | 본편 15s #신협 #shorts"
    ]
+  },
+  {
+   "platform": "유튜브",
+   "title": "〈출근했수협〉 EP.02 양화갈매기 댓글 이벤트 (Sh수협은행)",
+   "prize": "배달플랫폼 3만원권 상품권 (3명)",
+   "deadline": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=imXivjzI5Nw",
+   "keys": [
+    "yt:imXivjzI5Nw",
+    "url:youtube.com/watch?v=imxivjzi5nw",
+    "url:www.youtube.com/watch?v=imxivjzi5nw"
+   ],
+   "note": "Sh수협은행 구독중·좋아요 기존(331) · 8:36 손님이 \"저축은행 다니세요?\" 묻는 장면 감상 댓글 게시 확인(@gamethreesang 0초 전). 폼 없음",
+   "no": 892,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "경남 소상공인 상생 프로젝트 「미션! 홍보해봐서블」 EP.11 산청 삼장가 사과 댓글 이벤트",
+   "prize": "삼장가 사과 (추첨 증정)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=qEJdhsMpTY4",
+   "keys": [
+    "yt:qEJdhsMpTY4",
+    "yt:UgkxIuj_5Zn7QQ8xr4Ggbrnc5TWnJtUa5nc7",
+    "url:youtube.com/watch?v=qejdhsmpty4"
+   ],
+   "note": "경남TV 구독 신규(구독중 확인)·알림 설정 · 평면형 재배·김해에서 산청 드라이브 소감 댓글 게시 확인(@gamethreesang 0초 전). 단 게시물에 \"구독 정보 공개 권장(비공개 시 당첨 취소될 수 있음)\" 조건 있음",
+   "no": 893,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "쟌뭉레코드 연말 문구 일상 증정 이벤트 (~12/17)",
+   "prize": "도서 『관계 근력』 (10명)",
+   "deadline": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=nxKN8JBD-ko",
+   "keys": [
+    "yt:nxKN8JBD-ko",
+    "gform:1FAIpQLSeXRbvFr8heRtgEx_k_ZfJz7gYQCp9Lswb492-20hqnld80iQ",
+    "url:youtube.com/watch?v=nxkn8jbd-ko"
+   ],
+   "note": "영상 댓글(만년필·독서노트 소감, @gamethreesang 0초 전) 작성 후 구글폼에 유튜브 닉네임·이메일 제출(\"응답이 기록되었습니다\")",
+   "no": 894,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
   }
  ]
 }
