@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T08:34:45+09:00",
+  "generatedAt": "2026-12-18T08:57:40+09:00",
   "today": "2026-12-18",
   "source": "서브폰 3 장부",
-  "count": 329,
+  "count": 336,
   "summary": {
-    "total": 329,
+    "total": 336,
     "won": 1,
     "lost": 15,
-    "wait": 313,
-    "withAnnounce": 163,
+    "wait": 320,
+    "withAnnounce": 166,
     "announcePassed": 49
   },
   "byKey": {
@@ -916,6 +916,34 @@
       "announcedAt": ""
     },
     "insta:Dgg8WqpoL2f": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:Dg7iEq3ktCZ": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:Dgy0gYWqurh": {
+      "result": "대기",
+      "announcedAt": "2026-12-25"
+    },
+    "insta:Dg63jyKhXHm": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:Dg_XvdfB8aR": {
+      "result": "대기",
+      "announcedAt": "2026-12-22"
+    },
+    "insta:Dg9VhYIhus5": {
+      "result": "대기",
+      "announcedAt": "2026-12-19"
+    },
+    "insta:Dg6OfWiTsYu": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:Dgg-y2ZS-wu": {
       "result": "대기",
       "announcedAt": ""
     }
@@ -6463,6 +6491,118 @@
       "keys": [
         "insta:Dgg8WqpoL2f"
       ]
+    },
+    {
+      "appliedAt": "2026-12-18",
+      "platform": "인스타그램",
+      "title": "서울일러스트레이션페어 V.22 초대권 이벤트",
+      "prize": "서울일러스트레이션페어 V.22 초대권(1인 1매) (12명)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Dg7iEq3ktCZ",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "팔로우·좋아요·댓글",
+      "keys": [
+        "insta:Dg7iEq3ktCZ"
+      ],
+      "no": 331
+    },
+    {
+      "appliedAt": "2026-12-18",
+      "platform": "인스타그램",
+      "title": "CU 크림모찌 신상 2종 원픽 댓글 이벤트",
+      "prize": "CU 모바일상품권 5천 원권 (10명)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Dgy0gYWqurh",
+      "result": "대기",
+      "announcedAt": "2026-12-25",
+      "note": "팔로우·댓글",
+      "keys": [
+        "insta:Dgy0gYWqurh"
+      ],
+      "no": 332
+    },
+    {
+      "appliedAt": "2026-12-18",
+      "platform": "인스타그램",
+      "title": "가수 황가람과 함께하는 나는 반딧불 댓글 이벤트",
+      "prize": "커피 기프티콘 (10명)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/reel/Dg63jyKhXHm/?dmpr=NTc4MTIwNjQ2YQ%3D%3D",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "팔로우·좋아요·댓글",
+      "keys": [
+        "insta:Dg63jyKhXHm"
+      ],
+      "no": 333
+    },
+    {
+      "appliedAt": "2026-12-18",
+      "platform": "인스타그램",
+      "title": "내일 응원 한마디 댓글",
+      "prize": "투썸플레이스 아메리카노 R (10명)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Dg_XvdfB8aR/",
+      "result": "대기",
+      "announcedAt": "2026-12-22",
+      "note": "댓글",
+      "keys": [
+        "insta:Dg_XvdfB8aR"
+      ],
+      "no": 334
+    },
+    {
+      "appliedAt": "2026-12-18",
+      "platform": "인스타그램",
+      "title": "버블앤코 미리 메리 크리스마스 댓글 이벤트",
+      "prize": "랜덤 기프티콘, 1월 숙박권(월-목, 공휴일 전날 제외)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/reel/Dg9VhYIhus5",
+      "result": "대기",
+      "announcedAt": "2026-12-19",
+      "note": "팔로우·좋아요·댓글",
+      "keys": [
+        "insta:Dg9VhYIhus5"
+      ],
+      "no": 335
+    },
+    {
+      "appliedAt": "2026-12-18",
+      "platform": "인스타그램",
+      "title": "올해의 나에게 보내는 택배 댓글",
+      "prize": "고추화삭 치킨 e쿠폰 (10명)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Dg6OfWiTsYu/",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "댓글·태그(@mychoinki_88,@yougyeom0)",
+      "keys": [
+        "insta:Dg6OfWiTsYu"
+      ],
+      "no": 336
+    },
+    {
+      "appliedAt": "2026-12-18",
+      "platform": "인스타그램",
+      "title": "elastylab_official 속 맞히기 이벤트",
+      "prize": "사진 속 제품 · 스타벅스 1만원권 · 스타벅스 5천원권 · 8명",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Dgg-y2ZS-wu",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "팔로우·댓글·태그(@jamesgyeom,@juho_jang91)",
+      "keys": [
+        "insta:Dgg-y2ZS-wu"
+      ],
+      "no": 337
     }
   ]
 }
