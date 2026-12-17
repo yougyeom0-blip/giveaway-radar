@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T08:27:00+09:00",
+ "generatedAt": "2026-12-18T08:48:53+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 897,
+ "count": 899,
  "summary": {
-  "total": 897,
+  "total": 899,
   "won": 3,
   "lost": 31,
-  "wait": 863,
+  "wait": 865,
   "withAnnounce": 291,
   "announcePassed": 83
  },
@@ -2990,6 +2990,41 @@
  "entries": [
   {
    "appliedAt": "2026-12-18",
+   "platform": "자체사이트",
+   "title": "2027 취업 대비! 1분 취준 테스트 & 커피 이벤트 (아이펠)",
+   "prize": "커피 기프티콘 (200명 추첨)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://aiffel.io/ai-2026-event",
+   "result": "대기",
+   "announcedAt": "2027-01-15",
+   "note": "1분 예열 테스트 10문항 완주(47°C 이제야 시동 걸렸형) + 이진호·01058555709·전체 동의 → 응모 완료! · 당첨 2027-01-15 문자 안내",
+   "keys": [
+    "url:aiffel.io/ai-2026-event",
+    "url:aiffel.io/ai-2026-event-test",
+    "title:2027취업대비1분취준테스트커피이벤트"
+   ],
+   "no": 916
+  },
+  {
+   "appliedAt": "2026-12-18",
+   "platform": "자체사이트",
+   "title": "2026 국민의 선택 - 기획예산처 정책 MVP 투표",
+   "prize": "2만원 상당 기프티콘 (100명 추첨)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://mpb.opentest.kr/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "정책 3개(청년예산 언박싱·민생지원 3종 세트·혼인·출산·양육 3종 패키지) 선택 + 이진호·010-5855-5709·개인정보 동의 → 참여 완료",
+   "keys": [
+    "url:mpb.opentest.kr",
+    "title:2026국민의선택기획예산처정책MVP투표"
+   ],
+   "no": 915
+  },
+  {
+   "appliedAt": "2026-12-18",
    "platform": "네이버폼",
    "title": "2026년 12월호 <서대문마당>, 어떻게 보셨나요?",
    "prize": "모바일 상품권 (50명)",
@@ -3100,7 +3135,7 @@
    "url": "https://www.youtube.com/post/Ugkx8KK0TiYmdjZ5pHr3PHP_OfK3cKf69kBg",
    "result": "대기",
    "announcedAt": "",
-   "note": "커뮤니티 게시물 좋아요 상태(197 포함) · 눈덩이 게임 소감 댓글 0초 전 등록 · 채널 구독 여부는 크레딧 소진으로 미확인",
+   "note": "커뮤니티 게시물 좋아요 상태(197 포함) · 눈덩이 게임 소감 댓글 0초 전 등록 · 채널 구독 여부는 크레딧 소진으로 미확인 · 채널 구독중 확인",
    "keys": [
     "ytpost:Ugkx8KK0TiYmdjZ5pHr3PHP_OfK3cKf69kBg",
     "title:울산시청TV구독이벤트꽁꽁얼어붙은5만격파달려라스노우볼"
