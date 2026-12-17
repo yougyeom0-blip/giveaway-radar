@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T18:55:57+09:00",
+ "generatedAt": "2026-12-17T19:15:00+09:00",
  "today": "2026-12-17",
- "source": "서브폰 1 장부 441",
- "count": 723,
+ "source": "서브폰 1 장부 727",
+ "count": 727,
  "summary": {
-  "total": 723,
+  "total": 727,
   "won": 0,
   "lost": 0,
-  "wait": 723
+  "wait": 727
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1165,7 +1165,14 @@
   "insta:Dg_yY07D1xP": 721,
   "insta:DgyZByhklnh": 722,
   "insta:DgzO-caj1kg": 723,
-  "gform:1FAIpQLSerLd4Q7x0OT3Z1p3amBC65ZN3uhUDc6hv78qfnmIM7ETUlhQ": 723
+  "gform:1FAIpQLSerLd4Q7x0OT3Z1p3amBC65ZN3uhUDc6hv78qfnmIM7ETUlhQ": 723,
+  "insta:Dg6i47Fmbpi": 724,
+  "naverform:EWbx6iuTzVb": 724,
+  "insta:Dg9qD2Wn931": 725,
+  "insta:Dg9jvkWAbIL": 726,
+  "gform:1FAIpQLScWoAJyY0VoejJmmODEpIT2EN5RULux1pDaTYilMXK6Ih1-bw": 727,
+  "youtube:ZGJeV_R0fno": 727,
+  "insta:Dg9ohFDzBMh": 727
  },
  "entries": [
   {
@@ -13146,6 +13153,69 @@
    "appliedAt": "2026-12-17",
    "result": "대기",
    "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "[익산시] 마룡이와 함께 크리스마스 소원 적기 이벤트",
+   "prize": "파리바게뜨 1만원권 50명",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/Dg6i47Fmbpi/",
+   "note": "@jamesgyeom 좋아요·댓글(마룡이 소원) + 팔로우/댓글 캡처 2장 네이버폼 제출",
+   "keys": [
+    "insta:Dg6i47Fmbpi",
+    "naverform:EWbx6iuTzVb"
+   ],
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "no": 724,
+   "appliedAt": "2026-12-17"
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[카드고릴라] 새해 이루고 싶은 소원 댓글로 골드바 타자 이벤트",
+   "prize": "순금 클로버 골드바 1돈 1명·삼성 기프트카드 10만원 3명 등 총 79명",
+   "deadline": "2026-12-31",
+   "url": "https://www.instagram.com/p/Dg9qD2Wn931/",
+   "note": "@jamesgyeom 팔로우·좋아요 + 2027 소원 댓글(친구 태그)",
+   "keys": [
+    "insta:Dg9qD2Wn931"
+   ],
+   "result": "대기",
+   "announcedAt": "",
+   "no": 725,
+   "appliedAt": "2026-12-17"
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[LG유플러스] 카카오톡 AI 서비스 이름 맞히고 LG스탠바이미 타자",
+   "prize": "LG 스탠바이미2(140만원) 등 총 63명",
+   "deadline": "2026-12-28",
+   "url": "https://www.instagram.com/p/Dg9jvkWAbIL/",
+   "note": "@jamesgyeom 좋아요 + 정답 '톡톡박사' 댓글(친구 태그)",
+   "keys": [
+    "insta:Dg9jvkWAbIL"
+   ],
+   "result": "대기",
+   "announcedAt": "",
+   "no": 726,
+   "appliedAt": "2026-12-17"
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[성남시 장애인권리증진센터] 온라인 장애인식개선 캠페인 수상작 감상평 달기",
+   "prize": "다이소 1만원 쿠폰 85명",
+   "deadline": "2026-12-22",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScWoAJyY0VoejJmmODEpIT2EN5RULux1pDaTYilMXK6Ih1-bw/viewform",
+   "note": "허니팁 구독·좋아요 + 20자 이상 감상평 댓글 → 구독/댓글 인증 캡처 구글폼 제출",
+   "keys": [
+    "gform:1FAIpQLScWoAJyY0VoejJmmODEpIT2EN5RULux1pDaTYilMXK6Ih1-bw",
+    "youtube:ZGJeV_R0fno",
+    "insta:Dg9ohFDzBMh"
+   ],
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "no": 727,
+   "appliedAt": "2026-12-17"
   }
  ]
 }
