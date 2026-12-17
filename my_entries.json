@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T12:07:55+09:00",
+ "generatedAt": "2026-12-17T12:13:36+09:00",
  "today": "2026-12-17",
  "source": "경품응모_장부.csv",
  "private": false,
@@ -8,8 +8,8 @@
  "summary": {
   "total": 855,
   "won": 3,
-  "lost": 27,
-  "wait": 825,
+  "lost": 31,
+  "wait": 821,
   "withAnnounce": 289,
   "announcePassed": 67
  },
@@ -2159,19 +2159,19 @@
    "announcedAt": "2026-12-16"
   },
   "url:dinnerqueen.net/taste/1681769": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-17"
   },
   "title:마카다미아": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-17"
   },
   "url:dinnerqueen.net/taste/1693719": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-17"
   },
   "title:제주산햇콜라비": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-17"
   },
   "url:dinnerqueen.net/taste/1693760": {
@@ -2183,11 +2183,11 @@
    "announcedAt": "2026-12-15"
   },
   "url:dinnerqueen.net/taste/1693857": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-17"
   },
   "title:호박팥차액상차": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-17"
   },
   "url:dinnerqueen.net/taste/1685685": {
@@ -2199,11 +2199,11 @@
    "announcedAt": "2026-12-15"
   },
   "url:dinnerqueen.net/taste/1681907": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-17"
   },
   "title:맥스컷프로크롬7차": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-17"
   },
   "url:dinnerqueen.net/taste/1695526": {
@@ -11849,9 +11849,9 @@
    "deadline": "2026-12-16",
    "deadlineTime": "",
    "url": "https://dinnerqueen.net/taste/1681769",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-17",
-   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/17 · 신청 58/10",
+   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/17 · 신청 58/10 · 12/17 발표 상세 확인 · 미선정(186/10)",
    "keys": [
     "url:dinnerqueen.net/taste/1681769",
     "title:마카다미아"
@@ -11866,9 +11866,9 @@
    "deadline": "2026-12-16",
    "deadlineTime": "",
    "url": "https://dinnerqueen.net/taste/1693719",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-17",
-   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/17 · 신청 58/12",
+   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/17 · 신청 58/12 · 12/17 발표 상세 확인 · 미선정(153/12)",
    "keys": [
     "url:dinnerqueen.net/taste/1693719",
     "title:제주산햇콜라비"
@@ -11900,9 +11900,9 @@
    "deadline": "2026-12-16",
    "deadlineTime": "",
    "url": "https://dinnerqueen.net/taste/1693857",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-17",
-   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/17 · 신청 56/20",
+   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/17 · 신청 56/20 · 12/17 발표 상세 확인 · 미선정(157/20)",
    "keys": [
     "url:dinnerqueen.net/taste/1693857",
     "title:호박팥차액상차"
@@ -11934,9 +11934,9 @@
    "deadline": "2026-12-16",
    "deadlineTime": "",
    "url": "https://dinnerqueen.net/taste/1681907",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-17",
-   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/17 · 신청 28/50",
+   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/17 · 신청 28/50 · 12/17 발표 상세 확인 · 미선정(114명 신청/50명 선정)",
    "keys": [
     "url:dinnerqueen.net/taste/1681907",
     "title:맥스컷프로크롬7차"
