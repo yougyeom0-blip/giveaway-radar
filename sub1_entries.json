@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T18:20:42+09:00",
+ "generatedAt": "2026-12-17T18:55:57+09:00",
  "today": "2026-12-17",
  "source": "서브폰 1 장부 441",
- "count": 713,
+ "count": 723,
  "summary": {
-  "total": 713,
+  "total": 723,
   "won": 0,
   "lost": 0,
-  "wait": 713
+  "wait": 723
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1147,7 +1147,25 @@
   "naverform:3KjctcMXmPn": 710,
   "insta:DhAPTh6NhYd": 711,
   "insta:Dg69yA6TUl5": 712,
-  "insta:Dg6OXllE-LQ": 713
+  "insta:Dg6OXllE-LQ": 713,
+  "gshort:5p1mWZrfA6e1KXrL6": 714,
+  "gform:1FAIpQLSdd1h8A5NpWHbSsxkAY1lDa3kyrNvzK6pRlFIbAQuq74N-v2g": 714,
+  "gform:1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg": 715,
+  "insta:DgPN-05vQ5t": 715,
+  "naverform:EEZkll1aH5U": 716,
+  "yt:x9m7BNoVqkE": 716,
+  "naverform:AWDYJQWNMzP": 717,
+  "yt:hKAtsoAiMQU": 717,
+  "insta:DgtWHpDkmKY": 718,
+  "naverform:8SdYVWIQGkU": 718,
+  "insta:Dg-Qg1lkt1J": 719,
+  "insta:Dg63xOcmE5u": 720,
+  "gform:1FAIpQLSd5I4Z3UjXnwnEupkgCq2Xql7c-6s2Mr0XWdF4bQUtfkZWWhw": 721,
+  "ytpost:Ugkx_lT45eM_1kRkNn5BD_h_4mRDcpsV3nfu": 721,
+  "insta:Dg_yY07D1xP": 721,
+  "insta:DgyZByhklnh": 722,
+  "insta:DgzO-caj1kg": 723,
+  "gform:1FAIpQLSerLd4Q7x0OT3Z1p3amBC65ZN3uhUDc6hv78qfnmIM7ETUlhQ": 723
  },
  "entries": [
   {
@@ -12967,6 +12985,164 @@
     "insta:Dg6OXllE-LQ"
    ],
    "no": 713,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "버추얼 새만금 초성으로 만나는 버추얼 새만금 퀴즈 이벤트",
+   "prize": "스타벅스 e카드 교환권 1만원권 25명",
+   "deadline": "2026-12-20",
+   "url": "https://forms.gle/5p1mWZrfA6e1KXrL6",
+   "note": "구글폼 제출: 초성 'ㅁㄹㅇ ㅅㅁㄱ' 정답 '미래의 새만금', 인스타 jamesgyeom",
+   "keys": [
+    "gshort:5p1mWZrfA6e1KXrL6",
+    "gform:1FAIpQLSdd1h8A5NpWHbSsxkAY1lDa3kyrNvzK6pRlFIbAQuq74N-v2g"
+   ],
+   "no": 714,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램+구글폼",
+   "title": "[질병관리청] 이달의 건강소식 퀴즈 이벤트(11월) 항생제 내성 예방 방법",
+   "prize": "카페 기프티콘 30명",
+   "deadline": "2026-12-18",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg/viewform",
+   "note": "@jamesgyeom 좋아요·정답 ④번 댓글(기등록 확인) + 구글폼 정답 4번 제출(jamesgyeom)",
+   "keys": [
+    "gform:1FAIpQLSe1uLWdZfwB4e_6uUElexhjLU9FeYZ-dAkWactQPxPp9JcsXg",
+    "insta:DgPN-05vQ5t"
+   ],
+   "no": 715,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "[대구 중구청] 메리 구독마스! 산타 근대로의 선물",
+   "prize": "투썸플레이스 1만원권 50명",
+   "deadline": "2026-12-18",
+   "url": "https://form.naver.com/response/EEZkll1aH5U",
+   "note": "허니팁 구독·좋아요·댓글 + 구독·댓글 캡처 2장 첨부해 네이버폼 제출(01095251069)",
+   "keys": [
+    "naverform:EEZkll1aH5U",
+    "yt:x9m7BNoVqkE"
+   ],
+   "no": 716,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "[에너지경제연구원] 2026 연구성과 연말결산 구독자 퀴즈 이벤트",
+   "prize": "올리브영 모바일 상품권 5만원 25명",
+   "deadline": "2026-12-21",
+   "url": "https://form.naver.com/response/AWDYJQWNMzP",
+   "note": "허니팁 구독(구독중 캡처 첨부) + 퀴즈 정답 '호르무즈 해협' + 만족도·의견 제출",
+   "keys": [
+    "naverform:AWDYJQWNMzP",
+    "yt:hKAtsoAiMQU"
+   ],
+   "no": 717,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "[참괜찮은강소기업] 2027년 취업 소망 이벤트",
+   "prize": "투썸플레이스 떠먹는 스초생 케이크 60명",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/DgtWHpDkmKY/",
+   "note": "@jamesgyeom 팔로우·좋아요 + 2027 취업 소망 댓글 + 팔로우·댓글 캡처 2장 첨부해 네이버폼 제출",
+   "keys": [
+    "insta:DgtWHpDkmKY",
+    "naverform:8SdYVWIQGkU"
+   ],
+   "no": 718,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[버추얼 새만금] 공간명 맞히고 스타벅스 받자 이벤트",
+   "prize": "스타벅스 e카드 교환권 1만원권 25명",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/Dg-Qg1lkt1J/",
+   "note": "@jamesgyeom 팔로우·좋아요 + 참여완료 댓글(별도 구글폼 초성퀴즈도 제출)",
+   "keys": [
+    "insta:Dg-Qg1lkt1J"
+   ],
+   "no": 719,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[바둑TV] 세계 기선전 개막 기념 퀴즈",
+   "prize": "신세계상품권 5만원 4명·네이버페이 2만원 10명·스타벅스 1만원 20명",
+   "deadline": "2026-12-19",
+   "url": "https://www.instagram.com/p/Dg63xOcmE5u/",
+   "note": "@jamesgyeom 팔로우·좋아요 + 정답 '2번 15명' 응원 댓글",
+   "keys": [
+    "insta:Dg63xOcmE5u"
+   ],
+   "no": 720,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[한국농어촌공사] 산타 초롱이에게 소원을 말해봐!",
+   "prize": "투썸플레이스 1만원권 모바일쿠폰 30명",
+   "deadline": "2026-12-27",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd5I4Z3UjXnwnEupkgCq2Xql7c-6s2Mr0XWdF4bQUtfkZWWhw/viewform",
+   "note": "허니팁 구독 + 커뮤니티 게시글 소원 댓글 + 댓글 캡처 첨부 구글폼 제출(채널 유튜브). 인스타 @krcpolicy 팔로우·댓글도 함께",
+   "keys": [
+    "gform:1FAIpQLSd5I4Z3UjXnwnEupkgCq2Xql7c-6s2Mr0XWdF4bQUtfkZWWhw",
+    "ytpost:Ugkx_lT45eM_1kRkNn5BD_h_4mRDcpsV3nfu",
+    "insta:Dg_yY07D1xP"
+   ],
+   "no": 721,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[천천히 함께·아이들과미래재단] 나에게 주는 올해의 상 이벤트",
+   "prize": "투썸플레이스 1만원권 모바일 쿠폰 50명",
+   "deadline": "2026-12-18",
+   "url": "https://www.instagram.com/p/DgyZByhklnh/",
+   "note": "@jamesgyeom 팔로우·좋아요 + '꾸준히 해냄상' 댓글",
+   "keys": [
+    "insta:DgyZByhklnh"
+   ],
+   "no": 722,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램+구글폼",
+   "title": "[서울문화재단] 인스타그램 올해 당신의 저장각 콘텐츠는?",
+   "prize": "배달의민족 상품권 1만원 30명·이디야커피 5천원 20명",
+   "deadline": "2026-12-18",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSerLd4Q7x0OT3Z1p3amBC65ZN3uhUDc6hv78qfnmIM7ETUlhQ/viewform",
+   "note": "@sfac2004 팔로우 + 구글폼 저장각 콘텐츠 8번 투표(jamesgyeom) 제출",
+   "keys": [
+    "insta:DgzO-caj1kg",
+    "gform:1FAIpQLSerLd4Q7x0OT3Z1p3amBC65ZN3uhUDc6hv78qfnmIM7ETUlhQ"
+   ],
+   "no": 723,
    "appliedAt": "2026-12-17",
    "result": "대기",
    "announcedAt": ""
