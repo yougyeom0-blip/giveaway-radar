@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T17:51:12+09:00",
+ "generatedAt": "2026-12-17T17:52:10+09:00",
  "today": "2026-12-17",
  "source": "서브폰 1 장부 441",
- "count": 684,
+ "count": 685,
  "summary": {
-  "total": 684,
+  "total": 685,
   "won": 0,
   "lost": 0,
-  "wait": 684
+  "wait": 685
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1109,7 +1109,8 @@
   "gform:1FAIpQLSd4JUL-GG-4L6B3aa1yy7zN-vXyFhnT0Cx2BZIYCziCfsfq9A": 684,
   "yt:UgkxL18-fERZ5bx3Da6ThCP_iBme-LOLdzcH": 684,
   "naverform:7H33GSUywJ9": 684,
-  "insta:DhAJdljk-0x": 684
+  "insta:DhAJdljk-0x": 684,
+  "insta:Dgy9Ho9JQo6": 685
  },
  "entries": [
   {
@@ -12485,6 +12486,21 @@
     "insta:DhAJdljk-0x"
    ],
    "no": 684,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[LG헬로비전] '헬로트리'에 소원 한 줄 달기 이벤트",
+   "prize": "다이소 상품권 5,000원권 200명",
+   "deadline": "2026-12-18",
+   "url": "https://www.instagram.com/p/Dgy9Ho9JQo6/",
+   "note": "@jamesgyeom 팔로우 + 크리스마스 소원 댓글",
+   "keys": [
+    "insta:Dgy9Ho9JQo6"
+   ],
+   "no": 685,
    "appliedAt": "2026-12-17",
    "result": "대기",
    "announcedAt": ""
