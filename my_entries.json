@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-17T10:59:25+09:00",
+ "generatedAt": "2026-12-17T11:00:32+09:00",
  "today": "2026-12-17",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 846,
+ "count": 847,
  "summary": {
-  "total": 846,
+  "total": 847,
   "won": 3,
   "lost": 27,
-  "wait": 816,
+  "wait": 817,
   "withAnnounce": 289,
   "announcePassed": 67
  },
@@ -2968,6 +2968,23 @@
   }
  },
  "entries": [
+  {
+   "platform": "유튜브",
+   "title": "[영림] 영리한 외근 ep.06 도쿄 출장기 댓글 이벤트",
+   "prize": "파리바게뜨 케이크 3만3천원 상당 (8명)",
+   "deadline": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=8x01Bie9HdQ",
+   "keys": [
+    "yt:8x01Bie9HdQ",
+    "url:youtube.com/watch?v=8x01bie9hdq"
+   ],
+   "note": "YOUNGLIM 구독 유지·좋아요 261→262·가장 가보고 싶은 공간(OZONE) 댓글 1초 전. 폼 없음",
+   "no": 864,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
   {
    "platform": "유튜브",
    "title": "젠스파크 흥신소 EP.3 댓글 이벤트 (하루를 25시간처럼 쓰는 앱 아이디어)",
