@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T08:23:49+09:00",
+  "generatedAt": "2026-12-18T08:34:45+09:00",
   "today": "2026-12-18",
   "source": "서브폰 3 장부",
-  "count": 318,
+  "count": 329,
   "summary": {
-    "total": 318,
+    "total": 329,
     "won": 1,
     "lost": 15,
-    "wait": 302,
-    "withAnnounce": 161,
+    "wait": 313,
+    "withAnnounce": 163,
     "announcePassed": 49
   },
   "byKey": {
@@ -874,6 +874,50 @@
     "youtube:zjDCpLwfqAA": {
       "result": "대기",
       "announcedAt": "2026-12-22"
+    },
+    "insta:DgyZByhklnh": {
+      "result": "대기",
+      "announcedAt": "2026-12-21"
+    },
+    "insta:DgzCPrqKi6p": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:DgyurnxEjbm": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:Dg_mcGTqhZg": {
+      "result": "대기",
+      "announcedAt": "2026-12-20"
+    },
+    "insta:DgY3vZ2k9WI": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:Dg8_JRVkupY": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:DgydWbdga0d": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:DghWJMRE-73": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:DgeZxjAkch1": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:Dgea0B7n8kE": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "insta:Dgg8WqpoL2f": {
+      "result": "대기",
+      "announcedAt": ""
     }
   },
   "entries": [
@@ -6242,6 +6286,182 @@
       "keys": [
         "yt:zjDCpLwfqAA",
         "youtube:zjDCpLwfqAA"
+      ]
+    },
+    {
+      "no": 320,
+      "appliedAt": "2026-12-18",
+      "platform": "인스타그램",
+      "title": "나에게 주는 올해의 상 댓글",
+      "prize": "투썸플레이스 1만 원권 모바일 쿠폰 (50명)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgyZByhklnh/",
+      "result": "대기",
+      "announcedAt": "2026-12-21",
+      "note": "댓글 노출 확인(내 활동, 0시간) · 팔로우 완료(@slow._.together) · 좋아요 완료 · 댓글 2136→2137 · 상 이름 '천천히 해냄상' 작성",
+      "keys": [
+        "insta:DgyZByhklnh"
+      ]
+    },
+    {
+      "no": 321,
+      "appliedAt": "2026-12-18",
+      "platform": "인스타그램",
+      "title": "롯데웰푸드 으로 월동준비 이벤트 (~12/18)",
+      "prize": "쉐푸드 삼각김밥 2종 · 50명",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgzCPrqKi6p",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "댓글 노출 확인(내 활동, 0시간) · 팔로우 완료(@lottewellfood_food) · 좋아요 완료 1724→1725 · 댓글 1782→1783 (발표 12-24)",
+      "keys": [
+        "insta:DgzCPrqKi6p"
+      ]
+    },
+    {
+      "no": 322,
+      "appliedAt": "2026-12-18",
+      "platform": "인스타그램",
+      "title": "카카오임팩트 AI_TOP_100 결선 영상 후기 댓글 이벤트",
+      "prize": "GS25 모바일 상품권 5,000원 · 50명",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgyurnxEjbm",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "댓글 노출 확인(내 활동, 0시간) · 팔로우 완료(@kakao_impact) · 댓글 994→995 · 유튜브 핸들 병기 (발표 12-23)",
+      "keys": [
+        "insta:DgyurnxEjbm"
+      ]
+    },
+    {
+      "no": 323,
+      "appliedAt": "2026-12-18",
+      "platform": "인스타그램",
+      "title": "서일페 초대권 이벤트",
+      "prize": "서울일러스트레이션페어 V.22 초대권 1인 1매 (22명)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Dg_mcGTqhZg",
+      "result": "대기",
+      "announcedAt": "2026-12-20",
+      "note": "댓글 노출 확인(내 활동, 0시간) · 팔로우 완료(@dami_grim) · 좋아요 완료 153→154 · 댓글 154→155 · 방문 요일 '토요일' 기재 (발표 12-20 DM)",
+      "keys": [
+        "insta:Dg_mcGTqhZg"
+      ]
+    },
+    {
+      "no": 324,
+      "appliedAt": "2026-12-18",
+      "platform": "인스타그램",
+      "title": "2026 송파구방이복지관 이용자 표어 공모전 댓글 이벤트",
+      "prize": "모바일 기프티콘 (20명)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgY3vZ2k9WI",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "댓글 노출 확인(내 활동, 0시간) · 팔로우 완료(@bangiwelfare1998) · 좋아요 완료 179→180 · 댓글 175→176 (발표 12-21)",
+      "keys": [
+        "insta:DgY3vZ2k9WI"
+      ]
+    },
+    {
+      "no": 325,
+      "appliedAt": "2026-12-18",
+      "platform": "인스타그램",
+      "title": "세종마루 서평단 모집",
+      "prize": "《산타 일기》 도서 1권 총 (인스타그램 및 블로그 동시 진행) · 20명",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Dg8_JRVkupY/",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "댓글 노출 확인(내 활동, 0시간) · 팔로우 완료(@sjmarubooks) · 좋아요 완료 312→313 · 댓글 207→208 · 기대평 작성 (선정 시 12-27까지 서평 작성 조건)",
+      "keys": [
+        "insta:Dg8_JRVkupY"
+      ]
+    },
+    {
+      "no": 326,
+      "appliedAt": "2026-12-18",
+      "platform": "인스타그램",
+      "title": "천안시도서관본부 연말 인스타그램 댓글 이벤트 (나에게 선물하고 싶은 책)",
+      "prize": "모바일 문화상품권 · 20명",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgydWbdga0d",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "댓글 노출 확인(내 활동, 0시간) · 팔로우 완료(@cheonan_lib) · 좋아요 완료 1384→1385 · 댓글 2278→2279 · 책 《데미안》 기재 (발표 12-22)",
+      "keys": [
+        "insta:DgydWbdga0d"
+      ]
+    },
+    {
+      "no": 327,
+      "appliedAt": "2026-12-18",
+      "platform": "인스타그램",
+      "title": "게티이미지코리아 보고 싶은 콘텐츠 댓글 이벤트",
+      "prize": "크리스마스 케이크 쿠폰, BBQ 치킨 쿠폰, 스타벅스 커피 쿠폰 · 15명",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DghWJMRE-73",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "댓글 노출 확인(내 활동, 0시간) · 팔로우 완료(@gettyimageskr.editorial) · 태그 @mychoinki_88 @yougyeom0 · 댓글 1035→1036 (발표 12-23)",
+      "keys": [
+        "insta:DghWJMRE-73"
+      ]
+    },
+    {
+      "no": 328,
+      "appliedAt": "2026-12-18",
+      "platform": "인스타그램",
+      "title": "그로브 × 카스텔베테르 크리스마스 팔로워 랜덤박스 이벤트",
+      "prize": "랜덤박스(그로브 아보카도오일·카스텔베테르 올리브오일 선물세트 랜덤 구성) (15명)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/DgeZxjAkch1",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "댓글 노출 확인(내 활동, 0시간) · 팔로우 완료(@grove.avocado.oil.korea, @castelvetere.olive.oil.korea) · 좋아요 완료 530→531 · 태그 @jamesgyeom @juho_jang91 (발표 12-24 DM)",
+      "keys": [
+        "insta:DgeZxjAkch1"
+      ]
+    },
+    {
+      "no": 329,
+      "appliedAt": "2026-12-18",
+      "platform": "인스타그램",
+      "title": "크라스탄×비타돌체 크리스마스 팔로워",
+      "prize": "오르조 랜덤박스 · 15명",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Dgea0B7n8kE",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "댓글 노출 확인(내 활동, 0시간) · 팔로우 완료(@crastan_orzo_korea, @vitadolce.korea.official) · 좋아요 완료 1928→1929 · 태그 @jubi0514 @bigcutyj · 댓글 2326→2327 (발표 12-24 DM)",
+      "keys": [
+        "insta:Dgea0B7n8kE"
+      ]
+    },
+    {
+      "no": 330,
+      "appliedAt": "2026-12-18",
+      "platform": "인스타그램",
+      "title": "[렌탈페이] 난방비 절약 꿀팁 댓글 이벤트",
+      "prize": "신세계상품권 5만원권(1명), 신세계상품권 2만원권(2명), 배달의민족 상품권 1만원권(10명)",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://www.instagram.com/p/Dgg8WqpoL2f",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "댓글 노출 확인(내 활동, 0시간) · 팔로우 완료(@rentalpay__official) · 좋아요 완료 2315→2316 · 댓글 1517→1518",
+      "keys": [
+        "insta:Dgg8WqpoL2f"
       ]
     }
   ]
