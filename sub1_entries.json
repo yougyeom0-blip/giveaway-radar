@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T18:30:00+09:00",
+ "generatedAt": "2026-12-17T16:33:53+09:00",
  "today": "2026-12-17",
  "source": "서브폰 1 장부 441",
- "count": 651,
+ "count": 655,
  "summary": {
-  "total": 651,
+  "total": 655,
   "won": 0,
   "lost": 0,
-  "wait": 651
+  "wait": 655
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1047,7 +1047,11 @@
   "survey:youth.yongin.go.kr/24": 649,
   "catchform:cac9dba0bef86e9": 649,
   "dq:1706865": 650,
-  "dq:1707229": 651
+  "dq:1707229": 651,
+  "insta:Dg9JvJSPrcM": 652,
+  "insta:DhCQ5C1ihkN": 653,
+  "gform:1FAIpQLSfrumMtReljgD4VmFF-7S0APoPVxOVcVWTyRk_-O1bQH5QijQ": 654,
+  "insta:DhASXYJE_O7": 655
  },
  "entries": [
   {
@@ -11866,6 +11870,70 @@
     "dq:1707229"
    ],
    "no": 651,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "인스타그램+온라인폼",
+   "title": "aT 한국농수산식품유통공사 식생활교실 리뉴얼 기념 FLTI 식생활 유형 찾기 이벤트",
+   "prize": "신세계상품권 1만 원권 (300명)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dg9JvJSPrcM/",
+   "announcedAt": "2026-12-24",
+   "note": "FLTI 식생활 유형 진단(20문항) 완료(웰빙 식단 플래너 BTEP) → 결과 화면 캡처를 식생활교실 홈페이지 이벤트 게시글의 formlow 온라인 폼에 첨부 제출(접수번호 26553531)",
+   "keys": [
+    "insta:Dg9JvJSPrcM"
+   ],
+   "no": 652,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "2026 코레일 베스트 서비스 국민투표 이벤트",
+   "prize": "아메리카노 기프티콘 (500명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DhCQ5C1ihkN/",
+   "announcedAt": "",
+   "note": "@korail_official_ 팔로우·좋아요 + 프로필 링크 네이버폼(form.naver.com/response/1sMoU0ZbSt3)에서 베스트 서비스 3개 선택 투표 제출",
+   "keys": [
+    "insta:DhCQ5C1ihkN"
+   ],
+   "no": 653,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "식약처 수입수산물 위생약정 쇼츠 댓글 이벤트",
+   "prize": "올리브영 상품권 1만원권 (100명) / 다이소 상품권 1만원권 (50명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfrumMtReljgD4VmFF-7S0APoPVxOVcVWTyRk_-O1bQH5QijQ/viewform",
+   "announcedAt": "2026-12-22",
+   "note": "허니팁(@허니팁들)으로 식약처 쇼츠(가오리 편) 좋아요·댓글 작성 → 구글폼에 닉네임(허니팁들)·댓글·연락처 제출",
+   "keys": [
+    "gform:1FAIpQLSfrumMtReljgD4VmFF-7S0APoPVxOVcVWTyRk_-O1bQH5QijQ"
+   ],
+   "no": 654,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "인스타그램",
+   "title": "전주대학교 2026 콘텐츠 어워즈 댓글 이벤트",
+   "prize": "배달의민족 5만원권(2명)·교촌치킨 허니콤보(10명)·배스킨라빈스 파인트(30명)·스타벅스 아메리카노(60명) 총 102명",
+   "deadline": "2026-12-29",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DhASXYJE_O7/",
+   "announcedAt": "2027-01-05",
+   "note": "@jjuniv 팔로우·좋아요 + 라오스 교육봉사 선택 이유 댓글 등록",
+   "keys": [
+    "insta:DhASXYJE_O7"
+   ],
+   "no": 655,
    "appliedAt": "2026-12-17",
    "result": "대기"
   }
