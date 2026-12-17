@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-17T18:19:34+09:00",
- "today": "2026-12-17",
+ "generatedAt": "2026-12-18T08:08:39+09:00",
+ "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
@@ -10,10 +10,30 @@
   "won": 3,
   "lost": 31,
   "wait": 857,
-  "withAnnounce": 289,
-  "announcePassed": 67
+  "withAnnounce": 291,
+  "announcePassed": 83
  },
  "byKey": {
+  "insta:dg9o7qdh1f-": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "title:정부SNS도움받은경험적고온누리상품권받자이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "insta:dhcq5c1ihkn": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  },
+  "naverform:1smou0zbst3": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  },
+  "title:올해코레일최고의서비스투표하고커피받자이벤트": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  },
   "yt:-pspj6odnqe": {
    "result": "대기",
    "announcedAt": "2026-12-18"
@@ -620,11 +640,11 @@
   },
   "title:사이버진로교육센터강의명초성퀴즈이벤트": {
    "result": "대기",
-   "announcedAt": ""
+   "announcedAt": "2026-12-23"
   },
   "gform:1FAIpQLSdC2MxpVigjskfRGYDJH-iuMQombZXOLEFo3luyyHajUh0K5Q": {
    "result": "대기",
-   "announcedAt": ""
+   "announcedAt": "2026-12-24"
   },
   "yt:kkW9eJUKt9k": {
    "result": "대기",
@@ -2965,217 +2985,453 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
-  },
-  "naverform:5Hz0mOuPEx2": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:2026농정원인스타그램채널만족도조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gle:5p1mWZrfA6e1KXrL6": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSdd1h8A5NpWHbSsxkAY1lDa3kyrNvzK6pRlFIbAQuq74N-v2g": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSd0HvHgwRu3baZ2mjM_emIQsKfBFpQwhcIdKWqokzTOAxkkAg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:Dg_YMr6g2nQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:자동차주행거리통계대국민의견설문조사": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "yt:LzZ2Y1xH8Ag": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gle:KWA1had3M5Gsf46v8": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSdMtXltd0g9dpU_FjJW36dVjfuQg9jz9ws7WfkdjtD_nQrQUw": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "yt:G6vm7nOs4UU": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gle:UxWtgUq1XAnSc9cG6": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSduPDv4Y90xUm_sp__N1bJD3acNs3FK6R3_92-xPqTrZJ6tGA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "yt:auYjzOKlK0k": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:자립준비청년응원댓글이벤트": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "yt:DYGghDyXUdA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:세상의필요에답하는사람들EP.22": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:Dg9JvJSPrcM": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:foodlife-edu.or.kr/flti/diagnosis": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:Dg9rqzFpSBx": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSdTN0si4iPmqiEiVfR4eBaNaJQ_0A1dQSXXsZsg2E99de_RlQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gshort:qfMacQre4qAkziS49": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:DgqxiTFgnDm": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:Dgwp4WxmBm8": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "yt:cXm2C4YVmV0": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gshort:y8seVd2prmHmaRTo9": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSf9y29lrsF2QpPkBiu3j5f0kwpPaRRD6vOjMYAcI4tF80yqEg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:dhcq5c1ihkn": {
-   "result": "대기",
-   "announcedAt": "2027-01-08"
-  },
-  "naverform:1smou0zbst3": {
-   "result": "대기",
-   "announcedAt": "2027-01-08"
-  },
-  "title:올해코레일최고의서비스투표하고커피받자이벤트": {
-   "result": "대기",
-   "announcedAt": "2027-01-08"
-  },
-  "insta:dg9o7qdh1f-": {
-   "result": "대기",
-   "announcedAt": "2026-12-31"
-  },
-  "title:정부SNS도움받은경험적고온누리상품권받자이벤트": {
-   "result": "대기",
-   "announcedAt": "2026-12-31"
-  },
-  "insta:dhasxyje_o7": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:전주대학교2026콘텐츠어워즈댓글이벤트": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "yt:gtgm3saebc8": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:to나의선생님께메시지이벤트": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:BYiOG26JTJ9": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:dhcjyraj_qc": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:2026년독립기념관홈페이지만족도조사이벤트": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:RXfQnWaWGJy7AWAx8": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:dg6_d7ykkmq": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:닥터피엘행복다락방소중한사람칭찬사연이벤트": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:X1JEV7Hh7F7SMjYb7": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:dg6kmkcztiz": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:F9hLTra2UvXDC3FC9": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "insta:dgwldqczccl": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:동래구평생학습수요조사이벤트": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "ytpost:Ugkx8KK0TiYmdjZ5pHr3PHP_OfK3cKf69kBg": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "title:울산시청TV구독이벤트꽁꽁얼어붙은5만격파달려라스노우볼": {
-   "result": "대기",
-   "announcedAt": ""
   }
  },
  "entries": [
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "유튜브",
+   "title": "울산시청TV 구독 이벤트 꽁꽁 얼어붙은 5만 격파 달려라 스노우볼",
+   "prize": "교촌 허니한마리+콜라(20명)·베라 파인트(60명)·투썸 아메리카노(120명) 등 (500명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/post/Ugkx8KK0TiYmdjZ5pHr3PHP_OfK3cKf69kBg",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "커뮤니티 게시물 좋아요 상태(197 포함) · 눈덩이 게임 소감 댓글 0초 전 등록 · 채널 구독 여부는 크레딧 소진으로 미확인",
+   "keys": [
+    "ytpost:Ugkx8KK0TiYmdjZ5pHr3PHP_OfK3cKf69kBg",
+    "title:울산시청TV구독이벤트꽁꽁얼어붙은5만격파달려라스노우볼"
+   ],
+   "no": 908
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "인스타그램+구글폼",
+   "title": "동래구 평생학습 수요조사 이벤트",
+   "prize": "커피쿠폰 (300명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://forms.gle/F9hLTra2UvXDC3FC9",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@dongnae_official 신규 팔로우 · 30문항 5페이지 완주(30대·남·'동래구 외 거주'·자영업·AI 실습 희망)+동의 2건·***-****-**** → 응답 기록",
+   "keys": [
+    "gform:F9hLTra2UvXDC3FC9",
+    "insta:dgwldqczccl",
+    "title:동래구평생학습수요조사이벤트"
+   ],
+   "no": 907
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "인스타그램+구글폼",
+   "title": "사이버진로교육센터 강의명 초성 퀴즈 이벤트 (한국고용정보원)",
+   "prize": "컴포즈커피 핫 아메리카노 (600명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://forms.gle/X1JEV7Hh7F7SMjYb7",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "포스터 초성 'ㅈㄹㅇㅅㄱㅈ' → 정답 '진로의사결정' · @cyberedu_keis 좋아요 완료 · 폼([계정 비공개]·응모자·***-****-****·정답·동의) → 응답 기록 (work.go.kr은 이 환경에서 접속 차단이라 사이트 검색 대신 포스터 초성으로 판단)",
+   "keys": [
+    "gform:X1JEV7Hh7F7SMjYb7",
+    "insta:dg6kmkcztiz",
+    "title:사이버진로교육센터강의명초성퀴즈이벤트"
+   ],
+   "no": 906
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "인스타그램+구글폼",
+   "title": "닥터피엘 행복다락방 소중한 사람 칭찬 사연 이벤트",
+   "prize": "플레이풀 키트(종이왕관·미니상장·세면대필터·크레용) (200명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://forms.gle/RXfQnWaWGJy7AWAx8",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@dr.piel_official 신규 팔로우 · 사연 3문항(어머니·우리집 새벽불 끄는 대장상·사연)+동의·응모자·***-****-****·주소·[계정 비공개]·팔로우 완료 → 응답 기록 · 인스타 댓글 등록(50→51)",
+   "keys": [
+    "gform:RXfQnWaWGJy7AWAx8",
+    "insta:dg6_d7ykkmq",
+    "title:닥터피엘행복다락방소중한사람칭찬사연이벤트"
+   ],
+   "no": 905
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "인스타그램+네이버폼",
+   "title": "2026년 독립기념관 홈페이지 만족도 조사 이벤트",
+   "prize": "커피 모바일 기프티콘 (300명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/BYiOG26JTJ9",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "naver.me/xfb2S7bA→form.naver.com/response/BYiOG26JTJ9 가 로그인 없이 열려 18문항(만족도 14문항+의견)+동의·응모자·***-****-**** 제출 완료 · @koreai815 참여완료 댓글 등록(339→340)",
+   "keys": [
+    "gform:BYiOG26JTJ9",
+    "insta:dhcjyraj_qc",
+    "title:2026년독립기념관홈페이지만족도조사이벤트"
+   ],
+   "no": 904
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "유튜브",
+   "title": "To. 나의 선생님께 메시지 이벤트 (더케이한국교직원공제회)",
+   "prize": "네이버페이 1만원권 (200명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=gTgM3SaeBc8",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "더케이한국교직원공제회 구독(기존)·좋아요 333→334 · 선생님께 감사 메시지 댓글 0초 전 등록 (폼 없음)",
+   "keys": [
+    "yt:gtgm3saebc8",
+    "title:to나의선생님께메시지이벤트"
+   ],
+   "no": 903
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "인스타그램",
+   "title": "전주대학교 2026 콘텐츠 어워즈 댓글 이벤트",
+   "prize": "배민 5만원권·교촌 허니콤보·배라 파인트·스타벅스 등 (204명)",
+   "deadline": "2026-12-29",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DhASXYJE_O7",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@jjuniv 신규 팔로우·좋아요 196→197 · 후보작 \"친구가 없는 나\" 감상평 댓글 2초 전 등록 (폼 없음)",
+   "keys": [
+    "insta:dhasxyje_o7",
+    "title:전주대학교2026콘텐츠어워즈댓글이벤트"
+   ],
+   "no": 902
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "인스타그램",
+   "title": "[대한민국 정부] 20만 팔로워 감사 댓글 이벤트",
+   "prize": "디지털 온누리상품권 5천원권 (200명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/Dg9o7qDh1f-",
+   "result": "대기",
+   "announcedAt": "2026-12-31",
+   "note": "@gov_korea 신규 팔로우·좋아요 2106→2107 · \"청년 지원금 신청 기간을 카드뉴스에서 처음 알았어요…20만 팔로워 축하드려요!\" 댓글 2초 전 등록",
+   "keys": [
+    "insta:dg9o7qdh1f-",
+    "title:정부SNS도움받은경험적고온누리상품권받자이벤트"
+   ],
+   "no": 901
+  },
+  {
+   "appliedAt": "2026-12-17",
+   "platform": "인스타그램+네이버폼",
+   "title": "올해 코레일 최고의 서비스 투표하고 커피 받자 이벤트",
+   "prize": "아메리카노 기프티콘 (500명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DhCQ5C1ihkN",
+   "result": "대기",
+   "announcedAt": "2027-01-08",
+   "note": "@korail_official_ 신규 팔로우 · 프로필 링크 → form.naver.com/response/1sMoU0ZbSt3 (로그인 없이 열림) · 2026 베스트 서비스 3개 선택(코레일+ 통합앱·10분 이내 무위약금 환불·수도권 15분 재승차 면제) + 동의·응모자·***-****-**** → \"답변이 제출되었습니다\"",
+   "keys": [
+    "insta:dhcq5c1ihkn",
+    "naverform:1smou0zbst3",
+    "title:올해코레일최고의서비스투표하고커피받자이벤트"
+   ],
+   "no": 900
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026년 경기도농수산진흥원 10대 사업 선정 및 2027년 사업 수요조사",
+   "prize": "메가MGC커피 아메리카노 (50명)",
+   "deadline": "2026-12-21",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSf9y29lrsF2QpPkBiu3j5f0kwpPaRRD6vOjMYAcI4tF80yqEg/viewform",
+   "keys": [
+    "gform:1FAIpQLSf9y29lrsF2QpPkBiu3j5f0kwpPaRRD6vOjMYAcI4tF80yqEg"
+   ],
+   "note": "Q1 사업 5선(할인쿠폰·천원의아침밥·먹거리광장·친환경학교급식·취약계층꾸러미)·Q2 이유 3선·Q3~Q5 각 3선·Q6 의견(사용처 확대·원산지 표시) · 30대·남성·거주지 기타=경상남도 진주시(사실대로)·응모자·***-****-****·동의 → \"설문에 참여해 주셔서 감사합니다\" 확인",
+   "no": 899,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "[지방시대위원회 국민 의견 수렴 설문] 우리 지역, 어떤 미래를 꿈꾸나요?",
+   "prize": "우수 응답 상금 30만원(1명)·10만원(3명)·5만원(6명) + 네이버페이 5천원(10명)",
+   "deadline": "2026-12-20",
+   "url": "https://forms.gle/y8seVd2prmHmaRTo9",
+   "keys": [
+    "gshort:y8seVd2prmHmaRTo9",
+    "gform:1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw"
+   ],
+   "note": "4페이지 완주 · 남성·30대·부울경(부산·울산·경남)·자영업·일자리·경제·위원회 인지도 \"아니오\" · 5극3특 \"매우 찬성\" · 의견 3건 작성(일자리·교육의료·청년소상공인 지원) · ***-****-****·동의 → \"설문에 응해주셔서 감사합니다\" 확인",
+   "no": 898,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "스토리테일러 홍보신3 EP.19 숫자로 세어본 2026 홍보신 이색 랭킹 댓글 이벤트",
+   "prize": "신세계상품권 3만원권 (3명)",
+   "deadline": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=cXm2C4YVmV0",
+   "keys": [
+    "yt:cXm2C4YVmV0"
+   ],
+   "note": "스토리테일러 구독·본편 좋아요 기존 유지(구독/좋아요 상태 확인) · 20개 직무 체험·이동거리 3,212km·촬영 165시간 언급한 소감 댓글 0초 전(@jangbagunirob)",
+   "no": 897,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "2026년 양주시 BEST 소식을 뽑아주세요",
+   "prize": "투썸플레이스 떠먹는 스초생 쿠폰 (20명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/Dgwp4WxmBm8/",
+   "keys": [
+    "insta:Dgwp4WxmBm8"
+   ],
+   "note": "yangju_city 팔로우·게시물 좋아요 575 유지 · 항목별 1개씩 3선(생활안전보험·천일홍 가을페스타·양주사랑상품권 첫 출시) + 친구 1명 태그(@jubi0514) 댓글 0초 전",
+   "no": 896,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "NH농협 올원 연말 감사제 댓글 이벤트",
+   "prize": "반클리프 스위트 알함브라 펜던트 (2126명)",
+   "deadline": "2026-12-31",
+   "url": "https://www.instagram.com/p/DgqxiTFgnDm/",
+   "keys": [
+    "insta:DgqxiTFgnDm"
+   ],
+   "note": "nh.nonghyupbank.official 팔로우·게시물 좋아요 1295→1296 · 올 한 해 다독임 + 친구 1명 태그(@jubi0514) 댓글 0초 전",
+   "no": 895,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "대한어머니회중앙회 계란 공급·안전관리·가격 인식조사 설문 이벤트",
+   "prize": "커피 기프티콘 선착순 800명 + 추첨 200명",
+   "deadline": "2026-12-19",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw/viewform",
+   "keys": [
+    "gshort:qfMacQre4qAkziS49",
+    "gform:1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw"
+   ],
+   "note": "32문항 6페이지(인식·구매·안전관리·가격·정책) 완주 · 30대·1명 가구·직접 구매·동네마트·동의 · ***-****-**** → 응답 기록",
+   "no": 894,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램+구글폼",
+   "title": "국민권익위원회 110 로고송 챌린지 나의 원픽을 찾아라 이벤트",
+   "prize": "CGV 영화관람권 3만원·교촌치킨 세트·투썸 음료권 (100명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.instagram.com/p/Dg9rqzFpSBx/",
+   "keys": [
+    "insta:Dg9rqzFpSBx",
+    "gform:1FAIpQLSdTN0si4iPmqiEiVfR4eBaNaJQ_0A1dQSXXsZsg2E99de_RlQ"
+   ],
+   "note": "acrc0229 팔로우·게시물 좋아요 196→197 · 6번 원픽 댓글 0초 전 · 폼(6번·인스타그램·[계정 비공개]·응모자·***-****-****·동의) 응답 기록",
+   "no": 893,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "자체사이트",
+   "title": "식생활교실 홈페이지 리뉴얼 기념 FLTI 식생활 유형 찾기 이벤트 (aT 한국농수산식품유통공사)",
+   "prize": "신세계상품권 1만원권 (300명)",
+   "deadline": "2026-12-23",
+   "url": "https://www.instagram.com/p/Dg9JvJSPrcM/",
+   "keys": [
+    "insta:Dg9JvJSPrcM",
+    "url:foodlife-edu.or.kr/flti/diagnosis"
+   ],
+   "note": "FLTI 진단 20문항 실제 완료(결과: 즉흥 미식 탐험가 FTEI) → 결과 화면 캡처를 이벤트 게시판 온라인 폼(formlow)에 업로드 + 응모자·***-****-****·인스타그램 경로·동의 → 접수번호 26934531",
+   "no": 892,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "동원TV 세상의 필요에 답하는 사람들 EP.22 아무 일도 없으면 칭찬 받는 직업",
+   "prize": "커피 기프티콘 10명·치킨 기프티콘 10명",
+   "deadline": "2026-12-27",
+   "url": "https://www.youtube.com/watch?v=DYGghDyXUdA",
+   "keys": [
+    "yt:DYGghDyXUdA",
+    "title:세상의필요에답하는사람들EP.22"
+   ],
+   "note": "구독 신규(맞춤 알림 설정됨)·좋아요 기존 622 유지 · 퇴근 전 점검 습관 댓글 0초 전(@jangbagunirob, 폼 없음)",
+   "no": 891,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "사연잇는사이 EP1 | 자립준비청년의 진짜 자립 (국가아동권리보장원)",
+   "prize": "올리브영 1만원권·네이버페이 3천 (120명)",
+   "deadline": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=auYjzOKlK0k",
+   "keys": [
+    "yt:auYjzOKlK0k",
+    "title:자립준비청년응원댓글이벤트"
+   ],
+   "note": "구독 신규·좋아요 1.4천 · 첫 자취 계약 경험 소감 댓글 0초 전(@jangbagunirob, 폼 없음)",
+   "no": 890,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "시온이야 X 달바 연말 구독자 이벤트 (어드벤트 캘린더)",
+   "prize": "달바 비타토닝 3종(미스트·세럼·크림) (5명)",
+   "deadline": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=G6vm7nOs4UU",
+   "keys": [
+    "yt:G6vm7nOs4UU",
+    "gle:UxWtgUq1XAnSc9cG6",
+    "gform:1FAIpQLSduPDv4Y90xUm_sp__N1bJD3acNs3FK6R3_92-xPqTrZJ6tGA"
+   ],
+   "note": "구독 신규·좋아요 420→421 · 가장 궁금한 제품(미스트) 댓글 0초 전 · 폼(@jangbagunirob·응모자·***-****-****·주소·52779) → 응답 기록",
+   "no": 889,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "Life-D 라잎디 《미드나잇 트레인》 구독자 이벤트",
+   "prize": "도서 《미드나잇 트레인》 (5명)",
+   "deadline": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=LzZ2Y1xH8Ag",
+   "keys": [
+    "yt:LzZ2Y1xH8Ag",
+    "gle:KWA1had3M5Gsf46v8",
+    "gform:1FAIpQLSdMtXltd0g9dpU_FjJW36dVjfuQg9jz9ws7WfkdjtD_nQrQUw"
+   ],
+   "note": "구독 신규·좋아요 254→255 · 하트(💚)로 시작하는 소감 댓글 0초 전 등록(이벤트 조건: 하트 맨앞) 후 댓글 수정으로 💚 추가 · 폼(@jangbagunirob·응모자·***-****-****·주소) → 응답 기록",
+   "no": 888,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "자동차주행거리통계 대국민 의견 설문조사 (자동차 주행거리 통계에 이런 항목이 생겼으면!)",
+   "prize": "경품 표기 없음 · 100명 추첨(한국교통안전공단)",
+   "deadline": "2026-12-18",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdC2MxpVigjskfRGYDJH-iuMQombZXOLEFo3luyyHajUh0K5Q/viewform",
+   "keys": [
+    "gform:1FAIpQLSdC2MxpVigjskfRGYDJH-iuMQombZXOLEFo3luyyHajUh0K5Q",
+    "title:자동차주행거리통계대국민의견설문조사"
+   ],
+   "note": "영상 퀴즈 정답 ②37.8km(TS 2025년 자동차 1대당 일평균 주행거리 37.8km 확인) · 희망 항목 3개(시·군·구별/구간별 차량 비율/월별·계절별) + 의견 + 응모자·***-****-****·동의 → 응답 기록",
+   "no": 887,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "[서울특별시광역치매센터] SNS구독 꾹! 치매 인식 가치(같이) 바꾸기 이벤트",
+   "prize": "메가커피 기프티콘 5,000원권 (100명)",
+   "deadline": "2026-12-18",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd0HvHgwRu3baZ2mjM_emIQsKfBFpQwhcIdKWqokzTOAxkkAg/viewform",
+   "keys": [
+    "gform:1FAIpQLSd0HvHgwRu3baZ2mjM_emIQsKfBFpQwhcIdKWqokzTOAxkkAg",
+    "insta:Dg_YMr6g2nQ"
+   ],
+   "note": "@seouldementia 기존 팔로잉 + 이벤트 게시물(Dg_YMr6g2nQ) 응모완료 댓글 · 퀴즈 ④치매안심 재산관리 서비스 · 남·20~30대·4점×3 + 번호 → 응답 기록",
+   "no": 886,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "초성으로 만나는 버추얼 새만금",
+   "prize": "스타벅스 e카드 1만원권 (25명)",
+   "deadline": "2026-12-20",
+   "url": "https://forms.gle/5p1mWZrfA6e1KXrL6",
+   "keys": [
+    "gle:5p1mWZrfA6e1KXrL6",
+    "gform:1FAIpQLSdd1h8A5NpWHbSsxkAY1lDa3kyrNvzK6pRlFIbAQuq74N-v2g"
+   ],
+   "note": "정답 \"미래의 새만금\"(@영문3개 분야 중 하나 · virtualsmg.go.kr 확인) · 인스타 [계정 비공개]·응모자·***-****-****·동의 → 응답 기록",
+   "no": 885,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026년 노년 자살예방 영상 「내 일상의 따뜻한 연결」 시청 및 퀴즈 참여",
+   "prize": "다이소 모바일 5,000원 상품권 (300명)",
+   "deadline": "2026-12-28",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA/viewform",
+   "keys": [
+    "gform:1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA"
+   ],
+   "note": "시청 O · 정답 ①(일상의 변화 살피고 서로 안부) · 생명사랑 마음이음TV 기존 구독 + 응모자·***-****-**** → 응답 기록",
+   "no": 884,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "네이버폼",
+   "title": "2026 농정원 인스타그램 채널 만족도 조사 (EPIS LAB)",
+   "prize": "네이버페이 1,000원권(300명)·파리바게뜨 케이크(5명)",
+   "deadline": "2026-12-20",
+   "url": "https://form.naver.com/response/5Hz0mOuPEx2",
+   "keys": [
+    "naverform:5Hz0mOuPEx2",
+    "title:2026농정원인스타그램채널만족도조사"
+   ],
+   "note": "무로그인 네이버폼(6단계) · 시청빈도 거의 매일·발견경로 2개·릴스 만족 5점×3·의견 2건 + ***-****-****·동의 → \"답변이 제출되었습니다\"",
+   "no": 883,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
   {
    "platform": "구글폼",
    "title": "2026 용인문화재단 5대사업을 뽑아주세요!",
@@ -18173,450 +18429,6 @@
     "naverform:JjrD6W0OeUR",
     "title:로봇랜드3백만번째고객감사"
    ]
-  },
-  {
-   "platform": "네이버폼",
-   "title": "2026 농정원 인스타그램 채널 만족도 조사 (EPIS LAB)",
-   "prize": "네이버페이 1,000원권(300명)·파리바게뜨 케이크(5명)",
-   "deadline": "2026-12-20",
-   "url": "https://form.naver.com/response/5Hz0mOuPEx2",
-   "keys": [
-    "naverform:5Hz0mOuPEx2",
-    "title:2026농정원인스타그램채널만족도조사"
-   ],
-   "note": "무로그인 네이버폼(6단계) · 시청빈도 거의 매일·발견경로 2개·릴스 만족 5점×3·의견 2건 + 010-5855-5709·동의 → \"답변이 제출되었습니다\"",
-   "no": 883,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "구글폼",
-   "title": "2026년 노년 자살예방 영상 「내 일상의 따뜻한 연결」 시청 및 퀴즈 참여",
-   "prize": "다이소 모바일 5,000원 상품권 (300명)",
-   "deadline": "2026-12-28",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA/viewform",
-   "keys": [
-    "gform:1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA"
-   ],
-   "note": "시청 O · 정답 ①(일상의 변화 살피고 서로 안부) · 생명사랑 마음이음TV 기존 구독 + 이진호·010-5855-5709 → 응답 기록",
-   "no": 884,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "구글폼",
-   "title": "초성으로 만나는 버추얼 새만금",
-   "prize": "스타벅스 e카드 1만원권 (25명)",
-   "deadline": "2026-12-20",
-   "url": "https://forms.gle/5p1mWZrfA6e1KXrL6",
-   "keys": [
-    "gle:5p1mWZrfA6e1KXrL6",
-    "gform:1FAIpQLSdd1h8A5NpWHbSsxkAY1lDa3kyrNvzK6pRlFIbAQuq74N-v2g"
-   ],
-   "note": "정답 \"미래의 새만금\"(@영문3개 분야 중 하나 · virtualsmg.go.kr 확인) · 인스타 yougyeom0·이진호·010-5855-5709·동의 → 응답 기록",
-   "no": 885,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "구글폼",
-   "title": "[서울특별시광역치매센터] SNS구독 꾹! 치매 인식 가치(같이) 바꾸기 이벤트",
-   "prize": "메가커피 기프티콘 5,000원권 (100명)",
-   "deadline": "2026-12-18",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd0HvHgwRu3baZ2mjM_emIQsKfBFpQwhcIdKWqokzTOAxkkAg/viewform",
-   "keys": [
-    "gform:1FAIpQLSd0HvHgwRu3baZ2mjM_emIQsKfBFpQwhcIdKWqokzTOAxkkAg",
-    "insta:Dg_YMr6g2nQ"
-   ],
-   "note": "@seouldementia 기존 팔로잉 + 이벤트 게시물(Dg_YMr6g2nQ) 응모완료 댓글 · 퀴즈 ④치매안심 재산관리 서비스 · 남·20~30대·4점×3 + 번호 → 응답 기록",
-   "no": 886,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "구글폼",
-   "title": "자동차주행거리통계 대국민 의견 설문조사 (자동차 주행거리 통계에 이런 항목이 생겼으면!)",
-   "prize": "경품 표기 없음 · 100명 추첨(한국교통안전공단)",
-   "deadline": "2026-12-18",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdC2MxpVigjskfRGYDJH-iuMQombZXOLEFo3luyyHajUh0K5Q/viewform",
-   "keys": [
-    "gform:1FAIpQLSdC2MxpVigjskfRGYDJH-iuMQombZXOLEFo3luyyHajUh0K5Q",
-    "title:자동차주행거리통계대국민의견설문조사"
-   ],
-   "note": "영상 퀴즈 정답 ②37.8km(TS 2025년 자동차 1대당 일평균 주행거리 37.8km 확인) · 희망 항목 3개(시·군·구별/구간별 차량 비율/월별·계절별) + 의견 + 이진호·010-5855-5709·동의 → 응답 기록",
-   "no": 887,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브+구글폼",
-   "title": "Life-D 라잎디 《미드나잇 트레인》 구독자 이벤트",
-   "prize": "도서 《미드나잇 트레인》 (5명)",
-   "deadline": "2026-12-17",
-   "url": "https://www.youtube.com/watch?v=LzZ2Y1xH8Ag",
-   "keys": [
-    "yt:LzZ2Y1xH8Ag",
-    "gle:KWA1had3M5Gsf46v8",
-    "gform:1FAIpQLSdMtXltd0g9dpU_FjJW36dVjfuQg9jz9ws7WfkdjtD_nQrQUw"
-   ],
-   "note": "구독 신규·좋아요 254→255 · 하트(💚)로 시작하는 소감 댓글 0초 전 등록(이벤트 조건: 하트 맨앞) 후 댓글 수정으로 💚 추가 · 폼(@jangbagunirob·이진호·010-5855-5709·주소) → 응답 기록",
-   "no": 888,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브+구글폼",
-   "title": "시온이야 X 달바 연말 구독자 이벤트 (어드벤트 캘린더)",
-   "prize": "달바 비타토닝 3종(미스트·세럼·크림) (5명)",
-   "deadline": "2026-12-17",
-   "url": "https://www.youtube.com/watch?v=G6vm7nOs4UU",
-   "keys": [
-    "yt:G6vm7nOs4UU",
-    "gle:UxWtgUq1XAnSc9cG6",
-    "gform:1FAIpQLSduPDv4Y90xUm_sp__N1bJD3acNs3FK6R3_92-xPqTrZJ6tGA"
-   ],
-   "note": "구독 신규·좋아요 420→421 · 가장 궁금한 제품(미스트) 댓글 0초 전 · 폼(@jangbagunirob·이진호·010-5855-5709·주소·52779) → 응답 기록",
-   "no": 889,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "사연잇는사이 EP1 | 자립준비청년의 진짜 자립 (국가아동권리보장원)",
-   "prize": "올리브영 1만원권·네이버페이 3천 (120명)",
-   "deadline": "2026-12-30",
-   "url": "https://www.youtube.com/watch?v=auYjzOKlK0k",
-   "keys": [
-    "yt:auYjzOKlK0k",
-    "title:자립준비청년응원댓글이벤트"
-   ],
-   "note": "구독 신규·좋아요 1.4천 · 첫 자취 계약 경험 소감 댓글 0초 전(@jangbagunirob, 폼 없음)",
-   "no": 890,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "동원TV 세상의 필요에 답하는 사람들 EP.22 아무 일도 없으면 칭찬 받는 직업",
-   "prize": "커피 기프티콘 10명·치킨 기프티콘 10명",
-   "deadline": "2026-12-27",
-   "url": "https://www.youtube.com/watch?v=DYGghDyXUdA",
-   "keys": [
-    "yt:DYGghDyXUdA",
-    "title:세상의필요에답하는사람들EP.22"
-   ],
-   "note": "구독 신규(맞춤 알림 설정됨)·좋아요 기존 622 유지 · 퇴근 전 점검 습관 댓글 0초 전(@jangbagunirob, 폼 없음)",
-   "no": 891,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "자체사이트",
-   "title": "식생활교실 홈페이지 리뉴얼 기념 FLTI 식생활 유형 찾기 이벤트 (aT 한국농수산식품유통공사)",
-   "prize": "신세계상품권 1만원권 (300명)",
-   "deadline": "2026-12-23",
-   "url": "https://www.instagram.com/p/Dg9JvJSPrcM/",
-   "keys": [
-    "insta:Dg9JvJSPrcM",
-    "url:foodlife-edu.or.kr/flti/diagnosis"
-   ],
-   "note": "FLTI 진단 20문항 실제 완료(결과: 즉흥 미식 탐험가 FTEI) → 결과 화면 캡처를 이벤트 게시판 온라인 폼(formlow)에 업로드 + 이진호·010-5855-5709·인스타그램 경로·동의 → 접수번호 26934531",
-   "no": 892,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "인스타그램+구글폼",
-   "title": "국민권익위원회 110 로고송 챌린지 나의 원픽을 찾아라 이벤트",
-   "prize": "CGV 영화관람권 3만원·교촌치킨 세트·투썸 음료권 (100명)",
-   "deadline": "2026-12-22",
-   "url": "https://www.instagram.com/p/Dg9rqzFpSBx/",
-   "keys": [
-    "insta:Dg9rqzFpSBx",
-    "gform:1FAIpQLSdTN0si4iPmqiEiVfR4eBaNaJQ_0A1dQSXXsZsg2E99de_RlQ"
-   ],
-   "note": "acrc0229 팔로우·게시물 좋아요 196→197 · 6번 원픽 댓글 0초 전 · 폼(6번·인스타그램·yougyeom0·이진호·010-5855-5709·동의) 응답 기록",
-   "no": 893,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "구글폼",
-   "title": "대한어머니회중앙회 계란 공급·안전관리·가격 인식조사 설문 이벤트",
-   "prize": "커피 기프티콘 선착순 800명 + 추첨 200명",
-   "deadline": "2026-12-19",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw/viewform",
-   "keys": [
-    "gshort:qfMacQre4qAkziS49",
-    "gform:1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw"
-   ],
-   "note": "32문항 6페이지(인식·구매·안전관리·가격·정책) 완주 · 30대·1명 가구·직접 구매·동네마트·동의 · 010-5855-5709 → 응답 기록",
-   "no": 894,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "인스타그램",
-   "title": "NH농협 올원 연말 감사제 댓글 이벤트",
-   "prize": "반클리프 스위트 알함브라 펜던트 (2126명)",
-   "deadline": "2026-12-31",
-   "url": "https://www.instagram.com/p/DgqxiTFgnDm/",
-   "keys": [
-    "insta:DgqxiTFgnDm"
-   ],
-   "note": "nh.nonghyupbank.official 팔로우·게시물 좋아요 1295→1296 · 올 한 해 다독임 + 친구 1명 태그(@jubi0514) 댓글 0초 전",
-   "no": 895,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "인스타그램",
-   "title": "2026년 양주시 BEST 소식을 뽑아주세요",
-   "prize": "투썸플레이스 떠먹는 스초생 쿠폰 (20명)",
-   "deadline": "2026-12-20",
-   "url": "https://www.instagram.com/p/Dgwp4WxmBm8/",
-   "keys": [
-    "insta:Dgwp4WxmBm8"
-   ],
-   "note": "yangju_city 팔로우·게시물 좋아요 575 유지 · 항목별 1개씩 3선(생활안전보험·천일홍 가을페스타·양주사랑상품권 첫 출시) + 친구 1명 태그(@jubi0514) 댓글 0초 전",
-   "no": 896,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "스토리테일러 홍보신3 EP.19 숫자로 세어본 2026 홍보신 이색 랭킹 댓글 이벤트",
-   "prize": "신세계상품권 3만원권 (3명)",
-   "deadline": "2026-12-23",
-   "url": "https://www.youtube.com/watch?v=cXm2C4YVmV0",
-   "keys": [
-    "yt:cXm2C4YVmV0"
-   ],
-   "note": "스토리테일러 구독·본편 좋아요 기존 유지(구독/좋아요 상태 확인) · 20개 직무 체험·이동거리 3,212km·촬영 165시간 언급한 소감 댓글 0초 전(@jangbagunirob)",
-   "no": 897,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "구글폼",
-   "title": "[지방시대위원회 국민 의견 수렴 설문] 우리 지역, 어떤 미래를 꿈꾸나요?",
-   "prize": "우수 응답 상금 30만원(1명)·10만원(3명)·5만원(6명) + 네이버페이 5천원(10명)",
-   "deadline": "2026-12-20",
-   "url": "https://forms.gle/y8seVd2prmHmaRTo9",
-   "keys": [
-    "gshort:y8seVd2prmHmaRTo9",
-    "gform:1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw"
-   ],
-   "note": "4페이지 완주 · 남성·30대·부울경(부산·울산·경남)·자영업·일자리·경제·위원회 인지도 \"아니오\" · 5극3특 \"매우 찬성\" · 의견 3건 작성(일자리·교육의료·청년소상공인 지원) · 010-5855-5709·동의 → \"설문에 응해주셔서 감사합니다\" 확인",
-   "no": 898,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "구글폼",
-   "title": "2026년 경기도농수산진흥원 10대 사업 선정 및 2027년 사업 수요조사",
-   "prize": "메가MGC커피 아메리카노 (50명)",
-   "deadline": "2026-12-21",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSf9y29lrsF2QpPkBiu3j5f0kwpPaRRD6vOjMYAcI4tF80yqEg/viewform",
-   "keys": [
-    "gform:1FAIpQLSf9y29lrsF2QpPkBiu3j5f0kwpPaRRD6vOjMYAcI4tF80yqEg"
-   ],
-   "note": "Q1 사업 5선(할인쿠폰·천원의아침밥·먹거리광장·친환경학교급식·취약계층꾸러미)·Q2 이유 3선·Q3~Q5 각 3선·Q6 의견(사용처 확대·원산지 표시) · 30대·남성·거주지 기타=경상남도 진주시(사실대로)·이진호·010-5855-5709·동의 → \"설문에 참여해 주셔서 감사합니다\" 확인",
-   "no": 899,
-   "appliedAt": "2026-12-17",
-   "result": "대기",
-   "announcedAt": "",
-   "deadlineTime": ""
-  },
-  {
-   "appliedAt": "2026-12-17",
-   "platform": "인스타그램+네이버폼",
-   "title": "올해 코레일 최고의 서비스 투표하고 커피 받자 이벤트",
-   "prize": "아메리카노 기프티콘 (500명)",
-   "deadline": "2026-12-31",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DhCQ5C1ihkN",
-   "result": "대기",
-   "announcedAt": "2027-01-08",
-   "note": "@korail_official_ 신규 팔로우 · 프로필 링크 → form.naver.com/response/1sMoU0ZbSt3 (로그인 없이 열림) · 2026 베스트 서비스 3개 선택(코레일+ 통합앱·10분 이내 무위약금 환불·수도권 15분 재승차 면제) + 동의·이진호·010-5855-5709 → \"답변이 제출되었습니다\"",
-   "keys": [
-    "insta:dhcq5c1ihkn",
-    "naverform:1smou0zbst3",
-    "title:올해코레일최고의서비스투표하고커피받자이벤트"
-   ],
-   "no": 900
-  },
-  {
-   "appliedAt": "2026-12-17",
-   "platform": "인스타그램",
-   "title": "[대한민국 정부] 20만 팔로워 감사 댓글 이벤트",
-   "prize": "디지털 온누리상품권 5천원권 (200명)",
-   "deadline": "2026-12-27",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/Dg9o7qDh1f-",
-   "result": "대기",
-   "announcedAt": "2026-12-31",
-   "note": "@gov_korea 신규 팔로우·좋아요 2106→2107 · \"청년 지원금 신청 기간을 카드뉴스에서 처음 알았어요…20만 팔로워 축하드려요!\" 댓글 2초 전 등록",
-   "keys": [
-    "insta:dg9o7qdh1f-",
-    "title:정부SNS도움받은경험적고온누리상품권받자이벤트"
-   ],
-   "no": 901
-  },
-  {
-   "appliedAt": "2026-12-17",
-   "platform": "인스타그램",
-   "title": "전주대학교 2026 콘텐츠 어워즈 댓글 이벤트",
-   "prize": "배민 5만원권·교촌 허니콤보·배라 파인트·스타벅스 등 (204명)",
-   "deadline": "2026-12-29",
-   "deadlineTime": "",
-   "url": "https://www.instagram.com/p/DhASXYJE_O7",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "@jjuniv 신규 팔로우·좋아요 196→197 · 후보작 \"친구가 없는 나\" 감상평 댓글 2초 전 등록 (폼 없음)",
-   "keys": [
-    "insta:dhasxyje_o7",
-    "title:전주대학교2026콘텐츠어워즈댓글이벤트"
-   ],
-   "no": 902
-  },
-  {
-   "appliedAt": "2026-12-17",
-   "platform": "유튜브",
-   "title": "To. 나의 선생님께 메시지 이벤트 (더케이한국교직원공제회)",
-   "prize": "네이버페이 1만원권 (200명)",
-   "deadline": "2026-12-17",
-   "deadlineTime": "",
-   "url": "https://www.youtube.com/watch?v=gTgM3SaeBc8",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "더케이한국교직원공제회 구독(기존)·좋아요 333→334 · 선생님께 감사 메시지 댓글 0초 전 등록 (폼 없음)",
-   "keys": [
-    "yt:gtgm3saebc8",
-    "title:to나의선생님께메시지이벤트"
-   ],
-   "no": 903
-  },
-  {
-   "appliedAt": "2026-12-17",
-   "platform": "인스타그램+네이버폼",
-   "title": "2026년 독립기념관 홈페이지 만족도 조사 이벤트",
-   "prize": "커피 모바일 기프티콘 (300명)",
-   "deadline": "2026-12-22",
-   "deadlineTime": "",
-   "url": "https://form.naver.com/response/BYiOG26JTJ9",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "naver.me/xfb2S7bA→form.naver.com/response/BYiOG26JTJ9 가 로그인 없이 열려 18문항(만족도 14문항+의견)+동의·이진호·010-5855-5709 제출 완료 · @koreai815 참여완료 댓글 등록(339→340)",
-   "keys": [
-    "gform:BYiOG26JTJ9",
-    "insta:dhcjyraj_qc",
-    "title:2026년독립기념관홈페이지만족도조사이벤트"
-   ],
-   "no": 904
-  },
-  {
-   "appliedAt": "2026-12-17",
-   "platform": "인스타그램+구글폼",
-   "title": "닥터피엘 행복다락방 소중한 사람 칭찬 사연 이벤트",
-   "prize": "플레이풀 키트(종이왕관·미니상장·세면대필터·크레용) (200명)",
-   "deadline": "2026-12-27",
-   "deadlineTime": "",
-   "url": "https://forms.gle/RXfQnWaWGJy7AWAx8",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "@dr.piel_official 신규 팔로우 · 사연 3문항(어머니·우리집 새벽불 끄는 대장상·사연)+동의·이진호·010-5855-5709·주소·yougyeom0·팔로우 완료 → 응답 기록 · 인스타 댓글 등록(50→51)",
-   "keys": [
-    "gform:RXfQnWaWGJy7AWAx8",
-    "insta:dg6_d7ykkmq",
-    "title:닥터피엘행복다락방소중한사람칭찬사연이벤트"
-   ],
-   "no": 905
-  },
-  {
-   "appliedAt": "2026-12-17",
-   "platform": "인스타그램+구글폼",
-   "title": "사이버진로교육센터 강의명 초성 퀴즈 이벤트 (한국고용정보원)",
-   "prize": "컴포즈커피 핫 아메리카노 (600명)",
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "url": "https://forms.gle/X1JEV7Hh7F7SMjYb7",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "포스터 초성 'ㅈㄹㅇㅅㄱㅈ' → 정답 '진로의사결정' · @cyberedu_keis 좋아요 완료 · 폼(yougyeom0·이진호·010-5855-5709·정답·동의) → 응답 기록 (work.go.kr은 이 환경에서 접속 차단이라 사이트 검색 대신 포스터 초성으로 판단)",
-   "keys": [
-    "gform:X1JEV7Hh7F7SMjYb7",
-    "insta:dg6kmkcztiz",
-    "title:사이버진로교육센터강의명초성퀴즈이벤트"
-   ],
-   "no": 906
-  },
-  {
-   "appliedAt": "2026-12-17",
-   "platform": "인스타그램+구글폼",
-   "title": "동래구 평생학습 수요조사 이벤트",
-   "prize": "커피쿠폰 (300명)",
-   "deadline": "2026-12-24",
-   "deadlineTime": "",
-   "url": "https://forms.gle/F9hLTra2UvXDC3FC9",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "@dongnae_official 신규 팔로우 · 30문항 5페이지 완주(30대·남·'동래구 외 거주'·자영업·AI 실습 희망)+동의 2건·010-5855-5709 → 응답 기록",
-   "keys": [
-    "gform:F9hLTra2UvXDC3FC9",
-    "insta:dgwldqczccl",
-    "title:동래구평생학습수요조사이벤트"
-   ],
-   "no": 907
-  },
-  {
-   "appliedAt": "2026-12-17",
-   "platform": "유튜브",
-   "title": "울산시청TV 구독 이벤트 꽁꽁 얼어붙은 5만 격파 달려라 스노우볼",
-   "prize": "교촌 허니한마리+콜라(20명)·베라 파인트(60명)·투썸 아메리카노(120명) 등 (500명)",
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "url": "https://www.youtube.com/post/Ugkx8KK0TiYmdjZ5pHr3PHP_OfK3cKf69kBg",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "커뮤니티 게시물 좋아요 상태(197 포함) · 눈덩이 게임 소감 댓글 0초 전 등록 · 채널 구독 여부는 크레딧 소진으로 미확인",
-   "keys": [
-    "ytpost:Ugkx8KK0TiYmdjZ5pHr3PHP_OfK3cKf69kBg",
-    "title:울산시청TV구독이벤트꽁꽁얼어붙은5만격파달려라스노우볼"
-   ],
-   "no": 908
   }
  ]
 }

@@ -70,6 +70,14 @@
 "prize": "총 3천만원~1천만원 · 1등 500만원",
 "who": "제한없음"
 },
+"112588": {
+"at": "2026-12-18T08:07:00+09:00",
+"deadline": "2026-12-31",
+"home": "https://startupgenius.xyz/audition",
+"host": "창업천재단 주식회사",
+"prize": "총 5천만원이상",
+"who": "대학생, 청소년"
+},
 "112589": {
 "at": "2026-12-16T12:06:16+09:00",
 "deadline": "2027-01-05",
@@ -380,6 +388,14 @@
 "prize": "총 5천만원이상 · 1등 1,000만원",
 "who": "대학생, 기타"
 },
+"112881": {
+"at": "2026-12-18T08:07:00+09:00",
+"deadline": "2027-01-10",
+"home": "https://awards.aimmovie.com/",
+"host": "에임무비",
+"prize": "총 1천만원이하 · 1등 300만원",
+"who": "일반인, 대학생, 기타"
+},
 "112904": {
 "at": "2026-12-16T16:06:02+09:00",
 "deadline": "2027-01-03",
@@ -443,6 +459,13 @@
 "host": "(재)광주광역시경제진흥상생일자리재단 / 212디자인",
 "who": "제한없음"
 },
+"112933": {
+"at": "2026-12-18T08:07:00+09:00",
+"deadline": "2027-02-09",
+"home": "http://seoulskate.kr/Event/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=176927699&t=board",
+"host": "서울특별시체육회",
+"who": ""
+},
 "112944": {
 "at": "2026-12-16T16:06:02+09:00",
 "deadline": "2027-01-13",
@@ -457,6 +480,13 @@
 "home": "https://studio.dobogo.app/awards/ko/?utm_source=wevity&utm_medium=community&utm_campaign=awards_director_kr",
 "host": "Dobogo (Fana AI)",
 "prize": "총 5천만원~3천만원 · 1등 15,000달러",
+"who": "일반인, 대학생"
+},
+"112972": {
+"at": "2026-12-18T08:07:00+09:00",
+"deadline": "2027-01-10",
+"host": "(주)천년의시작",
+"prize": "총 1천만원이하 · 1등 100만원",
 "who": "일반인, 대학생"
 }
 }
