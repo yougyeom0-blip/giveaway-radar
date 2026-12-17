@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T16:33:53+09:00",
+ "generatedAt": "2026-12-17T16:47:03+09:00",
  "today": "2026-12-17",
  "source": "서브폰 1 장부 441",
- "count": 655,
+ "count": 660,
  "summary": {
-  "total": 655,
+  "total": 660,
   "won": 0,
   "lost": 0,
-  "wait": 655
+  "wait": 660
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1051,7 +1051,21 @@
   "insta:Dg9JvJSPrcM": 652,
   "insta:DhCQ5C1ihkN": 653,
   "gform:1FAIpQLSfrumMtReljgD4VmFF-7S0APoPVxOVcVWTyRk_-O1bQH5QijQ": 654,
-  "insta:DhASXYJE_O7": 655
+  "insta:DhASXYJE_O7": 655,
+  "yt:EP8HSD1hjFk": 656,
+  "url:youtube.com/watch?v=EP8HSD1hjFk": 656,
+  "gform:1FAIpQLSdtLzsRyYRhUXBAevyZvZyii1KCQRlmCeeomelvZ2vTZkIP2Q": 656,
+  "yt:rbFyuEBoplk": 657,
+  "url:youtube.com/watch?v=rbFyuEBoplk": 657,
+  "naverform:BPRrNK5fb8f": 658,
+  "yt:OrNwWzdOqug": 658,
+  "url:youtube.com/watch?v=OrNwWzdOqug": 658,
+  "naverform:66Ba5rXOxDZ": 659,
+  "yt:RJjeKIIDp7w": 659,
+  "url:youtube.com/watch?v=RJjeKIIDp7w": 659,
+  "naverform:8j7Ga4N2XDa": 660,
+  "yt:ZrdZn-59Bwg": 660,
+  "url:youtube.com/watch?v=ZrdZn-59Bwg": 660
  },
  "entries": [
   {
@@ -11934,6 +11948,95 @@
     "insta:DhASXYJE_O7"
    ],
    "no": 655,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[신협중앙회] 우리 일상의 힘! 신협 어부바즈 15s CF 론칭 이벤트",
+   "prize": "커피 모바일 쿠폰 (100명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=EP8HSD1hjFk",
+   "announcedAt": "2026-12-30",
+   "note": "허니팁(@허니팁들) 구독·좋아요 + '나만의 히어로' 댓글 → 구글폼에 구독인증·댓글인증 캡처 2장과 닉네임·연락처 제출",
+   "keys": [
+    "yt:EP8HSD1hjFk",
+    "url:youtube.com/watch?v=EP8HSD1hjFk",
+    "gform:1FAIpQLSdtLzsRyYRhUXBAevyZvZyii1KCQRlmCeeomelvZ2vTZkIP2Q"
+   ],
+   "no": 656,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[한국은행] 궁금한은 | 한국은행이 국내에서 금을 사는 이유 댓글 이벤트",
+   "prize": "메가커피 모바일상품권 1만원권 (50명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=rbFyuEBoplk",
+   "announcedAt": "2026-12-24",
+   "note": "허니팁 구독·좋아요 + O/X 퀴즈 정답(1) X, 2) X, 3) X) 댓글 등록",
+   "keys": [
+    "yt:rbFyuEBoplk",
+    "url:youtube.com/watch?v=rbFyuEBoplk"
+   ],
+   "no": 657,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "청주시의회 댓글 이벤트 '나만 알고 싶은 청주 찐 맛집 당신의 원픽은?'",
+   "prize": "SPC통합모바일상품권 1만원권 (50명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/BPRrNK5fb8f",
+   "announcedAt": "2026-12-23",
+   "note": "허니팁 구독·좋아요 + [청주 서문시장 삼겹살거리] 추천 댓글 → 네이버폼에 댓글·영상 함께 보이는 캡처 제출",
+   "keys": [
+    "naverform:BPRrNK5fb8f",
+    "yt:OrNwWzdOqug",
+    "url:youtube.com/watch?v=OrNwWzdOqug"
+   ],
+   "no": 658,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "[국립민속박물관] 세계민속관 사전 토크쇼 EP.1 댓글 이벤트",
+   "prize": "투썸플레이스 1만원 모바일 기프티콘 (50명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/66Ba5rXOxDZ",
+   "announcedAt": "",
+   "note": "허니팁 구독·좋아요 + 감상평 댓글 → 네이버폼에 구독 인증·댓글 인증 캡처 2장 제출",
+   "keys": [
+    "naverform:66Ba5rXOxDZ",
+    "yt:RJjeKIIDp7w",
+    "url:youtube.com/watch?v=RJjeKIIDp7w"
+   ],
+   "no": 659,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "[광명시] AI MV - K컬처 광명 돔구장 유치 응원 댓글 이벤트",
+   "prize": "치킨 20명 / 아이스크림 100명 (총 120명)",
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/8j7Ga4N2XDa",
+   "announcedAt": "2027-01-04",
+   "note": "허니팁 구독·좋아요 + 돔구장 유치 응원 댓글 → 네이버폼에 댓글 캡처 제출",
+   "keys": [
+    "naverform:8j7Ga4N2XDa",
+    "yt:ZrdZn-59Bwg",
+    "url:youtube.com/watch?v=ZrdZn-59Bwg"
+   ],
+   "no": 660,
    "appliedAt": "2026-12-17",
    "result": "대기"
   }
