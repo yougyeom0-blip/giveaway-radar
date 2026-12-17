@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T08:08:39+09:00",
+ "generatedAt": "2026-12-18T08:27:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 891,
+ "count": 897,
  "summary": {
-  "total": 891,
+  "total": 897,
   "won": 3,
   "lost": 31,
-  "wait": 857,
+  "wait": 863,
   "withAnnounce": 291,
   "announcePassed": 83
  },
@@ -2988,6 +2988,108 @@
   }
  },
  "entries": [
+  {
+   "appliedAt": "2026-12-18",
+   "platform": "네이버폼",
+   "title": "2026년 12월호 <서대문마당>, 어떻게 보셨나요?",
+   "prize": "모바일 상품권 (50명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/FX5okueVEJl",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼 무로그인 열림 · 12월호 소식지 설문(기사 감상평·의견·주소·연락처) 제출 완료 · 서대문마당 구독·우편발송 동의 포함",
+   "keys": [
+    "naverform:FX5okueVEJl",
+    "title:서대문마당어떻게보셨나요"
+   ],
+   "no": 914
+  },
+  {
+   "appliedAt": "2026-12-18",
+   "platform": "네이버폼",
+   "title": "2026년 시 공식 유튜브 채널 만족도 조사 (의정부시)",
+   "prize": "의돌이·랑이 텀블러 세트 (50명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/CPmFNbo2OyF",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼 무로그인 열림 · 만족도문항 13개+유튜브 ID(@jangbagunirob) 제출 완료 · 유튜브 채널 구독 별도 조건 아님",
+   "keys": [
+    "naverform:CPmFNbo2OyF",
+    "title:시공식유튜브채널만족도조사"
+   ],
+   "no": 913
+  },
+  {
+   "appliedAt": "2026-12-18",
+   "platform": "네이버폼",
+   "title": "2026년 12월 제주 관광 데이터 한 판! 설문 데이터로 만나는 제주 여행 이야기",
+   "prize": "네이버페이 포인트 1만원 (퀴즈 만점자 중 50명 추첨)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/6HNYBNx9kx1",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼 무로그인 열림 · 2025 제주 방문관광객 실태조사 기반 5문항(③자연경관 감상·①가족/친지·④일반 렌터카·②3.75일·③산/오름/올레길 트레킹) + 의견 제출 완료",
+   "keys": [
+    "naverform:6HNYBNx9kx1",
+    "title:제주관광데이터한판설문데이터로만나는제주여행이야기"
+   ],
+   "no": 912
+  },
+  {
+   "appliedAt": "2026-12-18",
+   "platform": "네이버폼",
+   "title": "2026년 국립농업박물관 문화상품 공모전 선정작 선호도 조사",
+   "prize": "펜슬 파우치 (50명 추첨)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/HGXHQpO0R8Z",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼 무로그인 열림 · 7페이지 25문항 선호도 조사 + 인적사항 제출 완료",
+   "keys": [
+    "naverform:HGXHQpO0R8Z",
+    "title:국립농업박물관문화상품공모전선정작선호도조사"
+   ],
+   "no": 911
+  },
+  {
+   "appliedAt": "2026-12-18",
+   "platform": "자체사이트",
+   "title": "전력을 다해 맞혀라! 전력퀴즈 2차 (한국전력)",
+   "prize": "투썸플레이스 아메리카노 기프티콘 (100명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://www.kepcoquiz.kr/",
+   "result": "대기",
+   "announcedAt": "2027-01-07",
+   "note": "퀴즈 3문항(②11년·①약 9분·③혁신상 5관왕) 정답 + 휴대전화 제출 완료 · 당첨 2027-01-07 개별 문자",
+   "keys": [
+    "url:kepcoquiz.kr",
+    "title:전력을다해맞혀라전력퀴즈2차"
+   ],
+   "no": 910
+  },
+  {
+   "appliedAt": "2026-12-18",
+   "platform": "네이버폼",
+   "title": "2026년도 사학연금 청렴·반부패 추진 효과성 설문조사",
+   "prize": "배스킨라빈스 아이스크림 (응답자 중 100명 추첨)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/Kz66z735RmU",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼 무로그인 열림 · 21페이지 설문(동의·이름·연락처·5점 척도 8문항·자유의견) 제출 완료 · 당첨 12/23 이내 개별 안내",
+   "keys": [
+    "naverform:Kz66z735RmU",
+    "title:사학연금청렴반부패추진효과성설문조사"
+   ],
+   "no": 909
+  },
   {
    "appliedAt": "2026-12-17",
    "platform": "유튜브",
