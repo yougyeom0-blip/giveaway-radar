@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-18T09:25:00+09:00",
+ "generatedAt": "2026-12-18T08:45:00+09:00",
  "today": "2026-12-18",
  "source": "서브폰 2 장부 944",
- "count": 944,
+ "count": 952,
  "summary": {
-  "total": 929,
+  "total": 952,
   "won": 1,
   "lost": 2,
-  "wait": 913,
-  "withAnnounce": 548,
+  "wait": 949,
+  "withAnnounce": 584,
   "announcePassed": 0
  },
  "byKey": {
@@ -2142,7 +2142,23 @@
   "url:https://www.instagram.com/p/DhAR0hLCWYW/": 943,
   "title:타코벨 LET IT DRIP 캠페인 온라인 이벤트": 943,
   "url:https://www.instagram.com/p/Dg9Y8QEEzCk/": 944,
-  "title:연극 〈인트라 무로스〉 초대권 이벤트": 944
+  "title:연극 〈인트라 무로스〉 초대권 이벤트": 944,
+  "url:https://youtu.be/53CqaM15yng": 1,
+  "title:다크플래쉬 DK2000 MESH 출시 기념 유튜브 구독 댓글 이벤트": 1,
+  "url:https://www.youtube.com/watch?v=va1oSGn1a_0": 1,
+  "title:밍끼록 2026 연말회고 문구 나눔 이벤트": 1,
+  "url:https://www.youtube.com/watch?v=R-BhdxjREl4": 1,
+  "title:룬구소 [메이플 챌섭 이벤트] 넥슨캐시·금손은손": 1,
+  "url:https://www.youtube.com/watch?v=mOsjbPzdK7A": 1,
+  "title:노랑돌 REDRAGON K768 PRO 구독자 이벤트": 1,
+  "url:https://www.youtube.com/watch?v=-7fIujg8tdc": 1,
+  "title:워터멜로로그 watermelo log 크리스마스를 핑계로 선물을 뿌려 봅니다.. (~12/19)": 1,
+  "url:https://www.youtube.com/watch?v=LdmFIUQnIl0": 1,
+  "title:오뽑얼 인형뽑기 ep.25 구독자 500명 달성 기념 구독자 이벤트 (~12/19)": 1,
+  "url:https://www.youtube.com/shorts/3hNb6rSh7gI": 1,
+  "title:아쿠아플라넷 신입사원 애칭 공모 이벤트": 1,
+  "url:https://docs.google.com/forms/d/e/1FAIpQLSdb5xyvzYZQ6rbhB4EY1NKmQ6bVCZREio9yEVpApXG0Twwdlw/viewform": 1,
+  "title:인문360 유튜브 감상평 이벤트": 1
  },
  "entries": [
   {
@@ -18521,6 +18537,142 @@
    "keys": [
     "url:https://www.instagram.com/p/Dg9Y8QEEzCk/",
     "title:연극 〈인트라 무로스〉 초대권 이벤트"
+   ]
+  },
+  {
+   "no": 945,
+   "appliedAt": "2026-12-18",
+   "title": "다크플래쉬 DK2000 MESH 출시 기념 유튜브 구독 댓글 이벤트",
+   "prize": "darkFlash DK2000 MESH 케이스 (2명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://youtu.be/53CqaM15yng",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "구독 기존 유지·전면 메쉬·140mm 팬·먼지 필터 개선점 담은 응원 댓글 게시(@gamethreesang 0초 전 확인)",
+   "keys": [
+    "url:https://youtu.be/53CqaM15yng",
+    "title:다크플래쉬 DK2000 MESH 출시 기념 유튜브 구독 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 946,
+   "appliedAt": "2026-12-18",
+   "title": "밍끼록 2026 연말회고 문구 나눔 이벤트",
+   "prize": "문구 나눔 선물 (5명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=va1oSGn1a_0",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "좋아요 후 21:30 무인양품 2027 캘린더·20:22 원형 스티커 타임스탬프+신청 이유 댓글 게시(0초 전 확인)",
+   "keys": [
+    "url:https://www.youtube.com/watch?v=va1oSGn1a_0",
+    "title:밍끼록 2026 연말회고 문구 나눔 이벤트"
+   ]
+  },
+  {
+   "no": 947,
+   "appliedAt": "2026-12-18",
+   "title": "룬구소 [메이플 챌섭 이벤트] 넥슨캐시·금손은손",
+   "prize": "넥슨캐시 1만원·금손은손 헤어/성형 쿠폰·메가커피 7명",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=R-BhdxjREl4",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "구독 기존 유지, '히어로 / 290레벨 달성' 형식 원댓글 게시(0초 전 확인)",
+   "keys": [
+    "url:https://www.youtube.com/watch?v=R-BhdxjREl4",
+    "title:룬구소 [메이플 챌섭 이벤트] 넥슨캐시·금손은손"
+   ]
+  },
+  {
+   "no": 948,
+   "appliedAt": "2026-12-18",
+   "title": "노랑돌 REDRAGON K768 PRO 구독자 이벤트",
+   "prize": "REDRAGON K768 PRO 키보드",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=mOsjbPzdK7A",
+   "result": "대기",
+   "announcedAt": "2026-12-25",
+   "note": "좋아요·구독 후 [리드래곤그레이] 말머리+키캡 빛 번짐 개선점 감상평 댓글 게시(0초 전 확인)",
+   "keys": [
+    "url:https://www.youtube.com/watch?v=mOsjbPzdK7A",
+    "title:노랑돌 REDRAGON K768 PRO 구독자 이벤트"
+   ]
+  },
+  {
+   "no": 949,
+   "appliedAt": "2026-12-18",
+   "title": "워터멜로로그 watermelo log 크리스마스를 핑계로 선물을 뿌려 봅니다.. (~12/19)",
+   "prize": "스티커·문구 선물 (3명)",
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=-7fIujg8tdc",
+   "result": "대기",
+   "announcedAt": "2026-12-20",
+   "note": "좋아요·구독 상태에서 1주년 축하+별 스티커 소감 댓글 게시(0초 전 확인)",
+   "keys": [
+    "url:https://www.youtube.com/watch?v=-7fIujg8tdc",
+    "title:워터멜로로그 watermelo log 크리스마스를 핑계로 선물을 뿌려 봅니다.. (~12/19)"
+   ]
+  },
+  {
+   "no": 950,
+   "appliedAt": "2026-12-18",
+   "title": "오뽑얼 인형뽑기 ep.25 구독자 500명 달성 기념 구독자 이벤트 (~12/19)",
+   "prize": "뽑기 상품 1~3번 각 1명",
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=LdmFIUQnIl0",
+   "result": "대기",
+   "announcedAt": "2026-12-20",
+   "note": "좋아요·구독 후 '2번' 지망+소감 댓글 게시(0초 전 확인)",
+   "keys": [
+    "url:https://www.youtube.com/watch?v=LdmFIUQnIl0",
+    "title:오뽑얼 인형뽑기 ep.25 구독자 500명 달성 기념 구독자 이벤트 (~12/19)"
+   ]
+  },
+  {
+   "no": 951,
+   "appliedAt": "2026-12-18",
+   "title": "아쿠아플라넷 신입사원 애칭 공모 이벤트",
+   "prize": "메가MGC커피 딸기요거트 마카롱 (10명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/shorts/3hNb6rSh7gI",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "구독·좋아요 후 애칭 '아막이' 제안 댓글 게시(0초 전 확인)",
+   "keys": [
+    "url:https://www.youtube.com/shorts/3hNb6rSh7gI",
+    "title:아쿠아플라넷 신입사원 애칭 공모 이벤트"
+   ]
+  },
+  {
+   "no": 952,
+   "appliedAt": "2026-12-18",
+   "title": "인문360 유튜브 감상평 이벤트",
+   "prize": "투썸플레이스 HOT 아메리카노 R (10명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브+구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdb5xyvzYZQ6rbhB4EY1NKmQ6bVCZREio9yEVpApXG0Twwdlw/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "인문360 구독·좋아요, <인문의 순간 #1 삶을 건네는 회고록>에 '모과' 장면 감상평 댓글 게시(0초 전) → 구글폼(@gamethreesang·#1 체크·장주호·010-7660-9715·동의) 제출 \"응답이 기록되었습니다\" 확인",
+   "keys": [
+    "url:https://docs.google.com/forms/d/e/1FAIpQLSdb5xyvzYZQ6rbhB4EY1NKmQ6bVCZREio9yEVpApXG0Twwdlw/viewform",
+    "title:인문360 유튜브 감상평 이벤트"
    ]
   }
  ]
