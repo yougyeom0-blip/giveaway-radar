@@ -2,9 +2,9 @@
  "generatedAt": "2026-12-17T18:20:42+09:00",
  "today": "2026-12-17",
  "source": "서브폰 1 장부 441",
- "count": 701,
+ "count": 713,
  "summary": {
-  "total": 701,
+  "total": 713,
   "won": 0,
   "lost": 0,
   "wait": 701
@@ -1133,7 +1133,21 @@
   "insta:Dg850LEj1e9": 699,
   "googleform:1FAIpQLSc7asQvzhjBb41nTLtPTaPd155TN7KJMKMCC3aTvaLMxh-uQA": 699,
   "insta:Dg_XYDQI8g7": 700,
-  "insta:Dg1mthbEgRL": 701
+  "insta:Dg1mthbEgRL": 701,
+  "insta:Dg9eyXyRLLx": 702,
+  "insta:Dg7ArPokkVy": 703,
+  "insta:Dg_X4TrBJeo": 704,
+  "insta:Dg6aMOogQrA": 705,
+  "insta:DhAOzrZhyXT": 706,
+  "insta:Dg_1ShYu-8m": 707,
+  "naverform:IT7o18tHJUg": 707,
+  "insta:Dg6VPSGFOnC": 708,
+  "insta:DgzOOoQn6pH": 709,
+  "insta:DguZrtpH4cd": 710,
+  "naverform:3KjctcMXmPn": 710,
+  "insta:DhAPTh6NhYd": 711,
+  "insta:Dg69yA6TUl5": 712,
+  "insta:Dg6OXllE-LQ": 713
  },
  "entries": [
   {
@@ -12771,6 +12785,188 @@
     "insta:Dg1mthbEgRL"
    ],
    "no": 701,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[세종문화회관] 세종시즌 공유하고 퀴즈 풀어 올리브영 받자",
+   "prize": "올리브영 기프트카드 2만원권 30명",
+   "deadline": "2026-12-22",
+   "url": "https://www.instagram.com/p/Dg9eyXyRLLx/",
+   "note": "@jamesgyeom 팔로우·좋아요 + 스토리 공유·정답 B 댓글",
+   "keys": [
+    "insta:Dg9eyXyRLLx"
+   ],
+   "no": 702,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[아워홈] 급식 미식 캠페인 퀴즈 이벤트",
+   "prize": "갤러리아 상품권 2만원권 20명",
+   "deadline": "2026-12-21",
+   "url": "https://www.instagram.com/p/Dg7ArPokkVy/",
+   "note": "@jamesgyeom 팔로우·좋아요 + 정답 '미식' 댓글",
+   "keys": [
+    "insta:Dg7ArPokkVy"
+   ],
+   "no": 703,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[학산문화사] 그림자 속 티니핑 이름 퀴즈",
+   "prize": "쥬얼스타폰+학산키즈 선물박스·선물박스 2만원 상당 10명",
+   "deadline": "2026-12-21",
+   "url": "https://www.instagram.com/p/Dg_X4TrBJeo/",
+   "note": "@jamesgyeom 팔로우·좋아요 + 정답 '뮤즈핑' 댓글",
+   "keys": [
+    "insta:Dg_X4TrBJeo"
+   ],
+   "no": 704,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[일미리금계찜닭] 성탄절 캐럴 세곡 맞히기",
+   "prize": "투썸 5만원/3만원/1만원권·용곱창 2세트 9명",
+   "deadline": "2026-12-22",
+   "url": "https://www.instagram.com/p/Dg6aMOogQrA/",
+   "note": "@jamesgyeom 팔로우·좋아요 + 캐럴 3곡 정답·친구 태그 댓글",
+   "keys": [
+    "insta:Dg6aMOogQrA"
+   ],
+   "no": 705,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[라바짜] 커피와 어울리는 겨울 디저트 이벤트",
+   "prize": "네이버페이 2만원권 10명",
+   "deadline": "2026-12-22",
+   "url": "https://www.instagram.com/p/DhAOzrZhyXT/",
+   "note": "@jamesgyeom 팔로우·좋아요 + '딸기 생크림 케이크'·친구 태그 댓글",
+   "keys": [
+    "insta:DhAOzrZhyXT"
+   ],
+   "no": 706,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "[한국소비자원] 2026년 KCA 국정과제 국민체감도 설문조사",
+   "prize": "디지털 온누리상품권 2만원권 50명",
+   "deadline": "2026-12-23",
+   "url": "https://www.instagram.com/p/Dg_1ShYu-8m/",
+   "note": "@jamesgyeom 팔로우·좋아요 + 참여완료 댓글 + 네이버폼 17문항(2페이지) 제출(휴대폰 01095251069)",
+   "keys": [
+    "insta:Dg_1ShYu-8m",
+    "naverform:IT7o18tHJUg"
+   ],
+   "no": 707,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[따뜻한하루] 희망동행 영상 소감 이벤트",
+   "prize": "에어팟 4세대·배민 2만원·CGV 관람권 16명",
+   "deadline": "2026-12-25",
+   "url": "https://www.instagram.com/p/Dg6VPSGFOnC/",
+   "note": "@jamesgyeom 팔로우(@ondayletter)·좋아요 + 필수 해시태그(#희망동행 #한수원 #따뜻한하루) 소감 댓글. @ilovekhnp 팔로우는 미완",
+   "keys": [
+    "insta:Dg6VPSGFOnC"
+   ],
+   "no": 708,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[벤큐] 대화면으로 보고 싶은 명장면 댓글",
+   "prize": "벤큐 스크린바 헤일로2 1명·투썸 홀케이크 10명",
+   "deadline": "2026-12-24",
+   "url": "https://www.instagram.com/p/DgzOOoQn6pH/",
+   "note": "@jamesgyeom 팔로우·좋아요 + 명장면·친구 태그 댓글",
+   "keys": [
+    "insta:DgzOOoQn6pH"
+   ],
+   "no": 709,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "[밀양관광] 숨은 글자 찾기 이벤트",
+   "prize": "네이버페이 3만원 50명·모바일 커피 5천원 100명",
+   "deadline": "2026-12-22",
+   "url": "https://www.instagram.com/p/DguZrtpH4cd/",
+   "note": "@jamesgyeom 팔로우·좋아요 + 정답 '디지털관광주민증'·친구 태그 댓글 + 댓글 캡처 첨부해 네이버폼 제출",
+   "keys": [
+    "insta:DguZrtpH4cd",
+    "naverform:3KjctcMXmPn"
+   ],
+   "no": 710,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[세븐일레븐] 올해의 세븐일레븐 상품 이벤트",
+   "prize": "세븐일레븐 모바일상품권 7만원권 5명",
+   "deadline": "2026-12-22",
+   "url": "https://www.instagram.com/p/DhAPTh6NhYd/",
+   "note": "@jamesgyeom 좋아요 + 기억에 남는 상품(생초코파이) 댓글",
+   "keys": [
+    "insta:DhAPTh6NhYd"
+   ],
+   "no": 711,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[한-아세안센터] 인스타·페이스북 소문내기 이벤트",
+   "prize": "아마존 기프트카드 10달러 50명·올리브영 1만원 50명",
+   "deadline": "2026-12-27",
+   "url": "https://www.instagram.com/p/Dg69yA6TUl5/",
+   "note": "@jamesgyeom 팔로우·좋아요 + 참여완료 댓글. 페이스북 팔로우는 계정 없어 미완",
+   "keys": [
+    "insta:Dg69yA6TUl5"
+   ],
+   "no": 712,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[유디치과] 유디강서치과 20주년 퀴즈 이벤트",
+   "prize": "BBQ 치킨세트 10명·투썸 아메리카노 90명",
+   "deadline": "2026-12-27",
+   "url": "https://www.instagram.com/p/Dg6OXllE-LQ/",
+   "note": "@jamesgyeom 좋아요 + 정답 '20주년'·축하 메시지 댓글(이미 팔로잉)",
+   "keys": [
+    "insta:Dg6OXllE-LQ"
+   ],
+   "no": 713,
    "appliedAt": "2026-12-17",
    "result": "대기",
    "announcedAt": ""
