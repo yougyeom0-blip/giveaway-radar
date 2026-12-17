@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T17:21:52+09:00",
+ "generatedAt": "2026-12-17T17:34:36+09:00",
  "today": "2026-12-17",
  "source": "서브폰 1 장부 441",
- "count": 673,
+ "count": 677,
  "summary": {
-  "total": 673,
+  "total": 677,
   "won": 0,
   "lost": 0,
-  "wait": 673
+  "wait": 677
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1092,7 +1092,12 @@
   "googleform:1FAIpQLSenBiX4e2B1dVW0Sv1YER2_c1PRNPDV4VqTDUBMoA29yA1miA": 672,
   "naverform:JK3KAASDo7q": 673,
   "yt:VmqOQ45cItM": 673,
-  "url:youtube.com/watch?v=VmqOQ45cItM": 673
+  "url:youtube.com/watch?v=VmqOQ45cItM": 673,
+  "googleform:1FAIpQLScYElu26Ul6edLGlHMtM34BigwtiXm6VQPHvNdOB5JoGN6fDQ": 674,
+  "googleform:1FAIpQLSfb6L46RLEPiC2uz_7Ztna0Bs-S5PGouR_qCChmIweQ5ateYA": 675,
+  "googleform:1FAIpQLSeEYrrZ_2rwYu4po2arQzzebjNNelo8KTmN0jok4DdItQEhtg": 676,
+  "googleform:1FAIpQLScCKeV1HJFHnMS8i1XMcCROj0U4LR5oI9SA1ca5zirl8h5UPw": 677,
+  "yt:Y8Cbs5cMLHN6YB987": 677
  },
  "entries": [
   {
@@ -12293,6 +12298,71 @@
     "url:youtube.com/watch?v=VmqOQ45cItM"
    ],
    "no": 673,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "구글폼",
+   "title": "[문화체육관광부·한국공예디자인문화진흥원] 「공공디자인 파일럿」 국민수요 발굴 캠페인",
+   "prize": "편의점 모바일 금액권 5,000원(150명)·올리브영 모바일 금액권 50,000원(우수사례 10명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScYElu26Ul6edLGlHMtM34BigwtiXm6VQPHvNdOB5JoGN6fDQ/viewform",
+   "announcedAt": "",
+   "note": "공공디자인 불편 경험 설문(지자체 홈페이지 메뉴 혼선·안내 분산) 제출",
+   "keys": [
+    "googleform:1FAIpQLScYElu26Ul6edLGlHMtM34BigwtiXm6VQPHvNdOB5JoGN6fDQ"
+   ],
+   "no": 674,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "구글폼",
+   "title": "[안성시] 2026년 안성을 빛낸 10대 뉴스 투표",
+   "prize": "네이버페이 1만원권 (100명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfb6L46RLEPiC2uz_7Ztna0Bs-S5PGouR_qCChmIweQ5ateYA/viewform",
+   "announcedAt": "",
+   "note": "10대 뉴스 후보 3개(대중교통·통합돌봄·금석천 생태복원) 선택 투표 제출",
+   "keys": [
+    "googleform:1FAIpQLSfb6L46RLEPiC2uz_7Ztna0Bs-S5PGouR_qCChmIweQ5ateYA"
+   ],
+   "no": 675,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "구글폼",
+   "title": "[파주시] 파주출판문화정보산업단지 기본계획 수립 및 타당성조사 설문",
+   "prize": "기프티콘 커피 쿠폰 선착순 (650명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://forms.gle/dHzG9Rn2CEpEG6dP7",
+   "announcedAt": "",
+   "note": "시민 응답(거주지는 경남 진주·방문 경험 없음, 향후 방문 의향 4) 제출",
+   "keys": [
+    "googleform:1FAIpQLSeEYrrZ_2rwYu4po2arQzzebjNNelo8KTmN0jok4DdItQEhtg"
+   ],
+   "no": 676,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[찾아가는 양조장] 찾아가는 양조장 유튜브 구독 이벤트",
+   "prize": "올리브영 기프트카드 3만원(20명)·찾아가는 양조장 전용잔(50명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://forms.gle/Y8Cbs5cMLHN6YB987",
+   "announcedAt": "",
+   "note": "허니팁(@허니팁들)으로 '찾아가는양조장' 채널 구독 + 구독중 인증 캡처 첨부 → 구글폼 제출",
+   "keys": [
+    "googleform:1FAIpQLScCKeV1HJFHnMS8i1XMcCROj0U4LR5oI9SA1ca5zirl8h5UPw",
+    "yt:Y8Cbs5cMLHN6YB987"
+   ],
+   "no": 677,
    "appliedAt": "2026-12-17",
    "result": "대기"
   }
