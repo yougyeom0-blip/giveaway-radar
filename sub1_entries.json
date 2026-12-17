@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T20:30:00+09:00",
+ "generatedAt": "2026-12-17T20:18:00+09:00",
  "today": "2026-12-17",
  "source": "서브폰 1 장부 732",
- "count": 743,
+ "count": 753,
  "summary": {
-  "total": 743,
+  "total": 753,
   "won": 0,
   "lost": 0,
-  "wait": 743
+  "wait": 753
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1195,7 +1195,25 @@
   "naverform:5Io64kjBrTr": 742,
   "insta:changwontour": 742,
   "insta:DgwWk0vwsQ0": 743,
-  "insta:sonykorea": 743
+  "insta:sonykorea": 743,
+  "yt:lX8NEJfffr8": 744,
+  "gshort:YK5QPUzFzGaDmFsF9": 744,
+  "gform:1FAIpQLSfkgo05jUmp1HzmX6kGiJIusE38waRezAXqaXTOlS4bFN_mYA": 744,
+  "yt:a3vsb5GjpWA": 745,
+  "naverform:BCZkfOEjhhy": 745,
+  "yt:gTgM3SaeBc8": 746,
+  "naverform:7aHNza0qHlT": 746,
+  "insta:Dgy9kvvE0JU": 747,
+  "naverform:HTZG8Vz8Y0X": 747,
+  "yt:N6aWkJdTTus": 748,
+  "gshort:J4b3CJTqYxvBPsnJA": 748,
+  "gform:1FAIpQLSeWVtUhsKGLkZlhBoxUdDV2LRrNhkdfFm0vB_92elaKLXIGtw": 748,
+  "yt:poMayQbnB7U": 749,
+  "yt:EwS1T-48dCM": 750,
+  "gform:1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA": 751,
+  "insta:DgtdONJBDab": 752,
+  "url:walla.my/v/UHORaSc6qHDuHB5IFfQX": 752,
+  "yt:DYGghDyXUdA": 753
  },
  "entries": [
   {
@@ -13486,6 +13504,174 @@
    "announcedAt": "2026-12-28",
    "no": 743,
    "appliedAt": "2026-12-17"
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[HSAD] 지구반상회 EP.3 패션 문화 대충돌 댓글 이벤트",
+   "prize": "네이버페이 1만원권 (15명)",
+   "deadline": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=lX8NEJfffr8",
+   "keys": [
+    "yt:lX8NEJfffr8",
+    "gshort:YK5QPUzFzGaDmFsF9",
+    "gform:1FAIpQLSfkgo05jUmp1HzmX6kGiJIusE38waRezAXqaXTOlS4bFN_mYA"
+   ],
+   "note": "허니팁(@허니팁들) 구독(구독중)·좋아요 + 패션 문화 감상 댓글 → 구글폼에 구독·댓글 캡처 2장·닉네임·연락처 제출 완료",
+   "announcedAt": "2026-12-18",
+   "no": 744,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "[중앙전파관리소] 유튜브 댓글달기 이벤트 (알아두면 쓸모있는 중앙전파관리소 업무.zip EP.01)",
+   "prize": "투썸플레이스 아메리카노(R) (30명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/shorts/a3vsb5GjpWA",
+   "keys": [
+    "yt:a3vsb5GjpWA",
+    "naverform:BCZkfOEjhhy"
+   ],
+   "note": "허니팁 구독(@withcrms)·좋아요 + EP.01 댓글 → 네이버폼에 댓글 캡처·닉네임(@허니팁들)·이름·연락처·동의 제출 완료(발표 12/22)",
+   "announcedAt": "2026-12-22",
+   "no": 745,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "[더케이한국교직원공제회] To. 나의 선생님께 메시지 이벤트",
+   "prize": "네이버페이 1만원권 (200명)",
+   "deadline": "2026-12-17",
+   "url": "https://www.youtube.com/watch?v=gTgM3SaeBc8",
+   "keys": [
+    "yt:gTgM3SaeBc8",
+    "naverform:7aHNza0qHlT"
+   ],
+   "note": "허니팁 구독·좋아요 + 선생님께 전하는 댓글 → 네이버폼에 아이디(허니팁들)·이름·연락처·동의 제출 완료",
+   "announcedAt": "",
+   "no": 746,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "[익산시의회] 2026 연말 이벤트 따뜻한 마음을 전해줘",
+   "prize": "배달의민족 1만원 쿠폰 (50명)",
+   "deadline": "2026-12-18",
+   "url": "https://www.instagram.com/p/Dgy9kvvE0JU/",
+   "keys": [
+    "insta:Dgy9kvvE0JU",
+    "naverform:HTZG8Vz8Y0X"
+   ],
+   "note": "@iksancitycouncil 팔로우(캡처) + 좋아요·댓글(캡처) → 네이버폼에 인증샷 2장·인스타그램 체크·성함/연락처·동의 제출 완료",
+   "announcedAt": "",
+   "no": 747,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[재정경제부] 뉴스, 왜? 2화 영상 시청 이벤트",
+   "prize": "생활용품 모바일 금액권 1만원 (30명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=N6aWkJdTTus",
+   "keys": [
+    "yt:N6aWkJdTTus",
+    "gshort:J4b3CJTqYxvBPsnJA",
+    "gform:1FAIpQLSeWVtUhsKGLkZlhBoxUdDV2LRrNhkdfFm0vB_92elaKLXIGtw"
+   ],
+   "note": "재정경제부 구독(구독중 캡처)·좋아요 + 감상 댓글(캡처) → 구글폼에 닉네임·연락처·인증 2장·동의 2건 제출 완료(발표 12/28)",
+   "announcedAt": "2026-12-28",
+   "no": 748,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[부산튜브] 2028 G20 정상회의 부산 유치 응원 영상 댓글 이벤트",
+   "prize": "네이버페이 1만원권 (30명)",
+   "deadline": "2026-12-24",
+   "url": "https://www.youtube.com/watch?v=poMayQbnB7U",
+   "keys": [
+    "yt:poMayQbnB7U"
+   ],
+   "note": "구독 유지(구독중)·좋아요 + 응원 댓글 등록 (폼 없음)",
+   "announcedAt": "2026-12-28",
+   "no": 749,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[부산광역시의회] 상임위원회 플레이리스트 해양도시안전위원회×교육위원회 댓글 이벤트",
+   "prize": "메가커피 기프티콘 1만원권 (20명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=EwS1T-48dCM",
+   "keys": [
+    "yt:EwS1T-48dCM"
+   ],
+   "note": "부산광역시의회 구독(구독중)·좋아요 + 정답 ①행정사무감사·후기 댓글 등록 (폼 없음). 같은 채널 복지환경위×건설교통위(W8V1PT8aioc) 좋아요·댓글 기등록 확인·구독 전환",
+   "announcedAt": "2026-12-23",
+   "no": 750,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "[광주환경공단] 웹진 ‘함께 green 광주’ 고객 만족도 조사",
+   "prize": "모바일 커피 쿠폰 (40명)",
+   "deadline": "2026-12-19",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA/viewform",
+   "keys": [
+    "gform:1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA"
+   ],
+   "note": "웹진 만족도 설문 제출(이용경로·구독여부·만족도 4문항·개선의견·남성/30대/그 외지역·성함/연락처). 레이더의 [광주환경공단 2026 SNS 만족도 조사] 항목 링크로 열린 별도 구글폼 조사",
+   "announcedAt": "",
+   "no": 751,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램+왈라폼",
+   "title": "[광주환경공단] 2026 SNS 채널 이용 만족도 조사 이벤트",
+   "prize": "모바일 커피 쿠폰 (40명)",
+   "deadline": "2026-12-19",
+   "url": "https://www.instagram.com/p/DgtdONJBDab/",
+   "keys": [
+    "insta:DgtdONJBDab",
+    "url:walla.my/v/UHORaSc6qHDuHB5IFfQX"
+   ],
+   "note": "@ecogwangju_official 팔로우(팔로잉 캡처) + 왈라폼 17문항 설문·성함·연락처·인증 캡처 업로드 제출 완료",
+   "announcedAt": "",
+   "no": 752,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[동원TV] 세상의 필요에 답하는 사람들 EP.22 댓글 이벤트 (아무 일도 없으면 칭찬 받는 직업)",
+   "prize": "커피 기프티콘 10명·치킨 기프티콘 10명",
+   "deadline": "2026-12-27",
+   "url": "https://www.youtube.com/watch?v=DYGghDyXUdA",
+   "keys": [
+    "yt:DYGghDyXUdA"
+   ],
+   "note": "동원TV 구독 유지·좋아요 + ‘잘해야 본전이지만 꼭 챙기는 일’ 응원 댓글 등록 (폼 없음)",
+   "announcedAt": "",
+   "no": 753,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "deadlineTime": ""
   }
  ]
 }
