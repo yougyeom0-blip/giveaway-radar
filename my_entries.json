@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-17T10:00:43+09:00",
+ "generatedAt": "2026-12-17T10:03:21+09:00",
  "today": "2026-12-17",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 830,
+ "count": 831,
  "summary": {
-  "total": 830,
+  "total": 831,
   "won": 3,
   "lost": 27,
-  "wait": 800,
+  "wait": 801,
   "withAnnounce": 289,
   "announcePassed": 67
  },
@@ -2968,6 +2968,23 @@
   }
  },
  "entries": [
+  {
+   "no": 848,
+   "appliedAt": "2026-12-17",
+   "platform": "구글폼",
+   "title": "연구개발특구진흥재단 옥외광고 만족도 조사 이벤트",
+   "prize": "네이버페이 1만원권 (100명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://forms.gle/gkaAcooeKdtPqNga7",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "3페이지 설문(남성·30대·경상도)+이름·***-****-****+동의 제출 · 인스타 증빙은 선택이라 생략",
+   "keys": [
+    "1faipqlsedl_hic9dchxzfqlgv19vjm89mvcwliq96utysrhrw3eqw6g",
+    "title:연구개발특구진흥재단옥외광고만족도조사이벤트"
+   ]
+  },
   {
    "appliedAt": "2026-12-17",
    "platform": "유튜브",
