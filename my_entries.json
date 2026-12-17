@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-17T10:51:29+09:00",
+ "generatedAt": "2026-12-17T10:59:25+09:00",
  "today": "2026-12-17",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 843,
+ "count": 846,
  "summary": {
-  "total": 843,
+  "total": 846,
   "won": 3,
   "lost": 27,
-  "wait": 813,
+  "wait": 816,
   "withAnnounce": 289,
   "announcePassed": 67
  },
@@ -2968,6 +2968,56 @@
   }
  },
  "entries": [
+  {
+   "platform": "유튜브",
+   "title": "젠스파크 흥신소 EP.3 댓글 이벤트 (하루를 25시간처럼 쓰는 앱 아이디어)",
+   "prize": "젠스파크 2,000 크레딧 (50명)",
+   "deadline": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=IHJ8tnS8lfw",
+   "keys": [
+    "yt:IHJ8tnS8lfw",
+    "url:youtube.com/watch?v=ihj8tns8lfw"
+   ],
+   "note": "구독 유지·앱 아이디어 댓글 0초 전(@jangbagunirob). 폼 없음",
+   "no": 863,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "자체사이트",
+   "title": "2026 충남TV 콘텐츠 어워드 BEST 콘텐츠 투표",
+   "prize": "에어팟 프로3 1명·편의점상품권 5천원 250명",
+   "deadline": "2026-12-21",
+   "url": "https://promotionon.kr/",
+   "keys": [
+    "url:promotionon.kr"
+   ],
+   "note": "충남TV 구독(기존)+5.드론으로 본 충남 좋아요(282→283) 캡처 2장 업로드 + 응모자·***-****-****·동의 → \"투표가 완료되었습니다\"",
+   "no": 862,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "사이버진로교육센터 강의명 초성 퀴즈 이벤트",
+   "prize": "컴포즈커피 핫 아메리카노 (600명)",
+   "deadline": "2026-12-20",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScIisgsHO3sm58PfM0y_kZIuxIs-qqfWbW5styFbaO-AFb4ng/viewform",
+   "keys": [
+    "gle:X1JEV7Hh7F7SMjYb7",
+    "gform:1FAIpQLScIisgsHO3sm58PfM0y_kZIuxIs-qqfWbW5styFbaO-AFb4ng"
+   ],
+   "note": "정답 \"진로의사결정\"·인스타 [계정 비공개]·응모자·***-****-****·동의 → \"응답이 기록되었습니다\". 인스타 게시물 좋아요는 미실행",
+   "no": 861,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
   {
    "platform": "유튜브",
    "title": "EBS 명의 1,000회 기념 댓글 이벤트",
