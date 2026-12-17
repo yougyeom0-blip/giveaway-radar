@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T18:05:00+09:00",
+ "generatedAt": "2026-12-17T18:30:00+09:00",
  "today": "2026-12-17",
  "source": "서브폰 1 장부 441",
- "count": 644,
+ "count": 651,
  "summary": {
-  "total": 644,
+  "total": 651,
   "won": 0,
   "lost": 0,
-  "wait": 644
+  "wait": 651
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1036,7 +1036,18 @@
   "insta:DgwejCVAJVB": 632,
   "naverform:H8xQrSXrA9N": 638,
   "url:youtube.com/post/Ugkx_lem1RdJYwNADBGBCJJUOf3pICGiCZp3": 638,
-  "url:youtube.com/watch?v=x13dqNl4R88": 639
+  "url:youtube.com/watch?v=x13dqNl4R88": 639,
+  "gform:1FAIpQLSdR6Sz4Kwf4neN3FCoIcp_-wSIgBZvmnUQgdsMuGASvPFAKcA": 645,
+  "ig:DgoXCASSOXV": 645,
+  "gform:1FAIpQLSdT7YffFIISW36CZWUfreNq-c61lbbAt__ii9DI4hh-n9tJfQ": 646,
+  "naverform:9vTkQyfQufM": 647,
+  "yt:MXtzo0j-OmU": 647,
+  "naverform:8btwp2n4Qk7": 648,
+  "yt:VeVBrGyKU8": 648,
+  "survey:youth.yongin.go.kr/24": 649,
+  "catchform:cac9dba0bef86e9": 649,
+  "dq:1706865": 650,
+  "dq:1707229": 651
  },
  "entries": [
   {
@@ -11741,6 +11752,122 @@
    "appliedAt": "2026-12-17",
    "result": "대기",
    "no": 644
+  },
+  {
+   "platform": "구글폼",
+   "title": "한국폴리텍대학 광주캠퍼스 SNS 이벤트",
+   "prize": "투썸플레이스 떠먹는 스초생+아메리카노R 2잔 (150명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdR6Sz4Kwf4neN3FCoIcp_-wSIgBZvmnUQgdsMuGASvPFAKcA/viewform",
+   "announcedAt": "2026-12-23",
+   "note": "인스타 @jamesgyeom 릴스 좋아요+저장 후 캡처 첨부 제출",
+   "keys": [
+    "gform:1FAIpQLSdR6Sz4Kwf4neN3FCoIcp_-wSIgBZvmnUQgdsMuGASvPFAKcA",
+    "ig:DgoXCASSOXV"
+   ],
+   "no": 645,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026년도 코리안메모리 및 온나루 만족도 조사",
+   "prize": "커피 상품권 (100명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdT7YffFIISW36CZWUfreNq-c61lbbAt__ii9DI4hh-n9tJfQ/viewform",
+   "announcedAt": "2026-12-29",
+   "note": "국립중앙도서관 3페이지 28문항 만족도 최고등급+의견, 연령 30대·포털 유입·월1~2회·30분미만",
+   "keys": [
+    "gform:1FAIpQLSdT7YffFIISW36CZWUfreNq-c61lbbAt__ii9DI4hh-n9tJfQ"
+   ],
+   "no": 646,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "네이버폼+유튜브",
+   "title": "금천구청 유튜브 댓글 참여 이벤트",
+   "prize": "1만원 상당 모바일 배달앱 상품권 (40명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/9vTkQyfQufM",
+   "announcedAt": "2026-12-24",
+   "note": "허니팁(wkdghals0)로 금천구청 구독+좋아요+댓글 후 구독·좋아요/댓글 캡처 2장 첨부",
+   "keys": [
+    "naverform:9vTkQyfQufM",
+    "yt:MXtzo0j-OmU"
+   ],
+   "no": 647,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "네이버폼+유튜브",
+   "title": "한화자산운용 북마크플러스 EP.05 더 커밍 웨이브 댓글 이벤트",
+   "prize": "교보문고 기프트카드 3만원권 외 (40명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/8btwp2n4Qk7",
+   "announcedAt": "2026-12-28",
+   "note": "허니팁으로 좋아요+정답(억제) 댓글, 구독·알림 인증/댓글 캡처 첨부",
+   "keys": [
+    "naverform:8btwp2n4Qk7",
+    "yt:VeVBrGyKU8"
+   ],
+   "no": 648,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "자체사이트",
+   "title": "용인청년포털 청년e랑 신규 콘텐츠 수요조사 이벤트",
+   "prize": "올리브영 기프트카드 1만원권 (99명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://gov.catchsecu.com/project/cac9dba0bef86e9/form",
+   "announcedAt": "2026-12-24",
+   "note": "youth.yongin.go.kr 설문 9문항 제출 후 완료화면 캡처를 캐치폼에 업로드, 휴대폰 기재",
+   "keys": [
+    "survey:youth.yongin.go.kr/24",
+    "catchform:cac9dba0bef86e9"
+   ],
+   "no": 649,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "디너의여왕",
+   "title": "[한과로이] 한과 체험단 (배송형)",
+   "prize": "조청 유과 1.7kg 31,200원",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1706865",
+   "announcedAt": "2026-12-24",
+   "note": "배송형 25,000원 초과 건. 블로그 채널로 신청, 배송지 등록",
+   "keys": [
+    "dq:1706865"
+   ],
+   "no": 650,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "디너의여왕",
+   "title": "[행운의젤다.] 화과자 체험단 (배송형)",
+   "prize": "고급 화과자 20구 102,600원",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "url": "https://dinnerqueen.net/taste/1707229",
+   "announcedAt": "2026-12-24",
+   "note": "배송형 25,000원 초과 건. 블로그 채널로 신청, 배송지 등록",
+   "keys": [
+    "dq:1707229"
+   ],
+   "no": 651,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
   }
  ]
 }
