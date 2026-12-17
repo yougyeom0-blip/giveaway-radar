@@ -2,9 +2,9 @@
  "generatedAt": "2026-12-17T19:50:00+09:00",
  "today": "2026-12-17",
  "source": "서브폰 2 장부",
- "count": 914,
+ "count": 915,
  "summary": {
-  "total": 914,
+  "total": 915,
   "won": 1,
   "lost": 2,
   "wait": 899,
@@ -17983,6 +17983,23 @@
    "keys": [
     "url:https://docs.google.com/forms/d/e/1FAIpQLSdC2MxpVigjskfRGYDJH-iuMQombZXOLEFo3luyyHajUh0K5Q/viewform",
     "title:자동차 주행거리 통계에 이런 항목이 생겼으면! 이벤트"
+   ]
+  },
+  {
+   "no": 915,
+   "appliedAt": "2026-12-17",
+   "title": "올해 마지막 선물, 고르셨나요? (모이몰른 선물 세트)",
+   "prize": "모이몰른 선물 세트 6만원 상당(A 노노바·B 루아 중 택1) 30명",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgzU3kNE-Uz/",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "팔로우 후 '누구에게+세트' 댓글(댓글 1551→1552 확인). 당첨자는 스토리 공지·개별 DM",
+   "keys": [
+    "url:https://www.instagram.com/p/DgzU3kNE-Uz/",
+    "title:올해 마지막 선물, 고르셨나요? (모이몰른 선물 세트)"
    ]
   }
  ]
