@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-17T09:26:13+09:00",
+ "generatedAt": "2026-12-17T10:00:51+09:00",
  "today": "2026-12-17",
  "source": "서브폰 1 장부 441",
- "count": 632,
+ "count": 637,
  "summary": {
   "total": 632,
   "won": 0,
@@ -10393,8 +10393,8 @@
    "deadline": "2026-12-21",
    "deadlineTime": "",
    "url": "https://www.instagram.com/p/Dg8zGBtouni/",
-   "announcedAt": "2026-12-24",
-   "note": "@kesco_miri 팔로우·좋아요·댓글 완료. 프로필 linktree의 구글폼은 삭제된 폼이라 미제출",
+   "announcedAt": "2026-12-23",
+   "note": "@kesco_miri 팔로우·좋아요·댓글 완료. 12-17 네이버폼(C5Rv2yNzO7F)에 팔로우·댓글 캡처 첨부해 제출 완료",
    "keys": [
     "insta:Dg8zGBtouni"
    ],
@@ -11535,6 +11535,91 @@
     "insta:DgwejCVAJVB"
    ],
    "no": 632
+  },
+  {
+   "platform": "네이버폼(인스타 연계)",
+   "title": "중랑구 2027 새해소망 & 인스타그램 구독 이벤트",
+   "prize": "투썸플레이스 아메리카노 (80명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/FIqnAzN8PFH",
+   "announcedAt": "2026-12-30",
+   "note": "@jungnang_gu 팔로우+새해소망 댓글 게시, 팔로우 화면 캡처 첨부해 폼 제출",
+   "keys": [
+    "naverform:FIqnAzN8PFH",
+    "insta:Dg_68Knkgp9"
+   ],
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "no": 633
+  },
+  {
+   "platform": "네이버폼(인스타 연계)",
+   "title": "천안프렌즈 산타우체국 이벤트",
+   "prize": "호두과장 담요 50명 외 굿즈 (경품별 추첨)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/96ikNnuBjzG",
+   "announcedAt": "2026-12-23",
+   "note": "@cheonancity 팔로우+마음 댓글 게시, 팔로우·댓글 캡처 2장 첨부 제출 · 희망경품 담요 선택",
+   "keys": [
+    "naverform:96ikNnuBjzG",
+    "insta:DhAD4UKPOWf"
+   ],
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "no": 634
+  },
+  {
+   "platform": "네이버폼(인스타 연계)",
+   "title": "2026년 군포시 10대 뉴스 선정 이벤트",
+   "prize": "네이버페이 포인트 3천원 (100명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/7s1KmhYZn5m",
+   "announcedAt": "2026-12-28",
+   "note": "@gunpocity 팔로우+뉴스 5건 선택 설문, 팔로우 캡처 첨부 제출",
+   "keys": [
+    "naverform:7s1KmhYZn5m",
+    "insta:Dg8ykZLsCao"
+   ],
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "no": 635
+  },
+  {
+   "platform": "네이버폼(인스타 연계)",
+   "title": "2027년, 미추홀구에 바란다!",
+   "prize": "모바일 배달앱 상품권 1만원 (40명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/2Pfm7N5P4a6",
+   "announcedAt": "2026-12-29",
+   "note": "@michuhol_gu 팔로우+2027 기대점 댓글 게시, 댓글·팔로우 캡처 2장 첨부 제출",
+   "keys": [
+    "naverform:2Pfm7N5P4a6",
+    "insta:Dg_mm0UT2D4"
+   ],
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "no": 636
+  },
+  {
+   "platform": "네이버폼(인스타 연계)",
+   "title": "국립민속박물관 2026 동지 OX 퀴즈 이벤트",
+   "prize": "팥죽 모바일 교환권 (50명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/9nvvdlJboFW",
+   "announcedAt": "2026-12-23",
+   "note": "@tnfmk 팔로우+OX 정답(X/O/O) 댓글 게시, 팔로우·댓글 캡처 2장 첨부 제출",
+   "keys": [
+    "naverform:9nvvdlJboFW",
+    "insta:DhAH9WCj4o_"
+   ],
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "no": 637
   }
  ]
 }
