@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T08:48:53+09:00",
+ "generatedAt": "2026-12-18T08:49:11+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 899,
+ "count": 900,
  "summary": {
-  "total": 899,
+  "total": 900,
   "won": 3,
   "lost": 31,
-  "wait": 865,
+  "wait": 866,
   "withAnnounce": 291,
   "announcePassed": 83
  },
@@ -2988,6 +2988,24 @@
   }
  },
  "entries": [
+  {
+   "appliedAt": "2026-12-18",
+   "platform": "유튜브+네이버폼",
+   "title": "KIEP 2027년 세계경제 전망 퀴즈 이벤트",
+   "prize": "네이버페이 5천원 상품권 (팔로워·구독자 및 정답자 중 50명 추첨)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/B0EauVj5K7z",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "KIEP 유튜브(@kiepinfo) 신규 구독 · 게시물(UgkxTSJ7UuEt8dJDZ8cBeIFDpvVGVBYh651l)에 '참여완료' 댓글 0초 전 등록 · 퀴즈 2문항(3.2%·인공지능(AI)) + 유튜브 @jangbagunirob·이진호·010-5855-5709 제출 완료 · 발표 12/24",
+   "keys": [
+    "naverform:B0EauVj5K7z",
+    "ytpost:UgkxTSJ7UuEt8dJDZ8cBeIFDpvVGVBYh651l",
+    "title:KIEP2027년세계경제전망퀴즈이벤트"
+   ],
+   "no": 917
+  },
   {
    "appliedAt": "2026-12-18",
    "platform": "자체사이트",
