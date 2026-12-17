@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T16:54:15+09:00",
+ "generatedAt": "2026-12-17T17:21:52+09:00",
  "today": "2026-12-17",
  "source": "서브폰 1 장부 441",
- "count": 663,
+ "count": 673,
  "summary": {
-  "total": 663,
+  "total": 673,
   "won": 0,
   "lost": 0,
-  "wait": 663
+  "wait": 673
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1071,7 +1071,28 @@
   "yt:O47GYu3F_wo": 662,
   "url:youtube.com/watch?v=O47GYu3F_wo": 662,
   "naverform:9salijqHqxh": 663,
-  "url:youtube.com/post/Ugkx0f1dGZ_AkS1usha-Tpm4yE-HlcuGgqRf": 663
+  "url:youtube.com/post/Ugkx0f1dGZ_AkS1usha-Tpm4yE-HlcuGgqRf": 663,
+  "yt:HSFX_P2geEo": 667,
+  "url:youtube.com/watch?v=HSFX_P2geEo": 667,
+  "googleform:1FAIpQLSfBtAD-FsUDFuBVIrRMJsAisj3cnTQWTijaFQieVQv3bn7iFw": 667,
+  "yt:XSkRoDaYxH4": 668,
+  "url:youtube.com/watch?v=XSkRoDaYxH4": 668,
+  "googleform:1FAIpQLSccjxe44pPKT_ZPTT31S7DfLgw_xYExYhPem2ALJF8_pHsXoA": 668,
+  "yt:MN7auLcJBds": 669,
+  "url:youtube.com/watch?v=MN7auLcJBds": 669,
+  "googleform:1FAIpQLScA2v3-H2CpNCklpr2abxPHWzNfaI7cXjb5FMgcu17af_yDhA": 669,
+  "yt:GxQlXTCjfAg": 670,
+  "url:youtube.com/watch?v=GxQlXTCjfAg": 670,
+  "googleform:1FAIpQLSfn35GeujBGo6MG_QqMnqxhhHplhuHbfoz8PpfzgiE2sZrvAQ": 670,
+  "yt:Q9rFIfzfOpU": 671,
+  "url:youtube.com/watch?v=Q9rFIfzfOpU": 671,
+  "googleform:1FAIpQLScc4Y6yb81k4QpgmhGlsaBdlj0KiIDx-UOtRZ_wQUf4P1gctw": 671,
+  "yt:HjIkzDzFFtM": 672,
+  "url:youtube.com/watch?v=HjIkzDzFFtM": 672,
+  "googleform:1FAIpQLSenBiX4e2B1dVW0Sv1YER2_c1PRNPDV4VqTDUBMoA29yA1miA": 672,
+  "naverform:JK3KAASDo7q": 673,
+  "yt:VmqOQ45cItM": 673,
+  "url:youtube.com/watch?v=VmqOQ45cItM": 673
  },
  "entries": [
   {
@@ -12146,6 +12167,132 @@
     "url:youtube.com/watch?v=bS120OdKGyY"
    ],
    "no": 666,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[인천광역시의회] [#댓글이벤트] 더 빠른 도시와 더 푸른 도시, 함께 만들 수는 없을까요? │ 환경교통위원회",
+   "prize": "배달의민족 모바일상품권 1만원·메가커피 HOT 아메리카노 (23명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=HSFX_P2geEo",
+   "announcedAt": "",
+   "note": "허니팁 구독·좋아요 + '내일' 빈칸 답·소감 댓글 등록 → 구글폼 제출(@허니팁들, 동의·연락처 확인)",
+   "keys": [
+    "yt:HSFX_P2geEo",
+    "url:youtube.com/watch?v=HSFX_P2geEo",
+    "googleform:1FAIpQLSfBtAD-FsUDFuBVIrRMJsAisj3cnTQWTijaFQieVQv3bn7iFw"
+   ],
+   "no": 667,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[인천광역시의회] [#댓글이벤트] 시민의 목소리는 어떻게 의회에 닿을까요? │ 의회운영위원회",
+   "prize": "올리브영 모바일상품권 1만원·메가커피 HOT 아메리카노 (23명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=XSkRoDaYxH4",
+   "announcedAt": "2026-12-23",
+   "note": "허니팁 구독·좋아요 + '신뢰' 빈칸 답·소감 댓글 등록 → 구글폼 제출(@허니팁들, 동의·연락처 확인)",
+   "keys": [
+    "yt:XSkRoDaYxH4",
+    "url:youtube.com/watch?v=XSkRoDaYxH4",
+    "googleform:1FAIpQLSccjxe44pPKT_ZPTT31S7DfLgw_xYExYhPem2ALJF8_pHsXoA"
+   ],
+   "no": 668,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[인천광역시의회] [#댓글이벤트] 우리가 살아갈 인천은 어떤 모습이어야 할까요? │ 도시건설위원회",
+   "prize": "맘스터치 모바일금액권 1만원·메가커피 HOT 아메리카노 (23명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=MN7auLcJBds",
+   "announcedAt": "",
+   "note": "허니팁 구독·좋아요 + '균형' 빈칸 답·소감 댓글 등록 → 구글폼 제출(@허니팁들, 동의·연락처 확인)",
+   "keys": [
+    "yt:MN7auLcJBds",
+    "url:youtube.com/watch?v=MN7auLcJBds",
+    "googleform:1FAIpQLScA2v3-H2CpNCklpr2abxPHWzNfaI7cXjb5FMgcu17af_yDhA"
+   ],
+   "no": 669,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[인천광역시의회] [#댓글이벤트] 우리는 어떤 도시에서 살고 싶을까요? │ 문화복지위원회",
+   "prize": "네이버페이 포인트 1만원·메가커피 HOT 아메리카노 (23명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=GxQlXTCjfAg",
+   "announcedAt": "",
+   "note": "허니팁 구독·좋아요 + '웃음' 빈칸 답·소감 댓글 등록 → 구글폼 제출(@허니팁들, 동의·연락처 확인)",
+   "keys": [
+    "yt:GxQlXTCjfAg",
+    "url:youtube.com/watch?v=GxQlXTCjfAg",
+    "googleform:1FAIpQLSfn35GeujBGo6MG_QqMnqxhhHplhuHbfoz8PpfzgiE2sZrvAQ"
+   ],
+   "no": 670,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[인천광역시의회] [#댓글이벤트] 인천의 성장은 어디에서 시작될까요? │ 산업경제위원회",
+   "prize": "CU 모바일상품권 1만원·메가커피 HOT 아메리카노 (23명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=Q9rFIfzfOpU",
+   "announcedAt": "2026-12-23",
+   "note": "허니팁 구독·좋아요 + '가능성' 빈칸 답·소감 댓글 등록 → 구글폼 제출(@허니팁들, 동의·연락처 확인)",
+   "keys": [
+    "yt:Q9rFIfzfOpU",
+    "url:youtube.com/watch?v=Q9rFIfzfOpU",
+    "googleform:1FAIpQLScc4Y6yb81k4QpgmhGlsaBdlj0KiIDx-UOtRZ_wQUf4P1gctw"
+   ],
+   "no": 671,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[인천광역시의회] [#댓글이벤트] 평범한 하루는 어떻게 지켜질까요? │ 행정안전위원회",
+   "prize": "다이소 모바일 금액권 1만원·메가커피 HOT 아메리카노 (23명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=HjIkzDzFFtM",
+   "announcedAt": "",
+   "note": "허니팁 구독·좋아요 + '든든' 빈칸 답·소감 댓글 등록 → 구글폼 제출(@허니팁들, 동의·연락처 확인)",
+   "keys": [
+    "yt:HjIkzDzFFtM",
+    "url:youtube.com/watch?v=HjIkzDzFFtM",
+    "googleform:1FAIpQLSenBiX4e2B1dVW0Sv1YER2_c1PRNPDV4VqTDUBMoA29yA1miA"
+   ],
+   "no": 672,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "[용인시 조아용TV] 2026 조아용TV 유튜브 만족도 조사 이벤트",
+   "prize": "GS25 상품권 3만원 상당 (20명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/JK3KAASDo7q",
+   "announcedAt": "",
+   "note": "허니팁 구독·좋아요 + 구독 인증 캡처 첨부 → 네이버폼 만족도 조사 제출(최고 등급·의견)",
+   "keys": [
+    "naverform:JK3KAASDo7q",
+    "yt:VmqOQ45cItM",
+    "url:youtube.com/watch?v=VmqOQ45cItM"
+   ],
+   "no": 673,
    "appliedAt": "2026-12-17",
    "result": "대기"
   }
