@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-17T08:40:00+09:00",
+ "generatedAt": "2026-12-17T09:50:00+09:00",
  "today": "2026-12-17",
  "source": "서브폰 2 장부",
- "count": 851,
+ "count": 860,
  "summary": {
-  "total": 851,
+  "total": 860,
   "won": 1,
   "lost": 2,
-  "wait": 848,
-  "withAnnounce": 524,
+  "wait": 857,
+  "withAnnounce": 533,
   "announcePassed": 0
  },
  "byKey": {
@@ -1681,7 +1681,7 @@
   "url:youtube.com/watch?v=nhdztqktgxs": 746,
   "yt:8ziJv3AWxU4": 747,
   "url:youtube.com/watch?v=8zijv3awxu4": 747,
-  "gform:1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q": 748,
+  "gform:1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q": 827,
   "nform:EP3khT2pyL2": 749,
   "nform:BFJcwyi3BmW": 750,
   "yt:M286v8SSWHw": 751,
@@ -1912,6 +1912,26 @@
   "title:용인문화재단20265대사업을뽑아주세요이벤트": 826,
   "url:docs.google.com/forms/d/e/1faipqlsfp2ezc7thlffwekjujoiilkqkfc65vwmen-yojp9_5awknbg/viewform?usp=send_form": 826,
   "url:https://docs.google.com/forms/d/e/1faipqlsfp2ezc7thlffwekjujoiilkqkfc65vwmen-yojp9_5awknbg/viewform?usp=send_form": 826,
+  "gform:1FAIpQLSd7zXWyVyIUqW07YHcQqCRBMEw4D6ab4gh-PV3ygnj0M8me7g": 828,
+  "yt:ly7ZUaI1Vjw": 829,
+  "yt:M6s9-oB1Tqo": 830,
+  "yt:0jBK42uGF-w": 831,
+  "yt:GCiaYs6mJlo": 832,
+  "yt:77zPyqm7jgY": 833,
+  "yt:lhWfhFPvHa4": 834,
+  "gform:1FAIpQLSdQ5s49qVOr2U5Jrqds5EyaowTrSiuuss-Jgt8IekMOeAMMJQ": 834,
+  "gform:1FAIpQLScLztr4URwK2rsCo-l7n1FreX-KGXjp5kkZ9JuEHxq1Vy3gUg": 835,
+  "yt:WlK8Xf-uYMw": 836,
+  "yt:p90K1tz-ITg": 837,
+  "yt:0SOhN7nvyc0": 838,
+  "yt:6_T7MAdGvaU": 839,
+  "yt:_fRob3A-5VQ": 840,
+  "yt:26cMXwF7pzk": 841,
+  "yt:post:Ugkx7CoSgK7t6tfVEMkmsMBztpJOhPFDcwgD": 842,
+  "yt:tevBt_0fVMg": 843,
+  "yt:zTSm43b7X18": 844,
+  "yt:5eiuvDqrvIQ": 845,
+  "yt:UlS-c1Nklvk": 846,
   "yt:UgkxMD2NTRJyj18iTBRcbj7wY8IwE-xZROWJ": 847,
   "yt:xB0LbOXQ9AM": 847,
   "yt:rd8cizZEsZU": 847,
@@ -1919,7 +1939,25 @@
   "yt:Phj01RBzkKw": 848,
   "yt:fpFmylGFprI": 849,
   "yt:fEbivPlXakE": 850,
-  "yt:ymEfWX1XITI": 851
+  "yt:ymEfWX1XITI": 851,
+  "url:youtube.com/watch?v=ki56grzjuaa": 852,
+  "yt:ki56grzjuaa": 852,
+  "url:youtube.com/watch?v=gftqgap-o-s": 853,
+  "yt:gftqgap-o-s": 853,
+  "url:youtube.com/watch?v=27q1trufp3q": 854,
+  "yt:27q1trufp3q": 854,
+  "url:youtube.com/watch?v=imxivjzi5nw": 855,
+  "yt:imxivjzi5nw": 855,
+  "gs:pnj9rxwjkgv9x2hp7": 856,
+  "url:forms.gle/pnj9rxwjkgv9x2hp7": 856,
+  "gs:twyakqcelapmenxn7": 857,
+  "url:forms.gle/twyakqcelapmenxn7": 857,
+  "url:youtube.com/watch?v=lx8nejfffr8": 858,
+  "yt:lx8nejfffr8": 858,
+  "url:youtube.com/watch?v=w1q_49j9lxc": 859,
+  "yt:w1q_49j9lxc": 859,
+  "url:youtube.com/watch?v=svghpjbzqyg": 860,
+  "yt:svghpjbzqyg": 860
  },
  "entries": [
   {
@@ -16668,6 +16706,159 @@
     "yt:ymEfWX1XITI"
    ],
    "result": "대기"
+  },
+  {
+   "no": 852,
+   "appliedAt": "2026-12-17",
+   "title": "생생병원 「🎄크리스마스 댓글 이벤트」",
+   "prize": "쿠진아트 에어프라이어 등 신제품 1종 · 5명",
+   "deadline": "2026-12-20",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=kI56GrzjUAA",
+   "announcedAt": "2026-12-22",
+   "note": "구독 신규(구독중 확인)·좋아요 신규, 보고 싶은 주제(베개 높이·목 스트레칭) 댓글 게시 확인(@gamethreesang 0초 전). 고정댓글 기준 참여기간 ~12/20",
+   "result": "대기",
+   "keys": [
+    "url:youtube.com/watch?v=ki56grzjuaa",
+    "yt:ki56grzjuaa"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 853,
+   "appliedAt": "2026-12-17",
+   "title": "이마트24 「백설대공 EP.1」 댓글 이벤트",
+   "prize": "이마트24 모바일상품권 3천원권 · 5명",
+   "deadline": "2026-12-17",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=gFTqgAP-o-s",
+   "announcedAt": "2026-12-23",
+   "note": "구독 기존(알림 설정 버튼 확인)·좋아요 신규(428→429), 계약서 조건 추리 댓글 게시 확인(0초 전)",
+   "result": "대기",
+   "keys": [
+    "url:youtube.com/watch?v=gftqgap-o-s",
+    "yt:gftqgap-o-s"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 854,
+   "appliedAt": "2026-12-17",
+   "title": "얍쭈 「ATK Phantom Ultimate 리뷰」 구독자 이벤트",
+   "prize": "ATK Phantom Ultimate 게이밍 마우스 1개",
+   "deadline": "2026-12-17",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=27Q1trUfp3Q",
+   "announcedAt": "2026-12-18",
+   "note": "구독 신규·좋아요 신규(790→791), 8K/DPI 설정 질문 댓글 게시 확인(0초 전). 발표 12/18은 설명란 기준",
+   "result": "대기",
+   "keys": [
+    "url:youtube.com/watch?v=27q1trufp3q",
+    "yt:27q1trufp3q"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 855,
+   "appliedAt": "2026-12-17",
+   "title": "Sh수협은행 「출근했수협 EP.02 양화갈매기」 댓글 이벤트",
+   "prize": "배달플랫폼 3만원권 · 3명",
+   "deadline": "2026-12-18",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=imXivjzI5Nw",
+   "announcedAt": "2026-12-21",
+   "note": "구독 신규·좋아요 신규(293→294), 타임스탬프(5:16) 포함 감상 댓글 게시 확인(0초 전). 커뮤니티 게시물의 본편 영상에서 댓글로 참여",
+   "result": "대기",
+   "keys": [
+    "url:youtube.com/watch?v=imxivjzi5nw",
+    "yt:imxivjzi5nw"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 856,
+   "appliedAt": "2026-12-17",
+   "title": "한국교통안전공단 「자동차 주행거리 통계에 이런 항목이 생겼으면!」",
+   "prize": "네이버페이 5천원권 · 100명",
+   "deadline": "2026-12-18",
+   "platform": "구글폼",
+   "url": "https://forms.gle/pNj9rxWJKGv9x2Hp7",
+   "announcedAt": "2026-12-24",
+   "note": "2페이지 설문 제출 \"응답이 기록되었습니다\" — 퀴즈 ②37.8km, 희망 항목 ①⑤⑥, 성명·연락처·동의",
+   "result": "대기",
+   "keys": [
+    "gs:pnj9rxwjkgv9x2hp7",
+    "url:forms.gle/pnj9rxwjkgv9x2hp7"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 857,
+   "appliedAt": "2026-12-17",
+   "title": "영상물등급위원회 「우리 가족 미디어 서약」 캠페인 설문",
+   "prize": "네이버페이 1만원권 · 206명",
+   "deadline": "2026-12-18",
+   "platform": "구글폼",
+   "url": "https://forms.gle/tWYakqCELAPmEnxn7",
+   "announcedAt": "2026-12-24",
+   "note": "7페이지 설문 제출 \"응답이 기록되었습니다\" — 이름·휴대전화·경품 응모 동의",
+   "result": "대기",
+   "keys": [
+    "gs:twyakqcelapmenxn7",
+    "url:forms.gle/twyakqcelapmenxn7"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 858,
+   "appliedAt": "2026-12-17",
+   "title": "HSAD 「지구반상회 EP.3」 댓글 이벤트",
+   "prize": "네이버페이 1만원권 · 15명",
+   "deadline": "2026-12-17",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=lX8NEJfffr8",
+   "announcedAt": "2026-12-18",
+   "note": "구독·좋아요 기존 유지(알림 버튼 확인), 프랑스 패션 문화 감상 댓글 게시 확인(0초 전) → 캡처(work/ev6/hsad_capture.png 240.5K) 구글폼 업로드 제출 \"응답이 기록되었습니다\"",
+   "result": "대기",
+   "keys": [
+    "url:youtube.com/watch?v=lx8nejfffr8",
+    "yt:lx8nejfffr8"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 859,
+   "appliedAt": "2026-12-17",
+   "title": "중앙사회서비스원 「걸어서 돌봄속으로 EP.4」 퀴즈 이벤트",
+   "prize": "투썸플레이스 스트로베리 초콜릿 생크림+아아 · 20명",
+   "deadline": "2026-12-17",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=W1q_49j9lXc",
+   "announcedAt": "2026-12-22",
+   "note": "구독 신규(알림 설정)·좋아요 기존, 퀴즈 정답 ①먹거리 돌봄 + 구독 인증 캡처(work/ev6/kcpass_sub.png 123.4K) 폼 업로드 제출 \"응답이 기록되었습니다\" + 참여완료 감상평 댓글 게시 확인",
+   "result": "대기",
+   "keys": [
+    "url:youtube.com/watch?v=w1q_49j9lxc",
+    "yt:w1q_49j9lxc"
+   ],
+   "deadlineTime": ""
+  },
+  {
+   "no": 860,
+   "appliedAt": "2026-12-17",
+   "title": "몽가부부 「구독자 100명 기념 이벤트」",
+   "prize": "시사 돔 쿠션·하치와레 목도리·치이카와 제초 5급 인형 각 1명",
+   "deadline": "2026-12-22",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=sVGHpJBZqyg",
+   "announcedAt": "2026-12-23",
+   "note": "구독 유지(공개 구독 설정 12/17 공개로 변경 완료)·좋아요 신규(206→207), \"3번 치이카와 제초 5급 인형\" 이유 댓글 게시 확인(0초 전). 발표 12/23 18시 커뮤니티",
+   "result": "대기",
+   "keys": [
+    "url:youtube.com/watch?v=svghpjbzqyg",
+    "yt:svghpjbzqyg"
+   ],
+   "deadlineTime": ""
   }
  ]
 }
