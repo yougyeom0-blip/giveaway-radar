@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-17T10:48:56+09:00",
+ "generatedAt": "2026-12-17T11:22:12+09:00",
  "today": "2026-12-17",
  "source": "서브폰 2 장부",
- "count": 871,
+ "count": 878,
  "summary": {
-  "total": 871,
+  "total": 878,
   "won": 1,
   "lost": 2,
-  "wait": 868,
-  "withAnnounce": 536,
+  "wait": 875,
+  "withAnnounce": 539,
   "announcePassed": 0
  },
  "byKey": {
@@ -1993,7 +1993,24 @@
   "url:www.youtube.com/watch?v=i6eWyXK21sk": 1,
   "yt:i6eWyXK21sk": 1,
   "gform:1FAIpQLScl5MWZqlTMAXAAqg2J9gQf6uhbH7wldKjr6x_1530yKJBUDA": 1,
-  "title:연구개발특구진흥재단 「2026 우수기업 인터뷰 EP.3 블루타일랩」 응원 댓글 이벤트": 1
+  "title:연구개발특구진흥재단 「2026 우수기업 인터뷰 EP.3 블루타일랩」 응원 댓글 이벤트": 1,
+  "url:docs.google.com/forms/d/e/1FAIpQLSdtQtXfT4QWZrSIOwnGz47eZlPvrHZdhew5u0XGy1ewPqmVxw/viewform": 1,
+  "gform:1FAIpQLSdtQtXfT4QWZrSIOwnGz47eZlPvrHZdhew5u0XGy1ewPqmVxw": 1,
+  "title:통영문화재단 「제66회 통영한산대첩축제 개최시기 관련 시민 여론조사」": 1,
+  "url:tour.jb.go.kr/usr/tourhelper/newsletter/reject/apply.do": 1,
+  "title:투어전북 「2026년 뉴스레터 구독 이벤트」": 1,
+  "url:www.gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_06.html": 1,
+  "title:강남라이프 12월호 가로세로 퀴즈 이벤트": 1,
+  "url:docs.google.com/forms/d/e/1FAIpQLSdT7YffFIISW36CZWUfreNq-c61lbbAt__ii9DI4hh-n9tJfQ/viewform": 1,
+  "gform:1FAIpQLSdT7YffFIISW36CZWUfreNq-c61lbbAt__ii9DI4hh-n9tJfQ": 1,
+  "title:국립중앙도서관 「2026년도 코리안메모리 및 온나루 만족도 조사」": 1,
+  "url:www.youtube.com/post/Ugkx_lT45eM_1kRkNn5BD_h_4mRDcpsV3nfu": 1,
+  "gform:1FAIpQLSd5I4Z3UjXnwnEupkgCq2Xql7c-6s2Mr0XWdF4bQUtfkZWWhw": 1,
+  "title:한국농어촌공사 「산타 초롱이에게 소원을 말해봐」 이벤트": 1,
+  "url:wishtree-97f07.web.app": 1,
+  "title:조선대학교 CSU 「트리에 거는 소원」 크리스마스 이벤트": 1,
+  "url:dtaq-media.kr/events?id=18": 1,
+  "title:국방기술품질원 DTaQ 연말 구독 이벤트": 1
  },
  "entries": [
   {
@@ -17095,6 +17112,128 @@
     "yt:i6eWyXK21sk",
     "gform:1FAIpQLScl5MWZqlTMAXAAqg2J9gQf6uhbH7wldKjr6x_1530yKJBUDA",
     "title:연구개발특구진흥재단 「2026 우수기업 인터뷰 EP.3 블루타일랩」 응원 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 872,
+   "appliedAt": "2026-12-17",
+   "title": "통영문화재단 「제66회 통영한산대첩축제 개최시기 관련 시민 여론조사」",
+   "prize": "모바일 커피쿠폰 (30명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtQtXfT4QWZrSIOwnGz47eZlPvrHZdhew5u0XGy1ewPqmVxw/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "4페이지 여론조사 제출 \"응답이 기록되었습니다\" — 경상남도(통영 제외)·30대, 9월 개최로 변경·변경 이유 2개, 승전기념행사 필요 의견, 성명·연락처 기재",
+   "keys": [
+    "url:docs.google.com/forms/d/e/1FAIpQLSdtQtXfT4QWZrSIOwnGz47eZlPvrHZdhew5u0XGy1ewPqmVxw/viewform",
+    "gform:1FAIpQLSdtQtXfT4QWZrSIOwnGz47eZlPvrHZdhew5u0XGy1ewPqmVxw",
+    "title:통영문화재단 「제66회 통영한산대첩축제 개최시기 관련 시민 여론조사」"
+   ]
+  },
+  {
+   "no": 873,
+   "appliedAt": "2026-12-17",
+   "title": "투어전북 「2026년 뉴스레터 구독 이벤트」",
+   "prize": "네이버페이 포인트 5,000원 (50명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://tour.jb.go.kr/usr/tourhelper/newsletter/reject/apply.do",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "ggugjin01@gmail.com으로 뉴스레터 수신 신청 — \"뉴스레터 수신 신청 처리가 정상적으로 완료되었습니다.\" 확인(신규 구독자 대상·당첨은 1인 1회)",
+   "keys": [
+    "url:tour.jb.go.kr/usr/tourhelper/newsletter/reject/apply.do",
+    "title:투어전북 「2026년 뉴스레터 구독 이벤트」"
+   ]
+  },
+  {
+   "no": 874,
+   "appliedAt": "2026-12-17",
+   "title": "강남라이프 12월호 가로세로 퀴즈 이벤트",
+   "prize": "소정의 경품 (20명 추첨)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://www.gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_06.html",
+   "result": "대기",
+   "announcedAt": "2027-01-01",
+   "note": "퍼즐 정답 스마트쉼터·전통시장·글로벌빌리지센터·어깨동무장학회 입력 제출 — \"이벤트 참여 완료되었습니다.\" (성명·휴대폰·주소·개인정보 동의)",
+   "keys": [
+    "url:www.gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_06.html",
+    "title:강남라이프 12월호 가로세로 퀴즈 이벤트"
+   ]
+  },
+  {
+   "no": 875,
+   "appliedAt": "2026-12-17",
+   "title": "국립중앙도서관 「2026년도 코리안메모리 및 온나루 만족도 조사」",
+   "prize": "커피 상품권 (100명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdT7YffFIISW36CZWUfreNq-c61lbbAt__ii9DI4hh-n9tJfQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "3페이지 만족도 설문 제출 \"응답이 기록되었습니다\" — 코리안메모리·온나루 문항별 평가 및 자유의견 2건, 연령·방문계기·이용빈도, 휴대폰번호·수집 동의",
+   "keys": [
+    "url:docs.google.com/forms/d/e/1FAIpQLSdT7YffFIISW36CZWUfreNq-c61lbbAt__ii9DI4hh-n9tJfQ/viewform",
+    "gform:1FAIpQLSdT7YffFIISW36CZWUfreNq-c61lbbAt__ii9DI4hh-n9tJfQ",
+    "title:국립중앙도서관 「2026년도 코리안메모리 및 온나루 만족도 조사」"
+   ]
+  },
+  {
+   "no": 876,
+   "appliedAt": "2026-12-17",
+   "title": "한국농어촌공사 「산타 초롱이에게 소원을 말해봐」 이벤트",
+   "prize": "투썸플레이스 1만원권 모바일쿠폰 (30명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "platform": "유튜브+구글폼",
+   "url": "https://www.youtube.com/post/Ugkx_lT45eM_1kRkNn5BD_h_4mRDcpsV3nfu",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "한국농어촌공사 커뮤니티 게시물 좋아요(155→156)·2027 소원 댓글 게시 확인(@gamethreesang 0초 전) → 구글폼(forms.gle/3YuRx9JTVMeKDmu18)에 댓글 인증 캡처 업로드·유튜브·@gamethreesang 제출 \"응답이 기록되었습니다\"",
+   "keys": [
+    "url:www.youtube.com/post/Ugkx_lT45eM_1kRkNn5BD_h_4mRDcpsV3nfu",
+    "gform:1FAIpQLSd5I4Z3UjXnwnEupkgCq2Xql7c-6s2Mr0XWdF4bQUtfkZWWhw",
+    "title:한국농어촌공사 「산타 초롱이에게 소원을 말해봐」 이벤트"
+   ]
+  },
+  {
+   "no": 877,
+   "appliedAt": "2026-12-17",
+   "title": "조선대학교 CSU 「트리에 거는 소원」 크리스마스 이벤트",
+   "prize": "인스탁스 미니 필름 카메라·오쏘몰 이뮨 세트·배민 1만원 상품권 등 (39명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "자체사이트",
+   "url": "https://wishtree-97f07.web.app/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "온라인 소원 트리에 2027 소원 작성 + 인스타 아이디 bigcutyj 입력 제출 — \"소원이 트리에 걸렸어요!\" 확인(오너먼트 등록)",
+   "keys": [
+    "url:wishtree-97f07.web.app",
+    "title:조선대학교 CSU 「트리에 거는 소원」 크리스마스 이벤트"
+   ]
+  },
+  {
+   "no": 878,
+   "appliedAt": "2026-12-17",
+   "title": "국방기술품질원 DTaQ 연말 구독 이벤트",
+   "prize": "네이버페이 3만원권·배달의민족 1만원권·GS25 5천원권 (40명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "platform": "자체사이트+유튜브",
+   "url": "https://dtaq-media.kr/events?id=18",
+   "result": "대기",
+   "announcedAt": "2026-12-30",
+   "note": "국방기술품질원 유튜브(@dtaq) 신규 구독 후 '구독중' 캡처 업로드, 2027 기대 국방기술 의견·관심분야 제출 — \"이벤트 참가 신청이 완료되었습니다.\" / DTaQ 미디어룸 뉴스레터 구독 신청도 완료",
+   "keys": [
+    "url:dtaq-media.kr/events?id=18",
+    "title:국방기술품질원 DTaQ 연말 구독 이벤트"
    ]
   }
  ]
