@@ -12131,6 +12131,23 @@
    "no": 665,
    "appliedAt": "2026-12-17",
    "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[인천광역시의회] [#댓글이벤트] 시민께 드리는 4가지 약속 | 제10대 인천광역시의회",
+   "prize": "CGV 기프트카드 3만원·메가커피 1만원 등 (23명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=bS120OdKGyY",
+   "announcedAt": "",
+   "note": "허니팁 구독·좋아요 + '살피겠습니다' 근거 댓글 등록",
+   "keys": [
+    "yt:bS120OdKGyY",
+    "url:youtube.com/watch?v=bS120OdKGyY"
+   ],
+   "no": 666,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
   }
  ]
 }
