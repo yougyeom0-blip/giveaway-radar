@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T10:00:51+09:00",
+ "generatedAt": "2026-12-17T17:20:00+09:00",
  "today": "2026-12-17",
  "source": "서브폰 1 장부 441",
- "count": 639,
+ "count": 643,
  "summary": {
-  "total": 639,
+  "total": 643,
   "won": 0,
   "lost": 0,
-  "wait": 639
+  "wait": 643
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -11656,6 +11656,74 @@
    "appliedAt": "2026-12-17",
    "result": "대기",
    "no": 639
+  },
+  {
+   "platform": "구글폼",
+   "title": "영상물등급위원회 「우리 가족 미디어 서약」 캠페인 설문조사 이벤트",
+   "prize": "네이버페이 포인트 1만원권 (206명)",
+   "deadline": "2026-12-17",
+   "deadlineTime": "",
+   "url": "https://forms.gle/tWYakqCELAPmEnxn7",
+   "announcedAt": "2026-12-19",
+   "note": "7단계 설문 제출 완료(연령대·성별·캠페인 인지·이용경로·관리기능 선택·동의·이름/휴대폰). 구글 wkdghals5 계정으로 제출",
+   "keys": [
+    "gform:tWYakqCELAPmEnxn7",
+    "title:영상물등급위원회 우리 가족 미디어 서약 캠페인 설문조사"
+   ],
+   "no": 640,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[문화비 소득공제] 득 보는 경제이야기 감상평 이벤트",
+   "prize": "네이버페이 5,000원 쿠폰 (100명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://youtu.be/zjDCpLwfqQA",
+   "announcedAt": "",
+   "note": "허니팁(@허니팁들) 명의 구독·좋아요 + 감상평 댓글(올해 문화생활·새로 알게 된 점 포함). 댓글 1초 전 등록 확인",
+   "keys": [
+    "yt:zjDCpLwfqQA",
+    "url:youtube.com/watch?v=zjDCpLwfqQA"
+   ],
+   "no": 641,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[대전TV] 구독하고 크리스마스 선물 받는 법 이벤트",
+   "prize": "투썸플레이스 케이크 기프티콘 3만원권(33명)·꿈돌이 바디필로우 등 (73명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=fpFmylGFprI",
+   "announcedAt": "",
+   "note": "허니팁(@허니팁들) 구독 유지 상태 확인 + 좋아요 + 최애 영상(30초 크리스마스 영상) 소감 댓글 등록",
+   "keys": [
+    "yt:fpFmylGFprI",
+    "url:youtube.com/watch?v=fpFmylGFprI"
+   ],
+   "no": 642,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "인스타그램",
+   "title": "제천 겨울왕국 페스티벌 시즌2 소문내기 퀴즈 이벤트",
+   "prize": "제천시 커피 2잔 (10,000원 상당) (300명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/DQ2ZIJflkxP",
+   "announcedAt": "",
+   "note": "@jamesgyeom 팔로우 유지 + 게시물 좋아요 + 댓글 등록. 퀴즈 폼은 '이미 참여한 설문'으로 확인돼(다른 기기 선참여) 폼 재제출 없음",
+   "keys": [
+    "naverform:DQ2ZIJflkxP",
+    "ig:Dgy-quWD6S_"
+   ],
+   "no": 643,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
   }
  ]
 }
