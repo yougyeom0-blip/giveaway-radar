@@ -2,12 +2,12 @@
  "generatedAt": "2026-12-17T10:00:51+09:00",
  "today": "2026-12-17",
  "source": "서브폰 1 장부 441",
- "count": 637,
+ "count": 639,
  "summary": {
-  "total": 632,
+  "total": 639,
   "won": 0,
   "lost": 0,
-  "wait": 632
+  "wait": 639
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1033,7 +1033,10 @@
   "dinnerqueen:1700549": 629,
   "dinnerqueen:1705409": 630,
   "dinnerqueen:1705426": 631,
-  "insta:DgwejCVAJVB": 632
+  "insta:DgwejCVAJVB": 632,
+  "naverform:H8xQrSXrA9N": 638,
+  "url:youtube.com/post/Ugkx_lem1RdJYwNADBGBCJJUOf3pICGiCZp3": 638,
+  "url:youtube.com/watch?v=x13dqNl4R88": 639
  },
  "entries": [
   {
@@ -11620,6 +11623,39 @@
    "appliedAt": "2026-12-17",
    "result": "대기",
    "no": 637
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "2026 사천에어쇼 유튜브 영상 댓글 EVENT",
+   "prize": "도미노피자 슈퍼디럭스L/BBQ 황금올리브/올리브영 1만원권/네이버페이 5천원 (200명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/H8xQrSXrA9N",
+   "announcedAt": "2026-12-23",
+   "note": "사천TV 구독 + 하이라이트 영상 좋아요 + 감상평 댓글, 구독/좋아요/댓글 캡처 첨부해 네이버폼 제출(제출 완료)",
+   "keys": [
+    "naverform:H8xQrSXrA9N",
+    "url:youtube.com/post/Ugkx_lem1RdJYwNADBGBCJJUOf3pICGiCZp3"
+   ],
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "no": 638
+  },
+  {
+   "platform": "유튜브",
+   "title": "2026 충남TV 콘텐츠 어워드 BEST 콘텐츠 투표 이벤트",
+   "prize": "에어팟 프로 3세대, 편의점상품권 5,000원 (251명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=x13dqNl4R88",
+   "announcedAt": "",
+   "note": "충남TV 구독 + 좋아요 + 베스트 콘텐츠 소감 댓글",
+   "keys": [
+    "url:youtube.com/watch?v=x13dqNl4R88"
+   ],
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "no": 639
   }
  ]
 }
