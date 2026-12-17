@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-18T09:12:00+09:00",
+ "generatedAt": "2026-12-18T08:58:00+09:00",
  "today": "2026-12-18",
  "source": "서브폰 2 장부 944",
- "count": 961,
+ "count": 962,
  "summary": {
-  "total": 961,
+  "total": 962,
   "won": 1,
   "lost": 2,
-  "wait": 958,
-  "withAnnounce": 586,
+  "wait": 959,
+  "withAnnounce": 587,
   "announcePassed": 0
  },
  "byKey": {
@@ -2176,7 +2176,9 @@
   "url:https://www.instagram.com/p/Dg7FdUNilVK/": 1,
   "title:듀댑 크리스마스 시카티 팩클렌저 댓글 이벤트": 1,
   "url:https://www.instagram.com/p/Dg7FjmECghk/": 1,
-  "title:듀댑 크리스마스 듀톡스 댓글 이벤트": 1
+  "title:듀댑 크리스마스 듀톡스 댓글 이벤트": 1,
+  "url:https://www.instagram.com/reel/Dg7F2zYuiDD/": 1,
+  "title:아인드 크리스마스 핸드크림 향 선택 댓글 이벤트": 1
  },
  "entries": [
   {
@@ -18844,6 +18846,23 @@
    "keys": [
     "url:https://www.instagram.com/p/Dg7FjmECghk/",
     "title:듀댑 크리스마스 듀톡스 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 962,
+   "appliedAt": "2026-12-18",
+   "title": "아인드 크리스마스 핸드크림 향 선택 댓글 이벤트",
+   "prize": "아인드 핸드크림 3종 세트 (5명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/reel/Dg7F2zYuiDD/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "팔로우·좋아요 후 'FOREST WOOD' 선택 댓글 게시(@bigcutyj 2초, 49→50 확인)",
+   "keys": [
+    "url:https://www.instagram.com/reel/Dg7F2zYuiDD/",
+    "title:아인드 크리스마스 핸드크림 향 선택 댓글 이벤트"
    ]
   }
  ]
