@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-18T08:45:00+09:00",
+ "generatedAt": "2026-12-18T09:12:00+09:00",
  "today": "2026-12-18",
  "source": "서브폰 2 장부 944",
- "count": 952,
+ "count": 961,
  "summary": {
-  "total": 952,
+  "total": 961,
   "won": 1,
   "lost": 2,
-  "wait": 949,
-  "withAnnounce": 584,
+  "wait": 958,
+  "withAnnounce": 586,
   "announcePassed": 0
  },
  "byKey": {
@@ -2158,7 +2158,25 @@
   "url:https://www.youtube.com/shorts/3hNb6rSh7gI": 1,
   "title:아쿠아플라넷 신입사원 애칭 공모 이벤트": 1,
   "url:https://docs.google.com/forms/d/e/1FAIpQLSdb5xyvzYZQ6rbhB4EY1NKmQ6bVCZREio9yEVpApXG0Twwdlw/viewform": 1,
-  "title:인문360 유튜브 감상평 이벤트": 1
+  "title:인문360 유튜브 감상평 이벤트": 1,
+  "url:https://www.instagram.com/p/Dg62JNUBBo6/": 1,
+  "title:재정경제부 이게 냥 퀴즈 이벤트": 1,
+  "url:https://www.instagram.com/p/Dg6VDVhCv2I/": 1,
+  "title:KB증권 중개형ISA 빈칸 퀴즈 이벤트": 1,
+  "url:https://www.instagram.com/p/Dg6OS_6Afck/": 1,
+  "title:티켓링크 CHEER UP 초연작품 응원 댓글 이벤트": 1,
+  "url:https://www.instagram.com/p/DhAH1gxGB48/": 1,
+  "title:신세계쇼핑 연말 선물 추천 댓글 이벤트 (~12/21)": 1,
+  "url:https://www.instagram.com/p/Dg63ku_izld/": 1,
+  "title:매일유업 매일두유×박진영 데일리 루틴팩 기대평 댓글 이벤트": 1,
+  "url:https://www.instagram.com/reel/Dg7FdowzsCD/": 1,
+  "title:스타벅스 프리미엄 스틱커피 윈터팩 선물 이벤트": 1,
+  "url:https://www.instagram.com/reel/Dg6-JAyg6Op/": 1,
+  "title:옐로우 스파클링 제로슈거 댓글 이벤트": 1,
+  "url:https://www.instagram.com/p/Dg7FdUNilVK/": 1,
+  "title:듀댑 크리스마스 시카티 팩클렌저 댓글 이벤트": 1,
+  "url:https://www.instagram.com/p/Dg7FjmECghk/": 1,
+  "title:듀댑 크리스마스 듀톡스 댓글 이벤트": 1
  },
  "entries": [
   {
@@ -18673,6 +18691,159 @@
    "keys": [
     "url:https://docs.google.com/forms/d/e/1FAIpQLSdb5xyvzYZQ6rbhB4EY1NKmQ6bVCZREio9yEVpApXG0Twwdlw/viewform",
     "title:인문360 유튜브 감상평 이벤트"
+   ]
+  },
+  {
+   "no": 953,
+   "appliedAt": "2026-12-18",
+   "title": "재정경제부 이게 냥 퀴즈 이벤트",
+   "prize": "커피 쿠폰 (10명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg62JNUBBo6/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우·좋아요 후 정답 '월세 세액공제' 댓글 게시(@bigcutyj 지금, 댓글 999→1000 확인)",
+   "keys": [
+    "url:https://www.instagram.com/p/Dg62JNUBBo6/",
+    "title:재정경제부 이게 냥 퀴즈 이벤트"
+   ]
+  },
+  {
+   "no": 954,
+   "appliedAt": "2026-12-18",
+   "title": "KB증권 중개형ISA 빈칸 퀴즈 이벤트",
+   "prize": "투썸플레이스 아메리카노(R) (5명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg6VDVhCv2I/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우·좋아요 후 정답 'ISA' 댓글 게시(@bigcutyj 지금, 529→530 확인)",
+   "keys": [
+    "url:https://www.instagram.com/p/Dg6VDVhCv2I/",
+    "title:KB증권 중개형ISA 빈칸 퀴즈 이벤트"
+   ]
+  },
+  {
+   "no": 955,
+   "appliedAt": "2026-12-18",
+   "title": "티켓링크 CHEER UP 초연작품 응원 댓글 이벤트",
+   "prize": "아메리카노 기프티콘 (5명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg6OS_6Afck/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우·좋아요 후 연극 <슛 더 크로우> 응원 댓글 게시(50→51 확인)",
+   "keys": [
+    "url:https://www.instagram.com/p/Dg6OS_6Afck/",
+    "title:티켓링크 CHEER UP 초연작품 응원 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 956,
+   "appliedAt": "2026-12-18",
+   "title": "신세계쇼핑 연말 선물 추천 댓글 이벤트 (~12/21)",
+   "prize": "투썸플레이스 아메리카노 기프티콘 (7명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DhAH1gxGB48/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우·좋아요 후 르메르 스몰 크루아상 숄더백 선물 댓글 게시(394→395 확인)",
+   "keys": [
+    "url:https://www.instagram.com/p/DhAH1gxGB48/",
+    "title:신세계쇼핑 연말 선물 추천 댓글 이벤트 (~12/21)"
+   ]
+  },
+  {
+   "no": 957,
+   "appliedAt": "2026-12-18",
+   "title": "매일유업 매일두유×박진영 데일리 루틴팩 기대평 댓글 이벤트",
+   "prize": "매일두유 고단백 플레인 1Box+포토카드 2매 (10명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg63ku_izld/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우 기존·좋아요 후 기대평 댓글 게시(939→940 확인)",
+   "keys": [
+    "url:https://www.instagram.com/p/Dg63ku_izld/",
+    "title:매일유업 매일두유×박진영 데일리 루틴팩 기대평 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 958,
+   "appliedAt": "2026-12-18",
+   "title": "스타벅스 프리미엄 스틱커피 윈터팩 선물 이벤트",
+   "prize": "스타벅스 프리미엄 스틱커피 윈터팩 미디엄 로스트 (10명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/reel/Dg7FdowzsCD/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우·좋아요 후 @thehappier5 태그(필수)+사연 댓글 게시(361→362 확인)",
+   "keys": [
+    "url:https://www.instagram.com/reel/Dg7FdowzsCD/",
+    "title:스타벅스 프리미엄 스틱커피 윈터팩 선물 이벤트"
+   ]
+  },
+  {
+   "no": 959,
+   "appliedAt": "2026-12-18",
+   "title": "옐로우 스파클링 제로슈거 댓글 이벤트",
+   "prize": "이마트24 모바일상품권 3천원권 (5명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/reel/Dg6-JAyg6Op/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우 기존·좋아요 후 '자몽' 댓글 게시(450→451 확인)",
+   "keys": [
+    "url:https://www.instagram.com/reel/Dg6-JAyg6Op/",
+    "title:옐로우 스파클링 제로슈거 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 960,
+   "appliedAt": "2026-12-18",
+   "title": "듀댑 크리스마스 시카티 팩클렌저 댓글 이벤트",
+   "prize": "듀댑 수분진정 시카티 모공비움 팩클렌저 (5명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg7FdUNilVK/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "팔로우·좋아요 후 '시카티 🎄💚' 댓글 게시(331→332 확인), 12.21 개별 DM",
+   "keys": [
+    "url:https://www.instagram.com/p/Dg7FdUNilVK/",
+    "title:듀댑 크리스마스 시카티 팩클렌저 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 961,
+   "appliedAt": "2026-12-18",
+   "title": "듀댑 크리스마스 듀톡스 댓글 이벤트",
+   "prize": "듀댑 듀톡스 모공비움 팩클렌저 (5명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg7FjmECghk/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "팔로우 기존·좋아요 후 '듀톡스 ✨🎀' 댓글 게시(500→501 확인), 12.21 개별 DM",
+   "keys": [
+    "url:https://www.instagram.com/p/Dg7FjmECghk/",
+    "title:듀댑 크리스마스 듀톡스 댓글 이벤트"
    ]
   }
  ]
