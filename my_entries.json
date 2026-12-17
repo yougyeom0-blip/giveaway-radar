@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-17T08:07:56+09:00",
+ "generatedAt": "2026-12-17T09:11:01+09:00",
  "today": "2026-12-17",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 815,
+ "count": 823,
  "summary": {
-  "total": 815,
+  "total": 823,
   "won": 3,
   "lost": 27,
-  "wait": 785,
+  "wait": 793,
   "withAnnounce": 288,
   "announcePassed": 67
  },
@@ -2956,6 +2956,139 @@
   }
  },
  "entries": [
+  {
+   "no": 840,
+   "appliedAt": "2026-12-17",
+   "platform": "이메일",
+   "title": "[용산구청] 용산 곳곳 다른 그림 찾기 퀴즈 (용산구소식 VOL.602)",
+   "prize": "기프티콘 (10명 추첨)",
+   "deadline": "2026-12-13",
+   "deadlineTime": "23:59",
+   "url": "https://yongsannews.com/vol602/sub17.html",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "마감(12/13 23:59) 뒤 4일 늦은 제출 · 용산구소식이 안내한 이메일 접수로 발송(12/17 09:10, messageId 1a281562653f98a2) · 정답 3곳: ①마을버스 앞 행선판 번호 02→05 ②뒤편 N서울타워 ③버스 앞면 스티커(로고) · 당첨자는 <용산구소식> 2027년 1월호 '용산구민 모여라' 발표",
+   "keys": [
+    "url:yongsannews.com/vol602/sub17.html",
+    "title:용산곳곳다른그림찾기퀴즈"
+   ]
+  },
+  {
+   "no": 839,
+   "appliedAt": "2026-12-17",
+   "platform": "구글폼",
+   "title": "2026년도 코리안메모리 및 온나루 만족도 조사",
+   "prize": "커피 상품권 (100명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdT7YffFIISW36CZWUfreNq-c61lbbAt__ii9DI4hh-n9tJfQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "3페이지 33문항·처음 방문·보통 응답 → 응답 기록",
+   "keys": [
+    "1faipqlsdt7yfffiisw36czwufrenq-c61lbbat__ii9di4hh-n9tjfq"
+   ]
+  },
+  {
+   "no": 838,
+   "appliedAt": "2026-12-17",
+   "platform": "구글폼",
+   "title": "제66회 통영한산대첩축제 개최시기 관련 시민 여론조사",
+   "prize": "모바일 커피쿠폰 (30명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtQtXfT4QWZrSIOwnGz47eZlPvrHZdhew5u0XGy1ewPqmVxw/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "경남 거주·30대·참여경험 없음 → 응답 기록",
+   "keys": [
+    "1faipqlsdtqtxft4qwzrsiowngz47ezlpvrhzdhew5u0xgy1ewpqmvxw"
+   ]
+  },
+  {
+   "no": 837,
+   "appliedAt": "2026-12-17",
+   "platform": "네이버폼",
+   "title": "보훈공단 핵심가치 초성 퀴즈 이벤트",
+   "prize": "카페 금액권 1만원권 (추첨)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/aAoXQowT89",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "정답 '존경과 예우' → 제출 확인",
+   "keys": [
+    "naverform:aAoXQowT89",
+    "title:보훈공단핵심가치초성퀴즈"
+   ]
+  },
+  {
+   "no": 836,
+   "appliedAt": "2026-12-17",
+   "platform": "네이버폼",
+   "title": "〈국가정상화 프로젝트〉 캠페인 만족도 조사",
+   "prize": "장보기 상품권 1만원(5명)·문화상품권 5천원(20명)·2천원(175명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/ELzF1DEjgGU",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "5페이지 설문(영상 미시청·기억 없음 사실대로) → 제출 확인",
+   "keys": [
+    "naverform:ELzF1DEjgGU",
+    "title:국가정상화프로젝트캠페인만족도조사"
+   ]
+  },
+  {
+   "no": 835,
+   "appliedAt": "2026-12-17",
+   "platform": "네이버폼",
+   "title": "SH 청렴일보 - 도전! 시민 팩트체커",
+   "prize": "메가커피 카페라떼 기프티콘 (100명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/IMG7wP92VsG",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "ISO 37001·37301 통합인증/모바일 청렴 클린콜/SH 퇴직자 윤리지침 → 제출 확인",
+   "keys": [
+    "naverform:IMG7wP92VsG",
+    "title:sh청렴일보도전시민팩트체커"
+   ]
+  },
+  {
+   "no": 834,
+   "appliedAt": "2026-12-17",
+   "platform": "자체사이트",
+   "title": "2026 기획예산처 정책 MVP 국민 투표 이벤트",
+   "prize": "2만원 상당 기프티콘 (100명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://mpb.opentest.kr/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "정책 3개 선택(로또복권·청년예산·혼인출산양육) + 이름·연락처 → 참여 완료",
+   "keys": [
+    "url:mpb.opentest.kr",
+    "title:2026기획예산처정책mvp국민투표"
+   ]
+  },
+  {
+   "no": 833,
+   "appliedAt": "2026-12-17",
+   "platform": "구글폼",
+   "title": "초성으로 만나는 버추얼 새만금 퀴즈 이벤트",
+   "prize": "스타벅스 e카드 교환권 1만원권 (25명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdd1h8A5NpWHbSsxkAY1lDa3kyrNvzK6pRlFIbAQuq74N-v2g/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "정답 미래의 새만금 · 제출 확인",
+   "keys": [
+    "1faipqlsdd1h8a5npwhbssxkay1lda3kyrnvzk6prlfibaquq74n-v2g"
+   ]
+  },
   {
    "no": 832,
    "platform": "유튜브",
