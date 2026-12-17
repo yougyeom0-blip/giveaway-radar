@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-17T16:49:28+09:00",
+ "generatedAt": "2026-12-17T16:54:15+09:00",
  "today": "2026-12-17",
  "source": "서브폰 1 장부 441",
- "count": 662,
+ "count": 663,
  "summary": {
-  "total": 662,
+  "total": 663,
   "won": 0,
   "lost": 0,
-  "wait": 662
+  "wait": 663
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1069,7 +1069,9 @@
   "yt:auYjzOKlK0k": 661,
   "url:youtube.com/watch?v=auYjzOKlK0k": 661,
   "yt:O47GYu3F_wo": 662,
-  "url:youtube.com/watch?v=O47GYu3F_wo": 662
+  "url:youtube.com/watch?v=O47GYu3F_wo": 662,
+  "naverform:9salijqHqxh": 663,
+  "url:youtube.com/post/Ugkx0f1dGZ_AkS1usha-Tpm4yE-HlcuGgqRf": 663
  },
  "entries": [
   {
@@ -12075,6 +12077,23 @@
     "url:youtube.com/watch?v=O47GYu3F_wo"
    ],
    "no": 662,
+   "appliedAt": "2026-12-17",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "[남북하나재단] 2026 친절한 하나씨 유튜브 구독자 만족도 조사 이벤트",
+   "prize": "한국금거래소 골드바 1.875g(1명) · 네이버페이 5천원권(100명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/9salijqHqxh",
+   "announcedAt": "",
+   "note": "허니팁 채널 구독 인증 캡처 + 네이버폼 10단계 만족도 조사 제출(전 항목 최고등급)",
+   "keys": [
+    "naverform:9salijqHqxh",
+    "url:youtube.com/post/Ugkx0f1dGZ_AkS1usha-Tpm4yE-HlcuGgqRf"
+   ],
+   "no": 663,
    "appliedAt": "2026-12-17",
    "result": "대기"
   }
