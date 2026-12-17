@@ -2,12 +2,12 @@
  "generatedAt": "2026-12-17T20:30:00+09:00",
  "today": "2026-12-17",
  "source": "서브폰 1 장부 732",
- "count": 742,
+ "count": 743,
  "summary": {
-  "total": 742,
+  "total": 743,
   "won": 0,
   "lost": 0,
-  "wait": 742
+  "wait": 743
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1193,7 +1193,9 @@
   "gform:1FAIpQLSctomApek57_oKa2GQ1sfJlhThtBpOlogteWNuHNS_jTEwRzg": 740,
   "insta:DgzVJJ0RU96": 741,
   "naverform:5Io64kjBrTr": 742,
-  "insta:changwontour": 742
+  "insta:changwontour": 742,
+  "insta:DgwWk0vwsQ0": 743,
+  "insta:sonykorea": 743
  },
  "entries": [
   {
@@ -13467,6 +13469,22 @@
    "result": "대기",
    "announcedAt": "",
    "no": 742,
+   "appliedAt": "2026-12-17"
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[소니코리아] 12월 이벤트 올해 가장 아름다운 기억(가을 하늘) 댓글",
+   "prize": "배스킨라빈스 패밀리 아이스크림 (20명)",
+   "deadline": "2026-12-17",
+   "url": "https://www.instagram.com/p/DgwWk0vwsQ0",
+   "note": "이번에 @sonykorea 팔로우 전환 + 좋아요 + 올해 가장 아름다운 가을 하늘 댓글 등록(@jamesgyeom). 참고: 같은 게시물에 @bigcutyj 댓글이 먼저 등록돼 있었음(3시간 전, 다른 회차 추정)",
+   "keys": [
+    "insta:DgwWk0vwsQ0",
+    "insta:sonykorea"
+   ],
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "no": 743,
    "appliedAt": "2026-12-17"
   }
  ]
