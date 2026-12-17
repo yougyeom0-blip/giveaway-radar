@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-17T16:07:32+09:00",
+ "generatedAt": "2026-12-17T18:05:00+09:00",
  "today": "2026-12-17",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 874,
+ "count": 879,
  "summary": {
-  "total": 874,
+  "total": 879,
   "won": 3,
   "lost": 31,
-  "wait": 840,
+  "wait": 845,
   "withAnnounce": 289,
   "announcePassed": 67
  },
@@ -3035,6 +3035,38 @@
    "announcedAt": ""
   },
   "title:세상의필요에답하는사람들EP.22": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:Dg9JvJSPrcM": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:foodlife-edu.or.kr/flti/diagnosis": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:Dg9rqzFpSBx": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSdTN0si4iPmqiEiVfR4eBaNaJQ_0A1dQSXXsZsg2E99de_RlQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gshort:qfMacQre4qAkziS49": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DgqxiTFgnDm": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:Dgwp4WxmBm8": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -18187,6 +18219,89 @@
    ],
    "note": "구독 신규(맞춤 알림 설정됨)·좋아요 기존 622 유지 · 퇴근 전 점검 습관 댓글 0초 전(@jangbagunirob, 폼 없음)",
    "no": 891,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "자체사이트",
+   "title": "식생활교실 홈페이지 리뉴얼 기념 FLTI 식생활 유형 찾기 이벤트 (aT 한국농수산식품유통공사)",
+   "prize": "신세계상품권 1만원권 (300명)",
+   "deadline": "2026-12-23",
+   "url": "https://www.instagram.com/p/Dg9JvJSPrcM/",
+   "keys": [
+    "insta:Dg9JvJSPrcM",
+    "url:foodlife-edu.or.kr/flti/diagnosis"
+   ],
+   "note": "FLTI 진단 20문항 실제 완료(결과: 즉흥 미식 탐험가 FTEI) → 결과 화면 캡처를 이벤트 게시판 온라인 폼(formlow)에 업로드 + 이진호·010-5855-5709·인스타그램 경로·동의 → 접수번호 26934531",
+   "no": 892,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램+구글폼",
+   "title": "국민권익위원회 110 로고송 챌린지 나의 원픽을 찾아라 이벤트",
+   "prize": "CGV 영화관람권 3만원·교촌치킨 세트·투썸 음료권 (100명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.instagram.com/p/Dg9rqzFpSBx/",
+   "keys": [
+    "insta:Dg9rqzFpSBx",
+    "gform:1FAIpQLSdTN0si4iPmqiEiVfR4eBaNaJQ_0A1dQSXXsZsg2E99de_RlQ"
+   ],
+   "note": "acrc0229 팔로우·게시물 좋아요 196→197 · 6번 원픽 댓글 0초 전 · 폼(6번·인스타그램·yougyeom0·이진호·010-5855-5709·동의) 응답 기록",
+   "no": 893,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "대한어머니회중앙회 계란 공급·안전관리·가격 인식조사 설문 이벤트",
+   "prize": "커피 기프티콘 선착순 800명 + 추첨 200명",
+   "deadline": "2026-12-19",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw/viewform",
+   "keys": [
+    "gshort:qfMacQre4qAkziS49",
+    "gform:1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw"
+   ],
+   "note": "32문항 6페이지(인식·구매·안전관리·가격·정책) 완주 · 30대·1명 가구·직접 구매·동네마트·동의 · 010-5855-5709 → 응답 기록",
+   "no": 894,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "NH농협 올원 연말 감사제 댓글 이벤트",
+   "prize": "반클리프 스위트 알함브라 펜던트 (2126명)",
+   "deadline": "2026-12-31",
+   "url": "https://www.instagram.com/p/DgqxiTFgnDm/",
+   "keys": [
+    "insta:DgqxiTFgnDm"
+   ],
+   "note": "nh.nonghyupbank.official 팔로우·게시물 좋아요 1295→1296 · 올 한 해 다독임 + 친구 1명 태그(@jubi0514) 댓글 0초 전",
+   "no": 895,
+   "appliedAt": "2026-12-17",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "2026년 양주시 BEST 소식을 뽑아주세요",
+   "prize": "투썸플레이스 떠먹는 스초생 쿠폰 (20명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/Dgwp4WxmBm8/",
+   "keys": [
+    "insta:Dgwp4WxmBm8"
+   ],
+   "note": "yangju_city 팔로우·게시물 좋아요 575 유지 · 항목별 1개씩 3선(생활안전보험·천일홍 가을페스타·양주사랑상품권 첫 출시) + 친구 1명 태그(@jubi0514) 댓글 0초 전",
+   "no": 896,
    "appliedAt": "2026-12-17",
    "result": "대기",
    "announcedAt": "",
