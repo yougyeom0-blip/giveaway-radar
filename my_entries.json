@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 926,
+ "count": 927,
  "summary": {
-  "total": 926,
+  "total": 927,
   "won": 3,
   "lost": 32,
-  "wait": 891,
+  "wait": 892,
   "withAnnounce": 291,
   "announcePassed": 83
  },
@@ -3265,6 +3265,14 @@
   "url:form.naver.com/response/GBYgnFB5Gql": {
    "result": "대기",
    "announcedAt": "2026-12-22"
+  },
+  "nform:AfJ4VwFUBhq": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "url:form.naver.com/response/AfJ4VwFUBhq": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
   }
  },
  "entries": [
@@ -19319,6 +19327,23 @@
    "note": "무로그인 네이버폼 5페이지 · 30대·남성·직업 기타(일반인)·경로 \"이번 조사를 통해 처음 접함\"·이용기간 일주일 이내·첫 방문·목적 최신 소식/트렌드 · 만족도 10문항(4·4·4·4·4·3·4·3·3·3) · 종합 4점·AI검색 \"그렇다\"·전자책 \"보통\"·개선 AI 정확성+일반 검색 편의성 · 주관식 \"AI 검색 근거 원문 링크 표시·자료 유형 필터\" · 이진호·01058555709 제출 → \"답변이 제출되었습니다\" · 발표 12/22",
    "announcedAt": "2026-12-22",
    "no": 943,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "네이버폼",
+   "title": "\"국가해양환경 온라인 교육센터(플랫폼)\" 이용만족도 및 교육과정 설문조사 이벤트 (해양환경공단)",
+   "prize": "투썸플레이스 케이크 10명 + 아메리카노 90명 (100명)",
+   "deadline": "2026-12-29",
+   "url": "https://form.naver.com/response/AfJ4VwFUBhq",
+   "keys": [
+    "nform:AfJ4VwFUBhq",
+    "url:form.naver.com/response/AfJ4VwFUBhq"
+   ],
+   "note": "무로그인 네이버폼 25문항 한 페이지 · 플랫폼 이용경험 없음·소속 기타·경남·30~39세·일반자료 이용 · 사용성 14문항(그렇다/보통) · 2027 콘텐츠 형태 마이크로러닝 · 특강 주제 해양생물·갯벌·해양과학 · 주관식 갯벌 체험 일정 한눈에 제안 · 개인정보 2건 동의 · 이진호 / 010-5855-5709 → \"답변이 제출되었습니다\" · 발표 12/30",
+   "announcedAt": "2026-12-30",
+   "no": 944,
    "appliedAt": "2026-12-18",
    "result": "대기",
    "deadlineTime": ""
