@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T09:41:48+09:00",
+  "generatedAt": "2026-12-18T09:55:06+09:00",
   "today": "2026-12-18",
   "source": "서브폰 3 장부",
-  "count": 345,
+  "count": 349,
   "summary": {
-    "total": 345,
+    "total": 349,
     "won": 1,
     "lost": 15,
-    "wait": 329,
-    "withAnnounce": 168,
+    "wait": 333,
+    "withAnnounce": 170,
     "announcePassed": 49
   },
   "byKey": {
@@ -1022,6 +1022,46 @@
     "gform:1FAIpQLSd4JUL-GG-4L6B3aa1yy7zN-vXyFhnT0Cx2BZIYCziCfsfq9A": {
       "result": "대기",
       "announcedAt": ""
+    },
+    "url:youtube.com/post/Ugkxz3Fh2nmbuyTr81tas507fPbaCD5xQPdG": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "yt:iFLX8eeRrm8": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "naverform:F3opCGOFiR3": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "yt:auYjzOKlK0k": {
+      "result": "대기",
+      "announcedAt": "2027-01-06"
+    },
+    "url:youtube.com/post/UgkxozUUoSWgHSFIpQM1wkcFITV_-jiYbNZ-": {
+      "result": "대기",
+      "announcedAt": "2027-01-06"
+    },
+    "url:youtube.com/post/UgkxKibjtf-mXcaYE5F77wpYAdeHifdAdu_X": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gshort:GmYEReHWAQ5PTk6p7": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSe_3ZDAJiCGGCt3_2PdNNmgbBrZ8yySZ6SU_NOkX8jT7-_EMQ": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSdR6Sz4Kwf4neN3FCoIcp_-wSIgBZvmnUQgdsMuGASvPFAKcA": {
+      "result": "대기",
+      "announcedAt": "2026-12-21"
+    },
+    "yt:y__8cP3wI28": {
+      "result": "대기",
+      "announcedAt": "2026-12-21"
     }
   },
   "entries": [
@@ -6832,6 +6872,76 @@
         "yt:hHbvzJpoM2E",
         "gshort:TPYXSkG5xMyVCcvr9",
         "gform:1FAIpQLSd4JUL-GG-4L6B3aa1yy7zN-vXyFhnT0Cx2BZIYCziCfsfq9A"
+      ]
+    },
+    {
+      "no": 347,
+      "appliedAt": "2026-12-18",
+      "platform": "네이버폼",
+      "title": "올리브영 상품권 · 80초 포커스 쇼츠 댓글 남기기",
+      "prize": "올리브영 상품권",
+      "deadline": "2026-12-25",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/post/Ugkxz3Fh2nmbuyTr81tas507fPbaCD5xQPdG",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "한국환경연구원 구독('구독합니다' 확인)·'80초 포커스' 쇼츠(수도권 침수의 파급) 좋아요·댓글 게시(같은 화면 '0초 전' 내 댓글 노출 확인) 후 네이버폼(naver.me/GIIkDY6F → form.naver.com/response/F3opCGOFiR3)이 로그인 벽 없이 열려 제출, '답변이 제출되었습니다' 확인. 폼에 댓글 단 유튜브 아이디·성함·연락처·개인정보 동의 입력",
+      "keys": [
+        "url:youtube.com/post/Ugkxz3Fh2nmbuyTr81tas507fPbaCD5xQPdG",
+        "yt:iFLX8eeRrm8",
+        "naverform:F3opCGOFiR3"
+      ]
+    },
+    {
+      "no": 348,
+      "appliedAt": "2026-12-18",
+      "platform": "유튜브",
+      "title": "자립준비청년 응원 댓글 이벤트",
+      "prize": "올리브영 상품권 1만 원권, 네이버페이 포인트 3천 원 (120명)",
+      "deadline": "2026-12-30",
+      "deadlineTime": "23:59",
+      "url": "https://youtu.be/auYjzOKlK0k",
+      "result": "대기",
+      "announcedAt": "2027-01-06",
+      "note": "국가아동권리보장원 구독('구독합니다' 확인)·'사연잇는사이 EP1' 영상 좋아요·응원 댓글 게시 후 같은 화면 내 댓글 노출 확인. 게시물(UgkxozUUoSWgHSFIpQM1wkcFITV_-jiYbNZ-)의 참여 방법은 구독 + 해당 영상에 응원 댓글(별도 폼 없음)",
+      "keys": [
+        "yt:auYjzOKlK0k",
+        "url:youtube.com/post/UgkxozUUoSWgHSFIpQM1wkcFITV_-jiYbNZ-"
+      ]
+    },
+    {
+      "no": 349,
+      "appliedAt": "2026-12-18",
+      "platform": "구글폼",
+      "title": "달력 · 대구누수연구소 유튜브 구독",
+      "prize": "달력",
+      "deadline": "2026-12-31",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/post/UgkxKibjtf-mXcaYE5F77wpYAdeHifdAdu_X",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "게시물의 구글폼(forms.gle/GmYEReHWAQ5PTk6p7)으로 제출, '응답이 기록되었습니다' 확인. 대구누수연구소(@MR.water_leakage)·방수 연구소 채널 구독 중 확인 후 구독 여부 체크, 유튜브 닉네임·성함·휴대폰 번호·2027 달력 배송지·개인정보 동의 입력",
+      "keys": [
+        "url:youtube.com/post/UgkxKibjtf-mXcaYE5F77wpYAdeHifdAdu_X",
+        "gshort:GmYEReHWAQ5PTk6p7",
+        "gform:1FAIpQLSe_3ZDAJiCGGCt3_2PdNNmgbBrZ8yySZ6SU_NOkX8jT7-_EMQ"
+      ]
+    },
+    {
+      "no": 350,
+      "appliedAt": "2026-12-18",
+      "platform": "구글폼",
+      "title": "연말 맞이 SNS 게시물 공유",
+      "prize": "투썸플레이스 카페 기프티콘(떠먹는 스초생+아메리카노R 2잔) (150명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdR6Sz4Kwf4neN3FCoIcp_-wSIgBZvmnUQgdsMuGASvPFAKcA/viewform?usp=send_form",
+      "result": "대기",
+      "announcedAt": "2026-12-21",
+      "note": "한국폴리텍대학 광주캠퍼스 유튜브 게시물(쇼츠 y__8cP3wI28) 좋아요·저장 후 좋아요 610·저장됨 표시와 'Shorts 동영상이 저장되었습니다' 알림이 보이는 화면을 캡처해 구글폼에 업로드, '응답이 기록되었습니다' 확인. 참여 SNS '유튜브' 선택·성함·핸드폰 번호·개인정보 동의 입력(이벤트 기간 12.11~12.18 23:59)",
+      "keys": [
+        "gform:1FAIpQLSdR6Sz4Kwf4neN3FCoIcp_-wSIgBZvmnUQgdsMuGASvPFAKcA",
+        "yt:y__8cP3wI28"
       ]
     }
   ]
