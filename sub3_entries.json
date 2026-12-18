@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T10:55:28+09:00",
+  "generatedAt": "2026-12-18T11:01:14+09:00",
   "today": "2026-12-18",
   "source": "서브폰 3 장부",
-  "count": 361,
+  "count": 365,
   "summary": {
-    "total": 361,
+    "total": 365,
     "won": 1,
     "lost": 15,
-    "wait": 345,
-    "withAnnounce": 175,
+    "wait": 349,
+    "withAnnounce": 179,
     "announcePassed": 49
   },
   "byKey": {
@@ -1150,6 +1150,38 @@
     "url:wishtree-97f07.web.app": {
       "result": "대기",
       "announcedAt": "2026-12-18"
+    },
+    "gform:1FAIpQLSf9y29lrsF2QpPkBiu3j5f0kwpPaRRD6vOjMYAcI4tF80yqEg": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "gform:1FAIpQLScnKJTToatYfxglWTaU69jjLfalNNb1pIjz6f45ZoZatA93OA": {
+      "result": "대기",
+      "announcedAt": "2026-12-24"
+    },
+    "gform:1FAIpQLSdWtcC7rtSN_wsCf21lG-5s1gtT9u1FfePBhTBJNmY_t07k8A": {
+      "result": "대기",
+      "announcedAt": "2026-12-29"
+    },
+    "yt:dXDqAqVF_lc": {
+      "result": "대기",
+      "announcedAt": "2026-12-29"
+    },
+    "yt:NRxnwTv3cV0": {
+      "result": "대기",
+      "announcedAt": "2026-12-29"
+    },
+    "gshort:5LYopHXpgW4c7L6s8": {
+      "result": "대기",
+      "announcedAt": "2026-12-21"
+    },
+    "gform:1FAIpQLScIgTjq2LYefzhUNvgvVkrCElIBbvfAsiZ9OKNhuAHRZbo-eA": {
+      "result": "대기",
+      "announcedAt": "2026-12-21"
+    },
+    "yt:WI_Ieknmqo8": {
+      "result": "대기",
+      "announcedAt": "2026-12-21"
     }
   },
   "entries": [
@@ -7232,6 +7264,74 @@
       "note": "웹앱에서 오너먼트 선택 후 소원 한 줄 작성 + 인스타그램 아이디(matzipnote1) 입력, '소원이 트리에 걸렸어요!' 확인. 이름·연락처는 넣지 않았고(폼에 그런 칸 없음) 소원 내용과 아이디는 본인·관리자만 열람.",
       "keys": [
         "url:wishtree-97f07.web.app"
+      ]
+    },
+    {
+      "no": 363,
+      "appliedAt": "2026-12-18",
+      "platform": "구글폼",
+      "title": "2026년 경기도농수산진흥원 10대 사업 선정 및 2027년 사업 수요조사",
+      "prize": "기프티콘 메가MGC커피 아메리카노 (50명)",
+      "deadline": "2026-12-21",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf9y29lrsF2QpPkBiu3j5f0kwpPaRRD6vOjMYAcI4tF80yqEg/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "구글폼 3단계 설문 제출, '설문에 참여해 주셔서 감사합니다!' 확인. Q1 10대 사업 후보 중 5개(귀농귀촌지원센터·농촌인력지원센터·농수산물 할인쿠폰·천원의 아침밥·도래미마켓), Q2 이유 3개, Q3 중점 분야 3개, Q4 우선 지원 사업 3개, Q5 개선 필요 부분 3개 선택, Q6 의견 1건 기재. 연령대 30대·성별 남성·거주 지역 '기타'(지역명 직접 기재) 선택, 성함·휴대전화번호·개인정보 수집 동의 입력.",
+      "keys": [
+        "gform:1FAIpQLSf9y29lrsF2QpPkBiu3j5f0kwpPaRRD6vOjMYAcI4tF80yqEg"
+      ]
+    },
+    {
+      "no": 364,
+      "appliedAt": "2026-12-18",
+      "platform": "구글폼",
+      "title": "2026 지진안전 누리집 12월 퀴즈 이벤트",
+      "prize": "기프티콘 모바일 상품권 5,000원 · 60명",
+      "deadline": "2026-12-22",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScnKJTToatYfxglWTaU69jjLfalNNb1pIjz6f45ZoZatA93OA/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-24",
+      "note": "구글폼 제출, 응답 기록 확인. OX 3문항: 엘리베이터 안 'O'(모든 층 버튼을 눌러 가장 먼저 열리는 층에서 내려 계단 이용), 운전 중 'X'(비상등 켜고 도로 오른쪽에 정차), 전철 'O'(손잡이나 기둥을 잡아 넘어지지 않도록) — 행정안전부·국민안전24 장소별 지진 행동요령 근거. 개인정보 수집 동의, 성함·휴대전화번호 입력.",
+      "keys": [
+        "gform:1FAIpQLScnKJTToatYfxglWTaU69jjLfalNNb1pIjz6f45ZoZatA93OA"
+      ]
+    },
+    {
+      "no": 365,
+      "appliedAt": "2026-12-18",
+      "platform": "구글폼",
+      "title": "오늘도 출근 브이로그 시청 퀴즈",
+      "prize": "투썸플레이스 HOT 아메리카노 R (50명)",
+      "deadline": "2026-12-22",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdWtcC7rtSN_wsCf21lG-5s1gtT9u1FfePBhTBJNmY_t07k8A/viewform?usp=send_form",
+      "result": "대기",
+      "announcedAt": "2026-12-29",
+      "note": "한국산업단지공단 유튜브 채널 구독(구독중 확인) 후 구독 인증 캡처 1장 업로드, 구글폼 제출·응답 기록 확인. Q1 '장혜원 주임이 참여한 행사' 정답 KICEF(KICEF 2026 대한민국 산업단지 수출박람회), Q2 '창원스마트혁신지원센터 우수사업장 선정 어워드' 정답 구조고도화(영상2 '구조 고도화 어워드' 언급). 이름·휴대전화번호·개인정보 동의 입력.",
+      "keys": [
+        "gform:1FAIpQLSdWtcC7rtSN_wsCf21lG-5s1gtT9u1FfePBhTBJNmY_t07k8A",
+        "yt:dXDqAqVF_lc",
+        "yt:NRxnwTv3cV0"
+      ]
+    },
+    {
+      "no": 366,
+      "appliedAt": "2026-12-18",
+      "platform": "구글폼",
+      "title": "채리어 Chaerrier 10만 구독자 달성 기념 Q&A 댓글 이벤트 ()",
+      "prize": "밤켈 캐리어 + 밤켈 백팩 · 4명",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScIgTjq2LYefzhUNvgvVkrCElIBbvfAsiZ9OKNhuAHRZbo-eA/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-21",
+      "note": "채리어 Chaerrier 유튜브 영상(10만 구독자 Q&A) 구독·좋아요·댓글 게시(10만 축하 + 연말 여행 계획 + '밤켈 캐리어' 키워드 포함) 후 구글폼 제출. 유튜브 채널 닉네임·성함·휴대전화번호·주소 입력, 밤켈 인스타그램 팔로우 칸은 미팔로우라 '팔로우 안 함'으로 기재, 개인정보 동의.",
+      "keys": [
+        "gshort:5LYopHXpgW4c7L6s8",
+        "gform:1FAIpQLScIgTjq2LYefzhUNvgvVkrCElIBbvfAsiZ9OKNhuAHRZbo-eA",
+        "yt:WI_Ieknmqo8"
       ]
     }
   ]
