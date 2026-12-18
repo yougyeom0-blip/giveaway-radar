@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-18T15:15:00+09:00",
+ "generatedAt": "2026-12-18T14:26:07+09:00",
  "today": "2026-12-18",
  "source": "서브폰 2 장부 944",
  "count": 1069,
  "summary": {
   "total": 1069,
   "won": 1,
-  "lost": 2,
-  "wait": 1066,
-  "withAnnounce": 656,
+  "lost": 23,
+  "wait": 1045,
+  "withAnnounce": 631,
   "announcePassed": 0
  },
  "byKey": {
@@ -2532,12 +2532,12 @@
    "platform": "유튜브",
    "url": "https://www.youtube.com/watch?v=HiCV9bDG4KU",
    "announcedAt": "2026-12-15",
-   "note": "구독+좋아요+댓글(정답 '순무청'과 시청소감)",
+   "note": "구독+좋아요+댓글(정답 '순무청'과 시청소감) | 12/18 금 발표 — 고정댓글 당첨자 50명 명단 전수 대조(@gamethreesang 없음) → 미당첨 확정",
    "keys": [
     "url:youtube.com/watch?v=HiCV9bDG4KU",
     "title:제철대첩 영상 시청하고 이달의 과일 받자 이벤트"
    ],
-   "result": "대기"
+   "result": "미당첨"
   },
   {
    "no": 13,
@@ -2820,9 +2820,9 @@
    "deadlineTime": "",
    "platform": "유튜브",
    "url": "https://www.youtube.com/watch?v=rLfB9GEWLJw",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-11",
-   "note": "유튜브 「영업비밀 EP.2」 구독·댓글 작성(유튜브계정)",
+   "note": "유튜브 「영업비밀 EP.2」 구독·댓글 작성(유튜브계정) | 12/11 발표 — 고정댓글 당첨자 15명 명단 대조(@gamethreesang 없음) → 미당첨 확정",
    "keys": [
     "youtube:rLfB9GEWLJw",
     "title:HSAD 구독하고 댓글로 네이버페이 받자 이벤트!!"
@@ -2837,9 +2837,9 @@
    "deadlineTime": "",
    "platform": "유튜브",
    "url": "https://www.youtube.com/watch?v=f5osc_oO9Zs",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-16",
-   "note": "유튜브 「이상적 토크 2화」 구독·댓글 작성(빗길 운전 경험담)",
+   "note": "유튜브 「이상적 토크 2화」 구독·댓글 작성(빗길 운전 경험담) | 12/16 발표 — 고정댓글 당첨자 20명 명단 대조(@gamethreesang 없음) → 미당첨 확정",
    "keys": [
     "youtube:f5osc_oO9Zs",
     "title:이상적 토크 2화 댓글 남기고 배달의민족 받자 이벤트!!"
@@ -2939,9 +2939,9 @@
    "deadlineTime": "",
    "platform": "인스타그램",
    "url": "https://www.instagram.com/p/DgcIPbIlUAr/",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-14",
-   "note": "@momntalk 팔로우·좋아요·댓글 완료(2026-12-09). 댓글 공지·개별 안내 확인",
+   "note": "@momntalk 팔로우·좋아요·댓글 완료(2026-12-09). 댓글 공지·개별 안내 확인 | 12/14 발표 — 주최 댓글 당첨자 명단 34명(마스킹) 대조(@bigcutyj 없음) → 미당첨 확정",
    "keys": [
     "insta:DgcIPbIlUAr",
     "title:아이와 겨울 보내기 계획 댓글로 CU상품권 받자 이벤트!!"
@@ -3177,9 +3177,9 @@
    "deadlineTime": "23:59",
    "platform": "인스타그램",
    "url": "https://www.instagram.com/p/Dgewk2rkTAb/",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-14",
-   "note": "@seoul_parks_official 팔로우·좋아요 완료(2026-12-09). 설문 링크(12문항)를 프로필 링크트리에서 찾지 못해 설문 미제출(응모 불완전), 발표 12/14 15:00",
+   "note": "@seoul_parks_official 팔로우·좋아요 완료(2026-12-09). 설문 링크(12문항)를 프로필 링크트리에서 찾지 못해 설문 미제출(응모 불완전), 발표 12/14 15:00 | 12/14 발표 — 주최 댓글 당첨자 명단 20명(마스킹) 전수 대조(@bigcutyj 없음) → 미당첨 확정",
    "keys": [
     "insta:Dgewk2rkTAb",
     "title:2026 SNS 콘텐츠 만족도 설문"
@@ -4010,9 +4010,9 @@
    "deadlineTime": "",
    "platform": "인스타그램",
    "url": "https://www.instagram.com/p/Dgt4uogkxvI",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-18",
-   "note": "팔로우·좋아요·이모지 댓글 작성",
+   "note": "팔로우·좋아요·이모지 댓글 작성 | 12/18 발표 — 주최 댓글 당첨자 명단 10명(마스킹) 전수 대조(@bigcutyj 없음) → 미당첨 확정",
    "keys": [
     "insta:Dgt4uogkxvI",
     "title:하루 이모지 댓글로 네이버페이 받자 이벤트!!"
@@ -4277,12 +4277,12 @@
    "platform": "유튜브",
    "url": "https://www.youtube.com/watch?v=STttak8vLHw",
    "announcedAt": "2026-12-18",
-   "note": "유튜브 구독·좋아요·대회 기대평 댓글 게시",
+   "note": "유튜브 구독·좋아요·대회 기대평 댓글 게시 | 12/18 발표 — 고정댓글 당첨자 10명 명단 대조(@gamethreesang 없음) → 미당첨 확정",
    "keys": [
     "url:youtube.com/watch?v=STttak8vLHw",
     "title:골프존차이나오픈기대평남기고상품권받자이벤트"
    ],
-   "result": "대기"
+   "result": "미당첨"
   },
   {
    "no": 114,
@@ -6058,9 +6058,9 @@
    "deadlineTime": "",
    "platform": "인스타그램",
    "url": "https://www.instagram.com/p/DgY7eg1mkmk/",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-16",
-   "note": "인스타 @bigcutyj 팔로우·좋아요·댓글 게시 완료",
+   "note": "인스타 @bigcutyj 팔로우·좋아요·댓글 게시 완료 | 12/16 발표 — 주최 댓글 당첨자 50명(5개 댓글) 전수 대조(@bigcutyj 없음) → 미당첨 확정",
    "keys": [
     "insta:DgY7eg1mkmk",
     "title:산타에게 받고 싶은 선물 댓글로 커피 받자 이벤트!!"
@@ -7841,9 +7841,9 @@
    "deadlineTime": "",
    "platform": "인스타그램",
    "url": "https://www.instagram.com/reel/DgrhoibPca-/",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-16",
-   "note": "@emart24_official 기팔로잉+유물Z잉어 PICK 댓글 게시(412→413) 2026-12-12",
+   "note": "@emart24_official 기팔로잉+유물Z잉어 PICK 댓글 게시(412→413) 2026-12-12 | 12/16 발표 — 주최 댓글 당첨자 5명 명단 대조(@bigcutyj 없음) → 미당첨 확정",
    "keys": [
     "insta:DgrhoibPca-",
     "url:instagram.com/reel/dgrhoibpca-",
@@ -8003,9 +8003,9 @@
    "deadlineTime": "",
    "platform": "인스타그램",
    "url": "https://www.instagram.com/p/DgtkEAEF1t3",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-16",
-   "note": "@koreabritishcouncil 팔로우+러브액츄얼리 기대평 댓글 게시(194→195) 2026-12-12",
+   "note": "@koreabritishcouncil 팔로우+러브액츄얼리 기대평 댓글 게시(194→195) 2026-12-12 | 12/16 발표 — 게시물 수정본 당첨자 5명 명단 대조(@bigcutyj 없음) → 미당첨 확정",
    "keys": [
     "insta:DgtkEAEF1t3",
     "url:instagram.com/p/dgtkeaef1t3",
@@ -8489,9 +8489,9 @@
    "deadlineTime": "",
    "platform": "인스타그램",
    "url": "https://www.instagram.com/p/DgY064Yk6cG/",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-18",
-   "note": "@jejuangel.zip 팔로우+좋아요+3번 이모지 댓글 게시(816→817)",
+   "note": "@jejuangel.zip 팔로우+좋아요+3번 이모지 댓글 게시(816→817) | 12/18 발표 — 주최 댓글 당첨자 20명(2개 댓글) 전수 대조(@bigcutyj 없음) → 미당첨 확정",
    "keys": [
     "insta:DgY064Yk6cG",
     "url:www.instagram.com/p/dgy064yk6cg",
@@ -8651,9 +8651,9 @@
    "deadlineTime": "",
    "platform": "인스타그램",
    "url": "https://www.instagram.com/p/DghVVrgGC8g/",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-16",
-   "note": "@made_by_kolmar 신규 팔로우+좋아요+댓글 게시(460→461)",
+   "note": "@made_by_kolmar 신규 팔로우+좋아요+댓글 게시(460→461) | 12/16 발표 — 주최 댓글 당첨자 10명 명단 대조(@bigcutyj 없음) → 미당첨 확정",
    "keys": [
     "insta:DghVVrgGC8g",
     "url:www.instagram.com/p/dghvvrggc8g",
@@ -9551,9 +9551,9 @@
    "deadlineTime": "",
    "platform": "인스타그램",
    "url": "https://www.instagram.com/reel/DgrBfZmgrmL/",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-18",
-   "note": "@shillabakeryi 신규팔로우+좋아요+제품(마드레느) 댓글 게시(539→540)",
+   "note": "@shillabakeryi 신규팔로우+좋아요+제품(마드레느) 댓글 게시(539→540) | 12/18 발표 — 주최 댓글 당첨자 5명 명단 대조(@bigcutyj 없음) → 미당첨 확정",
    "keys": [
     "insta:DgrBfZmgrmL",
     "url:www.instagram.com/reel/dgrbfzmgrml",
@@ -10885,9 +10885,9 @@
    "deadlineTime": "",
    "platform": "인스타그램",
    "url": "https://www.instagram.com/p/DgovEPED04F/",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-16",
-   "note": "좋아요+댓글 게시 확인(댓글 410→411). 개선 포인트 선택형 → 2번 21L 사이즈 고름. 팔로우 클릭 없음",
+   "note": "좋아요+댓글 게시 확인(댓글 410→411). 개선 포인트 선택형 → 2번 21L 사이즈 고름. 팔로우 클릭 없음 | 12/16 발표 — 주최 댓글 당첨자 10명 명단 대조(@bigcutyj 없음) → 미당첨 확정",
    "keys": [
     "insta:DgovEPED04F",
     "title:new퍼플박스출시이벤트"
@@ -10988,9 +10988,9 @@
    "deadlineTime": "",
    "platform": "인스타그램",
    "url": "https://www.instagram.com/p/DgrauEcCHwb/",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-17",
-   "note": "좋아요+‘초대드림 오면 누구와 왜 가고 싶은지’ 댓글 게시 확인(게시 후 입력창 비움·댓글 수 증가). @kt.corp 기존 팔로잉(추가 클릭 없음)",
+   "note": "좋아요+‘초대드림 오면 누구와 왜 가고 싶은지’ 댓글 게시 확인(게시 후 입력창 비움·댓글 수 증가). @kt.corp 기존 팔로잉(추가 클릭 없음) | 12/17 발표 — 주최 댓글 당첨자 35명(5+30, 마스킹) 전수 대조(@bigcutyj 없음) → 미당첨 확정",
    "keys": [
     "insta:DgrauEcCHwb",
     "title:야구장그라운드에들어가는꿀팁공개"
@@ -11243,9 +11243,9 @@
    "deadlineTime": "",
    "platform": "인스타그램",
    "url": "https://www.instagram.com/p/DgW0F9BtDme/",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-16",
-   "note": "기존 팔로잉+좋아요+정답(4번) 댓글 — 게시 완료(댓글 1870→1871)",
+   "note": "기존 팔로잉+좋아요+정답(4번) 댓글 — 게시 완료(댓글 1870→1871) | 12/16 발표 — 주최 댓글 당첨자 20명(마스킹) 전수 대조(@bigcutyj 없음) → 미당첨 확정",
    "keys": [
     "insta:DgW0F9BtDme",
     "title:멤버십혜택이모지퀴즈"
@@ -11675,9 +11675,9 @@
    "deadlineTime": "",
    "platform": "유튜브",
    "url": "https://www.youtube.com/watch?v=1MYKx9LO9BA",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-15",
-   "note": "구독+좋아요+댓글 게시 확인(@gamethreesang, 12/14)",
+   "note": "구독+좋아요+댓글 게시 확인(@gamethreesang, 12/14) | 12/15 발표 — 고정댓글 당첨자 30명 명단 대조(@gamethreesang 없음) → 미당첨 확정",
    "keys": [
     "url:youtube.com/watch",
     "title:포천시청왔다이장님6편초가팔2리편댓글이벤트",
@@ -11729,9 +11729,9 @@
    "deadlineTime": "",
    "platform": "유튜브",
    "url": "https://www.youtube.com/watch?v=RgK-I1qpIG8",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-16",
-   "note": "구독+좋아요+정답(통합) 댓글 게시 확인(@gamethreesang)",
+   "note": "구독+좋아요+정답(통합) 댓글 게시 확인(@gamethreesang) | 12/16 발표 — 고정댓글 당첨자 10명 명단 대조(@gamethreesang 없음) → 미당첨 확정",
    "keys": [
     "url:youtube.com/watch",
     "title:하나tv하나증권브이챗ep1투자정보통합검색퀴즈",
@@ -13069,9 +13069,9 @@
    "deadlineTime": "",
    "platform": "인스타그램",
    "url": "https://www.instagram.com/p/DgytsCvkyRD",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-15",
-   "note": "신규 팔로우+좋아요+트리 장식 댓글 완료 (2026-12-14)",
+   "note": "신규 팔로우+좋아요+트리 장식 댓글 완료 (2026-12-14) | 12/15 발표 — 주최 댓글 당첨자 15명(10+5) 명단 대조(@bigcutyj 없음) → 미당첨 확정",
    "keys": [
     "insta:DgytsCvkyRD",
     "url:instagram.com/p/DgytsCvkyRD"
@@ -15197,9 +15197,9 @@
    "deadline": "2026-12-16",
    "platform": "유튜브",
    "url": "https://www.youtube.com/watch?v=EPFvhj1zeW0",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-17",
-   "note": "기존 구독 유지·좋아요 신규, 일상 과학 궁금증 댓글 게시 @gamethreesang 확인",
+   "note": "기존 구독 유지·좋아요 신규, 일상 과학 궁금증 댓글 게시 @gamethreesang 확인 | 12/17 발표 — 고정댓글 당첨자 10명 명단 대조(@gamethreesang 없음) → 미당첨 확정",
    "keys": [
     "yt:EPFvhj1zeW0",
     "url:youtube.com/watch?v=epfvhj1zew0"
@@ -18178,9 +18178,9 @@
    "deadlineTime": "",
    "platform": "인스타그램",
    "url": "https://www.instagram.com/p/DgwTQ6UTZYA/",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-18",
-   "note": "삼성SDS 팔로우·좋아요 후 센스 답변 댓글(bigcutyj 2초 표시 확인)",
+   "note": "삼성SDS 팔로우·좋아요 후 센스 답변 댓글(bigcutyj 2초 표시 확인) | 12/18 발표 — 주최 댓글 당첨자 10명(마스킹) 전수 대조(@bigcutyj 없음) → 미당첨 확정",
    "keys": [
     "url:https://www.instagram.com/p/DgwTQ6UTZYA/",
     "title:🚨 T들 긴급 소집! 이 메시지에 뭐라고 답해야 하죠?"
