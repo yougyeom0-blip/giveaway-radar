@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T15:05:00+09:00",
+ "generatedAt": "2026-12-18T15:25:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 981,
+ "count": 983,
  "summary": {
-  "total": 981,
+  "total": 983,
   "won": 3,
   "lost": 39,
-  "wait": 939,
+  "wait": 941,
   "withAnnounce": 324,
   "announcePassed": 82
  },
@@ -3565,6 +3565,38 @@
   "url:youtube.com/watch?v=61_WtvVSCh8": {
    "result": "대기",
    "announcedAt": "2026-12-28"
+  },
+  "yt:Xgs7p6_E6So": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=Xgs7p6_E6So": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSdDfs8gX2o_p-Waob7mgMSDbPgVuaQppa1JALsnACU152HhPw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gshort:j3XwEhc5LQnhiPpK7": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:LfwLGyNEwEA": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "url:youtube.com/watch?v=LfwLGyNEwEA": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "gform:1FAIpQLSf9TU1oGnwSQOESkeFwgjxgDDgxHbtYMyhuji2ud_c01CXX5Q": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "gshort:UejWHiHtRFqUADQXA": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
   }
  },
  "entries": [
@@ -20571,6 +20603,44 @@
    "announcedAt": "2026-12-28",
    "note": "성남TV 신규 구독·좋아요 550→551 · 판교 IT용어 [빅데이터]를 이명화 말투로 풀이한 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 12/28 성남TV 게시물 탭(구독 공개 상태 조건)",
    "no": 998,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[제스파 X 개과천선 서인영] 구독자 선물 이벤트 (정말 죄송합니다.. 서인영 사죄방송)",
+   "prize": "제스파 에어슈 1개 (총 10명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=Xgs7p6_E6So",
+   "keys": [
+    "yt:Xgs7p6_E6So",
+    "url:youtube.com/watch?v=Xgs7p6_E6So",
+    "gform:1FAIpQLSdDfs8gX2o_p-Waob7mgMSDbPgVuaQppa1JALsnACU152HhPw",
+    "gshort:j3XwEhc5LQnhiPpK7"
+   ],
+   "announcedAt": "",
+   "note": "개과천선 서인영 신규 구독·좋아요 21,606→21,607 · 100만 축하·사죄방송 소감 댓글 @jangbagunirob 0초 전 · 구글폼(이진호·010-5855-5709·주소·@jangbagunirob·동의) → \"응답이 기록되었습니다\" · 당첨 개별 연락 · 폼 내 기한 12/15 표기는 옛 문구, 영상 설명 기한 12/22",
+   "no": 999,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[아누아 X 개과천선 서인영] 구독자 선물 EVENT (아빠랑 럭셔리 청담동에 쇼핑갔다가 대판 싸우고 절교한 서인영 부녀)",
+   "prize": "아누아 글로우밤 포에버 10 (인영 PICK 컬러) (총 10명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=LfwLGyNEwEA",
+   "keys": [
+    "yt:LfwLGyNEwEA",
+    "url:youtube.com/watch?v=LfwLGyNEwEA",
+    "gform:1FAIpQLSf9TU1oGnwSQOESkeFwgjxgDDgxHbtYMyhuji2ud_c01CXX5Q",
+    "gshort:UejWHiHtRFqUADQXA"
+   ],
+   "announcedAt": "2026-12-23",
+   "note": "개과천선 서인영 기구독·좋아요 19,191→19,192 · 아빠랑 쇼핑 편 감상+아누아 립밤 언급 댓글 @jangbagunirob 0초 전 · 댓글 캡처(anuah_comment-2026-12-18-131531.png) 업로드 · 구글폼(이진호·010-5855-5709·52779 주소·동의) → \"응답이 기록되었습니다\" · 발표 12/23",
+   "no": 1000,
    "appliedAt": "2026-12-18",
    "result": "대기",
    "deadlineTime": ""
