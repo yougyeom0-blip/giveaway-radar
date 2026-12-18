@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T10:34:38+09:00",
+  "generatedAt": "2026-12-18T10:55:28+09:00",
   "today": "2026-12-18",
   "source": "서브폰 3 장부",
-  "count": 360,
+  "count": 361,
   "summary": {
-    "total": 360,
+    "total": 361,
     "won": 1,
     "lost": 15,
-    "wait": 344,
-    "withAnnounce": 174,
+    "wait": 345,
+    "withAnnounce": 175,
     "announcePassed": 49
   },
   "byKey": {
@@ -1146,6 +1146,10 @@
     "gform:1FAIpQLSeDl_hIC9DCHxzFqlGv19vJM89mvcWLiQ96UTYsRHRW3eQw6g": {
       "result": "대기",
       "announcedAt": "2026-12-23"
+    },
+    "url:wishtree-97f07.web.app": {
+      "result": "대기",
+      "announcedAt": "2026-12-18"
     }
   },
   "entries": [
@@ -7212,6 +7216,22 @@
       "keys": [
         "gshort:gkaAcooeKdtPqNga7",
         "gform:1FAIpQLSeDl_hIC9DCHxzFqlGv19vJM89mvcWLiQ96UTYsRHRW3eQw6g"
+      ]
+    },
+    {
+      "no": 362,
+      "appliedAt": "2026-12-18",
+      "platform": "자체사이트",
+      "title": "조선대학교 CSU 트리에 거는 소원 크리스마스 이벤트",
+      "prize": "인스탁스 미니 필름 카메라 1명, 오쏘몰 이뮨 세트 2명, 배달의민족 1만원 상품권 6명, 조아프렌즈 키링 30명",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://wishtree-97f07.web.app/",
+      "result": "대기",
+      "announcedAt": "2026-12-18",
+      "note": "웹앱에서 오너먼트 선택 후 소원 한 줄 작성 + 인스타그램 아이디(matzipnote1) 입력, '소원이 트리에 걸렸어요!' 확인. 이름·연락처는 넣지 않았고(폼에 그런 칸 없음) 소원 내용과 아이디는 본인·관리자만 열람.",
+      "keys": [
+        "url:wishtree-97f07.web.app"
       ]
     }
   ]
