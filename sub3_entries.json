@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T08:57:40+09:00",
+  "generatedAt": "2026-12-18T09:12:52+09:00",
   "today": "2026-12-18",
   "source": "서브폰 3 장부",
-  "count": 336,
+  "count": 343,
   "summary": {
-    "total": 336,
+    "total": 343,
     "won": 1,
     "lost": 15,
-    "wait": 320,
-    "withAnnounce": 166,
+    "wait": 327,
+    "withAnnounce": 167,
     "announcePassed": 49
   },
   "byKey": {
@@ -946,6 +946,54 @@
     "insta:Dgg-y2ZS-wu": {
       "result": "대기",
       "announcedAt": ""
+    },
+    "yt:d1yPGuxlvjg": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "youtube:d1yPGuxlvjg": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:youtube.com/post/UgkxhRoV5wJmOLdtM_uhjjBPQpYwSawNRvs4": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLScf52MyxEAnlKkt7XnsaM_K8DDYPJucXDAyXFqFSHIExbtTWw": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "yt:3hNb6rSh7gI": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "yt:53CqaM15yng": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "youtube:53CqaM15yng": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:youtube.com/post/UgkxIuj_5Zn7QQ8xr4Ggbrnc5TWnJtUa5nc7": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gshort:QQ5Bk7FS5X6fJowM6": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSdpjF0CdcPDzQZy21wSxPlEQJmj4_E6cYqTfvHDmG_MoLDpYA": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "yt:a6QtRGieXzs": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "naverform:A6zFJ0uUTg3": {
+      "result": "대기",
+      "announcedAt": "2027-01-08"
     }
   },
   "entries": [
@@ -6603,6 +6651,123 @@
         "insta:Dgg-y2ZS-wu"
       ],
       "no": 337
+    },
+    {
+      "no": 338,
+      "appliedAt": "2026-12-18",
+      "platform": "유튜브",
+      "title": "마사회TV 〈우리끼리 얘긴데 2화〉 감상평 이벤트",
+      "prize": "투썸플레이스 아메리카노 (20명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://youtu.be/d1yPGuxlvjg",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "마사회TV 구독(벨 아이콘 전환 확인)·좋아요(534)·댓글 게시 후 같은 화면에서 내 댓글 노출 확인. 댓글은 영상 주제(퇴근 눈치·점심 회식 논쟁·사내 연애 고민) 언급",
+      "keys": [
+        "yt:d1yPGuxlvjg",
+        "youtube:d1yPGuxlvjg"
+      ]
+    },
+    {
+      "no": 339,
+      "appliedAt": "2026-12-18",
+      "platform": "구글폼",
+      "title": "🎬 [EVENT] 2027 FiPA 유튜브 기획회의",
+      "prize": "신세계상품권 2만원권 (20명) / 1만원권 (160명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScf52MyxEAnlKkt7XnsaM_K8DDYPJucXDAyXFqFSHIExbtTWw/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "공식 게시물의 참여 링크(구글폼)로 제출, '응답이 기록되었습니다' 확인. 한국어촌어항공단 유튜브 채널(@fipakor) 구독 후 '구독중' 화면 캡처를 폼에 첨부. 콘텐츠 선호 3개·향후 방향 2개 선택, 영상 아이디어는 어부의 새벽 위판장·조업 밀착 브이로그 제안",
+      "keys": [
+        "url:youtube.com/post/UgkxhRoV5wJmOLdtM_uhjjBPQpYwSawNRvs4",
+        "gform:1FAIpQLScf52MyxEAnlKkt7XnsaM_K8DDYPJucXDAyXFqFSHIExbtTWw"
+      ]
+    },
+    {
+      "no": 340,
+      "appliedAt": "2026-12-18",
+      "platform": "유튜브",
+      "title": "아쿠아플라넷 신입사원 애칭 공모 이벤트",
+      "prize": "메가MGC커피 딸기요거트 마카롱 (10명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/shorts/3hNb6rSh7gI",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "아쿠아플라넷(@aquaplanetstory) 구독·좋아요(22)·댓글로 신입사원 애칭 '아쿠아링' 제안 후 같은 화면에서 내 댓글 노출 확인",
+      "keys": [
+        "yt:3hNb6rSh7gI"
+      ]
+    },
+    {
+      "no": 341,
+      "appliedAt": "2026-12-18",
+      "platform": "유튜브",
+      "title": "다크플래쉬 DK2000 MESH 출시 기념 유튜브 구독 댓글 이벤트",
+      "prize": "darkFlash DK2000 MESH 케이스 (2명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://youtu.be/53CqaM15yng",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "darkFlash_KR 구독·좋아요·응원 댓글(전면 메쉬·무광 블랙·420mm 라디에이터 언급) 게시 후 내 댓글 노출 확인. 채널 구독·응원 댓글이 참여 조건",
+      "keys": [
+        "yt:53CqaM15yng",
+        "youtube:53CqaM15yng"
+      ]
+    },
+    {
+      "no": 342,
+      "appliedAt": "2026-12-18",
+      "platform": "유튜브",
+      "title": "경상남도 사과",
+      "prize": "사과",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/post/UgkxIuj_5Zn7QQ8xr4Ggbrnc5TWnJtUa5nc7",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "게시물 조건대로 경남TV 구독(구독중)·알림(벨)·미션홍보해봐서블 EP.11 영상 좋아요(453→454) 후 게시물에 감상평 댓글 게시·노출 확인",
+      "keys": [
+        "url:youtube.com/post/UgkxIuj_5Zn7QQ8xr4Ggbrnc5TWnJtUa5nc7"
+      ]
+    },
+    {
+      "no": 343,
+      "appliedAt": "2026-12-18",
+      "platform": "구글폼",
+      "title": "JTBC GOLF 라운디 일일 캐디 2부 구독자 댓글 이벤트 (~12/18)",
+      "prize": "휴버 시그니처 필드에디션 12만원 상당 · 10명",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdpjF0CdcPDzQZy21wSxPlEQJmj4_E6cYqTfvHDmG_MoLDpYA/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "JTBC GOLF 구독·좋아요·영상 댓글 게시 후 구글폼 제출, '응답이 기록되었습니다' 확인. 골프 장갑 사이즈는 확인된 값이 없어 남성용(왼손) 24호로 기재",
+      "keys": [
+        "gshort:QQ5Bk7FS5X6fJowM6",
+        "gform:1FAIpQLSdpjF0CdcPDzQZy21wSxPlEQJmj4_E6cYqTfvHDmG_MoLDpYA",
+        "yt:a6QtRGieXzs"
+      ]
+    },
+    {
+      "no": 344,
+      "appliedAt": "2026-12-18",
+      "platform": "네이버폼",
+      "title": "2026 대한민국 펀드대상 올해의 혁신ETF 수상 기념 퀴즈 이벤트",
+      "prize": "커피 쿠폰 · 200명",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/A6zFJ0uUTg3",
+      "result": "대기",
+      "announcedAt": "2027-01-08",
+      "note": "네이버폼 응답 URL이 로그인 벽 없이 열려 제출 완료('답변이 제출되었습니다' 확인). 퀴즈 정답 ①(2025년 1Q 미국메디컬AI ETF / 2026년 1Q 코스닥150채권혼합50액티브 ETF) — 머니투데이 2026 대한민국 펀드대상 보도에서 2026 수상작 확인",
+      "keys": [
+        "naverform:A6zFJ0uUTg3"
+      ]
     }
   ]
 }
