@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T10:20:00+09:00",
+ "generatedAt": "2026-12-18T10:25:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 912,
+ "count": 913,
  "summary": {
-  "total": 912,
+  "total": 913,
   "won": 3,
   "lost": 32,
-  "wait": 877,
+  "wait": 878,
   "withAnnounce": 291,
   "announcePassed": 83
  },
@@ -3125,6 +3125,14 @@
   "url:youtube.com/watch?v=nd9nRWRVGRI": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "yt:AWsnV-Zsdb8": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "url:youtube.com/watch?v=AWsnV-Zsdb8": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
   }
  },
  "entries": [
@@ -18936,6 +18944,23 @@
    "appliedAt": "2026-12-18",
    "result": "대기",
    "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "세계는요지경 X 놀이의발견 구독자 댓글 이벤트 (해운대 빛축제)",
+   "prize": "놀이의발견 포인트 5만원 (10명)",
+   "deadline": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=AWsnV-Zsdb8",
+   "keys": [
+    "yt:AWsnV-Zsdb8",
+    "url:youtube.com/watch?v=AWsnV-Zsdb8"
+   ],
+   "note": "세계는요지경 신규 구독·좋아요 9,730 유지 · \"가보고 싶은 축제\"로 부산 해운대 빛축제 댓글 @jangbagunirob 0초 전 · 폼 없음 · 포인트 지급 12/28 이후",
+   "no": 930,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
    "deadlineTime": ""
   }
  ]
