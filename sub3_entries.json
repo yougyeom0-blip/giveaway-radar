@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-19T08:44:05+09:00",
+  "generatedAt": "2026-12-19T08:52:59+09:00",
   "today": "2026-12-19",
   "source": "서브폰 3 장부",
-  "count": 399,
+  "count": 406,
   "summary": {
-    "total": 399,
+    "total": 406,
     "won": 1,
     "lost": 23,
-    "wait": 375,
-    "withAnnounce": 192,
+    "wait": 382,
+    "withAnnounce": 197,
     "announcePassed": 64
   },
   "byKey": {
@@ -1504,6 +1504,102 @@
     "url:https://form.naver.com/response/JwRc40jOXhC": {
       "result": "대기",
       "announcedAt": "2027-01-04"
+    },
+    "url:youtube.com/watch?v=kWaQKPh4n00": {
+      "result": "대기",
+      "announcedAt": "2026-12-21"
+    },
+    "yt:kWaQKPh4n00": {
+      "result": "대기",
+      "announcedAt": "2026-12-21"
+    },
+    "gshort:RDnxGk16XZgjDUZS6": {
+      "result": "대기",
+      "announcedAt": "2026-12-21"
+    },
+    "gform:1FAIpQLSdqjE9uiT7WeBNIF9wXwS2epEm_K6dV76a86PNWDthRy5uePA": {
+      "result": "대기",
+      "announcedAt": "2026-12-21"
+    },
+    "url:https://docs.google.com/forms/d/e/1FAIpQLSdqjE9uiT7WeBNIF9wXwS2epEm_K6dV76a86PNWDthRy5uePA/viewform": {
+      "result": "대기",
+      "announcedAt": "2026-12-21"
+    },
+    "title:틴즈박스뷰티선물이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-21"
+    },
+    "url:youtube.com/watch?v=OCwe2HrCLvU": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "yt:OCwe2HrCLvU": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:랩노쉬구독자댓글이벤트": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:youtube.com/watch?v=nd9nRWRVGRI": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "yt:nd9nRWRVGRI": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:대한항공점보스응원댓글이벤트": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:youtube.com/watch?v=XjtKaFhGanU": {
+      "result": "대기",
+      "announcedAt": "2026-12-20"
+    },
+    "yt:XjtKaFhGanU": {
+      "result": "대기",
+      "announcedAt": "2026-12-20"
+    },
+    "title:낚시에미치다캐치프로뜰채시청자이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-20"
+    },
+    "url:youtube.com/watch?v=LdmFIUQnIl0": {
+      "result": "대기",
+      "announcedAt": "2026-12-20"
+    },
+    "yt:LdmFIUQnIl0": {
+      "result": "대기",
+      "announcedAt": "2026-12-20"
+    },
+    "title:오뽑얼인형뽑기ep25구독자500명달성기념구독자이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-20"
+    },
+    "url:youtube.com/watch?v=AxC4Efivyhs": {
+      "result": "대기",
+      "announcedAt": "2026-12-20"
+    },
+    "yt:AxC4Efivyhs": {
+      "result": "대기",
+      "announcedAt": "2026-12-20"
+    },
+    "title:완도여행갔다가김선물까지챙겨왔어요": {
+      "result": "대기",
+      "announcedAt": "2026-12-20"
+    },
+    "url:youtube.com/watch?v=-7fIujg8tdc": {
+      "result": "대기",
+      "announcedAt": "2026-12-20"
+    },
+    "yt:-7fIujg8tdc": {
+      "result": "대기",
+      "announcedAt": "2026-12-20"
+    },
+    "title:워터멜로로그크리스마스를핑계로선물을뿌려봅니다": {
+      "result": "대기",
+      "announcedAt": "2026-12-20"
     }
   },
   "entries": [
@@ -8245,6 +8341,135 @@
         "naverform:JwRc40jOXhC",
         "JwRc40jOXhC",
         "url:https://form.naver.com/response/JwRc40jOXhC"
+      ]
+    },
+    {
+      "no": 401,
+      "appliedAt": "2026-12-19",
+      "platform": "유튜브+구글폼",
+      "title": "틴즈 박스(Tintz Box) 뷰티 선물 이벤트",
+      "prize": "약 60만원 상당 뷰티 아이템으로 구성된 틴즈 박스 (20명)",
+      "deadline": "2026-12-19",
+      "deadlineTime": "23:59",
+      "url": "https://www.youtube.com/watch?v=kWaQKPh4n00",
+      "result": "대기",
+      "announcedAt": "2026-12-21",
+      "note": "틴즈 Tintz 채널 구독 상태('구독합니다') 확인 → 영상 '여수람쥐🐭 우리가 간다! 예람이네 1박 2일 vlog' 좋아요 → 감상 소감 댓글 게시(@공시혁-u8v, 게시 직후 화면에 '0초 전' 표시 확인) → 설명란의 구글폼(forms.gle/RDnxGk16XZgjDUZS6 → 1FAIpQLSdqjE9uiT7WeBNIF9wXwS2epEm_K6dV76a86PNWDthRy5uePA)에서 개인정보 동의 → 유튜브 닉네임·핸들·성함·생년월일(1991-02-18)·전화·배송지·우편번호(52831) 입력 후 제출. 당첨자는 12-21 영상 고정 댓글로 발표, 배송까지 2~14일 소요 안내.",
+      "keys": [
+        "url:youtube.com/watch?v=kWaQKPh4n00",
+        "yt:kWaQKPh4n00",
+        "gshort:RDnxGk16XZgjDUZS6",
+        "gform:1FAIpQLSdqjE9uiT7WeBNIF9wXwS2epEm_K6dV76a86PNWDthRy5uePA",
+        "url:https://docs.google.com/forms/d/e/1FAIpQLSdqjE9uiT7WeBNIF9wXwS2epEm_K6dV76a86PNWDthRy5uePA/viewform",
+        "title:틴즈박스뷰티선물이벤트"
+      ]
+    },
+    {
+      "no": 402,
+      "appliedAt": "2026-12-19",
+      "platform": "유튜브",
+      "title": "랩노쉬 구독자 댓글 이벤트 (괴담을 보다 EP.97)",
+      "prize": "랩노쉬 프로틴 드링크 퍼펙트 6개입 (10명, 맛 랜덤)",
+      "deadline": "2026-12-19",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=OCwe2HrCLvU",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "시선너머 채널 구독 상태('구독합니다') 확인 → 영상 좋아요 → 설명란 '[영상 소감 / 응원 한마디]' 형식에 맞춰 영상(괴담을 보다 EP.97, 무당 해령·전재홍 형사·쌈무이 출연) 소감 댓글 게시(@공시혁-u8v, 게시 직후 '1초 전' 표시 확인). 이벤트 기간 2026.12.12~12.19.",
+      "keys": [
+        "url:youtube.com/watch?v=OCwe2HrCLvU",
+        "yt:OCwe2HrCLvU",
+        "title:랩노쉬구독자댓글이벤트"
+      ]
+    },
+    {
+      "no": 403,
+      "appliedAt": "2026-12-19",
+      "platform": "유튜브",
+      "title": "모든 순간을 지나, 다시 대한항공 점보스답게 ㅣ응원 댓글 이벤트 ㅣ친애하는 소년이여 - hump back [4K]",
+      "prize": "여행용 캐리어 (5명)",
+      "deadline": "2026-12-19",
+      "deadlineTime": "자정",
+      "url": "https://www.youtube.com/watch?v=nd9nRWRVGRI",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "KE_JUMBOS 채널 구독 상태('구독합니다') 확인 → 영상 좋아요 → 대한항공 점보스 선수들 향한 응원 메시지 댓글 게시(@공시혁-u8v, 게시 직후 '1초 전' 표시 확인). 참여 기간 2026.12.16~12.19 자정, 추첨 후 개별 발표.",
+      "keys": [
+        "url:youtube.com/watch?v=nd9nRWRVGRI",
+        "yt:nd9nRWRVGRI",
+        "title:대한항공점보스응원댓글이벤트"
+      ]
+    },
+    {
+      "no": 404,
+      "appliedAt": "2026-12-19",
+      "platform": "유튜브",
+      "title": "낚시에 미치다 캐치프로 뜰채 시청자 이벤트",
+      "prize": "크레이지앵글러스 캐치프로 뜰채 550 또는 650 (3명)",
+      "deadline": "2026-12-19",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=XjtKaFhGanU",
+      "result": "대기",
+      "announcedAt": "2026-12-20",
+      "note": "낚시에 미치다 채널 구독 상태 확인 → 영상 좋아요 → 설명란 참여 방법대로 '캐치프로 뜰채 응원 댓글 + 희망 사이즈 550'을 적어 댓글 게시(@공시혁-u8v, 게시 직후 '1초 전' 표시 확인). 응모 기간 영상 업로드일부터 7일간(12-19까지), 발표 12-20 고정 댓글.",
+      "keys": [
+        "url:youtube.com/watch?v=XjtKaFhGanU",
+        "yt:XjtKaFhGanU",
+        "title:낚시에미치다캐치프로뜰채시청자이벤트"
+      ]
+    },
+    {
+      "no": 405,
+      "appliedAt": "2026-12-19",
+      "platform": "유튜브",
+      "title": "오뽑얼 인형뽑기 ep.25 구독자 500명 달성 기념 구독자 이벤트 (~12/19)",
+      "prize": "뽑기 상품 1번~3번 각 1명씩 총 3명",
+      "deadline": "2026-12-19",
+      "deadlineTime": "23:59",
+      "url": "https://www.youtube.com/watch?v=LdmFIUQnIl0",
+      "result": "대기",
+      "announcedAt": "2026-12-20",
+      "note": "오뽑얼 채널 구독 상태 확인 → 영상 좋아요 → 참여 방법대로 원하는 상품 번호 '2번'을 적어 댓글 게시(@공시혁-u8v, 게시 직후 '0초 전' 표시 확인). 참여 기간 12/16~12/19 23:59, 발표 12-20 영상·커뮤니티.",
+      "keys": [
+        "url:youtube.com/watch?v=LdmFIUQnIl0",
+        "yt:LdmFIUQnIl0",
+        "title:오뽑얼인형뽑기ep25구독자500명달성기념구독자이벤트"
+      ]
+    },
+    {
+      "no": 406,
+      "appliedAt": "2026-12-19",
+      "platform": "유튜브",
+      "title": "완도 여행 갔다가 김 선물까지 챙겨왔어요🎁 (+전남 워케이션 후기)",
+      "prize": "완도 특산품(즉석 구이 재래김·곱창재래김) (3명)",
+      "deadline": "2026-12-19",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=AxC4Efivyhs",
+      "result": "대기",
+      "announcedAt": "2026-12-20",
+      "note": "역사 보나쌤 채널 구독 상태 확인 → 영상 좋아요 → 설명란 퀴즈('장보고기념관' 미디어아트 공간 등장 무역품 이름) 정답 '향로'를 적어 댓글 게시(@공시혁-u8v, 게시 직후 '0초 전' 표시 확인). 정답은 영상 댓글 다수가 일관되게 '향로'로 답한 것을 근거로 함(제작자 공지로 별도 확정된 정답은 없음). 참여 기간 ~12-19, 발표 12-20.",
+      "keys": [
+        "url:youtube.com/watch?v=AxC4Efivyhs",
+        "yt:AxC4Efivyhs",
+        "title:완도여행갔다가김선물까지챙겨왔어요"
+      ]
+    },
+    {
+      "no": 407,
+      "appliedAt": "2026-12-19",
+      "platform": "유튜브",
+      "title": "워터멜로로그 watermelo log 크리스마스를 핑계로 선물을 뿌려 봅니다.. (~12/19)",
+      "prize": "1주년 기념 크리스마스 선물 (3명, 상품 내용은 영상 공지)",
+      "deadline": "2026-12-19",
+      "deadlineTime": "23:59",
+      "url": "https://www.youtube.com/watch?v=-7fIujg8tdc",
+      "result": "대기",
+      "announcedAt": "2026-12-20",
+      "note": "워터멜로로그 채널 구독 상태('구독합니다') 확인 → 영상 좋아요 → 자유 댓글 형식에 맞춰 1주년·구독자 1천 명 축하와 영상 소감 댓글 게시(@공시혁-u8v, 게시 직후 '0초 전' 표시 확인). 참여 기간 12/16~12/19 23:59, 발표 12-20 오후 6시 커뮤니티(당첨자는 댓글 캡처를 이메일로 회신).",
+      "keys": [
+        "url:youtube.com/watch?v=-7fIujg8tdc",
+        "yt:-7fIujg8tdc",
+        "title:워터멜로로그크리스마스를핑계로선물을뿌려봅니다"
       ]
     }
   ]
