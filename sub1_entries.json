@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-18T13:15:00+09:00",
+ "generatedAt": "2026-12-18T18:50:00+09:00",
  "today": "2026-12-18",
  "source": "서브폰 1 장부 770",
- "count": 780,
+ "count": 789,
  "summary": {
-  "total": 780,
+  "total": 789,
   "won": 1,
   "lost": 12,
-  "wait": 767
+  "wait": 776
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1273,7 +1273,34 @@
   "gform:1FAIpQLSfD_vhAOyhOeTG6XLBX1EEtLXCABK9q1mGhHM_Wc5ywz63zHg": 780,
   "gshort:Dq1HSZrZS29YW9qcA": 780,
   "yt:@koreg_tv": 780,
-  "insta:koreg_official": 780
+  "insta:koreg_official": 780,
+  "naverform:2qesEJIoZOI": 781,
+  "yt:Oyv04FXSzgY": 781,
+  "title:신용보증기금유튜브댓글이벤트레티널": 781,
+  "gform:1FAIpQLSdxCTzwnHAD4AN4X3xcVIacJPm949dJ7-8keEpi9BepSlGSOA": 782,
+  "gshort:gt3tcTMWWMAEUtSRA": 782,
+  "yt:bv9hW6ApMt0": 782,
+  "title:한국금융연구원십자말풀이퀴즈": 782,
+  "naverform:5VUWXUmGFIA": 783,
+  "yt:AOKrrPwb60A": 783,
+  "title:한국청소년정책연구원구독댓글이벤트": 783,
+  "naverform:DfognnHyBRC": 784,
+  "yt:UCs91XXCVH35ZcqsGftzeUQg": 784,
+  "title:충남평생교육진흥원고객민원서비스만족도조사": 784,
+  "naverform:KPqpaDxf2V5": 785,
+  "title:제8차미세먼지계절관리제OX퀴즈": 785,
+  "naverform:FfwrcEo28VW": 786,
+  "yt:@hnibr": 786,
+  "title:국립호남권생물자원관SNS이용만족도조사": 786,
+  "gform:1FAIpQLSeqrbGdFH2YBU6yE_ggzLrz21clB7VPYcs50arJO_F0dIUSRA": 787,
+  "gshort:7XTFe8guVyRmnxe2A": 787,
+  "title:문화영향평가시스템이용만족도조사": 787,
+  "gform:1FAIpQLSdWtcC7rtSN_wsCf21lG-5s1gtT9u1FfePBhTBJNmY_t07k8A": 788,
+  "yt:dXDqAqVF_lc": 788,
+  "yt:NRxnwTv3cV0": 788,
+  "title:한국산업단지공단브이로그시청퀴즈": 788,
+  "gform:1FAIpQLSdD2wJFjaMRCBYGZ_iV0GRqnH9alv7943j5bpcsoavk7TjopQ": 789,
+  "title:군포시청소년재단SNS만족도조사2차": 789
  },
  "entries": [
   {
@@ -14201,6 +14228,168 @@
     "yt:@koreg_tv",
     "insta:koreg_official"
    ]
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "신용보증기금 유튜브 댓글 이벤트 - 레티널",
+   "prize": "네이버페이 5,000원 포인트 쿠폰 (40명)",
+   "deadline": "2026-12-18",
+   "url": "https://form.naver.com/response/2qesEJIoZOI",
+   "keys": [
+    "naverform:2qesEJIoZOI",
+    "yt:Oyv04FXSzgY",
+    "title:신용보증기금유튜브댓글이벤트레티널"
+   ],
+   "note": "허니팁(@허니팁들) 신규 구독·좋아요 + 레티널 인터뷰 영상 댓글 등록 → 네이버폼에 유튜브 체크·닉네임(허니팁들)·구독중 캡처(jpg)·이름·연락처·동의 제출 완료(발표 12/21)",
+   "announcedAt": "2026-12-21",
+   "no": 781,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "KIF 한국금융연구원 십자말풀이 퀴즈 이벤트",
+   "prize": "네이버페이 10,000원 (30명)",
+   "deadline": "2026-12-18",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdxCTzwnHAD4AN4X3xcVIacJPm949dJ7-8keEpi9BepSlGSOA/viewform",
+   "keys": [
+    "gform:1FAIpQLSdxCTzwnHAD4AN4X3xcVIacJPm949dJ7-8keEpi9BepSlGSOA",
+    "gshort:gt3tcTMWWMAEUtSRA",
+    "yt:bv9hW6ApMt0",
+    "title:한국금융연구원십자말풀이퀴즈"
+   ],
+   "note": "허니팁 신규 구독·알림·좋아요 + 영상 댓글(정답 고용유발효과·60세 이상·국제유가) → 구글폼에 정답 3개·구독중 캡처·유튜브 계정(@허니팁들)·성명·연락처·동의 제출 완료(발표 12/22)",
+   "announcedAt": "2026-12-22",
+   "no": 782,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "한국청소년정책연구원 지역에서 5년 뒤에도 살아갈 수 있을까요 구독·댓글 이벤트",
+   "prize": "네이버페이 5,000원 (100명)",
+   "deadline": "2026-12-20",
+   "url": "https://form.naver.com/response/5VUWXUmGFIA",
+   "keys": [
+    "naverform:5VUWXUmGFIA",
+    "yt:AOKrrPwb60A",
+    "title:한국청소년정책연구원구독댓글이벤트"
+   ],
+   "note": "허니팁 신규 구독(@NYPI1989)·좋아요 + 지역 청년 영상 감상 댓글 등록·댓글 캡처(jpg) → 네이버폼에 연락처·구독 체크·댓글 캡처·동의 제출 완료",
+   "announcedAt": "",
+   "no": 783,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "충남평생교육진흥원 2026년 고객·민원서비스 만족도 조사 이벤트",
+   "prize": "컴포즈커피 아메리카노 (60명)",
+   "deadline": "2026-12-20",
+   "url": "https://form.naver.com/response/DfognnHyBRC",
+   "keys": [
+    "naverform:DfognnHyBRC",
+    "yt:UCs91XXCVH35ZcqsGftzeUQg",
+    "title:충남평생교육진흥원고객민원서비스만족도조사"
+   ],
+   "note": "유튜브(@cile_official) 신규 구독 캡처 + 네이버폼 4p 만족도 설문(이용경험 없음 등)·성함·연락처·동의 제출 완료(발표 12/24)",
+   "announcedAt": "2026-12-24",
+   "no": 784,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "네이버폼",
+   "title": "제8차 미세먼지 계절관리제 시민과 함께하는 OX퀴즈 이벤트",
+   "prize": "모바일 문화상품권 1만원 상당 (50명)",
+   "deadline": "2026-12-31",
+   "url": "https://form.naver.com/response/KPqpaDxf2V5",
+   "keys": [
+    "naverform:KPqpaDxf2V5",
+    "title:제8차미세먼지계절관리제OX퀴즈"
+   ],
+   "note": "금강유역환경청 OX 3문항 모두 O + 이름·연락처·배송지·동의 제출 완료",
+   "announcedAt": "",
+   "no": 785,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "2026년 국립호남권생물자원관 SNS 이용 만족도 조사",
+   "prize": "메가커피 HOT 아메리카노 (50명)",
+   "deadline": "2026-12-28",
+   "url": "https://form.naver.com/response/FfwrcEo28VW",
+   "keys": [
+    "naverform:FfwrcEo28VW",
+    "yt:@hnibr",
+    "title:국립호남권생물자원관SNS이용만족도조사"
+   ],
+   "note": "유튜브(@hnibr) 신규 구독 + 네이버폼 27문항 만족도 설문(팔로우 계정 유튜브/@허니팁들·경상권/30대/남)·성함·연락처·동의 제출 완료(발표 12/30)",
+   "announcedAt": "2026-12-30",
+   "no": 786,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026년 문화영향평가시스템 이용 만족도 조사",
+   "prize": "소정의 상품",
+   "deadline": "2026-12-18",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeqrbGdFH2YBU6yE_ggzLrz21clB7VPYcs50arJO_F0dIUSRA/viewform",
+   "keys": [
+    "gform:1FAIpQLSeqrbGdFH2YBU6yE_ggzLrz21clB7VPYcs50arJO_F0dIUSRA",
+    "gshort:7XTFe8guVyRmnxe2A",
+    "title:문화영향평가시스템이용만족도조사"
+   ],
+   "note": "구글폼 4p 설문 제출(이용경험 없음·만족도 매우 그렇다 4문항·개선의견·PC/스마트폰·월 5회 미만·성명/연락처/소속 프리랜서·동의)",
+   "announcedAt": "",
+   "no": 787,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "한국산업단지공단 브이로그 시청 퀴즈 이벤트 (오늘도 출근)",
+   "prize": "투썸플레이스 HOT 아메리카노 R (50명)",
+   "deadline": "2026-12-22",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdWtcC7rtSN_wsCf21lG-5s1gtT9u1FfePBhTBJNmY_t07k8A/viewform",
+   "keys": [
+    "gform:1FAIpQLSdWtcC7rtSN_wsCf21lG-5s1gtT9u1FfePBhTBJNmY_t07k8A",
+    "yt:dXDqAqVF_lc",
+    "yt:NRxnwTv3cV0",
+    "title:한국산업단지공단브이로그시청퀴즈"
+   ],
+   "note": "허니팁 신규 구독(@kicox1964) 캡처·좋아요 + 구글폼에 정답(KICEF / 구조고도화)·이름·연락처·구독중 캡처·동의 제출 완료(발표 12/29)",
+   "announcedAt": "2026-12-29",
+   "no": 788,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026년도 군포시청소년재단 온라인 소통채널(SNS) 2차 만족도 조사",
+   "prize": "온누리 모바일상품권 1만원권 (30명)",
+   "deadline": "2026-12-27",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdD2wJFjaMRCBYGZ_iV0GRqnH9alv7943j5bpcsoavk7TjopQ/viewform",
+   "keys": [
+    "gform:1FAIpQLSdD2wJFjaMRCBYGZ_iV0GRqnH9alv7943j5bpcsoavk7TjopQ",
+    "title:군포시청소년재단SNS만족도조사2차"
+   ],
+   "note": "구글폼 설문 제출(관외 거주 일반 시민·남/30대·이용경험 없음·SNS 만족도 5점·유튜브/인스타·개선의견·성명/연락처·동의)",
+   "announcedAt": "",
+   "no": 789,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
   }
  ]
 }
