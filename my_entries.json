@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T13:20:00+09:00",
+ "generatedAt": "2026-12-18T13:45:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 964,
+ "count": 966,
  "summary": {
-  "total": 964,
+  "total": 966,
   "won": 3,
   "lost": 39,
-  "wait": 922,
+  "wait": 924,
   "withAnnounce": 324,
   "announcePassed": 82
  },
@@ -3405,6 +3405,26 @@
   "gform:1FAIpQLSd5-hTN4jQeTL40Qbpd5nfUrevHiA-qaCG1wkcHd-5x-CW5CQ": {
    "result": "대기",
    "announcedAt": "2026-12-20"
+  },
+  "yt:k6pQlPorwq8": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "url:youtube.com/watch?v=k6pQlPorwq8": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "gform:1FAIpQLScDa29XgoONtygaGBAv8FpZBa-xDBpuQYcD2yiOibVfqPTq4g": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "yt:70hfIJNP4IU": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=70hfIJNP4IU": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -20116,6 +20136,41 @@
    "announcedAt": "2026-12-20",
    "note": "오홍의 책상 신규 구독 · 좋아요 · 패브릭 상판·CP 배열 소감 댓글 @jangbagunirob 0초 전 · 폼: yougyeom0@gmail.com·닉네임 세상의 모든 실화·핸들 @jangbagunirob·옵션 콘페이토/베어축·이모지 🍀 → \"응답이 기록되었습니다\" · 당첨 공지 12/20 커뮤니티 · 착불 발송 동의",
    "no": 981,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[충주씨] 김선태 다음 최지호 다음 박미현(feat. 전완근 주무관) 구독자 이벤트",
+   "prize": "[충주축산농협] 한돈 구이용 세트 1kg (총 4명)",
+   "deadline": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=k6pQlPorwq8",
+   "keys": [
+    "yt:k6pQlPorwq8",
+    "url:youtube.com/watch?v=k6pQlPorwq8",
+    "gform:1FAIpQLScDa29XgoONtygaGBAv8FpZBa-xDBpuQYcD2yiOibVfqPTq4g"
+   ],
+   "announcedAt": "2026-12-29",
+   "note": "충주씨(충TV) 신규 구독 · 좋아요 1,058→1,059 · C20 LITE 촬영 비하인드·전완근 소감 댓글 @jangbagunirob 0초 전 · 폼: 개인정보 동의 예·핸들 @jangbagunirob·이진호·01058555709·52779 주소·한마디 → \"충주씨 응원해주셔서 감사합니다\" · 발표 12/29 고정댓글·더보기",
+   "no": 982,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[오들리즈 Oddlys] 포켓몬 카드탐방기 2부 구독자 이벤트 (홍대 카드샵)",
+   "prize": "2023 할로윈 팬텀 한정판 카드 1명 + 포켓몬 30주년 카드 박스 1명 (총 2명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=70hfIJNP4IU",
+   "keys": [
+    "yt:70hfIJNP4IU",
+    "url:youtube.com/watch?v=70hfIJNP4IU"
+   ],
+   "announcedAt": "",
+   "note": "공동작업자 다이얼로그에서 오들리즈 Oddlys·뽀뇸 - 포켓몬 각각 신규 구독 · 좋아요 129→130 · 홍대 카드샵 3곳·이로치 지라치 슬랩·룰렛 소감 댓글 @jangbagunirob 0초 전 · 폼 없음 · 기간 ~12/20",
+   "no": 983,
    "appliedAt": "2026-12-18",
    "result": "대기",
    "deadlineTime": ""
