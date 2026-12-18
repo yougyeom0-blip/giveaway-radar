@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T16:05:00+09:00",
+ "generatedAt": "2026-12-18T14:10:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 973,
+ "count": 975,
  "summary": {
-  "total": 973,
+  "total": 975,
   "won": 3,
   "lost": 39,
-  "wait": 931,
+  "wait": 933,
   "withAnnounce": 324,
   "announcePassed": 82
  },
@@ -3489,6 +3489,30 @@
   "url:youtube.com/watch?v=kDeWDIPWxkM": {
    "result": "대기",
    "announcedAt": "2026-12-28"
+  },
+  "yt:53CqaM15yng": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "url:youtube.com/watch?v=53CqaM15yng": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "yt:gM_bXu3S22E": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "url:youtube.com/watch?v=gM_bXu3S22E": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "gform:1FAIpQLSdYi3GkTEaJ0Ba2zr2KCCyIyj36DC581tsYMfqlyKXE2hO-0g": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "url:forms.gle/xRFGcsYS2BaRK2238": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
   }
  },
  "entries": [
@@ -20356,6 +20380,42 @@
    "announcedAt": "2026-12-28",
    "note": "겨레말큰사전남북공동편찬사업회 신규 구독(벨)·좋아요 250→251 · 가장 기억에 남는 소식(《겨레말작은사전》 전자책)+시청 소감 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 12/28 커뮤니티",
    "no": 990,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "🎉이벤트🎉 NEO NORMAL 게이밍부터 AI까지, PC 케이스의 새로운 기준 다크플래쉬 DK2000 MESH",
+   "prize": "darkFlash DK2000 MESH PC 케이스 (총 2명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=53CqaM15yng",
+   "keys": [
+    "yt:53CqaM15yng",
+    "url:youtube.com/watch?v=53CqaM15yng"
+   ],
+   "announcedAt": "2026-12-21",
+   "note": "darkFlash_KR 신규 구독·좋아요 · 고정댓글 조건(구독+응원 댓글) · 전면 풀메쉬·무광 블랙 디자인 소감 댓글 @jangbagunirob 0초 전 · 폼 없음(당첨 후 사은품 발송용 네이버폼 별도 안내) · 발표 12/21 유튜브 게시물",
+   "no": 991,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "예원로그 X 잇더핏 애사비 마켓 댓글 이벤트 (독거 청년 일상 브이로그 261214)",
+   "prize": "잇더핏 애사비 14T (맛 랜덤) (총 추첨)",
+   "deadline": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=gM_bXu3S22E",
+   "keys": [
+    "yt:gM_bXu3S22E",
+    "url:youtube.com/watch?v=gM_bXu3S22E",
+    "gform:1FAIpQLSdYi3GkTEaJ0Ba2zr2KCCyIyj36DC581tsYMfqlyKXE2hO-0g",
+    "url:forms.gle/xRFGcsYS2BaRK2238"
+   ],
+   "announcedAt": "2026-12-22",
+   "note": "예원로그 yewonlog 신규 구독·좋아요 · 예원로그에게 하고 싶은 말 댓글 @jangbagunirob 0초 전 · 구글폼(유튜브 @jangbagunirob·댓글·이진호·010-5855-5709·52779 주소·동의) → \"응답이 기록되었습니다\" · 발표 12/22",
+   "no": 992,
    "appliedAt": "2026-12-18",
    "result": "대기",
    "deadlineTime": ""
