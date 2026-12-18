@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-18T09:12:00+09:00",
+ "generatedAt": "2026-12-18T09:40:00+09:00",
  "today": "2026-12-18",
  "source": "서브폰 2 장부 944",
- "count": 963,
+ "count": 973,
  "summary": {
-  "total": 963,
+  "total": 973,
   "won": 1,
   "lost": 2,
-  "wait": 960,
-  "withAnnounce": 587,
+  "wait": 970,
+  "withAnnounce": 589,
   "announcePassed": 0
  },
  "byKey": {
@@ -1260,7 +1260,7 @@
   "gform:1FAIpQLSesO5I65gNsFNRFlwjDeIJex6XRyUXTjP3SfHuaXVx3AmhFxA": 1,
   "url:docs.google.com/forms/d/e/1FAIpQLSesO5I65gNsFNRFlwjDeIJex6XRyUXTjP3SfHuaXVx3AmhFxA/viewform": 1,
   "title:ts매거진2026년하반기만족도조사": 1,
-  "url:youtube.com/watch": 8,
+  "url:youtube.com/watch": 973,
   "title:신한라이프눈부신한상ep12칠면조구이뱅쇼편": 1,
   "youtube:7CJNKE1L_GA": 1,
   "title:신한라이프자궁경부암ox퀴즈이벤트": 1,
@@ -2180,7 +2180,26 @@
   "url:https://www.instagram.com/reel/Dg7F2zYuiDD/": 1,
   "title:아인드 크리스마스 핸드크림 향 선택 댓글 이벤트": 1,
   "url:https://www.instagram.com/p/DhARzjQObnC/": 1,
-  "title:문장군 밸런스게임 댓글 이벤트 (중문 vs 방문 교체) (~12/27)": 1
+  "title:문장군 밸런스게임 댓글 이벤트 (중문 vs 방문 교체) (~12/27)": 1,
+  "url:instagracom/p/Dg7F9fEBRDD": 964,
+  "title:문학과지성사 '토마스 만 단편선' 출간 기념 영화 <파더랜드> 예매권 이벤트": 964,
+  "url:instagracom/p/DhAK6dVEQIQ": 965,
+  "title:그리팅 연말 홈파티 메뉴 댓글 이벤트 (~12/23)": 965,
+  "url:instagracom/p/Dgo-sZco4hs": 966,
+  "title:교촌 무나매표소 뮤지컬 <두 도시 이야기> 티켓 이벤트": 966,
+  "url:instagracom/p/DhAtZu_SWmB": 967,
+  "title:CHVLA 겨울 여행 댓글 이벤트 (~12/23)": 967,
+  "url:instagracom/p/DgExwcVzaLM": 968,
+  "title:하나생명 연금저축보험 세액공제 퀴즈 이벤트": 968,
+  "url:instagracom/p/Dg6UCkkj1Ag": 969,
+  "title:구가명원 타트체리 NFC 착즙 주스 런칭 이벤트": 969,
+  "url:instagracom/p/DhAhT5_MuRX": 970,
+  "title:미니데일리베이커리 202차 주문 기념 댓글 이벤트": 970,
+  "url:instagracom/p/Dg6McL6SssH": 971,
+  "title:자연원 Berry Christmas 믹스밀 댓글 이벤트": 971,
+  "url:instagracom/p/DgrcifGBUGx": 972,
+  "title:그랜드 하얏트 인천 Make a Festive Wish 소원 댓글 이벤트": 972,
+  "title:사랑의달팽이 〈안녕, 호이〉 댓글 이벤트": 973
  },
  "entries": [
   {
@@ -18882,6 +18901,176 @@
    "keys": [
     "url:https://www.instagram.com/p/DhARzjQObnC/",
     "title:문장군 밸런스게임 댓글 이벤트 (중문 vs 방문 교체) (~12/27)"
+   ]
+  },
+  {
+   "no": 964,
+   "appliedAt": "2026-12-18",
+   "title": "문학과지성사 '토마스 만 단편선' 출간 기념 영화 <파더랜드> 예매권 이벤트",
+   "prize": "영화 예매권(경품 공지 참고)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg7F9fEBRDD/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "댓글 게시 확인(@bigcutyj). 토마스 만·에리카 부녀 소재 기대평, 115자",
+   "keys": [
+    "url:instagracom/p/Dg7F9fEBRDD",
+    "title:문학과지성사 '토마스 만 단편선' 출간 기념 영화 <파더랜드> 예매권 이벤트"
+   ]
+  },
+  {
+   "no": 965,
+   "appliedAt": "2026-12-18",
+   "title": "그리팅 연말 홈파티 메뉴 댓글 이벤트 (~12/23)",
+   "prize": "그리팅 등심 스테이크 (5명)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DhAK6dVEQIQ/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우·좋아요 후 고마운 사람 사연+@thehappier5 태그 댓글 게시 확인",
+   "keys": [
+    "url:instagracom/p/DhAK6dVEQIQ",
+    "title:그리팅 연말 홈파티 메뉴 댓글 이벤트 (~12/23)"
+   ]
+  },
+  {
+   "no": 966,
+   "appliedAt": "2026-12-18",
+   "title": "교촌 무나매표소 뮤지컬 <두 도시 이야기> 티켓 이벤트",
+   "prize": "뮤지컬 R석 관람권 1인 2매 (5명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgo-sZco4hs/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "팔로우·좋아요 후 @johnberj 태그+12년 만의 재공연 기대 댓글 게시",
+   "keys": [
+    "url:instagracom/p/Dgo-sZco4hs",
+    "title:교촌 무나매표소 뮤지컬 <두 도시 이야기> 티켓 이벤트"
+   ]
+  },
+  {
+   "no": 967,
+   "appliedAt": "2026-12-18",
+   "title": "CHVLA 겨울 여행 댓글 이벤트 (~12/23)",
+   "prize": "찰라 트래블키트 (5명)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DhAtZu_SWmB/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우 후 겨울 여행 파우치 불편 개선점 담은 댓글 게시 확인",
+   "keys": [
+    "url:instagracom/p/DhAtZu_SWmB",
+    "title:CHVLA 겨울 여행 댓글 이벤트 (~12/23)"
+   ]
+  },
+  {
+   "no": 968,
+   "appliedAt": "2026-12-18",
+   "title": "하나생명 연금저축보험 세액공제 퀴즈 이벤트",
+   "prize": "신세계상품권 1만원권 (15명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgExwcVzaLM/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우·좋아요 후 정답 '99만원' 댓글 게시 확인",
+   "keys": [
+    "url:instagracom/p/DgExwcVzaLM",
+    "title:하나생명 연금저축보험 세액공제 퀴즈 이벤트"
+   ]
+  },
+  {
+   "no": 969,
+   "appliedAt": "2026-12-18",
+   "title": "구가명원 타트체리 NFC 착즙 주스 런칭 이벤트",
+   "prize": "타트체리 NFC 착즙 주스 500ml (10명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg6UCkkj1Ag/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "팔로우·좋아요 후 자기 전 루틴 댓글 게시 확인",
+   "keys": [
+    "url:instagracom/p/Dg6UCkkj1Ag",
+    "title:구가명원 타트체리 NFC 착즙 주스 런칭 이벤트"
+   ]
+  },
+  {
+   "no": 970,
+   "appliedAt": "2026-12-18",
+   "title": "미니데일리베이커리 202차 주문 기념 댓글 이벤트",
+   "prize": "선물 (1명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DhAhT5_MuRX/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우·좋아요 후 이모지 댓글 '🎄🍫💛' 게시 확인",
+   "keys": [
+    "url:instagracom/p/DhAhT5_MuRX",
+    "title:미니데일리베이커리 202차 주문 기념 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 971,
+   "appliedAt": "2026-12-18",
+   "title": "자연원 Berry Christmas 믹스밀 댓글 이벤트",
+   "prize": "믹스밀 딸기바나나/블루베리바나나 (6명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg6McL6SssH/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "팔로우·좋아요 후 '딸기바나나'+두유 배합 이유 댓글 게시 확인(353→354)",
+   "keys": [
+    "url:instagracom/p/Dg6McL6SssH",
+    "title:자연원 Berry Christmas 믹스밀 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 972,
+   "appliedAt": "2026-12-18",
+   "title": "그랜드 하얏트 인천 Make a Festive Wish 소원 댓글 이벤트",
+   "prize": "1박 숙박권 1명·뷔페 2인 2명 (3명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgrcifGBUGx/",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "팔로우·좋아요 후 가족 1박 여행 소원 댓글 게시 확인",
+   "keys": [
+    "url:instagracom/p/DgrcifGBUGx",
+    "title:그랜드 하얏트 인천 Make a Festive Wish 소원 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 973,
+   "appliedAt": "2026-12-18",
+   "title": "사랑의달팽이 〈안녕, 호이〉 댓글 이벤트",
+   "prize": "베스킨라빈스 싱글레귤러 (10명)",
+   "deadline": "2027-01-14",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=eHQgW90WubE",
+   "result": "대기",
+   "announcedAt": "2027-01-21",
+   "note": "구독 유지·좋아요(178→179)·청각장애 인식 변화 댓글 게시 확인(@gamethreesang). 구글폼은 1차서 인스타 언급했던 인증샷 2장 업로드 창이 빈 화면으로 떠 제출 못 함 — 업로드 막힘",
+   "keys": [
+    "url:youtube.com/watch",
+    "title:사랑의달팽이 〈안녕, 호이〉 댓글 이벤트"
    ]
   }
  ]
