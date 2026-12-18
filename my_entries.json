@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 903,
+ "count": 904,
  "summary": {
-  "total": 903,
+  "total": 904,
   "won": 3,
   "lost": 32,
-  "wait": 868,
+  "wait": 869,
   "withAnnounce": 291,
   "announcePassed": 83
  },
@@ -3029,6 +3029,26 @@
   "url:youtube.com/post/UgkxVk-ztG9yg_sEUiB30UufbaqCty5WkR3o": {
    "result": "대기",
    "announcedAt": "2026-12-21"
+  },
+  "gform:1FAIpQLSdWtcC7rtSN_wsCf21lG-5s1gtT9u1FfePBhTBJNmY_t07k8A": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "gshort:6CrmosfhMYQo7J166": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "url:youtube.com/post/UgkxGDjtpyXRxzZsuUZvdezpTAQ7NSINyc4u": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "yt:dXDqAqVF_lc": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "yt:NRxnwTv3cV0": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
   }
  },
  "entries": [
@@ -18681,6 +18701,26 @@
    "appliedAt": "2026-12-18",
    "result": "대기",
    "announcedAt": "2026-12-21",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "산단공 브이로그 퀴즈 풀고 투썸커피 받자 이벤트 (한국산업단지공단)",
+   "prize": "투썸플레이스 HOT 아메리카노 R (50명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/post/UgkxGDjtpyXRxzZsuUZvdezpTAQ7NSINyc4u",
+   "keys": [
+    "gform:1FAIpQLSdWtcC7rtSN_wsCf21lG-5s1gtT9u1FfePBhTBJNmY_t07k8A",
+    "gshort:6CrmosfhMYQo7J166",
+    "url:youtube.com/post/UgkxGDjtpyXRxzZsuUZvdezpTAQ7NSINyc4u",
+    "yt:dXDqAqVF_lc",
+    "yt:NRxnwTv3cV0"
+   ],
+   "note": "한국산업단지공단 신규 구독(구독중 캡처 kicox_sub) · 브이로그 1편(dXDqAqVF_lc 장혜원 주임)·2편(NRxnwTv3cV0 김진규 대리) 시청 · Q1 KICEF·Q2 구조고도화 + 이진호·010-5855-5709·동의 → 구독 인증샷 업로드 후 \"응답이 기록되었습니다\" · 발표 12/29",
+   "no": 921,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "announcedAt": "2026-12-29",
    "deadlineTime": ""
   }
  ]
