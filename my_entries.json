@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T12:44:00+09:00",
+ "generatedAt": "2026-12-18T12:55:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 959,
+ "count": 961,
  "summary": {
-  "total": 959,
+  "total": 961,
   "won": 3,
   "lost": 39,
-  "wait": 917,
+  "wait": 919,
   "withAnnounce": 324,
   "announcePassed": 82
  },
@@ -3357,6 +3357,26 @@
   "url:youtube.com/watch?v=Tx22tUeS80o": {
    "result": "대기",
    "announcedAt": "2026-12-28"
+  },
+  "yt:2JiIO1h2nis": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "url:youtube.com/watch?v=2JiIO1h2nis": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "yt:8HUW-UJZE7o": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "url:youtube.com/watch?v=8HUW-UJZE7o": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "gform:1FAIpQLSdYVM3_iWoO1s1st3EEoorM5pZybYs2169z_g0Grg_iYi5XZg": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
   }
  },
  "entries": [
@@ -19981,6 +20001,41 @@
    "announcedAt": "2026-12-28",
    "note": "교보문고 구독 기존(맞춤설정 알림) · 좋아요 179 유지 · \"오늘부터 1권\" 기대 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 12/28 교보문고 유튜브 커뮤니티 · 12/22 본편 공개",
    "no": 976,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "2026 소상공인해결사 EP.02 커피맘스 댓글 이벤트 (소상한TV)",
+   "prize": "커피맘스 원두커피 (5명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=2JiIO1h2nis",
+   "keys": [
+    "yt:2JiIO1h2nis",
+    "url:youtube.com/watch?v=2JiIO1h2nis"
+   ],
+   "announcedAt": "2026-12-24",
+   "note": "소상한TV 신규 구독 · 좋아요 199→200 · 커피맘스 편 인상 깊었던 내용·응원 댓글 @jangbagunirob 0초 전 · 폼 없음 · 고정댓글 기준 기간 12/15~12/22, 발표 12/24 소상한TV 커뮤니티",
+   "no": 977,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "제로서울 x 나의 쓰레기 아저씨 EP.170 영상 댓글 이벤트",
+   "prize": "배달의민족 다회용기 전용 쿠폰 1만원권 (50명)",
+   "deadline": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=8HUW-UJZE7o",
+   "keys": [
+    "yt:8HUW-UJZE7o",
+    "url:youtube.com/watch?v=8HUW-UJZE7o",
+    "gform:1FAIpQLSdYVM3_iWoO1s1st3EEoorM5pZybYs2169z_g0Grg_iYi5XZg"
+   ],
+   "announcedAt": "2026-12-30",
+   "note": "나의 쓰레기 아저씨 신규 구독 · 좋아요 1,295→1,296 · 시청 소감 댓글 @jangbagunirob 0초 전(1차 댓글은 숫자·QR 때문에 스팸 필터로 목록에서 사라져 숫자 뺀 문장으로 재게시, 최신순 목록 0초 전 확인) · 폼 3페이지(만14세·개인정보 동의) · 인증샷(jero_seoul_comment.png) 업로드 · @jangbagunirob·이진호·010-5855-5709 → \"응답이 기록되었습니다\" · 발표 12/30 고정댓글, 경품 2027-01-01 발송",
+   "no": 978,
    "appliedAt": "2026-12-18",
    "result": "대기",
    "deadlineTime": ""
