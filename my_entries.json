@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 902,
+ "count": 903,
  "summary": {
-  "total": 902,
+  "total": 903,
   "won": 3,
   "lost": 32,
-  "wait": 867,
+  "wait": 868,
   "withAnnounce": 291,
   "announcePassed": 83
  },
@@ -3017,6 +3017,18 @@
   "url:youtube.com/post/UgkxC9Wm2ATejscy5QARafHpu3iTlo3dfI0B": {
    "result": "대기",
    "announcedAt": "2026-12-22"
+  },
+  "yt:imXivjzI5Nw": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "url:youtu.be/imXivjzI5Nw": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "url:youtube.com/post/UgkxVk-ztG9yg_sEUiB30UufbaqCty5WkR3o": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
   }
  },
  "entries": [
@@ -18651,6 +18663,24 @@
    "appliedAt": "2026-12-18",
    "result": "대기",
    "announcedAt": "2026-12-22",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "Sh수협은행 〈출근했수협〉 댓글 이벤트",
+   "prize": "배달플랫폼 3만 원권 상품권 (3명)",
+   "deadline": "2026-12-18",
+   "url": "https://www.youtube.com/post/UgkxVk-ztG9yg_sEUiB30UufbaqCty5WkR3o",
+   "keys": [
+    "yt:imXivjzI5Nw",
+    "url:youtu.be/imXivjzI5Nw",
+    "url:youtube.com/post/UgkxVk-ztG9yg_sEUiB30UufbaqCty5WkR3o"
+   ],
+   "note": "Sh수협은행 구독 기존·좋아요 624→625 · 커뮤니티 게시물 안내대로 본편 〈출근했수협〉 EP.02 양화갈매기(imXivjzI5Nw)에 타임라인(5:16 점장 \"목소리 더 예쁘게\"→창구 톤으로 \"어서 오세요\" 재연습)+감상평 댓글 @jangbagunirob 0초 전 · 폼 없음 · 당첨 발표 12/21(월) Sh수협은행 커뮤니티",
+   "no": 920,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
    "deadlineTime": ""
   }
  ]
