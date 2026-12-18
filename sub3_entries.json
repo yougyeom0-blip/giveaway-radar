@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T11:01:14+09:00",
+  "generatedAt": "2026-12-18T11:23:17+09:00",
   "today": "2026-12-18",
   "source": "서브폰 3 장부",
-  "count": 365,
+  "count": 367,
   "summary": {
-    "total": 365,
+    "total": 367,
     "won": 1,
     "lost": 15,
-    "wait": 349,
-    "withAnnounce": 179,
+    "wait": 351,
+    "withAnnounce": 180,
     "announcePassed": 49
   },
   "byKey": {
@@ -1182,6 +1182,14 @@
     "yt:WI_Ieknmqo8": {
       "result": "대기",
       "announcedAt": "2026-12-21"
+    },
+    "gform:1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg": {
+      "result": "대기",
+      "announcedAt": "2026-12-22"
+    },
+    "gform:1FAIpQLSdtQtXfT4QWZrSIOwnGz47eZlPvrHZdhew5u0XGy1ewPqmVxw": {
+      "result": "대기",
+      "announcedAt": ""
     }
   },
   "entries": [
@@ -7332,6 +7340,38 @@
         "gshort:5LYopHXpgW4c7L6s8",
         "gform:1FAIpQLScIgTjq2LYefzhUNvgvVkrCElIBbvfAsiZ9OKNhuAHRZbo-eA",
         "yt:WI_Ieknmqo8"
+      ]
+    },
+    {
+      "no": 367,
+      "appliedAt": "2026-12-18",
+      "platform": "구글폼",
+      "title": "2026 용인문화재단 5대사업을 뽑아주세요!",
+      "prize": "이디야 밀크티 (50명)",
+      "deadline": "2026-12-22",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-22",
+      "note": "구글폼 단일 페이지 제출, '2026 용인문화재단 5대사업을 뽑아주세요! 참여해주셔서 감사합니다 :)' 확인. 우수 사업 1개 선택, 성함·연락처 입력, 개인정보 수집·이용 동의 체크.",
+      "keys": [
+        "gform:1FAIpQLSfP2EzC7thLffWeKJUJoIiLKqKFC65vWmEn-yoJP9_5awKNBg"
+      ]
+    },
+    {
+      "no": 368,
+      "appliedAt": "2026-12-18",
+      "platform": "구글폼",
+      "title": "제66회 통영한산대첩축제 개최시기 관련 시민 여론조사",
+      "prize": "모바일 커피쿠폰 (30명)",
+      "deadline": "2026-12-24",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtQtXfT4QWZrSIOwnGz47eZlPvrHZdhew5u0XGy1ewPqmVxw/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "구글폼 5단계 제출, 응답 기록 확인. 거주지역 '경상남도(통영시 제외)'·연령대 30대·축제 참여 경험 '없음'으로 사실대로 응답, 고려사항 2개·개최시기 의견·변경 이유 2개·개최시기 조정 필요성·개인정보 동의 선택, 성함·연락처 입력.",
+      "keys": [
+        "gform:1FAIpQLSdtQtXfT4QWZrSIOwnGz47eZlPvrHZdhew5u0XGy1ewPqmVxw"
       ]
     }
   ]
