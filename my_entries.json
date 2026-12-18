@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T14:50:00+09:00",
+ "generatedAt": "2026-12-18T16:05:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 972,
+ "count": 973,
  "summary": {
-  "total": 972,
+  "total": 973,
   "won": 3,
   "lost": 39,
-  "wait": 930,
+  "wait": 931,
   "withAnnounce": 324,
   "announcePassed": 82
  },
@@ -3481,6 +3481,14 @@
   "url:youtube.com/watch?v=Oj6g6TPD0qc": {
    "result": "대기",
    "announcedAt": "2026-12-21"
+  },
+  "yt:kDeWDIPWxkM": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "url:youtube.com/watch?v=kDeWDIPWxkM": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
   }
  },
  "entries": [
@@ -20331,6 +20339,23 @@
    "announcedAt": "2026-12-21",
    "note": "먹테이블 신규 구독·좋아요 72→73 · 조건대로 댓글 맨 앞 [원이] + 크리스마스 응원 메시지 1초 전(1인 1댓글) · CU 반값택배 수령 가능 · 폼 없음 · 발표 12/21 18:00 고정댓글",
    "no": 989,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[굿즈 이벤트🎁] 2026 겨레말 소식통 (겨레말큰사전남북공동편찬사업회)",
+   "prize": "겨레말 키캡 선물세트 7명 + 겨레말 선물세트 10명 (총 17명)",
+   "deadline": "2026-12-27",
+   "url": "https://www.youtube.com/watch?v=kDeWDIPWxkM",
+   "keys": [
+    "yt:kDeWDIPWxkM",
+    "url:youtube.com/watch?v=kDeWDIPWxkM"
+   ],
+   "announcedAt": "2026-12-28",
+   "note": "겨레말큰사전남북공동편찬사업회 신규 구독(벨)·좋아요 250→251 · 가장 기억에 남는 소식(《겨레말작은사전》 전자책)+시청 소감 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 12/28 커뮤니티",
+   "no": 990,
    "appliedAt": "2026-12-18",
    "result": "대기",
    "deadlineTime": ""
