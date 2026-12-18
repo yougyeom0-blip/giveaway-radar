@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T10:15:00+09:00",
+ "generatedAt": "2026-12-18T10:20:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 911,
+ "count": 912,
  "summary": {
-  "total": 911,
+  "total": 912,
   "won": 3,
   "lost": 32,
-  "wait": 876,
+  "wait": 877,
   "withAnnounce": 291,
   "announcePassed": 83
  },
@@ -3117,6 +3117,14 @@
   "url:youtube.com/watch?v=C6nv68y1-og": {
    "result": "대기",
    "announcedAt": "2026-12-29"
+  },
+  "yt:nd9nRWRVGRI": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=nd9nRWRVGRI": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -18911,6 +18919,23 @@
    "appliedAt": "2026-12-18",
    "result": "대기",
    "announcedAt": "2026-12-29",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "대한항공 점보스 응원 댓글 이벤트 (친애하는 소년이여 - hump back)",
+   "prize": "여행용 캐리어 (5명)",
+   "deadline": "2026-12-19",
+   "url": "https://www.youtube.com/watch?v=nd9nRWRVGRI",
+   "keys": [
+    "yt:nd9nRWRVGRI",
+    "url:youtube.com/watch?v=nd9nRWRVGRI"
+   ],
+   "note": "KE_JUMBOS 신규 구독·좋아요 339→340 · hump back 편집·어깨 두드리는 선수들·블로킹 슬로모션 응원 댓글 @jangbagunirob 0초 전 · 폼 없음 · 개별 발표",
+   "no": 929,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "announcedAt": "",
    "deadlineTime": ""
   }
  ]
