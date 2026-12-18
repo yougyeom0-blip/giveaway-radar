@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T11:52:39+09:00",
+ "generatedAt": "2026-12-18T12:00:51+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 947,
+ "count": 949,
  "summary": {
-  "total": 947,
+  "total": 949,
   "won": 3,
   "lost": 32,
-  "wait": 912,
+  "wait": 914,
   "withAnnounce": 291,
   "announcePassed": 83
  },
@@ -3453,6 +3453,30 @@
   "title:핫딜헌터연말유튜브구독이벤트": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "gform:1FAIpQLSevGmzGUZfY7jrhma-7IF3nOha7YJpZ1MGTUp_BwIatFcnBTw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:a4v5ZljF2zc": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:BeFMKids유튜브채널만족도조사이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLScPZO9v1zoFSk5D9m0yzu-V9ebQ5irwePRE5V-kUA-XfzzdDg": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "yt:jOAcFmzBbm8": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:페인트잇수다2027노루다이어리캘린더증정이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
   }
  },
  "entries": [
@@ -19869,6 +19893,42 @@
    "announcedAt": "",
    "note": "TOPLOAD I 탑로드(@TOPLOAD-탑로드) 신규 구독 · 쇼츠 RvhEonGt-Ac 댓글 0초 전 · 애기아빠 육아템대법관(@taehan_picks) 신규 구독 · Xex_DWd5ip4 댓글 0초 전 · 구글폼 동의+이메일(yougyeom0) → \"응답이 기록되었습니다\" · 당첨 개별 이메일",
    "no": 964,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[BeFM Kids] 유튜브 채널 만족도 조사 이벤트",
+   "prize": "Apple AirPods Pro 3 (3명) / 레고 (2명) / 네이버페이 1만원 (30명)",
+   "deadline": "2026-12-21",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSevGmzGUZfY7jrhma-7IF3nOha7YJpZ1MGTUp_BwIatFcnBTw/viewform",
+   "keys": [
+    "gform:1FAIpQLSevGmzGUZfY7jrhma-7IF3nOha7YJpZ1MGTUp_BwIatFcnBTw",
+    "yt:a4v5ZljF2zc",
+    "title:BeFMKids유튜브채널만족도조사이벤트"
+   ],
+   "announcedAt": "",
+   "note": "BeFM Kids 기존 구독 확인 · 무로그인 구글폼(1페이지) · 남성·30대·전반 만족 보통 · 만족부분 영어표현+영상길이/구성 · 숏폼 콘텐츠 도움됨 · 보완 소재다양화+길이조정 · 신규 부산 명소·노래율동·요리실험 · 자유의견 · 이진호/(전화번호) 동의 → \"응답이 기록되었습니다\" · 발표 12/21 10:00",
+   "no": 965,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": "10:00"
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "페인트잇수다 - 2027 노루 다이어리 & 캘린더 증정 이벤트",
+   "prize": "2027 노루 다이어리 & 캘린더 세트 (50명)",
+   "deadline": "2026-12-20",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScPZO9v1zoFSk5D9m0yzu-V9ebQ5irwePRE5V-kUA-XfzzdDg/viewform",
+   "keys": [
+    "gform:1FAIpQLScPZO9v1zoFSk5D9m0yzu-V9ebQ5irwePRE5V-kUA-XfzzdDg",
+    "yt:jOAcFmzBbm8",
+    "title:페인트잇수다2027노루다이어리캘린더증정이벤트"
+   ],
+   "announcedAt": "2026-12-21",
+   "note": "페인트잇수다 신규 구독·좋아요 406 · 소망 댓글 1초 전(@jangbagunirob) · 무로그인 구글폼(유튜브 ID·성함·연락처·주소·동의) → \"응답이 기록되었습니다\" · 댓글 발표 12/21",
+   "no": 966,
    "appliedAt": "2026-12-18",
    "result": "대기",
    "deadlineTime": ""
