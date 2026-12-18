@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-18T12:20:00+09:00",
+ "generatedAt": "2026-12-18T13:15:00+09:00",
  "today": "2026-12-18",
  "source": "서브폰 1 장부 770",
- "count": 773,
+ "count": 780,
  "summary": {
-  "total": 773,
+  "total": 780,
   "won": 0,
   "lost": 5,
-  "wait": 768
+  "wait": 775
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1251,7 +1251,29 @@
   "yt:a6QtRGieXzs": 773,
   "url:youtube.com/watch?v=a6QtRGieXzs": 773,
   "gform:1FAIpQLSdpjF0CdcPDzQZy21wSxPlEQJmj4_E6cYqTfvHDmG_MoLDpYA": 773,
-  "gshort:QQ5Bk7FS5X6fJowM6": 773
+  "gshort:QQ5Bk7FS5X6fJowM6": 773,
+  "gform:1FAIpQLSfZUDKGKBCWY06BFy14tF0TnBvgvgPmgNT5215XdH-VTNWqaQ": 774,
+  "gshort:PFr8MnCmLtoPSA7P9": 774,
+  "yt:2lqdN2cm-EQ": 774,
+  "url:youtu.be/2lqdN2cm-EQ": 774,
+  "title:닥터스퀴즈대잔치": 774,
+  "naverform:CkfCVXOWgEk": 775,
+  "url:naver.me/GgUaxiw4": 775,
+  "title:12월보훈문화종합포털퀴즈이벤트": 775,
+  "gform:1FAIpQLScCKeV1HJFHnMS8i1XMcCROj0U4LR5oI9SA1ca5zirl8h5UPw": 776,
+  "gshort:Y8Cbs5cMLHN6YB987": 776,
+  "yt:@visitksool": 776,
+  "naverform:78Jo0sCkMwQ": 777,
+  "title:2026KCA혁신과제국민체감도조사": 777,
+  "gform:1FAIpQLSf9y29lrsF2QpPkBiu3j5f0kwpPaRRD6vOjMYAcI4tF80yqEg": 778,
+  "title:경기도농수산진흥원10대사업선정": 778,
+  "naverform:5GyipdFuKe8": 779,
+  "yt:@gwangjinfmc": 779,
+  "title:광진구시설관리공단유튜브구독이벤트": 779,
+  "gform:1FAIpQLSfD_vhAOyhOeTG6XLBX1EEtLXCABK9q1mGhHM_Wc5ywz63zHg": 780,
+  "gshort:Dq1HSZrZS29YW9qcA": 780,
+  "yt:@koreg_tv": 780,
+  "insta:koreg_official": 780
  },
  "entries": [
   {
@@ -14051,6 +14073,133 @@
     "url:youtube.com/watch?v=a6QtRGieXzs",
     "gform:1FAIpQLSdpjF0CdcPDzQZy21wSxPlEQJmj4_E6cYqTfvHDmG_MoLDpYA",
     "gshort:QQ5Bk7FS5X6fJowM6"
+   ]
+  },
+  {
+   "no": 774,
+   "appliedAt": "2026-12-18",
+   "platform": "구글폼",
+   "title": "닥터스 퀴즈 대잔치 (2027 닥터스 매트 CM송 빈칸 퀴즈)",
+   "prize": "네이버페이 포인트 10,000원 (100명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://forms.gle/PFr8MnCmLtoPSA7P9",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "닥터스 매트 공식 유튜브 구독중·좋아요 57 · CM송 자려고 누웠는데 영상 가사 확인 → 정답 \"1미리\"·\"전기세\"·\"배터리\" · 구글폼 제출 → \"응답이 기록되었습니다\" · 노래자랑 영상 부문은 얼굴·SNS 업로드 필요라 제외 · 당첨 12/24, 지급 2027-01-11경",
+   "keys": [
+    "gform:1FAIpQLSfZUDKGKBCWY06BFy14tF0TnBvgvgPmgNT5215XdH-VTNWqaQ",
+    "gshort:PFr8MnCmLtoPSA7P9",
+    "yt:2lqdN2cm-EQ",
+    "url:youtu.be/2lqdN2cm-EQ",
+    "title:닥터스퀴즈대잔치"
+   ]
+  },
+  {
+   "no": 775,
+   "appliedAt": "2026-12-18",
+   "platform": "네이버폼",
+   "title": "12월 보훈문화 종합 포털 퀴즈 이벤트 (국가보훈부)",
+   "prize": "모바일 상품권 (100명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/CkfCVXOWgEk",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "Q1 초성 ㅂㅁㄱㅅ → 비밀결사(평양사단 학병 의거), Q2 초성 ㄱㅈㄷ → 김정득(흥남철수작전 영웅) · 개인정보·제3자 제공 동의, 이름·연락처 입력 제출 완료 · 발표 12/23",
+   "keys": [
+    "naverform:CkfCVXOWgEk",
+    "url:naver.me/GgUaxiw4",
+    "title:12월보훈문화종합포털퀴즈이벤트"
+   ]
+  },
+  {
+   "no": 776,
+   "appliedAt": "2026-12-18",
+   "platform": "유튜브+구글폼",
+   "title": "찾아가는 양조장 유튜브 구독 이벤트",
+   "prize": "올리브영 기프트카드 3만원(20명), 찾아가는 양조장 전용잔(50명) 추첨",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://forms.gle/Y8Cbs5cMLHN6YB987",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "허니팁(@허니팁들·wkdghals0) 계정으로 찾아가는양조장(@visitksool) 구독중 확인 · 구독중 화면 캡처 업로드 + 계정명 @허니팁들·동의 + 배송지 정보 제출 → \"응답이 기록되었습니다\"",
+   "keys": [
+    "gform:1FAIpQLScCKeV1HJFHnMS8i1XMcCROj0U4LR5oI9SA1ca5zirl8h5UPw",
+    "gshort:Y8Cbs5cMLHN6YB987",
+    "yt:@visitksool"
+   ]
+  },
+  {
+   "no": 777,
+   "appliedAt": "2026-12-18",
+   "platform": "네이버폼",
+   "title": "2026년 한국소비자원(KCA) 혁신과제 국민 체감도 설문조사",
+   "prize": "디지털 온누리상품권 2만원권 (60명)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/78Jo0sCkMwQ",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "30대·소비자원 인지 있음 · 5점 척도 30여 문항(대체로 4~5점) + 개선의견 2건 + 동의·이름·연락처 제출 완료",
+   "keys": [
+    "naverform:78Jo0sCkMwQ",
+    "title:2026KCA혁신과제국민체감도조사"
+   ]
+  },
+  {
+   "no": 778,
+   "appliedAt": "2026-12-18",
+   "platform": "구글폼",
+   "title": "2026년 경기도농수산진흥원 10대 사업 선정 및 2027년 사업 수요조사",
+   "prize": "메가MGC커피 아메리카노 기프티콘 (50명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSf9y29lrsF2QpPkBiu3j5f0kwpPaRRD6vOjMYAcI4tF80yqEg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "10대 사업 5개 선택·선정이유 3개·2027 중점분야 3개·추가지원 3개·개선점 3개·자유의견(경남 거주·30대·남) + 개인정보 동의 제출 → \"설문에 참여해 주셔서 감사합니다\"",
+   "keys": [
+    "gform:1FAIpQLSf9y29lrsF2QpPkBiu3j5f0kwpPaRRD6vOjMYAcI4tF80yqEg",
+    "title:경기도농수산진흥원10대사업선정"
+   ]
+  },
+  {
+   "no": 779,
+   "appliedAt": "2026-12-18",
+   "platform": "유튜브+네이버폼",
+   "title": "2026 광진구시설관리공단 유튜브 \"구독\" 이벤트",
+   "prize": "커피쿠폰 (70명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/5GyipdFuKe8",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "허니팁 계정으로 광진구시설관리공단(@gwangjinfmc) 신규 구독(구독중 화면 캡처 업로드) + 이름·연락처·동의 2건 제출 → \"답변이 제출되었습니다\"",
+   "keys": [
+    "naverform:5GyipdFuKe8",
+    "yt:@gwangjinfmc",
+    "title:광진구시설관리공단유튜브구독이벤트"
+   ]
+  },
+  {
+   "no": 780,
+   "appliedAt": "2026-12-18",
+   "platform": "유튜브+인스타그램+구글폼",
+   "title": "2026년 신용보증재단중앙회 SNS 채널 이용자 만족도 조사",
+   "prize": "네이버페이 포인트 10,000원 (500명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://forms.gle/Dq1HSZrZS29YW9qcA",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "허니팁(@허니팁들)으로 신용보증재단중앙회(@koreg_tv) 신규 구독 + @jamesgyeom으로 인스타 @koreg_official 신규 팔로우, 화면 캡처 2장 업로드 · 만족도 설문 8페이지(30여 문항) + 이름·연락처 제출 → \"응답이 기록되었습니다\"",
+   "keys": [
+    "gform:1FAIpQLSfD_vhAOyhOeTG6XLBX1EEtLXCABK9q1mGhHM_Wc5ywz63zHg",
+    "gshort:Dq1HSZrZS29YW9qcA",
+    "yt:@koreg_tv",
+    "insta:koreg_official"
    ]
   }
  ]
