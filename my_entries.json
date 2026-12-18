@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T10:45:00+09:00",
+ "generatedAt": "2026-12-18T10:50:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 917,
+ "count": 918,
  "summary": {
-  "total": 917,
+  "total": 918,
   "won": 3,
   "lost": 32,
-  "wait": 882,
+  "wait": 883,
   "withAnnounce": 291,
   "announcePassed": 83
  },
@@ -3181,6 +3181,18 @@
   "url:youtube.com/watch?v=-gVr8yjOnhw": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "gform:1FAIpQLSdR6Sz4Kwf4neN3FCoIcp_-wSIgBZvmnUQgdsMuGASvPFAKcA": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "yt:y__8cP3wI28": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "url:youtube.com/shorts/y__8cP3wI28": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
   }
  },
  "entries": [
@@ -19082,6 +19094,24 @@
    "result": "대기",
    "announcedAt": "",
    "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "한국폴리텍대학 광주캠퍼스 SNS 이벤트 (유튜브 쇼츠 좋아요·저장)",
+   "prize": "투썸플레이스 떠먹는 스초생+아메리카노R 2잔 (150명)",
+   "deadline": "2026-12-18",
+   "url": "https://www.youtube.com/shorts/y__8cP3wI28",
+   "keys": [
+    "gform:1FAIpQLSdR6Sz4Kwf4neN3FCoIcp_-wSIgBZvmnUQgdsMuGASvPFAKcA",
+    "yt:y__8cP3wI28",
+    "url:youtube.com/shorts/y__8cP3wI28"
+   ],
+   "note": "유튜브 쇼츠 [낭만부부] 전액 무료 기술교육 영상 좋아요 612→613·저장됨 → 화면 캡처(polytech_shorts_crop) · 폼(유튜브 선택·캡처 업로드·이진호·010-5855-5709·동의 예) → \"응답이 기록되었습니다\" · 발표 12/21 문자",
+   "no": 935,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "deadlineTime": "23:59"
   }
  ]
 }
