@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T12:17:36+09:00",
+  "generatedAt": "2026-12-18T12:42:12+09:00",
   "today": "2026-12-18",
   "source": "서브폰 3 장부",
-  "count": 373,
+  "count": 374,
   "summary": {
-    "total": 373,
+    "total": 374,
     "won": 1,
     "lost": 23,
-    "wait": 349,
+    "wait": 350,
     "withAnnounce": 182,
     "announcePassed": 41
   },
@@ -1276,6 +1276,14 @@
     "title:문화관광해설 서비스 OX 퀴즈 이벤트": {
       "result": "미당첨",
       "announcedAt": "2026-12-16"
+    },
+    "gform:1FAIpQLSdxCTzwnHAD4AN4X3xcVIacJPm949dJ7-8keEpi9BepSlGSOA": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gshort:gt3tcTMWWMAEUtSRA": {
+      "result": "대기",
+      "announcedAt": ""
     }
   },
   "entries": [
@@ -7557,6 +7565,23 @@
       "keys": [
         "gform:1FAIpQLSf6or4XZ_p4VtubBK3nRzVgsrIsfKaO5UXbZPI7YPciYerFNw",
         "gshort:HfThQhwsMsHRSeAV8"
+      ]
+    },
+    {
+      "no": 375,
+      "appliedAt": "2026-12-18",
+      "platform": "구글폼",
+      "title": "KIF 한국금융연구원 십자말풀이 퀴즈 이벤트",
+      "prize": "네이버페이 10,000원 · 30명",
+      "deadline": "2026-12-18",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdxCTzwnHAD4AN4X3xcVIacJPm949dJ7-8keEpi9BepSlGSOA/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "오전 08:45 회차에서 정답(고용유발효과·고령층·국제유가)과 개인정보까지 채워 두고 '구독 인증샷' 업로드만 실패했던 건. KIF한국금융연구원 유튜브 채널(@KIF_official) 구독중 화면을 캡처해(browser/kif-subscribe-2026-12-18-123912.png) 폼 파일 첨부에 올리고 제출. 재접속 시 '이미 응답했습니다. 응답이 기록되었습니다.' 확인.",
+      "keys": [
+        "gform:1FAIpQLSdxCTzwnHAD4AN4X3xcVIacJPm949dJ7-8keEpi9BepSlGSOA",
+        "gshort:gt3tcTMWWMAEUtSRA"
       ]
     }
   ]
