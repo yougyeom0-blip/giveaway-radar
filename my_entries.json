@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-18T09:03:09+09:00",
+ "generatedAt": "2026-12-18T09:15:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 900,
+ "count": 901,
  "summary": {
-  "total": 900,
+  "total": 901,
   "won": 3,
-  "lost": 31,
+  "lost": 32,
   "wait": 866,
   "withAnnounce": 291,
   "announcePassed": 83
@@ -2985,6 +2985,26 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
+  },
+  "gshort:sLw1Qxckpkudnf3n9": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSfD_CT6qC_Bewk5l645Jtpifw--p1A8DgnCJ0_UgxbDkViq6g": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:nhpay-action.kr": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:yongsannews.com/vol602/sub17.html": {
+   "result": "미당첨",
+   "announcedAt": ""
+  },
+  "title:용산곳곳다른그림찾기퀴즈": {
+   "result": "미당첨",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -4305,9 +4325,9 @@
    "deadline": "2026-12-13",
    "deadlineTime": "23:59",
    "url": "https://yongsannews.com/vol602/sub17.html",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "",
-   "note": "마감(12/13 23:59) 뒤 4일 늦은 제출 · 용산구소식이 안내한 이메일 접수로 발송(12/17 09:10, messageId 1a281562653f98a2) · 정답 3곳: ①마을버스 앞 행선판 번호 02→05 ②뒤편 N서울타워 ③버스 앞면 스티커(로고) · 당첨자는 <용산구소식> 2027년 1월호 '용산구민 모여라' 발표",
+   "note": "⚠️ 이메일 반송 확인(12/18 09:0x): at.newks@gmail.com으로 550 unknown user 반송 → 접수되지 않음(용산구소식 지면 안내 주소 자체가 수신 불가) · 마감(12/13 23:59)도 이미 경과해 실질 미참여 → 미당첨 처리. 정답 3곳: ①마을버스 행선판 02→05 ②뒤편 N서울타워 ③버스 앞면 스티커",
    "keys": [
     "url:yongsannews.com/vol602/sub17.html",
     "title:용산곳곳다른그림찾기퀴즈"
@@ -18584,6 +18604,24 @@
     "naverform:JjrD6W0OeUR",
     "title:로봇랜드3백만번째고객감사"
    ]
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "NH pay X 박지훈 광고 온에어 이벤트 (NH농협카드)",
+   "prize": "iPhone DUO·LG 스탠바이미2 MAX·닌텐도 스위치2·마샬 윌렌2 스피커 (총 46명)",
+   "deadline": "2026-12-31",
+   "url": "https://forms.gle/sLw1Qxckpkudnf3n9",
+   "keys": [
+    "gshort:sLw1Qxckpkudnf3n9",
+    "gform:1FAIpQLSfD_CT6qC_Bewk5l645Jtpifw--p1A8DgnCJ0_UgxbDkViq6g",
+    "url:nhpay-action.kr"
+   ],
+   "note": "광고 영상(S_d5EsXXj8o, 1분) 직접 재생·정지 반복해 장면 대조: 11초=모니터 확인 장면·29초=여성 인물 장면·46초=청록 니트 차림에 손바닥을 카메라로 쫙 펼친 장면·57초=세트 와이드샷 → 정답 46초(03) 선택 · 이진호·010-5855-5709·경상남도 진주시 상대로143번길 6 대명원룸 301호·개인정보 동의 → \"이벤트 응모가 완료되었습니다\" 확인",
+   "no": 918,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
   }
  ]
 }
