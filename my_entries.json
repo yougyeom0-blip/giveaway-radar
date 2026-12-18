@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 928,
+ "count": 929,
  "summary": {
-  "total": 928,
+  "total": 929,
   "won": 3,
   "lost": 32,
-  "wait": 893,
+  "wait": 894,
   "withAnnounce": 291,
   "announcePassed": 83
  },
@@ -3281,6 +3281,14 @@
   "url:form.naver.com/response/Ls7MXaHMEvA": {
    "result": "대기",
    "announcedAt": "2026-12-30"
+  },
+  "nform:H4ImpvWfLKU": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "url:form.naver.com/response/H4ImpvWfLKU": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
   }
  },
  "entries": [
@@ -19369,6 +19377,23 @@
    "note": "경기도 뉴스레터 이벤트 페이지(event26.do) → 정답 제출 폼 무로그인 열림 · 제5차 국가ㅊㄷㅁ 구축계획 → 정답 \"철도망\" · 구독 이메일란은 미구독이라 비움 · 01058555709 · 개인정보 2건 동의 → \"답변이 제출되었습니다\" · 발표 12/30",
    "announcedAt": "2026-12-30",
    "no": 945,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "네이버폼",
+   "title": "[이코노믹리뷰 1343호] 당신의 OTT 취향은? (MOA 설문 이벤트)",
+   "prize": "MOA 1개월 프리미엄 이용권 30명 + 아메리카노 모바일 쿠폰 30명 (60명)",
+   "deadline": "2026-12-22",
+   "url": "https://form.naver.com/response/H4ImpvWfLKU",
+   "keys": [
+    "nform:H4ImpvWfLKU",
+    "url:form.naver.com/response/H4ImpvWfLKU"
+   ],
+   "note": "무로그인 네이버폼 22문항 · 중드 옥점추·콘텐츠 보유+구독료 중시·버티컬OTT 경험없음·구독의향 3·구독료 5~7천원·중드 시청 없음·숏드라마는 유튜브로 시청(1~3분·세로형)·MOA 처음 들어봄 · 이진호·01058555709·동의 → \"답변이 제출되었습니다\" · 발표 12/28",
+   "announcedAt": "2026-12-28",
+   "no": 946,
    "appliedAt": "2026-12-18",
    "result": "대기",
    "deadlineTime": ""
