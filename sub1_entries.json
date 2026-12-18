@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-18T11:10:00+09:00",
+ "generatedAt": "2026-12-18T12:20:00+09:00",
  "today": "2026-12-18",
  "source": "서브폰 1 장부 770",
- "count": 770,
+ "count": 773,
  "summary": {
-  "total": 770,
+  "total": 773,
   "won": 0,
   "lost": 5,
-  "wait": 765
+  "wait": 768
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1244,7 +1244,14 @@
   "ytpost:UgkxKaxlvf12v4q3aYl11FW4mLolp0MG0yMf": 769,
   "title:부산영어방송내가꿈꾸던Christmas": 769,
   "url:docs.google.com/forms/d/e/1FAIpQLSfFcv42jkpT_1tfNNpvexH_jhwuLymR94bBZ_iGCf9ujWDrNg/viewform": 770,
-  "title:대구교육청AI평가플랫폼퀴즈": 770
+  "title:대구교육청AI평가플랫폼퀴즈": 770,
+  "gform:1FAIpQLSdtQtXfT4QWZrSIOwnGz47eZlPvrHZdhew5u0XGy1ewPqmVxw": 771,
+  "gform:1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw": 772,
+  "gshort:qfMacQre4qAkziS49": 772,
+  "yt:a6QtRGieXzs": 773,
+  "url:youtube.com/watch?v=a6QtRGieXzs": 773,
+  "gform:1FAIpQLSdpjF0CdcPDzQZy21wSxPlEQJmj4_E6cYqTfvHDmG_MoLDpYA": 773,
+  "gshort:QQ5Bk7FS5X6fJowM6": 773
  },
  "entries": [
   {
@@ -13992,6 +13999,58 @@
    "keys": [
     "url:docs.google.com/forms/d/e/1FAIpQLSfFcv42jkpT_1tfNNpvexH_jhwuLymR94bBZ_iGCf9ujWDrNg/viewform",
     "title:대구교육청AI평가플랫폼퀴즈"
+   ]
+  },
+  {
+   "no": 771,
+   "appliedAt": "2026-12-18",
+   "platform": "구글폼",
+   "title": "제66회 통영한산대첩축제 개최시기 관련 시민 여론조사",
+   "prize": "모바일 커피쿠폰 (30명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtQtXfT4QWZrSIOwnGz47eZlPvrHZdhew5u0XGy1ewPqmVxw/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "4페이지 설문(경남 거주·30대·축제 참여경험 없음·폭염안전/관람편의 고려·9월 개최·변경 필요·개인정보 동의) + 성함·연락처 제출",
+   "keys": [
+    "gform:1FAIpQLSdtQtXfT4QWZrSIOwnGz47eZlPvrHZdhew5u0XGy1ewPqmVxw"
+   ]
+  },
+  {
+   "no": 772,
+   "appliedAt": "2026-12-18",
+   "platform": "구글폼",
+   "title": "대한어머니회중앙회 계란 공급·안전관리·가격 인식조사 설문 이벤트",
+   "prize": "3,000원 기프티콘 (2,000명)",
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "url": "https://forms.gle/qfMacQre4qAkziS49",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "6페이지 32문항 Likert·선택·주관식 제출(30대·1인가구·동네마트 구매·개인정보 동의·연락처). 1차 제출 때 로그인 끊겨 드래프트 충돌 → 재로그인 후 전체 재입력 제출",
+   "keys": [
+    "gform:1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw",
+    "gshort:qfMacQre4qAkziS49"
+   ]
+  },
+  {
+   "no": 773,
+   "appliedAt": "2026-12-18",
+   "platform": "유튜브+구글폼",
+   "title": "JTBC GOLF 라운디 일일 캐디 2부 구독자 댓글 이벤트",
+   "prize": "휴버 시그니처 필드에디션 12만원 상당 (10명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "url": "https://forms.gle/QQ5Bk7FS5X6fJowM6",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "허니팁(@허니팁들·wkdghals0) 계정 확인 후 JTBC GOLF 구독중·좋아요 509·퍼팅 라이 대결 감상 댓글 @허니팁들 0초 전 노출 확인 · 구글폼에 핸들 @허니팁들·배송정보·남성 왼손 25호·동의 제출 → \"응답이 기록되었습니다\"",
+   "keys": [
+    "yt:a6QtRGieXzs",
+    "url:youtube.com/watch?v=a6QtRGieXzs",
+    "gform:1FAIpQLSdpjF0CdcPDzQZy21wSxPlEQJmj4_E6cYqTfvHDmG_MoLDpYA",
+    "gshort:QQ5Bk7FS5X6fJowM6"
    ]
   }
  ]
