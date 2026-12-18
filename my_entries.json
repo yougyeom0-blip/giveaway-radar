@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T10:55:00+09:00",
+ "generatedAt": "2026-12-18T11:00:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 919,
+ "count": 920,
  "summary": {
-  "total": 919,
+  "total": 920,
   "won": 3,
   "lost": 32,
-  "wait": 884,
+  "wait": 885,
   "withAnnounce": 291,
   "announcePassed": 83
  },
@@ -3197,6 +3197,14 @@
   "gform:1FAIpQLSdN4V48Uu7FZbzPlMogxyxXrI4RCx31qIGQZ5ve9L1_ZxNAsw": {
    "result": "대기",
    "announcedAt": "2026-12-22"
+  },
+  "gform:1FAIpQLSd5bnupzjobwPQMT0TWfHjxtaheiVoQEgcm7YK_6y_IqBwUmw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/post/UgkxKaxlvf12v4q3aYl11FW4mLolp0MG0yMf": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -19131,6 +19139,23 @@
    "appliedAt": "2026-12-18",
    "result": "대기",
    "announcedAt": "2026-12-22",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "부산영어방송 Be-FM 연말 3대 이벤트 1탄 \"내가 꿈꾸던 Christmas\" 댓글 이벤트",
+   "prize": "피자 10판 또는 치킨 10마리 (20명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/post/UgkxKaxlvf12v4q3aYl11FW4mLolp0MG0yMf",
+   "keys": [
+    "gform:1FAIpQLSd5bnupzjobwPQMT0TWfHjxtaheiVoQEgcm7YK_6y_IqBwUmw",
+    "url:youtube.com/post/UgkxKaxlvf12v4q3aYl11FW4mLolp0MG0yMf"
+   ],
+   "note": "부산영어방송 구독(오늘 신규)·게시물 좋아요 기존 · 어릴 적 받고 싶던 선물(게임기)+사연 댓글 @jangbagunirob 0초 전 · 구글폼(이메일 기록·동의·@jangbagunirob·이진호·01058555709) → \"Thanks for submitting your contact info!\"",
+   "no": 937,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "announcedAt": "",
    "deadlineTime": ""
   }
  ]
