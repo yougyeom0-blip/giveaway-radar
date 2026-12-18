@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T10:35:00+09:00",
+ "generatedAt": "2026-12-18T10:40:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 915,
+ "count": 916,
  "summary": {
-  "total": 915,
+  "total": 916,
   "won": 3,
   "lost": 32,
-  "wait": 880,
+  "wait": 881,
   "withAnnounce": 291,
   "announcePassed": 83
  },
@@ -3157,6 +3157,14 @@
   "url:youtube.com/watch?v=kWaQKPh4n00": {
    "result": "대기",
    "announcedAt": "2026-12-21"
+  },
+  "gform:1FAIpQLSckTg4P-j-m53CzVL_O4E5pl30ZHOp3b-mGJ0uLkjnYrqIEAQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:한국건강가정진흥원온라인홍보채널만족도조사2026": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -19022,6 +19030,23 @@
    "result": "대기",
    "announcedAt": "2026-12-21",
    "deadlineTime": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026 한국건강가정진흥원 온라인 홍보 채널 만족도 조사",
+   "prize": "커피 쿠폰 5,000원 (60명)",
+   "deadline": "2026-12-21",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSckTg4P-j-m53CzVL_O4E5pl30ZHOp3b-mGJ0uLkjnYrqIEAQ/viewform",
+   "keys": [
+    "gform:1FAIpQLSckTg4P-j-m53CzVL_O4E5pl30ZHOp3b-mGJ0uLkjnYrqIEAQ",
+    "title:한국건강가정진흥원온라인홍보채널만족도조사2026"
+   ],
+   "note": "무로그인 구글폼 17문항(구독안함·기관/사업 정보 목적·유튜브 선호·보통이다 2·가족정책/가족센터 정보 도움·다양한 이벤트 마련·기억 콘텐츠 3개(가족유형테스트·달이숏폼·이벤트)·달이 처음·사업 모른다·유튜브 경로·남·30~39세·가구 응답안함) + 이진호·010-5855-5709·동의 → \"응답이 기록되었습니다\" · 조사 ~12/21 12:00",
+   "no": 933,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": "12:00"
   }
  ]
 }
