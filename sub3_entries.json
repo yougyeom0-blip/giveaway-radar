@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T09:12:52+09:00",
+  "generatedAt": "2026-12-18T09:41:48+09:00",
   "today": "2026-12-18",
   "source": "서브폰 3 장부",
-  "count": 343,
+  "count": 345,
   "summary": {
-    "total": 343,
+    "total": 345,
     "won": 1,
     "lost": 15,
-    "wait": 327,
-    "withAnnounce": 167,
+    "wait": 329,
+    "withAnnounce": 168,
     "announcePassed": 49
   },
   "byKey": {
@@ -994,6 +994,34 @@
     "naverform:A6zFJ0uUTg3": {
       "result": "대기",
       "announcedAt": "2027-01-08"
+    },
+    "url:youtube.com/post/Ugkxq0X9T-xTOdsouJ1nODQ5DdBs34-RT0gp": {
+      "result": "대기",
+      "announcedAt": "2026-12-28"
+    },
+    "yt:N6aWkJdTTus": {
+      "result": "대기",
+      "announcedAt": "2026-12-28"
+    },
+    "gform:1FAIpQLSeWVtUhsKGLkZlhBoxUdDV2LRrNhkdfFm0vB_92elaKLXIGtw": {
+      "result": "대기",
+      "announcedAt": "2026-12-28"
+    },
+    "url:youtube.com/post/UgkxL18-fERZ5bx3Da6ThCP_iBme-LOLdzcH": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "yt:hHbvzJpoM2E": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gshort:TPYXSkG5xMyVCcvr9": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSd4JUL-GG-4L6B3aa1yy7zN-vXyFhnT0Cx2BZIYCziCfsfq9A": {
+      "result": "대기",
+      "announcedAt": ""
     }
   },
   "entries": [
@@ -6767,6 +6795,43 @@
       "note": "네이버폼 응답 URL이 로그인 벽 없이 열려 제출 완료('답변이 제출되었습니다' 확인). 퀴즈 정답 ①(2025년 1Q 미국메디컬AI ETF / 2026년 1Q 코스닥150채권혼합50액티브 ETF) — 머니투데이 2026 대한민국 펀드대상 보도에서 2026 수상작 확인",
       "keys": [
         "naverform:A6zFJ0uUTg3"
+      ]
+    },
+    {
+      "no": 345,
+      "appliedAt": "2026-12-18",
+      "platform": "구글폼",
+      "title": "뉴스, 왜? 2화 영상 시청하고 상품권 받자 이벤트",
+      "prize": "상품권 생활용품 모바일 금액권 1만원 (30명)",
+      "deadline": "2026-12-22",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/post/Ugkxq0X9T-xTOdsouJ1nODQ5DdBs34-RT0gp",
+      "result": "대기",
+      "announcedAt": "2026-12-28",
+      "note": "재정경제부 구독(공동작업자 창 '구독중' 확인)·영상 좋아요(414)·댓글 게시(같은 화면 '0초 전' 내 댓글 노출 확인) 후 구글폼 제출, '응답이 기록되었습니다' 확인. 폼에 구독 인증샷·댓글 캡처 2장 업로드, 닉네임 칸에 유튜브 계정 기재, 개인정보 수집 및 제3자 제공(엣지랭크) 동의. 댓글은 영상 주제(서비스산업 생산성·일자리) 언급",
+      "keys": [
+        "url:youtube.com/post/Ugkxq0X9T-xTOdsouJ1nODQ5DdBs34-RT0gp",
+        "yt:N6aWkJdTTus",
+        "gform:1FAIpQLSeWVtUhsKGLkZlhBoxUdDV2LRrNhkdfFm0vB_92elaKLXIGtw"
+      ]
+    },
+    {
+      "no": 346,
+      "appliedAt": "2026-12-18",
+      "platform": "구글폼",
+      "title": "알아두면 좋은 aTMI 한국농수산식품유통공사 영상 퀴즈 이벤트",
+      "prize": "뚜레쥬르 모바일쿠폰 1만원권",
+      "deadline": "2026-12-28",
+      "deadlineTime": "",
+      "url": "https://youtube.com/post/UgkxL18-fERZ5bx3Da6ThCP_iBme-LOLdzcH?si=Okv5FNob1LTClARx",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "한국농수산식품유통공사 유튜브 구독(구독 후 알림 벨 아이콘 확인)·구독 인증샷 업로드, 퀴즈 정답 '농수산물 온라인도매시장' 기재, 개인정보 활용 동의 후 구글폼 제출 — '응답이 기록되었습니다' 확인. 퀴즈 정답은 공식 홍보영상 설명의 '농수산물 온라인 도매시장' 표현과 정부·aT 자료로 확인",
+      "keys": [
+        "url:youtube.com/post/UgkxL18-fERZ5bx3Da6ThCP_iBme-LOLdzcH",
+        "yt:hHbvzJpoM2E",
+        "gshort:TPYXSkG5xMyVCcvr9",
+        "gform:1FAIpQLSd4JUL-GG-4L6B3aa1yy7zN-vXyFhnT0Cx2BZIYCziCfsfq9A"
       ]
     }
   ]
