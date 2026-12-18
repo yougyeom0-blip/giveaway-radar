@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-18T15:55:00+09:00",
- "today": "2026-12-18",
+ "generatedAt": "2026-12-19T08:05:20+09:00",
+ "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
@@ -10,10 +10,282 @@
   "won": 3,
   "lost": 39,
   "wait": 944,
-  "withAnnounce": 324,
-  "announcePassed": 82
+  "withAnnounce": 351,
+  "announcePassed": 119
  },
  "byKey": {
+  "gform:1FAIpQLSe-auhZ5roHjOrG_A_J9X_FqedodLDZXhDEc2j18nu3mJoy6A": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "yt:Ugkxm7d_qeG-CLfydxbVVlQ1yRIHRC_tDnzL": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "yt:lA-b4bF13Po": {
+   "result": "대기",
+   "announcedAt": "2027-01-04"
+  },
+  "url:youtube.com/watch?v=lA-b4bF13Po": {
+   "result": "대기",
+   "announcedAt": "2027-01-04"
+  },
+  "nform:L75qbKVsucZ": {
+   "result": "대기",
+   "announcedAt": "2027-01-04"
+  },
+  "url:naver.me/F3EqfGbN": {
+   "result": "대기",
+   "announcedAt": "2027-01-04"
+  },
+  "yt:YHGJg7iCk4w": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  },
+  "url:youtube.com/watch?v=YHGJg7iCk4w": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  },
+  "yt:LfwLGyNEwEA": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "url:youtube.com/watch?v=LfwLGyNEwEA": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "gform:1FAIpQLSf9TU1oGnwSQOESkeFwgjxgDDgxHbtYMyhuji2ud_c01CXX5Q": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "gshort:UejWHiHtRFqUADQXA": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "yt:61_WtvVSCh8": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "url:youtube.com/watch?v=61_WtvVSCh8": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "yt:47eWhfNTvvQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "url:youtube.com/watch?v=47eWhfNTvvQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "gform:1FAIpQLSej4PmugDNllULx_oALeNTI85x_d6ITr5HI1isL_BZEvHxqpw": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "yt:d4lROrl_Nbc": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "url:youtube.com/watch?v=d4lROrl_Nbc": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "yt:UtPRdlXTzbA": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "url:youtube.com/watch?v=UtPRdlXTzbA": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "yt:1GUpUpyIm-Q": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "url:youtube.com/watch?v=1GUpUpyIm-Q": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "yt:YW8XcjU6kw4": {
+   "result": "대기",
+   "announcedAt": "2026-12-19"
+  },
+  "url:youtube.com/watch?v=YW8XcjU6kw4": {
+   "result": "대기",
+   "announcedAt": "2026-12-19"
+  },
+  "yt:gM_bXu3S22E": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "url:youtube.com/watch?v=gM_bXu3S22E": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "gform:1FAIpQLSdYi3GkTEaJ0Ba2zr2KCCyIyj36DC581tsYMfqlyKXE2hO-0g": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "url:forms.gle/xRFGcsYS2BaRK2238": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "yt:53CqaM15yng": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "url:youtube.com/watch?v=53CqaM15yng": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "yt:kDeWDIPWxkM": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "url:youtube.com/watch?v=kDeWDIPWxkM": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "yt:Oj6g6TPD0qc": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "url:youtube.com/watch?v=Oj6g6TPD0qc": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "yt:itTi7jpfyQo": {
+   "result": "대기",
+   "announcedAt": "2026-12-19"
+  },
+  "url:youtube.com/watch?v=itTi7jpfyQo": {
+   "result": "대기",
+   "announcedAt": "2026-12-19"
+  },
+  "yt:cTSW320ZwYs": {
+   "result": "대기",
+   "announcedAt": "2026-12-20"
+  },
+  "url:youtube.com/watch?v=cTSW320ZwYs": {
+   "result": "대기",
+   "announcedAt": "2026-12-20"
+  },
+  "yt:UL92U_G9zls": {
+   "result": "대기",
+   "announcedAt": "2026-12-20"
+  },
+  "yt:3EuYTnYcsKQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "url:youtube.com/watch?v=3EuYTnYcsKQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "gform:1FAIpQLSe9yAaZiyAwIkmvdiZcQ0W2FLwKDOTqyfUGGvDy6RWqjAcibA": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "yt:k6pQlPorwq8": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "url:youtube.com/watch?v=k6pQlPorwq8": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "gform:1FAIpQLScDa29XgoONtygaGBAv8FpZBa-xDBpuQYcD2yiOibVfqPTq4g": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "yt:Ub71IwMz27M": {
+   "result": "대기",
+   "announcedAt": "2026-12-20"
+  },
+  "url:youtube.com/watch?v=Ub71IwMz27M": {
+   "result": "대기",
+   "announcedAt": "2026-12-20"
+  },
+  "gform:1FAIpQLSd5-hTN4jQeTL40Qbpd5nfUrevHiA-qaCG1wkcHd-5x-CW5CQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-20"
+  },
+  "yt:WI_Ieknmqo8": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "url:youtube.com/watch?v=WI_Ieknmqo8": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "gform:1FAIpQLScIgTjq2LYefzhUNvgvVkrCElIBbvfAsiZ9OKNhuAHRZbo-eA": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "gform:1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw": {
+   "result": "대기",
+   "announcedAt": "2027-01-15"
+  },
+  "yt:8HUW-UJZE7o": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "url:youtube.com/watch?v=8HUW-UJZE7o": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "gform:1FAIpQLSdYVM3_iWoO1s1st3EEoorM5pZybYs2169z_g0Grg_iYi5XZg": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "yt:2JiIO1h2nis": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "url:youtube.com/watch?v=2JiIO1h2nis": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "yt:Tx22tUeS80o": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "url:youtube.com/watch?v=Tx22tUeS80o": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "yt:vxmjSGQRQmg": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "url:youtube.com/watch?v=vxmjSGQRQmg": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "yt:oQboTqwNVqg": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "url:youtube.com/watch?v=oQboTqwNVqg": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "gform:1FAIpQLSedGyym5piWKjvBMZgNLEIjzxs-H7K7OMaN35XxjSG2IgHQ6A": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "yt:0oYRsl0b6Qc": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "url:youtube.com/watch?v=0oYRsl0b6Qc": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "gform:1FAIpQLSd1u53ugpPI2wfErKGsVzKOJp8UIFQyeyPCmlj8HE9EKsICRA": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
   "yt:G8M0V7BvHUg": {
    "result": "대기",
    "announcedAt": "2026-12-24"
@@ -3317,321 +3589,552 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
-  },
-  "yt:0oYRsl0b6Qc": {
-   "result": "대기",
-   "announcedAt": "2026-12-24"
-  },
-  "url:youtube.com/watch?v=0oYRsl0b6Qc": {
-   "result": "대기",
-   "announcedAt": "2026-12-24"
-  },
-  "gform:1FAIpQLSd1u53ugpPI2wfErKGsVzKOJp8UIFQyeyPCmlj8HE9EKsICRA": {
-   "result": "대기",
-   "announcedAt": "2026-12-24"
-  },
-  "yt:oQboTqwNVqg": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "url:youtube.com/watch?v=oQboTqwNVqg": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "gform:1FAIpQLSedGyym5piWKjvBMZgNLEIjzxs-H7K7OMaN35XxjSG2IgHQ6A": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "yt:vxmjSGQRQmg": {
-   "result": "대기",
-   "announcedAt": "2026-12-31"
-  },
-  "url:youtube.com/watch?v=vxmjSGQRQmg": {
-   "result": "대기",
-   "announcedAt": "2026-12-31"
-  },
-  "yt:Tx22tUeS80o": {
-   "result": "대기",
-   "announcedAt": "2026-12-28"
-  },
-  "url:youtube.com/watch?v=Tx22tUeS80o": {
-   "result": "대기",
-   "announcedAt": "2026-12-28"
-  },
-  "yt:2JiIO1h2nis": {
-   "result": "대기",
-   "announcedAt": "2026-12-24"
-  },
-  "url:youtube.com/watch?v=2JiIO1h2nis": {
-   "result": "대기",
-   "announcedAt": "2026-12-24"
-  },
-  "yt:8HUW-UJZE7o": {
-   "result": "대기",
-   "announcedAt": "2026-12-30"
-  },
-  "url:youtube.com/watch?v=8HUW-UJZE7o": {
-   "result": "대기",
-   "announcedAt": "2026-12-30"
-  },
-  "gform:1FAIpQLSdYVM3_iWoO1s1st3EEoorM5pZybYs2169z_g0Grg_iYi5XZg": {
-   "result": "대기",
-   "announcedAt": "2026-12-30"
-  },
-  "gform:1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw": {
-   "result": "대기",
-   "announcedAt": "2027-01-15"
-  },
-  "yt:WI_Ieknmqo8": {
-   "result": "대기",
-   "announcedAt": "2026-12-21"
-  },
-  "url:youtube.com/watch?v=WI_Ieknmqo8": {
-   "result": "대기",
-   "announcedAt": "2026-12-21"
-  },
-  "gform:1FAIpQLScIgTjq2LYefzhUNvgvVkrCElIBbvfAsiZ9OKNhuAHRZbo-eA": {
-   "result": "대기",
-   "announcedAt": "2026-12-21"
-  },
-  "yt:Ub71IwMz27M": {
-   "result": "대기",
-   "announcedAt": "2026-12-20"
-  },
-  "url:youtube.com/watch?v=Ub71IwMz27M": {
-   "result": "대기",
-   "announcedAt": "2026-12-20"
-  },
-  "gform:1FAIpQLSd5-hTN4jQeTL40Qbpd5nfUrevHiA-qaCG1wkcHd-5x-CW5CQ": {
-   "result": "대기",
-   "announcedAt": "2026-12-20"
-  },
-  "yt:k6pQlPorwq8": {
-   "result": "대기",
-   "announcedAt": "2026-12-29"
-  },
-  "url:youtube.com/watch?v=k6pQlPorwq8": {
-   "result": "대기",
-   "announcedAt": "2026-12-29"
-  },
-  "gform:1FAIpQLScDa29XgoONtygaGBAv8FpZBa-xDBpuQYcD2yiOibVfqPTq4g": {
-   "result": "대기",
-   "announcedAt": "2026-12-29"
-  },
-  "yt:70hfIJNP4IU": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:youtube.com/watch?v=70hfIJNP4IU": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "yt:nuoLcGSR8bM": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:youtube.com/watch?v=nuoLcGSR8bM": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "yt:3EuYTnYcsKQ": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "url:youtube.com/watch?v=3EuYTnYcsKQ": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "gform:1FAIpQLSe9yAaZiyAwIkmvdiZcQ0W2FLwKDOTqyfUGGvDy6RWqjAcibA": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "yt:h6DeidrNfWA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:youtube.com/watch?v=h6DeidrNfWA": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "yt:cTSW320ZwYs": {
-   "result": "대기",
-   "announcedAt": "2026-12-20"
-  },
-  "url:youtube.com/watch?v=cTSW320ZwYs": {
-   "result": "대기",
-   "announcedAt": "2026-12-20"
-  },
-  "yt:UL92U_G9zls": {
-   "result": "대기",
-   "announcedAt": "2026-12-20"
-  },
-  "yt:itTi7jpfyQo": {
-   "result": "대기",
-   "announcedAt": "2026-12-19"
-  },
-  "url:youtube.com/watch?v=itTi7jpfyQo": {
-   "result": "대기",
-   "announcedAt": "2026-12-19"
-  },
-  "yt:Oj6g6TPD0qc": {
-   "result": "대기",
-   "announcedAt": "2026-12-21"
-  },
-  "url:youtube.com/watch?v=Oj6g6TPD0qc": {
-   "result": "대기",
-   "announcedAt": "2026-12-21"
-  },
-  "yt:kDeWDIPWxkM": {
-   "result": "대기",
-   "announcedAt": "2026-12-28"
-  },
-  "url:youtube.com/watch?v=kDeWDIPWxkM": {
-   "result": "대기",
-   "announcedAt": "2026-12-28"
-  },
-  "yt:53CqaM15yng": {
-   "result": "대기",
-   "announcedAt": "2026-12-21"
-  },
-  "url:youtube.com/watch?v=53CqaM15yng": {
-   "result": "대기",
-   "announcedAt": "2026-12-21"
-  },
-  "yt:gM_bXu3S22E": {
-   "result": "대기",
-   "announcedAt": "2026-12-22"
-  },
-  "url:youtube.com/watch?v=gM_bXu3S22E": {
-   "result": "대기",
-   "announcedAt": "2026-12-22"
-  },
-  "gform:1FAIpQLSdYi3GkTEaJ0Ba2zr2KCCyIyj36DC581tsYMfqlyKXE2hO-0g": {
-   "result": "대기",
-   "announcedAt": "2026-12-22"
-  },
-  "url:forms.gle/xRFGcsYS2BaRK2238": {
-   "result": "대기",
-   "announcedAt": "2026-12-22"
-  },
-  "yt:YW8XcjU6kw4": {
-   "result": "대기",
-   "announcedAt": "2026-12-19"
-  },
-  "url:youtube.com/watch?v=YW8XcjU6kw4": {
-   "result": "대기",
-   "announcedAt": "2026-12-19"
-  },
-  "yt:1GUpUpyIm-Q": {
-   "result": "대기",
-   "announcedAt": "2026-12-24"
-  },
-  "url:youtube.com/watch?v=1GUpUpyIm-Q": {
-   "result": "대기",
-   "announcedAt": "2026-12-24"
-  },
-  "yt:UtPRdlXTzbA": {
-   "result": "대기",
-   "announcedAt": "2026-12-30"
-  },
-  "url:youtube.com/watch?v=UtPRdlXTzbA": {
-   "result": "대기",
-   "announcedAt": "2026-12-30"
-  },
-  "yt:d4lROrl_Nbc": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "url:youtube.com/watch?v=d4lROrl_Nbc": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "yt:47eWhfNTvvQ": {
-   "result": "대기",
-   "announcedAt": "2026-12-29"
-  },
-  "url:youtube.com/watch?v=47eWhfNTvvQ": {
-   "result": "대기",
-   "announcedAt": "2026-12-29"
-  },
-  "gform:1FAIpQLSej4PmugDNllULx_oALeNTI85x_d6ITr5HI1isL_BZEvHxqpw": {
-   "result": "대기",
-   "announcedAt": "2026-12-29"
-  },
-  "yt:61_WtvVSCh8": {
-   "result": "대기",
-   "announcedAt": "2026-12-28"
-  },
-  "url:youtube.com/watch?v=61_WtvVSCh8": {
-   "result": "대기",
-   "announcedAt": "2026-12-28"
-  },
-  "yt:Xgs7p6_E6So": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:youtube.com/watch?v=Xgs7p6_E6So": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gform:1FAIpQLSdDfs8gX2o_p-Waob7mgMSDbPgVuaQppa1JALsnACU152HhPw": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "gshort:j3XwEhc5LQnhiPpK7": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "yt:LfwLGyNEwEA": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "url:youtube.com/watch?v=LfwLGyNEwEA": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "gform:1FAIpQLSf9TU1oGnwSQOESkeFwgjxgDDgxHbtYMyhuji2ud_c01CXX5Q": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "gshort:UejWHiHtRFqUADQXA": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "yt:YHGJg7iCk4w": {
-   "result": "대기",
-   "announcedAt": "2027-01-08"
-  },
-  "url:youtube.com/watch?v=YHGJg7iCk4w": {
-   "result": "대기",
-   "announcedAt": "2027-01-08"
-  },
-  "yt:lA-b4bF13Po": {
-   "result": "대기",
-   "announcedAt": "2027-01-04"
-  },
-  "url:youtube.com/watch?v=lA-b4bF13Po": {
-   "result": "대기",
-   "announcedAt": "2027-01-04"
-  },
-  "nform:L75qbKVsucZ": {
-   "result": "대기",
-   "announcedAt": "2027-01-04"
-  },
-  "url:naver.me/F3EqfGbN": {
-   "result": "대기",
-   "announcedAt": "2027-01-04"
-  },
-  "gform:1FAIpQLSe-auhZ5roHjOrG_A_J9X_FqedodLDZXhDEc2j18nu3mJoy6A": {
-   "result": "대기",
-   "announcedAt": "2026-12-28"
-  },
-  "yt:Ugkxm7d_qeG-CLfydxbVVlQ1yRIHRC_tDnzL": {
-   "result": "대기",
-   "announcedAt": "2026-12-28"
   }
  },
  "entries": [
+  {
+   "platform": "구글폼",
+   "title": "[마라꾸 시즌 2 첫방송 기념 이벤트] 2027 다이어리 첫 장, 나는 무엇으로 채울까? (마이 라이프 꾸미기)",
+   "prize": "루카랩 2027 레코드 아카이브 A6 날짜형 다이어리 (주제별 4명, 총 32명)",
+   "deadline": "2026-12-23",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSe-auhZ5roHjOrG_A_J9X_FqedodLDZXhDEc2j18nu3mJoy6A/viewform",
+   "keys": [
+    "gform:1FAIpQLSe-auhZ5roHjOrG_A_J9X_FqedodLDZXhDEc2j18nu3mJoy6A",
+    "yt:Ugkxm7d_qeG-CLfydxbVVlQ1yRIHRC_tDnzL"
+   ],
+   "announcedAt": "2026-12-28",
+   "note": "마이 라이프 꾸미기 [마라꾸] @mylifeggu 신규 구독 · 구독중 화면 캡처(marakku_sub2-2026-12-18-132124.png) 업로드 · 주제 \"나\" + 이유 한 줄 · 응모자·***-****-****·동의 → \"응모가 완료되었습니다\" · 발표 12/28 개별 연락",
+   "no": 1003,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "둠스데이 보기전 마지막 총정리 ≪어벤져스: 둠스데이≫ 15분 초압축 설명회 (시공사 코믹스 X 무비띵크 댓글 이벤트)",
+   "prize": "마블 원작 코믹스 (닥터둠·시크릿워즈·어벤져스vs엑스맨 각 10명 + 스파이더맨 포스터 20명, 총 50명)",
+   "deadline": "2026-12-31",
+   "url": "https://www.youtube.com/watch?v=lA-b4bF13Po",
+   "keys": [
+    "yt:lA-b4bF13Po",
+    "url:youtube.com/watch?v=lA-b4bF13Po",
+    "nform:L75qbKVsucZ",
+    "url:naver.me/F3EqfGbN"
+   ],
+   "announcedAt": "2027-01-04",
+   "note": "무비띵크_Movie Think 신규 구독·좋아요 10,398→10,399 · 둠스데이 기대감 댓글 @jangbagunirob 0초 전 · 네이버폼 무로그인 열림(응모자·***-****-****·세상의 모든 실화(@jangbagunirob)·시크릿 워즈 코믹스 선택·제3자 제공 동의) → \"답변이 제출되었습니다\" · 발표 1/4 개별",
+   "no": 1002,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "구독만 눌러도 50명에게 쏩니다 🎁 숙취해소의 정석 구독 행운상 (1.6 마감)",
+   "prize": "화깨수 1박스(10포) 20명 + 스타벅스 아메리카노 Tall 30명 (총 50명)",
+   "deadline": "2027-01-06",
+   "url": "https://www.youtube.com/watch?v=YHGJg7iCk4w",
+   "keys": [
+    "yt:YHGJg7iCk4w",
+    "url:youtube.com/watch?v=YHGJg7iCk4w"
+   ],
+   "announcedAt": "2027-01-08",
+   "note": "숙취해소의 정석 신규 구독(맞춤설정 알림)·좋아요 72→73 · 조건대로 \"구독 완료!\"+응원 댓글 @jangbagunirob 0초 전 · 폼 없음(당첨 후 구글폼 별도 안내) · 발표 2027-01-08 고정댓글·커뮤니티",
+   "no": 1001,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[아누아 X 개과천선 서인영] 구독자 선물 EVENT (아빠랑 럭셔리 청담동에 쇼핑갔다가 대판 싸우고 절교한 서인영 부녀)",
+   "prize": "아누아 글로우밤 포에버 10 (인영 PICK 컬러) (총 10명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=LfwLGyNEwEA",
+   "keys": [
+    "yt:LfwLGyNEwEA",
+    "url:youtube.com/watch?v=LfwLGyNEwEA",
+    "gform:1FAIpQLSf9TU1oGnwSQOESkeFwgjxgDDgxHbtYMyhuji2ud_c01CXX5Q",
+    "gshort:UejWHiHtRFqUADQXA"
+   ],
+   "announcedAt": "2026-12-23",
+   "note": "개과천선 서인영 기구독·좋아요 19,191→19,192 · 아빠랑 쇼핑 편 감상+아누아 립밤 언급 댓글 @jangbagunirob 0초 전 · 댓글 캡처(anuah_comment-2026-12-18-131531.png) 업로드 · 구글폼(응모자·***-****-****·52779 주소·동의) → \"응답이 기록되었습니다\" · 발표 12/23",
+   "no": 1000,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[제스파 X 개과천선 서인영] 구독자 선물 이벤트 (정말 죄송합니다.. 서인영 사죄방송)",
+   "prize": "제스파 에어슈 1개 (총 10명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=Xgs7p6_E6So",
+   "keys": [
+    "yt:Xgs7p6_E6So",
+    "url:youtube.com/watch?v=Xgs7p6_E6So",
+    "gform:1FAIpQLSdDfs8gX2o_p-Waob7mgMSDbPgVuaQppa1JALsnACU152HhPw",
+    "gshort:j3XwEhc5LQnhiPpK7"
+   ],
+   "announcedAt": "",
+   "note": "개과천선 서인영 신규 구독·좋아요 21,606→21,607 · 100만 축하·사죄방송 소감 댓글 @jangbagunirob 0초 전 · 구글폼(응모자·***-****-****·주소·@jangbagunirob·동의) → \"응답이 기록되었습니다\" · 당첨 개별 연락 · 폼 내 기한 12/15 표기는 옛 문구, 영상 설명 기한 12/22",
+   "no": 999,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[이명화X성남] 판교가 애아이만 사는(?)데가 아니었다고? (이벤트 있따) — 명화씨 IT사전 판판히 놀자",
+   "prize": "커피쿠폰 (재미있는 풀이 30명)",
+   "deadline": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=61_WtvVSCh8",
+   "keys": [
+    "yt:61_WtvVSCh8",
+    "url:youtube.com/watch?v=61_WtvVSCh8"
+   ],
+   "announcedAt": "2026-12-28",
+   "note": "성남TV 신규 구독·좋아요 550→551 · 판교 IT용어 [빅데이터]를 이명화 말투로 풀이한 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 12/28 성남TV 게시물 탭(구독 공개 상태 조건)",
+   "no": 998,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "경력 없음, 귀여움 만렙! 산타견 공개채용 \"메리 취업마스\" 크리스마스의 강아지들 (페페로니펫)",
+   "prize": "메가MGC 모바일 상품권 5,000원권 (총 50명)",
+   "deadline": "2026-12-25",
+   "url": "https://www.youtube.com/watch?v=47eWhfNTvvQ",
+   "keys": [
+    "yt:47eWhfNTvvQ",
+    "url:youtube.com/watch?v=47eWhfNTvvQ",
+    "gform:1FAIpQLSej4PmugDNllULx_oALeNTI85x_d6ITr5HI1isL_BZEvHxqpw"
+   ],
+   "announcedAt": "2026-12-29",
+   "note": "PEPERONIㅣ페페로니 신규 구독·좋아요 · 조건대로 강아지 이름(망구)+응원 댓글 @jangbagunirob 0초 전 · 구글폼(유튜브 @jangbagunirob·***-****-****·동의) → \"응답이 기록되었습니다\" · 발표 12/29 게시판",
+   "no": 997,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[구독자 이벤트🎁] LPGA 메이저 챔피언에게 골프 내기를 제안하면 생기는 일ㅋㅋ (나연이즈백 X 디액시엄)",
+   "prize": "생활보호 PPF 또는 윈드쉴드 PPF 무료 시공 1명 (40~50만원 상당)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=d4lROrl_Nbc",
+   "keys": [
+    "yt:d4lROrl_Nbc",
+    "url:youtube.com/watch?v=d4lROrl_Nbc"
+   ],
+   "announcedAt": "2026-12-23",
+   "note": "나연이즈백 기구독·좋아요 255→256 · 조건대로 차종(아반떼)+원하는 시공(생활보호 PPF 앞범퍼·보닛)+신청 이유 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 12/23 고정댓글·답글",
+   "no": 996,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[구독자 이벤트🎁] LPGA 우승자 3명이 스크린골프를 치면 몇 타나 칠까?ㅋㅋ｜최운정, 이미향",
+   "prize": "최나연·최운정·이미향 친필 사인 모자 (총 5명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=UtPRdlXTzbA",
+   "keys": [
+    "yt:UtPRdlXTzbA",
+    "url:youtube.com/watch?v=UtPRdlXTzbA"
+   ],
+   "announcedAt": "2026-12-30",
+   "note": "나연이즈백 LPGA Na Yeon Choi 신규 구독·좋아요 980→981 · 응원 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 12/30 고정댓글",
+   "no": 995,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[ENG&INDO SUB] 한국 초등교사가 소디엑(XODIAC) 앨범 10장을 쏩니다 | 구독자 무료 나눔",
+   "prize": "소디엑(XODIAC) 4번째 싱글 앨범 《Alibi》 (총 10명, 전 세계 무료배송)",
+   "deadline": "2026-12-24",
+   "url": "https://www.youtube.com/watch?v=1GUpUpyIm-Q",
+   "keys": [
+    "yt:1GUpUpyIm-Q",
+    "url:youtube.com/watch?v=1GUpUpyIm-Q"
+   ],
+   "announcedAt": "2026-12-24",
+   "note": "츄츄서방님 기구독(맞춤설정 알림)·좋아요 103→104 · 응원 댓글(인도네시아 활동 응원·리오 최애) @jangbagunirob 0초 전 · 폼 없음 · 발표 12/24 크리스마스이브",
+   "no": 994,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[🎁구독자이벤트🎁] 독거미 키보드세트 모두 쏩니다! (AULA AC110)",
+   "prize": "AULA AC110 키보드+마우스 세트 블랙 1명·화이트 1명 (총 2명)",
+   "deadline": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=YW8XcjU6kw4",
+   "keys": [
+    "yt:YW8XcjU6kw4",
+    "url:youtube.com/watch?v=YW8XcjU6kw4"
+   ],
+   "announcedAt": "2026-12-19",
+   "note": "키덕일상 기구독(맞춤설정 알림)·좋아요 1,085→1,086 · 조건대로 댓글 맨 앞 [블랙줘] + 원하는 색상·타건 소감 댓글 @jangbagunirob 0초 전 · 공개 구독·좋아요 완료 · 폼 없음 · 발표 12/19",
+   "no": 993,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "예원로그 X 잇더핏 애사비 마켓 댓글 이벤트 (독거 청년 일상 브이로그 261214)",
+   "prize": "잇더핏 애사비 14T (맛 랜덤) (총 추첨)",
+   "deadline": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=gM_bXu3S22E",
+   "keys": [
+    "yt:gM_bXu3S22E",
+    "url:youtube.com/watch?v=gM_bXu3S22E",
+    "gform:1FAIpQLSdYi3GkTEaJ0Ba2zr2KCCyIyj36DC581tsYMfqlyKXE2hO-0g",
+    "url:forms.gle/xRFGcsYS2BaRK2238"
+   ],
+   "announcedAt": "2026-12-22",
+   "note": "예원로그 yewonlog 신규 구독·좋아요 · 예원로그에게 하고 싶은 말 댓글 @jangbagunirob 0초 전 · 구글폼(유튜브 @jangbagunirob·댓글·응모자·***-****-****·52779 주소·동의) → \"응답이 기록되었습니다\" · 발표 12/22",
+   "no": 992,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "🎉이벤트🎉 NEO NORMAL 게이밍부터 AI까지, PC 케이스의 새로운 기준 다크플래쉬 DK2000 MESH",
+   "prize": "darkFlash DK2000 MESH PC 케이스 (총 2명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=53CqaM15yng",
+   "keys": [
+    "yt:53CqaM15yng",
+    "url:youtube.com/watch?v=53CqaM15yng"
+   ],
+   "announcedAt": "2026-12-21",
+   "note": "darkFlash_KR 신규 구독·좋아요 · 고정댓글 조건(구독+응원 댓글) · 전면 풀메쉬·무광 블랙 디자인 소감 댓글 @jangbagunirob 0초 전 · 폼 없음(당첨 후 사은품 발송용 네이버폼 별도 안내) · 발표 12/21 유튜브 게시물",
+   "no": 991,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[굿즈 이벤트🎁] 2026 겨레말 소식통 (겨레말큰사전남북공동편찬사업회)",
+   "prize": "겨레말 키캡 선물세트 7명 + 겨레말 선물세트 10명 (총 17명)",
+   "deadline": "2026-12-27",
+   "url": "https://www.youtube.com/watch?v=kDeWDIPWxkM",
+   "keys": [
+    "yt:kDeWDIPWxkM",
+    "url:youtube.com/watch?v=kDeWDIPWxkM"
+   ],
+   "announcedAt": "2026-12-28",
+   "note": "겨레말큰사전남북공동편찬사업회 신규 구독(벨)·좋아요 250→251 · 가장 기억에 남는 소식(《겨레말작은사전》 전자책)+시청 소감 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 12/28 커뮤니티",
+   "no": 990,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[Muk-log] 리센느 PULSE 앨범 크리스마스 나눔 이벤트 (먹테이블)",
+   "prize": "리센느 PULSE 스탠다드 앨범 + 포토카드 3종 세트 (총 5세트)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=Oj6g6TPD0qc",
+   "keys": [
+    "yt:Oj6g6TPD0qc",
+    "url:youtube.com/watch?v=Oj6g6TPD0qc"
+   ],
+   "announcedAt": "2026-12-21",
+   "note": "먹테이블 신규 구독·좋아요 72→73 · 조건대로 댓글 맨 앞 [원이] + 크리스마스 응원 메시지 1초 전(1인 1댓글) · CU 반값택배 수령 가능 · 폼 없음 · 발표 12/21 18:00 고정댓글",
+   "no": 989,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "\"ADHD다! 공부 시키고 싶다!\" 소아정신과 전문의 훈육법 책 나눔 (교집합 스튜디오)",
+   "prize": "도서 『ADHD 어린이를 위한 일상생활 도감』 (10명)",
+   "deadline": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=itTi7jpfyQo",
+   "keys": [
+    "yt:itTi7jpfyQo",
+    "url:youtube.com/watch?v=itTi7jpfyQo"
+   ],
+   "announcedAt": "2026-12-19",
+   "note": "교집합 스튜디오 신규 구독 + 알림 전체 설정 · 좋아요 362→363 · 정답 \"칭찬\" 포함 감상 댓글 0초 전 · 폼 없음 · 발표 12/19 게시물",
+   "no": 988,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[추성웅] 가성비 끝판왕 레제 피규어 2종 리뷰 무료나눔 (본편)",
+   "prize": "체인소맨 레제 피규어 (카페 레제) 1명",
+   "deadline": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=cTSW320ZwYs",
+   "keys": [
+    "yt:cTSW320ZwYs",
+    "url:youtube.com/watch?v=cTSW320ZwYs",
+    "yt:UL92U_G9zls"
+   ],
+   "announcedAt": "2026-12-20",
+   "note": "추성웅 구독 · 좋아요 222→223 · 고정댓글 지정 문구 \"2번 가질래요\" 정확히 입력(1인 1개) · 발표 12/20 밤 대댓글 · 쇼츠 UL92U_G9zls 고정댓글 안내로 본편에서 참여",
+   "no": 987,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[🎁댓글이벤트] 서해리 vs 유다인 눈호강 골프 [핸디단속반] 아름다운cc",
+   "prize": "신세계 상품권 5만원권 2명 (이벤트1) 외",
+   "deadline": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=h6DeidrNfWA",
+   "keys": [
+    "yt:h6DeidrNfWA",
+    "url:youtube.com/watch?v=h6DeidrNfWA"
+   ],
+   "announcedAt": "",
+   "note": "핸디단속반+릴수튜디오+골프천재오세인 구독(공동작업 다이얼로그에서 개별 구독) · 좋아요 555→556 · 응원 댓글 @jangbagunirob 0초 전 · 폼 없음 · ※하이프 버튼이 노출되지 않아 하이프 미실행 · 12/18 라이브 추첨",
+   "no": 986,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[스쿨로그인 EP.4] 인천디자인고 패션디자인과 퀴즈 댓글 이벤트 (인천광역시교육청)",
+   "prize": "GS25 모바일 상품권 5,000원 (총 20명)",
+   "deadline": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=3EuYTnYcsKQ",
+   "keys": [
+    "yt:3EuYTnYcsKQ",
+    "url:youtube.com/watch?v=3EuYTnYcsKQ",
+    "gform:1FAIpQLSe9yAaZiyAwIkmvdiZcQ0W2FLwKDOTqyfUGGvDy6RWqjAcibA"
+   ],
+   "announcedAt": "2026-12-23",
+   "note": "인천광역시교육청 신규 구독(벨)·좋아요 447→448 · 정답 \"파우치\" 포함 감상 댓글 @jangbagunirob 0초 전 · 구독 인증(종 아이콘)·댓글 캡처 2장 업로드 · 이름 응모자·(전화번호)·동의 → \"기록되었습니다\" · 발표 12/23",
+   "no": 985,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[나눔 이벤트] 대한민국에서 호신용품을 만든다는 것 (랫택 RATTAC × 호넷디펜스)",
+   "prize": "슈아파이어 사이드킥 10개 + 호넷디펜스 스타일렛 비즈니스 1개",
+   "deadline": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=nuoLcGSR8bM",
+   "keys": [
+    "yt:nuoLcGSR8bM",
+    "url:youtube.com/watch?v=nuoLcGSR8bM"
+   ],
+   "announcedAt": "",
+   "note": "랫택 RATTAC·EDC LIFE 구독 · 좋아요 851 · 고정댓글 조건대로 받고 싶은 제품(스타일렛 비즈니스)+소감 댓글 @jangbagunirob 0초 전 · 폼 없음 · 기간 ~12/18",
+   "no": 984,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[오들리즈 Oddlys] 포켓몬 카드탐방기 2부 구독자 이벤트 (홍대 카드샵)",
+   "prize": "2023 할로윈 팬텀 한정판 카드 1명 + 포켓몬 30주년 카드 박스 1명 (총 2명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=70hfIJNP4IU",
+   "keys": [
+    "yt:70hfIJNP4IU",
+    "url:youtube.com/watch?v=70hfIJNP4IU"
+   ],
+   "announcedAt": "",
+   "note": "공동작업자 다이얼로그에서 오들리즈 Oddlys·뽀뇸 - 포켓몬 각각 신규 구독 · 좋아요 129→130 · 홍대 카드샵 3곳·이로치 지라치 슬랩·룰렛 소감 댓글 @jangbagunirob 0초 전 · 폼 없음 · 기간 ~12/20",
+   "no": 983,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[충주씨] 김선태 다음 최지호 다음 박미현(feat. 전완근 주무관) 구독자 이벤트",
+   "prize": "[충주축산농협] 한돈 구이용 세트 1kg (총 4명)",
+   "deadline": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=k6pQlPorwq8",
+   "keys": [
+    "yt:k6pQlPorwq8",
+    "url:youtube.com/watch?v=k6pQlPorwq8",
+    "gform:1FAIpQLScDa29XgoONtygaGBAv8FpZBa-xDBpuQYcD2yiOibVfqPTq4g"
+   ],
+   "announcedAt": "2026-12-29",
+   "note": "충주씨(충TV) 신규 구독 · 좋아요 1,058→1,059 · C20 LITE 촬영 비하인드·전완근 소감 댓글 @jangbagunirob 0초 전 · 폼: 개인정보 동의 예·핸들 @jangbagunirob·응모자·(전화번호)·52779 주소·한마디 → \"충주씨 응원해주셔서 감사합니다\" · 발표 12/29 고정댓글·더보기",
+   "no": 982,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[오홍] 구독자 이벤트 Thinkway TAUCHE.F V3 CP 키보드 증정",
+   "prize": "씽크웨이 TAUCHE.F V3 CP (콘페이토/베어축) 키보드 (1명, 착불)",
+   "deadline": "2026-12-19",
+   "url": "https://www.youtube.com/watch?v=Ub71IwMz27M",
+   "keys": [
+    "yt:Ub71IwMz27M",
+    "url:youtube.com/watch?v=Ub71IwMz27M",
+    "gform:1FAIpQLSd5-hTN4jQeTL40Qbpd5nfUrevHiA-qaCG1wkcHd-5x-CW5CQ"
+   ],
+   "announcedAt": "2026-12-20",
+   "note": "오홍의 책상 신규 구독 · 좋아요 · 패브릭 상판·CP 배열 소감 댓글 @jangbagunirob 0초 전 · 폼: (이메일)·닉네임 [비공개] 모든 실화·핸들 @jangbagunirob·옵션 콘페이토/베어축·이모지 🍀 → \"응답이 기록되었습니다\" · 당첨 공지 12/20 커뮤니티 · 착불 발송 동의",
+   "no": 981,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[채리어 Chaerrier] 10만 구독자 달성 기념 Q&A 댓글 이벤트 (밤켈 캐리어)",
+   "prize": "밤켈 캐리어 2명 + 밤켈 백팩 2명 (총 4명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=WI_Ieknmqo8",
+   "keys": [
+    "yt:WI_Ieknmqo8",
+    "url:youtube.com/watch?v=WI_Ieknmqo8",
+    "gform:1FAIpQLScIgTjq2LYefzhUNvgvVkrCElIBbvfAsiZ9OKNhuAHRZbo-eA"
+   ],
+   "announcedAt": "2026-12-21",
+   "note": "채리어 신규 구독 · 좋아요 658→659 · \"밤켈 캐리어\" 키워드 포함 10만 축하·연말 여행 계획 댓글 @jangbagunirob 0초 전 · 폼: 채널 닉네임 [비공개] 모든 실화(@jangbagunirob)·(인스타 선택란 \"-\")·응모자·(전화번호)·52779 주소·동의 → \"응답이 기록되었습니다\" · 발표 12/21 커뮤니티 및 개별 안내",
+   "no": 980,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "<녹녹, 자연을 두드리다> 사보 만족도 평가 (한국수목원정원관리원)",
+   "prize": "투썸플레이스 아메리카노 기프티콘 (20명)",
+   "deadline": "2027-01-08",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw/viewform",
+   "keys": [
+    "gform:1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw"
+   ],
+   "announcedAt": "2027-01-15",
+   "note": "무로그인 6페이지 · 연락처 (전화번호) · 남성·30대·경상권·기관 처음 들어봄 · 알게된 경로 SNS·매체 웹진 · 만족도 4/4/4/5/4 · 콘텐츠별 만족도 4/4/4/4/4 · 읽는 이유 식물정보+사진·디자인 · 희망 콘텐츠 여행정보+이벤트 · 주관식 3문항(계절감 있는 사진·모바일 목차 개선·지역 정원·야생화 산책) → \"응답이 기록되었습니다\" · 선정 2027-01-15 개별 연락",
+   "no": 979,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "제로서울 x 나의 쓰레기 아저씨 EP.170 영상 댓글 이벤트",
+   "prize": "배달의민족 다회용기 전용 쿠폰 1만원권 (50명)",
+   "deadline": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=8HUW-UJZE7o",
+   "keys": [
+    "yt:8HUW-UJZE7o",
+    "url:youtube.com/watch?v=8HUW-UJZE7o",
+    "gform:1FAIpQLSdYVM3_iWoO1s1st3EEoorM5pZybYs2169z_g0Grg_iYi5XZg"
+   ],
+   "announcedAt": "2026-12-30",
+   "note": "나의 쓰레기 아저씨 신규 구독 · 좋아요 1,295→1,296 · 시청 소감 댓글 @jangbagunirob 0초 전(1차 댓글은 숫자·QR 때문에 스팸 필터로 목록에서 사라져 숫자 뺀 문장으로 재게시, 최신순 목록 0초 전 확인) · 폼 3페이지(만14세·개인정보 동의) · 인증샷(jero_seoul_comment.png) 업로드 · @jangbagunirob·응모자·(전화번호) → \"응답이 기록되었습니다\" · 발표 12/30 고정댓글, 경품 2027-01-01 발송",
+   "no": 978,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "2026 소상공인해결사 EP.02 커피맘스 댓글 이벤트 (소상한TV)",
+   "prize": "커피맘스 원두커피 (5명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=2JiIO1h2nis",
+   "keys": [
+    "yt:2JiIO1h2nis",
+    "url:youtube.com/watch?v=2JiIO1h2nis"
+   ],
+   "announcedAt": "2026-12-24",
+   "note": "소상한TV 신규 구독 · 좋아요 199→200 · 커피맘스 편 인상 깊었던 내용·응원 댓글 @jangbagunirob 0초 전 · 폼 없음 · 고정댓글 기준 기간 12/15~12/22, 발표 12/24 소상한TV 커뮤니티",
+   "no": 977,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "교보문고 [도서증정] 김재경 작가와 뜨개질·독서 리드윗미 티저 기대평 이벤트 (오늘부터 1권)",
+   "prize": "김재경 작가 친필 사인본 『뜨개질하는 할머니가 되고 싶어』 (추첨)",
+   "deadline": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=Tx22tUeS80o",
+   "keys": [
+    "yt:Tx22tUeS80o",
+    "url:youtube.com/watch?v=Tx22tUeS80o"
+   ],
+   "announcedAt": "2026-12-28",
+   "note": "교보문고 구독 기존(맞춤설정 알림) · 좋아요 179 유지 · \"오늘부터 1권\" 기대 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 12/28 교보문고 유튜브 커뮤니티 · 12/22 본편 공개",
+   "no": 976,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[페인트잇수다] 2027 팬톤 올해의 컬러 아쿠아 스플래시 댓글 이벤트",
+   "prize": "배스킨라빈스 파인트 아이스크림 (10명)",
+   "deadline": "2026-12-29",
+   "url": "https://www.youtube.com/watch?v=vxmjSGQRQmg",
+   "keys": [
+    "yt:vxmjSGQRQmg",
+    "url:youtube.com/watch?v=vxmjSGQRQmg"
+   ],
+   "announcedAt": "2026-12-31",
+   "note": "페인트잇수다 구독 기존(맞춤설정 알림) · 좋아요 234 유지 · \"아쿠아 스플래시\" 소감 댓글(진주 남강 물안개·새벽빛) @jangbagunirob 0초 전 · 폼 없음 · 발표 12/31 댓글 공지",
+   "no": 975,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[서대문구] 2027 서대문구 홍보대사 라인업 댓글 이벤트 (두 번째 홍보대사 맞히기)",
+   "prize": "애플워치 시리즈12 1명 · 올리브영 상품권 30명 · 투썸 아메리카노 20명 (총 51명)",
+   "deadline": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=oQboTqwNVqg",
+   "keys": [
+    "yt:oQboTqwNVqg",
+    "url:youtube.com/watch?v=oQboTqwNVqg",
+    "gform:1FAIpQLSedGyym5piWKjvBMZgNLEIjzxs-H7K7OMaN35XxjSG2IgHQ6A"
+   ],
+   "announcedAt": "2026-12-23",
+   "note": "서대문구청 신규 구독(벨)·좋아요 1,052→1,053 · 정답 \"전소미\" 포함 댓글 @jangbagunirob 0초 전 · 구독 인증 캡처(서대문구청 @SEODAEMUN-GU 구독중 화면) 업로드 · 폼: 정답 1.전소미·응모자·(전화번호)·동의 → \"응답이 기록되었습니다\" · 발표 12/23, 발송 12/24",
+   "no": 974,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[한국투자증권] 워런 버핏 추모기획전 퀴즈 이벤트 (오마하의 현인)",
+   "prize": "도서 《위대한 기업에 투자하라》 (필립 피셔 저) (200명)",
+   "deadline": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=0oYRsl0b6Qc",
+   "keys": [
+    "yt:0oYRsl0b6Qc",
+    "url:youtube.com/watch?v=0oYRsl0b6Qc",
+    "gform:1FAIpQLSd1u53ugpPI2wfErKGsVzKOJp8UIFQyeyPCmlj8HE9EKsICRA"
+   ],
+   "announcedAt": "2026-12-24",
+   "note": "한국투자증권 신규 구독(벨) · 좋아요 112→113 · 정답 \"① 코카콜라\" 포함 감상 댓글 @jangbagunirob 0초 전 · 구독 인증 스크린샷(한국투자증권 @bankiszon 구독중 화면) 업로드 · 폼: 유튜브 핸들 @jangbagunirob·연락처 (전화번호)·동의 → \"응답이 기록되었습니다\" · 당첨 발표 12/24 개별 안내·커뮤니티",
+   "no": 973,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
   {
    "platform": "유튜브",
    "title": "오잡유 (이벤트) 오목장 14화 - 오잡유 3행시 이벤트 (천냥 백화점)",
@@ -20186,549 +20689,6 @@
     "naverform:JjrD6W0OeUR",
     "title:로봇랜드3백만번째고객감사"
    ]
-  },
-  {
-   "platform": "유튜브+구글폼",
-   "title": "[한국투자증권] 워런 버핏 추모기획전 퀴즈 이벤트 (오마하의 현인)",
-   "prize": "도서 《위대한 기업에 투자하라》 (필립 피셔 저) (200명)",
-   "deadline": "2026-12-18",
-   "url": "https://www.youtube.com/watch?v=0oYRsl0b6Qc",
-   "keys": [
-    "yt:0oYRsl0b6Qc",
-    "url:youtube.com/watch?v=0oYRsl0b6Qc",
-    "gform:1FAIpQLSd1u53ugpPI2wfErKGsVzKOJp8UIFQyeyPCmlj8HE9EKsICRA"
-   ],
-   "announcedAt": "2026-12-24",
-   "note": "한국투자증권 신규 구독(벨) · 좋아요 112→113 · 정답 \"① 코카콜라\" 포함 감상 댓글 @jangbagunirob 0초 전 · 구독 인증 스크린샷(한국투자증권 @bankiszon 구독중 화면) 업로드 · 폼: 유튜브 핸들 @jangbagunirob·연락처 (전화번호)·동의 → \"응답이 기록되었습니다\" · 당첨 발표 12/24 개별 안내·커뮤니티",
-   "no": 973,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브+구글폼",
-   "title": "[서대문구] 2027 서대문구 홍보대사 라인업 댓글 이벤트 (두 번째 홍보대사 맞히기)",
-   "prize": "애플워치 시리즈12 1명 · 올리브영 상품권 30명 · 투썸 아메리카노 20명 (총 51명)",
-   "deadline": "2026-12-21",
-   "url": "https://www.youtube.com/watch?v=oQboTqwNVqg",
-   "keys": [
-    "yt:oQboTqwNVqg",
-    "url:youtube.com/watch?v=oQboTqwNVqg",
-    "gform:1FAIpQLSedGyym5piWKjvBMZgNLEIjzxs-H7K7OMaN35XxjSG2IgHQ6A"
-   ],
-   "announcedAt": "2026-12-23",
-   "note": "서대문구청 신규 구독(벨)·좋아요 1,052→1,053 · 정답 \"전소미\" 포함 댓글 @jangbagunirob 0초 전 · 구독 인증 캡처(서대문구청 @SEODAEMUN-GU 구독중 화면) 업로드 · 폼: 정답 1.전소미·이진호·(전화번호)·동의 → \"응답이 기록되었습니다\" · 발표 12/23, 발송 12/24",
-   "no": 974,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "[페인트잇수다] 2027 팬톤 올해의 컬러 아쿠아 스플래시 댓글 이벤트",
-   "prize": "배스킨라빈스 파인트 아이스크림 (10명)",
-   "deadline": "2026-12-29",
-   "url": "https://www.youtube.com/watch?v=vxmjSGQRQmg",
-   "keys": [
-    "yt:vxmjSGQRQmg",
-    "url:youtube.com/watch?v=vxmjSGQRQmg"
-   ],
-   "announcedAt": "2026-12-31",
-   "note": "페인트잇수다 구독 기존(맞춤설정 알림) · 좋아요 234 유지 · \"아쿠아 스플래시\" 소감 댓글(진주 남강 물안개·새벽빛) @jangbagunirob 0초 전 · 폼 없음 · 발표 12/31 댓글 공지",
-   "no": 975,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "교보문고 [도서증정] 김재경 작가와 뜨개질·독서 리드윗미 티저 기대평 이벤트 (오늘부터 1권)",
-   "prize": "김재경 작가 친필 사인본 『뜨개질하는 할머니가 되고 싶어』 (추첨)",
-   "deadline": "2026-12-21",
-   "url": "https://www.youtube.com/watch?v=Tx22tUeS80o",
-   "keys": [
-    "yt:Tx22tUeS80o",
-    "url:youtube.com/watch?v=Tx22tUeS80o"
-   ],
-   "announcedAt": "2026-12-28",
-   "note": "교보문고 구독 기존(맞춤설정 알림) · 좋아요 179 유지 · \"오늘부터 1권\" 기대 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 12/28 교보문고 유튜브 커뮤니티 · 12/22 본편 공개",
-   "no": 976,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "2026 소상공인해결사 EP.02 커피맘스 댓글 이벤트 (소상한TV)",
-   "prize": "커피맘스 원두커피 (5명)",
-   "deadline": "2026-12-22",
-   "url": "https://www.youtube.com/watch?v=2JiIO1h2nis",
-   "keys": [
-    "yt:2JiIO1h2nis",
-    "url:youtube.com/watch?v=2JiIO1h2nis"
-   ],
-   "announcedAt": "2026-12-24",
-   "note": "소상한TV 신규 구독 · 좋아요 199→200 · 커피맘스 편 인상 깊었던 내용·응원 댓글 @jangbagunirob 0초 전 · 폼 없음 · 고정댓글 기준 기간 12/15~12/22, 발표 12/24 소상한TV 커뮤니티",
-   "no": 977,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브+구글폼",
-   "title": "제로서울 x 나의 쓰레기 아저씨 EP.170 영상 댓글 이벤트",
-   "prize": "배달의민족 다회용기 전용 쿠폰 1만원권 (50명)",
-   "deadline": "2026-12-23",
-   "url": "https://www.youtube.com/watch?v=8HUW-UJZE7o",
-   "keys": [
-    "yt:8HUW-UJZE7o",
-    "url:youtube.com/watch?v=8HUW-UJZE7o",
-    "gform:1FAIpQLSdYVM3_iWoO1s1st3EEoorM5pZybYs2169z_g0Grg_iYi5XZg"
-   ],
-   "announcedAt": "2026-12-30",
-   "note": "나의 쓰레기 아저씨 신규 구독 · 좋아요 1,295→1,296 · 시청 소감 댓글 @jangbagunirob 0초 전(1차 댓글은 숫자·QR 때문에 스팸 필터로 목록에서 사라져 숫자 뺀 문장으로 재게시, 최신순 목록 0초 전 확인) · 폼 3페이지(만14세·개인정보 동의) · 인증샷(jero_seoul_comment.png) 업로드 · @jangbagunirob·이진호·(전화번호) → \"응답이 기록되었습니다\" · 발표 12/30 고정댓글, 경품 2027-01-01 발송",
-   "no": 978,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "구글폼",
-   "title": "<녹녹, 자연을 두드리다> 사보 만족도 평가 (한국수목원정원관리원)",
-   "prize": "투썸플레이스 아메리카노 기프티콘 (20명)",
-   "deadline": "2027-01-08",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw/viewform",
-   "keys": [
-    "gform:1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw"
-   ],
-   "announcedAt": "2027-01-15",
-   "note": "무로그인 6페이지 · 연락처 (전화번호) · 남성·30대·경상권·기관 처음 들어봄 · 알게된 경로 SNS·매체 웹진 · 만족도 4/4/4/5/4 · 콘텐츠별 만족도 4/4/4/4/4 · 읽는 이유 식물정보+사진·디자인 · 희망 콘텐츠 여행정보+이벤트 · 주관식 3문항(계절감 있는 사진·모바일 목차 개선·지역 정원·야생화 산책) → \"응답이 기록되었습니다\" · 선정 2027-01-15 개별 연락",
-   "no": 979,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브+구글폼",
-   "title": "[채리어 Chaerrier] 10만 구독자 달성 기념 Q&A 댓글 이벤트 (밤켈 캐리어)",
-   "prize": "밤켈 캐리어 2명 + 밤켈 백팩 2명 (총 4명)",
-   "deadline": "2026-12-20",
-   "url": "https://www.youtube.com/watch?v=WI_Ieknmqo8",
-   "keys": [
-    "yt:WI_Ieknmqo8",
-    "url:youtube.com/watch?v=WI_Ieknmqo8",
-    "gform:1FAIpQLScIgTjq2LYefzhUNvgvVkrCElIBbvfAsiZ9OKNhuAHRZbo-eA"
-   ],
-   "announcedAt": "2026-12-21",
-   "note": "채리어 신규 구독 · 좋아요 658→659 · \"밤켈 캐리어\" 키워드 포함 10만 축하·연말 여행 계획 댓글 @jangbagunirob 0초 전 · 폼: 채널 닉네임 세상의 모든 실화(@jangbagunirob)·(인스타 선택란 \"-\")·이진호·(전화번호)·52779 주소·동의 → \"응답이 기록되었습니다\" · 발표 12/21 커뮤니티 및 개별 안내",
-   "no": 980,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브+구글폼",
-   "title": "[오홍] 구독자 이벤트 Thinkway TAUCHE.F V3 CP 키보드 증정",
-   "prize": "씽크웨이 TAUCHE.F V3 CP (콘페이토/베어축) 키보드 (1명, 착불)",
-   "deadline": "2026-12-19",
-   "url": "https://www.youtube.com/watch?v=Ub71IwMz27M",
-   "keys": [
-    "yt:Ub71IwMz27M",
-    "url:youtube.com/watch?v=Ub71IwMz27M",
-    "gform:1FAIpQLSd5-hTN4jQeTL40Qbpd5nfUrevHiA-qaCG1wkcHd-5x-CW5CQ"
-   ],
-   "announcedAt": "2026-12-20",
-   "note": "오홍의 책상 신규 구독 · 좋아요 · 패브릭 상판·CP 배열 소감 댓글 @jangbagunirob 0초 전 · 폼: (이메일)·닉네임 세상의 모든 실화·핸들 @jangbagunirob·옵션 콘페이토/베어축·이모지 🍀 → \"응답이 기록되었습니다\" · 당첨 공지 12/20 커뮤니티 · 착불 발송 동의",
-   "no": 981,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브+구글폼",
-   "title": "[충주씨] 김선태 다음 최지호 다음 박미현(feat. 전완근 주무관) 구독자 이벤트",
-   "prize": "[충주축산농협] 한돈 구이용 세트 1kg (총 4명)",
-   "deadline": "2026-12-28",
-   "url": "https://www.youtube.com/watch?v=k6pQlPorwq8",
-   "keys": [
-    "yt:k6pQlPorwq8",
-    "url:youtube.com/watch?v=k6pQlPorwq8",
-    "gform:1FAIpQLScDa29XgoONtygaGBAv8FpZBa-xDBpuQYcD2yiOibVfqPTq4g"
-   ],
-   "announcedAt": "2026-12-29",
-   "note": "충주씨(충TV) 신규 구독 · 좋아요 1,058→1,059 · C20 LITE 촬영 비하인드·전완근 소감 댓글 @jangbagunirob 0초 전 · 폼: 개인정보 동의 예·핸들 @jangbagunirob·이진호·(전화번호)·52779 주소·한마디 → \"충주씨 응원해주셔서 감사합니다\" · 발표 12/29 고정댓글·더보기",
-   "no": 982,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "[오들리즈 Oddlys] 포켓몬 카드탐방기 2부 구독자 이벤트 (홍대 카드샵)",
-   "prize": "2023 할로윈 팬텀 한정판 카드 1명 + 포켓몬 30주년 카드 박스 1명 (총 2명)",
-   "deadline": "2026-12-20",
-   "url": "https://www.youtube.com/watch?v=70hfIJNP4IU",
-   "keys": [
-    "yt:70hfIJNP4IU",
-    "url:youtube.com/watch?v=70hfIJNP4IU"
-   ],
-   "announcedAt": "",
-   "note": "공동작업자 다이얼로그에서 오들리즈 Oddlys·뽀뇸 - 포켓몬 각각 신규 구독 · 좋아요 129→130 · 홍대 카드샵 3곳·이로치 지라치 슬랩·룰렛 소감 댓글 @jangbagunirob 0초 전 · 폼 없음 · 기간 ~12/20",
-   "no": 983,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "[나눔 이벤트] 대한민국에서 호신용품을 만든다는 것 (랫택 RATTAC × 호넷디펜스)",
-   "prize": "슈아파이어 사이드킥 10개 + 호넷디펜스 스타일렛 비즈니스 1개",
-   "deadline": "2026-12-18",
-   "url": "https://www.youtube.com/watch?v=nuoLcGSR8bM",
-   "keys": [
-    "yt:nuoLcGSR8bM",
-    "url:youtube.com/watch?v=nuoLcGSR8bM"
-   ],
-   "announcedAt": "",
-   "note": "랫택 RATTAC·EDC LIFE 구독 · 좋아요 851 · 고정댓글 조건대로 받고 싶은 제품(스타일렛 비즈니스)+소감 댓글 @jangbagunirob 0초 전 · 폼 없음 · 기간 ~12/18",
-   "no": 984,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브+구글폼",
-   "title": "[스쿨로그인 EP.4] 인천디자인고 패션디자인과 퀴즈 댓글 이벤트 (인천광역시교육청)",
-   "prize": "GS25 모바일 상품권 5,000원 (총 20명)",
-   "deadline": "2026-12-18",
-   "url": "https://www.youtube.com/watch?v=3EuYTnYcsKQ",
-   "keys": [
-    "yt:3EuYTnYcsKQ",
-    "url:youtube.com/watch?v=3EuYTnYcsKQ",
-    "gform:1FAIpQLSe9yAaZiyAwIkmvdiZcQ0W2FLwKDOTqyfUGGvDy6RWqjAcibA"
-   ],
-   "announcedAt": "2026-12-23",
-   "note": "인천광역시교육청 신규 구독(벨)·좋아요 447→448 · 정답 \"파우치\" 포함 감상 댓글 @jangbagunirob 0초 전 · 구독 인증(종 아이콘)·댓글 캡처 2장 업로드 · 이름 이진호·(전화번호)·동의 → \"기록되었습니다\" · 발표 12/23",
-   "no": 985,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "[🎁댓글이벤트] 서해리 vs 유다인 눈호강 골프 [핸디단속반] 아름다운cc",
-   "prize": "신세계 상품권 5만원권 2명 (이벤트1) 외",
-   "deadline": "2026-12-18",
-   "url": "https://www.youtube.com/watch?v=h6DeidrNfWA",
-   "keys": [
-    "yt:h6DeidrNfWA",
-    "url:youtube.com/watch?v=h6DeidrNfWA"
-   ],
-   "announcedAt": "",
-   "note": "핸디단속반+릴수튜디오+골프천재오세인 구독(공동작업 다이얼로그에서 개별 구독) · 좋아요 555→556 · 응원 댓글 @jangbagunirob 0초 전 · 폼 없음 · ※하이프 버튼이 노출되지 않아 하이프 미실행 · 12/18 라이브 추첨",
-   "no": 986,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "[추성웅] 가성비 끝판왕 레제 피규어 2종 리뷰 무료나눔 (본편)",
-   "prize": "체인소맨 레제 피규어 (카페 레제) 1명",
-   "deadline": "2026-12-18",
-   "url": "https://www.youtube.com/watch?v=cTSW320ZwYs",
-   "keys": [
-    "yt:cTSW320ZwYs",
-    "url:youtube.com/watch?v=cTSW320ZwYs",
-    "yt:UL92U_G9zls"
-   ],
-   "announcedAt": "2026-12-20",
-   "note": "추성웅 구독 · 좋아요 222→223 · 고정댓글 지정 문구 \"2번 가질래요\" 정확히 입력(1인 1개) · 발표 12/20 밤 대댓글 · 쇼츠 UL92U_G9zls 고정댓글 안내로 본편에서 참여",
-   "no": 987,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "\"ADHD다! 공부 시키고 싶다!\" 소아정신과 전문의 훈육법 책 나눔 (교집합 스튜디오)",
-   "prize": "도서 『ADHD 어린이를 위한 일상생활 도감』 (10명)",
-   "deadline": "2026-12-18",
-   "url": "https://www.youtube.com/watch?v=itTi7jpfyQo",
-   "keys": [
-    "yt:itTi7jpfyQo",
-    "url:youtube.com/watch?v=itTi7jpfyQo"
-   ],
-   "announcedAt": "2026-12-19",
-   "note": "교집합 스튜디오 신규 구독 + 알림 전체 설정 · 좋아요 362→363 · 정답 \"칭찬\" 포함 감상 댓글 0초 전 · 폼 없음 · 발표 12/19 게시물",
-   "no": 988,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "[Muk-log] 리센느 PULSE 앨범 크리스마스 나눔 이벤트 (먹테이블)",
-   "prize": "리센느 PULSE 스탠다드 앨범 + 포토카드 3종 세트 (총 5세트)",
-   "deadline": "2026-12-20",
-   "url": "https://www.youtube.com/watch?v=Oj6g6TPD0qc",
-   "keys": [
-    "yt:Oj6g6TPD0qc",
-    "url:youtube.com/watch?v=Oj6g6TPD0qc"
-   ],
-   "announcedAt": "2026-12-21",
-   "note": "먹테이블 신규 구독·좋아요 72→73 · 조건대로 댓글 맨 앞 [원이] + 크리스마스 응원 메시지 1초 전(1인 1댓글) · CU 반값택배 수령 가능 · 폼 없음 · 발표 12/21 18:00 고정댓글",
-   "no": 989,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "[굿즈 이벤트🎁] 2026 겨레말 소식통 (겨레말큰사전남북공동편찬사업회)",
-   "prize": "겨레말 키캡 선물세트 7명 + 겨레말 선물세트 10명 (총 17명)",
-   "deadline": "2026-12-27",
-   "url": "https://www.youtube.com/watch?v=kDeWDIPWxkM",
-   "keys": [
-    "yt:kDeWDIPWxkM",
-    "url:youtube.com/watch?v=kDeWDIPWxkM"
-   ],
-   "announcedAt": "2026-12-28",
-   "note": "겨레말큰사전남북공동편찬사업회 신규 구독(벨)·좋아요 250→251 · 가장 기억에 남는 소식(《겨레말작은사전》 전자책)+시청 소감 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 12/28 커뮤니티",
-   "no": 990,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "🎉이벤트🎉 NEO NORMAL 게이밍부터 AI까지, PC 케이스의 새로운 기준 다크플래쉬 DK2000 MESH",
-   "prize": "darkFlash DK2000 MESH PC 케이스 (총 2명)",
-   "deadline": "2026-12-20",
-   "url": "https://www.youtube.com/watch?v=53CqaM15yng",
-   "keys": [
-    "yt:53CqaM15yng",
-    "url:youtube.com/watch?v=53CqaM15yng"
-   ],
-   "announcedAt": "2026-12-21",
-   "note": "darkFlash_KR 신규 구독·좋아요 · 고정댓글 조건(구독+응원 댓글) · 전면 풀메쉬·무광 블랙 디자인 소감 댓글 @jangbagunirob 0초 전 · 폼 없음(당첨 후 사은품 발송용 네이버폼 별도 안내) · 발표 12/21 유튜브 게시물",
-   "no": 991,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브+구글폼",
-   "title": "예원로그 X 잇더핏 애사비 마켓 댓글 이벤트 (독거 청년 일상 브이로그 261214)",
-   "prize": "잇더핏 애사비 14T (맛 랜덤) (총 추첨)",
-   "deadline": "2026-12-18",
-   "url": "https://www.youtube.com/watch?v=gM_bXu3S22E",
-   "keys": [
-    "yt:gM_bXu3S22E",
-    "url:youtube.com/watch?v=gM_bXu3S22E",
-    "gform:1FAIpQLSdYi3GkTEaJ0Ba2zr2KCCyIyj36DC581tsYMfqlyKXE2hO-0g",
-    "url:forms.gle/xRFGcsYS2BaRK2238"
-   ],
-   "announcedAt": "2026-12-22",
-   "note": "예원로그 yewonlog 신규 구독·좋아요 · 예원로그에게 하고 싶은 말 댓글 @jangbagunirob 0초 전 · 구글폼(유튜브 @jangbagunirob·댓글·이진호·010-5855-5709·52779 주소·동의) → \"응답이 기록되었습니다\" · 발표 12/22",
-   "no": 992,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "[🎁구독자이벤트🎁] 독거미 키보드세트 모두 쏩니다! (AULA AC110)",
-   "prize": "AULA AC110 키보드+마우스 세트 블랙 1명·화이트 1명 (총 2명)",
-   "deadline": "2026-12-18",
-   "url": "https://www.youtube.com/watch?v=YW8XcjU6kw4",
-   "keys": [
-    "yt:YW8XcjU6kw4",
-    "url:youtube.com/watch?v=YW8XcjU6kw4"
-   ],
-   "announcedAt": "2026-12-19",
-   "note": "키덕일상 기구독(맞춤설정 알림)·좋아요 1,085→1,086 · 조건대로 댓글 맨 앞 [블랙줘] + 원하는 색상·타건 소감 댓글 @jangbagunirob 0초 전 · 공개 구독·좋아요 완료 · 폼 없음 · 발표 12/19",
-   "no": 993,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "[ENG&INDO SUB] 한국 초등교사가 소디엑(XODIAC) 앨범 10장을 쏩니다 | 구독자 무료 나눔",
-   "prize": "소디엑(XODIAC) 4번째 싱글 앨범 《Alibi》 (총 10명, 전 세계 무료배송)",
-   "deadline": "2026-12-24",
-   "url": "https://www.youtube.com/watch?v=1GUpUpyIm-Q",
-   "keys": [
-    "yt:1GUpUpyIm-Q",
-    "url:youtube.com/watch?v=1GUpUpyIm-Q"
-   ],
-   "announcedAt": "2026-12-24",
-   "note": "츄츄서방님 기구독(맞춤설정 알림)·좋아요 103→104 · 응원 댓글(인도네시아 활동 응원·리오 최애) @jangbagunirob 0초 전 · 폼 없음 · 발표 12/24 크리스마스이브",
-   "no": 994,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "[구독자 이벤트🎁] LPGA 우승자 3명이 스크린골프를 치면 몇 타나 칠까?ㅋㅋ｜최운정, 이미향",
-   "prize": "최나연·최운정·이미향 친필 사인 모자 (총 5명)",
-   "deadline": "2026-12-20",
-   "url": "https://www.youtube.com/watch?v=UtPRdlXTzbA",
-   "keys": [
-    "yt:UtPRdlXTzbA",
-    "url:youtube.com/watch?v=UtPRdlXTzbA"
-   ],
-   "announcedAt": "2026-12-30",
-   "note": "나연이즈백 LPGA Na Yeon Choi 신규 구독·좋아요 980→981 · 응원 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 12/30 고정댓글",
-   "no": 995,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "[구독자 이벤트🎁] LPGA 메이저 챔피언에게 골프 내기를 제안하면 생기는 일ㅋㅋ (나연이즈백 X 디액시엄)",
-   "prize": "생활보호 PPF 또는 윈드쉴드 PPF 무료 시공 1명 (40~50만원 상당)",
-   "deadline": "2026-12-20",
-   "url": "https://www.youtube.com/watch?v=d4lROrl_Nbc",
-   "keys": [
-    "yt:d4lROrl_Nbc",
-    "url:youtube.com/watch?v=d4lROrl_Nbc"
-   ],
-   "announcedAt": "2026-12-23",
-   "note": "나연이즈백 기구독·좋아요 255→256 · 조건대로 차종(아반떼)+원하는 시공(생활보호 PPF 앞범퍼·보닛)+신청 이유 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 12/23 고정댓글·답글",
-   "no": 996,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브+구글폼",
-   "title": "경력 없음, 귀여움 만렙! 산타견 공개채용 \"메리 취업마스\" 크리스마스의 강아지들 (페페로니펫)",
-   "prize": "메가MGC 모바일 상품권 5,000원권 (총 50명)",
-   "deadline": "2026-12-25",
-   "url": "https://www.youtube.com/watch?v=47eWhfNTvvQ",
-   "keys": [
-    "yt:47eWhfNTvvQ",
-    "url:youtube.com/watch?v=47eWhfNTvvQ",
-    "gform:1FAIpQLSej4PmugDNllULx_oALeNTI85x_d6ITr5HI1isL_BZEvHxqpw"
-   ],
-   "announcedAt": "2026-12-29",
-   "note": "PEPERONIㅣ페페로니 신규 구독·좋아요 · 조건대로 강아지 이름(망구)+응원 댓글 @jangbagunirob 0초 전 · 구글폼(유튜브 @jangbagunirob·010-5855-5709·동의) → \"응답이 기록되었습니다\" · 발표 12/29 게시판",
-   "no": 997,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "[이명화X성남] 판교가 애아이만 사는(?)데가 아니었다고? (이벤트 있따) — 명화씨 IT사전 판판히 놀자",
-   "prize": "커피쿠폰 (재미있는 풀이 30명)",
-   "deadline": "2026-12-21",
-   "url": "https://www.youtube.com/watch?v=61_WtvVSCh8",
-   "keys": [
-    "yt:61_WtvVSCh8",
-    "url:youtube.com/watch?v=61_WtvVSCh8"
-   ],
-   "announcedAt": "2026-12-28",
-   "note": "성남TV 신규 구독·좋아요 550→551 · 판교 IT용어 [빅데이터]를 이명화 말투로 풀이한 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 12/28 성남TV 게시물 탭(구독 공개 상태 조건)",
-   "no": 998,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브+구글폼",
-   "title": "[제스파 X 개과천선 서인영] 구독자 선물 이벤트 (정말 죄송합니다.. 서인영 사죄방송)",
-   "prize": "제스파 에어슈 1개 (총 10명)",
-   "deadline": "2026-12-22",
-   "url": "https://www.youtube.com/watch?v=Xgs7p6_E6So",
-   "keys": [
-    "yt:Xgs7p6_E6So",
-    "url:youtube.com/watch?v=Xgs7p6_E6So",
-    "gform:1FAIpQLSdDfs8gX2o_p-Waob7mgMSDbPgVuaQppa1JALsnACU152HhPw",
-    "gshort:j3XwEhc5LQnhiPpK7"
-   ],
-   "announcedAt": "",
-   "note": "개과천선 서인영 신규 구독·좋아요 21,606→21,607 · 100만 축하·사죄방송 소감 댓글 @jangbagunirob 0초 전 · 구글폼(이진호·010-5855-5709·주소·@jangbagunirob·동의) → \"응답이 기록되었습니다\" · 당첨 개별 연락 · 폼 내 기한 12/15 표기는 옛 문구, 영상 설명 기한 12/22",
-   "no": 999,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브+구글폼",
-   "title": "[아누아 X 개과천선 서인영] 구독자 선물 EVENT (아빠랑 럭셔리 청담동에 쇼핑갔다가 대판 싸우고 절교한 서인영 부녀)",
-   "prize": "아누아 글로우밤 포에버 10 (인영 PICK 컬러) (총 10명)",
-   "deadline": "2026-12-22",
-   "url": "https://www.youtube.com/watch?v=LfwLGyNEwEA",
-   "keys": [
-    "yt:LfwLGyNEwEA",
-    "url:youtube.com/watch?v=LfwLGyNEwEA",
-    "gform:1FAIpQLSf9TU1oGnwSQOESkeFwgjxgDDgxHbtYMyhuji2ud_c01CXX5Q",
-    "gshort:UejWHiHtRFqUADQXA"
-   ],
-   "announcedAt": "2026-12-23",
-   "note": "개과천선 서인영 기구독·좋아요 19,191→19,192 · 아빠랑 쇼핑 편 감상+아누아 립밤 언급 댓글 @jangbagunirob 0초 전 · 댓글 캡처(anuah_comment-2026-12-18-131531.png) 업로드 · 구글폼(이진호·010-5855-5709·52779 주소·동의) → \"응답이 기록되었습니다\" · 발표 12/23",
-   "no": 1000,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "구독만 눌러도 50명에게 쏩니다 🎁 숙취해소의 정석 구독 행운상 (1.6 마감)",
-   "prize": "화깨수 1박스(10포) 20명 + 스타벅스 아메리카노 Tall 30명 (총 50명)",
-   "deadline": "2027-01-06",
-   "url": "https://www.youtube.com/watch?v=YHGJg7iCk4w",
-   "keys": [
-    "yt:YHGJg7iCk4w",
-    "url:youtube.com/watch?v=YHGJg7iCk4w"
-   ],
-   "announcedAt": "2027-01-08",
-   "note": "숙취해소의 정석 신규 구독(맞춤설정 알림)·좋아요 72→73 · 조건대로 \"구독 완료!\"+응원 댓글 @jangbagunirob 0초 전 · 폼 없음(당첨 후 구글폼 별도 안내) · 발표 2027-01-08 고정댓글·커뮤니티",
-   "no": 1001,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브+네이버폼",
-   "title": "둠스데이 보기전 마지막 총정리 ≪어벤져스: 둠스데이≫ 15분 초압축 설명회 (시공사 코믹스 X 무비띵크 댓글 이벤트)",
-   "prize": "마블 원작 코믹스 (닥터둠·시크릿워즈·어벤져스vs엑스맨 각 10명 + 스파이더맨 포스터 20명, 총 50명)",
-   "deadline": "2026-12-31",
-   "url": "https://www.youtube.com/watch?v=lA-b4bF13Po",
-   "keys": [
-    "yt:lA-b4bF13Po",
-    "url:youtube.com/watch?v=lA-b4bF13Po",
-    "nform:L75qbKVsucZ",
-    "url:naver.me/F3EqfGbN"
-   ],
-   "announcedAt": "2027-01-04",
-   "note": "무비띵크_Movie Think 신규 구독·좋아요 10,398→10,399 · 둠스데이 기대감 댓글 @jangbagunirob 0초 전 · 네이버폼 무로그인 열림(이진호·010-5855-5709·세상의 모든 실화(@jangbagunirob)·시크릿 워즈 코믹스 선택·제3자 제공 동의) → \"답변이 제출되었습니다\" · 발표 1/4 개별",
-   "no": 1002,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "구글폼",
-   "title": "[마라꾸 시즌 2 첫방송 기념 이벤트] 2027 다이어리 첫 장, 나는 무엇으로 채울까? (마이 라이프 꾸미기)",
-   "prize": "루카랩 2027 레코드 아카이브 A6 날짜형 다이어리 (주제별 4명, 총 32명)",
-   "deadline": "2026-12-23",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSe-auhZ5roHjOrG_A_J9X_FqedodLDZXhDEc2j18nu3mJoy6A/viewform",
-   "keys": [
-    "gform:1FAIpQLSe-auhZ5roHjOrG_A_J9X_FqedodLDZXhDEc2j18nu3mJoy6A",
-    "yt:Ugkxm7d_qeG-CLfydxbVVlQ1yRIHRC_tDnzL"
-   ],
-   "announcedAt": "2026-12-28",
-   "note": "마이 라이프 꾸미기 [마라꾸] @mylifeggu 신규 구독 · 구독중 화면 캡처(marakku_sub2-2026-12-18-132124.png) 업로드 · 주제 \"나\" + 이유 한 줄 · 이진호·010-5855-5709·동의 → \"응모가 완료되었습니다\" · 발표 12/28 개별 연락",
-   "no": 1003,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
   }
  ]
 }

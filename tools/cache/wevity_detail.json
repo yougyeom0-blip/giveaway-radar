@@ -482,6 +482,13 @@
 "prize": "총 5천만원~3천만원 · 1등 15,000달러",
 "who": "일반인, 대학생"
 },
+"112948": {
+"at": "2026-12-19T08:03:53+09:00",
+"deadline": "2027-01-15",
+"home": "https://entry.diaff.org/kor/addon/00000013/submission_info.asp",
+"host": "인천광역시 영상위원회",
+"who": "기타"
+},
 "112972": {
 "at": "2026-12-18T08:07:00+09:00",
 "deadline": "2027-01-10",
@@ -495,5 +502,13 @@
 "home": "https://www.namisum.com/36/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=177082937&t=board",
 "host": "(주)남이섬",
 "who": "일반인, 대학생, 청소년"
+},
+"112995": {
+"at": "2026-12-19T08:03:53+09:00",
+"deadline": "2027-03-07",
+"home": "https://www.deutschmv.com",
+"host": "(사)도이치음악협회",
+"prize": "총 1천만원이하 · 1등 50만원",
+"who": "일반인, 대학생, 청소년, 어린이, 기타"
 }
 }
