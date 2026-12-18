@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T10:25:00+09:00",
+ "generatedAt": "2026-12-18T10:30:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 913,
+ "count": 914,
  "summary": {
-  "total": 913,
+  "total": 914,
   "won": 3,
   "lost": 32,
-  "wait": 878,
+  "wait": 879,
   "withAnnounce": 291,
   "announcePassed": 83
  },
@@ -3133,6 +3133,14 @@
   "url:youtube.com/watch?v=AWsnV-Zsdb8": {
    "result": "대기",
    "announcedAt": "2026-12-28"
+  },
+  "yt:OCwe2HrCLvU": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=OCwe2HrCLvU": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -18961,6 +18969,23 @@
    "appliedAt": "2026-12-18",
    "result": "대기",
    "announcedAt": "2026-12-28",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "시선너머 X 랩노쉬 구독자 댓글 이벤트 (괴담을 보다 EP.97)",
+   "prize": "랩노쉬 프로틴 드링크 퍼펙트 6개입 (10명)",
+   "deadline": "2026-12-19",
+   "url": "https://www.youtube.com/watch?v=OCwe2HrCLvU",
+   "keys": [
+    "yt:OCwe2HrCLvU",
+    "url:youtube.com/watch?v=OCwe2HrCLvU"
+   ],
+   "note": "시선너머 신규 구독·좋아요 2,866→2,867 · 영혼결혼식·그림자놀이 소감/응원 댓글 @jangbagunirob 1초 전 · 폼 없음 · 12/12~12/19 댓글 이벤트",
+   "no": 931,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "announcedAt": "",
    "deadlineTime": ""
   }
  ]
