@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T13:20:00+09:00",
+ "generatedAt": "2026-12-18T12:16:07+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
@@ -8,12 +8,36 @@
  "summary": {
   "total": 955,
   "won": 3,
-  "lost": 32,
-  "wait": 920,
-  "withAnnounce": 321,
-  "announcePassed": 83
+  "lost": 39,
+  "wait": 913,
+  "withAnnounce": 324,
+  "announcePassed": 82
  },
  "byKey": {
+  "yt:G8M0V7BvHUg": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "url:youtube.com/watch?v=G8M0V7BvHUg": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "yt:aN2Y8L4sE78": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "url:youtube.com/watch?v=aN2Y8L4sE78": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "gform:1FAIpQLSeY6knqpLZpU9etGJZSWJ5S1anHWNUAcJa7Z3ayP94z6VKK7A": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "yt:9qspTjPkGK8": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
   "gform:1FAIpQLScPZO9v1zoFSk5D9m0yzu-V9ebQ5irwePRE5V-kUA-XfzzdDg": {
    "result": "대기",
    "announcedAt": "2026-12-21"
@@ -2535,19 +2559,19 @@
    "announcedAt": "2026-12-17"
   },
   "url:dinnerqueen.net/taste/1695526": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-18"
   },
   "title:모노밀올리브오일대마종자유": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-18"
   },
   "url:dinnerqueen.net/taste/1695523": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-18"
   },
   "title:알파cd효소워터보리차맛": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-18"
   },
   "gshort:2SkwRvRa6yZtLYPQA": {
@@ -2675,19 +2699,19 @@
    "announcedAt": "2027-12-31"
   },
   "url:sayview.co.kr/campaigns/787b4597-4c12-4583-8508-b3ec17246ce6": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2027-01-04"
   },
   "title:pdrnegf": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2027-01-04"
   },
   "url:sayview.co.kr/campaigns/c82f3d4b-3d81-4e3a-b6cb-5535c736bc12": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-27"
   },
   "title:황치즈찹쌀누룽지24g30개숏폼체험단": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-27"
   },
   "url:sayview.co.kr/campaigns/47d0a949-8f1c-48c3-848f-09456670091d": {
@@ -2715,11 +2739,11 @@
    "announcedAt": "2026-12-27"
   },
   "url:sayview.co.kr/campaigns/686e65de-4de3-43dd-8ef6-654e4039cd1c": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-31"
   },
   "title:프리미엄노르웨이고등어살5팩": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-31"
   },
   "url:sayview.co.kr/campaigns/10de3f9c-08ef-430e-be9b-acecb2c56014": {
@@ -2731,11 +2755,11 @@
    "announcedAt": "2026-12-22"
   },
   "url:youtube.com/watch?v=KrGLaHtwylI": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-17"
   },
   "title:보증형실적배당보험신상품출시퀴즈": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-17"
   },
   "url:youtube.com/watch?v=zjDCpLwfqQA": {
@@ -2879,11 +2903,11 @@
    "announcedAt": "2026-12-22"
   },
   "naverform:C12N5pv94qW": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-18"
   },
   "title:안전보건웹페이지두번째숨은안전보건낱말찾기": {
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-18"
   },
   "naverform:JHhdZ41OxC8": {
@@ -3293,57 +3317,111 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
-  },
-  "gform:1FAIpQLSeY6knqpLZpU9etGJZSWJ5S1anHWNUAcJa7Z3ayP94z6VKK7A": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "yt:9qspTjPkGK8": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "yt:3hNb6rSh7gI": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:youtube.com/watch?v=3hNb6rSh7gI": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "yt:1-_yXnwfdDQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:youtube.com/watch?v=1-_yXnwfdDQ": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "yt:aN2Y8L4sE78": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "url:youtube.com/watch?v=aN2Y8L4sE78": {
-   "result": "대기",
-   "announcedAt": "2026-12-23"
-  },
-  "yt:G8M0V7BvHUg": {
-   "result": "대기",
-   "announcedAt": "2026-12-24"
-  },
-  "url:youtube.com/watch?v=G8M0V7BvHUg": {
-   "result": "대기",
-   "announcedAt": "2026-12-24"
-  },
-  "yt:wDjyeAKFGxU": {
-   "result": "대기",
-   "announcedAt": ""
-  },
-  "url:youtube.com/watch?v=wDjyeAKFGxU": {
-   "result": "대기",
-   "announcedAt": ""
   }
  },
  "entries": [
+  {
+   "platform": "유튜브",
+   "title": "오잡유 (이벤트) 오목장 14화 - 오잡유 3행시 이벤트 (천냥 백화점)",
+   "prize": "오슬로 양말 2종 + 오슬로 수건 1종 (총 10명, 착불 발송)",
+   "deadline": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=wDjyeAKFGxU",
+   "keys": [
+    "yt:wDjyeAKFGxU",
+    "url:youtube.com/watch?v=wDjyeAKFGxU"
+   ],
+   "announcedAt": "",
+   "note": "오잡유 신규 구독 · 좋아요 112→113 · 오/잡/유 3행시 댓글(오슬로 양말 신고 강가에… 잡어라도 좋으니… 유쾌하게 웃으며…) @jangbagunirob 1초 전 · 폼 없음 · 당첨자는 추후 영상에서 소개, 경품 착불 발송",
+   "no": 972,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "CH.이노엔 걸으니기부니좋다 EP.8 퀴즈 이벤트 (인왕산·김해준)",
+   "prize": "세븐일레븐 모바일 상품권 5,000원권 (10명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=G8M0V7BvHUg",
+   "keys": [
+    "yt:G8M0V7BvHUg",
+    "url:youtube.com/watch?v=G8M0V7BvHUg"
+   ],
+   "announcedAt": "2026-12-24",
+   "note": "CH.이노엔 구독 기존(맞춤설정 알림) · 좋아요 192→193 · 정답 \"1번 날개\" + 시청 소감 댓글 @jangbagunirob 1초 전 · 폼 없음 · 발표 12/24 개별 답글, 경품 발송 27.1.13~15",
+   "no": 971,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "삼성바이오로직스 2027년 맞이 새해 목표 댓글 이벤트 (프로들의 이중생활 Ep.5)",
+   "prize": "아이스 아메리카노 기프티콘 (추첨)",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=aN2Y8L4sE78",
+   "keys": [
+    "yt:aN2Y8L4sE78",
+    "url:youtube.com/watch?v=aN2Y8L4sE78"
+   ],
+   "announcedAt": "2026-12-23",
+   "note": "삼성바이오로직스 신규 구독 · 좋아요 298→299 · 새해 목표 댓글(2027 정보처리기사 실기 도전 + 진주 남강 자전거길 주말 완주) @jangbagunirob 0초 전 · 폼 없음 · 참여조건 구독+새해 목표 댓글, ※공개 구독 설정 요구(계정 공개 설정은 변경하지 않음) · 발표 12/23",
+   "no": 970,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[🎁댓글 이벤트] 양과자 X 건기남 - 건기남의 올레유러핀 댓글 나눔",
+   "prize": "건기남의 올레유러핀 1박스 (총 30명)",
+   "deadline": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=1-_yXnwfdDQ",
+   "keys": [
+    "yt:1-_yXnwfdDQ",
+    "url:youtube.com/watch?v=1-_yXnwfdDQ"
+   ],
+   "announcedAt": "",
+   "note": "영양과학자 양과자·건기남TV 신규 구독(공동작업자 다이얼로그에서 두 채널 각각) · 좋아요 254→255 · 참여조건 \"혈압\" 포함 댓글 게시(유통기한·원산지 표기·시험 성적서 관련 소감) @jangbagunirob 0초 전 · 폼 없음 · 당첨자 커뮤니티 공지",
+   "no": 969,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "아쿠아플라넷 신입사원 애칭 공모 이벤트 [SeeSeaTV x 아쿠아플라넷]",
+   "prize": "메가MGC커피 딸기요거트 마카롱 (10명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=3hNb6rSh7gI",
+   "keys": [
+    "yt:3hNb6rSh7gI",
+    "url:youtube.com/watch?v=3hNb6rSh7gI"
+   ],
+   "announcedAt": "",
+   "note": "SeeSeaTV 씨씨티비 x 아쿠아플라넷 신규 구독(벨) · 좋아요 24→25 · 애칭 제안 댓글(\"새 식구 애칭으로 '뽀득이'를 제안해요…\") @jangbagunirob 0초 전 · 폼 없음 · 참여조건 댓글에 애칭 제안(미팔로워 당첨 제외) · 당첨 12/21 개별 안내",
+   "no": 968,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[성평등가족부] <레드:Scene> 1화 초성퀴즈 이벤트 (드라마 ｢로스쿨｣편)",
+   "prize": "메가커피 1만 원권 (10명)",
+   "deadline": "2026-12-20",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeY6knqpLZpU9etGJZSWJ5S1anHWNUAcJa7Z3ayP94z6VKK7A/viewform",
+   "keys": [
+    "gform:1FAIpQLSeY6knqpLZpU9etGJZSWJ5S1anHWNUAcJa7Z3ayP94z6VKK7A",
+    "yt:9qspTjPkGK8"
+   ],
+   "announcedAt": "2026-12-23",
+   "note": "성평등가족부 신규 구독(벨) · 좋아요 171 · 정답 \"레드플래그\" 포함 시청 소감 댓글 @jangbagunirob 0초 전(최신순 목록 노출 확인) · 구글폼 2페이지(댓글 캡처·구독 캡처 업로드·유튜브 아이디 @jangbagunirob·응모자·(전화번호)·유의사항/개인정보 동의) → \"응답이 기록되었습니다\" · ⚠ 숫자가 들어간 첫 댓글은 게시 직후 목록에서 사라져(스팸 필터 추정) 숫자 없는 문장으로 재게시함 · 발표 12/23",
+   "no": 967,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
   {
    "platform": "유튜브+구글폼",
    "title": "페인트잇수다 - 2027 노루 다이어리 & 캘린더 증정 이벤트",
@@ -10381,7 +10459,7 @@
    "url": "https://www.youtube.com/watch?v=7ht1cmFIMTA",
    "result": "대기",
    "announcedAt": "2026-12-17",
-   "note": "부산튜브 구독 + 좋아요(751→752) + 빈칸 채운 댓글('부산에 오면 나랑 태종대 가서 다누비열차 타고…') 0초 전 확인",
+   "note": "부산튜브 구독 + 좋아요(751→752) + 빈칸 채운 댓글('부산에 오면 나랑 태종대 가서 다누비열차 타고…') 0초 전 확인 · 12/18 확인, 부산튜브 영상 댓글 고정 공지 미노출·커뮤니티 공지 미확인 — 대기",
    "keys": [
     "yt:7ht1cmFIMTA",
     "url:youtube.com/watch?v=7ht1cmFIMTA",
@@ -11271,7 +11349,7 @@
    "url": "https://www.youtube.com/watch?v=dLdAljCS4fE",
    "result": "대기",
    "announcedAt": "2026-12-17",
-   "note": "구독 유지+좋아요(619→620)+장면 소개 댓글 게시",
+   "note": "구독 유지+좋아요(619→620)+장면 소개 댓글 게시 · 12/18 확인, 신한라이프 유튜브 게시물에 EP.12 레시피편·인물편 발표만 있고 \"올해 나를 따뜻하게 바꾼 장면\" 편 발표 게시물은 아직 없음 — 대기",
    "keys": [
     "yt:dLdAljCS4fE",
     "url:youtube.com/watch?v=dLdAljCS4fE",
@@ -13951,9 +14029,9 @@
    "deadline": "2026-12-17",
    "deadlineTime": "",
    "url": "https://dinnerqueen.net/taste/1695526",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-18",
-   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/18 · 신청 3/200",
+   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/18 · 신청 3/200 · 12/18 디너의여왕 캠페인 상세 \"아쉽게 선정되지 못했어요\" — 미선정(290/200)",
    "keys": [
     "url:dinnerqueen.net/taste/1695526",
     "title:모노밀올리브오일대마종자유"
@@ -13968,9 +14046,9 @@
    "deadline": "2026-12-17",
    "deadlineTime": "",
    "url": "https://dinnerqueen.net/taste/1695523",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-18",
-   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/18 · 리뷰 12/19~1/2 · 신청 1/100",
+   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/18 · 리뷰 12/19~1/2 · 신청 1/100 · 12/18 디너의여왕 캠페인 상세 \"아쉽게 선정되지 못했어요\" — 미선정(167/100)",
    "keys": [
     "url:dinnerqueen.net/taste/1695523",
     "title:알파cd효소워터보리차맛"
@@ -15269,9 +15347,9 @@
    "deadline": "2026-12-14",
    "deadlineTime": "",
    "url": "https://sayview.co.kr/campaigns/787b4597-4c12-4583-8508-b3ec17246ce6",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2027-01-04",
-   "note": "체험단·배송형·후기기한 2027/1/4 (발표 12/15·구글폼 후기·포토리뷰 시 카페 5천원권) · 12/12 세이뷰 '선정 0건(신청완료)' · 12/16 18:10 세이뷰 결과 없음(발표 지연, 신청완료 유지) — 12/18 자동취소 한도",
+   "note": "체험단·배송형·후기기한 2027/1/4 (발표 12/15·구글폼 후기·포토리뷰 시 카페 5천원권) · 12/12 세이뷰 '선정 0건(신청완료)' · 12/16 18:10 세이뷰 결과 없음(발표 지연, 신청완료 유지) — 12/18 자동취소 한도 · 12/18 12:10 세이뷰 알림 \"아쉽지만 이번엔 선정되지 않았어요\" — 미선정 확정",
    "keys": [
     "url:sayview.co.kr/campaigns/787b4597-4c12-4583-8508-b3ec17246ce6",
     "title:pdrnegf"
@@ -15286,9 +15364,9 @@
    "deadline": "2026-12-13",
    "deadlineTime": "",
    "url": "https://sayview.co.kr/campaigns/c82f3d4b-3d81-4e3a-b6cb-5535c736bc12",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-27",
-   "note": "체험단·배송형·후기기한 12/27 (발표 12/14·유튜브 쇼츠 선택·배송비 무료) · 12/12 세이뷰 '선정 0건(신청완료)' · 12/14 발표일, 18:10 세이뷰 결과 없음(신청완료) · 12/16 18:10 세이뷰 결과 없음(신청완료 유지) — 12/17 자동취소 한도",
+   "note": "체험단·배송형·후기기한 12/27 (발표 12/14·유튜브 쇼츠 선택·배송비 무료) · 12/12 세이뷰 '선정 0건(신청완료)' · 12/14 발표일, 18:10 세이뷰 결과 없음(신청완료) · 12/16 18:10 세이뷰 결과 없음(신청완료 유지) — 12/17 자동취소 한도 · 12/18 세이뷰 알림 \"아쉽지만 이번엔 선정되지 않았어요\" — 미선정 확정",
    "keys": [
     "url:sayview.co.kr/campaigns/c82f3d4b-3d81-4e3a-b6cb-5535c736bc12",
     "title:황치즈찹쌀누룽지24g30개숏폼체험단"
@@ -15354,9 +15432,9 @@
    "deadline": "2026-12-17",
    "deadlineTime": "",
    "url": "https://sayview.co.kr/campaigns/686e65de-4de3-43dd-8ef6-654e4039cd1c",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-31",
-   "note": "체험단·배송형·후기기한 12/31 (발표 12/18·인스타 릴스 30초·원고 사전 확인) · 12/12 세이뷰 '선정 0건(신청완료)'",
+   "note": "체험단·배송형·후기기한 12/31 (발표 12/18·인스타 릴스 30초·원고 사전 확인) · 12/12 세이뷰 '선정 0건(신청완료)' · 12/18 12:10 세이뷰 알림 \"아쉽지만 이번엔 선정되지 않았어요\" — 미선정 확정",
    "keys": [
     "url:sayview.co.kr/campaigns/686e65de-4de3-43dd-8ef6-654e4039cd1c",
     "title:프리미엄노르웨이고등어살5팩"
@@ -15388,9 +15466,9 @@
    "deadline": "2026-12-13",
    "deadlineTime": "",
    "url": "https://www.youtube.com/watch?v=KrGLaHtwylI",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-17",
-   "note": "퀴즈 정답 ② 20년. 채널 구독(구독중 확인)·영상 좋아요(946)·공개 댓글 게시(@jangbagunirob, 18:52). 발표 12/17 고정댓글",
+   "note": "퀴즈 정답 ② 20년. 채널 구독(구독중 확인)·영상 좋아요(946)·공개 댓글 게시(@jangbagunirob, 18:52). 발표 12/17 고정댓글 · 12/17 교보생명 퇴직연금 영상 고정댓글 당첨자 100명 명단 전수 대조 — @jangbagunirob 없음 → 미당첨",
    "keys": [
     "url:youtube.com/watch?v=KrGLaHtwylI",
     "title:보증형실적배당보험신상품출시퀴즈"
@@ -15957,9 +16035,9 @@
    "deadline": "2026-12-11",
    "deadlineTime": "",
    "url": "https://form.naver.com/response/C12N5pv94qW",
-   "result": "대기",
+   "result": "미당첨",
    "announcedAt": "2026-12-18",
-   "note": "공지 icsafety.or.kr(uid=300)→네이버폼 C12N5pv94qW, 로그인 없이 1페이지. 낱말 4개 정답: 근로자(산업안전보건법 제6조)·안전보건교육(제29조)·위험성평가(제36조)·보호구. 응모자·***-****-****·개인정보 동의 → \"답변이 제출되었습니다\" 확인(09:10). 발표 12/18 홈페이지 게시",
+   "note": "공지 icsafety.or.kr(uid=300)→네이버폼 C12N5pv94qW, 로그인 없이 1페이지. 낱말 4개 정답: 근로자(산업안전보건법 제6조)·안전보건교육(제29조)·위험성평가(제36조)·보호구. 응모자·***-****-****·개인정보 동의 → \"답변이 제출되었습니다\" 확인(09:10). 발표 12/18 홈페이지 게시 · 12/17 icsafety.or.kr 당첨자 발표(uid=301) 첨부 당첨자명단.pdf 125명(휴대전화 끝4자리) 전수 대조 — 5709 없음 → 미당첨",
    "keys": [
     "naverform:C12N5pv94qW",
     "title:안전보건웹페이지두번째숨은안전보건낱말찾기"
@@ -19796,108 +19874,6 @@
     "naverform:JjrD6W0OeUR",
     "title:로봇랜드3백만번째고객감사"
    ]
-  },
-  {
-   "platform": "유튜브+구글폼",
-   "title": "[성평등가족부] <레드:Scene> 1화 초성퀴즈 이벤트 (드라마 ｢로스쿨｣편)",
-   "prize": "메가커피 1만 원권 (10명)",
-   "deadline": "2026-12-20",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeY6knqpLZpU9etGJZSWJ5S1anHWNUAcJa7Z3ayP94z6VKK7A/viewform",
-   "keys": [
-    "gform:1FAIpQLSeY6knqpLZpU9etGJZSWJ5S1anHWNUAcJa7Z3ayP94z6VKK7A",
-    "yt:9qspTjPkGK8"
-   ],
-   "announcedAt": "2026-12-23",
-   "note": "성평등가족부 신규 구독(벨) · 좋아요 171 · 정답 \"레드플래그\" 포함 시청 소감 댓글 @jangbagunirob 0초 전(최신순 목록 노출 확인) · 구글폼 2페이지(댓글 캡처·구독 캡처 업로드·유튜브 아이디 @jangbagunirob·이진호·(전화번호)·유의사항/개인정보 동의) → \"응답이 기록되었습니다\" · ⚠ 숫자가 들어간 첫 댓글은 게시 직후 목록에서 사라져(스팸 필터 추정) 숫자 없는 문장으로 재게시함 · 발표 12/23",
-   "no": 967,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "아쿠아플라넷 신입사원 애칭 공모 이벤트 [SeeSeaTV x 아쿠아플라넷]",
-   "prize": "메가MGC커피 딸기요거트 마카롱 (10명)",
-   "deadline": "2026-12-20",
-   "url": "https://www.youtube.com/watch?v=3hNb6rSh7gI",
-   "keys": [
-    "yt:3hNb6rSh7gI",
-    "url:youtube.com/watch?v=3hNb6rSh7gI"
-   ],
-   "announcedAt": "",
-   "note": "SeeSeaTV 씨씨티비 x 아쿠아플라넷 신규 구독(벨) · 좋아요 24→25 · 애칭 제안 댓글(\"새 식구 애칭으로 '뽀득이'를 제안해요…\") @jangbagunirob 0초 전 · 폼 없음 · 참여조건 댓글에 애칭 제안(미팔로워 당첨 제외) · 당첨 12/21 개별 안내",
-   "no": 968,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "[🎁댓글 이벤트] 양과자 X 건기남 - 건기남의 올레유러핀 댓글 나눔",
-   "prize": "건기남의 올레유러핀 1박스 (총 30명)",
-   "deadline": "2026-12-23",
-   "url": "https://www.youtube.com/watch?v=1-_yXnwfdDQ",
-   "keys": [
-    "yt:1-_yXnwfdDQ",
-    "url:youtube.com/watch?v=1-_yXnwfdDQ"
-   ],
-   "announcedAt": "",
-   "note": "영양과학자 양과자·건기남TV 신규 구독(공동작업자 다이얼로그에서 두 채널 각각) · 좋아요 254→255 · 참여조건 \"혈압\" 포함 댓글 게시(유통기한·원산지 표기·시험 성적서 관련 소감) @jangbagunirob 0초 전 · 폼 없음 · 당첨자 커뮤니티 공지",
-   "no": 969,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "삼성바이오로직스 2027년 맞이 새해 목표 댓글 이벤트 (프로들의 이중생활 Ep.5)",
-   "prize": "아이스 아메리카노 기프티콘 (추첨)",
-   "deadline": "2026-12-22",
-   "url": "https://www.youtube.com/watch?v=aN2Y8L4sE78",
-   "keys": [
-    "yt:aN2Y8L4sE78",
-    "url:youtube.com/watch?v=aN2Y8L4sE78"
-   ],
-   "announcedAt": "2026-12-23",
-   "note": "삼성바이오로직스 신규 구독 · 좋아요 298→299 · 새해 목표 댓글(2027 정보처리기사 실기 도전 + 진주 남강 자전거길 주말 완주) @jangbagunirob 0초 전 · 폼 없음 · 참여조건 구독+새해 목표 댓글, ※공개 구독 설정 요구(계정 공개 설정은 변경하지 않음) · 발표 12/23",
-   "no": 970,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "CH.이노엔 걸으니기부니좋다 EP.8 퀴즈 이벤트 (인왕산·김해준)",
-   "prize": "세븐일레븐 모바일 상품권 5,000원권 (10명)",
-   "deadline": "2026-12-22",
-   "url": "https://www.youtube.com/watch?v=G8M0V7BvHUg",
-   "keys": [
-    "yt:G8M0V7BvHUg",
-    "url:youtube.com/watch?v=G8M0V7BvHUg"
-   ],
-   "announcedAt": "2026-12-24",
-   "note": "CH.이노엔 구독 기존(맞춤설정 알림) · 좋아요 192→193 · 정답 \"1번 날개\" + 시청 소감 댓글 @jangbagunirob 1초 전 · 폼 없음 · 발표 12/24 개별 답글, 경품 발송 27.1.13~15",
-   "no": 971,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
-  },
-  {
-   "platform": "유튜브",
-   "title": "오잡유 (이벤트) 오목장 14화 - 오잡유 3행시 이벤트 (천냥 백화점)",
-   "prize": "오슬로 양말 2종 + 오슬로 수건 1종 (총 10명, 착불 발송)",
-   "deadline": "2026-12-23",
-   "url": "https://www.youtube.com/watch?v=wDjyeAKFGxU",
-   "keys": [
-    "yt:wDjyeAKFGxU",
-    "url:youtube.com/watch?v=wDjyeAKFGxU"
-   ],
-   "announcedAt": "",
-   "note": "오잡유 신규 구독 · 좋아요 112→113 · 오/잡/유 3행시 댓글(오슬로 양말 신고 강가에… 잡어라도 좋으니… 유쾌하게 웃으며…) @jangbagunirob 1초 전 · 폼 없음 · 당첨자는 추후 영상에서 소개, 경품 착불 발송",
-   "no": 972,
-   "appliedAt": "2026-12-18",
-   "result": "대기",
-   "deadlineTime": ""
   }
  ]
 }
