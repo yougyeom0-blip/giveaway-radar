@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-18T10:22:46+09:00",
+ "generatedAt": "2026-12-18T11:20:00+09:00",
  "today": "2026-12-18",
  "source": "서브폰 2 장부 944",
- "count": 1000,
+ "count": 1004,
  "summary": {
-  "total": 994,
+  "total": 998,
   "won": 1,
   "lost": 2,
-  "wait": 991,
-  "withAnnounce": 608,
+  "wait": 995,
+  "withAnnounce": 611,
   "announcePassed": 0
  },
  "byKey": {
@@ -2241,7 +2241,15 @@
   "url:instagracom/p/Dg1IyVIAPdT": 993,
   "title:EBS AI고전 〈군주론〉 밸런스 게임 댓글": 993,
   "url:instagracom/p/DgydWbdga0d": 994,
-  "title:천안시도서관본부 연말 인스타그램 댓글 이벤트 (나에게 선물하고 싶은 책)": 994
+  "title:천안시도서관본부 연말 인스타그램 댓글 이벤트 (나에게 선물하고 싶은 책)": 994,
+  "url:docsgooglecom/forms/d/e/1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw": 1001,
+  "title:대한어머니회중앙회 계란 공급·안전관리·가격 인식조사 설문": 1001,
+  "url:docsgooglecom/forms/d/e/1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA": 1002,
+  "title:광주환경공단 웹진 고객 만족도 조사": 1002,
+  "url:docsgooglecom/forms/d/e/1FAIpQLScYElu26Ul6edLGlHMtM34BigwtiXm6VQPHvNdOB5JoGN6fDQ": 1003,
+  "title:공공디자인 파일럿 국민수요 발굴 캠페인": 1003,
+  "url:docsgooglecom/forms/d/e/1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA": 1004,
+  "title:서울시자살예방센터 노년 자살예방 영상 퀴즈": 1004
  },
  "entries": [
   {
@@ -19572,6 +19580,74 @@
    "keys": [
     "url:instagracom/p/DhALchbP-_s",
     "title:숭실사이버대 2027 신설 학과 빈칸 퀴즈 댓글"
+   ]
+  },
+  {
+   "no": 1001,
+   "appliedAt": "2026-12-18",
+   "title": "대한어머니회중앙회 계란 공급·안전관리·가격 인식조사 설문",
+   "prize": "3,000원 기프티콘 (선착순 800명 + 추첨 200명)",
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://forms.gle/qfMacQre4qAkziS49",
+   "result": "대기",
+   "announcedAt": "2026-12-29",
+   "note": "32문항 6페이지 설문 제출 완료('응답이 기록되었습니다', 경품 12/29 발송 예정 안내)",
+   "keys": [
+    "url:docsgooglecom/forms/d/e/1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw",
+    "title:대한어머니회중앙회 계란 공급·안전관리·가격 인식조사 설문"
+   ]
+  },
+  {
+   "no": 1002,
+   "appliedAt": "2026-12-18",
+   "title": "광주환경공단 웹진 '함께 green 광주' 고객 만족도 조사",
+   "prize": "모바일 커피 쿠폰 (40명)",
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "설문 제출 완료(주관식에 모바일 열람 개선 의견 1건 기재)",
+   "keys": [
+    "url:docsgooglecom/forms/d/e/1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA",
+    "title:광주환경공단 웹진 고객 만족도 조사"
+   ]
+  },
+  {
+   "no": 1003,
+   "appliedAt": "2026-12-18",
+   "title": "문체부·한국공예디자인문화진흥원 「공공디자인 파일럿」 국민수요 발굴 캠페인",
+   "prize": "편의점 모바일 금액권 5,000원(150명) · 올리브영 50,000원(10명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScYElu26Ul6edLGlHMtM34BigwtiXm6VQPHvNdOB5JoGN6fDQ/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "버스정류장 안내판 불편 경험 제출('응답이 기록되었습니다', 발표 12/24·발송 12/30 예정)",
+   "keys": [
+    "url:docsgooglecom/forms/d/e/1FAIpQLScYElu26Ul6edLGlHMtM34BigwtiXm6VQPHvNdOB5JoGN6fDQ",
+    "title:공공디자인 파일럿 국민수요 발굴 캠페인"
+   ]
+  },
+  {
+   "no": 1004,
+   "appliedAt": "2026-12-18",
+   "title": "서울시자살예방센터 노년 자살예방 영상 「내 일상의 따뜻한 연결」 시청 퀴즈",
+   "prize": "모바일 기프티콘 (정답자 중 3,000명 추첨)",
+   "deadline": "2026-12-28",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-29",
+   "note": "정답 '일상 변화 살피고 안부 묻고 도움 주고받기' 제출, 생명사랑 마음이음TV 기존 구독 확인(제출 완료)",
+   "keys": [
+    "url:docsgooglecom/forms/d/e/1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA",
+    "title:서울시자살예방센터 노년 자살예방 영상 퀴즈"
    ]
   }
  ]
