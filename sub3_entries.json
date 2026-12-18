@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-19T08:28:24+09:00",
+  "generatedAt": "2026-12-19T08:44:05+09:00",
   "today": "2026-12-19",
   "source": "서브폰 3 장부",
-  "count": 398,
+  "count": 399,
   "summary": {
-    "total": 398,
+    "total": 399,
     "won": 1,
     "lost": 23,
-    "wait": 374,
-    "withAnnounce": 191,
+    "wait": 375,
+    "withAnnounce": 192,
     "announcePassed": 64
   },
   "byKey": {
@@ -1492,6 +1492,18 @@
     "url:https://www.youtube.com/watch?v=26cMXwF7pzk": {
       "result": "대기",
       "announcedAt": ""
+    },
+    "naverform:JwRc40jOXhC": {
+      "result": "대기",
+      "announcedAt": "2027-01-04"
+    },
+    "JwRc40jOXhC": {
+      "result": "대기",
+      "announcedAt": "2027-01-04"
+    },
+    "url:https://form.naver.com/response/JwRc40jOXhC": {
+      "result": "대기",
+      "announcedAt": "2027-01-04"
     }
   },
   "entries": [
@@ -8215,6 +8227,24 @@
         "yt:26cMXwF7pzk",
         "url:youtube.com/watch?v=26cMXwF7pzk",
         "url:https://www.youtube.com/watch?v=26cMXwF7pzk"
+      ]
+    },
+    {
+      "no": 400,
+      "appliedAt": "2026-12-19",
+      "platform": "네이버폼",
+      "title": "새만금개발공사 2026년 홈페이지 만족도 조사",
+      "prize": "BBQ 홈페이지 만족도 조사 추첨 — BBQ 황금올리브치킨 + 콜라 1.25L (5명) / 컴포즈커피 아메리카노 (40명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "23:30",
+      "url": "https://form.naver.com/response/JwRc40jOXhC",
+      "result": "대기",
+      "announcedAt": "2027-01-04",
+      "note": "로그인 벽 없이 열림(폼 제목 '[새만금개발공사] 2026년 홈페이지 만족도 조사 💻', 6페이지·12문항, 기간 표시 2026.12.01~12.20 23:30). 알게 된 경로 '포털사이트 검색', 방문 빈도 '월 1회 미만', 기기 '스마트폰', 방문 목적 '공지사항·언론보도 확인'·'이벤트·설문 참여'; Q5·Q6 만족도 각 항목 '만족'; 불편사항 '없음'; 알고 싶은 정보 '새만금 개발 현황·추진 일정'·'관광개발·새만금 둘러보기'; 개선점 '통합검색 강화'; 자유의견 입력; 인구통계 30대·남성·그 외 지역 일반 국민·부산·울산·경남권; 개인정보 동의; 성명 하현우·연락처 010-2934-1122 입력 후 제출 — '답변이 제출되었습니다' 확인.",
+      "keys": [
+        "naverform:JwRc40jOXhC",
+        "JwRc40jOXhC",
+        "url:https://form.naver.com/response/JwRc40jOXhC"
       ]
     }
   ]
