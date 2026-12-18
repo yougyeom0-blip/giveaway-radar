@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-18T13:19:32+09:00",
-  "today": "2026-12-18",
+  "generatedAt": "2026-12-19T08:28:24+09:00",
+  "today": "2026-12-19",
   "source": "서브폰 3 장부",
-  "count": 385,
+  "count": 398,
   "summary": {
-    "total": 385,
+    "total": 398,
     "won": 1,
     "lost": 23,
-    "wait": 361,
-    "withAnnounce": 185,
-    "announcePassed": 41
+    "wait": 374,
+    "withAnnounce": 191,
+    "announcePassed": 64
   },
   "byKey": {
     "url:hanam.go.kr/cleanh/addNewsletterQuizApplcnWebView.do?key=8366": {
@@ -1338,6 +1338,158 @@
       "announcedAt": ""
     },
     "gform:1FAIpQLSe-auhZ5roHjOrG_A_J9X_FqedodLDZXhDEc2j18nu3mJoy6A": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "naverform:Jtqvi0Kcwsa": {
+      "result": "대기",
+      "announcedAt": "2026-12-31"
+    },
+    "Jtqvi0Kcwsa": {
+      "result": "대기",
+      "announcedAt": "2026-12-31"
+    },
+    "url:https://form.naver.com/response/Jtqvi0Kcwsa": {
+      "result": "대기",
+      "announcedAt": "2026-12-31"
+    },
+    "title:인플루엔자감염병퀴즈": {
+      "result": "대기",
+      "announcedAt": "2026-12-31"
+    },
+    "gform:1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw": {
+      "result": "대기",
+      "announcedAt": "2026-12-29"
+    },
+    "gshort:qfMacQre4qAkziS49": {
+      "result": "대기",
+      "announcedAt": "2026-12-29"
+    },
+    "url:https://forms.gle/qfMacQre4qAkziS49": {
+      "result": "대기",
+      "announcedAt": "2026-12-29"
+    },
+    "url:https://docs.google.com/forms/d/e/1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw/viewform": {
+      "result": "대기",
+      "announcedAt": "2026-12-29"
+    },
+    "title:대한어머니회중앙회계란공급안전관리가격인식조사설문이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-29"
+    },
+    "gform:1FAIpQLSd5-hTN4jQeTL40Qbpd5nfUrevHiA-qaCG1wkcHd-5x-CW5CQ": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gshort:rP1Vozxw9sixhWHb7": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "yt:Ub71IwMz27M": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:youtube.com/watch?v=Ub71IwMz27M": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:https://forms.gle/rP1Vozxw9sixhWHb7": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:오홍구독자이벤트씽크웨이토체프키보드증정": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLScymP474Mewh2QPIGJerLE5OsRhD6fYbAzqVHb9S65ccHvEmg": {
+      "result": "대기",
+      "announcedAt": "2026-12-30"
+    },
+    "url:docs.google.com/forms/d/e/1FAIpQLScymP474Mewh2QPIGJerLE5OsRhD6fYbAzqVHb9S65ccHvEmg/viewform": {
+      "result": "대기",
+      "announcedAt": "2026-12-30"
+    },
+    "naverform:ATYFIGQHErI": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "ATYFIGQHErI": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:https://form.naver.com/response/ATYFIGQHErI": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:2026인천관광공사SNS채널만족도조사이벤트": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "naverform:86yvjFbUAhA": {
+      "result": "대기",
+      "announcedAt": "2026-12-22"
+    },
+    "86yvjFbUAhA": {
+      "result": "대기",
+      "announcedAt": "2026-12-22"
+    },
+    "url:https://form.naver.com/response/86yvjFbUAhA": {
+      "result": "대기",
+      "announcedAt": "2026-12-22"
+    },
+    "url:https://naver.me/FXnB9sQA": {
+      "result": "대기",
+      "announcedAt": "2026-12-22"
+    },
+    "yt:r2fgqzLoU3E": {
+      "result": "대기",
+      "announcedAt": "2026-12-22"
+    },
+    "url:youtube.com/watch?v=r2fgqzLoU3E": {
+      "result": "대기",
+      "announcedAt": "2026-12-22"
+    },
+    "gform:1FAIpQLScmcqIxgCa3HzdAhqGQoJ-7Lep1pfgUY7aClspI4g0zAi4ZZQ": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gshort:SAXemzdkEF1TKqyt8": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "yt:Sl2gUrQaTY0": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:youtube.com/watch?v=Sl2gUrQaTY0": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:https://forms.gle/SAXemzdkEF1TKqyt8": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "yt:lh-0dL86Kzg": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:youtube.com/watch?v=lh-0dL86Kzg": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:https://www.youtube.com/watch?v=lh-0dL86Kzg": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "yt:26cMXwF7pzk": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:youtube.com/watch?v=26cMXwF7pzk": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:https://www.youtube.com/watch?v=26cMXwF7pzk": {
       "result": "대기",
       "announcedAt": ""
     }
@@ -7891,6 +8043,179 @@
         "naverform:FfwrcEo28VW"
       ],
       "no": 390
+    },
+    {
+      "no": 391,
+      "appliedAt": "2026-12-19",
+      "platform": "네이버폼",
+      "title": "인플루엔자 감염병 퀴즈 (국립울산검역소)",
+      "prize": "모바일 쿠폰 (10명) — 폼 화면 표시상 네이버페이 1만원권",
+      "deadline": "2026-12-28",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/Jtqvi0Kcwsa",
+      "result": "대기",
+      "announcedAt": "2026-12-31",
+      "note": "어제(12-18) 크레딧 소진으로 제출 직전 멈췄던 건. 로그인 벽 없이 열려(폼 제목 \"'건강, 일거양득!' 《인플루엔자》에 대하여\", 기간 2026-10-06~12-29 00:00) 퀴즈 4문항·참여 경로(온라인 SNS 게시물)·성함 하현우·연락처 01029341122·동의·의견 입력 후 제출 — '답변이 제출되었습니다' 확인.",
+      "keys": [
+        "naverform:Jtqvi0Kcwsa",
+        "Jtqvi0Kcwsa",
+        "url:https://form.naver.com/response/Jtqvi0Kcwsa",
+        "title:인플루엔자감염병퀴즈"
+      ]
+    },
+    {
+      "no": 392,
+      "appliedAt": "2026-12-19",
+      "platform": "구글폼",
+      "title": "대한어머니회중앙회 계란 공급·안전관리·가격 인식조사 설문 이벤트",
+      "prize": "3,000원 기프티콘 · 2000명",
+      "deadline": "2026-12-19",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-29",
+      "note": "forms.gle/qfMacQre4qAkziS49 리다이렉트 실제 폼 ID 1FAIpQLSflt9B2...(색인·이전 결과에 없음). 6페이지 32문항 설문(사육환경번호·산란일자·가격 인식, 안내자료 열람 전후 동일 문항, 인구통계) — 제출 후 '마지막까지 설문에 응해 주셔서 감사합니다. 경품 당첨 및 발송은 12월 29일(화) 예정' 확인.",
+      "keys": [
+        "gform:1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw",
+        "gshort:qfMacQre4qAkziS49",
+        "url:https://forms.gle/qfMacQre4qAkziS49",
+        "url:https://docs.google.com/forms/d/e/1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw/viewform",
+        "title:대한어머니회중앙회계란공급안전관리가격인식조사설문이벤트"
+      ]
+    },
+    {
+      "no": 393,
+      "appliedAt": "2026-12-19",
+      "platform": "유튜브+구글폼",
+      "title": "오홍 구독자 이벤트 씽크웨이 토체프 키보드 증정",
+      "prize": "씽크웨이 토체프 TAUCHE.F V3 CP 키보드 (1명)",
+      "deadline": "2026-12-19",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd5-hTN4jQeTL40Qbpd5nfUrevHiA-qaCG1wkcHd-5x-CW5CQ/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "유튜브 채널 '오홍'(@ohong_desk) 구독 → 영상 'Thinkway TAUCHE.F V3 CP'(https://www.youtube.com/watch?v=Ub71IwMz27M) 좋아요·댓글 게시(@공시혁-u8v, 게시 직후 '0초 전' 확인) → 구글폼(forms.gle/rP1Vozxw9sixhWHb7 → 1FAIpQLSd5-hTN...)에 이메일·닉네임 공시혁·핸들 @공시혁-u8v·옵션(콘페이토, 베어축)·이모티콘 입력·제출(reCAPTCHA 자동 통과 후 '응답이 기록되었습니다' 확인). 폼 안내에 '택배는 착불' 명시.",
+      "keys": [
+        "gform:1FAIpQLSd5-hTN4jQeTL40Qbpd5nfUrevHiA-qaCG1wkcHd-5x-CW5CQ",
+        "gshort:rP1Vozxw9sixhWHb7",
+        "yt:Ub71IwMz27M",
+        "url:youtube.com/watch?v=Ub71IwMz27M",
+        "url:https://forms.gle/rP1Vozxw9sixhWHb7",
+        "title:오홍구독자이벤트씽크웨이토체프키보드증정"
+      ]
+    },
+    {
+      "no": 394,
+      "appliedAt": "2026-12-19",
+      "platform": "구글폼",
+      "title": "2026 한국교통안전공단 SNS 만족도 조사 이벤트",
+      "prize": "컴포즈커피 아메리카노 기프티콘 (200명 추첨)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScymP474Mewh2QPIGJerLE5OsRhD6fYbAzqVHb9S65ccHvEmg/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-30",
+      "note": "1페이지 만족도 설문 → 2페이지에서 인스타그램 @kotsa_kr 팔로우 후 팔로우 상태 캡처(응모/captures/2026-12-19-kotsa-kr-follow.png, 원본 browser/kotsa-kr-follow-header2-2026-12-19-2026-12-19-082450.png) 업로드, 채널 인스타그램 체크·계정 @matzipnote1·성함 하현우·연락처 01029341122·동의 입력 후 제출 — '설문에 참여해 주셔서 감사합니다! 당첨자는 2026년 12월 30일(수) 개별 안내' 확인.",
+      "keys": [
+        "gform:1FAIpQLScymP474Mewh2QPIGJerLE5OsRhD6fYbAzqVHb9S65ccHvEmg",
+        "url:docs.google.com/forms/d/e/1FAIpQLScymP474Mewh2QPIGJerLE5OsRhD6fYbAzqVHb9S65ccHvEmg/viewform"
+      ]
+    },
+    {
+      "no": 395,
+      "appliedAt": "2026-12-19",
+      "platform": "네이버폼",
+      "title": "2026 인천관광공사 SNS 채널 만족도 조사 이벤트",
+      "prize": "메가MGC커피 아메리카노 HOT (50명)",
+      "deadline": "2026-12-20 23:30",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/ATYFIGQHErI",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "로그인 벽 없이 열려 11페이지·35문항 설문 완료(성별 남·30대·거주 지역 '그 외 지역'(경남 진주)·여행 동반 혼자·주로 사용 SNS 유튜브·관심 정보 맛집/여행지 등, 미구독 상태 응답). 성함 하현우·휴대폰 01029341122·동의 후 제출 — '답변이 제출되었습니다' 확인.",
+      "keys": [
+        "naverform:ATYFIGQHErI",
+        "ATYFIGQHErI",
+        "url:https://form.naver.com/response/ATYFIGQHErI",
+        "title:2026인천관광공사SNS채널만족도조사이벤트"
+      ]
+    },
+    {
+      "no": 396,
+      "appliedAt": "2026-12-19",
+      "platform": "유튜브+네이버폼",
+      "title": "[DB Group] DB그룹 12월 유튜브 이벤트",
+      "prize": "배달의민족 2만원 모바일금액권(1명), 투썸플레이스 떠먹는 티라미수(5명), 메가MGC커피 HOT아메리카노(10명)",
+      "deadline": "2026-12-19",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=r2fgqzLoU3E",
+      "result": "대기",
+      "announcedAt": "2026-12-22",
+      "note": "DB Group 채널 구독·영상 좋아요 후 설명란 설문 링크(https://naver.me/FXnB9sQA → form.naver.com/response/86yvjFbUAhA, 폼 기간 12.1~12.31 표시)가 로그인 벽 없이 열려 최애 겨울 간식 '붕어빵' 선택·닉네임 공시혁·성함 하현우·채널 URL·01029341122·동의 제출 — '답변이 제출되었습니다' 확인.",
+      "keys": [
+        "naverform:86yvjFbUAhA",
+        "86yvjFbUAhA",
+        "url:https://form.naver.com/response/86yvjFbUAhA",
+        "url:https://naver.me/FXnB9sQA",
+        "yt:r2fgqzLoU3E",
+        "url:youtube.com/watch?v=r2fgqzLoU3E"
+      ]
+    },
+    {
+      "no": 397,
+      "appliedAt": "2026-12-19",
+      "platform": "유튜브+구글폼",
+      "title": "[몽슈] 두근두근타운 리딤코드 2종 공개! (+굿즈 이벤트)",
+      "prize": "양산+인형 3종 세트 1명, 블랑코 인형+고양이 가챠 2명, 애니 인형+고양이 가챠 2명, 바냐 인형+고양이 가챠 2명 (뱃지 포함)",
+      "deadline": "2026-12-19",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=Sl2gUrQaTY0",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "몽슈 채널 구독·영상 좋아요·댓글 게시(@공시혁-u8v, 게시 직후 '0초 전' 확인) → 설명란 구글폼(forms.gle/SAXemzdkEF1TKqyt8 → 1FAIpQLScmcqIxgCa3HzdAhqGQoJ-7Lep1pfgUY7aClspI4g0zAi4ZZQ)에서 만 14세 이상 동의·핸들 @공시혁-u8v·성함 하현우·010-2934-1122·주소(52831 경상남도 진주시 사들로 157 관리사무소)·이메일·받고 싶은 굿즈(블랑코 인형+고양이 가챠)·미션 체크·개인정보 동의 제출 — '응답이 기록되었습니다' 확인.",
+      "keys": [
+        "gform:1FAIpQLScmcqIxgCa3HzdAhqGQoJ-7Lep1pfgUY7aClspI4g0zAi4ZZQ",
+        "gshort:SAXemzdkEF1TKqyt8",
+        "yt:Sl2gUrQaTY0",
+        "url:youtube.com/watch?v=Sl2gUrQaTY0",
+        "url:https://forms.gle/SAXemzdkEF1TKqyt8"
+      ]
+    },
+    {
+      "no": 398,
+      "appliedAt": "2026-12-19",
+      "platform": "유튜브",
+      "title": "[오늘의 형태] 기본기 탄탄 그 이상의 풀배열 키보드! 앱코 A108K 추천하는 3가지 이유!",
+      "prize": "앱코 A108K 맘모스축 말차 그린 1명",
+      "deadline": "2026-12-19",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=lh-0dL86Kzg",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "오늘의 형태 채널 구독·영상 좋아요·댓글 게시 — 이벤트 규칙대로 댓글 머리말에 [또록또록] 표기(@공시혁-u8v, 게시 직후 '0초 전' 확인).",
+      "keys": [
+        "yt:lh-0dL86Kzg",
+        "url:youtube.com/watch?v=lh-0dL86Kzg",
+        "url:https://www.youtube.com/watch?v=lh-0dL86Kzg"
+      ]
+    },
+    {
+      "no": 399,
+      "appliedAt": "2026-12-19",
+      "platform": "유튜브",
+      "title": "[지몽드부부] 베트남 골프여행｜한국인은 왜 하노이의 산속에 골프장을 만들었을까? 직접 경험한 피닉스CC",
+      "prize": "데이비드 2세대 우디치퍼 1개(1명), 데이비드 고반발 골프공 P1 20구(3명)",
+      "deadline": "2026-12-19",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=26cMXwF7pzk",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "지몽드부부 채널 구독·영상 좋아요·댓글 게시 — 이벤트 규칙대로 '데이비드 우디치퍼가 필요한 이유'를 적어 @공시혁-u8v로 게시(게시 직후 '0초 전' 확인).",
+      "keys": [
+        "yt:26cMXwF7pzk",
+        "url:youtube.com/watch?v=26cMXwF7pzk",
+        "url:https://www.youtube.com/watch?v=26cMXwF7pzk"
+      ]
     }
   ]
 }
