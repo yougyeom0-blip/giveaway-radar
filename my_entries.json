@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 927,
+ "count": 928,
  "summary": {
-  "total": 927,
+  "total": 928,
   "won": 3,
   "lost": 32,
-  "wait": 892,
+  "wait": 893,
   "withAnnounce": 291,
   "announcePassed": 83
  },
@@ -3271,6 +3271,14 @@
    "announcedAt": "2026-12-30"
   },
   "url:form.naver.com/response/AfJ4VwFUBhq": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "nform:Ls7MXaHMEvA": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "url:form.naver.com/response/Ls7MXaHMEvA": {
    "result": "대기",
    "announcedAt": "2026-12-30"
   }
@@ -19344,6 +19352,23 @@
    "note": "무로그인 네이버폼 25문항 한 페이지 · 플랫폼 이용경험 없음·소속 기타·경남·30~39세·일반자료 이용 · 사용성 14문항(그렇다/보통) · 2027 콘텐츠 형태 마이크로러닝 · 특강 주제 해양생물·갯벌·해양과학 · 주관식 갯벌 체험 일정 한눈에 제안 · 개인정보 2건 동의 · 이진호 / 010-5855-5709 → \"답변이 제출되었습니다\" · 발표 12/30",
    "announcedAt": "2026-12-30",
    "no": 944,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "네이버폼",
+   "title": "경기도 뉴스레터 퀴즈 미션 4주차 정답 제출 (나의 경기도 핫)",
+   "prize": "네이버페이 포인트 5천원 (매주 50명·총 200명)",
+   "deadline": "2026-12-21",
+   "url": "https://form.naver.com/response/Ls7MXaHMEvA",
+   "keys": [
+    "nform:Ls7MXaHMEvA",
+    "url:form.naver.com/response/Ls7MXaHMEvA"
+   ],
+   "note": "경기도 뉴스레터 이벤트 페이지(event26.do) → 정답 제출 폼 무로그인 열림 · 제5차 국가ㅊㄷㅁ 구축계획 → 정답 \"철도망\" · 구독 이메일란은 미구독이라 비움 · 01058555709 · 개인정보 2건 동의 → \"답변이 제출되었습니다\" · 발표 12/30",
+   "announcedAt": "2026-12-30",
+   "no": 945,
    "appliedAt": "2026-12-18",
    "result": "대기",
    "deadlineTime": ""
