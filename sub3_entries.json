@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T09:55:06+09:00",
+  "generatedAt": "2026-12-18T10:25:27+09:00",
   "today": "2026-12-18",
   "source": "서브폰 3 장부",
-  "count": 349,
+  "count": 350,
   "summary": {
-    "total": 349,
+    "total": 350,
     "won": 1,
     "lost": 15,
-    "wait": 333,
+    "wait": 334,
     "withAnnounce": 170,
     "announcePassed": 49
   },
@@ -1062,6 +1062,14 @@
     "yt:y__8cP3wI28": {
       "result": "대기",
       "announcedAt": "2026-12-21"
+    },
+    "naverform:AndKKmkAplc": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "host:정읍시정신건강복지센터": {
+      "result": "대기",
+      "announcedAt": ""
     }
   },
   "entries": [
@@ -6942,6 +6950,23 @@
       "keys": [
         "gform:1FAIpQLSdR6Sz4Kwf4neN3FCoIcp_-wSIgBZvmnUQgdsMuGASvPFAKcA",
         "yt:y__8cP3wI28"
+      ]
+    },
+    {
+      "no": 351,
+      "appliedAt": "2026-12-18",
+      "platform": "네이버폼",
+      "title": "정읍시정신건강복지센터 12월 정신건강 가로세로 낱말퀴즈 이벤트",
+      "prize": "맥도날드 불고기버거 세트 · 100명",
+      "deadline": "2026-12-18",
+      "deadlineTime": "18:00",
+      "url": "https://form.naver.com/response/AndKKmkAplc",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "로그인 벽 없이 열려 제출 완료 — 개인정보 수집·제3자 제공 동의 2건 체크, 이름·생년월일(1991-02-18)·연락처·주소(도로명 검색 52831 경상남도 진주시 사들로 157 + 상세 관리사무소)·경로 '기타' 입력, 가로세로 낱말퀴즈 정답 '행동활성화'·'무기력' 입력 후 제출. 제출 후 재접속 시 '이미 참여한 설문입니다' 문구로 접수 확인",
+      "keys": [
+        "naverform:AndKKmkAplc",
+        "host:정읍시정신건강복지센터"
       ]
     }
   ]
