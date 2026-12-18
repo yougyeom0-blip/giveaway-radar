@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 925,
+ "count": 926,
  "summary": {
-  "total": 925,
+  "total": 926,
   "won": 3,
   "lost": 32,
-  "wait": 890,
+  "wait": 891,
   "withAnnounce": 291,
   "announcePassed": 83
  },
@@ -3257,6 +3257,14 @@
   "url:youtube.com/shorts/O-hUScoNUL8": {
    "result": "대기",
    "announcedAt": "2026-12-29"
+  },
+  "nform:GBYgnFB5Gql": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "url:form.naver.com/response/GBYgnFB5Gql": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
   }
  },
  "entries": [
@@ -19294,6 +19302,23 @@
    "note": "광명시 신규 구독(벨)·좋아요 기존 · 댕냥이 돔구장 쇼츠 응원 댓글 @jangbagunirob 0초 전 · 폼(동의·@jangbagunirob·이진호·010-5855-5709·댓글 캡처 gwangmyeong_comment·구독 캡처 gwangmyeong_sub 업로드) → \"응답이 기록되었습니다\" · 발표 12/29",
    "announcedAt": "2026-12-29",
    "no": 942,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "네이버폼",
+   "title": "[arte라이브러리] 디지털도서관 개편 만족도 조사 (한국문화예술교육진흥원)",
+   "prize": "메가커피 아메리카노 100명 + 네이버페이 1만원 15명·5천원 50명 (165명)",
+   "deadline": "2026-12-18",
+   "url": "https://form.naver.com/response/GBYgnFB5Gql",
+   "keys": [
+    "nform:GBYgnFB5Gql",
+    "url:form.naver.com/response/GBYgnFB5Gql"
+   ],
+   "note": "무로그인 네이버폼 5페이지 · 30대·남성·직업 기타(일반인)·경로 \"이번 조사를 통해 처음 접함\"·이용기간 일주일 이내·첫 방문·목적 최신 소식/트렌드 · 만족도 10문항(4·4·4·4·4·3·4·3·3·3) · 종합 4점·AI검색 \"그렇다\"·전자책 \"보통\"·개선 AI 정확성+일반 검색 편의성 · 주관식 \"AI 검색 근거 원문 링크 표시·자료 유형 필터\" · 이진호·01058555709 제출 → \"답변이 제출되었습니다\" · 발표 12/22",
+   "announcedAt": "2026-12-22",
+   "no": 943,
    "appliedAt": "2026-12-18",
    "result": "대기",
    "deadlineTime": ""
