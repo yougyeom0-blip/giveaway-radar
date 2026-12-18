@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-18T18:50:00+09:00",
+ "generatedAt": "2026-12-18T19:20:00+09:00",
  "today": "2026-12-18",
  "source": "서브폰 1 장부 770",
- "count": 789,
+ "count": 802,
  "summary": {
-  "total": 789,
+  "total": 802,
   "won": 1,
   "lost": 12,
-  "wait": 776
+  "wait": 789
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1300,7 +1300,46 @@
   "yt:NRxnwTv3cV0": 788,
   "title:한국산업단지공단브이로그시청퀴즈": 788,
   "gform:1FAIpQLSdD2wJFjaMRCBYGZ_iV0GRqnH9alv7943j5bpcsoavk7TjopQ": 789,
-  "title:군포시청소년재단SNS만족도조사2차": 789
+  "title:군포시청소년재단SNS만족도조사2차": 789,
+  "gform:1FAIpQLSc14jhLmaXM9A4efgbWN39uCY7xSjqiL4a52xhBzrT7y1sc-Q": 790,
+  "yt:6_T7MAdGvaU": 790,
+  "yt:@Hi-HHI": 790,
+  "title:HD현대중공업12월의헤비산타광고댓글": 790,
+  "naverform:B0EauVj5K7z": 791,
+  "yt:_sI2Db0xL28": 791,
+  "title:KIEP2027년세계경제전망퀴즈": 791,
+  "naverform:vm5gRxwRh7": 792,
+  "yt:UgkxJh19WYhqYZGmGUnlP6BFXke-xl3IznnS": 792,
+  "title:기본의발견EP03돌봄편댓글이벤트": 792,
+  "naverform:3etAUh73WhA": 793,
+  "yt:Ugkx__HGd6vCjo1vshZqQJxc-7jwlu0ovS21": 793,
+  "title:기본의발견EP01수도권도심편댓글이벤트": 793,
+  "gform:1FAIpQLScvOOeO3Vly8461R84xOpdilS_qYuYPGShjIUE5pYNE5rlMjg": 794,
+  "yt:ajkRJ7WrZIo": 794,
+  "yt:@AussieBeefKorea": 794,
+  "title:호주청정우채고의밥차시즌2EP1": 794,
+  "yt:_XHOlzfp_4Y": 795,
+  "yt:@NH_SANGHO": 795,
+  "title:NH지갑참견3편잔고의목마른사람들": 795,
+  "yt:T7x2AP3rX1U": 796,
+  "title:SPC컬리너리아카데미연말퀴즈": 796,
+  "naverform:1cx9dHT1Eam": 797,
+  "yt:pGGN3ZsNYXM": 797,
+  "title:미래에셋스마트머니두친구EP3댓글이벤트": 797,
+  "yt:r44nwfu18Nc": 798,
+  "title:이순채Q가없는QnA구독자이벤트": 798,
+  "naverform:6kuTAfwX9Y3": 799,
+  "yt:ri8QMKGuFUw": 799,
+  "yt:@국립충남기상과학관": 799,
+  "title:국립충남기상과학관기상이구출대작전": 799,
+  "naverform:9PYkOuSiDXp": 800,
+  "yt:OHJUkKeEqrY": 800,
+  "title:5분미국유튜브댓글EVENT10회차": 800,
+  "gform:1FAIpQLSevGmzGUZfY7jrhma-7IF3nOha7YJpZ1MGTUp_BwIatFcnBTw": 801,
+  "yt:a4v5ZljF2zc": 801,
+  "title:BeFMKids유튜브채널만족도조사": 801,
+  "url:dinnerqueen.net/taste/1708739": 802,
+  "title:고창노을수산민물장어": 802
  },
  "entries": [
   {
@@ -14387,6 +14426,240 @@
    "note": "구글폼 설문 제출(관외 거주 일반 시민·남/30대·이용경험 없음·SNS 만족도 5점·유튜브/인스타·개선의견·성명/연락처·동의)",
    "announcedAt": "",
    "no": 789,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "HD현대중공업 12월의 헤비산타 광고 댓글 이벤트",
+   "prize": "아이스 아메리카노 (30명)",
+   "deadline": "2026-12-18",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSc14jhLmaXM9A4efgbWN39uCY7xSjqiL4a52xhBzrT7y1sc-Q/viewform",
+   "keys": [
+    "gform:1FAIpQLSc14jhLmaXM9A4efgbWN39uCY7xSjqiL4a52xhBzrT7y1sc-Q",
+    "yt:6_T7MAdGvaU",
+    "yt:@Hi-HHI",
+    "title:HD현대중공업12월의헤비산타광고댓글"
+   ],
+   "note": "허니팁(@허니팁들) 신규 구독·좋아요 + 조선소 헤비산타 영상 댓글(크리스마스 소원) → 구글폼에 계정·구독중 스크린샷·휴대폰·동의 제출 완료(발표 12/23)",
+   "announcedAt": "2026-12-23",
+   "no": 790,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "KIEP 2027년 세계경제 전망 퀴즈 이벤트",
+   "prize": "네이버페이 5,000원 상품권 (50명)",
+   "deadline": "2026-12-18",
+   "url": "https://form.naver.com/response/B0EauVj5K7z",
+   "keys": [
+    "naverform:B0EauVj5K7z",
+    "yt:_sI2Db0xL28",
+    "title:KIEP2027년세계경제전망퀴즈"
+   ],
+   "note": "허니팁 신규 구독·좋아요 + 네이버폼(정답 3.2%·인공지능(AI)·유튜브 경로·@허니팁들·성함·연락처) + KIEP 영상보고서에 참여완료 댓글 등록 완료(발표 12/24)",
+   "announcedAt": "2026-12-24",
+   "no": 791,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "기본사회위원회 기본의 발견 EP.03 돌봄 편 댓글 이벤트",
+   "prize": "메가커피 ICE 아메리카노 (50명)",
+   "deadline": "2026-12-25",
+   "url": "https://form.naver.com/response/vm5gRxwRh7",
+   "keys": [
+    "naverform:vm5gRxwRh7",
+    "yt:UgkxJh19WYhqYZGmGUnlP6BFXke-xl3IznnS",
+    "title:기본의발견EP03돌봄편댓글이벤트"
+   ],
+   "note": "허니팁 게시물 좋아요·댓글(돌봄 고민) + 네이버폼에 닉네임·구독 인증샷·댓글 인증샷·성함·연락처·동의 제출 완료",
+   "announcedAt": "",
+   "no": 792,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "기본사회위원회 기본의 발견 EP.01 수도권 도심 편 댓글 이벤트",
+   "prize": "메가커피 ICE 아메리카노 (50명)",
+   "deadline": "2026-12-18",
+   "url": "https://form.naver.com/response/3etAUh73WhA",
+   "keys": [
+    "naverform:3etAUh73WhA",
+    "yt:Ugkx__HGd6vCjo1vshZqQJxc-7jwlu0ovS21",
+    "title:기본의발견EP01수도권도심편댓글이벤트"
+   ],
+   "note": "허니팁 게시물 좋아요·댓글(통근시간 고민) 기등록 확인 + 네이버폼에 닉네임·구독 인증샷·댓글 인증샷·성함·연락처·동의 제출 완료",
+   "announcedAt": "",
+   "no": 793,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "호주청정우 채고의 밥차 시즌2 EP.1 유튜브 댓글 이벤트",
+   "prize": "와규세트 20만원 상당(10명)·와규세트 5만원 상당(20명)·올리브영 3만원권(30명) (60명)",
+   "deadline": "2026-12-27",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScvOOeO3Vly8461R84xOpdilS_qYuYPGShjIUE5pYNE5rlMjg/viewform",
+   "keys": [
+    "gform:1FAIpQLScvOOeO3Vly8461R84xOpdilS_qYuYPGShjIUE5pYNE5rlMjg",
+    "yt:ajkRJ7WrZIo",
+    "yt:@AussieBeefKorea",
+    "title:호주청정우채고의밥차시즌2EP1"
+   ],
+   "note": "허니팁 신규 구독·좋아요 + 댓글(시청 소감·유도 꿈나무 응원) → 구글폼에 유튜브 아이디·인스타·성함·연락처·배송지·댓글 캡처·구독 체크 제출 완료(발표 2027-01-06)",
+   "announcedAt": "2027-01-06",
+   "no": 794,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "NH농협상호금융 NH지갑참견 3편 댓글 이벤트 (잔고의 목마른 사람들)",
+   "prize": "투썸플레이스 아메리카노 R (100명)",
+   "deadline": "2026-12-31",
+   "url": "https://www.youtube.com/watch?v=_XHOlzfp_4Y",
+   "keys": [
+    "yt:_XHOlzfp_4Y",
+    "yt:@NH_SANGHO",
+    "title:NH지갑참견3편잔고의목마른사람들"
+   ],
+   "note": "허니팁 신규 구독·좋아요 + 댓글(줄이고 싶은 지출 항목과 이유) 등록 완료 — 폼 없음(발표 2027-01-04 커뮤니티 공지)",
+   "announcedAt": "2027-01-04",
+   "no": 795,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "SPC 컬리너리 아카데미 2026 연말맞이 전문가 양성과정 퀴즈 이벤트",
+   "prize": "해피콘 5,000원권 (유튜브 25명·인스타 25명)",
+   "deadline": "2026-12-31",
+   "url": "https://www.youtube.com/watch?v=T7x2AP3rX1U",
+   "keys": [
+    "yt:T7x2AP3rX1U",
+    "title:SPC컬리너리아카데미연말퀴즈"
+   ],
+   "note": "허니팁 신규 구독·좋아요 + 댓글(퀴즈 정답 4개: 주2일(화·수/목·금)·파티세리 인텐시브·주5일수업(월이론, 화~금실습)·O) 등록 완료(발표 2027-01-04)",
+   "announcedAt": "2027-01-04",
+   "no": 796,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "미래에셋 스마트머니 두 친구 EP.3 댓글 이벤트 (장기투자의 결말은?)",
+   "prize": "버거킹 몬스터와퍼세트 (80명)",
+   "deadline": "2026-12-22",
+   "url": "https://form.naver.com/response/1cx9dHT1Eam",
+   "keys": [
+    "naverform:1cx9dHT1Eam",
+    "yt:pGGN3ZsNYXM",
+    "title:미래에셋스마트머니두친구EP3댓글이벤트"
+   ],
+   "note": "허니팁 기존 구독·좋아요 + 댓글(이상적인 노후의 모습) + 네이버폼(만14세 이상·동의·이메일·연락처·닉네임·핸들) 제출 완료(발표 12/24)",
+   "announcedAt": "2026-12-24",
+   "no": 797,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "이순채 Q가 없는 QnA 그리고 구독자 이벤트",
+   "prize": "이삭토스트 1만원 금액권 (100명: 랜덤 90+픽 10)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "23:59",
+   "url": "https://www.youtube.com/watch?v=r44nwfu18Nc",
+   "keys": [
+    "yt:r44nwfu18Nc",
+    "title:이순채Q가없는QnA구독자이벤트"
+   ],
+   "note": "허니팁 신규 구독·좋아요 + 댓글(시청 소감) 등록 완료 — 발표 12/28 커뮤니티 공지, 당첨 시 구글폼 제출 필요",
+   "announcedAt": "2026-12-28",
+   "no": 798,
+   "appliedAt": "2026-12-18",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "국립충남기상과학관 2026년 겨울 유튜브 구독자 이벤트 (기상이 구출 대작전 퀴즈)",
+   "prize": "스타벅스 카페라떼 기프티콘 (50명)",
+   "deadline": "2026-12-26",
+   "deadlineTime": "10:00",
+   "url": "https://form.naver.com/response/6kuTAfwX9Y3",
+   "keys": [
+    "naverform:6kuTAfwX9Y3",
+    "yt:ri8QMKGuFUw",
+    "yt:@국립충남기상과학관",
+    "title:국립충남기상과학관기상이구출대작전"
+   ],
+   "note": "허니팁 신규 구독(구독중 캡처) + 네이버폼(동의·정답 ③한파특보·성함·연락처·구독 인증 사진) 제출 완료(발표 12/26 16:00)",
+   "announcedAt": "2026-12-26",
+   "no": 799,
+   "appliedAt": "2026-12-18",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "[5분미국] 유튜브 댓글 EVENT 10회차 (TIGER ETF)",
+   "prize": "스타벅스 모바일 쿠폰 (50명)",
+   "deadline": "2027-01-09",
+   "url": "https://form.naver.com/response/9PYkOuSiDXp",
+   "keys": [
+    "naverform:9PYkOuSiDXp",
+    "yt:OHJUkKeEqrY",
+    "title:5분미국유튜브댓글EVENT10회차"
+   ],
+   "note": "허니팁 신규 구독·좋아요 + 댓글(정답 2번 TIGER 미국3개지수액티브 ETF + 시청 후기) + 네이버폼(동의 2건·정답 2·댓글 캡처·성함·연락처) 제출 완료",
+   "announcedAt": "",
+   "no": 800,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "BeFM Kids 유튜브 채널 만족도 조사 이벤트",
+   "prize": "AirPods Pro 3 (3명)·레고 시티 공항 소방 트럭 (2명)·네이버페이 1만원 (30명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "10:00",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSevGmzGUZfY7jrhma-7IF3nOha7YJpZ1MGTUp_BwIatFcnBTw/viewform",
+   "keys": [
+    "gform:1FAIpQLSevGmzGUZfY7jrhma-7IF3nOha7YJpZ1MGTUp_BwIatFcnBTw",
+    "yt:a4v5ZljF2zc",
+    "title:BeFMKids유튜브채널만족도조사"
+   ],
+   "note": "허니팁 신규 구독 + 구글폼 만족도 조사(남·30대·매우만족·Q4~Q7 선택·자유의견·성함·연락처·동의) 제출 완료",
+   "announcedAt": "",
+   "no": 801,
+   "appliedAt": "2026-12-18",
+   "result": "대기"
+  },
+  {
+   "platform": "디너의여왕 체험단",
+   "title": "[고창노을수산] 민물장어 0차 (배송형)",
+   "prize": "손질 민물장어 600g (약 29,900원 상당)",
+   "deadline": "2026-12-27",
+   "url": "https://dinnerqueen.net/taste/1708739",
+   "keys": [
+    "url:dinnerqueen.net/taste/1708739",
+    "title:고창노을수산민물장어"
+   ],
+   "note": "디너의여왕 블로그 채널로 신청 완료(수령인·배송지·연락처 입력, 신청완료 확인) · 경쟁 183/10명 · 발표 12.28 · 리뷰 12.29~2027.01.12 (사진 15장↑·영상 1개·배너·키워드 필수)",
+   "announcedAt": "2026-12-28",
+   "no": 802,
    "appliedAt": "2026-12-18",
    "result": "대기",
    "deadlineTime": ""
