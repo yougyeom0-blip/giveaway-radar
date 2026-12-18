@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-18T11:20:00+09:00",
+ "generatedAt": "2026-12-18T12:10:00+09:00",
  "today": "2026-12-18",
  "source": "서브폰 2 장부 944",
- "count": 1004,
+ "count": 1008,
  "summary": {
-  "total": 998,
+  "total": 1008,
   "won": 1,
   "lost": 2,
-  "wait": 995,
-  "withAnnounce": 611,
+  "wait": 1005,
+  "withAnnounce": 615,
   "announcePassed": 0
  },
  "byKey": {
@@ -2249,7 +2249,15 @@
   "url:docsgooglecom/forms/d/e/1FAIpQLScYElu26Ul6edLGlHMtM34BigwtiXm6VQPHvNdOB5JoGN6fDQ": 1003,
   "title:공공디자인 파일럿 국민수요 발굴 캠페인": 1003,
   "url:docsgooglecom/forms/d/e/1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA": 1004,
-  "title:서울시자살예방센터 노년 자살예방 영상 퀴즈": 1004
+  "title:서울시자살예방센터 노년 자살예방 영상 퀴즈": 1004,
+  "gform:1FAIpQLSdN4V48Uu7FZbzPlMogxyxXrI4RCx31qIGQZ5ve9L1_ZxNAsw": 1005,
+  "url:docs.google.com/forms/d/e/1faipqlsdn4v48uu7fzbzplmogxyxxri4rcx31qigqz5ve9l1_zxnasw/viewform": 1005,
+  "title:2026 함께학교 이용자 만족도 조사": 1005,
+  "title:노루페인트 페인트잇수다 2027 노루 다이어리·캘린더 선물 이벤트": 1006,
+  "gform:1FAIpQLSdPdt9OVQs3WfXWs_6zD-DuJMZ3k3feLRo5_VXzrnDOL1kTew": 1007,
+  "url:docs.google.com/forms/d/e/1faipqlsdpdt9ovqs3wfxws_6zd-dujmz3k3felro5_vxzrndol1ktew/viewform": 1007,
+  "title:2026년도 경기도경제과학진흥원 대표 홈페이지 만족도 조사": 1007,
+  "title:롯데캐슬 부탁캐요 EP.03 댓글 이벤트": 1008
  },
  "entries": [
   {
@@ -19649,6 +19657,58 @@
     "url:docsgooglecom/forms/d/e/1FAIpQLSdxDsIQkrq0hI_2BnB-rZpNF4I8_rn1asyg1hw38zdCYm6gxA",
     "title:서울시자살예방센터 노년 자살예방 영상 퀴즈"
    ]
+  },
+  {
+   "no": 1005,
+   "appliedAt": "2026-12-18",
+   "title": "2026 함께학교 이용자 만족도 조사",
+   "prize": "모바일 편의점 5,000원권 100명",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdN4V48Uu7FZbzPlMogxyxXrI4RCx31qIGQZ5ve9L1_ZxNAsw/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "11문항 만족도 조사 제출(휴대전화 번호 입력, '응답이 기록되었습니다' 확인) / 발표 12-22 예정. 주관식에 정책제안 게시판 접근성 개선 의견"
+  },
+  {
+   "no": 1006,
+   "appliedAt": "2026-12-18",
+   "title": "노루페인트 페인트잇수다 2027 노루 다이어리·캘린더 선물 이벤트",
+   "prize": "2027 다이어리·캘린더 50명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=jOAcFmzBbm8",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "유튜브 댓글 게시(@gamethreesang 0초 전 확인) + 배송정보 폼(forms.gle/rUuJ8uhcUUJJJq7HA) 제출 완료. 발표일 미명시"
+  },
+  {
+   "no": 1007,
+   "appliedAt": "2026-12-18",
+   "title": "2026년도 경기도경제과학진흥원 대표 홈페이지 만족도 조사",
+   "prize": "기프티콘 등 소정의 상품",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdPdt9OVQs3WfXWs_6zD-DuJMZ3k3feLRo5_VXzrnDOL1kTew/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "7페이지 만족도 조사 제출(완료 문구 확인). 주관식에 공고 마감임박 알림 기능 제안"
+  },
+  {
+   "no": 1008,
+   "appliedAt": "2026-12-18",
+   "title": "롯데캐슬 부탁캐요 EP.03 댓글 이벤트",
+   "prize": "롯데상품권 1만원 10명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=cEgjHEyFOOY",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "오케롯캐 채널 구독·좋아요 상태로 댓글 게시(@gamethreesang 0초 전 확인)"
   }
  ]
 }
