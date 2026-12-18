@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T10:05:00+09:00",
+ "generatedAt": "2026-12-18T10:10:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 909,
+ "count": 910,
  "summary": {
-  "total": 909,
+  "total": 910,
   "won": 3,
   "lost": 32,
-  "wait": 874,
+  "wait": 875,
   "withAnnounce": 291,
   "announcePassed": 83
  },
@@ -3097,6 +3097,14 @@
   "url:youtube.com/post/Ugkx7lR9KAuA6qcBSNsBKsTKsDDn_lP-AiDw": {
    "result": "대기",
    "announcedAt": "2026-12-28"
+  },
+  "yt:j6lIV92aAmU": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "url:youtube.com/watch?v=j6lIV92aAmU": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
   }
  },
  "entries": [
@@ -18856,6 +18864,23 @@
    "appliedAt": "2026-12-18",
    "result": "대기",
    "announcedAt": "2026-12-28",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "나니까 NANNIKA 댓글 이벤트 (우리 집 냄새 빌런 고발)",
+   "prize": "대용량 고체 퍼퓸 탈취제 850g (5명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=j6lIV92aAmU",
+   "keys": [
+    "yt:j6lIV92aAmU",
+    "url:youtube.com/watch?v=j6lIV92aAmU"
+   ],
+   "note": "나니까 NANNIKA 신규 구독·좋아요 161→162 · \"우리 집 냄새 빌런\" 사연 댓글 @jangbagunirob 등록(1초 전) · 폼 없음 · 발표 12/22 공구 마감 때",
+   "no": 927,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
    "deadlineTime": ""
   }
  ]
