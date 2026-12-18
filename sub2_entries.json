@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-18T10:20:39+09:00",
+ "generatedAt": "2026-12-18T10:22:46+09:00",
  "today": "2026-12-18",
  "source": "서브폰 2 장부 944",
- "count": 993,
+ "count": 994,
  "summary": {
-  "total": 993,
+  "total": 994,
   "won": 1,
   "lost": 2,
-  "wait": 990,
-  "withAnnounce": 607,
+  "wait": 991,
+  "withAnnounce": 608,
   "announcePassed": 0
  },
  "byKey": {
@@ -2239,7 +2239,9 @@
   "url:instagracom/p/DgtWWDGAW68": 992,
   "title:29 뷰티 루틴 써보고 싶은 뷰티템 댓글 이벤트 (29CM)": 992,
   "url:instagracom/p/Dg1IyVIAPdT": 993,
-  "title:EBS AI고전 〈군주론〉 밸런스 게임 댓글": 993
+  "title:EBS AI고전 〈군주론〉 밸런스 게임 댓글": 993,
+  "url:instagracom/p/DgydWbdga0d": 994,
+  "title:천안시도서관본부 연말 인스타그램 댓글 이벤트 (나에게 선물하고 싶은 책)": 994
  },
  "entries": [
   {
@@ -19451,6 +19453,23 @@
    "keys": [
     "url:instagracom/p/Dg1IyVIAPdT",
     "title:EBS AI고전 〈군주론〉 밸런스 게임 댓글"
+   ]
+  },
+  {
+   "no": 994,
+   "appliedAt": "2026-12-18",
+   "title": "천안시도서관본부 연말 인스타그램 댓글 이벤트 (나에게 선물하고 싶은 책)",
+   "prize": "모바일 문화상품권 5,000원권 (20명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgydWbdga0d/",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "팔로우 신규·좋아요(1477→1478) 후 '칼의 노래' 선물하고 싶은 책 댓글 게시(2438→2439 확인)",
+   "keys": [
+    "url:instagracom/p/DgydWbdga0d",
+    "title:천안시도서관본부 연말 인스타그램 댓글 이벤트 (나에게 선물하고 싶은 책)"
    ]
   }
  ]
