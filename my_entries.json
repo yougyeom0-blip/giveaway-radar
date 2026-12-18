@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T14:10:00+09:00",
+ "generatedAt": "2026-12-18T14:40:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 975,
+ "count": 979,
  "summary": {
-  "total": 975,
+  "total": 979,
   "won": 3,
   "lost": 39,
-  "wait": 933,
+  "wait": 937,
   "withAnnounce": 324,
   "announcePassed": 82
  },
@@ -3513,6 +3513,38 @@
   "url:forms.gle/xRFGcsYS2BaRK2238": {
    "result": "대기",
    "announcedAt": "2026-12-22"
+  },
+  "yt:YW8XcjU6kw4": {
+   "result": "대기",
+   "announcedAt": "2026-12-19"
+  },
+  "url:youtube.com/watch?v=YW8XcjU6kw4": {
+   "result": "대기",
+   "announcedAt": "2026-12-19"
+  },
+  "yt:1GUpUpyIm-Q": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "url:youtube.com/watch?v=1GUpUpyIm-Q": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "yt:UtPRdlXTzbA": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "url:youtube.com/watch?v=UtPRdlXTzbA": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "yt:d4lROrl_Nbc": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "url:youtube.com/watch?v=d4lROrl_Nbc": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
   }
  },
  "entries": [
@@ -20416,6 +20448,74 @@
    "announcedAt": "2026-12-22",
    "note": "예원로그 yewonlog 신규 구독·좋아요 · 예원로그에게 하고 싶은 말 댓글 @jangbagunirob 0초 전 · 구글폼(유튜브 @jangbagunirob·댓글·이진호·010-5855-5709·52779 주소·동의) → \"응답이 기록되었습니다\" · 발표 12/22",
    "no": 992,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[🎁구독자이벤트🎁] 독거미 키보드세트 모두 쏩니다! (AULA AC110)",
+   "prize": "AULA AC110 키보드+마우스 세트 블랙 1명·화이트 1명 (총 2명)",
+   "deadline": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=YW8XcjU6kw4",
+   "keys": [
+    "yt:YW8XcjU6kw4",
+    "url:youtube.com/watch?v=YW8XcjU6kw4"
+   ],
+   "announcedAt": "2026-12-19",
+   "note": "키덕일상 기구독(맞춤설정 알림)·좋아요 1,085→1,086 · 조건대로 댓글 맨 앞 [블랙줘] + 원하는 색상·타건 소감 댓글 @jangbagunirob 0초 전 · 공개 구독·좋아요 완료 · 폼 없음 · 발표 12/19",
+   "no": 993,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[ENG&INDO SUB] 한국 초등교사가 소디엑(XODIAC) 앨범 10장을 쏩니다 | 구독자 무료 나눔",
+   "prize": "소디엑(XODIAC) 4번째 싱글 앨범 《Alibi》 (총 10명, 전 세계 무료배송)",
+   "deadline": "2026-12-24",
+   "url": "https://www.youtube.com/watch?v=1GUpUpyIm-Q",
+   "keys": [
+    "yt:1GUpUpyIm-Q",
+    "url:youtube.com/watch?v=1GUpUpyIm-Q"
+   ],
+   "announcedAt": "2026-12-24",
+   "note": "츄츄서방님 기구독(맞춤설정 알림)·좋아요 103→104 · 응원 댓글(인도네시아 활동 응원·리오 최애) @jangbagunirob 0초 전 · 폼 없음 · 발표 12/24 크리스마스이브",
+   "no": 994,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[구독자 이벤트🎁] LPGA 우승자 3명이 스크린골프를 치면 몇 타나 칠까?ㅋㅋ｜최운정, 이미향",
+   "prize": "최나연·최운정·이미향 친필 사인 모자 (총 5명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=UtPRdlXTzbA",
+   "keys": [
+    "yt:UtPRdlXTzbA",
+    "url:youtube.com/watch?v=UtPRdlXTzbA"
+   ],
+   "announcedAt": "2026-12-30",
+   "note": "나연이즈백 LPGA Na Yeon Choi 신규 구독·좋아요 980→981 · 응원 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 12/30 고정댓글",
+   "no": 995,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[구독자 이벤트🎁] LPGA 메이저 챔피언에게 골프 내기를 제안하면 생기는 일ㅋㅋ (나연이즈백 X 디액시엄)",
+   "prize": "생활보호 PPF 또는 윈드쉴드 PPF 무료 시공 1명 (40~50만원 상당)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=d4lROrl_Nbc",
+   "keys": [
+    "yt:d4lROrl_Nbc",
+    "url:youtube.com/watch?v=d4lROrl_Nbc"
+   ],
+   "announcedAt": "2026-12-23",
+   "note": "나연이즈백 기구독·좋아요 255→256 · 조건대로 차종(아반떼)+원하는 시공(생활보호 PPF 앞범퍼·보닛)+신청 이유 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 12/23 고정댓글·답글",
+   "no": 996,
    "appliedAt": "2026-12-18",
    "result": "대기",
    "deadlineTime": ""
