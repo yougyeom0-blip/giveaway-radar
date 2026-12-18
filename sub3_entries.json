@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T12:42:12+09:00",
+  "generatedAt": "2026-12-18T12:46:37+09:00",
   "today": "2026-12-18",
   "source": "서브폰 3 장부",
-  "count": 374,
+  "count": 380,
   "summary": {
-    "total": 374,
+    "total": 380,
     "won": 1,
     "lost": 23,
-    "wait": 350,
-    "withAnnounce": 182,
+    "wait": 356,
+    "withAnnounce": 184,
     "announcePassed": 41
   },
   "byKey": {
@@ -1284,6 +1284,30 @@
     "gshort:gt3tcTMWWMAEUtSRA": {
       "result": "대기",
       "announcedAt": ""
+    },
+    "naverform:BHYVR6InSQX": {
+      "result": "대기",
+      "announcedAt": "2027-01-08"
+    },
+    "naverform:FX5okueVEJl": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "naverform:FZMiiZpMAaY": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "naverform:5Io64kjBrTr": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "naverform:9usJTD9RB37": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "naverform:Ef8ra5T0wH": {
+      "result": "대기",
+      "announcedAt": "2026-12-22"
     }
   },
   "entries": [
@@ -7582,6 +7606,102 @@
       "keys": [
         "gform:1FAIpQLSdxCTzwnHAD4AN4X3xcVIacJPm949dJ7-8keEpi9BepSlGSOA",
         "gshort:gt3tcTMWWMAEUtSRA"
+      ]
+    },
+    {
+      "no": 376,
+      "appliedAt": "2026-12-18",
+      "platform": "네이버폼",
+      "title": "1Q 200커버드콜액티브 ETF 신규 상장 퀴즈 이벤트(~12/20)",
+      "prize": "이디야커피 딸기주스(L) 기프티콘 · 100명",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/BHYVR6InSQX",
+      "result": "대기",
+      "announcedAt": "2027-01-08",
+      "note": "하나자산운용 1Q 200커버드콜액티브 ETF 신규 상장 퀴즈 이벤트. 로그인 없이 설문 열려 제출. 초성 퀴즈 정답 (1) ㅈㄷㅅㅇ → 주도산업, (2) ㅈㅈㅎㅇ → 주주환원 — 하나자산운용 1Q ETF 이벤트 페이지와 공개 정답 정리(이벤트 기간 2026-12-04~12-20, 당첨 발표 2027-01-08)에서 확인. 성함 하현우, 연락처 01029341122(하이픈 없이), 개인정보 수집·이용 및 제3자 제공(이은콘텐츠) 동의. '답변이 제출되었습니다.' 확인.",
+      "keys": [
+        "naverform:BHYVR6InSQX"
+      ]
+    },
+    {
+      "no": 377,
+      "appliedAt": "2026-12-18",
+      "platform": "네이버폼",
+      "title": "2026년 12월호 <서대문마당>, 어떻게 보셨나요?",
+      "prize": "상품권 (50명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/FX5okueVEJl",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "서대문구 소식지 <서대문마당> 2026년 12월호 설문. 로그인 없이 설문 열려 제출. 소식지 만족도 '보통이다', 인상 깊었던 기사·추천 사연·의견·개선 의견은 무난한 문장으로 기재, '통합 신청(서대문마당 알림)' 희망 '네'(경품 추첨 조건), 성별 남, 출생연도 1991, 성명 하현우, 휴대전화 01029341122, 주소검색으로 52831 경상남도 진주시 사들로 157 + 상세 '관리사무소' 입력, 개인정보 수집·이용 및 제3자 제공 동의. '답변이 제출되었습니다.' 확인.",
+      "keys": [
+        "naverform:FX5okueVEJl"
+      ]
+    },
+    {
+      "no": 378,
+      "appliedAt": "2026-12-18",
+      "platform": "네이버폼",
+      "title": "인문 네트워크 사용자 편의성 만족도 조사",
+      "prize": "5천원 상당 커피 기프티콘(설문별 25명 추첨)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "23:59",
+      "url": "https://form.naver.com/response/FZMiiZpMAaY",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "한국문화예술교육진흥원 인문 네트워크 만족도 조사(6페이지). 로그인 없이 열려 제출. 연령대 30대, 직업 일반 직장인, 이용자 유형 '인문 프로그램에 관심 있는 일반 이용자', 주 이용 목적 '인문 프로그램 및 강좌 정보 탐색', 인지 경로 SNS·온라인 커뮤니티, 이용 빈도 '이번에 처음 이용', 만족도 문항 13개 모두 '보통이다', 자유 의견 비움(선택), 개인정보 수집·이용 동의, 성명 하현우, 휴대전화 01029341122. '답변이 제출되었습니다.' 확인.",
+      "keys": [
+        "naverform:FZMiiZpMAaY"
+      ]
+    },
+    {
+      "no": 379,
+      "appliedAt": "2026-12-18",
+      "platform": "네이버폼",
+      "title": "창원 빛의거리 장소 퀴즈 이벤트",
+      "prize": "맥도날드 불고기버거 세트 · 50명",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/5Io64kjBrTr",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "창원특례시 빛의거리 장소 퀴즈. 로그인 없이 열려 제출. 정답 '오동동 문화광장' — 창원특례시 보도자료·창원시 관광 안내(2026 창원시 빛의거리: 마산합포구 오동동 문화광장, 아구찜 거리 인접)로 확인. '창원관광 공식 인스타그램 팔로우' 문항 '네' 체크, 팔로우 계정 @matzipnote1 기재, 성명 하현우, 연락처 01029341122, 개인정보 동의. '답변이 제출되었습니다.' 확인. ※ 이 레인에서는 @changwontour 인스타그램 팔로우를 실제로 하지 않았다 — 당첨 시 팔로우 확인이 걸릴 수 있음.",
+      "keys": [
+        "naverform:5Io64kjBrTr"
+      ]
+    },
+    {
+      "no": 380,
+      "appliedAt": "2026-12-18",
+      "platform": "네이버폼",
+      "title": "한국도로교통공단 이사장이 여러분의 의견을 듣겠습니다 이벤트",
+      "prize": "모바일 주유 상품권 1만원권 (50명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/9usJTD9RB37",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "한국도로교통공단 이사장 의견 청취 이벤트. 로그인 없이 열려 제출. 겨울철 도로살얼음(결빙) 취약 구간 사전 제설·미끄럼 방지 포장, 내비게이션·전광판 결빙 안내에 대한 의견 기재. 성명 하현우, 연락처 010-2934-1122, 개인정보 동의. '답변이 제출되었습니다.' 확인.",
+      "keys": [
+        "naverform:9usJTD9RB37"
+      ]
+    },
+    {
+      "no": 381,
+      "appliedAt": "2026-12-18",
+      "platform": "네이버폼",
+      "title": "12월 이달의 수산물 굿즈 증정 이벤트",
+      "prize": "네이버페이 포인트 쿠폰 1만 원권 (10명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/Ef8ra5T0wH",
+      "result": "대기",
+      "announcedAt": "2026-12-22",
+      "note": "한국수산회 12월 이달의 수산물 굿즈 증정 이벤트. 로그인 없이 열려 제출. 네이버 아이디 wkdeorua5(vault naver.com 계정), 블로그 별명 '맛집노트', 성명 하현우, 휴대폰 01029341122, 주소 52831 경상남도 진주시 사들로 157 상세 관리사무소, 개인정보 수집·이용 및 제3자 제공(노을커뮤니케이션즈) 동의. '답변이 제출되었습니다.' 확인. ※ 폼에 표시된 경품은 '이달의 수산물 캐릭터 키링과 마그넷(30명)', 당첨자 발표 2026-12-22(화) — 후보 파일의 prize('네이버페이 포인트 쿠폰 1만 원권(10명)')와 다름.",
+      "keys": [
+        "naverform:Ef8ra5T0wH"
       ]
     }
   ]
