@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-18T12:30:00+09:00",
+ "generatedAt": "2026-12-18T12:45:00+09:00",
  "today": "2026-12-18",
  "source": "서브폰 2 장부 944",
- "count": 1041,
+ "count": 1049,
  "summary": {
-  "total": 1041,
+  "total": 1049,
   "won": 1,
   "lost": 2,
-  "wait": 1038,
-  "withAnnounce": 641,
+  "wait": 1046,
+  "withAnnounce": 646,
   "announcePassed": 0
  },
  "byKey": {
@@ -20213,6 +20213,110 @@
    "result": "대기",
    "announcedAt": "",
    "note": "한국장애인고용공단 웹진 초성퀴즈 정답 '실질적 평등' 제출, 이름·연락처·개인정보 동의 후 '답변이 제출되었습니다' 확인. 기간 12.1~12.21, 당첨자 개별 연락"
+  },
+  {
+   "no": 1042,
+   "appliedAt": "2026-12-18",
+   "title": "[DB그룹] 12월 유튜브 이벤트",
+   "prize": "배달의민족 2만원 1명·투썸 떠먹는 티라미수 5명·메가MGC커피 HOT아메리카노 10명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "00:00",
+   "platform": "유튜브+네이버폼(비로그인)",
+   "url": "https://form.naver.com/response/86yvjFbUAhA",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "영상 r2fgqzLoU3E. DB Group 채널 구독 완료, 붕어빵 선택+유튜브 닉네임(게임세상)+채널URL+이름·연락처+동의 제출 → 답변이 제출되었습니다."
+  },
+  {
+   "no": 1043,
+   "appliedAt": "2026-12-18",
+   "title": "KIEP 2027년 세계경제 전망 퀴즈 이벤트",
+   "prize": "네이버페이 5천원 상품권 50명",
+   "deadline": "2026-12-18",
+   "deadlineTime": "24:00",
+   "platform": "유튜브+네이버폼(비로그인)",
+   "url": "https://form.naver.com/response/B0EauVj5K7z",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "영상 Hnf_ElEKIm8. 정답 3.2%·인공지능(AI) (KIEP 보도자료로 확인). 유튜브 채널 선택+ID 게임세상·이름·연락처 제출, 플랜비 구독 후 참여완료 댓글 게시."
+  },
+  {
+   "no": 1044,
+   "appliedAt": "2026-12-18",
+   "title": "2026 한국건강가정진흥원 온라인 홍보 채널 만족도 조사",
+   "prize": "컴포즈커피 5,000원권 60명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "12:00",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSckTg4P-j-m53CzVL_O4E5pl30ZHOp3b-mGJ0uLkjnYrqIEAQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "전 항목 응답+이름·연락처 제출 → 응답이 기록되었습니다. 발표일 폼·기관 공지 미기재."
+  },
+  {
+   "no": 1045,
+   "appliedAt": "2026-12-18",
+   "title": "KIF 한국금융연구원 12월 십자말풀이 퀴즈 이벤트",
+   "prize": "네이버페이 10,000원 30명",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=bv9hW6ApMt0",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "구독·알림·좋아요 기완료 확인. 정답 가로1 고용유발효과·세로1 60세 이상·세로2 국제유가 댓글 게시(@gamethreesang)."
+  },
+  {
+   "no": 1046,
+   "appliedAt": "2026-12-18",
+   "title": "2026년 <KINAC 뉴스레터> 서비스 경험 및 만족도 설문조사",
+   "prize": "BHC치킨 3만원 10명·교보문고 기프트카드 2만원 10명 등",
+   "deadline": "2026-12-18",
+   "deadlineTime": "24:00",
+   "platform": "네이버폼(비로그인)",
+   "url": "https://form.naver.com/response/8K10AYdT4q",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "4페이지 16문항 응답+이름·연락처 제출 → 답변이 제출되었습니다. 발표일 미기재(개별 연락)."
+  },
+  {
+   "no": 1047,
+   "appliedAt": "2026-12-18",
+   "title": "2026년 의정부시 공식 유튜브 채널 만족도 조사",
+   "prize": "의돌이·랑이 텀블러 세트 50명",
+   "deadline": "2026-12-18",
+   "deadlineTime": "24:00",
+   "platform": "네이버폼(비로그인)",
+   "url": "https://form.naver.com/response/CPmFNbo2OyF",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "13문항 응답+성함·유튜브ID·연락처 제출 → 제출되었습니다. 기간 12.13 23:30~12.19 00:00, 발표 12.24."
+  },
+  {
+   "no": 1048,
+   "appliedAt": "2026-12-18",
+   "title": "2026 '건강 연말정산' 이벤트 챌린지 (안양시)",
+   "prize": "모바일 편의점 상품권 5,000원 300명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "네이버폼(비로그인)",
+   "url": "https://form.naver.com/response/7Kq4ofK0DdA",
+   "result": "대기",
+   "announcedAt": "2027-01-08",
+   "note": "4페이지 응답(건강습관·다짐·성별/연령/지역)+연락처 제출 → 제출되었습니다. 카카오채널 친구 추가자 대상 추첨 조건은 미충족(로그인 필요)."
+  },
+  {
+   "no": 1049,
+   "appliedAt": "2026-12-18",
+   "title": "'건강, 일거양득!' 《인플루엔자》 퀴즈 이벤트",
+   "prize": "네이버페이 1만원권 정답자 중 10명",
+   "deadline": "2026-12-28",
+   "deadlineTime": "24:00",
+   "platform": "네이버폼(비로그인)",
+   "url": "https://form.naver.com/response/Jtqvi0Kcwsa",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "정답 1)인플루엔자바이러스 급성 호흡기 질환 2)비말 전파 3)호흡기 증상자와 함께 있기 4)O, 참여경로 온라인(SNS). 이름·연락처·동의·의견 제출 → 답변이 제출되었습니다."
   }
  ]
 }
