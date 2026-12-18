@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T12:50:00+09:00",
+ "generatedAt": "2026-12-18T12:30:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 934,
+ "count": 943,
  "summary": {
-  "total": 934,
+  "total": 943,
   "won": 3,
   "lost": 32,
-  "wait": 899,
+  "wait": 908,
   "withAnnounce": 291,
   "announcePassed": 83
  },
@@ -3329,6 +3329,98 @@
   "url:youtube.com/watch?v=ucjVuNmDsNs": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "yt:AzwgXN4SyNU": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=AzwgXN4SyNU": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSflxCg4lde0lGIOr1tagyyAPkLihECCLDwEhYSMRkRXmVhcaQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gshort:UNwBrE6iVhL98oRg7": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:cEgjHEyFOOY": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "url:youtube.com/watch?v=cEgjHEyFOOY": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "gform:1FAIpQLSdhtXQmv9XJHifxnyvCKrARdlPYL9uVbbj6PfY_4oNoFvZmgg": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "gshort:d5jjQCiQqmrXoo9K6": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "yt:KhG14zZE1iE": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "url:youtube.com/watch?v=KhG14zZE1iE": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "yt:elzm94MaVYA": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "url:youtube.com/watch?v=elzm94MaVYA": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "yt:_XHOlzfp_4Y": {
+   "result": "대기",
+   "announcedAt": "2027-01-04"
+  },
+  "url:youtube.com/watch?v=_XHOlzfp_4Y": {
+   "result": "대기",
+   "announcedAt": "2027-01-04"
+  },
+  "yt:KDMZd53jIhw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=KDMZd53jIhw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:LdF6fvdn44I": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=LdF6fvdn44I": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "nform:Hit5Izb9lGw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:a662bkFMNoQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=a662bkFMNoQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:juWgYEt90z8": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=juWgYEt90z8": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -3342,7 +3434,7 @@
    "url": "https://form.naver.com/response/B0EauVj5K7z",
    "result": "대기",
    "announcedAt": "2026-12-24",
-   "note": "KIEP 유튜브(@kiepinfo) 신규 구독 · 게시물(UgkxTSJ7UuEt8dJDZ8cBeIFDpvVGVBYh651l)에 '참여완료' 댓글 0초 전 등록 · 퀴즈 2문항(3.2%·인공지능(AI)) + 유튜브 @jangbagunirob·이진호·010-5855-5709 제출 완료 · 발표 12/24",
+   "note": "KIEP 유튜브(@kiepinfo) 신규 구독 · 게시물(UgkxTSJ7UuEt8dJDZ8cBeIFDpvVGVBYh651l)에 '참여완료' 댓글 0초 전 등록 · 퀴즈 2문항(3.2%·인공지능(AI)) + 유튜브 @jangbagunirob·이진호·(전화번호) 제출 완료 · 발표 12/24",
    "keys": [
     "naverform:B0EauVj5K7z",
     "ytpost:UgkxTSJ7UuEt8dJDZ8cBeIFDpvVGVBYh651l",
@@ -3360,7 +3452,7 @@
    "url": "https://aiffel.io/ai-2026-event",
    "result": "대기",
    "announcedAt": "2027-01-15",
-   "note": "1분 예열 테스트 10문항 완주(47°C 이제야 시동 걸렸형) + 이진호·01058555709·전체 동의 → 응모 완료! · 당첨 2027-01-15 문자 안내",
+   "note": "1분 예열 테스트 10문항 완주(47°C 이제야 시동 걸렸형) + 이진호·(전화번호)·전체 동의 → 응모 완료! · 당첨 2027-01-15 문자 안내",
    "keys": [
     "url:aiffel.io/ai-2026-event",
     "url:aiffel.io/ai-2026-event-test",
@@ -3378,7 +3470,7 @@
    "url": "https://mpb.opentest.kr/",
    "result": "대기",
    "announcedAt": "",
-   "note": "정책 3개(청년예산 언박싱·민생지원 3종 세트·혼인·출산·양육 3종 패키지) 선택 + 이진호·010-5855-5709·개인정보 동의 → 참여 완료",
+   "note": "정책 3개(청년예산 언박싱·민생지원 3종 세트·혼인·출산·양육 3종 패키지) 선택 + 이진호·(전화번호)·개인정보 동의 → 참여 완료",
    "keys": [
     "url:mpb.opentest.kr",
     "title:2026국민의선택기획예산처정책MVP투표"
@@ -3822,7 +3914,7 @@
     "gle:UxWtgUq1XAnSc9cG6",
     "gform:1FAIpQLSduPDv4Y90xUm_sp__N1bJD3acNs3FK6R3_92-xPqTrZJ6tGA"
    ],
-   "note": "구독 신규·좋아요 420→421 · 가장 궁금한 제품(미스트) 댓글 0초 전 · 폼(@jangbagunirob·응모자·***-****-****·주소·52779) → 응답 기록",
+   "note": "구독 신규·좋아요 420→421 · 가장 궁금한 제품(미스트) 댓글 0초 전 · 폼(@jangbagunirob·응모자·***-****-****·주소·(주소)) → 응답 기록",
    "no": 889,
    "appliedAt": "2026-12-17",
    "result": "대기",
@@ -18940,7 +19032,7 @@
     "gform:1FAIpQLSfD_CT6qC_Bewk5l645Jtpifw--p1A8DgnCJ0_UgxbDkViq6g",
     "url:nhpay-action.kr"
    ],
-   "note": "광고 영상(S_d5EsXXj8o, 1분) 직접 재생·정지 반복해 장면 대조: 11초=모니터 확인 장면·29초=여성 인물 장면·46초=청록 니트 차림에 손바닥을 카메라로 쫙 펼친 장면·57초=세트 와이드샷 → 정답 46초(03) 선택 · 이진호·010-5855-5709·경상남도 진주시 상대로143번길 6 대명원룸 301호·개인정보 동의 → \"이벤트 응모가 완료되었습니다\" 확인",
+   "note": "광고 영상(S_d5EsXXj8o, 1분) 직접 재생·정지 반복해 장면 대조: 11초=모니터 확인 장면·29초=여성 인물 장면·46초=청록 니트 차림에 손바닥을 카메라로 쫙 펼친 장면·57초=세트 와이드샷 → 정답 46초(03) 선택 · 이진호·(전화번호)·(주소)·개인정보 동의 → \"이벤트 응모가 완료되었습니다\" 확인",
    "no": 918,
    "appliedAt": "2026-12-18",
    "result": "대기",
@@ -18996,7 +19088,7 @@
     "yt:dXDqAqVF_lc",
     "yt:NRxnwTv3cV0"
    ],
-   "note": "한국산업단지공단 신규 구독(구독중 캡처 kicox_sub) · 브이로그 1편(dXDqAqVF_lc 장혜원 주임)·2편(NRxnwTv3cV0 김진규 대리) 시청 · Q1 KICEF·Q2 구조고도화 + 이진호·010-5855-5709·동의 → 구독 인증샷 업로드 후 \"응답이 기록되었습니다\" · 발표 12/29",
+   "note": "한국산업단지공단 신규 구독(구독중 캡처 kicox_sub) · 브이로그 1편(dXDqAqVF_lc 장혜원 주임)·2편(NRxnwTv3cV0 김진규 대리) 시청 · Q1 KICEF·Q2 구조고도화 + 이진호·(전화번호)·동의 → 구독 인증샷 업로드 후 \"응답이 기록되었습니다\" · 발표 12/29",
    "no": 921,
    "appliedAt": "2026-12-18",
    "result": "대기",
@@ -19015,7 +19107,7 @@
     "url:youtube.com/post/Ugkxq0X9T-xTOdsouJ1nODQ5DdBs34-RT0gp",
     "yt:N6aWkJdTTus"
    ],
-   "note": "재정경제부 유튜브 구독(신규·구독중 캡처 moef_sub) · 영상 N6aWkJdTTus 좋아요 413→414 · 게시물에 \"반도체 호황 온기가 모든 기업·일자리로 이어지지 않는다/서비스산업 육성\" 감상 댓글 @jangbagunirob 0초 전(숫자 나열 첫 댓글은 게시 직후 목록에서 사라져 간결문으로 재등록·최신순 확인) · 폼 @jangbagunirob·010-5855-5709 + 구독샷·댓글샷 업로드·동의 2건 → \"응답이 기록되었습니다\" · 발표 12/28",
+   "note": "재정경제부 유튜브 구독(신규·구독중 캡처 moef_sub) · 영상 N6aWkJdTTus 좋아요 413→414 · 게시물에 \"반도체 호황 온기가 모든 기업·일자리로 이어지지 않는다/서비스산업 육성\" 감상 댓글 @jangbagunirob 0초 전(숫자 나열 첫 댓글은 게시 직후 목록에서 사라져 간결문으로 재등록·최신순 확인) · 폼 @jangbagunirob·(전화번호) + 구독샷·댓글샷 업로드·동의 2건 → \"응답이 기록되었습니다\" · 발표 12/28",
    "no": 922,
    "appliedAt": "2026-12-18",
    "result": "대기",
@@ -19033,7 +19125,7 @@
     "gshort:ejXF7UcqiPTAzPMm6",
     "url:youtube.com/post/UgkxAkaDn1FvRx_smIHxItLL3VwlbVmVwP4M"
    ],
-   "note": "김포시(@GimpoCity)·김포소식(@GimpoNews) 유튜브 신규 구독(구독중 2장 이어붙인 캡처 gimpo_sub_both) · 만족도 조사 7문항(30대·이번에 처음 시청·시청 경험 적어 판단 어려움·쇼츠 콘텐츠·2027 희망 관광/맛집+생활밀착 정보) + 휴대폰 010-5855-5709·동의 → \"응답이 기록되었습니다\" · 발표 12/23",
+   "note": "김포시(@GimpoCity)·김포소식(@GimpoNews) 유튜브 신규 구독(구독중 2장 이어붙인 캡처 gimpo_sub_both) · 만족도 조사 7문항(30대·이번에 처음 시청·시청 경험 적어 판단 어려움·쇼츠 콘텐츠·2027 희망 관광/맛집+생활밀착 정보) + 휴대폰 (전화번호)·동의 → \"응답이 기록되었습니다\" · 발표 12/23",
    "no": 923,
    "appliedAt": "2026-12-18",
    "result": "대기",
@@ -19051,7 +19143,7 @@
     "gshort:97qz8w3H4MkKfDMm7",
     "url:youtube.com/post/UgkxjoPn8HW3Am8pGoxr1iPCcYZGgit8VuL7"
    ],
-   "note": "화성특례시·화성온TV 구독(신규)·게시물 좋아요 기존 · 만족도 조사 3페이지(010-5855-5709·남·30대·시정소식+화성 지식·정보형 쇼츠·신뢰 정보·대체로 만족·실용정보+숏폼·관광명소+생활밀착 정책·자유의견) → \"응답이 기록되었습니다\" · 게시물에 참여완료 댓글 @jangbagunirob 0초 전 · 발표일 미표기(12/23 이후)",
+   "note": "화성특례시·화성온TV 구독(신규)·게시물 좋아요 기존 · 만족도 조사 3페이지((전화번호)·남·30대·시정소식+화성 지식·정보형 쇼츠·신뢰 정보·대체로 만족·실용정보+숏폼·관광명소+생활밀착 정책·자유의견) → \"응답이 기록되었습니다\" · 게시물에 참여완료 댓글 @jangbagunirob 0초 전 · 발표일 미표기(12/23 이후)",
    "no": 924,
    "appliedAt": "2026-12-18",
    "result": "대기",
@@ -19118,7 +19210,7 @@
     "gform:1FAIpQLSesr8cE3ZM5guExn31MTFqULLkVtY3ckyNi_R46xvNm6ktfcw",
     "url:youtube.com/watch?v=C6nv68y1-og"
    ],
-   "note": "부산영어방송 신규 구독·좋아요 1,027→1,028 · 퀴즈 정답 댓글(1인당 연간 수산물 소비량 58.4kg·마지막 물고기 30cm 얼룩통구멍 + 응원 메시지) @jangbagunirob 0초 전 · 구글폼(이메일 기록·동의·@jangbagunirob·이진호·01058555709) → \"Thanks for submitting your contact info!\" · 발표 12/29 커뮤니티",
+   "note": "부산영어방송 신규 구독·좋아요 1,027→1,028 · 퀴즈 정답 댓글(1인당 연간 수산물 소비량 58.4kg·마지막 물고기 30cm 얼룩통구멍 + 응원 메시지) @jangbagunirob 0초 전 · 구글폼(이메일 기록·동의·@jangbagunirob·이진호·(전화번호)) → \"Thanks for submitting your contact info!\" · 발표 12/29 커뮤니티",
    "no": 928,
    "appliedAt": "2026-12-18",
    "result": "대기",
@@ -19188,7 +19280,7 @@
     "yt:kWaQKPh4n00",
     "url:youtube.com/watch?v=kWaQKPh4n00"
    ],
-   "note": "틴즈 Tintz 신규 구독·좋아요 1,088→1,089 · 여수람쥐 브이로그 감상 소감 댓글 @jangbagunirob 0초 전 · 구글폼(동의·닉네임 \"세상의 모든 실화\"·핸들 @jangbagunirob·이진호·1993-04-28·010-5855-5709·진주 주소·52779) → \"응답이 기록되었습니다\" · 발표 12/21 고정 댓글 · 배송 2~14일",
+   "note": "틴즈 Tintz 신규 구독·좋아요 1,088→1,089 · 여수람쥐 브이로그 감상 소감 댓글 @jangbagunirob 0초 전 · 구글폼(동의·닉네임 \"세상의 모든 실화\"·핸들 @jangbagunirob·이진호·1993-04-28·(전화번호)·진주 주소·(주소)) → \"응답이 기록되었습니다\" · 발표 12/21 고정 댓글 · 배송 2~14일",
    "no": 932,
    "appliedAt": "2026-12-18",
    "result": "대기",
@@ -19205,7 +19297,7 @@
     "gform:1FAIpQLSckTg4P-j-m53CzVL_O4E5pl30ZHOp3b-mGJ0uLkjnYrqIEAQ",
     "title:한국건강가정진흥원온라인홍보채널만족도조사2026"
    ],
-   "note": "무로그인 구글폼 17문항(구독안함·기관/사업 정보 목적·유튜브 선호·보통이다 2·가족정책/가족센터 정보 도움·다양한 이벤트 마련·기억 콘텐츠 3개(가족유형테스트·달이숏폼·이벤트)·달이 처음·사업 모른다·유튜브 경로·남·30~39세·가구 응답안함) + 이진호·010-5855-5709·동의 → \"응답이 기록되었습니다\" · 조사 ~12/21 12:00",
+   "note": "무로그인 구글폼 17문항(구독안함·기관/사업 정보 목적·유튜브 선호·보통이다 2·가족정책/가족센터 정보 도움·다양한 이벤트 마련·기억 콘텐츠 3개(가족유형테스트·달이숏폼·이벤트)·달이 처음·사업 모른다·유튜브 경로·남·30~39세·가구 응답안함) + 이진호·(전화번호)·동의 → \"응답이 기록되었습니다\" · 조사 ~12/21 12:00",
    "no": 933,
    "appliedAt": "2026-12-18",
    "result": "대기",
@@ -19224,7 +19316,7 @@
     "yt:-gVr8yjOnhw",
     "url:youtube.com/watch?v=-gVr8yjOnhw"
    ],
-   "note": "삼프로TV 3PROTV 신규 구독(구독중 캡처 3pro_channel_sub)·좋아요 691→692 · 닉네임 포함(\"세상의 모든 실화 @jangbagunirob\") 스카우트 시장·프로필 A/B 소감 댓글 0초 전 · 폼(이진호·@jangbagunirob·010-5855-5709·구독 캡처 업로드·동의) → \"응답이 기록되었습니다\" · 1인 1회·경품 발송 최대 1달",
+   "note": "삼프로TV 3PROTV 신규 구독(구독중 캡처 3pro_channel_sub)·좋아요 691→692 · 닉네임 포함(\"세상의 모든 실화 @jangbagunirob\") 스카우트 시장·프로필 A/B 소감 댓글 0초 전 · 폼(이진호·@jangbagunirob·(전화번호)·구독 캡처 업로드·동의) → \"응답이 기록되었습니다\" · 1인 1회·경품 발송 최대 1달",
    "no": 934,
    "appliedAt": "2026-12-18",
    "result": "대기",
@@ -19242,7 +19334,7 @@
     "yt:y__8cP3wI28",
     "url:youtube.com/shorts/y__8cP3wI28"
    ],
-   "note": "유튜브 쇼츠 [낭만부부] 전액 무료 기술교육 영상 좋아요 612→613·저장됨 → 화면 캡처(polytech_shorts_crop) · 폼(유튜브 선택·캡처 업로드·이진호·010-5855-5709·동의 예) → \"응답이 기록되었습니다\" · 발표 12/21 문자",
+   "note": "유튜브 쇼츠 [낭만부부] 전액 무료 기술교육 영상 좋아요 612→613·저장됨 → 화면 캡처(polytech_shorts_crop) · 폼(유튜브 선택·캡처 업로드·이진호·(전화번호)·동의 예) → \"응답이 기록되었습니다\" · 발표 12/21 문자",
    "no": 935,
    "appliedAt": "2026-12-18",
    "result": "대기",
@@ -19258,7 +19350,7 @@
    "keys": [
     "gform:1FAIpQLSdN4V48Uu7FZbzPlMogxyxXrI4RCx31qIGQZ5ve9L1_ZxNAsw"
    ],
-   "note": "무로그인 구글폼 11문항(일반·거의 이용하지 않음·정보/자료 활용 목적·보통·이용 경험 없음·2027 희망 3(정책제안·전문가상담·정책제안 공모전)·잘 모르겠음 2·편의성/의견수렴/콘텐츠 제공 강화·맞춤형 콘텐츠·현장 공유 공모전·개선 의견) + 010-5855-5709 → \"설문이 제출되었습니다\" · 발표 12/22 함께학교 공지",
+   "note": "무로그인 구글폼 11문항(일반·거의 이용하지 않음·정보/자료 활용 목적·보통·이용 경험 없음·2027 희망 3(정책제안·전문가상담·정책제안 공모전)·잘 모르겠음 2·편의성/의견수렴/콘텐츠 제공 강화·맞춤형 콘텐츠·현장 공유 공모전·개선 의견) + (전화번호) → \"설문이 제출되었습니다\" · 발표 12/22 함께학교 공지",
    "no": 936,
    "appliedAt": "2026-12-18",
    "result": "대기",
@@ -19275,7 +19367,7 @@
     "gform:1FAIpQLSd5bnupzjobwPQMT0TWfHjxtaheiVoQEgcm7YK_6y_IqBwUmw",
     "url:youtube.com/post/UgkxKaxlvf12v4q3aYl11FW4mLolp0MG0yMf"
    ],
-   "note": "부산영어방송 구독(오늘 신규)·게시물 좋아요 기존 · 어릴 적 받고 싶던 선물(게임기)+사연 댓글 @jangbagunirob 0초 전 · 구글폼(이메일 기록·동의·@jangbagunirob·이진호·01058555709) → \"Thanks for submitting your contact info!\"",
+   "note": "부산영어방송 구독(오늘 신규)·게시물 좋아요 기존 · 어릴 적 받고 싶던 선물(게임기)+사연 댓글 @jangbagunirob 0초 전 · 구글폼(이메일 기록·동의·@jangbagunirob·이진호·(전화번호)) → \"Thanks for submitting your contact info!\"",
    "no": 937,
    "appliedAt": "2026-12-18",
    "result": "대기",
@@ -19293,7 +19385,7 @@
     "yt:eYg1kNADN84",
     "url:youtube.com/watch?v=eYg1kNADN84"
    ],
-   "note": "남다르게구석구석 신규 구독(알림 벨)·좋아요 279→280 · 안지랑곱창골목 4편 감상 댓글 @jangbagunirob 0초 전 · 구글폼(동의·이진호·010-5855-5709·@jangbagunirob·영상 시청 캡처·댓글 캡처 업로드) → \"응답이 기록되었습니다\"",
+   "note": "남다르게구석구석 신규 구독(알림 벨)·좋아요 279→280 · 안지랑곱창골목 4편 감상 댓글 @jangbagunirob 0초 전 · 구글폼(동의·이진호·(전화번호)·@jangbagunirob·영상 시청 캡처·댓글 캡처 업로드) → \"응답이 기록되었습니다\"",
    "no": 938,
    "appliedAt": "2026-12-18",
    "result": "대기",
@@ -19311,7 +19403,7 @@
     "yt:i6eWyXK21sk",
     "url:youtube.com/watch?v=i6eWyXK21sk"
    ],
-   "note": "연구개발특구진흥재단 신규 구독(벨)·좋아요 681→682 · 펨토초 레이저 국산화·멀티포톤 현미경 내용 담은 응원 댓글 @jangbagunirob 0초 전 · 폼(구독 캡처 bluetile_sub2·댓글 캡처 bluetile_comment 업로드·이진호·010-5855-5709·@jangbagunirob·동의) → \"응답이 기록되었습니다\" · 발표 12/23",
+   "note": "연구개발특구진흥재단 신규 구독(벨)·좋아요 681→682 · 펨토초 레이저 국산화·멀티포톤 현미경 내용 담은 응원 댓글 @jangbagunirob 0초 전 · 폼(구독 캡처 bluetile_sub2·댓글 캡처 bluetile_comment 업로드·이진호·(전화번호)·@jangbagunirob·동의) → \"응답이 기록되었습니다\" · 발표 12/23",
    "no": 939,
    "appliedAt": "2026-12-18",
    "result": "대기",
@@ -19329,7 +19421,7 @@
     "yt:W7Shic5QXLk",
     "url:youtube.com/watch?v=W7Shic5QXLk"
    ],
-   "note": "인문360 신규 구독(벨)·좋아요 107→108 · 〈인문의 순간〉 #1 삶을 건네는 회고록(10:18) 감상 댓글 @jangbagunirob 0초 전(\"40년 전에 쓰신 모과를 다시 꺼내 읽으시는 장면\") · 폼(유튜브 @jangbagunirob·#1 체크·이진호·010-5855-5709·동의) → \"응답이 기록되었습니다\" · 발표 12/22",
+   "note": "인문360 신규 구독(벨)·좋아요 107→108 · 〈인문의 순간〉 #1 삶을 건네는 회고록(10:18) 감상 댓글 @jangbagunirob 0초 전(\"40년 전에 쓰신 모과를 다시 꺼내 읽으시는 장면\") · 폼(유튜브 @jangbagunirob·#1 체크·이진호·(전화번호)·동의) → \"응답이 기록되었습니다\" · 발표 12/22",
    "announcedAt": "2026-12-22",
    "no": 940,
    "appliedAt": "2026-12-18",
@@ -19345,7 +19437,7 @@
    "keys": [
     "gform:1FAIpQLSfVSeYPOrABWDn0Dhf2a95o6TTPILGi37gvE3tTfShE99QkCQ"
    ],
-   "note": "무로그인 19페이지 설문 · 소속 기타(일반인(비가입자))·남자·30대·휴대폰·방문 1회·구글 검색 유입·홈페이지 미이용(본 적 없음) 분기로 3→9→15→18→19페이지 · 홈페이지 기대사항·개선의견 주관식 · 성명 이진호·010-5855-5709 제출 → 기록 완료 · 발표 12/29",
+   "note": "무로그인 19페이지 설문 · 소속 기타(일반인(비가입자))·남자·30대·휴대폰·방문 1회·구글 검색 유입·홈페이지 미이용(본 적 없음) 분기로 3→9→15→18→19페이지 · 홈페이지 기대사항·개선의견 주관식 · 성명 이진호·(전화번호) 제출 → 기록 완료 · 발표 12/29",
    "announcedAt": "2026-12-29",
    "no": 941,
    "appliedAt": "2026-12-18",
@@ -19363,7 +19455,7 @@
     "yt:O-hUScoNUL8",
     "url:youtube.com/shorts/O-hUScoNUL8"
    ],
-   "note": "광명시 신규 구독(벨)·좋아요 기존 · 댕냥이 돔구장 쇼츠 응원 댓글 @jangbagunirob 0초 전 · 폼(동의·@jangbagunirob·이진호·010-5855-5709·댓글 캡처 gwangmyeong_comment·구독 캡처 gwangmyeong_sub 업로드) → \"응답이 기록되었습니다\" · 발표 12/29",
+   "note": "광명시 신규 구독(벨)·좋아요 기존 · 댕냥이 돔구장 쇼츠 응원 댓글 @jangbagunirob 0초 전 · 폼(동의·@jangbagunirob·이진호·(전화번호)·댓글 캡처 gwangmyeong_comment·구독 캡처 gwangmyeong_sub 업로드) → \"응답이 기록되었습니다\" · 발표 12/29",
    "announcedAt": "2026-12-29",
    "no": 942,
    "appliedAt": "2026-12-18",
@@ -19380,7 +19472,7 @@
     "nform:GBYgnFB5Gql",
     "url:form.naver.com/response/GBYgnFB5Gql"
    ],
-   "note": "무로그인 네이버폼 5페이지 · 30대·남성·직업 기타(일반인)·경로 \"이번 조사를 통해 처음 접함\"·이용기간 일주일 이내·첫 방문·목적 최신 소식/트렌드 · 만족도 10문항(4·4·4·4·4·3·4·3·3·3) · 종합 4점·AI검색 \"그렇다\"·전자책 \"보통\"·개선 AI 정확성+일반 검색 편의성 · 주관식 \"AI 검색 근거 원문 링크 표시·자료 유형 필터\" · 이진호·01058555709 제출 → \"답변이 제출되었습니다\" · 발표 12/22",
+   "note": "무로그인 네이버폼 5페이지 · 30대·남성·직업 기타(일반인)·경로 \"이번 조사를 통해 처음 접함\"·이용기간 일주일 이내·첫 방문·목적 최신 소식/트렌드 · 만족도 10문항(4·4·4·4·4·3·4·3·3·3) · 종합 4점·AI검색 \"그렇다\"·전자책 \"보통\"·개선 AI 정확성+일반 검색 편의성 · 주관식 \"AI 검색 근거 원문 링크 표시·자료 유형 필터\" · 이진호·(전화번호) 제출 → \"답변이 제출되었습니다\" · 발표 12/22",
    "announcedAt": "2026-12-22",
    "no": 943,
    "appliedAt": "2026-12-18",
@@ -19397,7 +19489,7 @@
     "nform:AfJ4VwFUBhq",
     "url:form.naver.com/response/AfJ4VwFUBhq"
    ],
-   "note": "무로그인 네이버폼 25문항 한 페이지 · 플랫폼 이용경험 없음·소속 기타·경남·30~39세·일반자료 이용 · 사용성 14문항(그렇다/보통) · 2027 콘텐츠 형태 마이크로러닝 · 특강 주제 해양생물·갯벌·해양과학 · 주관식 갯벌 체험 일정 한눈에 제안 · 개인정보 2건 동의 · 이진호 / 010-5855-5709 → \"답변이 제출되었습니다\" · 발표 12/30",
+   "note": "무로그인 네이버폼 25문항 한 페이지 · 플랫폼 이용경험 없음·소속 기타·경남·30~39세·일반자료 이용 · 사용성 14문항(그렇다/보통) · 2027 콘텐츠 형태 마이크로러닝 · 특강 주제 해양생물·갯벌·해양과학 · 주관식 갯벌 체험 일정 한눈에 제안 · 개인정보 2건 동의 · 이진호 / (전화번호) → \"답변이 제출되었습니다\" · 발표 12/30",
    "announcedAt": "2026-12-30",
    "no": 944,
    "appliedAt": "2026-12-18",
@@ -19414,7 +19506,7 @@
     "nform:Ls7MXaHMEvA",
     "url:form.naver.com/response/Ls7MXaHMEvA"
    ],
-   "note": "경기도 뉴스레터 이벤트 페이지(event26.do) → 정답 제출 폼 무로그인 열림 · 제5차 국가ㅊㄷㅁ 구축계획 → 정답 \"철도망\" · 구독 이메일란은 미구독이라 비움 · 01058555709 · 개인정보 2건 동의 → \"답변이 제출되었습니다\" · 발표 12/30",
+   "note": "경기도 뉴스레터 이벤트 페이지(event26.do) → 정답 제출 폼 무로그인 열림 · 제5차 국가ㅊㄷㅁ 구축계획 → 정답 \"철도망\" · 구독 이메일란은 미구독이라 비움 · (전화번호) · 개인정보 2건 동의 → \"답변이 제출되었습니다\" · 발표 12/30",
    "announcedAt": "2026-12-30",
    "no": 945,
    "appliedAt": "2026-12-18",
@@ -19431,7 +19523,7 @@
     "nform:H4ImpvWfLKU",
     "url:form.naver.com/response/H4ImpvWfLKU"
    ],
-   "note": "무로그인 네이버폼 22문항 · 중드 옥점추·콘텐츠 보유+구독료 중시·버티컬OTT 경험없음·구독의향 3·구독료 5~7천원·중드 시청 없음·숏드라마는 유튜브로 시청(1~3분·세로형)·MOA 처음 들어봄 · 이진호·01058555709·동의 → \"답변이 제출되었습니다\" · 발표 12/28",
+   "note": "무로그인 네이버폼 22문항 · 중드 옥점추·콘텐츠 보유+구독료 중시·버티컬OTT 경험없음·구독의향 3·구독료 5~7천원·중드 시청 없음·숏드라마는 유튜브로 시청(1~3분·세로형)·MOA 처음 들어봄 · 이진호·(전화번호)·동의 → \"답변이 제출되었습니다\" · 발표 12/28",
    "announcedAt": "2026-12-28",
    "no": 946,
    "appliedAt": "2026-12-18",
@@ -19519,6 +19611,164 @@
    "announcedAt": "",
    "note": "교보문고 구독 기존 · 좋아요 522→523 (하이프 버튼 미노출) · \"올해 읽은 책 중에서는 양귀자 작가의 『모순』이 가장 오래 남았습니다…\" 댓글 @jangbagunirob 0초 전 · 폼 없음",
    "no": 951,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "대구누수연구소 구독자 이벤트 4차 (메가커피 선착순 50잔)",
+   "prize": "메가MGC커피 아메리카노 선착순 50잔",
+   "deadline": "2026-12-18",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSflxCg4lde0lGIOr1tagyyAPkLihECCLDwEhYSMRkRXmVhcaQ/viewform",
+   "keys": [
+    "yt:AzwgXN4SyNU",
+    "url:youtube.com/watch?v=AzwgXN4SyNU",
+    "gform:1FAIpQLSflxCg4lde0lGIOr1tagyyAPkLihECCLDwEhYSMRkRXmVhcaQ",
+    "gshort:UNwBrE6iVhL98oRg7"
+   ],
+   "announcedAt": "",
+   "note": "대구누수연구소 신규 구독 · 난징 국제 배관 박람회 업체별 내시경 카메라 비교 감상 댓글 @jangbagunirob 0초 전 · 폼(닉네임 세상의 모든 실화·구독 체크·이진호·(전화번호)·동의) → \"응답이 기록되었습니다\" · 선착순 50잔",
+   "no": 952,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[오케롯캐] 부탁캐요 EP.03 댓글 이벤트 (청량리 롯데캐슬 SKY-L65)",
+   "prize": "롯데백화점 모바일교환권 1만원 (10명)",
+   "deadline": "2026-12-20",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdhtXQmv9XJHifxnyvCKrARdlPYL9uVbbj6PfY_4oNoFvZmgg/viewform",
+   "keys": [
+    "yt:cEgjHEyFOOY",
+    "url:youtube.com/watch?v=cEgjHEyFOOY",
+    "gform:1FAIpQLSdhtXQmv9XJHifxnyvCKrARdlPYL9uVbbj6PfY_4oNoFvZmgg",
+    "gshort:d5jjQCiQqmrXoo9K6"
+   ],
+   "announcedAt": "2026-12-24",
+   "note": "오케롯캐 신규 구독 · 좋아요 608→609 · \"청량리 편에서 어르신 헬스 보조부터 돌잔치 축하까지…다음 심부름은 경남 진주에서!\" 댓글 @jangbagunirob 0초 전 · 폼(확인 체크·@jangbagunirob·댓글 수정/삭제 메뉴 포함 인증샷 butak_comment_edit·채널 벨+좋아요 609 인증샷 butak_sub_like 업로드) → \"응답이 기록되었습니다\" · 발표 12/24",
+   "no": 953,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "김숙티비 홍윤화&구독자 투어 (망원동 먹투어) 댓글 이벤트",
+   "prize": "비피젠 퓨어 비피더스 프리미엄 1개월분 30개입 (10명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=KhG14zZE1iE",
+   "keys": [
+    "yt:KhG14zZE1iE",
+    "url:youtube.com/watch?v=KhG14zZE1iE"
+   ],
+   "announcedAt": "2026-12-22",
+   "note": "김숙티비 신규 구독 · 좋아요 4,691 표시 · \"망원동 10군데를 3시간 만에 도는 윤화 투어…\" 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 12/22(더보기란·개별 댓글)",
+   "no": 954,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "코코바로 코스트코 할인정보 12/15 구독자 이벤트 (농심 스낵모음 할인금액 퀴즈)",
+   "prize": "네이버페이 5,000원 (10명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=elzm94MaVYA",
+   "keys": [
+    "yt:elzm94MaVYA",
+    "url:youtube.com/watch?v=elzm94MaVYA"
+   ],
+   "announcedAt": "2026-12-21",
+   "note": "코코바로 신규 구독 · 좋아요 303→304 · 정답 \"농심 스낵모음 1080G 3,200원 할인(15,790원)\" 포함 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 12/21 고정댓글",
+   "no": 955,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "NH농협상호금융 NH지갑찬견 3편 댓글 이벤트 (잔고의 목마른 사람들)",
+   "prize": "투썸플레이스 아메리카노 R (100명)",
+   "deadline": "2026-12-31",
+   "url": "https://www.youtube.com/watch?v=_XHOlzfp_4Y",
+   "keys": [
+    "yt:_XHOlzfp_4Y",
+    "url:youtube.com/watch?v=_XHOlzfp_4Y"
+   ],
+   "announcedAt": "2027-01-04",
+   "note": "NH농협상호금융 구독 기존(알림 설정) · 좋아요 41→42 · \"줄이고 싶은 지출은 밤마다 습관처럼 들르는 편의점 야식·간식비…\" 댓글 @jangbagunirob 0초 전 · 폼 없음(당첨자 개인정보 별도 안내) · 발표 2027-01-04",
+   "no": 956,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "KT 스카이라이프 미국인 비니 Ep.02 댓글 이벤트 (TV로 공부해서 한국어 시험 보는 미국인)",
+   "prize": "조선호텔 블랙 초코 케이크 (5명)",
+   "deadline": "2026-12-27",
+   "url": "https://www.youtube.com/watch?v=KDMZd53jIhw",
+   "keys": [
+    "yt:KDMZd53jIhw",
+    "url:youtube.com/watch?v=KDMZd53jIhw"
+   ],
+   "announcedAt": "",
+   "note": "KT 스카이라이프 신규 구독 · 좋아요 163→164 · 커플에게 영화 한 편 추천 댓글(\"은평구 새집에서 맞는 첫 연말, 두 분께 영화 '라디오 스타'를 추천합니다…\") @jangbagunirob 0초 전 · 폼 없음 · 기간 12/17~12/27",
+   "no": 957,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "현대그린푸드 위플맨 EP.3 더현대 서울 직원식당 편 댓글 이벤트",
+   "prize": "크리스마스 베즐리 케이크 (추첨)",
+   "deadline": "2026-12-18",
+   "url": "https://www.youtube.com/watch?v=LdF6fvdn44I",
+   "keys": [
+    "yt:LdF6fvdn44I",
+    "url:youtube.com/watch?v=LdF6fvdn44I",
+    "nform:Hit5Izb9lGw"
+   ],
+   "announcedAt": "",
+   "note": "현대그린푸드 위플 신규 구독 · 좋아요 182→183 · \"더현대 서울 직원식당이 갤러리처럼…\" 댓글 @jangbagunirob 0초 전 · 폼 form.naver.com/response/Hit5Izb9lGw 무로그인 열림(동의·@jangbagunirob·소속 개인·이진호((전화번호))) → \"답변이 제출되었습니다\" · 폼 안내상 기간 12.04~12.18",
+   "no": 958,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "휴넷TV 고인물 고지식 EP.3 크리에이터 웨이비즘 편 댓글 이벤트",
+   "prize": "메가MGC커피 아메리카노 교환권 (20명, 레이더 공지)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=a662bkFMNoQ",
+   "keys": [
+    "yt:a662bkFMNoQ",
+    "url:youtube.com/watch?v=a662bkFMNoQ"
+   ],
+   "announcedAt": "",
+   "note": "휴넷TV 신규 구독 · 좋아요 354→355 · 고정댓글 조건대로 17:50 '광고도 내 영상처럼' 장면 소감+내가 콘텐츠로 만들고 싶은 이야기(\"아쉬운 점을 솔직하게 짚는 30초 리뷰\") 댓글 @jangbagunirob · 폼 없음",
+   "no": 959,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "배민외식업광장 배민쪽집게 Ep.6 주문취소 막는법 댓글 이벤트",
+   "prize": "커피 상품권 1만원권 (10명)",
+   "deadline": "2026-12-25",
+   "url": "https://www.youtube.com/watch?v=juWgYEt90z8",
+   "keys": [
+    "yt:juWgYEt90z8",
+    "url:youtube.com/watch?v=juWgYEt90z8"
+   ],
+   "announcedAt": "",
+   "note": "배민외식업광장 신규 구독 · 좋아요 147→148 · 손님 입장 시청 소감 댓글(주문취소 2회 시 영업 중단·'바쁨' 상태로 조리시간 10~20분 조정, 6:26 요약 정리) @jangbagunirob 0초 전 · 폼 없음(설문 이벤트는 파트너 비즈회원 로그인 전용이라 미참여) · 기간 12/18~12/25, 대댓글 개별 공지",
+   "no": 960,
    "appliedAt": "2026-12-18",
    "result": "대기",
    "deadlineTime": ""
