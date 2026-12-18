@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T14:40:00+09:00",
+ "generatedAt": "2026-12-18T15:05:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 979,
+ "count": 981,
  "summary": {
-  "total": 979,
+  "total": 981,
   "won": 3,
   "lost": 39,
-  "wait": 937,
+  "wait": 939,
   "withAnnounce": 324,
   "announcePassed": 82
  },
@@ -3545,6 +3545,26 @@
   "url:youtube.com/watch?v=d4lROrl_Nbc": {
    "result": "대기",
    "announcedAt": "2026-12-23"
+  },
+  "yt:47eWhfNTvvQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "url:youtube.com/watch?v=47eWhfNTvvQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "gform:1FAIpQLSej4PmugDNllULx_oALeNTI85x_d6ITr5HI1isL_BZEvHxqpw": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "yt:61_WtvVSCh8": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "url:youtube.com/watch?v=61_WtvVSCh8": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
   }
  },
  "entries": [
@@ -20516,6 +20536,41 @@
    "announcedAt": "2026-12-23",
    "note": "나연이즈백 기구독·좋아요 255→256 · 조건대로 차종(아반떼)+원하는 시공(생활보호 PPF 앞범퍼·보닛)+신청 이유 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 12/23 고정댓글·답글",
    "no": 996,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "경력 없음, 귀여움 만렙! 산타견 공개채용 \"메리 취업마스\" 크리스마스의 강아지들 (페페로니펫)",
+   "prize": "메가MGC 모바일 상품권 5,000원권 (총 50명)",
+   "deadline": "2026-12-25",
+   "url": "https://www.youtube.com/watch?v=47eWhfNTvvQ",
+   "keys": [
+    "yt:47eWhfNTvvQ",
+    "url:youtube.com/watch?v=47eWhfNTvvQ",
+    "gform:1FAIpQLSej4PmugDNllULx_oALeNTI85x_d6ITr5HI1isL_BZEvHxqpw"
+   ],
+   "announcedAt": "2026-12-29",
+   "note": "PEPERONIㅣ페페로니 신규 구독·좋아요 · 조건대로 강아지 이름(망구)+응원 댓글 @jangbagunirob 0초 전 · 구글폼(유튜브 @jangbagunirob·010-5855-5709·동의) → \"응답이 기록되었습니다\" · 발표 12/29 게시판",
+   "no": 997,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[이명화X성남] 판교가 애아이만 사는(?)데가 아니었다고? (이벤트 있따) — 명화씨 IT사전 판판히 놀자",
+   "prize": "커피쿠폰 (재미있는 풀이 30명)",
+   "deadline": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=61_WtvVSCh8",
+   "keys": [
+    "yt:61_WtvVSCh8",
+    "url:youtube.com/watch?v=61_WtvVSCh8"
+   ],
+   "announcedAt": "2026-12-28",
+   "note": "성남TV 신규 구독·좋아요 550→551 · 판교 IT용어 [빅데이터]를 이명화 말투로 풀이한 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 12/28 성남TV 게시물 탭(구독 공개 상태 조건)",
+   "no": 998,
    "appliedAt": "2026-12-18",
    "result": "대기",
    "deadlineTime": ""
