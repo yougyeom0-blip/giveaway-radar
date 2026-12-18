@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-18T09:40:00+09:00",
+ "generatedAt": "2026-12-18T09:57:24+09:00",
  "today": "2026-12-18",
  "source": "서브폰 2 장부 944",
- "count": 973,
+ "count": 986,
  "summary": {
-  "total": 973,
+  "total": 986,
   "won": 1,
   "lost": 2,
-  "wait": 970,
-  "withAnnounce": 589,
+  "wait": 983,
+  "withAnnounce": 601,
   "announcePassed": 0
  },
  "byKey": {
@@ -2199,7 +2199,33 @@
   "title:자연원 Berry Christmas 믹스밀 댓글 이벤트": 971,
   "url:instagracom/p/DgrcifGBUGx": 972,
   "title:그랜드 하얏트 인천 Make a Festive Wish 소원 댓글 이벤트": 972,
-  "title:사랑의달팽이 〈안녕, 호이〉 댓글 이벤트": 973
+  "title:사랑의달팽이 〈안녕, 호이〉 댓글 이벤트": 973,
+  "url:instagracom/p/DguJ6X3n0AZ": 974,
+  "title:사조펫 유튜브 구독자 1,000명 돌파 기념 EVENT": 974,
+  "url:instagracom/p/DhCAGeyo-0-": 975,
+  "title:소소선 연말결산 미션 댓글 (뱅크잇)": 975,
+  "url:instagracom/p/Dg7By63hGeb": 976,
+  "title:애큐온캐피탈 캘린더 & 슈몽이 증정 EVENT": 976,
+  "url:instagracom/p/DgzJtXtvlCu": 977,
+  "title:교촌치킨 경품 이벤트": 977,
+  "url:instagracom/p/Dg6-Aq2EZAv": 978,
+  "title:SK임팩트부스터 Impact Booster Day 2026 팔로우·댓글 이벤트": 978,
+  "url:instagracom/p/Dg6H0kQElT3": 979,
+  "title:롯데월드 불꽃축제 티켓 증정 EVENT (요기요)": 979,
+  "url:instagracom/p/DgzUgzEsnGG": 980,
+  "title:연양갱 X #EVENT (해태제과)": 980,
+  "url:instagracom/p/Dgv7Yg0DyLI": 981,
+  "title:돌문화 초성퀴즈 정답 댓글 (제주돌문화공원)": 981,
+  "url:instagracom/p/Dg7AA8RE0_e": 982,
+  "title:건리단길 연말 커피 쏩니다 2주차 댓글 이벤트": 982,
+  "url:instagracom/p/DgzSe4-Dgaf": 983,
+  "title:AK플라자 AK&세종 연말 댓글 이벤트": 983,
+  "url:instagracom/p/Dg69dRckcX1": 984,
+  "title:고양문화재단 크리스마스 공연·전시 기대평 댓글이벤트": 984,
+  "url:instagracom/p/Dg6Xw0yCVHi": 985,
+  "title:성탄절 컬러 댓글로 투썸 2만원 받자 이벤트 (피크 페인트)": 985,
+  "url:instagracom/p/Dg6660XjDFq": 986,
+  "title:[구몬학습] 〈앵그리버드 3〉 기대평 댓글": 986
  },
  "entries": [
   {
@@ -19071,6 +19097,227 @@
    "keys": [
     "url:youtube.com/watch",
     "title:사랑의달팽이 〈안녕, 호이〉 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 974,
+   "appliedAt": "2026-12-18",
+   "title": "사조펫 유튜브 구독자 1,000명 돌파 기념 EVENT",
+   "prize": "네이버페이 3만원·다이소 상품권 1만원·사조펫 벤티 케어 오메가3 (100명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DguJ6X3n0AZ/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우·좋아요 후 1,000명 돌파 축하+롱폼 Q&A 개선 댓글 게시(화면 반영 확인)",
+   "keys": [
+    "url:instagracom/p/DguJ6X3n0AZ",
+    "title:사조펫 유튜브 구독자 1,000명 돌파 기념 EVENT"
+   ]
+  },
+  {
+   "no": 975,
+   "appliedAt": "2026-12-18",
+   "title": "소소선 연말결산 미션 댓글 (뱅크잇)",
+   "prize": "[투썸플레이스] 떠먹는 스트로베리 초콜릿 생크림 기프티콘 (100명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DhCAGeyo-0-/",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "팔로우·좋아요 후 '가족에게 따뜻한 응원 한마디 건네기' 미션 댓글 게시(화면 반영 확인)",
+   "keys": [
+    "url:instagracom/p/DhCAGeyo-0-",
+    "title:소소선 연말결산 미션 댓글 (뱅크잇)"
+   ]
+  },
+  {
+   "no": 976,
+   "appliedAt": "2026-12-18",
+   "title": "애큐온캐피탈 캘린더 & 슈몽이 증정 EVENT",
+   "prize": "2027 애큐온 캘린더+슈몽이 인형 키링 세트 (100명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg7By63hGeb/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로잉 기존·좋아요 후 @jubi0514 태그(필수)+새해 인사 댓글 게시(화면 반영 확인)",
+   "keys": [
+    "url:instagracom/p/Dg7By63hGeb",
+    "title:애큐온캐피탈 캘린더 & 슈몽이 증정 EVENT"
+   ]
+  },
+  {
+   "no": 977,
+   "appliedAt": "2026-12-18",
+   "title": "교촌치킨 경품 이벤트",
+   "prize": "좋은 순간마다, 교촌 극세사 담요 (80명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgzJtXtvlCu/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "팔로잉 기존·좋아요 후 '2026이 따뜻했던 건 가족 덕분' + @_somisomi 태그 댓글 게시(화면 반영 확인)",
+   "keys": [
+    "url:instagracom/p/DgzJtXtvlCu",
+    "title:교촌치킨 경품 이벤트"
+   ]
+  },
+  {
+   "no": 978,
+   "appliedAt": "2026-12-18",
+   "title": "SK임팩트부스터 Impact Booster Day 2026 팔로우·댓글 이벤트",
+   "prize": "메가MGC커피 3,000원권 (50명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg6-Aq2EZAv/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우·좋아요 후 딥핑소스 응원 댓글 게시(화면 반영 확인)",
+   "keys": [
+    "url:instagracom/p/Dg6-Aq2EZAv",
+    "title:SK임팩트부스터 Impact Booster Day 2026 팔로우·댓글 이벤트"
+   ]
+  },
+  {
+   "no": 979,
+   "appliedAt": "2026-12-18",
+   "title": "롯데월드 불꽃축제 티켓 증정 EVENT (요기요)",
+   "prize": "롯데월드 THE COUNTDOWN 티켓 1인 2매 (50명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg6H0kQElT3/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "팔로우·좋아요 후 장소+@thehappier5 태그 댓글 게시(화면 반영 확인)",
+   "keys": [
+    "url:instagracom/p/Dg6H0kQElT3",
+    "title:롯데월드 불꽃축제 티켓 증정 EVENT (요기요)"
+   ]
+  },
+  {
+   "no": 980,
+   "appliedAt": "2026-12-18",
+   "title": "연양갱 X #EVENT (해태제과)",
+   "prize": "〈신병 더 무비: 군병원에 귀신이 산다〉 CGV 2인 예매권 (50명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgzUgzEsnGG/",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "팔로잉 기존·좋아요 후 @johnberj 태그+영화 기대평 댓글 게시(화면 반영 확인)",
+   "keys": [
+    "url:instagracom/p/DgzUgzEsnGG",
+    "title:연양갱 X #EVENT (해태제과)"
+   ]
+  },
+  {
+   "no": 981,
+   "appliedAt": "2026-12-18",
+   "title": "돌문화 초성퀴즈 정답 댓글 (제주돌문화공원)",
+   "prize": "[선택형쿠폰] 배달의민족/쿠팡이츠 5천 원권 (40명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dgv7Yg0DyLI/",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "팔로우·좋아요 후 정답 '돌담' 댓글 게시(화면 반영 확인)",
+   "keys": [
+    "url:instagracom/p/Dgv7Yg0DyLI",
+    "title:돌문화 초성퀴즈 정답 댓글 (제주돌문화공원)"
+   ]
+  },
+  {
+   "no": 982,
+   "appliedAt": "2026-12-18",
+   "title": "건리단길 연말 커피 쏩니다 2주차 댓글 이벤트",
+   "prize": "스타벅스 커피쿠폰 (30명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg7AA8RE0_e/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "팔로우·저장 후 연말 약속 장소 댓글 게시(화면 반영 확인)",
+   "keys": [
+    "url:instagracom/p/Dg7AA8RE0_e",
+    "title:건리단길 연말 커피 쏩니다 2주차 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 983,
+   "appliedAt": "2026-12-18",
+   "title": "AK플라자 AK&세종 연말 댓글 이벤트",
+   "prize": "빠스타스 식사권 1만원권 (30명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgzSe4-Dgaf/",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "팔로우·좋아요 후 2027년 바람 댓글 게시(화면 반영 확인)",
+   "keys": [
+    "url:instagracom/p/DgzSe4-Dgaf",
+    "title:AK플라자 AK&세종 연말 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 984,
+   "appliedAt": "2026-12-18",
+   "title": "고양문화재단 크리스마스 공연·전시 기대평 댓글이벤트",
+   "prize": "황금올리브치킨+콜라 1.25L 5명·스페인 거장전 티켓 20명 (25명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg69dRckcX1/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로우·좋아요 후 〈스페인 거장전〉 기대평 댓글 게시(화면 반영 확인)",
+   "keys": [
+    "url:instagracom/p/Dg69dRckcX1",
+    "title:고양문화재단 크리스마스 공연·전시 기대평 댓글이벤트"
+   ]
+  },
+  {
+   "no": 985,
+   "appliedAt": "2026-12-18",
+   "title": "성탄절 컬러 댓글로 투썸 2만원 받자 이벤트 (피크 페인트)",
+   "prize": "투썸플레이스 2만원권 (20명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg6Xw0yCVHi/",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "팔로우·좋아요 후 'red brick' 컬러 댓글 게시(화면 반영 확인)",
+   "keys": [
+    "url:instagracom/p/Dg6Xw0yCVHi",
+    "title:성탄절 컬러 댓글로 투썸 2만원 받자 이벤트 (피크 페인트)"
+   ]
+  },
+  {
+   "no": 986,
+   "appliedAt": "2026-12-18",
+   "title": "[구몬학습] 〈앵그리버드 3〉 기대평 댓글",
+   "prize": "앵그리버드 3 롯데시네마 전용 예매권 1인 1매 (20명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg6660XjDFq/",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "팔로우·좋아요(498→499) 후 영화 기대평 댓글 게시(598→599 확인)",
+   "keys": [
+    "url:instagracom/p/Dg6660XjDFq",
+    "title:[구몬학습] 〈앵그리버드 3〉 기대평 댓글"
    ]
   }
  ]
