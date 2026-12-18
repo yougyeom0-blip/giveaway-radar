@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T10:40:00+09:00",
+ "generatedAt": "2026-12-18T10:45:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 916,
+ "count": 917,
  "summary": {
-  "total": 916,
+  "total": 917,
   "won": 3,
   "lost": 32,
-  "wait": 881,
+  "wait": 882,
   "withAnnounce": 291,
   "announcePassed": 83
  },
@@ -3163,6 +3163,22 @@
    "announcedAt": ""
   },
   "title:한국건강가정진흥원온라인홍보채널만족도조사2026": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSeJ6nVHeTcbd3V0EbGDvWl3hLN1UCdPlXCjQsfi6i2WOYRI0A": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gshort:48UimhkBBVWVizj28": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:-gVr8yjOnhw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=-gVr8yjOnhw": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -19047,6 +19063,25 @@
    "result": "대기",
    "announcedAt": "",
    "deadlineTime": "12:00"
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "삼프로TV 리멤버앤컴퍼니 다큐멘터리 댓글&구독 이벤트 (채용 공고보다 커진 스카웃 시장)",
+   "prize": "BBQ 황금올리브치킨+콜라 1.25L 쿠폰 (50명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=-gVr8yjOnhw",
+   "keys": [
+    "gform:1FAIpQLSeJ6nVHeTcbd3V0EbGDvWl3hLN1UCdPlXCjQsfi6i2WOYRI0A",
+    "gshort:48UimhkBBVWVizj28",
+    "yt:-gVr8yjOnhw",
+    "url:youtube.com/watch?v=-gVr8yjOnhw"
+   ],
+   "note": "삼프로TV 3PROTV 신규 구독(구독중 캡처 3pro_channel_sub)·좋아요 691→692 · 닉네임 포함(\"세상의 모든 실화 @jangbagunirob\") 스카우트 시장·프로필 A/B 소감 댓글 0초 전 · 폼(이진호·@jangbagunirob·010-5855-5709·구독 캡처 업로드·동의) → \"응답이 기록되었습니다\" · 1인 1회·경품 발송 최대 1달",
+   "no": 934,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
   }
  ]
 }
