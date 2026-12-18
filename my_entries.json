@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T12:55:00+09:00",
+ "generatedAt": "2026-12-18T13:05:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 961,
+ "count": 962,
  "summary": {
-  "total": 961,
+  "total": 962,
   "won": 3,
   "lost": 39,
-  "wait": 919,
+  "wait": 920,
   "withAnnounce": 324,
   "announcePassed": 82
  },
@@ -3377,6 +3377,10 @@
   "gform:1FAIpQLSdYVM3_iWoO1s1st3EEoorM5pZybYs2169z_g0Grg_iYi5XZg": {
    "result": "대기",
    "announcedAt": "2026-12-30"
+  },
+  "gform:1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw": {
+   "result": "대기",
+   "announcedAt": "2027-01-15"
   }
  },
  "entries": [
@@ -20036,6 +20040,22 @@
    "announcedAt": "2026-12-30",
    "note": "나의 쓰레기 아저씨 신규 구독 · 좋아요 1,295→1,296 · 시청 소감 댓글 @jangbagunirob 0초 전(1차 댓글은 숫자·QR 때문에 스팸 필터로 목록에서 사라져 숫자 뺀 문장으로 재게시, 최신순 목록 0초 전 확인) · 폼 3페이지(만14세·개인정보 동의) · 인증샷(jero_seoul_comment.png) 업로드 · @jangbagunirob·이진호·010-5855-5709 → \"응답이 기록되었습니다\" · 발표 12/30 고정댓글, 경품 2027-01-01 발송",
    "no": 978,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "<녹녹, 자연을 두드리다> 사보 만족도 평가 (한국수목원정원관리원)",
+   "prize": "투썸플레이스 아메리카노 기프티콘 (20명)",
+   "deadline": "2027-01-08",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw/viewform",
+   "keys": [
+    "gform:1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw"
+   ],
+   "announcedAt": "2027-01-15",
+   "note": "무로그인 6페이지 · 연락처 (전화번호) · 남성·30대·경상권·기관 처음 들어봄 · 알게된 경로 SNS·매체 웹진 · 만족도 4/4/4/5/4 · 콘텐츠별 만족도 4/4/4/4/4 · 읽는 이유 식물정보+사진·디자인 · 희망 콘텐츠 여행정보+이벤트 · 주관식 3문항(계절감 있는 사진·모바일 목차 개선·지역 정원·야생화 산책) → \"응답이 기록되었습니다\" · 선정 2027-01-15 개별 연락",
+   "no": 979,
    "appliedAt": "2026-12-18",
    "result": "대기",
    "deadlineTime": ""
