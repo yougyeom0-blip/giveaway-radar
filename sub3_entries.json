@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T13:15:41+09:00",
+  "generatedAt": "2026-12-18T13:19:32+09:00",
   "today": "2026-12-18",
   "source": "서브폰 3 장부",
-  "count": 383,
+  "count": 385,
   "summary": {
-    "total": 383,
+    "total": 385,
     "won": 1,
     "lost": 23,
-    "wait": 359,
-    "withAnnounce": 184,
+    "wait": 361,
+    "withAnnounce": 185,
     "announcePassed": 41
   },
   "byKey": {
@@ -1318,6 +1318,26 @@
       "announcedAt": ""
     },
     "naverform:6K1aQejsXoF": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:youtube.com/post/UgkxoGLt2LaD2RaVZxBKFjzvlSQY_iYDxI0H": {
+      "result": "대기",
+      "announcedAt": "2026-12-28"
+    },
+    "gform:1FAIpQLScHulurWwuxJIrojYKOBRmgEYDj5PL4wCaMZ2NSrCtGq7YU7Q": {
+      "result": "대기",
+      "announcedAt": "2026-12-28"
+    },
+    "yt:KRBC_KRA": {
+      "result": "대기",
+      "announcedAt": "2026-12-28"
+    },
+    "url:youtube.com/post/Ugkxm7d_qeG-CLfydxbVVlQ1yRIHRC_tDnzL": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSe-auhZ5roHjOrG_A_J9X_FqedodLDZXhDEc2j18nu3mJoy6A": {
       "result": "대기",
       "announcedAt": ""
     }
@@ -7762,6 +7782,41 @@
       "note": "합천군 '별쿵과 함께하는 미로 속 합천 여행' 미로 퀴즈. 로그인 벽 없이 설문 열려 제출. 정답 '3곳' — 공식 블로그(travelhc, 224516959892) 미로 그림에서 START→GOAL 경로가 ③·⑦·⑩ 명소를 지나고 ①·②·④·⑤·⑥·⑧·⑨는 막다른 길에 있음(블로그 TIP: 막다른 길의 명소는 들르지 못함). 참여 채널 '인스타그램', 아이디 matzipnote1, 성명 하현우, 연락처 010-2934-1122, 개인정보 동의. 제출 후 재접속 시 '이미 참여한 설문입니다.' 확인. 당첨자 발표 2026-12-23(수) 공지. ※ 참여 조건인 합천관광 블로그 이웃추가·공식 게시물 '참여완료' 댓글은 이 레인에서 하지 않음.",
       "keys": [
         "naverform:6K1aQejsXoF"
+      ]
+    },
+    {
+      "no": 385,
+      "appliedAt": "2026-12-18",
+      "platform": "유튜브",
+      "title": "로봇청소기 · 경주마로 보는 운세보기 (한국마사회 KRBC 10만 구독자 기념 이벤트)",
+      "prize": "로봇청소기 등 총 90명 (1등 특별 경품)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/post/UgkxoGLt2LaD2RaVZxBKFjzvlSQY_iYDxI0H",
+      "result": "대기",
+      "announcedAt": "2026-12-28",
+      "note": "krbc100k.com '2027 마정비결' 테스트 8문항 답변(결과: 길을 읽는 전략마·석세스백파) → KRBC 유튜브(@KRBC_KRA) 구독 후 '구독중' 화면 캡처(browser/krbc-subscribe-2026-12-18-1312-2026-12-18-130943.png) → 구글폼(1FAIpQLScHulurWwuxJIrojYKOBRmgEYDj5PL4wCaMZ2NSrCtGq7YU7Q) 제출 완료('응답이 기록되었습니다'). 참여코드 BWKGHG 자동입력, 구독 전 참여 '아니요'·경로 'KRBC 채널'·축하 한마디·2027 소원(30자 이내)·이름·전화번호·개인정보 수집 동의 입력.",
+      "keys": [
+        "url:youtube.com/post/UgkxoGLt2LaD2RaVZxBKFjzvlSQY_iYDxI0H",
+        "gform:1FAIpQLScHulurWwuxJIrojYKOBRmgEYDj5PL4wCaMZ2NSrCtGq7YU7Q",
+        "yt:KRBC_KRA"
+      ]
+    },
+    {
+      "no": 386,
+      "appliedAt": "2026-12-18",
+      "platform": "유튜브",
+      "title": "2027 다이어리 증정! 마이 라이프 꾸미기 첫방송 이벤트 (cpbc 가톨릭평화방송)",
+      "prize": "2027 다이어리 (32명)",
+      "deadline": "2026-12-23",
+      "deadlineTime": "",
+      "url": "https://youtube.com/post/Ugkxm7d_qeG-CLfydxbVVlQ1yRIHRC_tDnzL",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "마이 라이프 꾸미기 [마라꾸] 채널(@mylifeggu) 구독('구독중' 화면 캡처 browser/mylifeggu-subscribe-2026-12-18-1318-2026-12-18-131236.png) → 구글폼(1FAIpQLSe-auhZ5roHjOrG_A_J9X_FqedodLDZXhDEc2j18nu3mJoy6A) 제출 완료('응모가 완료되었습니다!'). 주제 '꿈' 선택·이유 작성·구독 캡처 첨부·이름·연락처 입력, 개인정보 수집 동의, 작성 내용 활용(선택)은 '동의하지 않습니다' 선택.",
+      "keys": [
+        "url:youtube.com/post/Ugkxm7d_qeG-CLfydxbVVlQ1yRIHRC_tDnzL",
+        "gform:1FAIpQLSe-auhZ5roHjOrG_A_J9X_FqedodLDZXhDEc2j18nu3mJoy6A"
       ]
     }
   ]
