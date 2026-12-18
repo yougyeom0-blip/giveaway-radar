@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T11:00:00+09:00",
+ "generatedAt": "2026-12-18T11:50:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 920,
+ "count": 922,
  "summary": {
-  "total": 920,
+  "total": 922,
   "won": 3,
   "lost": 32,
-  "wait": 885,
+  "wait": 887,
   "withAnnounce": 291,
   "announcePassed": 83
  },
@@ -3203,6 +3203,30 @@
    "announcedAt": ""
   },
   "url:youtube.com/post/UgkxKaxlvf12v4q3aYl11FW4mLolp0MG0yMf": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSeUJm2UiYACGYdcGN32KrTtosFN4Cc0CxZ3aCokrD86GzYEZw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:eYg1kNADN84": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=eYg1kNADN84": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLScl5MWZqlTMAXAAqg2J9gQf6uhbH7wldKjr6x_1530yKJBUDA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:i6eWyXK21sk": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=i6eWyXK21sk": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -19153,6 +19177,42 @@
    ],
    "note": "부산영어방송 구독(오늘 신규)·게시물 좋아요 기존 · 어릴 적 받고 싶던 선물(게임기)+사연 댓글 @jangbagunirob 0초 전 · 구글폼(이메일 기록·동의·@jangbagunirob·이진호·01058555709) → \"Thanks for submitting your contact info!\"",
    "no": 937,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[대구 남구청] 2026 웹드라마 시청 이벤트 - 시즌2 4편 (안지랑곱창골목)",
+   "prize": "치킨·커피 교환권 (21명)",
+   "deadline": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=eYg1kNADN84",
+   "keys": [
+    "gform:1FAIpQLSeUJm2UiYACGYdcGN32KrTtosFN4Cc0CxZ3aCokrD86GzYEZw",
+    "yt:eYg1kNADN84",
+    "url:youtube.com/watch?v=eYg1kNADN84"
+   ],
+   "note": "남다르게구석구석 신규 구독(알림 벨)·좋아요 279→280 · 안지랑곱창골목 4편 감상 댓글 @jangbagunirob 0초 전 · 구글폼(동의·이진호·010-5855-5709·@jangbagunirob·영상 시청 캡처·댓글 캡처 업로드) → \"응답이 기록되었습니다\"",
+   "no": 938,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "announcedAt": "",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "2026 우수기업 인터뷰 EP.3 블루타일랩편 유튜브 시청 & 응원 댓글 이벤트 (연구개발특구진흥재단)",
+   "prize": "맘스터치 간장마늘 빅싸이순살 (15명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=i6eWyXK21sk",
+   "keys": [
+    "gform:1FAIpQLScl5MWZqlTMAXAAqg2J9gQf6uhbH7wldKjr6x_1530yKJBUDA",
+    "yt:i6eWyXK21sk",
+    "url:youtube.com/watch?v=i6eWyXK21sk"
+   ],
+   "note": "연구개발특구진흥재단 신규 구독(벨)·좋아요 681→682 · 펨토초 레이저 국산화·멀티포톤 현미경 내용 담은 응원 댓글 @jangbagunirob 0초 전 · 폼(구독 캡처 bluetile_sub2·댓글 캡처 bluetile_comment 업로드·이진호·010-5855-5709·@jangbagunirob·동의) → \"응답이 기록되었습니다\" · 발표 12/23",
+   "no": 939,
    "appliedAt": "2026-12-18",
    "result": "대기",
    "announcedAt": "",
