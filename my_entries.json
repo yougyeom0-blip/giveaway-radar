@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T15:25:00+09:00",
+ "generatedAt": "2026-12-18T15:35:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 983,
+ "count": 984,
  "summary": {
-  "total": 983,
+  "total": 984,
   "won": 3,
   "lost": 39,
-  "wait": 941,
+  "wait": 942,
   "withAnnounce": 324,
   "announcePassed": 82
  },
@@ -3597,6 +3597,14 @@
   "gshort:UejWHiHtRFqUADQXA": {
    "result": "대기",
    "announcedAt": "2026-12-23"
+  },
+  "yt:YHGJg7iCk4w": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  },
+  "url:youtube.com/watch?v=YHGJg7iCk4w": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
   }
  },
  "entries": [
@@ -20641,6 +20649,23 @@
    "announcedAt": "2026-12-23",
    "note": "개과천선 서인영 기구독·좋아요 19,191→19,192 · 아빠랑 쇼핑 편 감상+아누아 립밤 언급 댓글 @jangbagunirob 0초 전 · 댓글 캡처(anuah_comment-2026-12-18-131531.png) 업로드 · 구글폼(이진호·010-5855-5709·52779 주소·동의) → \"응답이 기록되었습니다\" · 발표 12/23",
    "no": 1000,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "구독만 눌러도 50명에게 쏩니다 🎁 숙취해소의 정석 구독 행운상 (1.6 마감)",
+   "prize": "화깨수 1박스(10포) 20명 + 스타벅스 아메리카노 Tall 30명 (총 50명)",
+   "deadline": "2027-01-06",
+   "url": "https://www.youtube.com/watch?v=YHGJg7iCk4w",
+   "keys": [
+    "yt:YHGJg7iCk4w",
+    "url:youtube.com/watch?v=YHGJg7iCk4w"
+   ],
+   "announcedAt": "2027-01-08",
+   "note": "숙취해소의 정석 신규 구독(맞춤설정 알림)·좋아요 72→73 · 조건대로 \"구독 완료!\"+응원 댓글 @jangbagunirob 0초 전 · 폼 없음(당첨 후 구글폼 별도 안내) · 발표 2027-01-08 고정댓글·커뮤니티",
+   "no": 1001,
    "appliedAt": "2026-12-18",
    "result": "대기",
    "deadlineTime": ""
