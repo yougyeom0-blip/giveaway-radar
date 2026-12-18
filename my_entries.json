@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T12:55:00+09:00",
+ "generatedAt": "2026-12-18T13:10:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 952,
+ "count": 954,
  "summary": {
-  "total": 952,
+  "total": 954,
   "won": 3,
   "lost": 32,
-  "wait": 917,
+  "wait": 919,
   "withAnnounce": 321,
   "announcePassed": 83
  },
@@ -3317,6 +3317,22 @@
   "url:youtube.com/watch?v=1-_yXnwfdDQ": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "yt:aN2Y8L4sE78": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "url:youtube.com/watch?v=aN2Y8L4sE78": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "yt:G8M0V7BvHUg": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "url:youtube.com/watch?v=G8M0V7BvHUg": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
   }
  },
  "entries": [
@@ -19820,6 +19836,40 @@
    "announcedAt": "",
    "note": "영양과학자 양과자·건기남TV 신규 구독(공동작업자 다이얼로그에서 두 채널 각각) · 좋아요 254→255 · 참여조건 \"혈압\" 포함 댓글 게시(유통기한·원산지 표기·시험 성적서 관련 소감) @jangbagunirob 0초 전 · 폼 없음 · 당첨자 커뮤니티 공지",
    "no": 969,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "삼성바이오로직스 2027년 맞이 새해 목표 댓글 이벤트 (프로들의 이중생활 Ep.5)",
+   "prize": "아이스 아메리카노 기프티콘 (추첨)",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=aN2Y8L4sE78",
+   "keys": [
+    "yt:aN2Y8L4sE78",
+    "url:youtube.com/watch?v=aN2Y8L4sE78"
+   ],
+   "announcedAt": "2026-12-23",
+   "note": "삼성바이오로직스 신규 구독 · 좋아요 298→299 · 새해 목표 댓글(2027 정보처리기사 실기 도전 + 진주 남강 자전거길 주말 완주) @jangbagunirob 0초 전 · 폼 없음 · 참여조건 구독+새해 목표 댓글, ※공개 구독 설정 요구(계정 공개 설정은 변경하지 않음) · 발표 12/23",
+   "no": 970,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "CH.이노엔 걸으니기부니좋다 EP.8 퀴즈 이벤트 (인왕산·김해준)",
+   "prize": "세븐일레븐 모바일 상품권 5,000원권 (10명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=G8M0V7BvHUg",
+   "keys": [
+    "yt:G8M0V7BvHUg",
+    "url:youtube.com/watch?v=G8M0V7BvHUg"
+   ],
+   "announcedAt": "2026-12-24",
+   "note": "CH.이노엔 구독 기존(맞춤설정 알림) · 좋아요 192→193 · 정답 \"1번 날개\" + 시청 소감 댓글 @jangbagunirob 1초 전 · 폼 없음 · 발표 12/24 개별 답글, 경품 발송 27.1.13~15",
+   "no": 971,
    "appliedAt": "2026-12-18",
    "result": "대기",
    "deadlineTime": ""
