@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T13:10:00+09:00",
+ "generatedAt": "2026-12-18T13:20:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 954,
+ "count": 955,
  "summary": {
-  "total": 954,
+  "total": 955,
   "won": 3,
   "lost": 32,
-  "wait": 919,
+  "wait": 920,
   "withAnnounce": 321,
   "announcePassed": 83
  },
@@ -3333,6 +3333,14 @@
   "url:youtube.com/watch?v=G8M0V7BvHUg": {
    "result": "대기",
    "announcedAt": "2026-12-24"
+  },
+  "yt:wDjyeAKFGxU": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=wDjyeAKFGxU": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -19870,6 +19878,23 @@
    "announcedAt": "2026-12-24",
    "note": "CH.이노엔 구독 기존(맞춤설정 알림) · 좋아요 192→193 · 정답 \"1번 날개\" + 시청 소감 댓글 @jangbagunirob 1초 전 · 폼 없음 · 발표 12/24 개별 답글, 경품 발송 27.1.13~15",
    "no": 971,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "오잡유 (이벤트) 오목장 14화 - 오잡유 3행시 이벤트 (천냥 백화점)",
+   "prize": "오슬로 양말 2종 + 오슬로 수건 1종 (총 10명, 착불 발송)",
+   "deadline": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=wDjyeAKFGxU",
+   "keys": [
+    "yt:wDjyeAKFGxU",
+    "url:youtube.com/watch?v=wDjyeAKFGxU"
+   ],
+   "announcedAt": "",
+   "note": "오잡유 신규 구독 · 좋아요 112→113 · 오/잡/유 3행시 댓글(오슬로 양말 신고 강가에… 잡어라도 좋으니… 유쾌하게 웃으며…) @jangbagunirob 1초 전 · 폼 없음 · 당첨자는 추후 영상에서 소개, 경품 착불 발송",
+   "no": 972,
    "appliedAt": "2026-12-18",
    "result": "대기",
    "deadlineTime": ""
