@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T15:35:00+09:00",
+ "generatedAt": "2026-12-18T15:55:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 984,
+ "count": 986,
  "summary": {
-  "total": 984,
+  "total": 986,
   "won": 3,
   "lost": 39,
-  "wait": 942,
+  "wait": 944,
   "withAnnounce": 324,
   "announcePassed": 82
  },
@@ -3605,6 +3605,30 @@
   "url:youtube.com/watch?v=YHGJg7iCk4w": {
    "result": "대기",
    "announcedAt": "2027-01-08"
+  },
+  "yt:lA-b4bF13Po": {
+   "result": "대기",
+   "announcedAt": "2027-01-04"
+  },
+  "url:youtube.com/watch?v=lA-b4bF13Po": {
+   "result": "대기",
+   "announcedAt": "2027-01-04"
+  },
+  "nform:L75qbKVsucZ": {
+   "result": "대기",
+   "announcedAt": "2027-01-04"
+  },
+  "url:naver.me/F3EqfGbN": {
+   "result": "대기",
+   "announcedAt": "2027-01-04"
+  },
+  "gform:1FAIpQLSe-auhZ5roHjOrG_A_J9X_FqedodLDZXhDEc2j18nu3mJoy6A": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "yt:Ugkxm7d_qeG-CLfydxbVVlQ1yRIHRC_tDnzL": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
   }
  },
  "entries": [
@@ -20666,6 +20690,42 @@
    "announcedAt": "2027-01-08",
    "note": "숙취해소의 정석 신규 구독(맞춤설정 알림)·좋아요 72→73 · 조건대로 \"구독 완료!\"+응원 댓글 @jangbagunirob 0초 전 · 폼 없음(당첨 후 구글폼 별도 안내) · 발표 2027-01-08 고정댓글·커뮤니티",
    "no": 1001,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "둠스데이 보기전 마지막 총정리 ≪어벤져스: 둠스데이≫ 15분 초압축 설명회 (시공사 코믹스 X 무비띵크 댓글 이벤트)",
+   "prize": "마블 원작 코믹스 (닥터둠·시크릿워즈·어벤져스vs엑스맨 각 10명 + 스파이더맨 포스터 20명, 총 50명)",
+   "deadline": "2026-12-31",
+   "url": "https://www.youtube.com/watch?v=lA-b4bF13Po",
+   "keys": [
+    "yt:lA-b4bF13Po",
+    "url:youtube.com/watch?v=lA-b4bF13Po",
+    "nform:L75qbKVsucZ",
+    "url:naver.me/F3EqfGbN"
+   ],
+   "announcedAt": "2027-01-04",
+   "note": "무비띵크_Movie Think 신규 구독·좋아요 10,398→10,399 · 둠스데이 기대감 댓글 @jangbagunirob 0초 전 · 네이버폼 무로그인 열림(이진호·010-5855-5709·세상의 모든 실화(@jangbagunirob)·시크릿 워즈 코믹스 선택·제3자 제공 동의) → \"답변이 제출되었습니다\" · 발표 1/4 개별",
+   "no": 1002,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "[마라꾸 시즌 2 첫방송 기념 이벤트] 2027 다이어리 첫 장, 나는 무엇으로 채울까? (마이 라이프 꾸미기)",
+   "prize": "루카랩 2027 레코드 아카이브 A6 날짜형 다이어리 (주제별 4명, 총 32명)",
+   "deadline": "2026-12-23",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSe-auhZ5roHjOrG_A_J9X_FqedodLDZXhDEc2j18nu3mJoy6A/viewform",
+   "keys": [
+    "gform:1FAIpQLSe-auhZ5roHjOrG_A_J9X_FqedodLDZXhDEc2j18nu3mJoy6A",
+    "yt:Ugkxm7d_qeG-CLfydxbVVlQ1yRIHRC_tDnzL"
+   ],
+   "announcedAt": "2026-12-28",
+   "note": "마이 라이프 꾸미기 [마라꾸] @mylifeggu 신규 구독 · 구독중 화면 캡처(marakku_sub2-2026-12-18-132124.png) 업로드 · 주제 \"나\" + 이유 한 줄 · 이진호·010-5855-5709·동의 → \"응모가 완료되었습니다\" · 발표 12/28 개별 연락",
+   "no": 1003,
    "appliedAt": "2026-12-18",
    "result": "대기",
    "deadlineTime": ""
