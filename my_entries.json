@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T13:05:00+09:00",
+ "generatedAt": "2026-12-18T13:20:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 962,
+ "count": 964,
  "summary": {
-  "total": 962,
+  "total": 964,
   "won": 3,
   "lost": 39,
-  "wait": 920,
+  "wait": 922,
   "withAnnounce": 324,
   "announcePassed": 82
  },
@@ -3381,6 +3381,30 @@
   "gform:1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw": {
    "result": "대기",
    "announcedAt": "2027-01-15"
+  },
+  "yt:WI_Ieknmqo8": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "url:youtube.com/watch?v=WI_Ieknmqo8": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "gform:1FAIpQLScIgTjq2LYefzhUNvgvVkrCElIBbvfAsiZ9OKNhuAHRZbo-eA": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "yt:Ub71IwMz27M": {
+   "result": "대기",
+   "announcedAt": "2026-12-20"
+  },
+  "url:youtube.com/watch?v=Ub71IwMz27M": {
+   "result": "대기",
+   "announcedAt": "2026-12-20"
+  },
+  "gform:1FAIpQLSd5-hTN4jQeTL40Qbpd5nfUrevHiA-qaCG1wkcHd-5x-CW5CQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-20"
   }
  },
  "entries": [
@@ -20056,6 +20080,42 @@
    "announcedAt": "2027-01-15",
    "note": "무로그인 6페이지 · 연락처 (전화번호) · 남성·30대·경상권·기관 처음 들어봄 · 알게된 경로 SNS·매체 웹진 · 만족도 4/4/4/5/4 · 콘텐츠별 만족도 4/4/4/4/4 · 읽는 이유 식물정보+사진·디자인 · 희망 콘텐츠 여행정보+이벤트 · 주관식 3문항(계절감 있는 사진·모바일 목차 개선·지역 정원·야생화 산책) → \"응답이 기록되었습니다\" · 선정 2027-01-15 개별 연락",
    "no": 979,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[채리어 Chaerrier] 10만 구독자 달성 기념 Q&A 댓글 이벤트 (밤켈 캐리어)",
+   "prize": "밤켈 캐리어 2명 + 밤켈 백팩 2명 (총 4명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=WI_Ieknmqo8",
+   "keys": [
+    "yt:WI_Ieknmqo8",
+    "url:youtube.com/watch?v=WI_Ieknmqo8",
+    "gform:1FAIpQLScIgTjq2LYefzhUNvgvVkrCElIBbvfAsiZ9OKNhuAHRZbo-eA"
+   ],
+   "announcedAt": "2026-12-21",
+   "note": "채리어 신규 구독 · 좋아요 658→659 · \"밤켈 캐리어\" 키워드 포함 10만 축하·연말 여행 계획 댓글 @jangbagunirob 0초 전 · 폼: 채널 닉네임 세상의 모든 실화(@jangbagunirob)·(인스타 선택란 \"-\")·이진호·010-5855-5709·52779 주소·동의 → \"응답이 기록되었습니다\" · 발표 12/21 커뮤니티 및 개별 안내",
+   "no": 980,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[오홍] 구독자 이벤트 Thinkway TAUCHE.F V3 CP 키보드 증정",
+   "prize": "씽크웨이 TAUCHE.F V3 CP (콘페이토/베어축) 키보드 (1명, 착불)",
+   "deadline": "2026-12-19",
+   "url": "https://www.youtube.com/watch?v=Ub71IwMz27M",
+   "keys": [
+    "yt:Ub71IwMz27M",
+    "url:youtube.com/watch?v=Ub71IwMz27M",
+    "gform:1FAIpQLSd5-hTN4jQeTL40Qbpd5nfUrevHiA-qaCG1wkcHd-5x-CW5CQ"
+   ],
+   "announcedAt": "2026-12-20",
+   "note": "오홍의 책상 신규 구독 · 좋아요 · 패브릭 상판·CP 배열 소감 댓글 @jangbagunirob 0초 전 · 폼: yougyeom0@gmail.com·닉네임 세상의 모든 실화·핸들 @jangbagunirob·옵션 콘페이토/베어축·이모지 🍀 → \"응답이 기록되었습니다\" · 당첨 공지 12/20 커뮤니티 · 착불 발송 동의",
+   "no": 981,
    "appliedAt": "2026-12-18",
    "result": "대기",
    "deadlineTime": ""
