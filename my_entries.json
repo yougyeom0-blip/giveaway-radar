@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T10:10:00+09:00",
+ "generatedAt": "2026-12-18T10:15:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 910,
+ "count": 911,
  "summary": {
-  "total": 910,
+  "total": 911,
   "won": 3,
   "lost": 32,
-  "wait": 875,
+  "wait": 876,
   "withAnnounce": 291,
   "announcePassed": 83
  },
@@ -3105,6 +3105,18 @@
   "url:youtube.com/watch?v=j6lIV92aAmU": {
    "result": "대기",
    "announcedAt": "2026-12-22"
+  },
+  "yt:C6nv68y1-og": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "gform:1FAIpQLSesr8cE3ZM5guExn31MTFqULLkVtY3ckyNi_R46xvNm6ktfcw": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "url:youtube.com/watch?v=C6nv68y1-og": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
   }
  },
  "entries": [
@@ -18881,6 +18893,24 @@
    "appliedAt": "2026-12-18",
    "result": "대기",
    "announcedAt": "2026-12-22",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "부산영어방송 <김조한의 처음 듣는 이야긴데!> EP.4 국립수산과학관 댓글 이벤트",
+   "prize": "커피 쿠폰 (30명)",
+   "deadline": "2026-12-27",
+   "url": "https://www.youtube.com/watch?v=C6nv68y1-og",
+   "keys": [
+    "yt:C6nv68y1-og",
+    "gform:1FAIpQLSesr8cE3ZM5guExn31MTFqULLkVtY3ckyNi_R46xvNm6ktfcw",
+    "url:youtube.com/watch?v=C6nv68y1-og"
+   ],
+   "note": "부산영어방송 신규 구독·좋아요 1,027→1,028 · 퀴즈 정답 댓글(1인당 연간 수산물 소비량 58.4kg·마지막 물고기 30cm 얼룩통구멍 + 응원 메시지) @jangbagunirob 0초 전 · 구글폼(이메일 기록·동의·@jangbagunirob·이진호·01058555709) → \"Thanks for submitting your contact info!\" · 발표 12/29 커뮤니티",
+   "no": 928,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "announcedAt": "2026-12-29",
    "deadlineTime": ""
   }
  ]
