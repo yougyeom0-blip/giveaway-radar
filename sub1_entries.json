@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-18T19:20:00+09:00",
- "today": "2026-12-18",
- "source": "서브폰 1 장부 770",
- "count": 802,
+ "generatedAt": "2026-12-19T08:50:00+09:00",
+ "today": "2026-12-19",
+ "source": "서브폰 1 장부 813",
+ "count": 813,
  "summary": {
-  "total": 802,
+  "total": 813,
   "won": 1,
   "lost": 12,
-  "wait": 789
+  "wait": 800
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1339,7 +1339,31 @@
   "yt:a4v5ZljF2zc": 801,
   "title:BeFMKids유튜브채널만족도조사": 801,
   "url:dinnerqueen.net/taste/1708739": 802,
-  "title:고창노을수산민물장어": 802
+  "title:고창노을수산민물장어": 802,
+  "url:airkorea.or.kr/web/eventPopup": 803,
+  "title:2026에어코리아고객만족도조사": 803,
+  "url:bworld.co.kr/benefit/event/bworld-renewal-entry": 804,
+  "title:새로워진Bworld리뉴얼이벤트": 804,
+  "naverform:GveQ8o7P0VU": 805,
+  "title:한국효문화진흥원한효진유튜브채널방문이벤트": 805,
+  "naverform:BdMYB9Q9BPM": 806,
+  "title:2026KEAD유튜브구독자이벤트": 806,
+  "yt:9UEQyQwsrpU": 807,
+  "title:규제합리화퀴즈댓글이벤트1탄": 807,
+  "yt:Ugkxm5A-PcZ-mXPczmvMKLnbWsr4vFWv819l": 808,
+  "naverform:JuZ2jP6CDIi": 808,
+  "title:제주돌문화공원유튜브구독이벤트": 808,
+  "yt:lxGZRTo23l0": 809,
+  "title:신지연SHINJIYEONGRWM구독자이벤트": 809,
+  "yt:mC5USoRnsuw": 810,
+  "title:IBK기업은행ATM거울댓글이벤트": 810,
+  "yt:VOoZ-Z_Hdr4": 811,
+  "title:현대위아위아한덕후들EP1시청후기이벤트": 811,
+  "yt:njydMz50Hh8": 812,
+  "title:CJ그룹나만의K푸드식사권이벤트": 812,
+  "yt:AgILcRBPdB0": 813,
+  "title:2026미스터사운드오디오어워즈댓글이벤트": 813,
+  "gform:1FAIpQLScyGjuhOFfq-6SLtglNey0rj7Nvj8EfWp6oSh2NKdgKlSKwQQ": 753
  },
  "entries": [
   {
@@ -13787,16 +13811,17 @@
    "deadlineTime": ""
   },
   {
-   "platform": "유튜브",
+   "platform": "유튜브+구글폼",
    "title": "[동원TV] 세상의 필요에 답하는 사람들 EP.22 댓글 이벤트 (아무 일도 없으면 칭찬 받는 직업)",
    "prize": "커피 기프티콘 10명·치킨 기프티콘 10명",
    "deadline": "2026-12-27",
    "url": "https://www.youtube.com/watch?v=DYGghDyXUdA",
    "keys": [
-    "yt:DYGghDyXUdA"
+    "yt:DYGghDyXUdA",
+    "gform:1FAIpQLScyGjuhOFfq-6SLtglNey0rj7Nvj8EfWp6oSh2NKdgKlSKwQQ"
    ],
-   "note": "동원TV 구독 유지·좋아요 + ‘잘해야 본전이지만 꼭 챙기는 일’ 응원 댓글 등록 (폼 없음)",
-   "announcedAt": "",
+   "note": "동원TV 구독 유지·좋아요 + ‘잘해야 본전이지만 꼭 챙기는 일’ 응원 댓글 등록 · 12-19 구글폼(허니팁(@허니팁들)·성함·연락처·동의) 제출 완료(\"응답이 기록되었습니다\" 확인)",
+   "announcedAt": "2026-12-29",
    "no": 753,
    "appliedAt": "2026-12-17",
    "result": "대기",
@@ -14661,6 +14686,194 @@
    "announcedAt": "2026-12-28",
    "no": 802,
    "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "자체설문",
+   "title": "2026 에어코리아 고객만족도 조사",
+   "prize": "GS25 모바일상품권 5,000원권 (200명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "23:59",
+   "url": "https://www.airkorea.or.kr/web/eventPopup",
+   "keys": [
+    "url:airkorea.or.kr/web/eventPopup",
+    "title:2026에어코리아고객만족도조사"
+   ],
+   "note": "에어코리아 누리집·앱 만족도 최고등급·OpenAPI 없음·대기환경 인식·기본정보(남·30대·일반군)·동의·이름·연락처 입력 후 제출 완료(\"설문에 참여해 주셔서 감사합니다\" 확인) · 발표일 미표기(공단 공지·개별 연락)",
+   "announcedAt": "",
+   "no": 803,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "자체이벤트",
+   "title": "새로워진 B world 리뉴얼 이벤트 응모",
+   "prize": "맥북 에어 M5 512G (1명)·다이슨 에어랩 (2명)·네이버페이 5만원 (30명)·배달의민족 3만원 (73명) (총 106명)",
+   "deadline": "2026-12-31",
+   "url": "https://www.bworld.co.kr/benefit/event/bworld-renewal-entry",
+   "keys": [
+    "url:bworld.co.kr/benefit/event/bworld-renewal-entry",
+    "title:새로워진Bworld리뉴얼이벤트"
+   ],
+   "note": "B world 리뉴얼 이벤트 응모 완료(이름·연락처·만14세 이상·개인정보 동의) · \"응모가 완료되었습니다\" 확인 · 당첨 발표 2027년 1월 초 B world 홈페이지 공지 및 개별 연락",
+   "announcedAt": "",
+   "no": 804,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "한국효문화진흥원 한효진 유튜브 채널 방문 및 추천 이벤트",
+   "prize": "GS편의점 모바일 상품권 10,000원권 (30명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "23:30",
+   "url": "https://form.naver.com/response/GveQ8o7P0VU",
+   "keys": [
+    "naverform:GveQ8o7P0VU",
+    "title:한국효문화진흥원한효진유튜브채널방문이벤트"
+   ],
+   "note": "허니팁 구독중 채널 방문 화면 캡처 첨부 + 네이버폼(동의·인스타 계정·보고 싶은 콘텐츠·효란 의견·성함·연락처) 제출 완료(발표 12/23)",
+   "announcedAt": "2026-12-23",
+   "no": 805,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "[KEAD] 2026 한국장애인고용공단 유튜브 구독자 이벤트",
+   "prize": "배스킨라빈스 싱글레귤러 (20명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "23:59",
+   "url": "https://form.naver.com/response/BdMYB9Q9BPM",
+   "keys": [
+    "naverform:BdMYB9Q9BPM",
+    "title:2026KEAD유튜브구독자이벤트"
+   ],
+   "note": "허니팁 구독중 채널 화면 캡처 첨부 + 네이버폼(이름·전화번호·동의) 제출 완료(발표 12/29)",
+   "announcedAt": "2026-12-29",
+   "no": 806,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "총리실 규제네 규제합리화 퀴즈 댓글 이벤트 1탄",
+   "prize": "치킨 기프티콘 (20명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=9UEQyQwsrpU",
+   "keys": [
+    "yt:9UEQyQwsrpU",
+    "title:규제합리화퀴즈댓글이벤트1탄"
+   ],
+   "note": "허니팁 구독·좋아요 + 퀴즈 정답(4번) 댓글 등록 완료 — 폼 없음(발표 채널 커뮤니티 공지 확인)",
+   "announcedAt": "",
+   "no": 807,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "제주돌문화공원 유튜브 구독 이벤트",
+   "prize": "배달의민족/쿠팡이츠 5,000원권 (30명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/post/Ugkxm5A-PcZ-mXPczmvMKLnbWsr4vFWv819l",
+   "keys": [
+    "yt:Ugkxm5A-PcZ-mXPczmvMKLnbWsr4vFWv819l",
+    "naverform:JuZ2jP6CDIi",
+    "title:제주돌문화공원유튜브구독이벤트"
+   ],
+   "note": "허니팁 구독중 + 네이버폼(이름·연락처·유튜브 허니팁(@허니팁들)·동의) 제출 완료(발표 12/22)",
+   "announcedAt": "2026-12-22",
+   "no": 808,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[신지연 SHIN JIYEON] 두 달 만에 +5kg... 첫 독립 준비, 수다 떨면서 GRWM (+구독자 이벤트)",
+   "prize": "유레브 4종 세트(1명)·미스트·세럼·크림 3종 세트(10명)·본품 1개(200명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=lxGZRTo23l0",
+   "keys": [
+    "yt:lxGZRTo23l0",
+    "title:신지연SHINJIYEONGRWM구독자이벤트"
+   ],
+   "note": "허니팁 구독·댓글(연말 인사 + 인스타 계정 아이디 포함) + 인스타 @ureve.official 팔로우 완료 — 폼 없음(발표 채널 공지 확인)",
+   "announcedAt": "",
+   "no": 809,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "IBK기업은행 ATM 거울 본 적 있다 vs 처음 본다 댓글 이벤트",
+   "prize": "메가커피 골드망고스무디 (5명)",
+   "deadline": "2026-12-27",
+   "url": "https://www.youtube.com/watch?v=mC5USoRnsuw",
+   "keys": [
+    "yt:mC5USoRnsuw",
+    "title:IBK기업은행ATM거울댓글이벤트"
+   ],
+   "note": "허니팁 구독·댓글(ATM 거울 안전장치 소감) 등록 완료 — 폼 없음(발표 12/28 대댓글 안내)",
+   "announcedAt": "2026-12-28",
+   "no": 810,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "현대위아 위아한 덕후들 EP.1 시청 후기 이벤트 (F1 추월은 왜 코너에서 갈릴까?)",
+   "prize": "투썸플레이스 떠먹는 스트로베리 초콜릿 생크림 (10명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=VOoZ-Z_Hdr4",
+   "keys": [
+    "yt:VOoZ-Z_Hdr4",
+    "title:현대위아위아한덕후들EP1시청후기이벤트"
+   ],
+   "note": "허니팁 구독·좋아요 + 시청 후기 댓글 등록 완료(발표 12/24)",
+   "announcedAt": "2026-12-24",
+   "no": 811,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "CJ그룹 알리고 싶은 나만의 K-푸드 작성하고 식사권 받자 이벤트",
+   "prize": "퀴진케이 프로젝트 빌롱 식사권/뚜레쥬르 2만원권/메가커피 기프티콘 (9명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=njydMz50Hh8",
+   "keys": [
+    "yt:njydMz50Hh8",
+    "title:CJ그룹나만의K푸드식사권이벤트"
+   ],
+   "note": "허니팁 구독·좋아요 + 나만의 K-푸드(순두부) 댓글 등록 완료(발표 12/28)",
+   "announcedAt": "2026-12-28",
+   "no": 812,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[댓글 이벤트] 2026 미스터사운드 오디오 어워즈",
+   "prize": "JBL CLIP 5 (1명)·JBL GO 5 (1명)·투썸플레이스 커피 기프티콘 (5명)",
+   "deadline": "2027-01-03",
+   "url": "https://www.youtube.com/watch?v=AgILcRBPdB0",
+   "keys": [
+    "yt:AgILcRBPdB0",
+    "title:2026미스터사운드오디오어워즈댓글이벤트"
+   ],
+   "note": "허니팁 구독·좋아요 + 오디오 어워즈 소감 댓글 등록 완료 — 폼 없음(발표 채널 공지 확인)",
+   "announcedAt": "",
+   "no": 813,
+   "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
   }
