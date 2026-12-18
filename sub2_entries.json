@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-19T08:24:03+09:00",
+ "generatedAt": "2026-12-19T08:38:29+09:00",
  "today": "2026-12-19",
  "source": "서브폰 2 장부 944",
- "count": 1075,
+ "count": 1079,
  "summary": {
-  "total": 1075,
+  "total": 1079,
   "won": 1,
   "lost": 23,
-  "wait": 1051,
+  "wait": 1055,
   "withAnnounce": 657,
   "announcePassed": 0
  },
@@ -20601,7 +20601,7 @@
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfL8VwYdS2OcG7V-PqZZvqwJwiksQKw3v8oB-90C0BJnaoy4A/viewform",
    "result": "대기",
    "announcedAt": "",
-   "note": "구글폼 제출 완료(확인 화면 확인). 참여 조건인 유튜브 2채널(탑로드·애기아빠 육아템대법관) 구독과 각 채널 영상 댓글은 아직 하지 못해 미완 상태.",
+   "note": "구글폼 제출 완료 + 참여 조건 이행 완료 — 유튜브 2채널(TOPLOAD I 탑로드 @TOPLOAD-탑로드 / 애기아빠 육아템대법관 @taehan_picks) 구독 기완료 확인, 각 채널 영상(탑로드 '오리파 시대 끝? 판도를 흔드는 메기 등장' LPbdXchKfeA · 육아템대법관 '아기침대 3종 사기 전에 보세요' Xex_DWd5ip4) 좋아요·댓글 게시(@gamethreesang 0초 전 확인).",
    "no": 1071
   },
   {
@@ -20614,7 +20614,7 @@
    "url": "https://forms.gle/j3XwEhc5LQnhiPpK7",
    "result": "대기",
    "announcedAt": "",
-   "note": "구글폼 제출 완료(주소는 Vault '집' 사용). 영상 댓글은 미확인이라 미완 상태.",
+   "note": "구글폼 제출 완료(주소는 Vault '집' 사용) + 개과천선 서인영 영상(Xgs7p6_E6So '정말 죄송합니다.. (서인영 사죄방송)') 구독 기완료 확인·좋아요·댓글 게시(@gamethreesang 0초 전 확인).",
    "no": 1072
   },
   {
@@ -20627,7 +20627,7 @@
    "url": "https://forms.gle/5LYopHXpgW4c7L6s8",
    "result": "대기",
    "announcedAt": "",
-   "note": "구글폼 제출 완료(확인 화면 확인). 유튜브 채널명 '게임세상'으로 기재. Q&A 영상 댓글은 미확인이라 미완 상태.",
+   "note": "구글폼 제출 완료(유튜브 채널명 '게임세상') + 채리어 Q&A 영상(WI_Ieknmqo8) 구독 기완료·좋아요 확인, 댓글은 @gamethreesang 닉네임으로 기게시('밤켈 캐리어' 언급) 확인.",
    "no": 1073
   },
   {
@@ -20655,6 +20655,58 @@
    "result": "대기",
    "announcedAt": "2026-12-29",
    "note": "국가유산진흥원 K.CRAFT(@k.heritage.craft) 3단계 모두 완료 — 프로필 링크 구글폼 설문 제출(제출 확인), 계정 팔로우, 게시글에 '참여 완료' 댓글 게시(댓글수 2049→2050 확인). 발표 12.29."
+  },
+  {
+   "no": 1076,
+   "appliedAt": "2026-12-19",
+   "title": "한국수산자원공단(FIRA) 콘텐츠 만족도 조사",
+   "prize": "커피 쿠폰 30명",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScEd2wRZv07p-0UR0O0ubrRNfEkvxvEXkItsqRJkCCKVSPQxQ/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "43문항 설문(성별·연령·직업·거주지·SNS 채널별 만족도·의견)+연락처 제출 → 확인 화면('다른 응답 제출') 확인. 발표일 미기재."
+  },
+  {
+   "no": 1077,
+   "appliedAt": "2026-12-19",
+   "title": "2026 코레일 베스트 서비스 국민투표",
+   "prize": "메가커피 아메리카노 기프티콘 500명",
+   "deadline": "2026-12-31",
+   "deadlineTime": "14:00",
+   "platform": "네이버폼(비로그인)",
+   "url": "https://form.naver.com/response/1sMoU0ZbSt3",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "베스트 서비스 3개 선택(코레일+ 통합앱 출시·오구입 승차권 10분 이내 위약금 없이 환불·수도권 전철 15분 이내 재승차 기본 운임 면제)+개인정보 동의+이름·연락처 제출 → success 확인. 투표기간 ~12.31 14시."
+  },
+  {
+   "no": 1078,
+   "appliedAt": "2026-12-19",
+   "title": "<KTX매거진> 독자 설문 조사",
+   "prize": "경품(품목·인원 미공개)",
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "platform": "네이버폼(비로그인)",
+   "url": "https://form.naver.com/response/6eFCHQ72qRf",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "설문 9문항(열차 이용 목적·연령·여행지역·테마·만족도·기사·바라는 점)+이름·전화번호·동의 제출 → success 확인. 발표일 미기재."
+  },
+  {
+   "no": 1079,
+   "appliedAt": "2026-12-19",
+   "title": "군민이 직접 뽑는 2026 예산군 10대 뉴스",
+   "prize": "배달의민족 모바일상품권 1만원권 30명",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "platform": "네이버폼(비로그인)",
+   "url": "https://form.naver.com/response/8pXfjd8D7eK",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "10대 뉴스 3개 선택(예당호 출렁다리 1,000만 돌파·예산장터 삼국축제 대상·추사기념관 개관)+이벤트 참여 채널 인스타그램·아이디·연락처·동의 제출 → success 확인. 발표일 미기재."
   }
  ]
 }
