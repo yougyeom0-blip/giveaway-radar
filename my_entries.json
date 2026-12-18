@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T12:10:00+09:00",
+ "generatedAt": "2026-12-18T11:52:39+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 945,
+ "count": 947,
  "summary": {
-  "total": 945,
+  "total": 947,
   "won": 3,
   "lost": 32,
-  "wait": 910,
+  "wait": 912,
   "withAnnounce": 291,
   "announcePassed": 83
  },
@@ -3427,6 +3427,30 @@
    "announcedAt": ""
   },
   "gform:1FAIpQLSd6Gwza19WQ2QNQbC_TY1b1_woG3RIZlksPqmna3DaZOCnqlQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSdPdt9OVQs3WfXWs_6zD-DuJMZ3k3feLRo5_VXzrnDOL1kTew": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:경기도경제과학진흥원대표홈페이지만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSfL8VwYdS2OcG7V-PqZZvqwJwiksQKw3v8oB-90C0BJnaoy4A": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:RvhEonGt-Ac": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:Xex_DWd5ip4": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:핫딜헌터연말유튜브구독이벤트": {
    "result": "대기",
    "announcedAt": ""
   }
@@ -19809,6 +19833,42 @@
    "announcedAt": "",
    "note": "무로그인 구글폼(8페이지) · 남성·30대·일반인 · 유튜브 추천 영상으로 알게됨·월1회 이상 시청·구독이유 전문적 정보+다양한 종목·관심 콘텐츠 아시안게임+대한체육회NEWS · 만족 보통 · 개선 신규 시리즈 확대+지속 업로드 · 자유의견 국가대표 훈련 시리즈·종목별 하이라이트 · 이벤트 참여 네 · 010-5855-5709 → \"응답이 기록되었습니다\"",
    "no": 962,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026년도 경기도경제과학진흥원 대표 홈페이지 만족도 조사",
+   "prize": "소정의 기프티콘 (추첨)",
+   "deadline": "2026-12-18",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdPdt9OVQs3WfXWs_6zD-DuJMZ3k3feLRo5_VXzrnDOL1kTew/viewform",
+   "keys": [
+    "gform:1FAIpQLSdPdt9OVQs3WfXWs_6zD-DuJMZ3k3feLRo5_VXzrnDOL1kTew",
+    "title:경기도경제과학진흥원대표홈페이지만족도조사"
+   ],
+   "announcedAt": "",
+   "note": "무로그인 구글폼(12페이지) · 30대·일반 방문자 · 포털/SNS 검색 유입·지원사업 정보 목적·월1~2회 · 모바일 · 기기/콘텐츠/시스템/전반 만족도 보통 · 개선의견(모바일 검색·분류 개선) · 동의 · 이진호/(전화번호) → \"소중한 의견 감사합니다\"",
+   "no": 963,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "핫딜헌터 연말 유튜브 구독 이벤트",
+   "prize": "메가커피 아메리카노 R사이즈 (10명)",
+   "deadline": "2026-12-31",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfL8VwYdS2OcG7V-PqZZvqwJwiksQKw3v8oB-90C0BJnaoy4A/viewform",
+   "keys": [
+    "gform:1FAIpQLSfL8VwYdS2OcG7V-PqZZvqwJwiksQKw3v8oB-90C0BJnaoy4A",
+    "yt:RvhEonGt-Ac",
+    "yt:Xex_DWd5ip4",
+    "title:핫딜헌터연말유튜브구독이벤트"
+   ],
+   "announcedAt": "",
+   "note": "TOPLOAD I 탑로드(@TOPLOAD-탑로드) 신규 구독 · 쇼츠 RvhEonGt-Ac 댓글 0초 전 · 애기아빠 육아템대법관(@taehan_picks) 신규 구독 · Xex_DWd5ip4 댓글 0초 전 · 구글폼 동의+이메일(yougyeom0) → \"응답이 기록되었습니다\" · 당첨 개별 이메일",
+   "no": 964,
    "appliedAt": "2026-12-18",
    "result": "대기",
    "deadlineTime": ""
