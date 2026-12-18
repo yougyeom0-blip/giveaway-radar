@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T08:05:20+09:00",
+ "generatedAt": "2026-12-19T08:55:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 986,
+ "count": 994,
  "summary": {
-  "total": 986,
+  "total": 994,
   "won": 3,
   "lost": 39,
-  "wait": 944,
+  "wait": 952,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -3589,9 +3589,224 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
+  },
+  "url:aceetf.co.kr/cs/notice/7463": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "aceetf:7463": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "title:2026ACEETF고객감사제2의견설문이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "nform:ILvbAn4zlZu": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:서울지하철교통약자배려문화설문조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:-DocqE8YqxI": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "url:youtube.com/watch?v=-DocqE8YqxI": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "yt:IoKlDBMu78w": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "url:youtube.com/watch?v=IoKlDBMu78w": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "yt:UgkxIuj_5Zn7QQ8xr4Ggbrnc5TWnJtUa5nc7": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/post/UgkxIuj_5Zn7QQ8xr4Ggbrnc5TWnJtUa5nc7": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:9UEQyQwsrpU": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=9UEQyQwsrpU": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:QNT5adYpiLs": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=QNT5adYpiLs": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:ajkRJ7WrZIo": {
+   "result": "대기",
+   "announcedAt": "2027-01-06"
+  },
+  "url:youtube.com/watch?v=ajkRJ7WrZIo": {
+   "result": "대기",
+   "announcedAt": "2027-01-06"
+  },
+  "gform:1FAIpQLScvOOeO3Vly8461R84xOpdilS_qYuYPGShjIUE5pYNE5rlMjg": {
+   "result": "대기",
+   "announcedAt": "2027-01-06"
+  },
+  "url:forms.gle/j2DmZ4DbyRU2mAWz6": {
+   "result": "대기",
+   "announcedAt": "2027-01-06"
   }
  },
  "entries": [
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[호주청정우] 채고의 밥차 시즌2 EP.1 유튜브 이벤트 (유도부 선후배 편)",
+   "prize": "호주청정우 와규 선물세트 20만원 상당 10명 · 와규 세트 5만원 상당 20명 · 올리브영 모바일 상품권 3만원 30명 (총 60명)",
+   "deadline": "2026-12-27",
+   "url": "https://www.youtube.com/watch?v=ajkRJ7WrZIo",
+   "keys": [
+    "yt:ajkRJ7WrZIo",
+    "url:youtube.com/watch?v=ajkRJ7WrZIo",
+    "gform:1FAIpQLScvOOeO3Vly8461R84xOpdilS_qYuYPGShjIUE5pYNE5rlMjg",
+    "url:forms.gle/j2DmZ4DbyRU2mAWz6"
+   ],
+   "announcedAt": "2027-01-06",
+   "note": "Aussie Beef Korea 신규 구독 · 좋아요 620→621 · 댓글 1차 스팸필터로 삭제→ASCII 없는 문장으로 재게시 0초 전 노출 확인(캡처 aussi_comment_1219-2026-12-19-084815.png) · 구글폼(동의·@jangbagunirob·@yougyeom0·이진호·***-****-****·52779 주소·댓글 캡처 업로드·구독 체크) → \"응답이 기록되었습니다\" · 발표 2027-01-06",
+   "no": 1011,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[슬라임 세균전] 혼자 AI로 만든 게임이라고? 구독자 이벤트",
+   "prize": "슬라임 세균전 게임 (20명)",
+   "deadline": "2026-12-25",
+   "url": "https://www.youtube.com/watch?v=QNT5adYpiLs",
+   "keys": [
+    "yt:QNT5adYpiLs",
+    "url:youtube.com/watch?v=QNT5adYpiLs"
+   ],
+   "announcedAt": "",
+   "note": "유정군의게임이야기 신규 구독(맞춤설정 알림) · 좋아요 48→49 · 세균전 추억+즐기고 싶은 이유 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 미공지",
+   "no": 1010,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "규제합리화 퀴즈 댓글 이벤트 1탄 (총리실 규제네)",
+   "prize": "치킨 기프티콘 (20명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=9UEQyQwsrpU",
+   "keys": [
+    "yt:9UEQyQwsrpU",
+    "url:youtube.com/watch?v=9UEQyQwsrpU"
+   ],
+   "announcedAt": "",
+   "note": "총리실 규제네 신규 구독 · 좋아요 408→409 · 정답 4번 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 미공지",
+   "no": 1009,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[#이벤트] 경남 소상공인 상생 프로젝트! 미션! 홍보해봐서블 11편 댓글 이벤트 (삼장가 사과)",
+   "prize": "삼장가 사과 1박스 (18명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/post/UgkxIuj_5Zn7QQ8xr4Ggbrnc5TWnJtUa5nc7",
+   "keys": [
+    "yt:UgkxIuj_5Zn7QQ8xr4Ggbrnc5TWnJtUa5nc7",
+    "url:youtube.com/post/UgkxIuj_5Zn7QQ8xr4Ggbrnc5TWnJtUa5nc7"
+   ],
+   "announcedAt": "",
+   "note": "경남TV - 경상남도 공식 유튜브 신규 구독·알림 전체 설정 · 삼장가 사과 감상평 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 미확인",
+   "no": 1008,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "개그맨 임우일이 국립해양생물자원관 박사라고? (임우일 영상 감상평 이벤트)",
+   "prize": "네이버페이 포인트 5,000원 (20명)",
+   "deadline": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=IoKlDBMu78w",
+   "keys": [
+    "yt:IoKlDBMu78w",
+    "url:youtube.com/watch?v=IoKlDBMu78w"
+   ],
+   "announcedAt": "2026-12-23",
+   "note": "국립해양생물자원관 신규 구독 · 좋아요 449→450 · 영상 감상평 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 12/23",
+   "no": 1007,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[리리앤코 RIRInCO] 겨울 데이트 실내 코디 룩북 구독자 댓글 이벤트",
+   "prize": "배달의민족 상품권 2만원권 (20명)",
+   "deadline": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=-DocqE8YqxI",
+   "keys": [
+    "yt:-DocqE8YqxI",
+    "url:youtube.com/watch?v=-DocqE8YqxI"
+   ],
+   "announcedAt": "2026-12-24",
+   "note": "리리앤코 RIRInCO 신규 구독 · 좋아요 459→460 · 원픽 코디 댓글(리크브디 겉기모 핀턱 뷔스티에 롱 원피스) @jangbagunirob 0초 전 · 폼 없음 · 발표 12/24 대댓글",
+   "no": 1006,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "네이버폼",
+   "title": "따뜻한 서울 지하철을 위한 「교통약자 배려문화 및 임산부 배려석」 설문조사 (서울교통공사)",
+   "prize": "올리브영 모바일 상품권 5,000원권 1매 (50명)",
+   "deadline": "2026-12-20",
+   "url": "https://form.naver.com/response/ILvbAn4zlZu",
+   "keys": [
+    "nform:ILvbAn4zlZu",
+    "title:서울지하철교통약자배려문화설문조사"
+   ],
+   "announcedAt": "",
+   "note": "서울교통공사 · 무로그인 네이버폼 열림(30대·남성·일반 고객) · 5페이지 20문항(배려문화·홍보물 인지·정책 선호) → \"답변이 제출되었습니다\" · 연락처 ***-****-**** · 발표 미공지(개별 연락 추정)",
+   "no": 1005,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "자체사이트",
+   "title": "[EVENT] 2026 ACE ETF 고객 감사제2_ 의견 설문 이벤트 (한국투자 ACE ETF)",
+   "prize": "다이슨 슈퍼소닉 트래블 헤어드라이어 5명 · 투썸플레이스 스초생-프레지에 케이크 100명 (105명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.aceetf.co.kr/cs/notice/7463",
+   "keys": [
+    "url:aceetf.co.kr/cs/notice/7463",
+    "aceetf:7463",
+    "title:2026ACEETF고객감사제2의견설문이벤트"
+   ],
+   "announcedAt": "2026-12-24",
+   "note": "ACE ETF 고객 감사제2 이벤트2(누구나 참여) · 6문항 의견 설문(투자 이유·접한 계기·불편했던 점·관심 ETF ACE 미국S&P500·관심 이유·바라는 점) → 인증번호 859d7efc-cb0c-4ae4-8978-1f24fce8bc68 · 응모자·***-****-****·개인정보 동의 → \"소중한 마음 전달 완료!\" · 발표 12/24 ACE ETF 홈페이지",
+   "no": 1004,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
   {
    "platform": "구글폼",
    "title": "[마라꾸 시즌 2 첫방송 기념 이벤트] 2027 다이어리 첫 장, 나는 무엇으로 채울까? (마이 라이프 꾸미기)",
