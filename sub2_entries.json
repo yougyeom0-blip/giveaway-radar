@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-18T09:57:24+09:00",
+ "generatedAt": "2026-12-18T10:20:39+09:00",
  "today": "2026-12-18",
  "source": "서브폰 2 장부 944",
- "count": 986,
+ "count": 993,
  "summary": {
-  "total": 986,
+  "total": 993,
   "won": 1,
   "lost": 2,
-  "wait": 983,
-  "withAnnounce": 601,
+  "wait": 990,
+  "withAnnounce": 607,
   "announcePassed": 0
  },
  "byKey": {
@@ -2225,7 +2225,21 @@
   "url:instagracom/p/Dg6Xw0yCVHi": 985,
   "title:성탄절 컬러 댓글로 투썸 2만원 받자 이벤트 (피크 페인트)": 985,
   "url:instagracom/p/Dg6660XjDFq": 986,
-  "title:[구몬학습] 〈앵그리버드 3〉 기대평 댓글": 986
+  "title:[구몬학습] 〈앵그리버드 3〉 기대평 댓글": 986,
+  "url:instagracom/p/DhCgVNxN8Uo": 987,
+  "title:대한민국 공군 응원 댓글로 새해 기념품 받자 이벤트": 987,
+  "url:instagracom/p/DghWJMRE-73": 988,
+  "title:게티이미지코리아 보고 싶은 콘텐츠 댓글 이벤트": 988,
+  "url:instagracom/p/Dg6QvNsyw5v": 989,
+  "title:에어로 대기환경 빈칸 퀴즈 댓글 (국가미세먼지정보센터)": 989,
+  "url:instagracom/p/Dg6OfWiTsYu": 990,
+  "title:올해의 나에게 보내는 택배 댓글 (멕시카나)": 990,
+  "url:instagracom/p/DgyurnxEjbm": 991,
+  "title:카카오임팩트 AI_TOP_100 결선 영상 후기 댓글 이벤트": 991,
+  "url:instagracom/p/DgtWWDGAW68": 992,
+  "title:29 뷰티 루틴 써보고 싶은 뷰티템 댓글 이벤트 (29CM)": 992,
+  "url:instagracom/p/Dg1IyVIAPdT": 993,
+  "title:EBS AI고전 〈군주론〉 밸런스 게임 댓글": 993
  },
  "entries": [
   {
@@ -19318,6 +19332,125 @@
    "keys": [
     "url:instagracom/p/Dg6660XjDFq",
     "title:[구몬학습] 〈앵그리버드 3〉 기대평 댓글"
+   ]
+  },
+  {
+   "no": 987,
+   "appliedAt": "2026-12-18",
+   "title": "대한민국 공군 응원 댓글로 새해 기념품 받자 이벤트",
+   "prize": "2027 공군 다이어리·탁상달력·하늘이 테디베어 인형 (100명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DhCgVNxN8Uo/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "팔로우 신규·좋아요(1805→1806) 후 응원 댓글 게시(화면 반영 확인)",
+   "keys": [
+    "url:instagracom/p/DhCgVNxN8Uo",
+    "title:대한민국 공군 응원 댓글로 새해 기념품 받자 이벤트"
+   ]
+  },
+  {
+   "no": 988,
+   "appliedAt": "2026-12-18",
+   "title": "게티이미지코리아 보고 싶은 콘텐츠 댓글 이벤트",
+   "prize": "크리스마스 케이크 쿠폰·BBQ 치킨 쿠폰·스타벅스 커피 쿠폰 (15명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DghWJMRE-73/",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "팔로우 신규·좋아요 후 @jubi0514 태그(필수)+보고 싶은 콘텐츠 댓글 게시",
+   "keys": [
+    "url:instagracom/p/DghWJMRE-73",
+    "title:게티이미지코리아 보고 싶은 콘텐츠 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 989,
+   "appliedAt": "2026-12-18",
+   "title": "에어로 대기환경 빈칸 퀴즈 댓글 (국가미세먼지정보센터)",
+   "prize": "편의점 기프티콘 5,000원권 (15명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg6QvNsyw5v/",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "팔로우 신규·좋아요(3304→3305) 후 정답 '1번 대중교통' 댓글 게시",
+   "keys": [
+    "url:instagracom/p/Dg6QvNsyw5v",
+    "title:에어로 대기환경 빈칸 퀴즈 댓글 (국가미세먼지정보센터)"
+   ]
+  },
+  {
+   "no": 990,
+   "appliedAt": "2026-12-18",
+   "title": "올해의 나에게 보내는 택배 댓글 (멕시카나)",
+   "prize": "고추화삭 치킨 e쿠폰 (10명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg6OfWiTsYu/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "팔로잉 기존·좋아요 후 올해의 나에게 보내는 말 + @_somisomi 태그 댓글 게시",
+   "keys": [
+    "url:instagracom/p/Dg6OfWiTsYu",
+    "title:올해의 나에게 보내는 택배 댓글 (멕시카나)"
+   ]
+  },
+  {
+   "no": 991,
+   "appliedAt": "2026-12-18",
+   "title": "카카오임팩트 AI_TOP_100 결선 영상 후기 댓글 이벤트",
+   "prize": "GS25 모바일 상품권 5,000원 (50명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgyurnxEjbm/",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "팔로우 신규·좋아요 후 결선 영상 감상 댓글 게시(1057→1058)",
+   "keys": [
+    "url:instagracom/p/DgyurnxEjbm",
+    "title:카카오임팩트 AI_TOP_100 결선 영상 후기 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 992,
+   "appliedAt": "2026-12-18",
+   "title": "29 뷰티 루틴 써보고 싶은 뷰티템 댓글 이벤트 (29CM)",
+   "prize": "러쉬 스모어스 100g 10명·설화수 윤조에센스 1명·정샘물 아이팔레트 1명·피카소 케이스 10명·플르부아 세트 5명 (27명)",
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgtWWDGAW68/",
+   "result": "대기",
+   "announcedAt": "2026-12-31",
+   "note": "팔로우 신규·좋아요 후 '러쉬 스모어스' 댓글 게시(1114→1115)",
+   "keys": [
+    "url:instagracom/p/DgtWWDGAW68",
+    "title:29 뷰티 루틴 써보고 싶은 뷰티템 댓글 이벤트 (29CM)"
+   ]
+  },
+  {
+   "no": 993,
+   "appliedAt": "2026-12-18",
+   "title": "EBS AI고전 〈군주론〉 밸런스 게임 댓글",
+   "prize": "5천원 상당 커피 쿠폰 (20명)",
+   "deadline": "2026-12-18",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg1IyVIAPdT/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "좋아요(366→367) 후 '4점'+소감 댓글 게시(431→432 확인)",
+   "keys": [
+    "url:instagracom/p/Dg1IyVIAPdT",
+    "title:EBS AI고전 〈군주론〉 밸런스 게임 댓글"
    ]
   }
  ]
