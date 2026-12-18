@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-18T14:26:07+09:00",
- "today": "2026-12-18",
+ "generatedAt": "2026-12-19T08:21:34+09:00",
+ "today": "2026-12-19",
  "source": "서브폰 2 장부 944",
- "count": 1069,
+ "count": 1074,
  "summary": {
-  "total": 1069,
+  "total": 1074,
   "won": 1,
   "lost": 23,
-  "wait": 1045,
-  "withAnnounce": 631,
+  "wait": 1050,
+  "withAnnounce": 656,
   "announcePassed": 0
  },
  "byKey": {
@@ -20577,6 +20577,71 @@
    "result": "대기",
    "announcedAt": "2026-12-20",
    "note": "구독자 퀴즈 정답 향로(장보고기념관 미디어아트 무역품) + 감상 댓글 게시(@gamethreesang 0초 전 확인). 발표 12.20."
+  },
+  {
+   "appliedAt": "2026-12-19",
+   "title": "2027 금천하모니축제 구민 의견조사",
+   "prize": "5,000원 상당 커피쿠폰 100명",
+   "deadline": "2026-12-28",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScABmVp1OgGAXmB6z6nAAXPAvdrS0aFzXOMGoo56AahMK91WA/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구글폼 제출 완료(확인 화면 '다른 응답 제출' 확인). 응답 인증 과정에서 같은 폼이 2회 제출됨(중복 응답 가능성). 지역 문항은 지역제한 유연 대응 지침대로 독산동 거주로 응답.",
+   "no": 1070
+  },
+  {
+   "appliedAt": "2026-12-19",
+   "title": "핫딜헌터 메가커피 아메리카노 R 10명",
+   "prize": "메가커피 아메리카노 R 10명",
+   "deadline": "2026-12-31",
+   "deadlineTime": "23:59",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfL8VwYdS2OcG7V-PqZZvqwJwiksQKw3v8oB-90C0BJnaoy4A/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구글폼 제출 완료(확인 화면 확인). 참여 조건인 유튜브 2채널(탑로드·애기아빠 육아템대법관) 구독과 각 채널 영상 댓글은 아직 하지 못해 미완 상태.",
+   "no": 1071
+  },
+  {
+   "appliedAt": "2026-12-19",
+   "title": "제스파 마사지기 X 개과천선 서인영 구독자 댓글 이벤트",
+   "prize": "제스파 에어슈 10명",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://forms.gle/j3XwEhc5LQnhiPpK7",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구글폼 제출 완료(주소는 Vault '집' 사용). 영상 댓글은 미확인이라 미완 상태.",
+   "no": 1072
+  },
+  {
+   "appliedAt": "2026-12-19",
+   "title": "채리어 Chaerrier 10만 구독자 달성 기념 Q&A 댓글 이벤트",
+   "prize": "밤켈 캐리어+백팩 4명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://forms.gle/5LYopHXpgW4c7L6s8",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구글폼 제출 완료(확인 화면 확인). 유튜브 채널명 '게임세상'으로 기재. Q&A 영상 댓글은 미확인이라 미완 상태.",
+   "no": 1073
+  },
+  {
+   "appliedAt": "2026-12-19",
+   "title": "궁금한은 | 한국은행이 국내에서 금을 사는 이유 댓글 이벤트",
+   "prize": "메가커피 모바일상품권 1만원권 50명",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/watch?v=rbFyuEBoplk",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구독 확인 + O/X 퀴즈 정답(1)X 2)X 3)X) 포함 댓글 게시(@gamethreesang 0초 전 확인). 완료.",
+   "no": 1074
   }
  ]
 }
