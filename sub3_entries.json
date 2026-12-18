@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T10:25:27+09:00",
+  "generatedAt": "2026-12-18T10:34:38+09:00",
   "today": "2026-12-18",
   "source": "서브폰 3 장부",
-  "count": 350,
+  "count": 360,
   "summary": {
-    "total": 350,
+    "total": 360,
     "won": 1,
     "lost": 15,
-    "wait": 334,
-    "withAnnounce": 170,
+    "wait": 344,
+    "withAnnounce": 174,
     "announcePassed": 49
   },
   "byKey": {
@@ -1070,6 +1070,82 @@
     "host:정읍시정신건강복지센터": {
       "result": "대기",
       "announcedAt": ""
+    },
+    "gform:1FAIpQLScr-tGt-EFD78IUS63Uc8-L-0wYa1Z2YDwimwp7WDzdCnXBJg": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSckTg4P-j-m53CzVL_O4E5pl30ZHOp3b-mGJ0uLkjnYrqIEAQ": {
+      "result": "대기",
+      "announcedAt": "2026-12-29"
+    },
+    "gshort:5p1mWZrfA6e1KXrL6": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSdd1h8A5NpWHbSsxkAY1lDa3kyrNvzK6pRlFIbAQuq74N-v2g": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gshort:y8seVd2prmHmaRTo9": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSd6Gwza19WQ2QNQbC_TY1b1_woG3RIZlksPqmna3DaZOCnqlQ": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:docs.google.com/forms/u/0/d/e/1FAIpQLSextsK-IyWnNwUEPnyl4WN-xvSpbR5g2QPeaGyZHaxthWstCg/formResponse": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSextsK-IyWnNwUEPnyl4WN-xvSpbR5g2QPeaGyZHaxthWstCg": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gshort:48UimhkBBVWVizj28": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gform:1FAIpQLSeJ6nVHeTcbd3V0EbGDvWl3hLN1UCdPlXCjQsfi6i2WOYRI0A": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "yt:-gVr8yjOnhw": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "gshort:1YEzTuftyLtQGEhp8": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "gform:1FAIpQLScl5MWZqlTMAXAAqg2J9gQf6uhbH7wldKjr6x_1530yKJBUDA": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "yt:i6eWyXK21sk": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "gform:1FAIpQLSdb5xyvzYZQ6rbhB4EY1NKmQ6bVCZREio9yEVpApXG0Twwdlw": {
+      "result": "대기",
+      "announcedAt": "2026-12-22"
+    },
+    "yt:kTvHXs0zW18": {
+      "result": "대기",
+      "announcedAt": "2026-12-22"
+    },
+    "gshort:gkaAcooeKdtPqNga7": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "gform:1FAIpQLSeDl_hIC9DCHxzFqlGv19vJM89mvcWLiQ96UTYsRHRW3eQw6g": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
     }
   },
   "entries": [
@@ -6967,6 +7043,175 @@
       "keys": [
         "naverform:AndKKmkAplc",
         "host:정읍시정신건강복지센터"
+      ]
+    },
+    {
+      "no": 352,
+      "appliedAt": "2026-12-18",
+      "platform": "구글폼",
+      "title": "2026년 대전시설관리공단 올해의 뉴스 시민투표",
+      "prize": "스타벅스 기프티콘 (10명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScr-tGt-EFD78IUS63Uc8-L-0wYa1Z2YDwimwp7WDzdCnXBJg/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "구글폼 제출, '응답이 기록되었습니다' 확인. 이름·연락처 입력, 올해의 뉴스 투표 3개(튼튼머니 도입·쪽방촌 주거환경 개선봉사·디지털 트윈 안전 플랫폼) 선택, 개인정보 수집·이용 동의. 시설 운영 건의사항은 비움.",
+      "keys": [
+        "gform:1FAIpQLScr-tGt-EFD78IUS63Uc8-L-0wYa1Z2YDwimwp7WDzdCnXBJg"
+      ]
+    },
+    {
+      "no": 353,
+      "appliedAt": "2026-12-18",
+      "platform": "구글폼",
+      "title": "2026 한국건강가정진흥원 온라인 홍보 채널 만족도 조사",
+      "prize": "상품권 컴포즈커피 5천원권 (60명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSckTg4P-j-m53CzVL_O4E5pl30ZHOp3b-mGJ0uLkjnYrqIEAQ/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-29",
+      "note": "구글폼 제출, '응답이 기록되었습니다' 확인. 온라인 채널 구독 여부 '구독안함', 전반적 만족도 '보통이다', 성별 남·연령 30~39세, 이름·휴대전화번호·개인정보 수집 동의 입력.",
+      "keys": [
+        "gform:1FAIpQLSckTg4P-j-m53CzVL_O4E5pl30ZHOp3b-mGJ0uLkjnYrqIEAQ"
+      ]
+    },
+    {
+      "no": 354,
+      "appliedAt": "2026-12-18",
+      "platform": "구글폼",
+      "title": "초성으로 만나는 버추얼 새만금 퀴즈 이벤트 (~12/20)",
+      "prize": "스타벅스 e카드 교환권 1만원권 · 25명",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdd1h8A5NpWHbSsxkAY1lDa3kyrNvzK6pRlFIbAQuq74N-v2g/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "구글폼 제출, '응답이 기록되었습니다' 확인. 성함·휴대폰 번호·인스타그램 아이디 입력, 초성 'ㅁㄹㅇ ㅅㅁㄱ' 정답 '미래의 새만금' 기재(새만금개발청 보도자료의 버추얼 새만금 '미래의 새만금' 가상공간 명칭 근거), 개인정보 수집 동의. 이벤트 게시물 인스타그램 '참여 완료' 댓글은 이 레인에서 하지 않음.",
+      "keys": [
+        "gshort:5p1mWZrfA6e1KXrL6",
+        "gform:1FAIpQLSdd1h8A5NpWHbSsxkAY1lDa3kyrNvzK6pRlFIbAQuq74N-v2g"
+      ]
+    },
+    {
+      "no": 355,
+      "appliedAt": "2026-12-18",
+      "platform": "구글폼",
+      "title": "지방시대위원회 국민 의견 수렴 설문조사 이벤트",
+      "prize": "우수 응답자 상금 30만원(1명)·10만원(3명)·5만원(6명), 그 외 참여자 네이버페이 5천원권(10명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "구글폼 4단계 설문 제출, '응답이 기록되었습니다' 확인. 성별 남·30대·부울경 거주·직장인, 관심 정책 분야 '일자리·경제', 지방시대위원회 인지 '아니오', 5극3특 '찬성하는 편이다', 자유 응답 2건 기재, 휴대전화 번호·개인정보 동의 입력.",
+      "keys": [
+        "gshort:y8seVd2prmHmaRTo9",
+        "gform:1FAIpQLSeqrH33vvJrhuV5UdAc7SXZPtKx8pthxKqvuTk0Tvs08Ptkmw"
+      ]
+    },
+    {
+      "no": 356,
+      "appliedAt": "2026-12-18",
+      "platform": "구글폼",
+      "title": "2026 대한체육회TV 채널 만족도 조사",
+      "prize": "치킨 · 5명",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSd6Gwza19WQ2QNQbC_TY1b1_woG3RIZlksPqmna3DaZOCnqlQ/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "구글폼 8페이지 설문 제출, '응답이 기록되었습니다' 확인. 성별 남·30대·일반인, 구독 경로 '유튜브 추천 영상', 시청 빈도 '월 1회 이상', 구독 이유·관심 콘텐츠 선택, 만족도 '보통'과 이유·개선점 선택, 이벤트 참여 '네', 휴대전화 번호 입력.",
+      "keys": [
+        "gform:1FAIpQLSd6Gwza19WQ2QNQbC_TY1b1_woG3RIZlksPqmna3DaZOCnqlQ"
+      ]
+    },
+    {
+      "no": 357,
+      "appliedAt": "2026-12-18",
+      "platform": "구글폼",
+      "title": "서점ON 만족도 설문조사-다이소5천",
+      "prize": "다이소 5,000원 상당 · 100명",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSextsK-IyWnNwUEPnyl4WN-xvSpbR5g2QPeaGyZHaxthWstCg/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "구글폼 7단계 설문 제출, 마지막 화면 '소중한 의견 감사합니다. 보내주신 내용은 서점ON 개선에 꼭 반영하겠습니다.' 확인. 서비스 이용 경험 '이번에 처음 알았다', 관심 기능·개선사항 선택, 거주 지역 '경남'·30대·남성, 최근 1년 독서량 '1~5권', 주 구매처 '온라인 서점', 정보 경로 선택, 경품 응모 '예', 개인정보 동의·휴대전화 번호 입력.",
+      "keys": [
+        "url:docs.google.com/forms/u/0/d/e/1FAIpQLSextsK-IyWnNwUEPnyl4WN-xvSpbR5g2QPeaGyZHaxthWstCg/formResponse",
+        "gform:1FAIpQLSextsK-IyWnNwUEPnyl4WN-xvSpbR5g2QPeaGyZHaxthWstCg"
+      ]
+    },
+    {
+      "no": 358,
+      "appliedAt": "2026-12-18",
+      "platform": "구글폼",
+      "title": "삼프로TV 리멤버앤컴퍼니 다큐멘터리 댓글&구독 이벤트",
+      "prize": "BBQ 황금올리브치킨+콜라 1.25L 쿠폰 · 50명",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeJ6nVHeTcbd3V0EbGDvWl3hLN1UCdPlXCjQsfi6i2WOYRI0A/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "유튜브 '직장인 스카웃 제안 쏟아지는데, 왜 나만 못 받을까? | 리멤버 다큐멘터리' 영상에서 삼프로TV 3PROTV 구독(알림 벨 아이콘 확인)·좋아요(692)·감상평 댓글 게시(댓글 '0초 전' 내 계정 노출 확인) 후 구글폼 제출, '응답이 기록되었습니다' 확인. 구독 인증 캡처 1장 업로드, 유튜브 닉네임·이름·휴대전화 번호·개인정보 동의 입력.",
+      "keys": [
+        "gshort:48UimhkBBVWVizj28",
+        "gform:1FAIpQLSeJ6nVHeTcbd3V0EbGDvWl3hLN1UCdPlXCjQsfi6i2WOYRI0A",
+        "yt:-gVr8yjOnhw"
+      ]
+    },
+    {
+      "no": 359,
+      "appliedAt": "2026-12-18",
+      "platform": "구글폼",
+      "title": "「2026 우수기업 인터뷰 EP.3 블루타일랩편」 ✨유튜브 시청 & 응원 댓글 이벤트✨",
+      "prize": "[맘스터치] 간장마늘 빅싸이순살 (15명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScl5MWZqlTMAXAAqg2J9gQf6uhbH7wldKjr6x_1530yKJBUDA/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "유튜브 '2026 연구개발특구 우수기업 인터뷰 EP.3 | 블루타일랩' 영상에서 연구개발특구진흥재단 구독(알림 벨 아이콘 확인)·좋아요(680)·응원 댓글 게시(댓글 '0초 전' 내 계정 노출 확인) 후 구글폼 제출, '응답이 기록되었습니다' 확인. 구독 인증샷·댓글 인증샷 2장 업로드, 유튜브 닉네임·이름·휴대전화 번호·개인정보 동의 입력. 같은 이벤트의 다른 후보(gform 1FAIpQLScl5MWZqlTMAXAAqg2J9gQf6uhbH7wldKjr6x_1530yKJBUDA)와 동일 폼.",
+      "keys": [
+        "gshort:1YEzTuftyLtQGEhp8",
+        "gform:1FAIpQLScl5MWZqlTMAXAAqg2J9gQf6uhbH7wldKjr6x_1530yKJBUDA",
+        "yt:i6eWyXK21sk"
+      ]
+    },
+    {
+      "no": 360,
+      "appliedAt": "2026-12-18",
+      "platform": "구글폼",
+      "title": "인문360 유튜브 감상평 이벤트",
+      "prize": "투썸플레이스 HOT 아메리카노 R 모바일상품권(10명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdb5xyvzYZQ6rbhB4EY1NKmQ6bVCZREio9yEVpApXG0Twwdlw/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-22",
+      "note": "인문360 채널 구독(알림 벨 아이콘 확인)·영상 좋아요(66)·'[인문의 순간] #3 청년인문교실(인문행복센터)' 영상에 마음에 남은 장면과 이유 감상평 댓글 게시(댓글 '0초 전' 내 계정 노출 확인) 후 구글폼 제출, '응답이 기록되었습니다' 확인. 유튜브 계정 아이디·영상 제목(#3 선택)·성함·휴대폰 번호·개인정보 제3자 제공 동의 입력.",
+      "keys": [
+        "gform:1FAIpQLSdb5xyvzYZQ6rbhB4EY1NKmQ6bVCZREio9yEVpApXG0Twwdlw",
+        "yt:kTvHXs0zW18"
+      ]
+    },
+    {
+      "no": 361,
+      "appliedAt": "2026-12-18",
+      "platform": "구글폼",
+      "title": "연구개발특구 옥외광고 만족도 조사 이벤트",
+      "prize": "📢 연구개발특구진흥재단 옥외광고 만족도 조사 이벤트",
+      "deadline": "2026-12-20",
+      "deadlineTime": "23:59",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeDl_hIC9DCHxzFqlGv19vJM89mvcWLiQ96UTYsRHRW3eQw6g/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "구글폼 5단계 설문 제출, '응답이 기록되었습니다' 확인. 성별 남·30대·일반 회사원·경상도 거주, 연구개발특구 인지 '이름만 들어본 적이 있었다', 광고 노출 후 인지도 '약간 높아졌다', 이름·휴대전화 번호 입력, 14세 이상·개인정보 동의. 인스타그램 팔로우·댓글·현장 광고 인증 업로드 항목(선택)은 비움.",
+      "keys": [
+        "gshort:gkaAcooeKdtPqNga7",
+        "gform:1FAIpQLSeDl_hIC9DCHxzFqlGv19vJM89mvcWLiQ96UTYsRHRW3eQw6g"
       ]
     }
   ]
