@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-18T12:27:00+09:00",
+ "generatedAt": "2026-12-18T12:34:00+09:00",
  "today": "2026-12-18",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 956,
+ "count": 957,
  "summary": {
-  "total": 956,
+  "total": 957,
   "won": 3,
   "lost": 39,
-  "wait": 914,
+  "wait": 915,
   "withAnnounce": 324,
   "announcePassed": 82
  },
@@ -3329,6 +3329,18 @@
   "gform:1FAIpQLSd1u53ugpPI2wfErKGsVzKOJp8UIFQyeyPCmlj8HE9EKsICRA": {
    "result": "대기",
    "announcedAt": "2026-12-24"
+  },
+  "yt:oQboTqwNVqg": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "url:youtube.com/watch?v=oQboTqwNVqg": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "gform:1FAIpQLSedGyym5piWKjvBMZgNLEIjzxs-H7K7OMaN35XxjSG2IgHQ6A": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
   }
  },
  "entries": [
@@ -19901,6 +19913,24 @@
    "announcedAt": "2026-12-24",
    "note": "한국투자증권 신규 구독(벨) · 좋아요 112→113 · 정답 \"① 코카콜라\" 포함 감상 댓글 @jangbagunirob 0초 전 · 구독 인증 스크린샷(한국투자증권 @bankiszon 구독중 화면) 업로드 · 폼: 유튜브 핸들 @jangbagunirob·연락처 (전화번호)·동의 → \"응답이 기록되었습니다\" · 당첨 발표 12/24 개별 안내·커뮤니티",
    "no": 973,
+   "appliedAt": "2026-12-18",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[서대문구] 2027 서대문구 홍보대사 라인업 댓글 이벤트 (두 번째 홍보대사 맞히기)",
+   "prize": "애플워치 시리즈12 1명 · 올리브영 상품권 30명 · 투썸 아메리카노 20명 (총 51명)",
+   "deadline": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=oQboTqwNVqg",
+   "keys": [
+    "yt:oQboTqwNVqg",
+    "url:youtube.com/watch?v=oQboTqwNVqg",
+    "gform:1FAIpQLSedGyym5piWKjvBMZgNLEIjzxs-H7K7OMaN35XxjSG2IgHQ6A"
+   ],
+   "announcedAt": "2026-12-23",
+   "note": "서대문구청 신규 구독(벨)·좋아요 1,052→1,053 · 정답 \"전소미\" 포함 댓글 @jangbagunirob 0초 전 · 구독 인증 캡처(서대문구청 @SEODAEMUN-GU 구독중 화면) 업로드 · 폼: 정답 1.전소미·이진호·010-5855-5709·동의 → \"응답이 기록되었습니다\" · 발표 12/23, 발송 12/24",
+   "no": 974,
    "appliedAt": "2026-12-18",
    "result": "대기",
    "deadlineTime": ""
