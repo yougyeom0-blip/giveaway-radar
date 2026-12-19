@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-19T14:20:00+09:00",
+ "generatedAt": "2026-12-19T14:28:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1098,
+ "count": 1099,
  "summary": {
-  "total": 1098,
+  "total": 1099,
   "won": 4,
   "lost": 38,
-  "wait": 1056,
-  "withAnnounce": 427,
+  "wait": 1057,
+  "withAnnounce": 428,
   "announcePassed": 119
  },
  "byKey": {
@@ -4457,9 +4457,34 @@
   "title:유보라TV멜라니아마로콘서트댓글이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-29"
+  },
+  "yt:2XWT2gyR2Po": {
+   "result": "대기",
+   "announcedAt": "2027-01-02"
+  },
+  "title:인생위로트로트1부구독자1700명감사댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2027-01-02"
   }
  },
  "entries": [
+  {
+   "platform": "유튜브",
+   "title": "인생 위로 트로트 1부 구독자 1,700명 감사 댓글 이벤트 (~12/30)",
+   "prize": "모바일 커피 쿠폰 또는 파리바게뜨 5,000원권 · 5명",
+   "deadline": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=2XWT2gyR2Po",
+   "keys": [
+    "yt:2XWT2gyR2Po",
+    "title:인생위로트로트1부구독자1700명감사댓글이벤트"
+   ],
+   "announcedAt": "2027-01-02",
+   "note": "정직한시민 구독(기존) · \"3번 흔적이 남았네\" 한 줄 소감 댓글 @jangbagunirob 0초 전 확인 · 구독·좋아요 요구 없음(댓글만) · 폼 없음 · 참여 12/16~12/30 · 발표 2027/1/2 커뮤니티+고정댓글 · 2부 LXE7_jWv4J8 별도",
+   "no": 1116,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
   {
    "platform": "유튜브",
    "title": "유보라TV 멜라니 아마로 콘서트 감상평 댓글 이벤트 (~12/28)",
