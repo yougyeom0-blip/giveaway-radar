@@ -8721,7 +8721,61 @@
         "url:youtube.com/watch?v=jB4GDSd_piI",
         "yt:jB4GDSd_piI"
       ]
+    },
+    {
+      "no": 419,
+      "appliedAt": "2026-12-19",
+      "platform": "네이버폼",
+      "title": "2026년 12월호 <나의 경기도> 웹진 이벤트!",
+      "prize": "1만원 상품권 (추첨)",
+      "deadline": "2026-12-21",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/ChD5LJtjkV5",
+      "announcedAt": "",
+      "status": "대기",
+      "note": "로그인 벽 없이 열림(참여기간 2026.12.01~12.22 00:00, 4문항). 질문은 '12월호 코너 속에 숨은 도정슬로건 이미지가 총 몇 군데인가'. 12월호 E-Book(202612.pdf, vol.210, 26쪽)을 받아 색상 탐지·SIFT 호모그래피·흰색 변형 매칭으로 전 쪽 대조한 결과, 슬로건 로고가 2쪽 발행처 옆과 25쪽 '이달의 이벤트' 박스 두 군데에서 확인되어 '2' 입력(표지의 흰색 슬로건 2곳은 코너 밖이라 제외). 성명 하현우·휴대폰 번호 입력, 개인정보 수집·이용 및 제3자 제공 동의 체크 후 제출 — '답변이 제출되었습니다' 확인. ※ 이 폼의 휴대폰 번호 칸은 입력 후 포커스를 옮기면 맨 앞 0이 떨어져 '1029341122'로 값이 바뀌는 폼 자체 동작이 있었음(숫자만 입력 규칙이라 하이픈은 오류).",
+      "keys": [
+        "naverform:ChD5LJtjkV5",
+        "ChD5LJtjkV5",
+        "url:https://form.naver.com/response/ChD5LJtjkV5"
+      ]
+    },
+    {
+      "no": 420,
+      "appliedAt": "2026-12-19",
+      "platform": "네이버폼",
+      "title": "SH 청렴일보 - 도전! 시민 팩트체커",
+      "prize": "커피 기프티콘 (100명)",
+      "deadline": "2026-12-24",
+      "deadlineTime": "18:00",
+      "url": "https://form.naver.com/response/IMG7wP92VsG",
+      "announcedAt": "",
+      "status": "대기",
+      "note": "로그인 벽 없이 열림(3페이지, 로그인·본인인증 불필요). 퀴즈 정답 ① 부패방지 및 규범준수 국제표준 통합인증(ISO 37001·37301) ② 모바일 청렴 클린콜 ③ SH 퇴직자의 윤리적 행동지침(공식 청렴일보 내용·기사로 확인). 정책투표 '시민 의견 수렴 활성화' 선택, 2027년 의견 선택 문항에 '청렴 관련 소식을 시민들이 쉽게 볼 수 있도록 카드뉴스로 자주 알려 주세요.' 작성, 개인정보 동의·성명 하현우·연락처 01029341122 입력 후 제출 — '답변이 제출되었습니다' 확인.",
+      "keys": [
+        "naverform:IMG7wP92VsG",
+        "IMG7wP92VsG",
+        "url:https://form.naver.com/response/IMG7wP92VsG"
+      ]
+    },
+    {
+      "no": 421,
+      "appliedAt": "2026-12-19",
+      "platform": "네이버폼",
+      "title": "<KTX매거진> 독자 설문 조사",
+      "prize": "경품",
+      "deadline": "2026-12-25",
+      "deadlineTime": "",
+      "url": "https://form.naver.com/response/6eFCHQ72qRf",
+      "announcedAt": "",
+      "status": "대기",
+      "note": "로그인 벽 없이 열림(1페이지 9문항). 1 여행, 2 20~30대, 3 경상도, 4 미식, 5 만족한다, 6 여행지 소개 선택; 7 자유의견 '지역별 숨은 여행지와 맛집 정보를 더 많이 실어 주세요.' 입력; 8 이름·전화번호란에 '하현우 010-2934-1122' 입력; 9 개인정보 동의 '동의합니다' 선택 후 제출 — '답변이 제출되었습니다' 확인.",
+      "keys": [
+        "naverform:6eFCHQ72qRf",
+        "6eFCHQ72qRf",
+        "url:https://form.naver.com/response/6eFCHQ72qRf"
+      ]
     }
   ],
-  "total": 417
+  "total": 420
 }
