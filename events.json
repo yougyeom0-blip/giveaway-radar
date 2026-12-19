@@ -1,19 +1,19 @@
 {
  "site": "경품 레이더",
- "generatedAt": "2026-12-19T08:05:20+09:00",
+ "generatedAt": "2026-12-19T12:09:15+09:00",
  "today": "2026-12-19",
- "count": 2878,
+ "count": 2907,
  "mode": "external",
  "sources": [
   {
    "id": "ddalkak",
    "name": "딸깍",
    "home": "https://ddalkak.work/",
-   "count": 171,
+   "count": 172,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-19T08:05:12+09:00",
-   "mergedCount": 157
+   "fetchedAt": "2026-12-19T12:09:06+09:00",
+   "mergedCount": 158
   },
   {
    "id": "hanpun",
@@ -22,7 +22,7 @@
    "count": 50,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-19T08:05:12+09:00",
+   "fetchedAt": "2026-12-19T12:09:06+09:00",
    "mergedCount": 49
   },
   {
@@ -32,7 +32,7 @@
    "count": 86,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-19T08:05:12+09:00",
+   "fetchedAt": "2026-12-19T12:09:06+09:00",
    "mergedCount": 58
   },
   {
@@ -42,18 +42,18 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://moapick24.com/llms-full.txt: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-19T08:05:12+09:00",
+   "fetchedAt": "2026-12-19T12:09:06+09:00",
    "mergedCount": 0
   },
   {
    "id": "moadeuk",
    "name": "모아득",
    "home": "https://moadeuk.com/giveaways",
-   "count": 445,
+   "count": 455,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-19T08:05:12+09:00",
-   "mergedCount": 438
+   "fetchedAt": "2026-12-19T12:09:06+09:00",
+   "mergedCount": 447
   },
   {
    "id": "eventskr",
@@ -62,7 +62,7 @@
    "count": 54,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-19T08:05:12+09:00",
+   "fetchedAt": "2026-12-19T12:09:06+09:00",
    "mergedCount": 41
   },
   {
@@ -72,7 +72,7 @@
    "count": 109,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-19T08:05:12+09:00",
+   "fetchedAt": "2026-12-19T12:09:06+09:00",
    "mergedCount": 100
   },
   {
@@ -82,7 +82,7 @@
    "count": 200,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-19T08:05:12+09:00",
+   "fetchedAt": "2026-12-19T12:09:06+09:00",
    "mergedCount": 194
   },
   {
@@ -92,7 +92,7 @@
    "count": 0,
    "ok": false,
    "error": "GET 실패 https://zzalzzalboard.xyz/api/events: HTTP Error 403: Forbidden",
-   "fetchedAt": "2026-12-19T08:05:12+09:00",
+   "fetchedAt": "2026-12-19T12:09:06+09:00",
    "mergedCount": 0
   },
   {
@@ -102,7 +102,7 @@
    "count": 116,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-19T08:05:12+09:00",
+   "fetchedAt": "2026-12-19T12:09:06+09:00",
    "mergedCount": 99
   },
   {
@@ -112,7 +112,7 @@
    "count": 4,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-19T08:05:12+09:00",
+   "fetchedAt": "2026-12-19T12:09:06+09:00",
    "mergedCount": 4
   },
   {
@@ -122,7 +122,7 @@
    "count": 207,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-19T08:05:12+09:00",
+   "fetchedAt": "2026-12-19T12:09:06+09:00",
    "mergedCount": 191
   },
   {
@@ -132,7 +132,7 @@
    "count": 311,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-19T08:05:12+09:00",
+   "fetchedAt": "2026-12-19T12:09:06+09:00",
    "mergedCount": 257
   },
   {
@@ -142,7 +142,7 @@
    "count": 0,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-19T08:05:12+09:00",
+   "fetchedAt": "2026-12-19T12:09:06+09:00",
    "mergedCount": 0
   },
   {
@@ -152,7 +152,7 @@
    "count": 30,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-19T08:05:12+09:00",
+   "fetchedAt": "2026-12-19T12:09:06+09:00",
    "mergedCount": 26
   },
   {
@@ -162,7 +162,7 @@
    "count": 23,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-19T08:05:12+09:00",
+   "fetchedAt": "2026-12-19T12:09:06+09:00",
    "mergedCount": 23
   },
   {
@@ -172,7 +172,7 @@
    "count": 32,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-19T08:05:12+09:00",
+   "fetchedAt": "2026-12-19T12:09:06+09:00",
    "mergedCount": 32
   },
   {
@@ -182,7 +182,7 @@
    "count": 23,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-19T08:05:12+09:00",
+   "fetchedAt": "2026-12-19T12:09:06+09:00",
    "mergedCount": 22
   },
   {
@@ -192,18 +192,18 @@
    "count": 76,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-19T08:05:12+09:00",
+   "fetchedAt": "2026-12-19T12:09:06+09:00",
    "mergedCount": 75
   },
   {
    "id": "eungcheon",
    "name": "응모천국",
    "home": "https://eungcheon.com/",
-   "count": 1587,
+   "count": 1675,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-19T08:05:12+09:00",
-   "mergedCount": 1505
+   "fetchedAt": "2026-12-19T12:09:06+09:00",
+   "mergedCount": 1583
   },
   {
    "id": "joopjoop",
@@ -212,7 +212,7 @@
    "count": 1182,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-19T08:05:12+09:00",
+   "fetchedAt": "2026-12-19T12:09:06+09:00",
    "mergedCount": 1097
   },
   {
@@ -222,7 +222,7 @@
    "count": 60,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-19T08:05:12+09:00",
+   "fetchedAt": "2026-12-19T12:09:06+09:00",
    "mergedCount": 54
   },
   {
@@ -232,7 +232,7 @@
    "count": 23,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-19T08:05:12+09:00",
+   "fetchedAt": "2026-12-19T12:09:06+09:00",
    "mergedCount": 22
   },
   {
@@ -242,37 +242,36 @@
    "count": 16,
    "ok": true,
    "error": "",
-   "fetchedAt": "2026-12-19T08:05:12+09:00",
+   "fetchedAt": "2026-12-19T12:09:06+09:00",
    "mergedCount": 2
   }
  ],
  "counts": {
   "conditions": {
-   "direct": 551,
+   "direct": 553,
    "login": 349,
-   "sns": 1911,
+   "sns": 1938,
    "identity": 11,
    "app": 12,
    "purchase": 44
   },
   "platforms": {
    "네이버블로그": 100,
-   "구글폼": 89,
-   "자체사이트": 748,
-   "네이버폼": 151,
-   "인스타그램": 1252,
-   "유튜브": 346,
-   "X(트위터)": 1,
+   "구글폼": 90,
+   "자체사이트": 749,
+   "네이버폼": 153,
+   "인스타그램": 1262,
+   "유튜브": 362,
    "페이스북": 4,
    "카카오톡": 6,
    "응모처 미확인": 181
   },
   "sources": {
    "bapdodi": 54,
-   "eungcheon": 1505,
-   "ddalkak": 157,
+   "eungcheon": 1583,
+   "ddalkak": 158,
    "eventro": 191,
-   "moadeuk": 438,
+   "moadeuk": 447,
    "eventskr": 41,
    "eventhouse": 194,
    "joopjoop": 1097,
@@ -294,7 +293,7 @@
  "dropped": {
   "noEntry": 10,
   "notice": 1,
-  "dupMerged": 1876
+  "dupMerged": 1946
  },
  "events": [
   {
@@ -1439,54 +1438,6 @@
    "agentForbidden": false
   },
   {
-   "id": "cb055ed9da",
-   "key": "x:2131360851726889396",
-   "title": "붕괴: 스타레일 4.8 PV 「필름에서 온 여행객」 리트윗 이벤트",
-   "host": "붕괴: 스타레일 @honkaisr_kr",
-   "category": "follow",
-   "categoryLabel": "팔로우",
-   "prize": "25달러 기프트 카드 (20명)",
-   "prizes": [
-    {
-     "name": "25달러 기프트 카드",
-     "winners": 20
-    }
-   ],
-   "winners": 20,
-   "deadline": "2026-12-19",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "x",
-   "platformLabel": "X(트위터)",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://x.com/honkaisr_kr/status/2131360851726889396",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "bapdodi"
-   ],
-   "sourceNames": [
-    "이벤트모아"
-   ],
-   "sourceUrl": "https://event.bapdodi.cloud/event/u1797404909881-c9c83840",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "61d400b54b",
    "key": "insta:DgsSSlBzlaE",
    "title": "좀비약국 응원 댓글로 굿즈와 커피 받자 이벤트",
@@ -1610,7 +1561,7 @@
    "platform": "youtube",
    "platformLabel": "유튜브",
    "requires": {
-    "login": false,
+    "login": true,
     "sns": true,
     "identity": false,
     "app": false,
@@ -1626,11 +1577,13 @@
    "entryLabel": "바로 응모",
    "sources": [
     "moadeuk",
+    "eungcheon",
     "joopjoop",
     "bapdodi"
    ],
    "sourceNames": [
     "모아득",
+    "응모천국",
     "줍줍판",
     "이벤트모아"
    ],
@@ -1683,6 +1636,54 @@
     "이벤트모아"
    ],
    "sourceUrl": "https://event.bapdodi.cloud/event/16870",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "e494cc5d95",
+   "key": "url:youtube.com/watch?v=aJLCz-u2WgA",
+   "title": "VLOG 직장인 1박 2일 출장 극복기 | INFJ가 에너지를 채우는 법, 인간관계에 대하여..🫪 아침 독서와 18년 지기 ￼친구들 (책 나눔 이벤트🎁)ㅣ직장인 브이로그",
+   "host": "VLOG",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "《관계 근력》 책 · 10명",
+   "prizes": [
+    {
+     "name": "《관계 근력》 책 · 10명",
+     "winners": 10
+    }
+   ],
+   "winners": 10,
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=aJLCz-u2WgA",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "응모천국"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/VLOG-직장인-1박-2일-출장-극복기-INFJ가-에너지를-채우는-법-인-0d7459.html",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -1929,6 +1930,54 @@
    "agentForbidden": false
   },
   {
+   "id": "7f2248a8c3",
+   "key": "gshort:9CXxVniaRN1mdLui6",
+   "title": "리드앤두 책 나눔 이벤트",
+   "host": "리드앤두",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "《관계 근력》 책 · 10명",
+   "prizes": [
+    {
+     "name": "《관계 근력》 책 · 10명",
+     "winners": 10
+    }
+   ],
+   "winners": 10,
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "google_form",
+   "platformLabel": "구글폼",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://forms.gle/9CXxVniaRN1mdLui6",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "응모천국"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/리드앤두-책-나눔-이벤트-6b119a.html",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "5cf9183b90",
    "key": "url:youtube.com/watch?v=tKJApbXOSC8",
    "title": "비기철학스튜디오 한글 이름풀이 영상 선물 선착순 이벤트",
@@ -2112,10 +2161,12 @@
    "entryLabel": "바로 응모",
    "sources": [
     "moadeuk",
+    "eungcheon",
     "bapdodi"
    ],
    "sourceNames": [
     "모아득",
+    "응모천국",
     "이벤트모아"
    ],
    "sourceUrl": "https://moadeuk.com/giveaways/auto-yuvent-a6e9e2910e867615",
@@ -2369,14 +2420,14 @@
   {
    "id": "37405afebe",
    "key": "url:youtube.com/watch?v=nd9nRWRVGRI",
-   "title": "모든 순간을 지나, 다시 대한항공 점보스답게 ᅵ응원 댓글 이벤트 ᅵ친애하는 소년이여 - hump back [4K]",
+   "title": "모든 순간을 지나, 다시 대한항공 점보스답게 ㅣ응원 댓글 이벤트 ㅣ친애하는 소년이여 - hump back [4K]",
    "host": "KE_JUMBOS",
    "category": "comment",
    "categoryLabel": "댓글",
-   "prize": "여행용 캐리어 (5명)",
+   "prize": "여행용 캐리어 · 5명",
    "prizes": [
     {
-     "name": "여행용 캐리어",
+     "name": "여행용 캐리어 · 5명",
      "winners": 5
     }
    ],
@@ -2403,12 +2454,14 @@
    "entryUrl": "https://www.youtube.com/watch?v=nd9nRWRVGRI",
    "entryLabel": "바로 응모",
    "sources": [
+    "eungcheon",
     "bapdodi"
    ],
    "sourceNames": [
+    "응모천국",
     "이벤트모아"
    ],
-   "sourceUrl": "https://event.bapdodi.cloud/event/18185",
+   "sourceUrl": "https://eungcheon.com/event/모든-순간을-지나-다시-대한항공-점보스답게-ㅣ응원-댓글-이벤트-ㅣ친애하는-d27265.html",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -2596,13 +2649,65 @@
    "entryLabel": "바로 응모",
    "sources": [
     "moadeuk",
+    "eungcheon",
     "bapdodi"
    ],
    "sourceNames": [
     "모아득",
+    "응모천국",
     "이벤트모아"
    ],
    "sourceUrl": "https://moadeuk.com/giveaways/auto-yuvent-d4b6e7fc4e77e85d",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "9edfa679fa",
+   "key": "url:youtube.com/watch?v=EEPB5zEQmk8",
+   "title": "4~6만원대 가성비 겨울바지👖핏별로 싹 다 입어봄! -2kg 부츠컷 · 와이드 · 세미플레어 · 코듀로이 (+구독자 이벤트🧑🏻‍🎄)",
+   "host": "4~6만원대",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "데케트 우먼 Signature Semi Flared Jeans (정상가 62,000원) (3명)",
+   "prizes": [
+    {
+     "name": "데케트 우먼 Signature Semi Flared Jeans (정상가 62,000원)",
+     "winners": 3
+    }
+   ],
+   "winners": 3,
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=EEPB5zEQmk8",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon",
+    "bapdodi"
+   ],
+   "sourceNames": [
+    "응모천국",
+    "이벤트모아"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/4-6만원대-가성비-겨울바지-핏별로-싹-다-입어봄-2kg-부츠컷-와이드-7ce76b.html",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -2615,10 +2720,10 @@
    "host": "리음 lieum",
    "category": "event",
    "categoryLabel": "참여",
-   "prize": "에스쁘아 듀 베이지 세트(립들샷 보니베이지 + 크림 블러쉬 누디핑크) 3명",
+   "prize": "에스쁘아 듀 베이지 세트(립들샷 보니베이지 + 크림 블러쉬 누디핑크) · 3명",
    "prizes": [
     {
-     "name": "에스쁘아 듀 베이지 세트(립들샷 보니베이지 + 크림 블러쉬 누디핑크) 3명",
+     "name": "에스쁘아 듀 베이지 세트(립들샷 보니베이지 + 크림 블러쉬 누디핑크) · 3명",
      "winners": 3
     }
    ],
@@ -2645,10 +2750,12 @@
    "entryUrl": "https://www.youtube.com/watch?v=jK-3JHWHpRQ",
    "entryLabel": "바로 응모",
    "sources": [
-    "moadeuk"
+    "moadeuk",
+    "eungcheon"
    ],
    "sourceNames": [
-    "모아득"
+    "모아득",
+    "응모천국"
    ],
    "sourceUrl": "https://moadeuk.com/giveaways/auto-yuvent-5a15ca311a450738",
    "estMinutes": null,
@@ -2801,6 +2908,54 @@
    "agentForbidden": false
   },
   {
+   "id": "9fde4feb14",
+   "key": "url:youtube.com/watch?v=FoEmlvobQmo",
+   "title": "구독자 1,000명 기념 이벤트!! 카드를 드립니다!! 🔥 이번에도 역대급 결과 실화?! | 포카루",
+   "host": "포카루",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "포켓몬 퍼스트 파트너 프로모카드 세트 · 3명",
+   "prizes": [
+    {
+     "name": "포켓몬 퍼스트 파트너 프로모카드 세트 · 3명",
+     "winners": 3
+    }
+   ],
+   "winners": 3,
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=FoEmlvobQmo",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "응모천국"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/구독자-1-000명-기념-이벤트-카드를-드립니다-이번에도-역대급-결과-실-1e876d.html",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "eeb7d92ef1",
    "key": "url:youtube.com/watch?v=XjtKaFhGanU",
    "title": "낚시에 미치다 캐치프로 뜰채 시청자 이벤트",
@@ -2945,6 +3100,54 @@
    "agentForbidden": false
   },
   {
+   "id": "15ad366940",
+   "key": "naverform:AZzFaGYJ8qc",
+   "title": "리음 lieum 리음x에스쁘아 듀 세트 구독자 이벤트",
+   "host": "리음 lieum",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "에스쁘아 듀 베이지 세트(립들샷 보니베이지+크림 블러쉬 누디핑크) · 3명",
+   "prizes": [
+    {
+     "name": "에스쁘아 듀 베이지 세트(립들샷 보니베이지+크림 블러쉬 누디핑크) · 3명",
+     "winners": 3
+    }
+   ],
+   "winners": 3,
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "naver_form",
+   "platformLabel": "네이버폼",
+   "requires": {
+    "login": true,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://form.naver.com/response/AZzFaGYJ8qc",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "응모천국"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/리음-lieum-리음x에스쁘아-듀-세트-구독자-이벤트-75d361.html",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "f2370652df",
    "key": "insta:Dgz0O_Lkt0k",
    "title": "쑤블 담양 고서회관 3만원 식사권 댓글 이벤트 (~12/19)",
@@ -2992,6 +3195,56 @@
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "aadb970596",
+   "key": "url:youtube.com/watch?v=AxC4Efivyhs",
+   "title": "역사 보나쌤 구독자 퀴즈 이벤트",
+   "host": "역사 보나쌤",
+   "category": "quiz",
+   "categoryLabel": "퀴즈",
+   "prize": "완도 특산품 재래김(즉석구이김/곱창재래김) · 3명",
+   "prizes": [
+    {
+     "name": "완도 특산품 재래김(즉석구이김/곱창재래김) · 3명",
+     "winners": 3
+    }
+   ],
+   "winners": 3,
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=AxC4Efivyhs",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon",
+    "bapdodi"
+   ],
+   "sourceNames": [
+    "응모천국",
+    "이벤트모아"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/역사-보나쌤-구독자-퀴즈-이벤트-3595c9.html",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "2026-12-20",
    "agentForbidden": false
   },
   {
@@ -3043,14 +3296,19 @@
    "agentForbidden": false
   },
   {
-   "id": "aadb970596",
-   "key": "url:youtube.com/watch?v=AxC4Efivyhs",
-   "title": "완도 여행 갔다가 김 선물까지 챙겨왔어요🎁 (+전남 워케이션 후기)",
-   "host": "역사 보나쌤",
-   "category": "quiz",
-   "categoryLabel": "퀴즈",
-   "prize": "경품 공지 참고",
-   "prizes": [],
+   "id": "81ab79a941",
+   "key": "url:youtube.com/watch?v=0ADvWizIa3A",
+   "title": "인스테이스 × 서촌 MSK SHOP 팝업 댓글 이벤트",
+   "host": "인스테이스",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "에스파이 공식 홈페이지 적립금 3만원 · 3명",
+   "prizes": [
+    {
+     "name": "에스파이 공식 홈페이지 적립금 3만원 · 3명",
+     "winners": 3
+    }
+   ],
    "winners": 3,
    "deadline": "2026-12-19",
    "deadlineTime": "",
@@ -3071,18 +3329,18 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://www.youtube.com/watch?v=AxC4Efivyhs",
+   "entryUrl": "https://www.youtube.com/watch?v=0ADvWizIa3A",
    "entryLabel": "바로 응모",
    "sources": [
-    "bapdodi"
+    "eungcheon"
    ],
    "sourceNames": [
-    "이벤트모아"
+    "응모천국"
    ],
-   "sourceUrl": "https://event.bapdodi.cloud/event/15887",
+   "sourceUrl": "https://eungcheon.com/event/인스테이스-서촌-MSK-SHOP-팝업-댓글-이벤트-054c95.html",
    "estMinutes": null,
    "addedAt": null,
-   "announcedAt": "2026-12-20",
+   "announcedAt": "",
    "agentForbidden": false
   },
   {
@@ -3128,56 +3386,6 @@
     "이벤트모아"
    ],
    "sourceUrl": "https://event.bapdodi.cloud/event/u1797304372616-73858023",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "9edfa679fa",
-   "key": "url:youtube.com/watch?v=EEPB5zEQmk8",
-   "title": "해브윤 haveyun [4~6만원대] 가성비 겨울바지 핏별로 싹 다 입어봄! (+구독자 이벤트) (~12/19)",
-   "host": "해브윤 haveyun",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "데케트 우먼 Signature Semi Flared Jeans (정상가 62,000원) (3명)",
-   "prizes": [
-    {
-     "name": "데케트 우먼 Signature Semi Flared Jeans (정상가 62,000원)",
-     "winners": 3
-    }
-   ],
-   "winners": 3,
-   "deadline": "2026-12-19",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "youtube",
-   "platformLabel": "유튜브",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.youtube.com/watch?v=EEPB5zEQmk8",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "eungcheon",
-    "bapdodi"
-   ],
-   "sourceNames": [
-    "응모천국",
-    "이벤트모아"
-   ],
-   "sourceUrl": "https://eungcheon.com/event/해브윤-haveyun-가성비-겨울바지-핏별로-싹-다-입어봄-구독자-이벤트-5b560f.html",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -3238,10 +3446,10 @@
    "host": "오늘의 형태",
    "category": "event",
    "categoryLabel": "참여",
-   "prize": "앱코 A108K 맘모스축 말차 그린 1명",
+   "prize": "앱코 A108K 맘모스축 말차 그린 · 1명",
    "prizes": [
     {
-     "name": "앱코 A108K 맘모스축 말차 그린 1명",
+     "name": "앱코 A108K 맘모스축 말차 그린 · 1명",
      "winners": 1
     }
    ],
@@ -3268,10 +3476,12 @@
    "entryUrl": "https://www.youtube.com/watch?v=lh-0dL86Kzg",
    "entryLabel": "바로 응모",
    "sources": [
-    "moadeuk"
+    "moadeuk",
+    "eungcheon"
    ],
    "sourceNames": [
-    "모아득"
+    "모아득",
+    "응모천국"
    ],
    "sourceUrl": "https://moadeuk.com/giveaways/auto-yuvent-77965b70d1bb5746",
    "estMinutes": null,
@@ -3512,6 +3722,102 @@
    "agentForbidden": false
   },
   {
+   "id": "205f1c61a1",
+   "key": "url:youtube.com/watch?v=jA3sKjUrCVA",
+   "title": "을 드립니다 ll 1박스",
+   "host": "",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "메가드림ex MA카드 7종 · 1명",
+   "prizes": [
+    {
+     "name": "메가드림ex MA카드 7종 · 1명",
+     "winners": 1
+    }
+   ],
+   "winners": 1,
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=jA3sKjUrCVA",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "응모천국"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/을-드립니다-ll-1박스-c6803b.html",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "2e6bda9990",
+   "key": "url:youtube.com/watch?v=NRnPn7ckpiM",
+   "title": "(💚vlog)똥손들의 역대급 인형뽑기!!나눔이벤트?도 있다요|#clawmachine",
+   "host": "인형뽑기!!나눔이벤트?도",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "피카츄 가방",
+   "prizes": [
+    {
+     "name": "피카츄 가방",
+     "winners": null
+    }
+   ],
+   "winners": null,
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=NRnPn7ckpiM",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "응모천국"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/vlog-똥손들의-역대급-인형뽑기-나눔이벤트-도-있다요-clawmachi-22776c.html",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "743220e3d2",
    "key": "url:contestkorea.com/sub/view.php?Txt_bcode=030910001&int_gbn=1&str_no=202609040022",
    "title": "2026 브릴리언트 뮤직 아카데미 콩쿠르",
@@ -3730,10 +4036,12 @@
    "entryUrl": "https://www.youtube.com/watch?v=w4ycO3AQaaQ",
    "entryLabel": "바로 응모",
    "sources": [
-    "moadeuk"
+    "moadeuk",
+    "eungcheon"
    ],
    "sourceNames": [
-    "모아득"
+    "모아득",
+    "응모천국"
    ],
    "sourceUrl": "https://moadeuk.com/giveaways/auto-yuvent-39fa1fca11c40fc9",
    "estMinutes": null,
@@ -4112,6 +4420,49 @@
    "agentForbidden": false
   },
   {
+   "id": "eb1d576959",
+   "key": "url:youtube.com/watch?v=_kgQawcjYNU",
+   "title": "이번 주말 12/19~20, 견본주택에서 순금 열쇠 받아가세요 #shorts #제일풍경채 #제일풍경채광주포에듀 #연말선물 #경품이벤트 #견본주택 # #경기광주분양",
+   "host": "광주역원탑부동산TV",
+   "category": "other",
+   "categoryLabel": "기타",
+   "prize": "경품 공지 참고",
+   "prizes": [],
+   "winners": null,
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=_kgQawcjYNU",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "bapdodi"
+   ],
+   "sourceNames": [
+    "이벤트모아"
+   ],
+   "sourceUrl": "https://event.bapdodi.cloud/event/19509",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "ba12c08559",
    "key": "insta:Dg_rNb1An6L",
    "title": "짱이 zzang._.saving 800 팔로우 감사 이벤트 (~12/19)",
@@ -4247,6 +4598,54 @@
     "콘테스트코리아"
    ],
    "sourceUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612070046",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "d781d6398b",
+   "key": "url:youtube.com/watch?v=5y8QP2F-Iuc",
+   "title": "키린이 휘 구독자 이벤트",
+   "host": "키린이 휘",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "프리플로우 archon AK68 DualDial 키보드(인원 미명시)",
+   "prizes": [
+    {
+     "name": "프리플로우 archon AK68 DualDial 키보드(인원 미명시)",
+     "winners": null
+    }
+   ],
+   "winners": null,
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=5y8QP2F-Iuc",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "응모천국"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/키린이-휘-구독자-이벤트-e529e0.html",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -4695,6 +5094,56 @@
    "agentForbidden": false
   },
   {
+   "id": "6b0e4678d3",
+   "key": "url:mogef.go.kr/cp/ocp/cp_ocp_s001d.do?mid=evt800",
+   "title": "2026년도 성평등가족부 대표 누리집 이용만족도 조사",
+   "host": "성평등가족부",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "기프티콘 커피 · 제과상품권 1만원권 상당 · 600명",
+   "prizes": [
+    {
+     "name": "기프티콘 커피 · 제과상품권 1만원권 상당 · 600명",
+     "winners": 600
+    }
+   ],
+   "winners": 600,
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "condition": "identity",
+   "conditionLabel": "본인인증 필요",
+   "platform": "own_site",
+   "platformLabel": "자체사이트",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": true,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "성평등가족부 대표 누리집 방문자 누구나",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.mogef.go.kr/cp/ocp/cp_ocp_s001d.do?mid=evt800",
+   "entryLabel": "신청 페이지로",
+   "sources": [
+    "yeokdaega",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "오늘역대가",
+    "응모천국"
+   ],
+   "sourceUrl": "https://yeokdaega.pages.dev/events/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "5927c81458",
    "key": "insta:Dg6KmKCztIZ",
    "title": "진로교육 강의명 초성 퀴즈",
@@ -5009,8 +5458,8 @@
    "agentForbidden": false
   },
   {
-   "id": "54958de666",
-   "key": "url:eventworld.co.kr/ulsanTV_50k?ew_click=eyJwdXJwb3NlIjoiY2xpY2siLCJwcm9qZWN0IjoxMjcsImxpbmsiOjExMSwic291cmNlIjoieW91dHViZSIsInZpc2l0b3IiOiI1MDI3YWM0NDFkYzdlM2NjZGNjZWQyMzY3MjMxZDY3YmJiYmY0ZTMxNjAyYTk5MGFiNjUxNjIyM2ViODcxNzdkIiwiY2xpY2siOiJjNTAyNWY1NDQ5MjQ3MjBhNzc4NmRjMmFjOTY4NDA0YiIsImV4cGlyZXMiOjE3OTc2OTAwNzl9.a30fb929774fabb7e986a9df697f5aff84bb3d6090ed83dc50d32065fac964dd&ew_source=youtube",
+   "id": "7fb0abe300",
+   "key": "url:eventworld.co.kr/ulsanTV_50k?ew_click=eyJwdXJwb3NlIjoiY2xpY2siLCJwcm9qZWN0IjoxMjcsImxpbmsiOjExMSwic291cmNlIjoieW91dHViZSIsInZpc2l0b3IiOiJjYTA2NDg3YjNjNDczMzY1NzZmZDY4NDAzNDg0MGYzMzExZDNiOGYzNWM2MjcwNTE5ODMyZmEyYWYxMDM2MGNhIiwiY2xpY2siOiJkMGZkNzgwYjhkM2Q2YzQxM2FjZDI2YTdmMTNjYWZmMCIsImV4cGlyZXMiOjE3OTc3MTU0Mzl9.dfc0483957701cbfcbfcc84ca710fd594026e3ae671ac06462390ea31b11a073&ew_source=youtube",
    "title": "울산시청TV 구독 이벤트(스노우볼 5만 격파)",
    "host": "울산시청",
    "category": "comment",
@@ -5042,7 +5491,7 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://eventworld.co.kr/ulsanTV_50k?ew_source=youtube&utm_source=youtube&utm_medium=short_link&ew_click=eyJwdXJwb3NlIjoiY2xpY2siLCJwcm9qZWN0IjoxMjcsImxpbmsiOjExMSwic291cmNlIjoieW91dHViZSIsInZpc2l0b3IiOiI1MDI3YWM0NDFkYzdlM2NjZGNjZWQyMzY3MjMxZDY3YmJiYmY0ZTMxNjAyYTk5MGFiNjUxNjIyM2ViODcxNzdkIiwiY2xpY2siOiJjNTAyNWY1NDQ5MjQ3MjBhNzc4NmRjMmFjOTY4NDA0YiIsImV4cGlyZXMiOjE3OTc2OTAwNzl9.a30fb929774fabb7e986a9df697f5aff84bb3d6090ed83dc50d32065fac964dd",
+   "entryUrl": "https://eventworld.co.kr/ulsanTV_50k?ew_source=youtube&utm_source=youtube&utm_medium=short_link&ew_click=eyJwdXJwb3NlIjoiY2xpY2siLCJwcm9qZWN0IjoxMjcsImxpbmsiOjExMSwic291cmNlIjoieW91dHViZSIsInZpc2l0b3IiOiJjYTA2NDg3YjNjNDczMzY1NzZmZDY4NDAzNDg0MGYzMzExZDNiOGYzNWM2MjcwNTE5ODMyZmEyYWYxMDM2MGNhIiwiY2xpY2siOiJkMGZkNzgwYjhkM2Q2YzQxM2FjZDI2YTdmMTNjYWZmMCIsImV4cGlyZXMiOjE3OTc3MTU0Mzl9.dfc0483957701cbfcbfcc84ca710fd594026e3ae671ac06462390ea31b11a073",
    "entryLabel": "바로 응모",
    "sources": [
     "eungcheon"
@@ -5222,6 +5671,56 @@
    "estMinutes": 2,
    "addedAt": "2026-12-18",
    "announcedAt": "2026-12-23",
+   "agentForbidden": false
+  },
+  {
+   "id": "9d843bfafb",
+   "key": "insta:DhFDzpSDAqS",
+   "title": "[스타벅스RTD] 2026 신제품 후기 댓글",
+   "host": "스타벅스RTD",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "스타벅스RTD 데일리백 1개 · 400명",
+   "prizes": [
+    {
+     "name": "스타벅스RTD 데일리백 1개 · 400명",
+     "winners": 400
+    }
+   ],
+   "winners": 400,
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhFDzpSDAqS/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DhFDzpSDAqS/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
    "agentForbidden": false
   },
   {
@@ -5423,56 +5922,6 @@
     "줍줍판"
    ],
    "sourceUrl": "https://eungcheon.com/event/농정원-EPIS-LAB-2026-인스타그램-채널-만족도-조사-이벤트-733211.html",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "6b0e4678d3",
-   "key": "url:mogef.go.kr/cp/ocp/cp_ocp_s001d.do?mid=evt800",
-   "title": "2026년도 성평등가족부 대표 누리집 이용만족도 조사",
-   "host": "성평등가족부",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "커피·제과상품권 1만원권 상당 (300명 추첨)",
-   "prizes": [
-    {
-     "name": "커피·제과상품권 1만원권 상당 (300명 추첨)",
-     "winners": 300
-    }
-   ],
-   "winners": 300,
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "condition": "identity",
-   "conditionLabel": "본인인증 필요",
-   "platform": "own_site",
-   "platformLabel": "자체사이트",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": true,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "성평등가족부 대표 누리집 방문자 누구나",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.mogef.go.kr/cp/ocp/cp_ocp_s001d.do?mid=evt800",
-   "entryLabel": "신청 페이지로",
-   "sources": [
-    "yeokdaega",
-    "eungcheon"
-   ],
-   "sourceNames": [
-    "오늘역대가",
-    "응모천국"
-   ],
-   "sourceUrl": "https://yeokdaega.pages.dev/events/",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -7451,19 +7900,14 @@
    "agentForbidden": false
   },
   {
-   "id": "a2a34ab1df",
-   "key": "insta:DgyVB3xzuVE",
+   "id": "4ca5230fd6",
+   "key": "url:instagram.com/accounts/login/?is_from_rle=&next=https%3A%2F%2Fwww.instagram.com%2Fp%2FDgyVB3xzuVE%2F",
    "title": "2026년 멕시카나 어워드 이벤트",
    "host": "멕시카나",
    "category": "survey",
    "categoryLabel": "설문",
-   "prize": "치토스 치킨 · 양념치킨 · 대상 치킨 외 2종 · 100명",
-   "prizes": [
-    {
-     "name": "치토스 치킨 · 양념치킨 · 대상 치킨 외 2종 · 100명",
-     "winners": 100
-    }
-   ],
+   "prize": "경품 공지 참고",
+   "prizes": [],
    "winners": 100,
    "deadline": "2026-12-20",
    "deadlineTime": "",
@@ -7484,19 +7928,13 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DgyVB3xzuVE/",
+   "entryUrl": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fp%2FDgyVB3xzuVE%2F&is_from_rle",
    "entryLabel": "바로 응모",
    "sources": [
-    "ssalmeok",
-    "eventro",
-    "eungcheon",
-    "joopjoop"
+    "ssalmeok"
    ],
    "sourceNames": [
-    "쌀먹냥",
-    "이벤트로",
-    "응모천국",
-    "줍줍판"
+    "쌀먹냥"
    ],
    "sourceUrl": "https://ssalmeok.net/e/20261220-ba6b481d08/",
    "estMinutes": null,
@@ -8449,6 +8887,58 @@
     "응모천국"
    ],
    "sourceUrl": "https://eungcheon.com/event/애큐온캐피탈-캘린더-슈몽이-증정-EVENT-ec29a4.html",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "a2a34ab1df",
+   "key": "insta:DgyVB3xzuVE",
+   "title": "어워드 최애 치킨 투표 댓글",
+   "host": "멕시카나",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "치토스 치킨 · 양념치킨 · 대상 치킨 외 2종 · 100명",
+   "prizes": [
+    {
+     "name": "치토스 치킨 · 양념치킨 · 대상 치킨 외 2종 · 100명",
+     "winners": 100
+    }
+   ],
+   "winners": 100,
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DgyVB3xzuVE/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eventro",
+    "eungcheon",
+    "joopjoop"
+   ],
+   "sourceNames": [
+    "이벤트로",
+    "응모천국",
+    "줍줍판"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DgyVB3xzuVE/",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -9667,19 +10157,14 @@
    "agentForbidden": false
   },
   {
-   "id": "d0a9ebd84e",
-   "key": "insta:Dgv2LGAk1sS",
+   "id": "a1bee40e2a",
+   "key": "url:instagram.com/accounts/login/?is_from_rle=&next=https%3A%2F%2Fwww.instagram.com%2Fp%2FDgv2LGAk1sS%2F",
    "title": "고객이 선택하는 올해의 SNS 철도크루 콘텐츠",
    "host": "코레일 대구본부",
    "category": "vote",
    "categoryLabel": "투표",
-   "prize": "배달의민족 5만원권 등 · 75명",
-   "prizes": [
-    {
-     "name": "배달의민족 5만원권 등 · 75명",
-     "winners": 75
-    }
-   ],
+   "prize": "경품 공지 참고",
+   "prizes": [],
    "winners": 75,
    "deadline": "2026-12-20",
    "deadlineTime": "",
@@ -9700,17 +10185,13 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://www.instagram.com/p/Dgv2LGAk1sS/",
+   "entryUrl": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fp%2FDgv2LGAk1sS%2F&is_from_rle",
    "entryLabel": "바로 응모",
    "sources": [
-    "ssalmeok",
-    "eungcheon",
-    "joopjoop"
+    "ssalmeok"
    ],
    "sourceNames": [
-    "쌀먹냥",
-    "응모천국",
-    "줍줍판"
+    "쌀먹냥"
    ],
    "sourceUrl": "https://ssalmeok.net/e/20261220-21c2ba5d7b/",
    "estMinutes": null,
@@ -9825,6 +10306,56 @@
    "sourceUrl": "https://eungcheon.com/event/울산-북구청-울산-북구의-크리스마스-선물-구독이벤트-12-20-d52896.html",
    "estMinutes": 5,
    "addedAt": "2026-12-14",
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "d0a9ebd84e",
+   "key": "insta:Dgv2LGAk1sS",
+   "title": "코레일 대구본부 2026 BEST 콘텐츠 어워즈",
+   "host": "코레일 대구본부",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "배달의민족 5만원권 등 · 75명",
+   "prizes": [
+    {
+     "name": "배달의민족 5만원권 등 · 75명",
+     "winners": 75
+    }
+   ],
+   "winners": 75,
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/Dgv2LGAk1sS/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon",
+    "joopjoop"
+   ],
+   "sourceNames": [
+    "응모천국",
+    "줍줍판"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/코레일-대구본부-2026-BEST-콘텐츠-어워즈-68f00c.html",
+   "estMinutes": null,
+   "addedAt": null,
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -11657,19 +12188,14 @@
    "agentForbidden": false
   },
   {
-   "id": "91f5fe883f",
-   "key": "insta:Dg9OllkT-Ta",
+   "id": "eff8fa4610",
+   "key": "url:instagram.com/accounts/login/?is_from_rle=&next=https%3A%2F%2Fwww.instagram.com%2Fp%2FDg9OllkT-Ta%2F",
    "title": "스타필드 안성 초성 퀴즈 이벤트",
    "host": "스타필드",
    "category": "quiz",
    "categoryLabel": "퀴즈",
-   "prize": "비트 몬스터 파워젤 10X냄새케어 자스민웨이브 (10명)",
-   "prizes": [
-    {
-     "name": "비트 몬스터 파워젤 10X냄새케어 자스민웨이브",
-     "winners": 10
-    }
-   ],
+   "prize": "경품 공지 참고",
+   "prizes": [],
    "winners": 50,
    "deadline": "2026-12-20",
    "deadlineTime": "",
@@ -11690,26 +12216,18 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://www.instagram.com/p/Dg9OllkT-Ta/",
+   "entryUrl": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fp%2FDg9OllkT-Ta%2F&is_from_rle",
    "entryLabel": "바로 응모",
    "sources": [
-    "ssalmeok",
-    "eventro",
-    "eungcheon",
-    "joopjoop",
-    "myevent"
+    "ssalmeok"
    ],
    "sourceNames": [
-    "쌀먹냥",
-    "이벤트로",
-    "응모천국",
-    "줍줍판",
-    "마이이벤트"
+    "쌀먹냥"
    ],
    "sourceUrl": "https://ssalmeok.net/e/20261220-f1fff519c0/",
    "estMinutes": null,
    "addedAt": "2026-12-19",
-   "announcedAt": "2026-12-28",
+   "announcedAt": "",
    "agentForbidden": false
   },
   {
@@ -12016,6 +12534,60 @@
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "666853e7a3",
+   "key": "insta:Dg9VuYXQZcj",
+   "title": "퍼즐 속 초성 퀴즈 댓글",
+   "host": "비트",
+   "category": "quiz",
+   "categoryLabel": "퀴즈",
+   "prize": "비트 몬스터 파워젤 10X냄새케어 자스민웨이브 (10명)",
+   "prizes": [
+    {
+     "name": "비트 몬스터 파워젤 10X냄새케어 자스민웨이브",
+     "winners": 10
+    }
+   ],
+   "winners": 50,
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/Dg9VuYXQZcj/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eventro",
+    "eungcheon",
+    "joopjoop",
+    "myevent"
+   ],
+   "sourceNames": [
+    "이벤트로",
+    "응모천국",
+    "줍줍판",
+    "마이이벤트"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/Dg9VuYXQZcj/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "2026-12-28",
    "agentForbidden": false
   },
   {
@@ -12381,8 +12953,8 @@
    "agentForbidden": false
   },
   {
-   "id": "ad8dac23b0",
-   "key": "insta:DgZiOvHBu63",
+   "id": "f5181922d5",
+   "key": "url:instagram.com/accounts/login/?is_from_rle=&next=https%3A%2F%2Fwww.instagram.com%2Fp%2FDgZiOvHBu63%2F",
    "title": "12월 가스안전 퀴즈 EVENT (보일러 안전관리)",
    "host": "해양에너지",
    "category": "survey",
@@ -12414,7 +12986,7 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DgZiOvHBu63/",
+   "entryUrl": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fp%2FDgZiOvHBu63%2F&is_from_rle",
    "entryLabel": "바로 응모",
    "sources": [
     "ssalmeok",
@@ -16849,8 +17421,8 @@
    "agentForbidden": false
   },
   {
-   "id": "f051094906",
-   "key": "insta:Dg6TZH3s69L",
+   "id": "94af0c6461",
+   "key": "url:instagram.com/accounts/login/?is_from_rle=&next=https%3A%2F%2Fwww.instagram.com%2Fp%2FDg6TZH3s69L%2F",
    "title": "청년톡톡 공구대여 신청처 퀴즈",
    "host": "안성시 청년",
    "category": "quiz",
@@ -16882,7 +17454,7 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://www.instagram.com/p/Dg6TZH3s69L/",
+   "entryUrl": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fp%2FDg6TZH3s69L%2F&is_from_rle",
    "entryLabel": "바로 응모",
    "sources": [
     "ssalmeok",
@@ -21513,8 +22085,8 @@
    "agentForbidden": false
   },
   {
-   "id": "a5460946f4",
-   "key": "insta:DgoICvYk5Fu",
+   "id": "6de9370769",
+   "key": "url:instagram.com/accounts/login/?is_from_rle=&next=https%3A%2F%2Fwww.instagram.com%2Fp%2FDgoICvYk5Fu%2F",
    "title": "크리스마스 팔로우 퀴즈이벤트",
    "host": "당진장애인후원회",
    "category": "quiz",
@@ -21546,7 +22118,7 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DgoICvYk5Fu/",
+   "entryUrl": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fp%2FDgoICvYk5Fu%2F&is_from_rle",
    "entryLabel": "바로 응모",
    "sources": [
     "ssalmeok",
@@ -22158,6 +22730,56 @@
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "2026-12-23",
+   "agentForbidden": false
+  },
+  {
+   "id": "4de60d991a",
+   "key": "insta:Dg88uHSk_eP",
+   "title": "[베베드빈] 윈터 워머 체험단",
+   "host": "베베드빈",
+   "category": "trial",
+   "categoryLabel": "체험단",
+   "prize": "베베드빈 아기띠 & 유모차 워머 · 5명",
+   "prizes": [
+    {
+     "name": "베베드빈 아기띠 & 유모차 워머 · 5명",
+     "winners": 5
+    }
+   ],
+   "winners": 5,
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/Dg88uHSk_eP/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/Dg88uHSk_eP/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
    "agentForbidden": false
   },
   {
@@ -23853,6 +24475,56 @@
    "agentForbidden": false
   },
   {
+   "id": "1cfb560730",
+   "key": "url:youtube.com/watch?v=U6KZxBZTurw",
+   "title": "[오들리즈 Oddlys 및 뽀뇸 - 포켓몬] 수학 문제집 몇 권씩 푸는데 수학을 못하는 진짜 이유...\"제발 이것부터 시키세요.\" ㅣ교집합스튜디오 주단 선생님 ㅣ📚책 나눔",
+   "host": "오들리즈 Oddlys 및 뽀뇸 - 포켓몬",
+   "category": "event",
+   "categoryLabel": "참여",
+   "prize": "『문어신문 · 필수 배경지식 42』 도서 · 3명",
+   "prizes": [
+    {
+     "name": "『문어신문 · 필수 배경지식 42』 도서 · 3명",
+     "winners": 3
+    }
+   ],
+   "winners": 3,
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=U6KZxBZTurw",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "moadeuk",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "모아득",
+    "응모천국"
+   ],
+   "sourceUrl": "https://moadeuk.com/giveaways/auto-yuvent-46298ddaa0f7cd2b",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "f1ca0c43af",
    "key": "url:youtube.com/watch?v=34qm-l75xKg",
    "title": "[청년재단] [댓글이벤트🎁] 친구 10명보다 찐친 1명? 요즘 2030이 인간관계 정리하는 이유🔥",
@@ -24431,54 +25103,6 @@
     "응모천국"
    ],
    "sourceUrl": "https://eungcheon.com/event/바디럽-크리스마스-댓글이벤트-12-20-176353.html",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "1cfb560730",
-   "key": "url:youtube.com/watch?v=U6KZxBZTurw",
-   "title": "서보현의 학부모 학교 문어신문 책 나눔 퀴즈 이벤트",
-   "host": "서보현의 학부모 학교",
-   "category": "quiz",
-   "categoryLabel": "퀴즈",
-   "prize": "『문어신문 · 필수 배경지식 42』 도서 · 3명",
-   "prizes": [
-    {
-     "name": "『문어신문 · 필수 배경지식 42』 도서 · 3명",
-     "winners": 3
-    }
-   ],
-   "winners": 3,
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "youtube",
-   "platformLabel": "유튜브",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.youtube.com/watch?v=U6KZxBZTurw",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "eungcheon"
-   ],
-   "sourceNames": [
-    "응모천국"
-   ],
-   "sourceUrl": "https://eungcheon.com/event/서보현의-학부모-학교-문어신문-책-나눔-퀴즈-이벤트-5e58e8.html",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -26230,10 +26854,10 @@
    "host": "서울청년센터 광진",
    "category": "vote",
    "categoryLabel": "투표",
-   "prize": "편의점",
+   "prize": "편의점 상품권",
    "prizes": [
     {
-     "name": "편의점",
+     "name": "편의점 상품권",
      "winners": null
     }
    ],
@@ -26261,10 +26885,12 @@
    "entryLabel": "바로 응모",
    "sources": [
     "ssalmeok",
+    "eungcheon",
     "joopjoop"
    ],
    "sourceNames": [
     "쌀먹냥",
+    "응모천국",
     "줍줍판"
    ],
    "sourceUrl": "https://ssalmeok.net/e/20261220-a4c46695a8/",
@@ -27129,92 +27755,6 @@
    "agentForbidden": false
   },
   {
-   "id": "4de60d991a",
-   "key": "insta:Dg88uHSk_eP",
-   "title": "[베베드빈] 윈터 워머 체험단",
-   "host": "베베드빈",
-   "category": "trial",
-   "categoryLabel": "체험단",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/Dg88uHSk_eP/",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/Dg88uHSk_eP/",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "9d843bfafb",
-   "key": "insta:DhFDzpSDAqS",
-   "title": "[스타벅스RTD] 2026 신제품 후기 댓글",
-   "host": "스타벅스RTD",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhFDzpSDAqS/",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/DhFDzpSDAqS/",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "64d8e0ea39",
    "key": "url:youtube.com/watch?v=8MYc39LkDME",
    "title": "[인마이블루 inmyblue] 집순이의 겨울일상 ...🧣, 보늬밤, 다이어리 셋업, 홈카페 그리고 소소한 구독자 이벤트.",
@@ -27271,8 +27811,13 @@
    "host": "한국수자원공사",
    "category": "comment",
    "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
+   "prize": "[탐앤탐스] 캐모마일 T 모바일쿠폰",
+   "prizes": [
+    {
+     "name": "[탐앤탐스] 캐모마일 T 모바일쿠폰",
+     "winners": null
+    }
+   ],
    "winners": null,
    "deadline": "2026-12-20",
    "deadlineTime": "",
@@ -27296,10 +27841,12 @@
    "entryUrl": "https://www.instagram.com/p/DhFqLvWn72h/",
    "entryLabel": "바로 응모",
    "sources": [
-    "hanpun"
+    "hanpun",
+    "eungcheon"
    ],
    "sourceNames": [
-    "한푼줍줍"
+    "한푼줍줍",
+    "응모천국"
    ],
    "sourceUrl": "https://www.instagram.com/p/DhFqLvWn72h/",
    "estMinutes": null,
@@ -29484,6 +30031,56 @@
    "agentForbidden": false
   },
   {
+   "id": "92a2168521",
+   "key": "insta:DgWESvyAUo2",
+   "title": "서울교통공사 교통약자석 설문조사 이벤트",
+   "host": "서울교통공사",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "올리브영 모바일 상품권 5,000원권",
+   "prizes": [
+    {
+     "name": "올리브영 모바일 상품권 5,000원권",
+     "winners": null
+    }
+   ],
+   "winners": null,
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DgWESvyAUo2",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon",
+    "joopjoop"
+   ],
+   "sourceNames": [
+    "응모천국",
+    "줍줍판"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/서울교통공사-교통약자석-설문조사-이벤트-d1cd9a.html",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "34546f59da",
    "key": "insta:Dg7O4LKk7mH",
    "title": "서울상상나라 경품 이벤트",
@@ -30325,54 +30922,6 @@
    "trialType": "",
    "tags": [],
    "entryUrl": "https://www.youtube.com/post/UgkxUgsEXEUFE9HupzQl2x7ofrXPSqqP_ahU",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "joopjoop"
-   ],
-   "sourceNames": [
-    "줍줍판"
-   ],
-   "sourceUrl": "https://today-joopjoop-bsi.pages.dev/",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "92a2168521",
-   "key": "insta:DgWESvyAUo2",
-   "title": "올리브영 상품권 · 교통약자석 배려문화 설문",
-   "host": "서울교통공사",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "올리브영 상품권",
-   "prizes": [
-    {
-     "name": "올리브영 상품권",
-     "winners": null
-    }
-   ],
-   "winners": null,
-   "deadline": "2026-12-20",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DgWESvyAUo2",
    "entryLabel": "바로 응모",
    "sources": [
     "joopjoop"
@@ -34551,7 +35100,7 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&qustnr_id=e73de7a30af4484e94ee84ad683c275f",
+   "entryUrl": "https://www.modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&qustnr_id=e73de7a30af4484e94ee84ad683c275f",
    "entryLabel": "바로 응모",
    "sources": [
     "ddalkak",
@@ -35671,7 +36220,7 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=7e902fcf3cba48658368c17455417990",
+   "entryUrl": "https://www.modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=7e902fcf3cba48658368c17455417990",
    "entryLabel": "바로 응모",
    "sources": [
     "ddalkak",
@@ -36344,8 +36893,8 @@
    "agentForbidden": false
   },
   {
-   "id": "73e27eb2f6",
-   "key": "insta:DgnISQVkzOf",
+   "id": "4f6524d439",
+   "key": "url:instagram.com/accounts/login/?is_from_rle=&next=https%3A%2F%2Fwww.instagram.com%2Fp%2FDgnISQVkzOf%2F",
    "title": "아이엠에그 소비기한 퀴즈 연말 이벤트",
    "host": "아이엠에그",
    "category": "quiz",
@@ -36377,7 +36926,7 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DgnISQVkzOf/",
+   "entryUrl": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fp%2FDgnISQVkzOf%2F&is_from_rle",
    "entryLabel": "바로 응모",
    "sources": [
     "ssalmeok",
@@ -36842,8 +37391,8 @@
    "agentForbidden": false
   },
   {
-   "id": "a4b3760d72",
-   "key": "insta:Dg9GoMaj-E2",
+   "id": "ef0e4f2981",
+   "key": "url:instagram.com/accounts/login/?is_from_rle=&next=https%3A%2F%2Fwww.instagram.com%2Fp%2FDg9GoMaj-E2%2F",
    "title": "BFC 크리스마스 어드벤트 캘린더 창립기념일 퀴즈",
    "host": "부산영상위원회",
    "category": "quiz",
@@ -36875,7 +37424,7 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://www.instagram.com/p/Dg9GoMaj-E2/",
+   "entryUrl": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fp%2FDg9GoMaj-E2%2F&is_from_rle",
    "entryLabel": "바로 응모",
    "sources": [
     "ssalmeok",
@@ -39026,10 +39575,10 @@
    "host": "국립대구과학관",
    "category": "follow",
    "categoryLabel": "팔로우",
-   "prize": "이디야커피 아메리카노 [] · 10명",
+   "prize": "이디야커피 아메리카노 (10명)",
    "prizes": [
     {
-     "name": "이디야커피 아메리카노 [] · 10명",
+     "name": "이디야커피 아메리카노",
      "winners": 10
     }
    ],
@@ -41278,8 +41827,8 @@
    "agentForbidden": false
   },
   {
-   "id": "dee251f5ea",
-   "key": "insta:DhB8q7XBayW",
+   "id": "e20c8f67fc",
+   "key": "url:instagram.com/accounts/login/?is_from_rle=&next=https%3A%2F%2Fwww.instagram.com%2Fp%2FDhB8q7XBayW%2F",
    "title": "톡소다 NEW 플레이버 정답 맞히기",
    "host": "굿데이부산",
    "category": "quiz",
@@ -41311,7 +41860,7 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhB8q7XBayW/",
+   "entryUrl": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fp%2FDhB8q7XBayW%2F&is_from_rle",
    "entryLabel": "바로 응모",
    "sources": [
     "ssalmeok",
@@ -46890,10 +47439,12 @@
    "entryLabel": "바로 응모",
    "sources": [
     "eventskr",
+    "eungcheon",
     "myevent"
    ],
    "sourceNames": [
     "이벤트코리아",
+    "응모천국",
     "마이이벤트"
    ],
    "sourceUrl": "https://events.kr/event.php?id=357",
@@ -48373,6 +48924,56 @@
    "agentForbidden": false
   },
   {
+   "id": "3763c21557",
+   "key": "insta:DhElTs8nc6a",
+   "title": "[비비고] 눈 만두 스노우볼 메이커 댓글",
+   "host": "비비고",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "비비고 눈 만두 스노우볼 메이커 2EA & 왕교자 1.05kg 1EA · 25명",
+   "prizes": [
+    {
+     "name": "비비고 눈 만두 스노우볼 메이커 2EA & 왕교자 1.05kg 1EA · 25명",
+     "winners": 25
+    }
+   ],
+   "winners": 25,
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhElTs8nc6a/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DhElTs8nc6a/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "4f27a307d7",
    "key": "nblog:nosmokeguide9030/224508801699",
    "title": "금연길라잡이 2026년 연말 결산! BEST 콘텐츠 투표",
@@ -49019,6 +49620,54 @@
    "agentForbidden": false
   },
   {
+   "id": "e0093999fd",
+   "key": "insta:DhE59svzRhY",
+   "title": "한국세라믹기술원 인스타그램 만족도 조사",
+   "host": "한국세라믹기술원",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "투썸플레이스 떠먹는 티라미수 + 아메리카노 R · 20명",
+   "prizes": [
+    {
+     "name": "투썸플레이스 떠먹는 티라미수 + 아메리카노 R · 20명",
+     "winners": 20
+    }
+   ],
+   "winners": 20,
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhE59svzRhY/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "응모천국"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/한국세라믹기술원-인스타그램-만족도-조사-3aa70a.html",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "e8d5037dbf",
    "key": "naverform:IZ8cP0959uD",
    "title": "국가유산돌봄 SNS 만족도 조사 이벤트",
@@ -49511,6 +50160,56 @@
     "줍줍판"
    ],
    "sourceUrl": "https://today-joopjoop-bsi.pages.dev/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "2092ad04ed",
+   "key": "url:youtube.com/watch?v=7PZ6L3X1myY",
+   "title": "[민베리 Minberry] 겨울만 되면 베이스 뜨는 분들… 이 쿠션 써보세요❄️ 촉촉한데 피부 표현까지 예쁜 겨울 쿠션 추천 (+하퍼스바자 코스메틱 구독자 이벤트)",
+   "host": "민베리 Minberry",
+   "category": "event",
+   "categoryLabel": "참여",
+   "prize": "하퍼스바자 더 블랙 래디언스 쿠션 본품 1개 (총 10명)",
+   "prizes": [
+    {
+     "name": "하퍼스바자 더 블랙 래디언스 쿠션 본품 1개 (총 10명)",
+     "winners": 10
+    }
+   ],
+   "winners": 10,
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=7PZ6L3X1myY",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "moadeuk",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "모아득",
+    "응모천국"
+   ],
+   "sourceUrl": "https://moadeuk.com/giveaways/auto-yuvent-d437aa8f42413de8",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -50758,16 +51457,68 @@
    "entryLabel": "바로 응모",
    "sources": [
     "hanpun",
-    "eventhouse"
+    "eventhouse",
+    "eungcheon"
    ],
    "sourceNames": [
     "한푼줍줍",
-    "이벤트하우스"
+    "이벤트하우스",
+    "응모천국"
    ],
    "sourceUrl": "https://www.instagram.com/p/DhEk5gPmR3Q/",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "2026-12-28",
+   "agentForbidden": false
+  },
+  {
+   "id": "8090e0e856",
+   "key": "insta:DhFXtC-lbjN",
+   "title": "[아누아] 글로우 밤 추구미 댓글",
+   "host": "아누아",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "글로우 밤 스페셜 키트 · 5명",
+   "prizes": [
+    {
+     "name": "글로우 밤 스페셜 키트 · 5명",
+     "winners": 5
+    }
+   ],
+   "winners": 5,
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhFXtC-lbjN/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DhFXtC-lbjN/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
    "agentForbidden": false
   },
   {
@@ -52179,92 +52930,6 @@
    "agentForbidden": false
   },
   {
-   "id": "3763c21557",
-   "key": "insta:DhElTs8nc6a",
-   "title": "[비비고] 눈 만두 스노우볼 메이커 댓글",
-   "host": "비비고",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-22",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhElTs8nc6a/",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/DhElTs8nc6a/",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "8090e0e856",
-   "key": "insta:DhFXtC-lbjN",
-   "title": "[아누아] 글로우 밤 추구미 댓글",
-   "host": "아누아",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-22",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhFXtC-lbjN/",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/DhFXtC-lbjN/",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "a06c556a7f",
    "key": "url:youtube.com/watch?v=ExZJKQ9wTqg",
    "title": "[크레용팜 Creyongfarm] [구독자 이벤트] 렌즈 곰팡이·겨울 결로 막는 카메라 제습함 | 듀프리 DEWFREE 108L",
@@ -52809,49 +53474,6 @@
     "줍줍판"
    ],
    "sourceUrl": "https://today-joopjoop-bsi.pages.dev/",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "2092ad04ed",
-   "key": "url:youtube.com/watch?v=7PZ6L3X1myY",
-   "title": "민베리 Minberry 하퍼스바자 더 블랙 래디언스 쿠션 구독자 이벤트 (~12/22)",
-   "host": "민베리 Minberry",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-22",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "youtube",
-   "platformLabel": "유튜브",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.youtube.com/watch?v=7PZ6L3X1myY",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "eungcheon"
-   ],
-   "sourceNames": [
-    "응모천국"
-   ],
-   "sourceUrl": "https://eungcheon.com/event/민베리-Minberry-하퍼스바자-더-블랙-래디언스-쿠션-구독자-이벤트-60a5a3.html",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -53634,7 +54256,7 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://kakaobankcontent.com/services/campaigns/2612-ai?pid=share&af_xp=custom&af_dp=kakaobank%3A%2F%2Fbenefit%3Ftype%3Ddetail%26bnf_id%3D460&shortlink=zgc9s774&source_caller=ui&onelink_id=0qMi&c=2612-ai",
+   "entryUrl": "https://kakaobankcontent.com/services/campaigns/2612-ai?af_xp=custom&af_dp=kakaobank%3A%2F%2Fbenefit%3Ftype%3Ddetail%26bnf_id%3D460&shortlink=zgc9s774&source_caller=ui&onelink_id=0qMi&c=2612-ai&pid=share",
    "entryLabel": "바로 응모",
    "sources": [
     "eungcheon"
@@ -54268,8 +54890,8 @@
    "agentForbidden": false
   },
   {
-   "id": "faa1b86f41",
-   "key": "url:kbland.kr/?abx_tid=1797603226599%3Af85d9d2c-5067-41fd-84dc-97dcd3d5d49c",
+   "id": "24db578d6a",
+   "key": "url:kbland.kr/?abx_tid=1797628470552%3Ae8375226-cd02-4d53-8cb7-b1f34b5bae35",
    "title": "KB 부동산 행운 룰렛",
    "host": "KB",
    "category": "other",
@@ -54301,7 +54923,7 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://www.kbland.kr/?abx_tid=1797603226599%3Af85d9d2c-5067-41fd-84dc-97dcd3d5d49c",
+   "entryUrl": "https://www.kbland.kr/?abx_tid=1797628470552%3Ae8375226-cd02-4d53-8cb7-b1f34b5bae35",
    "entryLabel": "바로 응모",
    "sources": [
     "eungcheon"
@@ -54771,6 +55393,54 @@
    ],
    "sourceUrl": "https://freeticket.co.kr/deal/%ED%95%9C%EA%B5%AD%EC%9E%90%EC%82%B0%EA%B4%80%EB%A6%AC%EA%B3%B5%EC%82%AC%EC%BA%A0%EC%BD%94-%ED%88%AC%EC%8D%B8%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4-%EC%BF%A0%ED%8F%B0-%EB%93%B1-%EA%B2%BD%ED%92%88-202612/",
    "estMinutes": 5,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "87006f4715",
+   "key": "insta:DhFHhHlRyYO",
+   "title": "양산시 양산도시철도 개통일 맞히기",
+   "host": "양산시",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "10,000원 상당 모바일 기프티콘 (편의점 상품권) · 200명",
+   "prizes": [
+    {
+     "name": "10,000원 상당 모바일 기프티콘 (편의점 상품권) · 200명",
+     "winners": 200
+    }
+   ],
+   "winners": 200,
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "경남",
+   "subregion": "양산",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhFHhHlRyYO/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "응모천국"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/양산시-양산도시철도-개통일-맞히기-bac6cd.html",
+   "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
    "agentForbidden": false
@@ -55951,11 +56621,13 @@
    "entryLabel": "바로 응모",
    "sources": [
     "hanpun",
-    "moadeuk"
+    "moadeuk",
+    "eungcheon"
    ],
    "sourceNames": [
     "한푼줍줍",
-    "모아득"
+    "모아득",
+    "응모천국"
    ],
    "sourceUrl": "https://www.instagram.com/p/DhFTQVbOKyA/",
    "estMinutes": null,
@@ -56497,7 +57169,7 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=4f1e55a8c4804967b5ebf30e62c13374",
+   "entryUrl": "https://www.modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=4f1e55a8c4804967b5ebf30e62c13374",
    "entryLabel": "바로 응모",
    "sources": [
     "ddalkak",
@@ -56945,7 +57617,7 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&qustnr_id=7e6e5f4ba9cb4086ad825df613f56379",
+   "entryUrl": "https://www.modu.go.kr/fron/jdgmn/jdgmnView.do?menu_id=393&qustnr_id=7e6e5f4ba9cb4086ad825df613f56379",
    "entryLabel": "바로 응모",
    "sources": [
     "ddalkak",
@@ -58004,6 +58676,54 @@
    "agentForbidden": false
   },
   {
+   "id": "aa5c819c65",
+   "key": "insta:DhFVYX6xdKu",
+   "title": "빙그레 붕어싸만코 바다대탐험 이용권 댓글",
+   "host": "빙그레",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "씨라이프 무료이용권 코엑스 2인권 10개, 부산 10개 · 20명",
+   "prizes": [
+    {
+     "name": "씨라이프 무료이용권 코엑스 2인권 10개, 부산 10개 · 20명",
+     "winners": 20
+    }
+   ],
+   "winners": 20,
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhFVYX6xdKu/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "응모천국"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/빙그레-붕어싸만코-바다대탐험-이용권-댓글-3ffe83.html",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "70db5e9e91",
    "key": "insta:Dg8tcPnvNDu",
    "title": "새해 버킷리스트 댓글 남기고 BBQ치킨 받자 이벤트",
@@ -58758,6 +59478,56 @@
    "agentForbidden": false
   },
   {
+   "id": "06e621364a",
+   "key": "nblog:koasv6/224521887850",
+   "title": "[KOAS] Merry KOAS-MAS 크리스마스 인증",
+   "host": "Koas",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "KOAS 에테르 의자 · KOAS 2027 다이어리 · 12명",
+   "prizes": [
+    {
+     "name": "KOAS 에테르 의자 · KOAS 2027 다이어리 · 12명",
+     "winners": 12
+    }
+   ],
+   "winners": 12,
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "naver_blog",
+   "platformLabel": "네이버블로그",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://blog.naver.com/koasv6/224521887850",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://blog.naver.com/koasv6/224521887850",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "6965a504fc",
    "key": "insta:DhCh5SlzYaQ",
    "title": "미에로화이바 연말 파티 음료 지원 이벤트 (~12/23)",
@@ -59286,6 +60056,56 @@
     "디너의여왕"
    ],
    "sourceUrl": "https://dinnerqueen.net/taste/1697049",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "a18ff8d6d1",
+   "key": "insta:DhFVCXWSbYw",
+   "title": "[제주시] 2026 제라진&햄실텐데 연말결산 유튜브 댓글",
+   "host": "제주시",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "배달의민족 1만원권 상품권 · 10명",
+   "prizes": [
+    {
+     "name": "배달의민족 1만원권 상품권 · 10명",
+     "winners": 10
+    }
+   ],
+   "winners": 10,
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "제주",
+   "subregion": "제주",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhFVCXWSbYw/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DhFVCXWSbYw/",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -60547,11 +61367,13 @@
    "entryLabel": "바로 응모",
    "sources": [
     "hanpun",
-    "eventro"
+    "eventro",
+    "eungcheon"
    ],
    "sourceNames": [
     "한푼줍줍",
-    "이벤트로"
+    "이벤트로",
+    "응모천국"
    ],
    "sourceUrl": "https://www.instagram.com/p/DhFRm_jpGgP/",
    "estMinutes": null,
@@ -60606,6 +61428,56 @@
     "줍줍판"
    ],
    "sourceUrl": "https://moadeuk.com/giveaways/auto-yuvent-cae281669828b351",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "8e9d3c2fe0",
+   "key": "insta:DhFJ_iTsw_s",
+   "title": "[해태제과] 로슈 메리 크로슈마스 댓글",
+   "host": "해태제과",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "로슈 저당 미니 웨하스 2개 · 5명",
+   "prizes": [
+    {
+     "name": "로슈 저당 미니 웨하스 2개 · 5명",
+     "winners": 5
+    }
+   ],
+   "winners": 5,
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhFJ_iTsw_s/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DhFJ_iTsw_s/",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -61528,6 +62400,56 @@
     "응모천국"
    ],
    "sourceUrl": "https://moadeuk.com/giveaways/auto-thinkgood-cb9091add2724f76",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "62881177c5",
+   "key": "insta:DhFcEI1FMwk",
+   "title": "[먼데이사우나] 2027 사우나 신년회 초대",
+   "host": "먼데이사우나",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "사우나 신년회 초대 · 4명",
+   "prizes": [
+    {
+     "name": "사우나 신년회 초대 · 4명",
+     "winners": 4
+    }
+   ],
+   "winners": 4,
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhFcEI1FMwk/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DhFcEI1FMwk/",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -62885,6 +63807,49 @@
    "agentForbidden": false
   },
   {
+   "id": "40a9758236",
+   "key": "url:youtube.com/watch?v=GXLFTk3Iiw8",
+   "title": "KITECH 이벤트 부산 깡깡이마을을 지나 첨단기술을 마주한 곳 (~12/23)",
+   "host": "KITECH",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "경품 공지 참고",
+   "prizes": [],
+   "winners": null,
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=GXLFTk3Iiw8",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "응모천국"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/KITECH-이벤트-부산-깡깡이마을을-지나-첨단기술을-마주한-곳-12-2-4c83ad.html",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "0735e2cd92",
    "key": "url:youtube.com/watch?v=3R-VLg4dpqI",
    "title": "[AND-TCG] (카드/박스나눔이벤트)EP.43 이토준지 콜렉트카드 1박스 깠더니...?",
@@ -62927,92 +63892,6 @@
     "모아득"
    ],
    "sourceUrl": "https://moadeuk.com/giveaways/auto-yuvent-de69e257974bc2a2",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "06e621364a",
-   "key": "nblog:koasv6/224521887850",
-   "title": "[KOAS] Merry KOAS-MAS 크리스마스 인증",
-   "host": "Koas",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-23",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "naver_blog",
-   "platformLabel": "네이버블로그",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://blog.naver.com/koasv6/224521887850",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://blog.naver.com/koasv6/224521887850",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "62881177c5",
-   "key": "insta:DhFcEI1FMwk",
-   "title": "[먼데이사우나] 2027 사우나 신년회 초대",
-   "host": "먼데이사우나",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-23",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhFcEI1FMwk/",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/DhFcEI1FMwk/",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -63069,49 +63948,6 @@
    "agentForbidden": false
   },
   {
-   "id": "a18ff8d6d1",
-   "key": "insta:DhFVCXWSbYw",
-   "title": "[제주시] 2026 제라진&햄실텐데 연말결산 유튜브 댓글",
-   "host": "제주시",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-23",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "제주",
-   "subregion": "제주",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhFVCXWSbYw/",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/DhFVCXWSbYw/",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "cda7cde499",
    "key": "url:youtube.com/watch?v=5V4CGTIDxYw",
    "title": "[추성웅] 어벤져스 둠스데이 코스비 플러시 인형 언박싱 + 무료나눔! #어벤져스 #둠스데이 #닥터둠 #토르 #마블 #코스비 #무료나눔 #shorts #doomsday",
@@ -63154,49 +63990,6 @@
     "모아득"
    ],
    "sourceUrl": "https://moadeuk.com/giveaways/auto-yuvent-0b6cc5453dffb167",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "8e9d3c2fe0",
-   "key": "insta:DhFJ_iTsw_s",
-   "title": "[해태제과] 로슈 메리 크로슈마스 댓글",
-   "host": "해태제과",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-23",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhFJ_iTsw_s/",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/DhFJ_iTsw_s/",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -63376,6 +64169,49 @@
     "줍줍판"
    ],
    "sourceUrl": "https://today-joopjoop-bsi.pages.dev/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "72006adb50",
+   "key": "insta:DhFZaR-GIs7",
+   "title": "단미 연말 팔로우 이벤트 - 라인프렌즈 미니니 손난로 (~12/23)",
+   "host": "단미",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "경품 공지 참고",
+   "prizes": [],
+   "winners": null,
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhFZaR-GIs7/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "응모천국"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/단미-연말-팔로우-이벤트-라인프렌즈-미니니-손난로-12-23-dee09a.html",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -64067,6 +64903,49 @@
     "응모천국"
    ],
    "sourceUrl": "https://eungcheon.com/event/식생활교실-FLTI-진단-테스트-인증-이벤트-12-23-be7c8e.html",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "845d8c6b19",
+   "key": "url:youtube.com/watch?v=WQmlDOa2__E",
+   "title": "신년 운세 봐드립니다. 2026 치모기 구독자 이벤트 (~12/23)",
+   "host": "치모기 Chimogi",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "경품 공지 참고",
+   "prizes": [],
+   "winners": null,
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=WQmlDOa2__E",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "응모천국"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/신년-운세-봐드립니다-2026-치모기-구독자-이벤트-12-23-b5ed59.html",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -66286,6 +67165,54 @@
    "agentForbidden": false
   },
   {
+   "id": "b125d4355a",
+   "key": "url:youtube.com/watch?v=zave2O6Ruuk",
+   "title": "파인뷰 네이버 검색 인증 크리스마스",
+   "host": "파인뷰",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "메가커피 아메리카노 · 50명",
+   "prizes": [
+    {
+     "name": "메가커피 아메리카노 · 50명",
+     "winners": 50
+    }
+   ],
+   "winners": 50,
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=zave2O6Ruuk",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "응모천국"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/파인뷰-네이버-검색-인증-크리스마스-d652ae.html",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "6584e0de06",
    "key": "insta:DhB1z8-BlsW",
    "title": "하비코 챌린지 휘핑크림 퀴즈 이벤트",
@@ -66737,7 +67664,7 @@
    "id": "6995b7c9fe",
    "key": "nblog:bucheon-city/224521764961",
    "title": "부천시와 단골하고 선물 받아가세요! 부천시청 당근 채널 단골 맺기",
-   "host": "",
+   "host": "부천시",
    "category": "other",
    "categoryLabel": "기타",
    "prize": "파리바게뜨 교환권 15,000원 · 30명",
@@ -66763,8 +67690,8 @@
     "purchase": false
    },
    "eligibility": "",
-   "region": "",
-   "subregion": "",
+   "region": "경기",
+   "subregion": "부천",
    "trialType": "",
    "tags": [],
    "entryUrl": "https://blog.naver.com/bucheon-city/224521764961",
@@ -66927,6 +67854,56 @@
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "2027-01-01",
+   "agentForbidden": false
+  },
+  {
+   "id": "943a865011",
+   "key": "url:youtube.com/watch?v=KAqtWgYvzTo",
+   "title": "[리베르 X 김켄지] 유튜브 구독자 이벤트 2차",
+   "host": "김켄지",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "퍼퓸 핸드크림 클라우드 사이 50ML 본품 · 25명",
+   "prizes": [
+    {
+     "name": "퍼퓸 핸드크림 클라우드 사이 50ML 본품 · 25명",
+     "winners": 25
+    }
+   ],
+   "winners": 25,
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=KAqtWgYvzTo",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.youtube.com/watch?v=KAqtWgYvzTo",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
    "agentForbidden": false
   },
   {
@@ -67174,6 +68151,156 @@
     "응모천국"
    ],
    "sourceUrl": "https://eungcheon.com/event/2026-조아용TV-유튜브-만족도-조사-이벤트-dafa0a.html",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "58db873811",
+   "key": "insta:DhFfSrNQYyC",
+   "title": "[경기도미래세대재단] 유튜브 구독 커피쿠폰",
+   "host": "경기도미래세대재단",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "투썸플레이스 모바일 쿠폰 5,000원 · 20명",
+   "prizes": [
+    {
+     "name": "투썸플레이스 모바일 쿠폰 5,000원 · 20명",
+     "winners": 20
+    }
+   ],
+   "winners": 20,
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhFfSrNQYyC/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DhFfSrNQYyC/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "3be5b6d890",
+   "key": "url:youtube.com/watch?v=Oj02jEs6In4",
+   "title": "[넥센타이어] 이상적 토크 3화 댓글",
+   "host": "넥센타이어",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "배달의민족 모바일 상품권 1만 원 권 · 20명",
+   "prizes": [
+    {
+     "name": "배달의민족 모바일 상품권 1만 원 권 · 20명",
+     "winners": 20
+    }
+   ],
+   "winners": 20,
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=Oj02jEs6In4",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.youtube.com/watch?v=Oj02jEs6In4",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "f5bcf0ada7",
+   "key": "insta:DhFXkkrysIY",
+   "title": "대구보건대학교 글로컬대학 초성퀴즈 EVENT",
+   "host": "대구보건대학교 글로컬대학",
+   "category": "quiz",
+   "categoryLabel": "퀴즈",
+   "prize": "메가커피 HOT 아메리카노 · 20명",
+   "prizes": [
+    {
+     "name": "메가커피 HOT 아메리카노 · 20명",
+     "winners": 20
+    }
+   ],
+   "winners": 20,
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": true,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhFXkkrysIY/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DhFXkkrysIY/",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -67918,6 +69045,56 @@
    "agentForbidden": false
   },
   {
+   "id": "3e48d797be",
+   "key": "insta:DhCamkrgUOT",
+   "title": "[미성패밀리] 비틀리스 코인 초콜릿 댓글",
+   "host": "미성패밀리",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "1인 비틀리스 그물망 청키 코인 모양 초콜릿 50g x 10개 · 10명",
+   "prizes": [
+    {
+     "name": "1인 비틀리스 그물망 청키 코인 모양 초콜릿 50g x 10개 · 10명",
+     "winners": 10
+    }
+   ],
+   "winners": 10,
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhCamkrgUOT/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DhCamkrgUOT/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "cf917546f5",
    "key": "url:youtube.com/watch?v=TaX6QYOFZi0",
    "title": "[서울대학교병원 강남센터] [🎁감상평이벤트] 당뇨 있다면 ‘잘 보인다’는 말이 가장 위험합니다 | 아이콘택트 | 최혁진 교수님",
@@ -68005,13 +69182,65 @@
    "entryLabel": "바로 응모",
    "sources": [
     "hanpun",
-    "moadeuk"
+    "moadeuk",
+    "eungcheon"
    ],
    "sourceNames": [
     "한푼줍줍",
-    "모아득"
+    "모아득",
+    "응모천국"
    ],
    "sourceUrl": "https://www.youtube.com/watch?v=DnRGAQ8N1b4",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "750c53a3a9",
+   "key": "insta:DhFiu1Ek6u1",
+   "title": "[현대농산] 크리스마스 선물 고르기 댓글",
+   "host": "현대농산",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "신세계상품권 5,000원 · 10명",
+   "prizes": [
+    {
+     "name": "신세계상품권 5,000원 · 10명",
+     "winners": 10
+    }
+   ],
+   "winners": 10,
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhFiu1Ek6u1/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DhFiu1Ek6u1/",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -68354,6 +69583,54 @@
     "응모천국"
    ],
    "sourceUrl": "https://eungcheon.com/event/오아이비-런칭-이벤트-cb6d7b.html",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "34b4291ae9",
+   "key": "insta:DhE7SDSoyov",
+   "title": "유니클로 HOLIDAY GIFT WEEK 소식 전하기 댓글 이벤트",
+   "host": "유니클로",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "유니클로 모바일 상품권 3만원권 · 10명",
+   "prizes": [
+    {
+     "name": "유니클로 모바일 상품권 3만원권 · 10명",
+     "winners": 10
+    }
+   ],
+   "winners": 10,
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhE7SDSoyov/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "응모천국"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/유니클로-HOLIDAY-GIFT-WEEK-소식-전하기-댓글-이벤트-d17d99.html",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -68796,6 +70073,56 @@
    "agentForbidden": false
   },
   {
+   "id": "f50d22319b",
+   "key": "insta:DhEvNmNGt9A",
+   "title": "[신라면세점] 리에티 선글라스 겨울 코디 댓글",
+   "host": "신라면세점",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "리에티 LUNO C1 선글라스 · 5명",
+   "prizes": [
+    {
+     "name": "리에티 LUNO C1 선글라스 · 5명",
+     "winners": 5
+    }
+   ],
+   "winners": 5,
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhEvNmNGt9A/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DhEvNmNGt9A/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "f24c468b37",
    "key": "url:youtube.com/watch?v=1qZL2T3oRIU",
    "title": "[이마트24 | emart24] [#댓글이벤트] 왕비가 되기 직전 동생이 끼어들었다. | 🐟붕어빵데렐라 EP.2",
@@ -69030,6 +70357,54 @@
     "응모천국"
    ],
    "sourceUrl": "https://eungcheon.com/event/미즈노골프-코리아-JPX-ONE-드라이버-출시-이벤트-159afc.html",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "3b09fa05bc",
+   "key": "insta:DhFRkwNDAft",
+   "title": "반찬단지 출시 기념 댓글",
+   "host": "반찬단지",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "반찬단지 유자단무지 · 5명",
+   "prizes": [
+    {
+     "name": "반찬단지 유자단무지 · 5명",
+     "winners": 5
+    }
+   ],
+   "winners": 5,
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhFRkwNDAft/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "응모천국"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/반찬단지-출시-기념-댓글-ab8e2c.html",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -70083,7 +71458,7 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=854601c012e8427f9d1e6d4e170ff166",
+   "entryUrl": "https://www.modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=854601c012e8427f9d1e6d4e170ff166",
    "entryLabel": "바로 응모",
    "sources": [
     "ssalmeok",
@@ -70143,49 +71518,6 @@
    "agentForbidden": false
   },
   {
-   "id": "22431af4a8",
-   "key": "url:youtube.com/watch?v=i0zsLBZMagc",
-   "title": "LOVELY핫핑 [이벤트있음!!] 통통녀 연말룩 고민고민 하지마(세요)ㅣ원피스ㅣ투피스ㅣ셋업ㅣ빅사이즈ㅣ통통녀코디 (~12/24)",
-   "host": "LOVELY핫핑",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-24",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "youtube",
-   "platformLabel": "유튜브",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.youtube.com/watch?v=i0zsLBZMagc",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "eungcheon"
-   ],
-   "sourceNames": [
-    "응모천국"
-   ],
-   "sourceUrl": "https://eungcheon.com/event/LOVELY핫핑-통통녀-연말룩-고민고민-하지마-세요-ㅣ원피스ㅣ투피스ㅣ셋업-7c5e63.html",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "b690a150a2",
    "key": "url:youtube.com/watch?v=NaSJTUhiUpk",
    "title": "[LLumar 루마 썬팅 공식 계정] 12월 매.일.매.일 역대급 경품이 쏟아지는 이벤트!",
@@ -70234,57 +71566,19 @@
    "agentForbidden": false
   },
   {
-   "id": "58db873811",
-   "key": "insta:DhFfSrNQYyC",
-   "title": "[경기도미래세대재단] 유튜브 구독 커피쿠폰",
-   "host": "경기도미래세대재단",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-24",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhFfSrNQYyC/",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
+   "id": "22431af4a8",
+   "key": "url:youtube.com/watch?v=i0zsLBZMagc",
+   "title": "[LOVELY핫핑] [🎁이벤트있음!!] 통통녀 연말룩 고민고민 하지마(세요)🎄ㅣ원피스ㅣ투피스ㅣ셋업ㅣ빅사이즈ㅣ통통녀코디 ❄️",
+   "host": "LOVELY핫핑",
+   "category": "event",
+   "categoryLabel": "참여",
+   "prize": "쿠팡이츠 1만원 쿠폰",
+   "prizes": [
+    {
+     "name": "쿠팡이츠 1만원 쿠폰",
+     "winners": null
+    }
    ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/DhFfSrNQYyC/",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "3be5b6d890",
-   "key": "url:youtube.com/watch?v=Oj02jEs6In4",
-   "title": "[넥센타이어] 이상적 토크 3화 댓글",
-   "host": "넥센타이어",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
    "winners": null,
    "deadline": "2026-12-24",
    "deadlineTime": "",
@@ -70305,15 +71599,17 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://www.youtube.com/watch?v=Oj02jEs6In4",
+   "entryUrl": "https://www.youtube.com/watch?v=i0zsLBZMagc",
    "entryLabel": "바로 응모",
    "sources": [
-    "hanpun"
+    "moadeuk",
+    "eungcheon"
    ],
    "sourceNames": [
-    "한푼줍줍"
+    "모아득",
+    "응모천국"
    ],
-   "sourceUrl": "https://www.youtube.com/watch?v=Oj02jEs6In4",
+   "sourceUrl": "https://moadeuk.com/giveaways/auto-yuvent-341a988050cc527f",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -70324,10 +71620,15 @@
    "key": "insta:DhFfRPZjHYc",
    "title": "[롯데엔터테인먼트] 정가네 혈육 저장명 공모",
    "host": "롯데엔터테인먼트",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "경품 공지 참고",
-   "prizes": [],
+   "category": "contest",
+   "categoryLabel": "공모전",
+   "prize": "전용 예매권",
+   "prizes": [
+    {
+     "name": "전용 예매권",
+     "winners": null
+    }
+   ],
    "winners": null,
    "deadline": "2026-12-24",
    "deadlineTime": "",
@@ -70351,98 +71652,14 @@
    "entryUrl": "https://www.instagram.com/p/DhFfRPZjHYc/",
    "entryLabel": "바로 응모",
    "sources": [
-    "hanpun"
+    "hanpun",
+    "eungcheon"
    ],
    "sourceNames": [
-    "한푼줍줍"
+    "한푼줍줍",
+    "응모천국"
    ],
    "sourceUrl": "https://www.instagram.com/p/DhFfRPZjHYc/",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "943a865011",
-   "key": "url:youtube.com/watch?v=KAqtWgYvzTo",
-   "title": "[리베르 X 김켄지] 유튜브 구독자 이벤트 2차",
-   "host": "김켄지",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-24",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "youtube",
-   "platformLabel": "유튜브",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.youtube.com/watch?v=KAqtWgYvzTo",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.youtube.com/watch?v=KAqtWgYvzTo",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "3e48d797be",
-   "key": "insta:DhCamkrgUOT",
-   "title": "[미성패밀리] 비틀리스 코인 초콜릿 댓글",
-   "host": "미성패밀리",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-24",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhCamkrgUOT/",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/DhCamkrgUOT/",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -70497,49 +71714,6 @@
    "agentForbidden": false
   },
   {
-   "id": "f50d22319b",
-   "key": "insta:DhEvNmNGt9A",
-   "title": "[신라면세점] 리에티 선글라스 겨울 코디 댓글",
-   "host": "신라면세점",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-24",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhEvNmNGt9A/",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/DhEvNmNGt9A/",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "3c2d88397c",
    "key": "url:youtube.com/watch?v=DuUlGP_ZoXA",
    "title": "[키덕일상] 🎁 [인스타 이벤트 예고] VARO 키보드 1대 쏩니다! 크리스마스 선물🎄",
@@ -70582,49 +71756,6 @@
     "모아득"
    ],
    "sourceUrl": "https://moadeuk.com/giveaways/auto-yuvent-f2fe027dbe6772ba",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "750c53a3a9",
-   "key": "insta:DhFiu1Ek6u1",
-   "title": "[현대농산] 크리스마스 선물 고르기 댓글",
-   "host": "현대농산",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-24",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhFiu1Ek6u1/",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/DhFiu1Ek6u1/",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -70717,12 +71848,12 @@
    "agentForbidden": false
   },
   {
-   "id": "f5bcf0ada7",
-   "key": "insta:DhFXkkrysIY",
-   "title": "대구보건대학교 글로컬대학 초성퀴즈 EVENT",
-   "host": "대구보건대학교 글로컬대학",
-   "category": "quiz",
-   "categoryLabel": "퀴즈",
+   "id": "932524b498",
+   "key": "url:youtube.com/watch?v=vj2mgwRXjG4",
+   "title": "네이버페이 2만원 400명 추첨? 국가무형유산 설문 이벤트 참여법 | 12/24까지 (~12/24)",
+   "host": "2만원",
+   "category": "survey",
+   "categoryLabel": "설문",
    "prize": "경품 공지 참고",
    "prizes": [],
    "winners": null,
@@ -70730,8 +71861,8 @@
    "deadlineTime": "",
    "condition": "sns",
    "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
    "requires": {
     "login": false,
     "sns": true,
@@ -70745,15 +71876,15 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhFXkkrysIY/",
+   "entryUrl": "https://www.youtube.com/watch?v=vj2mgwRXjG4",
    "entryLabel": "바로 응모",
    "sources": [
-    "hanpun"
+    "eungcheon"
    ],
    "sourceNames": [
-    "한푼줍줍"
+    "응모천국"
    ],
-   "sourceUrl": "https://www.instagram.com/p/DhFXkkrysIY/",
+   "sourceUrl": "https://eungcheon.com/event/네이버페이-2만원-400명-추첨-국가무형유산-설문-이벤트-참여법-12-2-10c207.html",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -72296,6 +73427,56 @@
    "agentForbidden": false
   },
   {
+   "id": "89a62d67e0",
+   "key": "insta:DhFDzeEwrIz",
+   "title": "[롯데웰푸드] 12월 푸드찬스 치즈스틱 댓글",
+   "host": "롯데웰푸드",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "쉐푸드 모짜렐라 치즈스틱 · 50명",
+   "prizes": [
+    {
+     "name": "쉐푸드 모짜렐라 치즈스틱 · 50명",
+     "winners": 50
+    }
+   ],
+   "winners": 50,
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhFDzeEwrIz/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DhFDzeEwrIz/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "16dcd01753",
    "key": "naverform:LUqqecMQIi5",
    "title": "내 손으로 뽑는 진안군 10대 뉴스 설문조사 이벤트",
@@ -73110,10 +74291,12 @@
    "entryUrl": "https://www.instagram.com/p/DhFRjRchTq2/",
    "entryLabel": "바로 응모",
    "sources": [
-    "eventro"
+    "eventro",
+    "eungcheon"
    ],
    "sourceNames": [
-    "이벤트로"
+    "이벤트로",
+    "응모천국"
    ],
    "sourceUrl": "https://www.instagram.com/p/DhFRjRchTq2/",
    "estMinutes": null,
@@ -73463,6 +74646,58 @@
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "2026-12-29",
+   "agentForbidden": false
+  },
+  {
+   "id": "dad5d29462",
+   "key": "insta:DhFB3yoBKNh",
+   "title": "[맘뜨레] 연말 선물",
+   "host": "맘뜨레",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "맘뜨레 샴푸앤바스1개 + 휴대용 세정티슈1팩 세트 · 20명",
+   "prizes": [
+    {
+     "name": "맘뜨레 샴푸앤바스1개 + 휴대용 세정티슈1팩 세트 · 20명",
+     "winners": 20
+    }
+   ],
+   "winners": 20,
+   "deadline": "2026-12-25",
+   "deadlineTime": "00:00",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "공식 페이지에서 확인해 주세요",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhFB3yoBKNh/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "freeticket",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "프리티켓",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DhFB3yoBKNh/",
+   "estMinutes": 2,
+   "addedAt": null,
+   "announcedAt": "",
    "agentForbidden": false
   },
   {
@@ -74252,11 +75487,13 @@
    "sources": [
     "ddalkak",
     "hanpun",
+    "eungcheon",
     "joopjoop"
    ],
    "sourceNames": [
     "딸깍",
     "한푼줍줍",
+    "응모천국",
     "줍줍판"
    ],
    "sourceUrl": "https://ddalkak.work/events/kict-next-level-s2-ep5-quiz-2612",
@@ -74410,6 +75647,106 @@
     "모아득"
    ],
    "sourceUrl": "https://moadeuk.com/giveaways/auto-yuvent-5867e93c3006e329",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "b0988fc7f9",
+   "key": "insta:DhFYdQqE9Ug",
+   "title": "[아크 레이더스] 크리스마스 마니또 댓글",
+   "host": "아크 레이더스",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "파리바게뜨 블라썸 러브 케이크 · 10명",
+   "prizes": [
+    {
+     "name": "파리바게뜨 블라썸 러브 케이크 · 10명",
+     "winners": 10
+    }
+   ],
+   "winners": 10,
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhFYdQqE9Ug/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DhFYdQqE9Ug/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "4b06a576ae",
+   "key": "insta:DhFfHQ0D4hT",
+   "title": "[하기스] 배냇머리 스타일 댓글",
+   "host": "하기스",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "하기스 네이처메이드 밤부 1pack · 10명",
+   "prizes": [
+    {
+     "name": "하기스 네이처메이드 밤부 1pack · 10명",
+     "winners": 10
+    }
+   ],
+   "winners": 10,
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhFfHQ0D4hT/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DhFfHQ0D4hT/",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -74698,6 +76035,54 @@
     "응모천국"
    ],
    "sourceUrl": "https://eungcheon.com/event/엠베스트SE-진주금산캠퍼스-12월-팔로우-이벤트-타이머-4-00초-캡처-e05e3d.html",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "47f4bc7deb",
+   "key": "url:youtube.com/watch?v=l-4E4A_fUXA",
+   "title": "월드비전 김혜자의 안부 제작 비하인드 댓글",
+   "host": "월드비전",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "밀리의 서재 1개월 구독권 · 10명",
+   "prizes": [
+    {
+     "name": "밀리의 서재 1개월 구독권 · 10명",
+     "winners": 10
+    }
+   ],
+   "winners": 10,
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=l-4E4A_fUXA",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "응모천국"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/월드비전-김혜자의-안부-제작-비하인드-댓글-ca6cb4.html",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -75962,56 +77347,6 @@
    "agentForbidden": false
   },
   {
-   "id": "dad5d29462",
-   "key": "insta:DhFB3yoBKNh",
-   "title": "[맘뜨레] 연말 선물",
-   "host": "맘뜨레",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "총 3명 추첨",
-   "prizes": [
-    {
-     "name": "총 3명 추첨",
-     "winners": 3
-    }
-   ],
-   "winners": 3,
-   "deadline": "2026-12-25",
-   "deadlineTime": "00:00",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "공식 페이지에서 확인해 주세요",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhFB3yoBKNh/",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun",
-    "freeticket"
-   ],
-   "sourceNames": [
-    "한푼줍줍",
-    "프리티켓"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/DhFB3yoBKNh/",
-   "estMinutes": 2,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "693dfbe5f7",
    "key": "insta:DhEhdkAn1V5",
    "title": "만다리나덕 출시 기념 퀴즈",
@@ -76740,49 +78075,6 @@
    "agentForbidden": false
   },
   {
-   "id": "bbe07a2f50",
-   "key": "insta:DhE199LGIRk",
-   "title": "MERRRY PATCHMAS 크리스마스 게임 이벤트 (~12/25)",
-   "host": "에르르 errr.",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-25",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhE199LGIRk/",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "eungcheon"
-   ],
-   "sourceNames": [
-    "응모천국"
-   ],
-   "sourceUrl": "https://eungcheon.com/event/MERRRY-PATCHMAS-크리스마스-게임-이벤트-12-25-1df3b5.html",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "e8339676be",
    "key": "url:thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113647",
    "title": "YCU 숏폼 공모전",
@@ -76877,51 +78169,6 @@
     "줍줍판"
    ],
    "sourceUrl": "https://today-joopjoop-bsi.pages.dev/",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "89a62d67e0",
-   "key": "insta:DhFDzeEwrIz",
-   "title": "[롯데웰푸드] 12월 푸드찬스 치즈스틱 댓글",
-   "host": "롯데웰푸드",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-25",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhFDzeEwrIz/",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun",
-    "eungcheon"
-   ],
-   "sourceNames": [
-    "한푼줍줍",
-    "응모천국"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/DhFDzeEwrIz/",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -77024,21 +78271,26 @@
    "agentForbidden": false
   },
   {
-   "id": "b0988fc7f9",
-   "key": "insta:DhFYdQqE9Ug",
-   "title": "[아크 레이더스] 크리스마스 마니또 댓글",
-   "host": "아크 레이더스",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
+   "id": "bd1cefb24b",
+   "key": "url:youtube.com/watch?v=B7g1zzhT4HI",
+   "title": "[추성웅] 어벤져스 둠스데이 영화 후기(노스포,스포) + 닥터둠 팝콘통 & ZDTOYS 피규어 무료나눔!",
+   "host": "추성웅",
+   "category": "event",
+   "categoryLabel": "참여",
+   "prize": "ZD TOYS 닥터둠 피규어, 닥터둠 팝콘통",
+   "prizes": [
+    {
+     "name": "ZD TOYS 닥터둠 피규어, 닥터둠 팝콘통",
+     "winners": null
+    }
+   ],
    "winners": null,
    "deadline": "2026-12-25",
    "deadlineTime": "",
    "condition": "sns",
    "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
    "requires": {
     "login": false,
     "sns": true,
@@ -77052,58 +78304,17 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhFYdQqE9Ug/",
+   "entryUrl": "https://www.youtube.com/watch?v=B7g1zzhT4HI",
    "entryLabel": "바로 응모",
    "sources": [
-    "hanpun"
+    "moadeuk",
+    "eungcheon"
    ],
    "sourceNames": [
-    "한푼줍줍"
+    "모아득",
+    "응모천국"
    ],
-   "sourceUrl": "https://www.instagram.com/p/DhFYdQqE9Ug/",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "4b06a576ae",
-   "key": "insta:DhFfHQ0D4hT",
-   "title": "[하기스] 배냇머리 스타일 댓글",
-   "host": "하기스",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-25",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhFfHQ0D4hT/",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/DhFfHQ0D4hT/",
+   "sourceUrl": "https://moadeuk.com/giveaways/auto-yuvent-617438d7b1596c38",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -77571,10 +78782,12 @@
    "entryLabel": "바로 응모",
    "sources": [
     "ddalkak",
+    "eungcheon",
     "joopjoop"
    ],
    "sourceNames": [
     "딸깍",
+    "응모천국",
     "줍줍판"
    ],
    "sourceUrl": "https://ddalkak.work/events/muan-christmas-letter-2612",
@@ -77858,6 +79071,54 @@
     "응모천국"
    ],
    "sourceUrl": "https://eungcheon.com/event/앤텔레콤-산타도-궁금한-나의-단골-브랜드는-댓글-이벤트-12-25-286da0.html",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "bbe07a2f50",
+   "key": "insta:DhE199LGIRk",
+   "title": "에르르 MERRRY PATCHMAS 크리스마스 게임 이벤트",
+   "host": "에르르",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "애플 에어팟5 · 스타벅스 아메리카노 기프티콘 · 하트 괄사&하트 거울 · 스팟패치(인원 미명시)",
+   "prizes": [
+    {
+     "name": "애플 에어팟5 · 스타벅스 아메리카노 기프티콘 · 하트 괄사&하트 거울 · 스팟패치(인원 미명시)",
+     "winners": null
+    }
+   ],
+   "winners": null,
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhE199LGIRk/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "응모천국"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/에르르-MERRRY-PATCHMAS-크리스마스-게임-이벤트-ab0ff7.html",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -78184,49 +79445,6 @@
     "줍줍판"
    ],
    "sourceUrl": "https://today-joopjoop-bsi.pages.dev/",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "bd1cefb24b",
-   "key": "url:youtube.com/watch?v=B7g1zzhT4HI",
-   "title": "추성웅 어벤져스 둠스데이 영화 후기(노스포, 스포) + 닥터둠 팝콘통 & ZDTOYS 피규어 무료나눔! (~12/25)",
-   "host": "추성웅",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-25",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "youtube",
-   "platformLabel": "유튜브",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.youtube.com/watch?v=B7g1zzhT4HI",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "eungcheon"
-   ],
-   "sourceNames": [
-    "응모천국"
-   ],
-   "sourceUrl": "https://eungcheon.com/event/추성웅-어벤져스-둠스데이-영화-후기-노스포-스포-닥터둠-팝콘통-ZDTOY-3602e8.html",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -82508,6 +83726,54 @@
    "agentForbidden": false
   },
   {
+   "id": "264c548412",
+   "key": "url:youtube.com/watch?v=__IvJbdA2AM",
+   "title": "[TekkenFactory] [🎁구독자 이벤트] 리리 기술 맞아요? 철권태그2 기술스왑 콤보",
+   "host": "TekkenFactory",
+   "category": "event",
+   "categoryLabel": "참여",
+   "prize": "배달의민족 모바일 상품권 2만원권 (3명)",
+   "prizes": [
+    {
+     "name": "배달의민족 모바일 상품권 2만원권 (3명)",
+     "winners": 3
+    }
+   ],
+   "winners": 3,
+   "deadline": "2026-12-26",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=__IvJbdA2AM",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "moadeuk"
+   ],
+   "sourceNames": [
+    "모아득"
+   ],
+   "sourceUrl": "https://moadeuk.com/giveaways/auto-yuvent-c5346ea2e4e478ec",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "12c467b40d",
    "key": "url:reviewnote.co.kr/campaigns/1602189",
    "title": "구수한 아메리카노맛! 테루파 리얼팥차",
@@ -82889,6 +84155,54 @@
    ],
    "sourceUrl": "https://today-joopjoop-bsi.pages.dev/",
    "estMinutes": 3,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "e0e41842e5",
+   "key": "url:youtube.com/watch?v=2wy76318TMA",
+   "title": "[뷰라tv] (🎁 댓글 이벤트) 땅콩형 얼굴·무너진 턱선 주목! 피부과 오마카세급 홈케어 트리폴라 스탑 브이엑스2 (12/19~26 단독 공구)",
+   "host": "뷰라tv",
+   "category": "event",
+   "categoryLabel": "참여",
+   "prize": "아이소이 선물 (2명)",
+   "prizes": [
+    {
+     "name": "아이소이 선물 (2명)",
+     "winners": 2
+    }
+   ],
+   "winners": 2,
+   "deadline": "2026-12-26",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=2wy76318TMA",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "moadeuk"
+   ],
+   "sourceNames": [
+    "모아득"
+   ],
+   "sourceUrl": "https://moadeuk.com/giveaways/auto-yuvent-763cf1afa64b7b0e",
+   "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
    "agentForbidden": false
@@ -88053,6 +89367,56 @@
    "agentForbidden": false
   },
   {
+   "id": "3125f1cf9f",
+   "key": "insta:DhFfRcloA7S",
+   "title": "[국립농업박물관] 곤충체험전 나비효과 리포스트",
+   "host": "국립농업박물관",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "네이버페이 포인트 쿠폰 1만원권 · 20명",
+   "prizes": [
+    {
+     "name": "네이버페이 포인트 쿠폰 1만원권 · 20명",
+     "winners": 20
+    }
+   ],
+   "winners": 20,
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhFfRcloA7S/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DhFfRcloA7S/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "32ee0d9514",
    "key": "url:youtube.com/watch?v=DYGghDyXUdA",
    "title": "[동원TV] ⚠️댓글 이벤트⚠️ 아무 일도 없으면 칭찬 받는 직업, 숨겨진 현장의 히어로｜세상의 필요에 답하는 사람들 EP.22",
@@ -88147,6 +89511,54 @@
     "디너의여왕"
    ],
    "sourceUrl": "https://dinnerqueen.net/taste/1695382",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "7e9431e77e",
+   "key": "url:youtube.com/watch?v=cYs4WVMFXq0",
+   "title": "[이지아이 언어치료] 말 늦은 아이, 집에서 이렇게 해주세요! 이지샘의 '우리아이 말트이기' 서평단 이벤트!",
+   "host": "이지아이 언어치료",
+   "category": "other",
+   "categoryLabel": "기타",
+   "prize": "『우리 아이 말 트이기』 도서 1권 (20명)",
+   "prizes": [
+    {
+     "name": "『우리 아이 말 트이기』 도서 1권 (20명)",
+     "winners": 20
+    }
+   ],
+   "winners": 20,
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=cYs4WVMFXq0",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "moadeuk"
+   ],
+   "sourceNames": [
+    "모아득"
+   ],
+   "sourceUrl": "https://moadeuk.com/giveaways/auto-yuvent-d30a4a6b8b59d826",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -89229,6 +90641,56 @@
    "agentForbidden": false
   },
   {
+   "id": "0546ac0b0b",
+   "key": "url:youtube.com/watch?v=kDeWDIPWxkM",
+   "title": "[겨레말큰사전남북공동편찬사업회] [굿즈 이벤트🎁] 2026 겨레말 소식통📢 한눈에 보는 겨레말 소식",
+   "host": "겨레말큰사전남북공동편찬사업회",
+   "category": "event",
+   "categoryLabel": "참여",
+   "prize": "겨레말 키캡 선물세트(7명), 겨레말 선물세트(10명)",
+   "prizes": [
+    {
+     "name": "겨레말 키캡 선물세트(7명), 겨레말 선물세트(10명)",
+     "winners": 10
+    }
+   ],
+   "winners": 17,
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=kDeWDIPWxkM",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "moadeuk",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "모아득",
+    "응모천국"
+   ],
+   "sourceUrl": "https://moadeuk.com/giveaways/auto-yuvent-51086155e8f09d4d",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "fb230423ae",
    "key": "insta:Dgy2VZClSVZ",
    "title": "산타 대신 전하는 마음 사연 댓글",
@@ -89907,56 +91369,6 @@
     "줍줍판"
    ],
    "sourceUrl": "https://moadeuk.com/giveaways/auto-events_korea-609f10e53a67a9a4",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "0546ac0b0b",
-   "key": "url:youtube.com/watch?v=kDeWDIPWxkM",
-   "title": "[겨레말큰사전남북공동편찬사업회] [굿즈 이벤트🎁] 2026 겨레말 소식통📢 한눈에 보는 겨레말 소식",
-   "host": "겨레말큰사전남북공동편찬사업회",
-   "category": "event",
-   "categoryLabel": "참여",
-   "prize": "겨레말 키캡 선물세트(7명), 겨레말 선물세트(10명)",
-   "prizes": [
-    {
-     "name": "겨레말 키캡 선물세트(7명), 겨레말 선물세트(10명)",
-     "winners": 10
-    }
-   ],
-   "winners": 10,
-   "deadline": "2026-12-27",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "youtube",
-   "platformLabel": "유튜브",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.youtube.com/watch?v=kDeWDIPWxkM",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "moadeuk",
-    "eungcheon"
-   ],
-   "sourceNames": [
-    "모아득",
-    "응모천국"
-   ],
-   "sourceUrl": "https://moadeuk.com/giveaways/auto-yuvent-51086155e8f09d4d",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -92233,6 +93645,54 @@
    "agentForbidden": false
   },
   {
+   "id": "a9e00f0907",
+   "key": "url:youtube.com/watch?v=Kx-f_MXocJQ",
+   "title": "CJ 라이프사피엔스 6화 나만의 오프라인 공간 댓글",
+   "host": "CJ",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "갤럭시 버즈 온 / CJ 기프트카드 3만원 권 / 투썸플레이스 카페라떼 R · 9명",
+   "prizes": [
+    {
+     "name": "갤럭시 버즈 온 / CJ 기프트카드 3만원 권 / 투썸플레이스 카페라떼 R · 9명",
+     "winners": 9
+    }
+   ],
+   "winners": 9,
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=Kx-f_MXocJQ",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "응모천국"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/CJ-라이프사피엔스-6화-나만의-오프라인-공간-댓글-d2a168.html",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "8d228dd120",
    "key": "url:reviewnote.co.kr/campaigns/1603620",
    "title": "아르킨 체험단",
@@ -92807,6 +94267,56 @@
     "줍줍판"
    ],
    "sourceUrl": "https://today-joopjoop-bsi.pages.dev/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "7c4b7d153c",
+   "key": "insta:DhETsvBh2ao",
+   "title": "[IBK기업은행] 10CM 포용금융송 댓글",
+   "host": "IBK기업은행",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "10CM 친필 사인 · 5명",
+   "prizes": [
+    {
+     "name": "10CM 친필 사인 · 5명",
+     "winners": 5
+    }
+   ],
+   "winners": 5,
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhETsvBh2ao/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DhETsvBh2ao/",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -95750,92 +97260,6 @@
     "응모천국"
    ],
    "sourceUrl": "https://eungcheon.com/event/NODX-다유-연말-다유-팔로우-이벤트-12-27-b8627b.html",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "7c4b7d153c",
-   "key": "insta:DhETsvBh2ao",
-   "title": "[IBK기업은행] 10CM 포용금융송 댓글",
-   "host": "IBK기업은행",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-27",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhETsvBh2ao/",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/DhETsvBh2ao/",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "3125f1cf9f",
-   "key": "insta:DhFfRcloA7S",
-   "title": "[국립농업박물관] 곤충체험전 나비효과 리포스트",
-   "host": "국립농업박물관",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-27",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhFfRcloA7S/",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/DhFfRcloA7S/",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -100917,7 +102341,7 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=a38cf854d53f4fd4a56bbf6958623206",
+   "entryUrl": "https://www.modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=a38cf854d53f4fd4a56bbf6958623206",
    "entryLabel": "바로 응모",
    "sources": [
     "ddalkak",
@@ -101271,6 +102695,56 @@
    ],
    "sourceUrl": "https://freeticket.co.kr/deal/%EB%A3%B8%EC%95%A4%ED%99%88-%ED%8E%98%EB%B8%94-%EC%9C%A0%EB%A6%AC-%ED%85%8C%EC%9D%B4%EB%B8%94-1000-%EB%93%B1-%EA%B2%BD%ED%92%88-202612/",
    "estMinutes": 10,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "9b8f8d4144",
+   "key": "nblog:doowontechuniv/224521937142",
+   "title": "두원공대 능력고사 이벤트 참여하실분?",
+   "host": "두원공과대학교",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "편의점 모바일 교환권 1만 원권 · 11명",
+   "prizes": [
+    {
+     "name": "편의점 모바일 교환권 1만 원권 · 11명",
+     "winners": 11
+    }
+   ],
+   "winners": 11,
+   "deadline": "2026-12-28",
+   "deadlineTime": "",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "naver_blog",
+   "platformLabel": "네이버블로그",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://blog.naver.com/doowontechuniv/224521937142",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://blog.naver.com/doowontechuniv/224521937142",
+   "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
    "agentForbidden": false
@@ -102817,6 +104291,56 @@
    ],
    "sourceUrl": "https://freeticket.co.kr/deal/%EC%86%8C%EB%8B%88%EC%BD%94%EB%A6%AC%EC%95%84-mdr-3r-%EC%9C%A0%EC%84%A0-%ED%97%A4%EB%93%9C%ED%8F%B0-202612/",
    "estMinutes": 5,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "631d374df2",
+   "key": "url:youtube.com/watch?v=77ctT7ilILA",
+   "title": "[영림] 3연동 중문 크리스마스 댓글",
+   "host": "영림",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "배스킨라빈스 버라이어티팩(6팩) · 8명",
+   "prizes": [
+    {
+     "name": "배스킨라빈스 버라이어티팩(6팩) · 8명",
+     "winners": 8
+    }
+   ],
+   "winners": 8,
+   "deadline": "2026-12-28",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=77ctT7ilILA",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.youtube.com/watch?v=77ctT7ilILA",
+   "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
    "agentForbidden": false
@@ -104587,49 +106111,6 @@
    "agentForbidden": false
   },
   {
-   "id": "631d374df2",
-   "key": "url:youtube.com/watch?v=77ctT7ilILA",
-   "title": "[영림] 3연동 중문 크리스마스 댓글",
-   "host": "영림",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-28",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "youtube",
-   "platformLabel": "유튜브",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.youtube.com/watch?v=77ctT7ilILA",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.youtube.com/watch?v=77ctT7ilILA",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "987795feaa",
    "key": "url:youtube.com/watch?v=qU7h--h9MZ4",
    "title": "kk 12월 쿠폰 주는 무료 응모 이벤트 4곳 바로가기 링크 모음 (~12/28)",
@@ -104760,49 +106241,6 @@
     "응모천국"
    ],
    "sourceUrl": "https://eungcheon.com/event/금천구청-2027-금천하모니축제-발전방안-수립을-위한-설문조사-12-28-de74c2.html",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "9b8f8d4144",
-   "key": "nblog:doowontechuniv/224521937142",
-   "title": "두원공대 능력고사 이벤트 참여하실분?",
-   "host": "두원공과대학교",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-28",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "naver_blog",
-   "platformLabel": "네이버블로그",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://blog.naver.com/doowontechuniv/224521937142",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://blog.naver.com/doowontechuniv/224521937142",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -106797,10 +108235,15 @@
    "key": "insta:DhFS2Dmkml0",
    "title": "[아이레시피] 연말 홀리데이 기프트",
    "host": "아이레시피",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "경품 공지 참고",
-   "prizes": [],
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "12만원 상당의 아이레시피 X 리틀트윈스타 글로이 스킨 레시피 북 (5인)",
+   "prizes": [
+    {
+     "name": "12만원 상당의 아이레시피 X 리틀트윈스타 글로이 스킨 레시피 북 (5인)",
+     "winners": null
+    }
+   ],
    "winners": null,
    "deadline": "2026-12-29",
    "deadlineTime": "",
@@ -106824,10 +108267,12 @@
    "entryUrl": "https://www.instagram.com/p/DhFS2Dmkml0/",
    "entryLabel": "바로 응모",
    "sources": [
-    "hanpun"
+    "hanpun",
+    "eungcheon"
    ],
    "sourceNames": [
-    "한푼줍줍"
+    "한푼줍줍",
+    "응모천국"
    ],
    "sourceUrl": "https://www.instagram.com/p/DhFS2Dmkml0/",
    "estMinutes": null,
@@ -109826,54 +111271,6 @@
     "응모천국"
    ],
    "sourceUrl": "https://eungcheon.com/event/우리은행-겨울-간식-자판기-bd1fe3.html",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "16097245a0",
-   "key": "url:m.kbanknow.com/banking/ib20/mnu/COMERR000002?ib20_redirect_org_mnu=WBKMBJ000001",
-   "title": "케이뱅크 26년 연말 선물",
-   "host": "",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "랜덤 현금 (전원증정) · 샤넬 백 · 반클리프 펜던트 · 플레이스테이션 · 라세느 2인 · 교촌치킨 · 메가커피 · 10515명",
-   "prizes": [
-    {
-     "name": "랜덤 현금 (전원증정) · 샤넬 백 · 반클리프 펜던트 · 플레이스테이션 · 라세느 2인 · 교촌치킨 · 메가커피 · 10515명",
-     "winners": 10515
-    }
-   ],
-   "winners": 10515,
-   "deadline": "2026-12-31",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "own_site",
-   "platformLabel": "자체사이트",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://m.kbanknow.com/banking/ib20/mnu/COMERR000002?ib20_redirect_org_mnu=WBKMBJ000001",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "eungcheon"
-   ],
-   "sourceNames": [
-    "응모천국"
-   ],
-   "sourceUrl": "https://eungcheon.com/event/케이뱅크-26년-연말-선물-128e50.html",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -113421,6 +114818,56 @@
    "agentForbidden": false
   },
   {
+   "id": "155115ccd0",
+   "key": "nblog:honamuni/224521927649",
+   "title": "2027 하찮은 새해 목표 EVENT",
+   "host": "호남대학교",
+   "category": "other",
+   "categoryLabel": "기타",
+   "prize": "네이버페이 포인트 5,000원권 · 50명",
+   "prizes": [
+    {
+     "name": "네이버페이 포인트 5,000원권 · 50명",
+     "winners": 50
+    }
+   ],
+   "winners": 50,
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "naver_blog",
+   "platformLabel": "네이버블로그",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://blog.naver.com/honamuni/224521927649",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://blog.naver.com/honamuni/224521927649",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "27aa0c9933",
    "key": "insta:DhAM4ZIE7l6",
    "title": "GS25 한정선 생초코 헤이즐넛 찹쌀떡 히든이벤트 (~12/31)",
@@ -113864,6 +115311,54 @@
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "2027-01-22",
+   "agentForbidden": false
+  },
+  {
+   "id": "9c2acae526",
+   "key": "nblog:hongane2013/224521809175",
+   "title": "순천시 2026 순천소식 만족도 조사",
+   "host": "순천시",
+   "category": "survey",
+   "categoryLabel": "설문",
+   "prize": "1만 원 상당 모바일 기프티콘 · 50명",
+   "prizes": [
+    {
+     "name": "1만 원 상당 모바일 기프티콘 · 50명",
+     "winners": 50
+    }
+   ],
+   "winners": 50,
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "naver_blog",
+   "platformLabel": "네이버블로그",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "전남",
+   "subregion": "순천",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://blog.naver.com/hongane2013/224521809175",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "응모천국"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/순천시-2026-순천소식-만족도-조사-6b52ba.html",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
    "agentForbidden": false
   },
   {
@@ -114417,54 +115912,6 @@
    "agentForbidden": false
   },
   {
-   "id": "68b5ee5e35",
-   "key": "nblog:yesanhongbo/224521427583",
-   "title": "2026 예산군 10대 뉴스 투표",
-   "host": "예산군",
-   "category": "survey",
-   "categoryLabel": "설문",
-   "prize": "배달앱 모바일상품권 1만원 권 · 30명",
-   "prizes": [
-    {
-     "name": "배달앱 모바일상품권 1만원 권 · 30명",
-     "winners": 30
-    }
-   ],
-   "winners": 30,
-   "deadline": "2026-12-31",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "naver_blog",
-   "platformLabel": "네이버블로그",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "충남",
-   "subregion": "예산",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://blog.naver.com/yesanhongbo/224521427583",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "eungcheon"
-   ],
-   "sourceNames": [
-    "응모천국"
-   ],
-   "sourceUrl": "https://eungcheon.com/event/2026-예산군-10대-뉴스-투표-a9fef5.html",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "df9435aef9",
    "key": "url:epeople.go.kr/nep/thk/vote/selectVoteDetailPage.npaid?ideaRegNo=1AE-2612-0000802",
    "title": "2027 올해의 자연유산(천연기념물·명승) 선정 투표",
@@ -114896,10 +116343,12 @@
    "entryLabel": "바로 응모",
    "sources": [
     "ddalkak",
+    "eungcheon",
     "joopjoop"
    ],
    "sourceNames": [
     "딸깍",
+    "응모천국",
     "줍줍판"
    ],
    "sourceUrl": "https://ddalkak.work/events/yesan-top10-news-vote-2612",
@@ -116051,6 +117500,56 @@
    "agentForbidden": false
   },
   {
+   "id": "69f9088a0d",
+   "key": "insta:DhFYozKN3J6",
+   "title": "[AK KOREA] 따뜻한 연말 감사 댓글",
+   "host": "AK KOREA",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "실리콘 수세미(2입) · 메가커피 아이스 아메리카노 기프티콘 · 15명",
+   "prizes": [
+    {
+     "name": "실리콘 수세미(2입) · 메가커피 아이스 아메리카노 기프티콘 · 15명",
+     "winners": 15
+    }
+   ],
+   "winners": 15,
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhFYozKN3J6/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DhFYozKN3J6/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "f14f7fd5ae",
    "key": "url:youtube.com/watch?v=xVrlfg1KObc",
    "title": "[Hilti Korea / 힐티코리아] #이벤트 💌2026년, 여러분의 현장 이야기를 들려주세요! 👉댓글 확인",
@@ -116347,6 +117846,56 @@
    "agentForbidden": false
   },
   {
+   "id": "88faaa3f65",
+   "key": "insta:DhEyoaLBsRD",
+   "title": "[영남이공대학교] YNC 크리스마스 친구 태그",
+   "host": "영남이공대학교",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "배달의민족 모바일 3만 원권 · BHC 뿌링클+콜라1.25L · 스타벅스 e카드 교환권 1만 원 · 던킨도너츠 던킨 콤보 · 11명",
+   "prizes": [
+    {
+     "name": "배달의민족 모바일 3만 원권 · BHC 뿌링클+콜라1.25L · 스타벅스 e카드 교환권 1만 원 · 던킨도너츠 던킨 콤보 · 11명",
+     "winners": 11
+    }
+   ],
+   "winners": 11,
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhEyoaLBsRD/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DhEyoaLBsRD/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "067eba64c7",
    "key": "nblog:issoft_optical/224512110615",
    "title": "이즈소프트 AI·AR 글래스 기술 소개 댓글",
@@ -116535,6 +118084,54 @@
    "sourceUrl": "https://www.instagram.com/p/DgY6uyBE8eZ/",
    "estMinutes": null,
    "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "3255665aa7",
+   "key": "naverform:BB4IoGrCSNq",
+   "title": "GERI SNS 소원을 말해봐 이벤트",
+   "host": "구미전자정보기술원",
+   "category": "follow",
+   "categoryLabel": "팔로우",
+   "prize": "스타벅스 커피 기프티콘 (10명)",
+   "prizes": [
+    {
+     "name": "스타벅스 커피 기프티콘",
+     "winners": 10
+    }
+   ],
+   "winners": 10,
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "naver_form",
+   "platformLabel": "네이버폼",
+   "requires": {
+    "login": true,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://form.naver.com/response/BB4IoGrCSNq",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "ddalkak"
+   ],
+   "sourceNames": [
+    "딸깍"
+   ],
+   "sourceUrl": "https://ddalkak.work/events/geri-sns-wish-2612",
+   "estMinutes": 3,
+   "addedAt": "2026-12-19",
    "announcedAt": "",
    "agentForbidden": false
   },
@@ -117420,6 +119017,56 @@
    "agentForbidden": false
   },
   {
+   "id": "4b1043dda7",
+   "key": "insta:DhFSw-6zeHO",
+   "title": "[해태제과] 오예스 BIG 위시케이크 축하 댓글",
+   "host": "해태제과",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "오예스 BIG 위시케이크 (1개입x8개) · 오예스 보조배터리 · 8명",
+   "prizes": [
+    {
+     "name": "오예스 BIG 위시케이크 (1개입x8개) · 오예스 보조배터리 · 8명",
+     "winners": 8
+    }
+   ],
+   "winners": 8,
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhFSw-6zeHO/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DhFSw-6zeHO/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "646bae0c7d",
    "key": "url:event.celltree.co.kr/celltree2608/",
    "title": "[임산부 이벤트] 출산필수템 TOP3 이벤트",
@@ -118132,30 +119779,75 @@
    "region": "",
    "subregion": "",
    "trialType": "",
-   "tags": [
-    "아이디어",
-    "글쓰기"
-   ],
+   "tags": [],
    "entryUrl": "https://earth-event-2026-mbv4.vercel.app/",
    "entryLabel": "바로 응모",
    "sources": [
     "moadeuk",
     "eventskr",
-    "thinkcontest",
-    "eungcheon",
     "joopjoop"
    ],
    "sourceNames": [
     "모아득",
     "이벤트코리아",
-    "씽굿",
-    "응모천국",
     "줍줍판"
    ],
    "sourceUrl": "https://moadeuk.com/giveaways/auto-events_korea-511f04eb0021ec64",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "2027-01-08",
+   "agentForbidden": false
+  },
+  {
+   "id": "da8c40b77f",
+   "key": "url:youtube.com/watch?v=JnUliorC0Aw",
+   "title": "댓글 맞추면 호두과자 증정🎁 천안 역사 여행 & 독립운동가 퀴즈",
+   "host": "역사 보나쌤",
+   "category": "quiz",
+   "categoryLabel": "퀴즈",
+   "prize": "천안 호두과자 (3명)",
+   "prizes": [
+    {
+     "name": "천안 호두과자 (3명)",
+     "winners": 3
+    }
+   ],
+   "winners": 3,
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=JnUliorC0Aw",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "moadeuk",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "모아득",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.youtube.com/watch?v=JnUliorC0Aw",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
    "agentForbidden": false
   },
   {
@@ -119099,49 +120791,6 @@
    "agentForbidden": false
   },
   {
-   "id": "155115ccd0",
-   "key": "nblog:honamuni/224521927649",
-   "title": "2027 하찮은 새해 목표 EVENT",
-   "host": "호남대학교",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-31",
-   "deadlineTime": "",
-   "condition": "direct",
-   "conditionLabel": "바로 참여",
-   "platform": "naver_blog",
-   "platformLabel": "네이버블로그",
-   "requires": {
-    "login": false,
-    "sns": false,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://blog.naver.com/honamuni/224521927649",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://blog.naver.com/honamuni/224521927649",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "acc8b1d532",
    "key": "url:gcontest.co.kr/front/m/comp/view/38641",
    "title": "2027년 1월 시시한창작그림책 공모전",
@@ -120010,49 +121659,6 @@
    "agentForbidden": false
   },
   {
-   "id": "69f9088a0d",
-   "key": "insta:DhFYozKN3J6",
-   "title": "[AK KOREA] 따뜻한 연말 감사 댓글",
-   "host": "AK KOREA",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-31",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhFYozKN3J6/",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/DhFYozKN3J6/",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "8915cff347",
    "key": "insta:De09d_iBGZK",
    "title": "[THE GAMRO] THE GAMRO GANGNAM 해외 인플루언서 체험단 모집",
@@ -120290,49 +121896,6 @@
    "agentForbidden": false
   },
   {
-   "id": "88faaa3f65",
-   "key": "insta:DhEyoaLBsRD",
-   "title": "[영남이공대학교] YNC 크리스마스 친구 태그",
-   "host": "영남이공대학교",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-31",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhEyoaLBsRD/",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/DhEyoaLBsRD/",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
    "id": "6b7b077680",
    "key": "url:youtube.com/watch?v=0lLJDB7AeLs",
    "title": "[자울 스튜디오 Zawool Studio] 보컬 톤메이킹, 노브 딱 2개면 끝납니다 [VelvetAir VA-2A 무료 나눔]",
@@ -120425,49 +121988,6 @@
     "응모천국"
    ],
    "sourceUrl": "https://moadeuk.com/giveaways/auto-yuvent-10bc97032933a539",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "4b1043dda7",
-   "key": "insta:DhFSw-6zeHO",
-   "title": "[해태제과] 오예스 BIG 위시케이크 축하 댓글",
-   "host": "해태제과",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-31",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhFSw-6zeHO/",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/DhFSw-6zeHO/",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -121023,49 +122543,6 @@
     "응모천국"
    ],
    "sourceUrl": "https://eungcheon.com/event/대한적십자사-서울동부혈액원-수험생-헌혈-이벤트-12-31-782821.html",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "da8c40b77f",
-   "key": "url:youtube.com/watch?v=JnUliorC0Aw",
-   "title": "댓글 맞추면 호두과자 증정🎁 천안 역사 여행 & 독립운동가 퀴즈",
-   "host": "역사 보나쌤",
-   "category": "quiz",
-   "categoryLabel": "퀴즈",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2026-12-31",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "youtube",
-   "platformLabel": "유튜브",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.youtube.com/watch?v=JnUliorC0Aw",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.youtube.com/watch?v=JnUliorC0Aw",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -122523,6 +124000,49 @@
    "agentForbidden": false
   },
   {
+   "id": "df0961e049",
+   "key": "insta:DhFKOuKByPq",
+   "title": "에스아이세이퍼 시오 MBTI 맞히기 퀴즈 이벤트",
+   "host": "에스아이세이퍼",
+   "category": "quiz",
+   "categoryLabel": "퀴즈",
+   "prize": "경품 공지 참고",
+   "prizes": [],
+   "winners": null,
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhFKOuKByPq/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "응모천국"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/에스아이세이퍼-시오-MBTI-맞히기-퀴즈-이벤트-스타벅스-1만원권-10명-ead993.html",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "078ea9d263",
    "key": "insta:DgYzukkGLBU",
    "title": "연말 소원",
@@ -123870,7 +125390,7 @@
    "subregion": "",
    "trialType": "",
    "tags": [],
-   "entryUrl": "https://kakaobankcontent.com/services/campaigns/2026mosin?af_dp=kakaobank%3A%2F%2Fbenefit%3Ftype%3Ddetail%26bnf_id%3D400&shortlink=rvx34nsl&source_caller=ui&onelink_id=0qMi&c=2026vote&pid=web&af_xp=custom",
+   "entryUrl": "https://kakaobankcontent.com/services/campaigns/2026mosin?c=2026vote&pid=web&af_xp=custom&af_dp=kakaobank%3A%2F%2Fbenefit%3Ftype%3Ddetail%26bnf_id%3D400&shortlink=rvx34nsl&source_caller=ui&onelink_id=0qMi",
    "entryLabel": "바로 응모",
    "sources": [
     "eungcheon"
@@ -124638,6 +126158,54 @@
    "agentForbidden": false
   },
   {
+   "id": "959c48a597",
+   "key": "url:thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113698",
+   "title": "함께 쓰는 기후 웹소설 이벤트",
+   "host": "환경재단",
+   "category": "contest",
+   "categoryLabel": "공모전",
+   "prize": "상금·시상내역은 공모전 상세 참고",
+   "prizes": [],
+   "winners": null,
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "own_site",
+   "platformLabel": "자체사이트",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [
+    "아이디어",
+    "글쓰기"
+   ],
+   "entryUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113698",
+   "entryLabel": "공모전 보러 가기",
+   "sources": [
+    "thinkcontest",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "씽굿",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113698",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "17c0f7e3b7",
    "key": "url:youtube.com/watch?v=eZ5SuKRT9Z8",
    "title": "해아래몰 논산딸기 [딸기] 2행시 댓글 이벤트 4탄",
@@ -124954,10 +126522,12 @@
    "entryUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113708",
    "entryLabel": "공모전 보러 가기",
    "sources": [
-    "thinkcontest"
+    "thinkcontest",
+    "eungcheon"
    ],
    "sourceNames": [
-    "씽굿"
+    "씽굿",
+    "응모천국"
    ],
    "sourceUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113708",
    "estMinutes": null,
@@ -126518,10 +128088,10 @@
    "host": "송파쌤의 삐끗골프",
    "category": "comment",
    "categoryLabel": "댓글",
-   "prize": "메가커피 2잔 세트 (3명)",
+   "prize": "메가커피 2잔 세트 · 3명",
    "prizes": [
     {
-     "name": "메가커피 2잔 세트 (3명)",
+     "name": "메가커피 2잔 세트 · 3명",
      "winners": 3
     }
    ],
@@ -126549,10 +128119,12 @@
    "entryLabel": "바로 응모",
    "sources": [
     "hanpun",
+    "eungcheon",
     "joopjoop"
    ],
    "sourceNames": [
     "한푼줍줍",
+    "응모천국",
     "줍줍판"
    ],
    "sourceUrl": "https://www.youtube.com/watch?v=KGRqEVRQ24o",
@@ -128047,6 +129619,56 @@
    "agentForbidden": false
   },
   {
+   "id": "d43d50af2d",
+   "key": "insta:DhFcWTXSWAS",
+   "title": "[하이트제로] 연말 파티 메뉴 댓글",
+   "host": "하이트진로음료",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "하이트제로 0.00 1 BOX · 10명",
+   "prizes": [
+    {
+     "name": "하이트제로 0.00 1 BOX · 10명",
+     "winners": 10
+    }
+   ],
+   "winners": 10,
+   "deadline": "2027-01-03",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhFcWTXSWAS/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DhFcWTXSWAS/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "0133f37d83",
    "key": "insta:Dg_eKZUjwxH",
    "title": "개나리벽지 2027 우리 집 버킷리스트 댓글 이벤트",
@@ -128089,6 +129711,58 @@
     "응모천국"
    ],
    "sourceUrl": "https://eungcheon.com/event/개나리벽지-2027-우리-집-버킷리스트-댓글-이벤트-096414.html",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "541fde724c",
+   "key": "url:youtube.com/watch?v=AgILcRBPdB0",
+   "title": "[댓글 이벤트] 2026 미스터사운드 오디오 어워즈",
+   "host": "미스터사운드",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "JBL CLIP 5 · JBL GO 5 · 투썸플레이스 커피 기프티콘 · 7명",
+   "prizes": [
+    {
+     "name": "JBL CLIP 5 · JBL GO 5 · 투썸플레이스 커피 기프티콘 · 7명",
+     "winners": 7
+    }
+   ],
+   "winners": 7,
+   "deadline": "2027-01-03",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=AgILcRBPdB0",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon",
+    "joopjoop"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국",
+    "줍줍판"
+   ],
+   "sourceUrl": "https://www.youtube.com/watch?v=AgILcRBPdB0",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -128235,99 +129909,6 @@
     "응모천국"
    ],
    "sourceUrl": "https://moadeuk.com/giveaways/auto-yuvent-c12154c8a575d730",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "541fde724c",
-   "key": "url:youtube.com/watch?v=AgILcRBPdB0",
-   "title": "[댓글 이벤트] 2026 미스터사운드 오디오 어워즈",
-   "host": "미스터사운드",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "JBL CLIP 5, JBL GO 5, 투썸플레이스 커피 기프티콘",
-   "prizes": [
-    {
-     "name": "JBL CLIP 5, JBL GO 5, 투썸플레이스 커피 기프티콘",
-     "winners": null
-    }
-   ],
-   "winners": null,
-   "deadline": "2027-01-03",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "youtube",
-   "platformLabel": "유튜브",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.youtube.com/watch?v=AgILcRBPdB0",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun",
-    "joopjoop"
-   ],
-   "sourceNames": [
-    "한푼줍줍",
-    "줍줍판"
-   ],
-   "sourceUrl": "https://www.youtube.com/watch?v=AgILcRBPdB0",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "d43d50af2d",
-   "key": "insta:DhFcWTXSWAS",
-   "title": "[하이트제로] 연말 파티 메뉴 댓글",
-   "host": "하이트진로음료",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2027-01-03",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhFcWTXSWAS/",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/DhFcWTXSWAS/",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -130330,9 +131911,14 @@
    "host": "카카오 이모티콘",
    "category": "comment",
    "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
+   "prize": "이모티콘 플러스 1개월 이용권 · 10명",
+   "prizes": [
+    {
+     "name": "이모티콘 플러스 1개월 이용권 · 10명",
+     "winners": 10
+    }
+   ],
+   "winners": 10,
    "deadline": "2027-01-06",
    "deadlineTime": "",
    "condition": "sns",
@@ -130355,10 +131941,12 @@
    "entryUrl": "https://www.instagram.com/p/DhFN_F-Tat_/",
    "entryLabel": "바로 응모",
    "sources": [
-    "hanpun"
+    "hanpun",
+    "eungcheon"
    ],
    "sourceNames": [
-    "한푼줍줍"
+    "한푼줍줍",
+    "응모천국"
    ],
    "sourceUrl": "https://www.instagram.com/p/DhFN_F-Tat_/",
    "estMinutes": null,
@@ -131782,11 +133370,13 @@
    "entryLabel": "바로 응모",
    "sources": [
     "moadeuk",
-    "thinkcontest"
+    "thinkcontest",
+    "eungcheon"
    ],
    "sourceNames": [
     "모아득",
-    "씽굿"
+    "씽굿",
+    "응모천국"
    ],
    "sourceUrl": "https://moadeuk.com/giveaways/auto-wevity-6283b7c549797d75",
    "estMinutes": null,
@@ -132318,6 +133908,56 @@
    "agentForbidden": false
   },
   {
+   "id": "b6d0b6d55b",
+   "key": "insta:DhFEOsgk4fM",
+   "title": "[오뚜기] 한강라면 사진전 공모",
+   "host": "오뚜기",
+   "category": "contest",
+   "categoryLabel": "공모전",
+   "prize": "라면조리기 & 용기 300개 + 한강라면 TOP5 · 한강라면 1Box + 인스탁스 미니 13 · 한강라면 1Box + 오뚜기몰 포인트 5만 원권 · 16명",
+   "prizes": [
+    {
+     "name": "라면조리기 & 용기 300개 + 한강라면 TOP5 · 한강라면 1Box + 인스탁스 미니 13 · 한강라면 1Box + 오뚜기몰 포인트 5만 원권 · 16명",
+     "winners": 16
+    }
+   ],
+   "winners": 16,
+   "deadline": "2027-01-13",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhFEOsgk4fM/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DhFEOsgk4fM/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "7c805dc82b",
    "key": "insta:Dg6ym_5kfDt",
    "title": "홀로홀로 연말 팔로우 이벤트 - 증정 (~1/13)",
@@ -132360,49 +134000,6 @@
     "응모천국"
    ],
    "sourceUrl": "https://eungcheon.com/event/홀로홀로-연말-팔로우-이벤트-증정-1-13-333ebd.html",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "b6d0b6d55b",
-   "key": "insta:DhFEOsgk4fM",
-   "title": "[오뚜기] 한강라면 사진전 공모",
-   "host": "오뚜기",
-   "category": "other",
-   "categoryLabel": "기타",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2027-01-13",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhFEOsgk4fM/",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/DhFEOsgk4fM/",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -133067,6 +134664,58 @@
    "agentForbidden": false
   },
   {
+   "id": "65f5c9a344",
+   "key": "url:youtube.com/watch?v=WulK0q8mJUI",
+   "title": "[교보문고] 영감의 땔감 땔감룩 쇼츠 댓글",
+   "host": "교보문고",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "앤더슨벨 ‘URBAN NYLON CHAIN BACKPACK’ · 5명",
+   "prizes": [
+    {
+     "name": "앤더슨벨 ‘URBAN NYLON CHAIN BACKPACK’ · 5명",
+     "winners": 5
+    }
+   ],
+   "winners": 5,
+   "deadline": "2027-01-15",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "youtube",
+   "platformLabel": "유튜브",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.youtube.com/watch?v=WulK0q8mJUI",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "moadeuk",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "모아득",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.youtube.com/watch?v=WulK0q8mJUI",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "59879660cd",
    "key": "title:아크로프리스윔골전도이어폰",
    "title": "아크로 프리스윔 골전도 이어폰",
@@ -133247,49 +134896,6 @@
     "응모천국"
    ],
    "sourceUrl": "https://eungcheon.com/event/EBS-페스타-구독-할인-새해-선물-자동-응모-1-15-9d8732.html",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "65f5c9a344",
-   "key": "url:youtube.com/watch?v=WulK0q8mJUI",
-   "title": "[교보문고] 영감의 땔감 땔감룩 쇼츠 댓글",
-   "host": "교보문고",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2027-01-15",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "youtube",
-   "platformLabel": "유튜브",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.youtube.com/watch?v=WulK0q8mJUI",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun"
-   ],
-   "sourceNames": [
-    "한푼줍줍"
-   ],
-   "sourceUrl": "https://www.youtube.com/watch?v=WulK0q8mJUI",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -134132,6 +135738,56 @@
    "agentForbidden": false
   },
   {
+   "id": "4885c0c2b3",
+   "key": "insta:DhFTr80szZO",
+   "title": "[푸코초코] 재정비 기념 팔로우",
+   "host": "푸코초코",
+   "category": "comment",
+   "categoryLabel": "댓글",
+   "prize": "영양사 쿠리 · 한정선 랏코 · 베이비 릴패스(우사기) 세트 · 3명",
+   "prizes": [
+    {
+     "name": "영양사 쿠리 · 한정선 랏코 · 베이비 릴패스(우사기) 세트 · 3명",
+     "winners": 3
+    }
+   ],
+   "winners": 3,
+   "deadline": "2027-01-18",
+   "deadlineTime": "",
+   "condition": "sns",
+   "conditionLabel": "SNS·팔로우 필요",
+   "platform": "instagram",
+   "platformLabel": "인스타그램",
+   "requires": {
+    "login": false,
+    "sns": true,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.instagram.com/p/DhFTr80szZO/",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "hanpun",
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "한푼줍줍",
+    "응모천국"
+   ],
+   "sourceUrl": "https://www.instagram.com/p/DhFTr80szZO/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
    "id": "7cd537009b",
    "key": "url:gcontest.co.kr/front/m/comp/view/37960",
    "title": "2027 오펜 공모전 (스토리텔러)",
@@ -134222,51 +135878,6 @@
     "응모천국"
    ],
    "sourceUrl": "https://eungcheon.com/event/2027년-SBS문화재단-극본공모-284e2b.html",
-   "estMinutes": null,
-   "addedAt": null,
-   "announcedAt": "",
-   "agentForbidden": false
-  },
-  {
-   "id": "4885c0c2b3",
-   "key": "insta:DhFTr80szZO",
-   "title": "[푸코초코] 재정비 기념 팔로우",
-   "host": "푸코초코",
-   "category": "comment",
-   "categoryLabel": "댓글",
-   "prize": "경품 공지 참고",
-   "prizes": [],
-   "winners": null,
-   "deadline": "2027-01-18",
-   "deadlineTime": "",
-   "condition": "sns",
-   "conditionLabel": "SNS·팔로우 필요",
-   "platform": "instagram",
-   "platformLabel": "인스타그램",
-   "requires": {
-    "login": false,
-    "sns": true,
-    "identity": false,
-    "app": false,
-    "captcha": false,
-    "purchase": false
-   },
-   "eligibility": "",
-   "region": "",
-   "subregion": "",
-   "trialType": "",
-   "tags": [],
-   "entryUrl": "https://www.instagram.com/p/DhFTr80szZO/",
-   "entryLabel": "바로 응모",
-   "sources": [
-    "hanpun",
-    "eungcheon"
-   ],
-   "sourceNames": [
-    "한푼줍줍",
-    "응모천국"
-   ],
-   "sourceUrl": "https://www.instagram.com/p/DhFTr80szZO/",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
@@ -135289,6 +136900,54 @@
     "오늘역대가"
    ],
    "sourceUrl": "https://yeokdaega.pages.dev/events/",
+   "estMinutes": null,
+   "addedAt": null,
+   "announcedAt": "",
+   "agentForbidden": false
+  },
+  {
+   "id": "f07737ce2f",
+   "key": "url:icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=79",
+   "title": "인천광역시의회 「인천의정소식」166호(11·12월호) 이벤트",
+   "host": "인천광역시의회",
+   "category": "other",
+   "categoryLabel": "기타",
+   "prize": "기프티콘 기프티콘 이벤트별 · 20명",
+   "prizes": [
+    {
+     "name": "기프티콘 기프티콘 이벤트별 · 20명",
+     "winners": 20
+    }
+   ],
+   "winners": 20,
+   "deadline": "2027-01-30",
+   "deadlineTime": "",
+   "condition": "direct",
+   "conditionLabel": "바로 참여",
+   "platform": "own_site",
+   "platformLabel": "자체사이트",
+   "requires": {
+    "login": false,
+    "sns": false,
+    "identity": false,
+    "app": false,
+    "captcha": false,
+    "purchase": false
+   },
+   "eligibility": "",
+   "region": "",
+   "subregion": "",
+   "trialType": "",
+   "tags": [],
+   "entryUrl": "https://www.icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=79",
+   "entryLabel": "바로 응모",
+   "sources": [
+    "eungcheon"
+   ],
+   "sourceNames": [
+    "응모천국"
+   ],
+   "sourceUrl": "https://eungcheon.com/event/인천광역시의회-인천의정소식-166호-11-12월호-이벤트-202f80.html",
    "estMinutes": null,
    "addedAt": null,
    "announcedAt": "",
