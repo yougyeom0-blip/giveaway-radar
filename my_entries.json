@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T09:55:00+09:00",
+ "generatedAt": "2026-12-19T10:05:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 999,
+ "count": 1001,
  "summary": {
-  "total": 999,
+  "total": 1001,
   "won": 3,
   "lost": 39,
-  "wait": 957,
+  "wait": 959,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -3721,6 +3721,22 @@
   "title:2026스포츠토토BEST콘텐츠어워즈": {
    "result": "대기",
    "announcedAt": "2026-12-31"
+  },
+  "yt:lh-0dL86Kzg": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:앱코A108K추천하는3가지이유": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "yt:BnNFkWHQG4o": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:편의점알바의저녁먹방이벤트포함": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -21046,6 +21062,40 @@
    "announcedAt": "2026-12-31",
    "note": "스포츠토토 공식 유튜브(@toto.proto.sportstoto) 신규 구독 · [토토 시네마] EP.02 뽈리의 스포츠토토 판매점 대탐험(zNW9dkjtm2A) 감상평 댓글 @jangbagunirob 0초 전 · 구글폼: @jangbagunirob·yougyeom0·***-****-****·구독 캡처(이진호_스포츠토토_구독.png)·댓글 캡처(이진호_스포츠토토_댓글.png) 업로드·동의 → \"응답이 기록되었습니다\" · 발표 12/31 SMS(인스타 채널은 미참여)",
    "no": 1016,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[✨구독자이벤트✨] 기본기 탄탄 그 이상의 풀배열 키보드! 앱코 A108K 추천하는 3가지 이유 (오늘의 형태)",
+   "prize": "앱코 A108K 맘모스축 말차 그린 키보드 (1명)",
+   "deadline": "2026-12-19",
+   "url": "https://www.youtube.com/watch?v=lh-0dL86Kzg",
+   "keys": [
+    "yt:lh-0dL86Kzg",
+    "title:앱코A108K추천하는3가지이유"
+   ],
+   "announcedAt": "2026-12-21",
+   "note": "오늘의 형태 신규 구독(맞춤설정 알림) · 좋아요 664→665 · 머리말 [또록또록] 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 12/21 게시판",
+   "no": 1017,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "편의점 알바의 저녁 먹방 *이벤트 포함* (편의점 꿀조합 댓글 이벤트)",
+   "prize": "문화상품권 5,000원 (3명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=BnNFkWHQG4o",
+   "keys": [
+    "yt:BnNFkWHQG4o",
+    "title:편의점알바의저녁먹방이벤트포함"
+   ],
+   "announcedAt": "",
+   "note": "쭈밍 신규 구독 · 좋아요 184→185 · 편의점 꿀조합 댓글(매운 참치마요 삼각김밥+컵우동 국물) @jangbagunirob 0초 전 · 폼 없음 · 12/20 추첨(고정댓글 안내)",
+   "no": 1018,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
