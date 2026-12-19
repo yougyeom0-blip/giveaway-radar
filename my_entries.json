@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T10:06:00+09:00",
+ "generatedAt": "2026-12-19T10:25:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1007,
+ "count": 1011,
  "summary": {
-  "total": 1007,
+  "total": 1011,
   "won": 3,
   "lost": 39,
-  "wait": 965,
+  "wait": 969,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -3797,6 +3797,50 @@
   "title:인문네트워크사용자편의성만족도조사": {
    "result": "대기",
    "announcedAt": "2026-12-30"
+  },
+  "yt:U6KZxBZTurw": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "url:youtube.com/watch?v=U6KZxBZTurw": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "yt:Tnx4wWAQCFY": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "url:youtube.com/watch?v=Tnx4wWAQCFY": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "yt:r2fgqzLoU3E": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "url:youtube.com/watch?v=r2fgqzLoU3E": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "nform:86yvjFbUAhA": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "url:naver.me/FXnB9sQA": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "yt:Es_3AiLa41o": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "url:youtube.com/watch?v=Es_3AiLa41o": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "gform:1FAIpQLSfnfUgJ9v_wNiQ2UhuheaMSVOMvZmlsTQ3Y-kL3RaT8B4pxfA": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
   }
  },
  "entries": [
@@ -21261,6 +21305,77 @@
    "announcedAt": "2026-12-30",
    "note": "무로그인 열림 · 6페이지(30대·직장인·일반 이용자·경로 홈페이지·월 1~3회·강좌 정보 탐색·11문항 만족도·지속 이용 의향·제안 1건) · 이진호·01058555709·동의 → \"답변이 제출되었습니다\" · 발표 12/30 개인 안내",
    "no": 1024,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[서보현의 학부모 학교] 수학 문제집 몇 권씩 푸는데 수학을 못하는 진짜 이유 / 문어신문 책 나눔",
+   "prize": "『문어신문 · 필수 배경지식 42』 도서 (3명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=U6KZxBZTurw",
+   "keys": [
+    "yt:U6KZxBZTurw",
+    "url:youtube.com/watch?v=U6KZxBZTurw"
+   ],
+   "announcedAt": "2026-12-22",
+   "note": "[서보현의 학부모 학교] 신규 구독·전체 알림 설정 · 좋아요 104→105 · 퀴즈 정답 \"문해력\" 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 12/22 게시물",
+   "no": 1025,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[주미코 JUMIKO] 상하이 브이로그 EP.2 구독자이벤트",
+   "prize": "딸기 키링 1개 + 일리고 적립금 20만원 (2명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=Tnx4wWAQCFY",
+   "keys": [
+    "yt:Tnx4wWAQCFY",
+    "url:youtube.com/watch?v=Tnx4wWAQCFY"
+   ],
+   "announcedAt": "2026-12-21",
+   "note": "주미코 JUMIKO 신규 구독·좋아요 · 다음에 보고 싶은 콘텐츠(여행 가방 싸는 팁) 댓글 0초 전 · 폼 없음 · 발표 12/21 고정댓글·게시물",
+   "no": 1026,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "[DB그룹] 12월 유튜브 이벤트",
+   "prize": "배달의민족 2만원 금액권 (1명)·투썸 떠먹는 티라미수 (5명)·메가MGC 아메리카노 (10명)",
+   "deadline": "2026-12-19",
+   "url": "https://www.youtube.com/watch?v=r2fgqzLoU3E",
+   "keys": [
+    "yt:r2fgqzLoU3E",
+    "url:youtube.com/watch?v=r2fgqzLoU3E",
+    "nform:86yvjFbUAhA",
+    "url:naver.me/FXnB9sQA"
+   ],
+   "announcedAt": "2026-12-22",
+   "note": "DB Group 신규 구독·좋아요 872→873 · 무로그인 네이버폼 열림(겨울 간식 붕어빵 선택·닉네임 세상의 모든 실화·이진호·채널 https://www.youtube.com/@jangbagunirob·01058555709·동의) → \"답변이 제출되었습니다\" · 발표 12/22",
+   "no": 1027,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[조아 JOA] 첫 눈을 기다리며, 키티 눈사람 키링 같이 떠봐요! (+ 구독자 이벤트)",
+   "prize": "키티 눈사람 키링 1종 (6명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=Es_3AiLa41o",
+   "keys": [
+    "yt:Es_3AiLa41o",
+    "url:youtube.com/watch?v=Es_3AiLa41o",
+    "gform:1FAIpQLSfnfUgJ9v_wNiQ2UhuheaMSVOMvZmlsTQ3Y-kL3RaT8B4pxfA"
+   ],
+   "announcedAt": "2026-12-21",
+   "note": "조아 JOA 신규 구독·좋아요 187 · 구글폼(유튜브 닉네임 세상의 모든 실화·이진호·010-5855-5709·주소 52779) → \"응답이 기록되었습니다\" · 영상 댓글 @jangbagunirob 0초 전 · 발표 12/21 커뮤니티 (마감 12/20 23:59)",
+   "no": 1028,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
