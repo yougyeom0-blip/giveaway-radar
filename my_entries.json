@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1019,
+ "count": 1020,
  "summary": {
-  "total": 1019,
+  "total": 1020,
   "won": 3,
   "lost": 39,
-  "wait": 977,
+  "wait": 978,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -3941,6 +3941,22 @@
   "title:2026인천항만공사SNS만족도조사": {
    "result": "대기",
    "announcedAt": "2026-12-30"
+  },
+  "yt:lxGZRTo23l0": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "url:youtube.com/watch?v=lxGZRTo23l0": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "insta:ureve.official": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "title:신지연SHINJIYEON두달만에+5kg첫독립준비": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
   }
  },
  "entries": [
@@ -21621,6 +21637,25 @@
    "announcedAt": "2026-12-30",
    "note": "@incheon_port_authority 신규 팔로우 · 게시글 좋아요 1473 · 구글폼 4페이지(30대·그 외 지역·인스타그램 / 인스타그램·소식 받기·이벤트 참여 / IPA Tips·IPA 썰풀이·의견·만족도 5 / 크루즈·카페리 여행·인천 섬·바다 여행·의견 / 개인정보 동의·이진호·01058555709·인스타그램 / yougyeom0) → \"응모가 완료됐어요\" · 게시글 댓글 \"참여 완료! 올 한 해 인천항 소식 잘 봤습니다\" 2초 노출 · 발표 12/30 개별 문자",
    "no": 1036,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+인스타그램",
+   "title": "[신지연 SHIN JIYEON] 두 달 만에 +5kg... 첫 독립 준비, 수다 떨면서 GRWM (+구독자 이벤트)",
+   "prize": "유레브 4종 세트(1등 1명)·미스트·세럼·크림 3종(2등 10명)·본품 1개(3등 200명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=lxGZRTo23l0",
+   "keys": [
+    "yt:lxGZRTo23l0",
+    "url:youtube.com/watch?v=lxGZRTo23l0",
+    "insta:ureve.official",
+    "title:신지연SHINJIYEON두달만에+5kg첫독립준비"
+   ],
+   "announcedAt": "2026-12-24",
+   "note": "신지연 SHIN JIYEON 구독(기존)·좋아요 438→439 · 크리스마스 메시지+인스타 ID(yougyeom0) 댓글 0초 전 노출 · @ureve.official 신규 팔로우 · 발표 12/24 인스타 DM",
+   "no": 1037,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
