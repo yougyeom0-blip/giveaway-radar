@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-19T14:46:47+09:00",
+ "generatedAt": "2026-12-19T14:49:09+09:00",
  "today": "2026-12-19",
  "source": "서브폰 2 장부 944",
- "count": 1186,
+ "count": 1190,
  "summary": {
-  "total": 1186,
+  "total": 1190,
   "won": 1,
   "lost": 23,
-  "wait": 1162,
-  "withAnnounce": 708,
+  "wait": 1166,
+  "withAnnounce": 712,
   "announcePassed": 0
  },
  "byKey": {
@@ -2660,7 +2660,19 @@
   "title:영어는 세라쌤 EEA 낭독편 댓글 이벤트": 1185,
   "url:youtube.com/watch?v=Xp7FS94wXhI": 1186,
   "yt:Xp7FS94wXhI": 1186,
-  "title:신한금융그룹 네 모든 꿈 존박 녹음실 방명록 이벤트": 1186
+  "title:신한금융그룹 네 모든 꿈 존박 녹음실 방명록 이벤트": 1186,
+  "url:youtube.com/watch?v=2XWT2gyR2Po": 1187,
+  "yt:2XWT2gyR2Po": 1187,
+  "title:정직한시민 구독자 1700명 감사 특집 트로트 1부 댓글 이벤트": 1187,
+  "url:youtube.com/watch?v=LXE7_jWv4J8": 1188,
+  "yt:LXE7_jWv4J8": 1188,
+  "title:정직한시민 구독자 1700명 감사 특집 트로트 2부 댓글 이벤트": 1188,
+  "url:youtube.com/watch?v=uZhWvueTxa0": 1189,
+  "yt:uZhWvueTxa0": 1189,
+  "title:하나금융그룹 2027 신년맞이 댓글 이벤트 하정우 작가 신년달력": 1189,
+  "url:youtube.com/watch?v=kDeWDIPWxkM": 1190,
+  "yt:kDeWDIPWxkM": 1190,
+  "title:겨레말큰사전 2026 겨레말 소식통 굿즈 이벤트": 1190
  },
  "entries": [
   {
@@ -22965,6 +22977,78 @@
    ],
    "note": "신한금융그룹 채널(기구독)·좋아요(582→583)·댓글 \"신한금융그룹 구독·좋아요 완료했습니다! ...\" 게시(@gamethreesang 0초 전 확인). 당첨 공지 1/8 게시물 탭.",
    "no": 1186,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "정직한시민 구독자 1,700명 감사 특집 트로트 1부 댓글 이벤트",
+   "prize": "모바일 커피 쿠폰 또는 파리바게뜨 5,000원권 (5명)",
+   "deadline": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=2XWT2gyR2Po",
+   "announcedAt": "2027-01-02",
+   "keys": [
+    "url:youtube.com/watch?v=2XWT2gyR2Po",
+    "yt:2XWT2gyR2Po",
+    "title:정직한시민 구독자 1700명 감사 특집 트로트 1부 댓글 이벤트"
+   ],
+   "note": "정직한시민 채널 댓글 이벤트(구독·좋아요 불요) — \"1번 사랑은 빗물처럼 - 출근길에 틀어두고 들었는데 ...\" 게시(@gamethreesang 확인). 발표 2027-01-02 커뮤니티·고정댓글.",
+   "no": 1187,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "정직한시민 구독자 1,700명 감사 특집 트로트 2부 댓글 이벤트",
+   "prize": "모바일 커피 쿠폰 또는 파리바게뜨 5,000원권 (5명)",
+   "deadline": "2026-12-30",
+   "url": "https://www.youtube.com/watch?v=LXE7_jWv4J8",
+   "announcedAt": "2027-01-02",
+   "keys": [
+    "url:youtube.com/watch?v=LXE7_jWv4J8",
+    "yt:LXE7_jWv4J8",
+    "title:정직한시민 구독자 1700명 감사 특집 트로트 2부 댓글 이벤트"
+   ],
+   "note": "정직한시민 채널 댓글 이벤트(구독·좋아요 불요) — \"4번 강변 노을 - 노을 지는 강가를 걸으며 듣고 싶은 노래네요 ...\" 게시(@gamethreesang 확인). 발표 2027-01-02 커뮤니티·1부 고정댓글.",
+   "no": 1188,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "하나금융그룹 2027 신년맞이 댓글 이벤트 (하정우 작가 신년달력)",
+   "prize": "하정우 작가 달력 & A5노트 & 엽서 2종 (5명)",
+   "deadline": "2026-12-27",
+   "url": "https://www.youtube.com/watch?v=uZhWvueTxa0",
+   "announcedAt": "2026-12-30",
+   "keys": [
+    "url:youtube.com/watch?v=uZhWvueTxa0",
+    "yt:uZhWvueTxa0",
+    "title:하나금융그룹 2027 신년맞이 댓글 이벤트 하정우 작가 신년달력"
+   ],
+   "note": "하나TV [하나금융그룹]·하나TV [하나은행] 공동작업 채널(둘 다 기구독)·좋아요(557→558)·댓글 \"하나금융그룹·하나은행 채널 구독·좋아요 완료했습니다! ...\" 게시(@gamethreesang 1초 전 확인). 발표 12/30 댓글.",
+   "no": 1189,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "겨레말큰사전 2026 겨레말 소식통 굿즈 이벤트",
+   "prize": "겨레말 키캡 선물세트 (7명) · 겨레말 선물세트 (10명)",
+   "deadline": "2026-12-27",
+   "url": "https://www.youtube.com/watch?v=kDeWDIPWxkM",
+   "announcedAt": "2026-12-28",
+   "keys": [
+    "url:youtube.com/watch?v=kDeWDIPWxkM",
+    "yt:kDeWDIPWxkM",
+    "title:겨레말큰사전 2026 겨레말 소식통 굿즈 이벤트"
+   ],
+   "note": "겨레말큰사전남북공동편찬사업회 채널(기구독)·댓글 \"구독했습니다! 올해 소식 중 제8기 남측편찬위원회가 새로 구성됐다는 대목이 ...\" 게시(@gamethreesang 0초 전 확인). 발표 12/28 커뮤니티, 구독 유지 조건.",
+   "no": 1190,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
