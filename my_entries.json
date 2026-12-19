@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T13:15:00+09:00",
+ "generatedAt": "2026-12-19T14:05:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1066,
+ "count": 1074,
  "summary": {
-  "total": 1066,
+  "total": 1074,
   "won": 4,
   "lost": 38,
-  "wait": 1024,
+  "wait": 1032,
   "withAnnounce": 389,
   "announcePassed": 119
  },
@@ -4185,9 +4185,209 @@
   "title:건프라연구소와이퍼구독자선물이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-21"
+  },
+  "yt:d1yPGuxlvjg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:마사회TV우리끼리얘긴데2화감상평이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:VOoZ-Z_Hdr4": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "title:현대위아위아한덕후들EP1시청후기이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "yt:-pxtDBNkPIg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:스튜디오죠스까까죠EP8구독자이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:tevBt_0fVMg": {
+   "result": "대기",
+   "announcedAt": "2026-12-25"
+  },
+  "title:정상훈비정상훈구독자댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-25"
+  },
+  "yt:TaX6QYOFZi0": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "title:서울대학교병원강남센터아이콘택트당뇨망막병증감상평": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "yt:KFyhStLu8Sw": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "title:한화솔루션사랑의열매공유우산댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "yt:DnRGAQ8N1b4": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "title:하츠하츠가이드EP6댓글퀴즈": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "yt:UgtKB331TXM": {
+   "result": "대기",
+   "announcedAt": "2026-12-25"
+  },
+  "title:꽃윤희구독자4만돌파감사이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-25"
   }
  },
  "entries": [
+  {
+   "platform": "유튜브",
+   "title": "[꽃윤희] 구독자 4만 돌파 감사 이벤트 (~12/24)",
+   "prize": "엑시트 더 블랙(1명)·믹스 하드볼(1명)·투볼백(2명)·볼타올(3명) · 총 7명",
+   "deadline": "2026-12-24",
+   "url": "https://www.youtube.com/watch?v=UgtKB331TXM",
+   "keys": [
+    "yt:UgtKB331TXM",
+    "title:꽃윤희구독자4만돌파감사이벤트"
+   ],
+   "announcedAt": "2026-12-25",
+   "note": "꽃윤희 신규 구독·좋아요 501→502 · 최애 진승 볼링공 엑시트 더 블랙+이유 댓글 @jangbagunirob 0초 전 확인 · 폼 없음 · 발표 12/25 게시글",
+   "no": 1091,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "하츠 하츠가이드 EP.6 댓글 퀴즈 (~12/24)",
+   "prize": "네이버페이 포인트 5천원권 · 10명",
+   "deadline": "2026-12-24",
+   "url": "https://www.youtube.com/watch?v=DnRGAQ8N1b4",
+   "keys": [
+    "yt:DnRGAQ8N1b4",
+    "title:하츠하츠가이드EP6댓글퀴즈"
+   ],
+   "announcedAt": "2026-12-29",
+   "note": "하츠 구독(기존)·좋아요 471→472 · 정답 \"티오람 미니플러스\" 댓글 @jangbagunirob 0초 전 확인 · 폼 없음 · 발표 12/29 대댓글",
+   "no": 1090,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "한화솔루션 X 사랑의열매 공유우산 댓글 이벤트 (~12/23)",
+   "prize": "커피 모바일 상품권 · 20명",
+   "deadline": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=KFyhStLu8Sw",
+   "keys": [
+    "yt:KFyhStLu8Sw",
+    "title:한화솔루션사랑의열매공유우산댓글이벤트"
+   ],
+   "announcedAt": "2026-12-30",
+   "note": "공동채널 Hanwha Solutions·한화솔루션 케미칼 부문 둘 다 신규 구독·좋아요 460→461 · 공유우산 다시 꽂아두며 다음 사람에게 남길 한마디 댓글 @jangbagunirob 0초 전 확인 · 폼 없음 · 발표 12/30",
+   "no": 1089,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "서울대학교병원 강남센터 아이콘택트 당뇨망막병증 감상평 이벤트 (~12/24)",
+   "prize": "투썸플레이스 아메리카노 R · 10명",
+   "deadline": "2026-12-24",
+   "url": "https://www.youtube.com/watch?v=TaX6QYOFZi0",
+   "keys": [
+    "yt:TaX6QYOFZi0",
+    "title:서울대학교병원강남센터아이콘택트당뇨망막병증감상평"
+   ],
+   "announcedAt": "2026-12-28",
+   "note": "서울대학교병원 강남센터 신규 구독·좋아요 470→471 · 타임라인 01:08·02:02 포함 감상평 댓글 @jangbagunirob 0초 전 확인 · 고정댓글 홈페이지 방문·폼 없음 · 발표 12/28 대댓글",
+   "no": 1088,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "정상훈 비정상훈 구독자 댓글 이벤트 (~12/21)",
+   "prize": "오딧세이 입문용 키트 4종 세트 · 10명",
+   "deadline": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=tevBt_0fVMg",
+   "keys": [
+    "yt:tevBt_0fVMg",
+    "title:정상훈비정상훈구독자댓글이벤트"
+   ],
+   "announcedAt": "2026-12-25",
+   "note": "정상훈 비정상훈 신규 구독·좋아요 892→893 · 비누 졸업하고 오딧세이 관리가 필요한 아버지 사연 댓글 @jangbagunirob 1초 전 확인 · 폼 없음 · 발표 12/25 게시물",
+   "no": 1087,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "스튜디오죠스 까까죠 EP.8 구독자 댓글 퀴즈 (~12/20)",
+   "prize": "배달의민족 5만원권 · 3명",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=-pxtDBNkPIg",
+   "keys": [
+    "yt:-pxtDBNkPIg",
+    "title:스튜디오죠스까까죠EP8구독자이벤트"
+   ],
+   "announcedAt": "",
+   "note": "스튜디오죠스 신규 구독·좋아요 454→455 · 고정댓글 퀴즈 정답 \"그린토마토\" 댓글 @jangbagunirob 0초 전 확인 · 폼 없음 · 발표 미확인",
+   "no": 1086,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "현대위아 시청 후기 남기고 디저트 받자 이벤트 (위아한 덕후들 EP.1) (~12/22)",
+   "prize": "투썸플레이스 떠먹는 스트로베리 초콜릿 생크림 · 10명",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=VOoZ-Z_Hdr4",
+   "keys": [
+    "yt:VOoZ-Z_Hdr4",
+    "title:현대위아위아한덕후들EP1시청후기이벤트"
+   ],
+   "announcedAt": "2026-12-24",
+   "note": "현대위아 구독(기존)·좋아요 589(기존) · e-LSD·Dual e-LSD/GV90 감상 후기 댓글 @jangbagunirob 0초 전 확인 · 고정댓글 참여·폼 없음 · 발표 12/24 커뮤니티",
+   "no": 1085,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "마사회TV 〈우리끼리 얘긴데 2화〉 감상평 이벤트 (~12/20)",
+   "prize": "투썸 아메리카노 · 20명",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=d1yPGuxlvjg",
+   "keys": [
+    "yt:d1yPGuxlvjg",
+    "title:마사회TV우리끼리얘긴데2화감상평이벤트"
+   ],
+   "announcedAt": "",
+   "note": "마사회TV 신규 구독·좋아요(기존 855) · 눈치 게임·회식 에피소드 감상 댓글 @jangbagunirob 0초 전 확인 · 폼 없음 · 발표 미확인",
+   "no": 1084,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
   {
    "platform": "유튜브",
    "title": "\"와이퍼 돌리면 구독자 선물!!\" 일본 우핸들 생존기 댓글 이벤트 (건프라 연구소) (~12/21)",
