@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-19T21:35:15+09:00",
+ "generatedAt": "2026-12-19T21:47:34+09:00",
  "today": "2026-12-19",
  "source": "서브폰 2 장부 944",
- "count": 1219,
+ "count": 1229,
  "summary": {
-  "total": 1219,
+  "total": 1229,
   "won": 1,
   "lost": 23,
-  "wait": 1195,
-  "withAnnounce": 737,
+  "wait": 1205,
+  "withAnnounce": 744,
   "announcePassed": 0
  },
  "byKey": {
@@ -2761,7 +2761,37 @@
   "title:아쿠아 스플래시 댓글 작성하고 아이스크림 받자 이벤트": 1218,
   "url:youtube.com/watch?v=_XHOlzfp_4Y": 1219,
   "yt:_XHOlzfp_4Y": 1219,
-  "title:NH농협상호금융 NH지갑참견 줄이고 싶은 지출 댓글 이벤트": 1219
+  "title:NH농협상호금융 NH지갑참견 줄이고 싶은 지출 댓글 이벤트": 1219,
+  "url:youtube.com/watch?v=eZ5SuKRT9Z8": 1220,
+  "yt:eZ5SuKRT9Z8": 1220,
+  "title:해아래몰 논산딸기 딸기 2행시 댓글 이벤트 4탄": 1220,
+  "url:youtube.com/watch?v=Ra_SZh1wL9Q": 1221,
+  "yt:Ra_SZh1wL9Q": 1221,
+  "title:사부작 라디오 댓글 이벤트 10회 특집": 1221,
+  "url:youtube.com/watch?v=xVrlfg1KObc": 1222,
+  "yt:xVrlfg1KObc": 1222,
+  "title:힐티코리아 2026년 현장 이야기 꿀팁 댓글 이벤트": 1222,
+  "url:youtube.com/watch?v=eDpAysctn6g": 1223,
+  "yt:eDpAysctn6g": 1223,
+  "title:APA 김유철 구독 댓글 이벤트 듀프리 제습함 증정": 1223,
+  "url:youtube.com/watch?v=jatFNJOmZj4": 1224,
+  "yt:jatFNJOmZj4": 1224,
+  "title:뽀꾸 PokooKey EPOMAKER Tide Alice 나눔 이벤트": 1224,
+  "url:youtube.com/watch?v=zJJN0fUpP-k": 1225,
+  "yt:zJJN0fUpP-k": 1225,
+  "title:완쓰캠핑 나만의 동계캠핑 놀이법 구독자 이벤트": 1225,
+  "url:youtube.com/watch?v=B7g1zzhT4HI": 1226,
+  "yt:B7g1zzhT4HI": 1226,
+  "title:추성웅 어벤져스 둠스데이 후기 닥터둠 피규어 팝콘통 무료나눔": 1226,
+  "url:youtube.com/watch?v=iVe0wGukvGE": 1227,
+  "yt:iVe0wGukvGE": 1227,
+  "title:리민 Rimin 리센느 앨범 연말 구독자 이벤트": 1227,
+  "url:youtube.com/watch?v=mC5USoRnsuw": 1228,
+  "yt:mC5USoRnsuw": 1228,
+  "title:IBK기업은행 IBK탐구생활 15탄 ATM 거울 댓글 이벤트": 1228,
+  "url:youtube.com/watch?v=mS56cbUSekI": 1229,
+  "yt:mS56cbUSekI": 1229,
+  "title:키득키득 Keyboard EPOMAKER GALAXY75 구독자 이벤트": 1229
  },
  "entries": [
   {
@@ -23663,6 +23693,186 @@
    ],
    "note": "NH농협상호금융 채널(기구독)·좋아요(929→930)·줄이고 싶은 지출 항목(편의점 커피값) 댓글 게시(@gamethreesang 확인). 발표 2027-01-04 유튜브 커뮤니티.",
    "no": 1219,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[해아래몰] 논산딸기 [딸기] 2행시 댓글 이벤트 4탄",
+   "prize": "논산 설향딸기 1박스",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=eZ5SuKRT9Z8",
+   "announcedAt": "",
+   "keys": [
+    "url:youtube.com/watch?v=eZ5SuKRT9Z8",
+    "yt:eZ5SuKRT9Z8",
+    "title:해아래몰 논산딸기 딸기 2행시 댓글 이벤트 4탄"
+   ],
+   "note": "해아래몰_이벤트알림 채널 신규 구독·좋아요(310, 기완료)·[딸기] 2행시 댓글 게시(@gamethreesang 확인). 발표 고정댓글·쇼츠 예정(일자 미기재).",
+   "no": 1220,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[사부작 라디오] 댓글 이벤트 10회 특집",
+   "prize": "영화티켓·탁상달력·커피상품권 (총 3명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=Ra_SZh1wL9Q",
+   "announcedAt": "2027-01-08",
+   "keys": [
+    "url:youtube.com/watch?v=Ra_SZh1wL9Q",
+    "yt:Ra_SZh1wL9Q",
+    "title:사부작 라디오 댓글 이벤트 10회 특집"
+   ],
+   "note": "사부작 채널 신규 구독·좋아요(510, 기완료)·한 해 기억에 남은 일/새해 소원 댓글 게시(@gamethreesang 확인). 구독·좋아요·댓글 모두 필수 조건 충족. 발표 2027-01-08 영상.",
+   "no": 1221,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[힐티코리아] 2026년 현장 이야기·꿀팁 댓글 이벤트",
+   "prize": "네이버페이 1만 원권 (15명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=xVrlfg1KObc",
+   "announcedAt": "",
+   "keys": [
+    "url:youtube.com/watch?v=xVrlfg1KObc",
+    "yt:xVrlfg1KObc",
+    "title:힐티코리아 2026년 현장 이야기 꿀팁 댓글 이벤트"
+   ],
+   "note": "Hilti Korea 채널 신규 구독·좋아요(115, 기완료)·현장 꿀팁(케이블 양쪽 라벨) 댓글 게시(@gamethreesang 확인). 공식 인스타·페이스북 포함 전 채널 합산 15명 추첨. 발표 해당 콘텐츠 대댓글.",
+   "no": 1222,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[APA 김유철] 구독&댓글 이벤트 듀프리 제습함 증정",
+   "prize": "듀프리 30L 제습함 1대 (1명)",
+   "deadline": "2026-12-30",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=eDpAysctn6g",
+   "announcedAt": "2026-12-31",
+   "keys": [
+    "url:youtube.com/watch?v=eDpAysctn6g",
+    "yt:eDpAysctn6g",
+    "title:APA 김유철 구독 댓글 이벤트 듀프리 제습함 증정"
+   ],
+   "note": "APA 김유철 채널 신규 구독·좋아요(614, 기완료)·\"[참여]\" 포함 댓글 게시(@gamethreesang 확인). 설명의 하이프(하이퍼) 요건은 데스크톱 웹에 버튼이 없어(모바일 앱 전용) 미완 상태. 발표 12/31 유튜브 커뮤니티.",
+   "no": 1223,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[뽀꾸 PokooKey] EPOMAKER Tide Alice 나눔 이벤트",
+   "prize": "EPOMAKER Tide Alice 앨리스 배열 키보드 1대",
+   "deadline": "2026-12-28",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=jatFNJOmZj4",
+   "announcedAt": "2026-12-29",
+   "keys": [
+    "url:youtube.com/watch?v=jatFNJOmZj4",
+    "yt:jatFNJOmZj4",
+    "title:뽀꾸 PokooKey EPOMAKER Tide Alice 나눔 이벤트"
+   ],
+   "note": "뽀꾸 채널 기구독(맞춤설정 알림)·좋아요(360, 기완료)·자유 댓글 게시(@gamethreesang 확인). 인스타 팔로우·하이프는 선택 조건이라 생략. 발표 12/29 커뮤니티.",
+   "no": 1224,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[완쓰캠핑] 나만의 동계캠핑 놀이법 구독자 이벤트",
+   "prize": "완쓰캠핑 구독자 이벤트 경품 (총 2명)",
+   "deadline": "2026-12-26",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=zJJN0fUpP-k",
+   "announcedAt": "2026-12-27",
+   "keys": [
+    "url:youtube.com/watch?v=zJJN0fUpP-k",
+    "yt:zJJN0fUpP-k",
+    "title:완쓰캠핑 나만의 동계캠핑 놀이법 구독자 이벤트"
+   ],
+   "note": "완쓰캠핑 WAN'S CAMPING 채널 신규 구독·좋아요(177, 기완료)·동계캠핑 놀이법 댓글 게시(@gamethreesang 확인). 발표 12/27 저녁 커뮤니티.",
+   "no": 1225,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[추성웅] 어벤져스 둠스데이 후기 + 닥터둠 피규어·팝콘통 무료나눔",
+   "prize": "ZD TOYS 닥터둠 피규어(1명)·닥터둠 팝콘통(1명)",
+   "deadline": "2026-12-25",
+   "deadlineTime": "17:00",
+   "url": "https://www.youtube.com/watch?v=B7g1zzhT4HI",
+   "announcedAt": "2026-12-27",
+   "keys": [
+    "url:youtube.com/watch?v=B7g1zzhT4HI",
+    "yt:B7g1zzhT4HI",
+    "title:추성웅 어벤져스 둠스데이 후기 닥터둠 피규어 팝콘통 무료나눔"
+   ],
+   "note": "추성웅 채널 기구독(맞춤설정 알림)·좋아요(105, 기완료)·\"1번 가질래요\" 포함 댓글 게시(@gamethreesang 확인). 발표 12/27 대댓글.",
+   "no": 1226,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[리민 Rimin] 리센느 앨범 연말 구독자 이벤트",
+   "prize": "리센느 스탠다드 앨범 + QR 앨범 랜덤 1종",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=iVe0wGukvGE",
+   "announcedAt": "2027-01-01",
+   "keys": [
+    "url:youtube.com/watch?v=iVe0wGukvGE",
+    "yt:iVe0wGukvGE",
+    "title:리민 Rimin 리센느 앨범 연말 구독자 이벤트"
+   ],
+   "note": "리민 Rimin 채널 신규 구독·좋아요(217, 기완료)·콘텐츠 희망+응원+\"스탠다드+QR 이벤트 참여\" 포함 4요건 댓글 게시(@gamethreesang 확인). 발표 2027-01-01 커뮤니티.",
+   "no": 1227,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[IBK기업은행] IBK탐구생활 15탄 ATM 거울 댓글 이벤트",
+   "prize": "메가커피 골드망고스무디 (5명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=mC5USoRnsuw",
+   "announcedAt": "2026-12-28",
+   "keys": [
+    "url:youtube.com/watch?v=mC5USoRnsuw",
+    "yt:mC5USoRnsuw",
+    "title:IBK기업은행 IBK탐구생활 15탄 ATM 거울 댓글 이벤트"
+   ],
+   "note": "IBK기업은행 채널 기구독(맞춤설정 알림)·좋아요(599, 기완료)·\"본 적 있다!\" 답 댓글 게시(@gamethreesang 확인). 발표 12/28.",
+   "no": 1228,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[키득키득 Keyboard] EPOMAKER GALAXY75 구독자 이벤트",
+   "prize": "EPOMAKER GALAXY75 (1명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "23:59",
+   "url": "https://www.youtube.com/watch?v=mS56cbUSekI",
+   "announcedAt": "",
+   "keys": [
+    "url:youtube.com/watch?v=mS56cbUSekI",
+    "yt:mS56cbUSekI",
+    "title:키득키득 Keyboard EPOMAKER GALAXY75 구독자 이벤트"
+   ],
+   "note": "키득키득 Keyboard 채널 신규 구독(공개구독)·좋아요(134, 기완료)·\"[EPOMAKER GALAXY75💜🩷]\" 포함 감상 댓글 게시(@gamethreesang 확인). 발표 고정댓글·대댓글(일자 미기재).",
+   "no": 1229,
    "appliedAt": "2026-12-19",
    "result": "대기"
   }
