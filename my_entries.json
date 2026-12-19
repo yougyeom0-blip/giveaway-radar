@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T11:55:00+09:00",
+ "generatedAt": "2026-12-19T11:16:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1021,
+ "count": 1022,
  "summary": {
-  "total": 1021,
+  "total": 1022,
   "won": 3,
   "lost": 39,
-  "wait": 979,
+  "wait": 980,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -3965,6 +3965,22 @@
   "title:공기마트크리스마스퀴즈": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "insta:Dg5y007kUVW": {
+   "result": "대기",
+   "announcedAt": "2027-01-06"
+  },
+  "gform:1FAIpQLSc45D0sW3pioP9DvzzHsMFi_hFIagvTnZXE9AGjl3N0emImBw": {
+   "result": "대기",
+   "announcedAt": "2027-01-06"
+  },
+  "url:forms.gle/3edvCAvDXvEqHC42A": {
+   "result": "대기",
+   "announcedAt": "2027-01-06"
+  },
+  "title:별바다부산산타우체국": {
+   "result": "대기",
+   "announcedAt": "2027-01-06"
   }
  },
  "entries": [
@@ -21681,6 +21697,25 @@
    "announcedAt": "",
    "note": "@airmart.home 신규 팔로우·좋아요 820→821 · 정답 3번(욕실용 환풍기) 댓글 \"정답 3번이요! 메리 크리스마스되세요\" 지금 노출 · 폼 없음 · 발표 미공지",
    "no": 1038,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램+구글폼",
+   "title": "[별바다부산 × 버비] 별바다부산 산타우체국 | 2027 캘린더 증정 이벤트",
+   "prize": "2027 탁상 캘린더 및 엽서 굿즈 (200명)",
+   "deadline": "2026-12-28",
+   "url": "https://www.instagram.com/p/Dg5y007kUVW/",
+   "keys": [
+    "insta:Dg5y007kUVW",
+    "gform:1FAIpQLSc45D0sW3pioP9DvzzHsMFi_hFIagvTnZXE9AGjl3N0emImBw",
+    "url:forms.gle/3edvCAvDXvEqHC42A",
+    "title:별바다부산산타우체국"
+   ],
+   "announcedAt": "2027-01-06",
+   "note": "@starrynightbusan 신규 팔로우·좋아요 349→350 · 댓글 \"새해에는 부산 밤바다를 바라보며 소중한 사람들과 따뜻한 시간을 보내고 싶어요 🌊\" 노출 확인 · 구글폼(yougyeom0·댓글 캡처 byeolbada_comment_proof.jpg·팔로우 캡처 byeolbada_follow_proof.jpg 업로드·이진호·***-****-****·경상남도 진주시 상대로143번길 6 대명원룸 301호·52779·동의) → \"응답이 기록되었습니다\" · 발표 2027-01-06",
+   "no": 1039,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
