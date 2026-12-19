@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-19T21:59:23+09:00",
+ "generatedAt": "2026-12-19T22:10:43+09:00",
  "today": "2026-12-19",
  "source": "서브폰 2 장부 944",
- "count": 1240,
+ "count": 1244,
  "summary": {
-  "total": 1240,
+  "total": 1244,
   "won": 1,
   "lost": 23,
-  "wait": 1216,
-  "withAnnounce": 752,
+  "wait": 1220,
+  "withAnnounce": 756,
   "announcePassed": 0
  },
  "byKey": {
@@ -2835,7 +2835,23 @@
   "url:youtube.com/watch?v=24VBjIZeWeY": 1240,
   "yt:24VBjIZeWeY": 1240,
   "youtube:24VBjIZeWeY": 1240,
-  "title:서울시 잡담의 미학 시즌2 AI 통역 창구 서울 지하철 댓글 이벤트": 1240
+  "title:서울시 잡담의 미학 시즌2 AI 통역 창구 서울 지하철 댓글 이벤트": 1240,
+  "url:youtube.com/watch?v=KiO-PXhoc4U": 1241,
+  "yt:KiO-PXhoc4U": 1241,
+  "youtube:KiO-PXhoc4U": 1241,
+  "title:파크골프에서 골프처럼 치면 스코어 다 망칩니다 댓글 이벤트": 1241,
+  "url:youtube.com/watch?v=__IvJbdA2AM": 1242,
+  "yt:__IvJbdA2AM": 1242,
+  "youtube:__IvJbdA2AM": 1242,
+  "title:리리 기술 맞아요 철권태그2 기술스왑 콤보 구독자 이벤트": 1242,
+  "url:youtube.com/watch?v=JnUliorC0Aw": 1243,
+  "yt:JnUliorC0Aw": 1243,
+  "youtube:JnUliorC0Aw": 1243,
+  "title:천안 역사 여행 독립운동가 퀴즈 호두과자 댓글 맞추면": 1243,
+  "url:youtube.com/watch?v=f_uoVrExBdU": 1244,
+  "yt:f_uoVrExBdU": 1244,
+  "youtube:f_uoVrExBdU": 1244,
+  "title:파크골프 스윙 잘해도 점수 안 나오는 이유 고수들이 말하는 4가지 코스 공략법": 1244
  },
  "entries": [
   {
@@ -24115,6 +24131,78 @@
    ],
    "note": "서울시·조수빈큐레이션 공동채널 2곳 신규 구독·좋아요(545→546)·\"내가 꼽은 서울 지하철 최고의 혜택은 [기후동행패스]다!\" 포함 소감 댓글 게시(@gamethreesang 확인). 발표 12/28.",
    "no": 1240,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[하이샷파크골프 아카데미] 파크골프에서 골프처럼 치면 스코어 다 망칩니다 댓글 이벤트",
+   "prize": "브라마 DM-01 엘리게이터 · 1명",
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=KiO-PXhoc4U",
+   "announcedAt": "2026-12-26",
+   "keys": [
+    "url:youtube.com/watch?v=KiO-PXhoc4U",
+    "yt:KiO-PXhoc4U",
+    "title:파크골프에서 골프처럼 치면 스코어 다 망칩니다 댓글 이벤트"
+   ],
+   "note": "하이샷파크골프 아카데미 기구독·좋아요(369→370)·영상 속 키워드 3개(퍼포먼스, 엘리게이터, 스위트 스팟) 포함 응원 댓글 게시(@gamethreesang 확인). 응모기간 12/12~12/25, 발표 12/26 채널 커뮤니티.",
+   "no": 1241,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[TekkenFactory] 리리 기술 맞아요? 철권태그2 기술스왑 콤보 구독자 이벤트",
+   "prize": "배달의민족 모바일 상품권 2만원권 (3명)",
+   "deadline": "2026-12-26",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=__IvJbdA2AM",
+   "announcedAt": "2026-12-27",
+   "keys": [
+    "url:youtube.com/watch?v=__IvJbdA2AM",
+    "yt:__IvJbdA2AM",
+    "title:리리 기술 맞아요 철권태그2 기술스왑 콤보 구독자 이벤트"
+   ],
+   "note": "TekkenFactory 기구독·좋아요(217→218)·영상 끝 퀴즈 정답(엔젤이 카즈야의 기술을, 데빌진이 라스의 기술을 사용하는 기술스왑 콤보) 댓글 게시(@gamethreesang 확인). 참여기간 12/19~12/26, 발표 12/27 커뮤니티 공지 또는 멘션.",
+   "no": 1242,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[역사 보나쌤] 댓글 맞추면 호두과자 증정 천안 역사 여행 & 독립운동가 퀴즈",
+   "prize": "천안 호두과자 (3명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=JnUliorC0Aw",
+   "announcedAt": "2027-01-01",
+   "keys": [
+    "url:youtube.com/watch?v=JnUliorC0Aw",
+    "yt:JnUliorC0Aw",
+    "title:천안 역사 여행 독립운동가 퀴즈 호두과자 댓글 맞추면"
+   ],
+   "note": "역사 보나쌤 기구독·좋아요(394→395)·퀴즈 정답(윤동주 시인, 영상 2:26 《길》) 댓글 게시(@gamethreesang 확인). 참여기간 12/18~12/31, 발표 2027-01-01 댓글 안내.",
+   "no": 1243,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[하이샷파크골프 아카데미] 파크골프 스윙 잘해도 점수 안 나오는 이유 고수들의 4가지 코스 공략법 댓글 이벤트",
+   "prize": "엑트온 이지무브 V2 파크골프화 (5명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=f_uoVrExBdU",
+   "announcedAt": "2026-12-25",
+   "keys": [
+    "url:youtube.com/watch?v=f_uoVrExBdU",
+    "yt:f_uoVrExBdU",
+    "title:파크골프 스윙 잘해도 점수 안 나오는 이유 고수들이 말하는 4가지 코스 공략법"
+   ],
+   "note": "하이샷파크골프 아카데미 기구독·좋아요(394→395)·영상 속 숨은 키워드 3개(엑트온 이지무브 V2, 경량화, 가성비) 포함 응원 댓글 게시(@gamethreesang 확인). 응모기간 12/08~12/22, 발표 12/25 채널 커뮤니티. (12-24~31 범위 밖 12-22 잔여 후보 추가 응모.)",
+   "no": 1244,
    "appliedAt": "2026-12-19",
    "result": "대기"
   }
