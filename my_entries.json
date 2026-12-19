@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T12:15:00+09:00",
+ "generatedAt": "2026-12-19T12:25:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1045,
+ "count": 1046,
  "summary": {
-  "total": 1045,
+  "total": 1046,
   "won": 3,
   "lost": 39,
-  "wait": 1003,
+  "wait": 1004,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -4185,6 +4185,14 @@
   "title:하나투어선글라스에비친밍글러맞히기EVENT": {
    "result": "대기",
    "announcedAt": "2026-12-23"
+  },
+  "insta:DhBwhnFgSgI": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:브레인스쿨씨키의크리스마스다른그림찾기": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -22316,6 +22324,23 @@
    "announcedAt": "2026-12-23",
    "note": "@hanatour_official 팔로우(기존)·좋아요 1100→1101 · @juho_jang91 멘션+정답 \"8명\"+함께 떠나고 싶은 한마디 댓글 게시(1339→1340) · 발표 12/23 개별 DM",
    "no": 1062,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "브레인스쿨 씨키의 크리스마스 다른 그림 찾기 (~12/21)",
+   "prize": "투썸플레이스 스초생 · 배스킨라빈스 파인트 · 메가커피 핫초코 (57명)",
+   "deadline": "2026-12-21",
+   "url": "https://www.instagram.com/p/DhBwhnFgSgI/",
+   "keys": [
+    "insta:DhBwhnFgSgI",
+    "title:브레인스쿨씨키의크리스마스다른그림찾기"
+   ],
+   "announcedAt": "",
+   "note": "@brainschool_hansol 신규 팔로우·좋아요 675→676 · 다른 그림 5곳(산타모자·트리 별→천사·지팡이→빨간구슬·선물상자 색·노란상자 숫자)+해시태그 #브레인스쿨 #씽키의크리스마스 #다른그림찾기 댓글 게시(725) · 폼 없음 · 친구 태그는 선택이라 생략",
+   "no": 1063,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
