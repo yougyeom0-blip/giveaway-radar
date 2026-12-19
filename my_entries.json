@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T14:05:00+09:00",
+ "generatedAt": "2026-12-19T14:20:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1074,
+ "count": 1075,
  "summary": {
-  "total": 1074,
+  "total": 1075,
   "won": 4,
   "lost": 38,
-  "wait": 1032,
+  "wait": 1033,
   "withAnnounce": 389,
   "announcePassed": 119
  },
@@ -4249,9 +4249,34 @@
   "title:꽃윤희구독자4만돌파감사이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-25"
+  },
+  "yt:qWiJNoZEW4w": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:영어는세라쌤EEA낭독편교재댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
+  {
+   "platform": "유튜브",
+   "title": "영어는 세라쌤 EEA 낭독편 교재 댓글 이벤트 (~12/23)",
+   "prize": "EEA 낭독편 본권 교재 · 5명",
+   "deadline": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=qWiJNoZEW4w",
+   "keys": [
+    "yt:qWiJNoZEW4w",
+    "title:영어는세라쌤EEA낭독편교재댓글이벤트"
+   ],
+   "announcedAt": "",
+   "note": "영어는 세라쌤 신규 구독·좋아요 49→50 · \"내가 이 책을 받고 싶은 이유\" 댓글 @jangbagunirob 0초 전 확인 · 폼 없음 · 당첨 댓글 대댓글 안내(정보 입력 12/27)",
+   "no": 1092,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
   {
    "platform": "유튜브",
    "title": "[꽃윤희] 구독자 4만 돌파 감사 이벤트 (~12/24)",
