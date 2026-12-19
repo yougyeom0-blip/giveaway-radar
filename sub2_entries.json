@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-19T14:49:09+09:00",
+ "generatedAt": "2026-12-19T14:50:31+09:00",
  "today": "2026-12-19",
  "source": "서브폰 2 장부 944",
- "count": 1190,
+ "count": 1191,
  "summary": {
-  "total": 1190,
+  "total": 1191,
   "won": 1,
   "lost": 23,
-  "wait": 1166,
-  "withAnnounce": 712,
+  "wait": 1167,
+  "withAnnounce": 713,
   "announcePassed": 0
  },
  "byKey": {
@@ -2672,7 +2672,10 @@
   "title:하나금융그룹 2027 신년맞이 댓글 이벤트 하정우 작가 신년달력": 1189,
   "url:youtube.com/watch?v=kDeWDIPWxkM": 1190,
   "yt:kDeWDIPWxkM": 1190,
-  "title:겨레말큰사전 2026 겨레말 소식통 굿즈 이벤트": 1190
+  "title:겨레말큰사전 2026 겨레말 소식통 굿즈 이벤트": 1190,
+  "url:linkseller.net/ecolove62": 1191,
+  "gform:1FAIpQLSe3Fgs2if48_7-s_5-eyyC0pBAfEWrOfhwn06wM7THNB0HytA": 1191,
+  "title:2026 하반기 친환경농업 인식 및 홍보사업 만족도 소비자 설문조사": 1191
  },
  "entries": [
   {
@@ -23049,6 +23052,24 @@
    ],
    "note": "겨레말큰사전남북공동편찬사업회 채널(기구독)·댓글 \"구독했습니다! 올해 소식 중 제8기 남측편찬위원회가 새로 구성됐다는 대목이 ...\" 게시(@gamethreesang 0초 전 확인). 발표 12/28 커뮤니티, 구독 유지 조건.",
    "no": 1190,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026 하반기 친환경농업 인식 및 홍보사업 만족도 소비자 설문조사",
+   "prize": "유기농 백미 1kg+유기농 찰보리 500g (230명)",
+   "deadline": "2026-12-22",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSe3Fgs2if48_7-s_5-eyyC0pBAfEWrOfhwn06wM7THNB0HytA/viewform",
+   "announcedAt": "2026-12-23",
+   "keys": [
+    "url:linkseller.net/ecolove62",
+    "gform:1FAIpQLSe3Fgs2if48_7-s_5-eyyC0pBAfEWrOfhwn06wM7THNB0HytA",
+    "title:2026 하반기 친환경농업 인식 및 홍보사업 만족도 소비자 설문조사"
+   ],
+   "note": "링크허브(linkseller.net/ecolove62)에서 소비자 설문 구글폼 링크 확인 → 75문항(5파트) 스크립트 제출 ok=true(성함·연락처·주소, 남·31~35세·경상남도·1인가구·사무/기술직·4년제 대졸 등). 발표 12/23.",
+   "no": 1191,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
