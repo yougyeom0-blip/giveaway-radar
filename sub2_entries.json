@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-19T21:47:34+09:00",
+ "generatedAt": "2026-12-19T21:59:23+09:00",
  "today": "2026-12-19",
  "source": "서브폰 2 장부 944",
- "count": 1229,
+ "count": 1240,
  "summary": {
-  "total": 1229,
+  "total": 1240,
   "won": 1,
   "lost": 23,
-  "wait": 1205,
-  "withAnnounce": 744,
+  "wait": 1216,
+  "withAnnounce": 752,
   "announcePassed": 0
  },
  "byKey": {
@@ -2791,7 +2791,51 @@
   "title:IBK기업은행 IBK탐구생활 15탄 ATM 거울 댓글 이벤트": 1228,
   "url:youtube.com/watch?v=mS56cbUSekI": 1229,
   "yt:mS56cbUSekI": 1229,
-  "title:키득키득 Keyboard EPOMAKER GALAXY75 구독자 이벤트": 1229
+  "title:키득키득 Keyboard EPOMAKER GALAXY75 구독자 이벤트": 1229,
+  "url:youtube.com/watch?v=rM0COj3HEhY": 1230,
+  "yt:rM0COj3HEhY": 1230,
+  "youtube:rM0COj3HEhY": 1230,
+  "title:개달음수업 구독자 이벤트 불교 상식 퀴즈 10문제 몇 개나 맞히실까요": 1230,
+  "url:youtube.com/watch?v=VH7OsIEs3Dg": 1231,
+  "yt:VH7OsIEs3Dg": 1231,
+  "youtube:VH7OsIEs3Dg": 1231,
+  "title:Jae Jo 천사들의 노래가 Jaes Praise 악보나눔이벤트": 1231,
+  "url:youtube.com/watch?v=4VVj2wBsNgk": 1232,
+  "yt:4VVj2wBsNgk": 1232,
+  "youtube:4VVj2wBsNgk": 1232,
+  "title:평창그린톡톡 6행시 댓글 이벤트": 1232,
+  "url:youtube.com/watch?v=DDqXuUp-zJI": 1233,
+  "yt:DDqXuUp-zJI": 1233,
+  "youtube:DDqXuUp-zJI": 1233,
+  "title:뽑기구니 제3화 구니의 뽑기 대잔치 구독자 이벤트까지": 1233,
+  "url:youtube.com/watch?v=G8M0V7BvHUg": 1234,
+  "yt:G8M0V7BvHUg": 1234,
+  "youtube:G8M0V7BvHUg": 1234,
+  "title:걸으니기부니좋다 8화 퀴즈 이벤트": 1234,
+  "url:youtube.com/watch?v=9UEQyQwsrpU": 1235,
+  "yt:9UEQyQwsrpU": 1235,
+  "youtube:9UEQyQwsrpU": 1235,
+  "title:규제합리화 퀴즈 댓글 이벤트 1탄": 1235,
+  "url:youtube.com/watch?v=njydMz50Hh8": 1236,
+  "yt:njydMz50Hh8": 1236,
+  "youtube:njydMz50Hh8": 1236,
+  "title:CJ그룹 요즘그거어때 EP.5 퀴진케이 명예 일일셰프 K-푸드 댓글 이벤트": 1236,
+  "url:youtube.com/watch?v=61_WtvVSCh8": 1237,
+  "yt:61_WtvVSCh8": 1237,
+  "youtube:61_WtvVSCh8": 1237,
+  "title:성남시 이명화X성남 판교 IT사전 댓글 이벤트": 1237,
+  "url:youtube.com/watch?v=VOoZ-Z_Hdr4": 1238,
+  "yt:VOoZ-Z_Hdr4": 1238,
+  "youtube:VOoZ-Z_Hdr4": 1238,
+  "title:현대위아 위아한 덕후들 F1 추월은 왜 코너에서 갈릴까": 1238,
+  "url:youtube.com/watch?v=OAO2BCRgrU4": 1239,
+  "yt:OAO2BCRgrU4": 1239,
+  "youtube:OAO2BCRgrU4": 1239,
+  "title:모두백과 스탠바디미 빙판길 교통사고 편 댓글 이벤트": 1239,
+  "url:youtube.com/watch?v=24VBjIZeWeY": 1240,
+  "yt:24VBjIZeWeY": 1240,
+  "youtube:24VBjIZeWeY": 1240,
+  "title:서울시 잡담의 미학 시즌2 AI 통역 창구 서울 지하철 댓글 이벤트": 1240
  },
  "entries": [
   {
@@ -23873,6 +23917,204 @@
    ],
    "note": "키득키득 Keyboard 채널 신규 구독(공개구독)·좋아요(134, 기완료)·\"[EPOMAKER GALAXY75💜🩷]\" 포함 감상 댓글 게시(@gamethreesang 확인). 발표 고정댓글·대댓글(일자 미기재).",
    "no": 1229,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[개달음수업] 구독자 이벤트｜불교 상식 퀴즈 10문제",
+   "prize": "개달음수업 굿즈 (정답자 중 추첨)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=rM0COj3HEhY",
+   "announcedAt": "",
+   "keys": [
+    "url:youtube.com/watch?v=rM0COj3HEhY",
+    "yt:rM0COj3HEhY",
+    "title:개달음수업 구독자 이벤트 불교 상식 퀴즈 10문제 몇 개나 맞히실까요"
+   ],
+   "note": "개달음수업 채널 기구독·좋아요(124→125)·정답 10개 번호(3-1-2-3-1-2-1-3-2-1) 댓글 게시(@gamethreesang 확인). 발표 12/20 이후 채널 커뮤니티. 구독은 필수 아님(기구독 유지).",
+   "no": 1230,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[Jae Jo] 천사들의 노래가 Jae's Praise 악보나눔이벤트",
+   "prize": "천사들의 노래가 Jae's Praise 악보 PDF · 50명",
+   "deadline": "2026-12-25",
+   "deadlineTime": "23:59",
+   "url": "https://www.youtube.com/watch?v=VH7OsIEs3Dg",
+   "announcedAt": "2026-12-26",
+   "keys": [
+    "url:youtube.com/watch?v=VH7OsIEs3Dg",
+    "yt:VH7OsIEs3Dg",
+    "title:Jae Jo 천사들의 노래가 Jaes Praise 악보나눔이벤트"
+   ],
+   "note": "Jae Jo 채널 기구독·좋아요(12→13)·찬송가 편곡 감상 댓글 게시(@gamethreesang 확인). 영상 설명상 참여 기간 12/14~12/25 23:59(events.json은 12/20으로 표기). 발표 12/26 오후 3시 댓글. 악보 수령은 당첨 시 카카오톡 채널 아이디 안내.",
+   "no": 1231,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[평창군농업기술센터] 평창그린톡톡 6행시 댓글 이벤트",
+   "prize": "평창 농산물",
+   "deadline": "2026-12-20",
+   "deadlineTime": "18:00",
+   "url": "https://www.youtube.com/watch?v=4VVj2wBsNgk",
+   "announcedAt": "",
+   "keys": [
+    "url:youtube.com/watch?v=4VVj2wBsNgk",
+    "yt:4VVj2wBsNgk",
+    "title:평창그린톡톡 6행시 댓글 이벤트"
+   ],
+   "note": "평창그린톡톡 채널 기구독·좋아요(701→702)·\"평창그린톡톡\" 6행시 댓글 게시(@gamethreesang 확인). 고정댓글 기준 12/20 18시 마감. 발표일 미기재.",
+   "no": 1232,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[뽑기구니] 제3화 구니의 뽑기 대잔치 구독자 이벤트",
+   "prize": "인형·피규어 선물 세트(3명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "23:59",
+   "url": "https://www.youtube.com/watch?v=DDqXuUp-zJI",
+   "announcedAt": "2026-12-22",
+   "keys": [
+    "url:youtube.com/watch?v=DDqXuUp-zJI",
+    "yt:DDqXuUp-zJI",
+    "title:뽑기구니 제3화 구니의 뽑기 대잔치 구독자 이벤트까지"
+   ],
+   "note": "뽑기구니 채널 기구독·좋아요(234→235)·1번(짱구 미니 크로스백) 희망 응원 댓글 게시(@gamethreesang 확인). 발표 12/22 영상 업로드.",
+   "no": 1233,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[걸으니기부니좋다] 8화 인왕산 퀴즈 댓글 이벤트",
+   "prize": "세븐일레븐 모바일 상품권 5천원권 (10명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=G8M0V7BvHUg",
+   "announcedAt": "2026-12-24",
+   "keys": [
+    "url:youtube.com/watch?v=G8M0V7BvHUg",
+    "yt:G8M0V7BvHUg",
+    "title:걸으니기부니좋다 8화 퀴즈 이벤트"
+   ],
+   "note": "채널이노엔(CH_inno.N) 기구독·좋아요(372→373)·정답 \"1번 날개\"+시청 소감 댓글 게시(@gamethreesang 확인). 발표 12/24 댓글 답글.",
+   "no": 1234,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[총리실 규제네] 규제합리화 퀴즈 댓글 이벤트 1탄",
+   "prize": "치킨 20명",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=9UEQyQwsrpU",
+   "announcedAt": "",
+   "keys": [
+    "url:youtube.com/watch?v=9UEQyQwsrpU",
+    "yt:9UEQyQwsrpU",
+    "title:규제합리화 퀴즈 댓글 이벤트 1탄"
+   ],
+   "note": "총리실 규제네 채널 기구독·좋아요(642→643)·정답 \"4번\"+소감 댓글 게시(@gamethreesang 확인). 발표일 미기재.",
+   "no": 1235,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[CJ그룹] 요즘그거어때 EP.5 퀴진케이 일일셰프 댓글 이벤트",
+   "prize": "퀴진케이 빌롱 식사권 2인 / 뚜레쥬르 2만원권 / 메가커피 기프티콘 (9명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=njydMz50Hh8",
+   "announcedAt": "2026-12-28",
+   "keys": [
+    "url:youtube.com/watch?v=njydMz50Hh8",
+    "yt:njydMz50Hh8",
+    "title:CJ그룹 요즘그거어때 EP.5 퀴진케이 명예 일일셰프 K-푸드 댓글 이벤트"
+   ],
+   "note": "CJ그룹 채널 기구독·좋아요(498→499)·\"고추장 보쌈\" 나만의 K-푸드 메뉴+이유 댓글 게시(@gamethreesang 확인). 발표 12/28 대댓글. 1등은 지정일 방문(서울 강남) 조건.",
+   "no": 1236,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[성남시 이명화X성남] 판교 IT사전 댓글 이벤트",
+   "prize": "커피쿠폰 (30명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=61_WtvVSCh8",
+   "announcedAt": "2026-12-28",
+   "keys": [
+    "url:youtube.com/watch?v=61_WtvVSCh8",
+    "yt:61_WtvVSCh8",
+    "title:성남시 이명화X성남 판교 IT사전 댓글 이벤트"
+   ],
+   "note": "성남TV 기구독(공개)·좋아요(739→740)·판교 IT용어 \"알고리즘\"을 명화씨 말투로 풀어 댓글 게시(@gamethreesang 확인). 발표 12/28 성남TV 게시물.",
+   "no": 1237,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[현대위아] 위아한 덕후들 EP.1 e-LSD 시청 후기 이벤트",
+   "prize": "투썸플레이스 떠먹는 스트로베리 초콜릿 생크림 · 10명",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=VOoZ-Z_Hdr4",
+   "announcedAt": "2026-12-24",
+   "keys": [
+    "url:youtube.com/watch?v=VOoZ-Z_Hdr4",
+    "yt:VOoZ-Z_Hdr4",
+    "title:현대위아 위아한 덕후들 F1 추월은 왜 코너에서 갈릴까"
+   ],
+   "note": "현대위아 채널 신규 구독·좋아요(676→677)·솔직 시청 후기 댓글 게시(@gamethreesang 확인). 발표 12/24 대댓글.",
+   "no": 1238,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[모두백과 stanbodyme] 빙판길 교통사고 편 댓글 이벤트",
+   "prize": "투썸플레이스 기프티콘 1명",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=OAO2BCRgrU4",
+   "announcedAt": "2026-12-24",
+   "keys": [
+    "url:youtube.com/watch?v=OAO2BCRgrU4",
+    "yt:OAO2BCRgrU4",
+    "title:모두백과 스탠바디미 빙판길 교통사고 편 댓글 이벤트"
+   ],
+   "note": "모두백과 채널 신규 구독·좋아요(159→160)·다음에 다뤘으면 하는 주제(겨울철 혈압 변동·머리 부딪침 응급실 기준) 추천 댓글 게시(@gamethreesang 확인). 발표 12/24 대댓글.",
+   "no": 1239,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[서울시 잡담의 미학 시즌2] AI 통역 서울 지하철 댓글 이벤트",
+   "prize": "T사 커피 쿠폰 1만원권 (10명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=24VBjIZeWeY",
+   "announcedAt": "2026-12-28",
+   "keys": [
+    "url:youtube.com/watch?v=24VBjIZeWeY",
+    "yt:24VBjIZeWeY",
+    "title:서울시 잡담의 미학 시즌2 AI 통역 창구 서울 지하철 댓글 이벤트"
+   ],
+   "note": "서울시·조수빈큐레이션 공동채널 2곳 신규 구독·좋아요(545→546)·\"내가 꼽은 서울 지하철 최고의 혜택은 [기후동행패스]다!\" 포함 소감 댓글 게시(@gamethreesang 확인). 발표 12/28.",
+   "no": 1240,
    "appliedAt": "2026-12-19",
    "result": "대기"
   }
