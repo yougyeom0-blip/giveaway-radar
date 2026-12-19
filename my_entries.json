@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T11:55:00+09:00",
+ "generatedAt": "2026-12-19T12:02:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1038,
+ "count": 1039,
  "summary": {
-  "total": 1038,
+  "total": 1039,
   "won": 3,
   "lost": 39,
-  "wait": 996,
+  "wait": 997,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -4121,6 +4121,14 @@
   "title:장윤슬겨울느낌청순촉촉메이크업grwm": {
    "result": "대기",
    "announcedAt": "2026-12-21"
+  },
+  "insta:DhCw1I9E1wa": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "title:제주인놀다연말문화행사3곳댓글": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
   }
  },
  "entries": [
@@ -22131,6 +22139,23 @@
    "announcedAt": "2026-12-21",
    "note": "장윤슬 Jang Yoonseul 신규 구독·좋아요 83→84 · 뷰티시스 앰플이 필요한 사연 댓글 @jangbagunirob 0초 전 노출 확인 · 폼 없음 · 발표 12/21 유튜브 커뮤니티",
    "no": 1055,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "연말 문화행사 3곳 댓글로 컴포즈 만원 받자 이벤트 (제주인놀다)",
+   "prize": "컴포즈커피 모바일 금액권 1만원권 (84명)",
+   "deadline": "2026-12-21",
+   "url": "https://www.instagram.com/p/DhCw1I9E1wa/",
+   "keys": [
+    "insta:DhCw1I9E1wa",
+    "title:제주인놀다연말문화행사3곳댓글"
+   ],
+   "announcedAt": "2026-12-24",
+   "note": "@jejunolda 신규 팔로우·게시글 좋아요 879→880 · 요청대로 연말에 보고 싶은 문화행사 3가지(김만덕, 기록이 되다·이순려 개인전 홈잉·제주 파빌리온 하나의 오름들) 댓글 0초 전 노출 확인(884→885) · 폼 없음 · 발표 12/24",
+   "no": 1056,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
