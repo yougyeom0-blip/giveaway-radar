@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-19T08:50:00+09:00",
+ "generatedAt": "2026-12-19T10:15:00+09:00",
  "today": "2026-12-19",
- "source": "서브폰 1 장부 813",
- "count": 813,
+ "source": "서브폰 1 장부 821",
+ "count": 821,
  "summary": {
-  "total": 813,
-  "won": 1,
+  "total": 821,
+  "won": 2,
   "lost": 12,
-  "wait": 800
+  "wait": 807
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1363,7 +1363,30 @@
   "title:CJ그룹나만의K푸드식사권이벤트": 812,
   "yt:AgILcRBPdB0": 813,
   "title:2026미스터사운드오디오어워즈댓글이벤트": 813,
-  "gform:1FAIpQLScyGjuhOFfq-6SLtglNey0rj7Nvj8EfWp6oSh2NKdgKlSKwQQ": 753
+  "gform:1FAIpQLScyGjuhOFfq-6SLtglNey0rj7Nvj8EfWp6oSh2NKdgKlSKwQQ": 753,
+  "gform:1FAIpQLSdM3jhYLTScfKSD-nUk3mQjBz--N1UVDeGAMQ_0ESgA8B_c3A": 814,
+  "url:docs.google.com/forms/d/e/1FAIpQLSdM3jhYLTScfKSD-nUk3mQjBz--N1UVDeGAMQ_0ESgA8B_c3A": 814,
+  "title:2026인천항만공사SNS만족도조사": 814,
+  "naverform:4CHXW3cnCju": 815,
+  "url:form.naver.com/response/4CHXW3cnCju": 815,
+  "title:2026년도광주북구SNS채널만족도조사": 815,
+  "naverform:GwU6sGLussh": 816,
+  "url:form.naver.com/response/GwU6sGLussh": 816,
+  "title:대전광역시동구SNS채널만족도조사이벤트": 816,
+  "naverform:F3wdl4sNccc": 817,
+  "url:form.naver.com/response/F3wdl4sNccc": 817,
+  "title:한국지식재산보호원SNS만족도조사이벤트": 817,
+  "naverform:Gd9NxO7tNxg": 818,
+  "url:form.naver.com/response/Gd9NxO7tNxg": 818,
+  "title:양극화완화정책제안공모": 818,
+  "naverform:BTPcSQhcKOc": 819,
+  "url:form.naver.com/response/BTPcSQhcKOc": 819,
+  "title:한국중부발전비전2040전략공유도설문조사이벤트": 819,
+  "url:kepcoquiz.kr/": 820,
+  "title:전력을다해맞혀라전력퀴즈2차": 820,
+  "gform:1FAIpQLSfC9he2WWVhJF0i5G0vRAZeonpffsDof3uYbQP3vRYZvBKAMQ": 821,
+  "url:docs.google.com/forms/d/e/1FAIpQLSfC9he2WWVhJF0i5G0vRAZeonpffsDof3uYbQP3vRYZvBKAMQ": 821,
+  "title:전남문화재단2026년SNS구독설문조사이벤트": 821
  },
  "entries": [
   {
@@ -7440,9 +7463,9 @@
    "deadline": "2026-12-16",
    "deadlineTime": "",
    "url": "https://www.instagram.com/p/DgoPBuMHzWS/",
-   "result": "대기",
-   "announcedAt": "",
-   "note": "팔로우 상태(팔로잉) 확인·좋아요 후 '헛개차이' 필요한 지인 태그(@gongsihyeog3)+사연 댓글 게시. 게시 직후 댓글 수 477→478, 재확인 시 479.",
+   "result": "당첨",
+   "announcedAt": "2026-12-18",
+   "note": "팔로우 상태(팔로잉) 확인·좋아요 후 '헛개차이' 필요한 지인 태그(@gongsihyeog3)+사연 댓글 게시. 게시 직후 댓글 수 477→478, 재확인 시 479 · 12-18 인스타 DM 당첨 확인",
    "keys": [
     "url:instagram.com/p/DgoPBuMHzWS",
     "ig:DgoPBuMHzWS",
@@ -14876,6 +14899,149 @@
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램+구글폼",
+   "title": "2026 인천항만공사 SNS 만족도 조사",
+   "prize": "투썸 커피 & 디저트 세트 (100명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdM3jhYLTScfKSD-nUk3mQjBz--N1UVDeGAMQ_0ESgA8B_c3A/viewform",
+   "keys": [
+    "gform:1FAIpQLSdM3jhYLTScfKSD-nUk3mQjBz--N1UVDeGAMQ_0ESgA8B_c3A",
+    "url:docs.google.com/forms/d/e/1FAIpQLSdM3jhYLTScfKSD-nUk3mQjBz--N1UVDeGAMQ_0ESgA8B_c3A",
+    "title:2026인천항만공사SNS만족도조사"
+   ],
+   "note": "인스타 이벤트 게시물 → 구글폼 4p(연령대 30대·거주지 그 외 지역·이벤트 본 곳 인스타그램·구독 채널 인스타그램·참여 이유·유용 콘텐츠·재미있게 본 콘텐츠 1개·만족도 최고·보고 싶은 콘텐츠·바라는 점·동의·이름·연락처·인스타그램/jamesgyeom) 제출 완료(\"응모가 완료됐어요!\" 확인) · @incheon_port_authority 기존 팔로우 확인 · 발표 12/30 개별 문자(폼 안내의 게시물 \"참여 완료\" 댓글은 미작성)",
+   "announcedAt": "2026-12-30",
+   "no": 814,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "2026년도 광주 북구 SNS 채널 만족도 조사",
+   "prize": "GS 편의점 상품권 1만원 (60명) / GS 편의점 상품권 5,000원 (160명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/4CHXW3cnCju",
+   "keys": [
+    "naverform:4CHXW3cnCju",
+    "url:form.naver.com/response/4CHXW3cnCju",
+    "title:2026년도광주북구SNS채널만족도조사"
+   ],
+   "note": "인스타 @gjbukgu 신규 팔로우 + 네이버폼 8p(남·30대·타지역·구독 인스타그램/유튜브·만족도 최고·자유의견·선호 이유·팔로우 채널과 아이디 \"인스타그램, jamesgyeom\"·이름·연락처·동의) 제출 완료",
+   "announcedAt": "2026-12-22",
+   "no": 815,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "대전광역시 동구 SNS 채널 만족도조사 이벤트",
+   "prize": "네이버페이 기프티콘 5,000원권 (90명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/GwU6sGLussh",
+   "keys": [
+    "naverform:GwU6sGLussh",
+    "url:form.naver.com/response/GwU6sGLussh",
+    "title:대전광역시동구SNS채널만족도조사이벤트"
+   ],
+   "note": "인스타 @daejeon_donggu 신규 팔로우(팔로우 화면 캡처 첨부) + 네이버폼 6p(남·직장인·30대·타 시도·구독 인스타그램·경로·형식·목적·빈도·7문항 최고등급·자유의견·성명·연락처·동의) 제출 완료",
+   "announcedAt": "2026-12-23",
+   "no": 816,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "한국지식재산보호원 SNS 만족도 조사 이벤트",
+   "prize": "한국지식재산보호원 SNS 만족도 조사 이벤트 (100명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/F3wdl4sNccc",
+   "keys": [
+    "naverform:F3wdl4sNccc",
+    "url:form.naver.com/response/F3wdl4sNccc",
+    "title:한국지식재산보호원SNS만족도조사이벤트"
+   ],
+   "note": "인스타 @koipa_ip 신규 팔로우 + 네이버폼 3p(인스타 구독·월 1~2회·3문항 최고등급·IP 콘텐츠·숏폼·자유의견·개인·30대·이벤트 홍보 플랫폼·이름·연락처·동의) 제출 완료",
+   "announcedAt": "2027-01-04",
+   "no": 817,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "네이버폼",
+   "title": "재정경제부 양극화 완화 정책제안 공모",
+   "prize": "문화상품권 20,000원 (200명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/Gd9NxO7tNxg",
+   "keys": [
+    "naverform:Gd9NxO7tNxg",
+    "url:form.naver.com/response/Gd9NxO7tNxg",
+    "title:양극화완화정책제안공모"
+   ],
+   "note": "네이버폼 11p(관심 분야 지역 격차·청년이 정주하는 지방 기회 도시·소상공인 경쟁력 선택 / 청년 정착 주거·일자리 정책 아이디어·사례·제안 작성·35~39세·남성·동남권·상용근로자·사업체 5~30인 미만·연락처·동의) 제출 완료",
+   "announcedAt": "",
+   "no": 818,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "네이버폼",
+   "title": "한국중부발전 「비전 2040」 전략 공유도 설문조사 이벤트",
+   "prize": "한국중부발전 「비전 2040」 전략 공유도 설문조사 이벤트 (100명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/BTPcSQhcKOc",
+   "keys": [
+    "naverform:BTPcSQhcKOc",
+    "url:form.naver.com/response/BTPcSQhcKOc",
+    "title:한국중부발전비전2040전략공유도설문조사이벤트"
+   ],
+   "note": "네이버폼 7p(비전 2040 전략 공유도 12문항 최고 등급 \"매우 그렇다\"·자유의견·일반 국민·30대·성명·연락처·동의) 제출 완료",
+   "announcedAt": "",
+   "no": 819,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "자체퀴즈",
+   "title": "한국전력 전력을 다해 맞혀라! 전력퀴즈 2차",
+   "prize": "투썸플레이스 아메리카노 기프티콘 (100명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://kepcoquiz.kr/",
+   "keys": [
+    "url:kepcoquiz.kr/",
+    "title:전력을다해맞혀라전력퀴즈2차"
+   ],
+   "note": "kepcoquiz.kr 퀴즈 3문항 정답(② 11년·① 약 9분·③ 혁신상 5관왕) + 왈라폼(개인정보 수집 동의·휴대전화번호) 제출 완료",
+   "announcedAt": "",
+   "no": 820,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "인스타그램+구글폼",
+   "title": "전남문화재단 2026년 SNS 구독 & 설문조사 이벤트",
+   "prize": "네이버페이 1만원권 (100명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfC9he2WWVhJF0i5G0vRAZeonpffsDof3uYbQP3vRYZvBKAMQ/viewform",
+   "keys": [
+    "gform:1FAIpQLSfC9he2WWVhJF0i5G0vRAZeonpffsDof3uYbQP3vRYZvBKAMQ",
+    "url:docs.google.com/forms/d/e/1FAIpQLSfC9he2WWVhJF0i5G0vRAZeonpffsDof3uYbQP3vRYZvBKAMQ",
+    "title:전남문화재단2026년SNS구독설문조사이벤트"
+   ],
+   "note": "인스타 @jncf5800 기존 팔로우·유튜브 전남문화TV(@jncf5800) 신규 구독·블로그(jncf_) 이웃추가 → 구독 인증샷 3장 업로드 + 구글폼(선호 채널 인스타그램·유튜브·소식 만족도 최고·바라는 소식·동의·이메일·성명·연락처) 제출 완료(\"응답이 기록되었습니다\" 확인)",
+   "announcedAt": "",
+   "no": 821,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
   }
  ]
 }
