@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-19T09:13:11+09:00",
+ "generatedAt": "2026-12-19T09:38:47+09:00",
  "today": "2026-12-19",
  "source": "서브폰 2 장부 944",
- "count": 1084,
+ "count": 1093,
  "summary": {
-  "total": 1084,
+  "total": 1093,
   "won": 1,
   "lost": 23,
-  "wait": 1060,
-  "withAnnounce": 661,
+  "wait": 1069,
+  "withAnnounce": 666,
   "announcePassed": 0
  },
  "byKey": {
@@ -2347,7 +2347,29 @@
   "title:[공기마트] 크리스마스 퀴즈": 1083,
   "url:form.naver.com/response/Jtqvi0Kcwsa": 1084,
   "naverform:Jtqvi0Kcwsa": 1084,
-  "title:[해외감염병NOW] 인플루엔자 감염병 퀴즈": 1084
+  "title:[해외감염병NOW] 인플루엔자 감염병 퀴즈": 1084,
+  "url:form.naver.com/response/JwRc40jOXhC": 1085,
+  "naverform:JwRc40jOXhC": 1085,
+  "title:새만금개발공사 2026년 홈페이지 만족도 조사": 1085,
+  "url:form.naver.com/response/4CHXW3cnCju": 1086,
+  "naverform:4CHXW3cnCju": 1086,
+  "title:2026년도 광주 북구 SNS 채널 만족도 조사": 1086,
+  "url:form.naver.com/response/ATYFIGQHErI": 1087,
+  "naverform:ATYFIGQHErI": 1087,
+  "title:2026 인천관광공사 SNS 채널 만족도 조사 이벤트": 1087,
+  "url:form.naver.com/response/5Io64kjBrTr": 1088,
+  "naverform:5Io64kjBrTr": 1088,
+  "title:창원 빛의거리 장소 퀴즈 이벤트": 1088,
+  "url:www.instagram.com/p/Dg9OllkT-Ta": 1089,
+  "title:스타필드 안성 초성 퀴즈 이벤트": 1089,
+  "url:www.instagram.com/p/Dg6TZH3s69L": 1090,
+  "title:청년톡톡 공구대여 신청처 퀴즈": 1090,
+  "url:www.instagram.com/p/DhB8q7XBayW": 1091,
+  "title:톡소다 NEW 플레이버 정답 맞히기": 1091,
+  "url:www.instagram.com/p/Dg9GoMaj-E2": 1092,
+  "title:BFC 크리스마스 어드벤트 캘린더 창립기념일 퀴즈": 1092,
+  "url:www.instagram.com/p/DgnISQVkzOf": 1093,
+  "title:아이엠에그 소비기한 퀴즈 연말 이벤트": 1093
  },
  "entries": [
   {
@@ -20811,6 +20833,163 @@
     "url:form.naver.com/response/Jtqvi0Kcwsa",
     "naverform:Jtqvi0Kcwsa",
     "title:[해외감염병NOW] 인플루엔자 감염병 퀴즈"
+   ]
+  },
+  {
+   "no": 1085,
+   "appliedAt": "2026-12-19",
+   "title": "새만금개발공사 2026년 홈페이지 만족도 조사",
+   "prize": "BBQ 황금올리브치킨 + 콜라 1.25L (5명) / 컴포즈커피 아메리카노 (40명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "23:30",
+   "platform": "네이버폼(비로그인)",
+   "url": "https://form.naver.com/response/JwRc40jOXhC",
+   "result": "대기",
+   "announcedAt": "2027-01-04",
+   "note": "6페이지 17문항(GRID 만족도 2개 포함) 응답 → success:true 확인. 연령·성별·거주지(부산울산경남권)·이름·연락처 제출. 발표 27.01.04.",
+   "keys": [
+    "url:form.naver.com/response/JwRc40jOXhC",
+    "naverform:JwRc40jOXhC",
+    "title:새만금개발공사 2026년 홈페이지 만족도 조사"
+   ]
+  },
+  {
+   "no": 1086,
+   "appliedAt": "2026-12-19",
+   "title": "2026년도 광주 북구 SNS 채널 만족도 조사",
+   "prize": "GS 편의점 상품권 1만원 (60명) / GS 편의점 상품권 5,000원 (160명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "23:30",
+   "platform": "네이버폼(비로그인)",
+   "url": "https://form.naver.com/response/4CHXW3cnCju",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "8페이지 21문항 응답 → success:true 확인. SNS 아이디 '인스타그램, bigcutyj' 입력·성함·연락처 제출. (북구 공식 SNS 팔로우는 확인 안 함)",
+   "keys": [
+    "url:form.naver.com/response/4CHXW3cnCju",
+    "naverform:4CHXW3cnCju",
+    "title:2026년도 광주 북구 SNS 채널 만족도 조사"
+   ]
+  },
+  {
+   "no": 1087,
+   "appliedAt": "2026-12-19",
+   "title": "2026 인천관광공사 SNS 채널 만족도 조사 이벤트",
+   "prize": "메가MGC커피 아메리카노 HOT (50명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "23:30",
+   "platform": "네이버폼(비로그인)",
+   "url": "https://form.naver.com/response/ATYFIGQHErI",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "11페이지 35문항(리커트 0~10 포함) 응답 → success:true 확인. 성함·휴대폰번호·동의 제출. 발표 12.23(폼 안내 기준).",
+   "keys": [
+    "url:form.naver.com/response/ATYFIGQHErI",
+    "naverform:ATYFIGQHErI",
+    "title:2026 인천관광공사 SNS 채널 만족도 조사 이벤트"
+   ]
+  },
+  {
+   "no": 1088,
+   "appliedAt": "2026-12-19",
+   "title": "창원 빛의거리 장소 퀴즈 이벤트",
+   "prize": "맥도날드 불고기버거 세트 (50명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "23:00",
+   "platform": "네이버폼(비로그인)",
+   "url": "https://form.naver.com/response/5Io64kjBrTr",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "정답 '오동동 문화광장'(폼 이미지 퀴즈) 제출 → success:true. 창원관광 @changwontour 팔로우 완료, 아이디 @bigcutyj 입력. 발표 12.24.",
+   "keys": [
+    "url:form.naver.com/response/5Io64kjBrTr",
+    "naverform:5Io64kjBrTr",
+    "title:창원 빛의거리 장소 퀴즈 이벤트"
+   ]
+  },
+  {
+   "no": 1089,
+   "appliedAt": "2026-12-19",
+   "title": "스타필드 안성 초성 퀴즈 이벤트",
+   "prize": "비트 몬스터 파워젤 10X냄새케어 자스민웨이브 (10명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg9OllkT-Ta/",
+   "result": "대기",
+   "announcedAt": "2026-12-28",
+   "note": "@starfield.official 팔로우·좋아요(4845→4846)·정답 '별마당 도서관' 댓글 게시(5038→5039). 발표 12/28.",
+   "keys": [
+    "url:www.instagram.com/p/Dg9OllkT-Ta",
+    "title:스타필드 안성 초성 퀴즈 이벤트"
+   ]
+  },
+  {
+   "no": 1090,
+   "appliedAt": "2026-12-19",
+   "title": "청년톡톡 공구대여 신청처 퀴즈",
+   "prize": "메가커피 아이스아메리카노 (20명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg6TZH3s69L/",
+   "result": "대기",
+   "announcedAt": "2026-12-21",
+   "note": "@anseong_youth 팔로우·좋아요(1551→1552)·정답 'A 공유누리' 댓글 게시(1608→1609). 발표 12/21.",
+   "keys": [
+    "url:www.instagram.com/p/Dg6TZH3s69L",
+    "title:청년톡톡 공구대여 신청처 퀴즈"
+   ]
+  },
+  {
+   "no": 1091,
+   "appliedAt": "2026-12-19",
+   "title": "톡소다 NEW 플레이버 정답 맞히기",
+   "prize": "CGV 즐거운 스마일콘 예매권 2인권 (5명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DhB8q7XBayW/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@goodday_busan 팔로우·좋아요·정답 '딸기' 댓글 게시. 발표일 공지 없음.",
+   "keys": [
+    "url:www.instagram.com/p/DhB8q7XBayW",
+    "title:톡소다 NEW 플레이버 정답 맞히기"
+   ]
+  },
+  {
+   "no": 1092,
+   "appliedAt": "2026-12-19",
+   "title": "BFC 크리스마스 어드벤트 캘린더 창립기념일 퀴즈",
+   "prize": "CJ기프트카드 10,000원 (25명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg9GoMaj-E2/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@busanfilm(부산영상위원회) 기존 팔로잉·좋아요·정답 '12월 20일' 축하 댓글 게시. 발표일 공지 없음.",
+   "keys": [
+    "url:www.instagram.com/p/Dg9GoMaj-E2",
+    "title:BFC 크리스마스 어드벤트 캘린더 창립기념일 퀴즈"
+   ]
+  },
+  {
+   "no": 1093,
+   "appliedAt": "2026-12-19",
+   "title": "아이엠에그 소비기한 퀴즈 연말 이벤트",
+   "prize": "아이엠에그 소비기한 퀴즈 연말 이벤트 (경품 공지 참고)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgnISQVkzOf/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "기존 팔로잉·좋아요·정답(전란 40일/난백 60일/난황 20일) 댓글 게시(2442→2443). 친구 태그는 생략.",
+   "keys": [
+    "url:www.instagram.com/p/DgnISQVkzOf",
+    "title:아이엠에그 소비기한 퀴즈 연말 이벤트"
    ]
   }
  ]
