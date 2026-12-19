@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-19T15:40:00+09:00",
+ "generatedAt": "2026-12-19T14:46:47+09:00",
  "today": "2026-12-19",
  "source": "서브폰 2 장부 944",
- "count": 1180,
+ "count": 1186,
  "summary": {
-  "total": 1180,
+  "total": 1186,
   "won": 1,
   "lost": 23,
-  "wait": 1156,
-  "withAnnounce": 703,
+  "wait": 1162,
+  "withAnnounce": 708,
   "announcePassed": 0
  },
  "byKey": {
@@ -2641,7 +2641,26 @@
   "url:youtube.com/watch?v=jTrMO9Auo9k": 1180,
   "yt:jTrMO9Auo9k": 1180,
   "gform:1FAIpQLScNH5Dcznm8uyYluwXMvl0ezj-Nha_ABlj-T1jenERKM5cSQg": 1180,
-  "title:가오니X작심닭 이벤트 (원픽 기대평)": 1180
+  "title:가오니X작심닭 이벤트 (원픽 기대평)": 1180,
+  "url:youtube.com/watch?v=Es_3AiLa41o": 1181,
+  "yt:Es_3AiLa41o": 1181,
+  "gform:1FAIpQLSfnfUgJ9v_wNiQ2UhuheaMSVOMvZmlsTQ3Y-kL3RaT8B4pxfA": 1181,
+  "title:조아 JOA 키티 눈사람 키링 나눔 이벤트": 1181,
+  "url:youtube.com/watch?v=Qw-ofE1HK0c": 1182,
+  "yt:Qw-ofE1HK0c": 1182,
+  "title:2026 디오디 기발한 아이템 어워즈 BEST 8 댓글 이벤트": 1182,
+  "url:youtube.com/watch?v=2JiIO1h2nis": 1183,
+  "yt:2JiIO1h2nis": 1183,
+  "title:커피맘스 댓글 달고 부산맛집 원두커피 이벤트 소상한TV": 1183,
+  "url:youtube.com/watch?v=MYbjUJJXp-Q": 1184,
+  "yt:MYbjUJJXp-Q": 1184,
+  "title:엘리프 성성호수공원 특화옵션 투어 댓글 이벤트 해볼계룡": 1184,
+  "url:youtube.com/watch?v=qWiJNoZEW4w": 1185,
+  "yt:qWiJNoZEW4w": 1185,
+  "title:영어는 세라쌤 EEA 낭독편 댓글 이벤트": 1185,
+  "url:youtube.com/watch?v=Xp7FS94wXhI": 1186,
+  "yt:Xp7FS94wXhI": 1186,
+  "title:신한금융그룹 네 모든 꿈 존박 녹음실 방명록 이벤트": 1186
  },
  "entries": [
   {
@@ -22840,6 +22859,115 @@
    "no": 1180,
    "appliedAt": "2026-12-19",
    "result": "대기"
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[조아 JOA] 키티 눈사람 키링 나눔 이벤트",
+   "prize": "키티 눈사람 키링 1종(색상 랜덤) (6명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "23:59",
+   "url": "https://www.youtube.com/watch?v=Es_3AiLa41o",
+   "announcedAt": "2026-12-21",
+   "keys": [
+    "url:youtube.com/watch?v=Es_3AiLa41o",
+    "yt:Es_3AiLa41o",
+    "gform:1FAIpQLSfnfUgJ9v_wNiQ2UhuheaMSVOMvZmlsTQ3Y-kL3RaT8B4pxfA",
+    "title:조아 JOA 키티 눈사람 키링 나눔 이벤트"
+   ],
+   "note": "조아 JOA 채널(기구독) 영상 고정댓글에서 구글폼 링크 확인 → 구글폼 제출(ok, 4문항: 유튜브ID @gamethreesang·성함·연락처·주소), 댓글 \"첫 눈 기다리며 뜨는 키티 눈사람 키링 너무 귀여워요☃️ ...\" 게시(@gamethreesang 확인). 발표 12/21 커뮤니티 공지.",
+   "no": 1181,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "2026 디오디 기발한 아이템 어워즈 BEST 8 댓글 이벤트",
+   "prize": "DOD 키노코 텀블러 (3명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=Qw-ofE1HK0c",
+   "announcedAt": "2026-12-23",
+   "keys": [
+    "url:youtube.com/watch?v=Qw-ofE1HK0c",
+    "yt:Qw-ofE1HK0c",
+    "title:2026 디오디 기발한 아이템 어워즈 BEST 8 댓글 이벤트"
+   ],
+   "note": "디오디 코리아 채널(기구독)·좋아요(117→118)·댓글 \"저는 소개된 아이템 중 '파이어 집게'에 한 표요! ...\" 게시(@gamethreesang 확인). 발표 12/23 커뮤니티.",
+   "no": 1182,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "커피맘스 댓글 달고 부산맛집 원두커피 이벤트 (소상한TV)",
+   "prize": "커피맘스 원두커피 (5명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=2JiIO1h2nis",
+   "announcedAt": "2026-12-30",
+   "keys": [
+    "url:youtube.com/watch?v=2JiIO1h2nis",
+    "yt:2JiIO1h2nis",
+    "title:커피맘스 댓글 달고 부산맛집 원두커피 이벤트 소상한TV"
+   ],
+   "note": "소상한TV 채널(기구독)·좋아요(240→241)·댓글 \"소상한TV 구독·좋아요 눌렀어요! 커피맘스 대표님이 ...\" 게시(@gamethreesang 확인). 공지상 이벤트 기간 12/15~12/27, 발표 12/30 커뮤니티.",
+   "no": 1183,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "엘리프 성성호수공원 특화옵션 투어 댓글 이벤트 (해볼계룡)",
+   "prize": "배달의민족 모바일상품권 1만원 (5명)",
+   "deadline": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=MYbjUJJXp-Q",
+   "announcedAt": "2026-12-24",
+   "keys": [
+    "url:youtube.com/watch?v=MYbjUJJXp-Q",
+    "yt:MYbjUJJXp-Q",
+    "title:엘리프 성성호수공원 특화옵션 투어 댓글 이벤트 해볼계룡"
+   ],
+   "note": "해볼계룡 채널(기구독)·댓글 \"저는 주방 특화옵션에 한 표요! ...\" 게시(@gamethreesang 확인). 발표 12/24 고정댓글, 구독 유지 확인.",
+   "no": 1184,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "영어는 세라쌤 EEA 낭독편 댓글 이벤트",
+   "prize": "EEA 낭독편 본권 (5명)",
+   "deadline": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=qWiJNoZEW4w",
+   "announcedAt": "",
+   "keys": [
+    "url:youtube.com/watch?v=qWiJNoZEW4w",
+    "yt:qWiJNoZEW4w",
+    "title:영어는 세라쌤 EEA 낭독편 댓글 이벤트"
+   ],
+   "note": "영어는 세라쌤 채널(기구독)·좋아요(49→50)·댓글 \"구독·좋아요 완료했습니다! ...\" 게시(@gamethreesang 확인, 2분 전 표시). 당첨 대댓글 안내(12/27까지 정보 입력, 12/28 발송).",
+   "no": 1185,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "신한금융그룹 [네 모든 꿈] 존박 녹음실 방명록 이벤트",
+   "prize": "투썸플레이스 카페라떼 R 2잔 (5명)",
+   "deadline": "2026-12-25",
+   "url": "https://www.youtube.com/watch?v=Xp7FS94wXhI",
+   "announcedAt": "2027-01-08",
+   "keys": [
+    "url:youtube.com/watch?v=Xp7FS94wXhI",
+    "yt:Xp7FS94wXhI",
+    "title:신한금융그룹 네 모든 꿈 존박 녹음실 방명록 이벤트"
+   ],
+   "note": "신한금융그룹 채널(기구독)·좋아요(582→583)·댓글 \"신한금융그룹 구독·좋아요 완료했습니다! ...\" 게시(@gamethreesang 0초 전 확인). 당첨 공지 1/8 게시물 탭.",
+   "no": 1186,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
   }
  ]
 }
