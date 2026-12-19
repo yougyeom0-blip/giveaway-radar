@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T09:35:00+09:00",
+ "generatedAt": "2026-12-19T09:45:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 996,
+ "count": 998,
  "summary": {
-  "total": 996,
+  "total": 998,
   "won": 3,
   "lost": 39,
-  "wait": 954,
+  "wait": 956,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -3685,6 +3685,30 @@
   "title:설비산타의선물을찾아라": {
    "result": "대기",
    "announcedAt": "2026-12-31"
+  },
+  "url:d1rd3u11s41u0c.cloudfront.net": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "insta:Dg7I_W2ACBI": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "title:2026한국의료기기안전정보원SNS만족도조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "url:form.bodacompany.co.kr/f/xsHzD0ybF3o": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "insta:Dgt5Jf4jxSs": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "title:2026국립항공박물관SNS채널만족도조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
   }
  },
  "entries": [
@@ -20956,6 +20980,42 @@
    "announcedAt": "2026-12-31",
    "note": "대한민국 기계설비(@k_seolbee) 신규 팔로우 · 기본 미션 완료: 연말 선물 바라는 댓글(세라믹 히터) 게시 → 새로고침 후 노출 확인(17초) · 특별 미션은 네이버 블로그 이웃 추가 필요해 미참여 · 발표 12/31",
    "no": 1013,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램+자체사이트",
+   "title": "2026 한국의료기기안전정보원 SNS 만족도 조사 (인스타그램 경품 이벤트)",
+   "prize": "투썸플레이스 아이스 아메리카노(R) 모바일 교환권 (200명)",
+   "deadline": "2026-12-20",
+   "url": "https://d1rd3u11s41u0c.cloudfront.net/",
+   "keys": [
+    "url:d1rd3u11s41u0c.cloudfront.net",
+    "insta:Dg7I_W2ACBI",
+    "title:2026한국의료기기안전정보원SNS만족도조사"
+   ],
+   "announcedAt": "2026-12-23",
+   "note": "한국의료기기안전정보원(@nids_korea) 신규 팔로우(팔로잉 캡처 browser/이진호_인스타그램_팔로우_nids.png) · 설문 1~4+성별·연령·직업 → 인스타 아이디 yougyeom0·***-****-****·팔로우 인증 이미지 업로드 → \"설문조사에 참여해 주셔서 감사합니다\" · 발표 12/23",
+   "no": 1014,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램+자체사이트",
+   "title": "🛫 2026 국립항공박물관 SNS 채널 만족도 조사 이벤트",
+   "prize": "커피쿠폰 1만원 (50명)",
+   "deadline": "2026-12-20",
+   "url": "https://form.bodacompany.co.kr/f/xsHzD0ybF3o",
+   "keys": [
+    "url:form.bodacompany.co.kr/f/xsHzD0ybF3o",
+    "insta:Dgt5Jf4jxSs",
+    "title:2026국립항공박물관SNS채널만족도조사"
+   ],
+   "announcedAt": "2026-12-23",
+   "note": "국립항공박물관(@aviationmuseum.korea) 신규 팔로우 · 보다폼 6페이지(성별·연령·거주지역·직업·이용채널·만족도·의견) · 인스타 아이디 yougyeom0·팔로우 캡처(이진호_인스타그램_팔로우_항공박물관.png)·동의 → \"제출되었습니다\" · 게시물에 \"참여완료했습니다! ...\" 댓글 게시 확인(지금) · 발표 12/23",
+   "no": 1015,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
