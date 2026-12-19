@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-19T09:07:09+09:00",
+ "generatedAt": "2026-12-19T09:13:11+09:00",
  "today": "2026-12-19",
  "source": "서브폰 2 장부 944",
- "count": 1083,
+ "count": 1084,
  "summary": {
-  "total": 1083,
+  "total": 1084,
   "won": 1,
   "lost": 23,
-  "wait": 1059,
-  "withAnnounce": 660,
+  "wait": 1060,
+  "withAnnounce": 661,
   "announcePassed": 0
  },
  "byKey": {
@@ -2344,7 +2344,10 @@
   "url:docs.google.com/forms/d/e/1FAIpQLSfZVCAHtryHFDgpOGm1pAlaDXdMN5LVH0ZTsc4O640Oz-otLw/viewform": 1082,
   "title:화성시 유튜브 채널 만족도조사하고 커피 받자 이벤트": 1082,
   "url:instagram.com/p/DhCbLRyjzd9": 1083,
-  "title:[공기마트] 크리스마스 퀴즈": 1083
+  "title:[공기마트] 크리스마스 퀴즈": 1083,
+  "url:form.naver.com/response/Jtqvi0Kcwsa": 1084,
+  "naverform:Jtqvi0Kcwsa": 1084,
+  "title:[해외감염병NOW] 인플루엔자 감염병 퀴즈": 1084
  },
  "entries": [
   {
@@ -20790,6 +20793,24 @@
    "keys": [
     "url:instagram.com/p/DhCbLRyjzd9",
     "title:[공기마트] 크리스마스 퀴즈"
+   ]
+  },
+  {
+   "no": 1084,
+   "appliedAt": "2026-12-19",
+   "title": "[해외감염병NOW] 인플루엔자 감염병 퀴즈",
+   "prize": "모바일 쿠폰 (10명)",
+   "deadline": "2026-12-28",
+   "deadlineTime": "",
+   "platform": "네이버폼(비로그인)",
+   "url": "https://form.naver.com/response/Jtqvi0Kcwsa",
+   "result": "대기",
+   "announcedAt": "2026-12-31",
+   "note": "인플루엔자 5문항 퀴즈(원인=인플루엔자바이러스 급성 호흡기 질환·비말 전파·예방법 옳지 않은 것=호흡기 증상 환자와 함께 있기·예방접종 O·참여경로 온라인 SNS)+성함·연락처·동의 제출 → success 확인. 발표 12/31.",
+   "keys": [
+    "url:form.naver.com/response/Jtqvi0Kcwsa",
+    "naverform:Jtqvi0Kcwsa",
+    "title:[해외감염병NOW] 인플루엔자 감염병 퀴즈"
    ]
   }
  ]
