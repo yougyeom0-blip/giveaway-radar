@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-19T14:20:00+09:00",
+ "generatedAt": "2026-12-19T13:45:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1075,
+ "count": 1088,
  "summary": {
-  "total": 1075,
+  "total": 1088,
   "won": 4,
   "lost": 38,
-  "wait": 1033,
-  "withAnnounce": 389,
+  "wait": 1046,
+  "withAnnounce": 418,
   "announcePassed": 119
  },
  "byKey": {
@@ -4257,9 +4257,354 @@
   "title:영어는세라쌤EEA낭독편교재댓글이벤트": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "yt:NRnPn7ckpiM": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:똥손들의역대급인형뽑기나눔이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:zw94Y9KkHds": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:미니멀곰수니구독자감사이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:R-BhdxjREl4": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "title:룬구소메이플챌섭이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "yt:OAO2BCRgrU4": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:모두백과빙판길교통사고댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:8bVAJAp4sa8": {
+   "result": "대기",
+   "announcedAt": "2026-12-27"
+  },
+  "title:추성웅어벤져스둠스데이로드둠핫토이리뷰": {
+   "result": "대기",
+   "announcedAt": "2026-12-27"
+  },
+  "yt:WQmlDOa2__E": {
+   "result": "대기",
+   "announcedAt": "2026-12-25"
+  },
+  "title:치모기2026신년운세구독자이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-25"
+  },
+  "yt:mWVtqh42LsU": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:이지연입니다만히라가나졸업퀴즈교재선물": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:KAqtWgYvzTo": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  },
+  "gform:1FAIpQLScO9WuNxnFAdm-b1wxyNCGZxGFSma6FzGbA69dU8njnnUPM_g": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  },
+  "gshort:pxxZtpcZkCxD3VT78": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  },
+  "title:리베르X김켄지유튜브구독자이벤트2차": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  },
+  "yt:Oj02jEs6In4": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "gform:1FAIpQLSc1yioKy39NvMP6IAMQwcES_884eFBFuSvQ3wM8xy7Q3AzDjQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "gshort:EmyMN7LWo5hNUWmk6": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "title:넥센타이어이상적토크3화댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "yt:Xp7FS94wXhI": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  },
+  "title:신한금융그룹존박녹음실방명록이벤트": {
+   "result": "대기",
+   "announcedAt": "2027-01-08"
+  },
+  "yt:B7g1zzhT4HI": {
+   "result": "대기",
+   "announcedAt": "2026-12-27"
+  },
+  "title:추성웅어벤져스둠스데이영화후기닥터둠팝콘통ZDTOYS피규어무료나눔": {
+   "result": "대기",
+   "announcedAt": "2026-12-27"
+  },
+  "yt:jatFNJOmZj4": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "title:뽀꾸PokooKey나눔이벤트EPOMAKERTideAlice": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "yt:qEJdhsMpTY4": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "title:경남TV미션홍보해봐서블EP11산청삼장가사과": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
   }
  },
  "entries": [
+  {
+   "platform": "유튜브",
+   "title": "똥손들의 역대급 인형뽑기!! 나눔 이벤트 (토이모리) (~12/19)",
+   "prize": "피카츄 가방 · 1명",
+   "deadline": "2026-12-19",
+   "url": "https://www.youtube.com/watch?v=NRnPn7ckpiM",
+   "keys": [
+    "yt:NRnPn7ckpiM",
+    "title:똥손들의역대급인형뽑기나눔이벤트"
+   ],
+   "announcedAt": "",
+   "note": "토이모리(똥손들 채널) 신규 구독·좋아요 154→155 · \"두 분 케미 좋아서 49초 순삭이었네요…\" 인형뽑기 감상 댓글 @jangbagunirob 0초 전 확인 · 폼 없음 · 고정댓글 12/19 추첨→커뮤니티 발표",
+   "no": 1093,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "미니멀 곰수니 구독자 감사 이벤트 (~12/20)",
+   "prize": "가계부 또는 현금 파우치",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=zw94Y9KkHds",
+   "keys": [
+    "yt:zw94Y9KkHds",
+    "title:미니멀곰수니구독자감사이벤트"
+   ],
+   "announcedAt": "",
+   "note": "미니멀 곰수니 신규 구독·좋아요 244→245 · '이벤트 참여합니다/ 장바구니털이범/ 2번 현금 파우치/ 응원한마디' 형식 댓글 @jangbagunirob 0초 전 확인 · 폼 없음",
+   "no": 1094,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "룬구소 [메이플 챌섭 이벤트] 넥슨캐시·금손은손·커피 10명 무료 추첨 (~12/23)",
+   "prize": "넥슨캐시 1만원(1명)·헤어 쿠폰(1명)·성형 쿠폰(1명)·메가MGC커피 아메리카노(7명) · 총 10명",
+   "deadline": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=R-BhdxjREl4",
+   "keys": [
+    "yt:R-BhdxjREl4",
+    "title:룬구소메이플챌섭이벤트"
+   ],
+   "announcedAt": "2026-12-24",
+   "note": "룬구소 신규 구독·좋아요 33→34 · \"히어로 / 이번 시즌에는 270레벨 찍고 하드 보스 도전까지 해보고 싶어요\" 댓글 @jangbagunirob 0초 전 확인 · 폼 없음 · 발표 12/24 라이브·커뮤니티",
+   "no": 1095,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "모두백과 빙판길 교통사고 편 댓글 이벤트 (~12/23)",
+   "prize": "투썸플레이스 기프티콘 · 1명",
+   "deadline": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=OAO2BCRgrU4",
+   "keys": [
+    "yt:OAO2BCRgrU4",
+    "title:모두백과빙판길교통사고댓글이벤트"
+   ],
+   "announcedAt": "",
+   "note": "모두백과 신규 구독·좋아요 139→140 · 다음 편 주제 추천 댓글 @jangbagunirob 0초 전 확인 · 폼 없음",
+   "no": 1096,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "추성웅 어벤져스 둠스데이 로드둠 핫토이 리뷰 + 굿즈 무료나눔 (~12/23)",
+   "prize": "어벤져스 둠스데이 코스비 플러시 인형(닥터둠/토르 택1)",
+   "deadline": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=8bVAJAp4sa8",
+   "keys": [
+    "yt:8bVAJAp4sa8",
+    "title:추성웅어벤져스둠스데이로드둠핫토이리뷰"
+   ],
+   "announcedAt": "2026-12-27",
+   "note": "추성웅 구독(기존)·좋아요 118→119 · \"닥터둠 가질래요!\" 신청 문구 댓글 @jangbagunirob 0초 전 확인 · 폼 없음 · 발표 12/23~27 대댓글",
+   "no": 1097,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "치모기 2026 신년 운세 구독자 이벤트 (~12/23)",
+   "prize": "이벤트 상품 1~7번 중 택1 (경품 공지 참고)",
+   "deadline": "2026-12-23",
+   "url": "https://www.youtube.com/watch?v=WQmlDOa2__E",
+   "keys": [
+    "yt:WQmlDOa2__E",
+    "title:치모기2026신년운세구독자이벤트"
+   ],
+   "announcedAt": "2026-12-25",
+   "note": "치모기 신규 구독·좋아요 669→670 · \"4번이요! 2027년에는 일본 소도시 여행 가서 먹방하는 브이로그 보고 싶어요…\" 댓글 @jangbagunirob 0초 전 확인 · 폼 없음 · 발표 12/25 커뮤니티",
+   "no": 1098,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[이지연입니다만] 히라가나 졸업 퀴즈 교재선물 이벤트 (~12/24)",
+   "prize": "《마이멜로디 & 쿠로미와 함께 쓰는 히라가나 가타카나》 · 5명",
+   "deadline": "2026-12-24",
+   "url": "https://www.youtube.com/watch?v=mWVtqh42LsU",
+   "keys": [
+    "yt:mWVtqh42LsU",
+    "title:이지연입니다만히라가나졸업퀴즈교재선물"
+   ],
+   "announcedAt": "",
+   "note": "이지연입니다만 신규 구독·좋아요 28→29 · 정답 わ・を・ん+공부 다짐+소개한 다섯 분(엄마/회사 동료/친구 A/동생/고향 친구) 댓글 게시 → 최신순 정렬에서 @jangbagunirob 확인(27개) · 폼 없음 · 발표는 채널 게시물",
+   "no": 1099,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[리베르 X 김켄지] 유튜브 구독자 이벤트 2차 (~12/24)",
+   "prize": "퍼퓸 핸드크림 클라우드 사이 50ML 본품 · 25명",
+   "deadline": "2026-12-24",
+   "url": "https://forms.gle/pxxZtpcZkCxD3VT78",
+   "keys": [
+    "yt:KAqtWgYvzTo",
+    "gform:1FAIpQLScO9WuNxnFAdm-b1wxyNCGZxGFSma6FzGbA69dU8njnnUPM_g",
+    "gshort:pxxZtpcZkCxD3VT78",
+    "title:리베르X김켄지유튜브구독자이벤트2차"
+   ],
+   "announcedAt": "2027-01-08",
+   "note": "김켄지 신규 구독·좋아요 1106→1107 · 핸드크림 기대평 댓글 @jangbagunirob 0초 전(캡처 browser/liber_comment_crop-2026-12-19-133158.png) · 구글폼(핸들 @jangbagunirob·캡처·성함·연락처·주소·우편번호·동의) → \"응답이 기록되었습니다\" · 발표 1/8 게시물",
+   "no": 1100,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[넥센타이어] 이상적 토크 3화 댓글 이벤트 (~12/24)",
+   "prize": "배달의민족 모바일 상품권 1만원권 · 20명",
+   "deadline": "2026-12-24",
+   "url": "https://forms.gle/EmyMN7LWo5hNUWmk6",
+   "keys": [
+    "yt:Oj02jEs6In4",
+    "gform:1FAIpQLSc1yioKy39NvMP6IAMQwcES_884eFBFuSvQ3wM8xy7Q3AzDjQ",
+    "gshort:EmyMN7LWo5hNUWmk6",
+    "title:넥센타이어이상적토크3화댓글이벤트"
+   ],
+   "announcedAt": "2026-12-30",
+   "note": "넥센타이어 구독(기존)·좋아요 472→473 · '내 일상을 바꾼 길' 진주 남강변 산책로 사연 댓글 @jangbagunirob 0초 전(캡처 browser/nexen_comment_crop-2026-12-19-133352.png) · 구글폼(핸들·캡처) → \"응답이 기록되었습니다\" · 발표 12/30 고정댓글",
+   "no": 1101,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "신한금융그룹 [존박 녹음실 방명록] 이벤트 (~12/25)",
+   "prize": "투썸플레이스 카페라떼 R 2잔 · 5명",
+   "deadline": "2026-12-25",
+   "url": "https://www.youtube.com/watch?v=Xp7FS94wXhI",
+   "keys": [
+    "yt:Xp7FS94wXhI",
+    "title:신한금융그룹존박녹음실방명록이벤트"
+   ],
+   "announcedAt": "2027-01-08",
+   "note": "신한금융그룹 신규 구독·좋아요 551→552 · 존박 '네 모든 꿈' 감상평 댓글 @jangbagunirob 0초 전 확인 · 폼 없음 · 발표 1/8 게시물",
+   "no": 1102,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "추성웅 어벤져스 둠스데이 영화 후기 + 닥터둠 팝콘통 & ZDTOYS 피규어 무료나눔 (~12/25)",
+   "prize": "ZD TOYS 닥터 둠 피규어 또는 닥터 둠 팝콘통 (택1)",
+   "deadline": "2026-12-25",
+   "url": "https://www.youtube.com/watch?v=B7g1zzhT4HI",
+   "keys": [
+    "yt:B7g1zzhT4HI",
+    "title:추성웅어벤져스둠스데이영화후기닥터둠팝콘통ZDTOYS피규어무료나눔"
+   ],
+   "announcedAt": "2026-12-27",
+   "note": "추성웅 구독(기존)·좋아요 86→87 · \"1번 가질래요!\" 신청 문구 댓글 @jangbagunirob 0초 전 확인 · 폼 없음 · 발표 12/27 대댓글",
+   "no": 1103,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "뽀꾸 PokooKey 나눔이벤트 EPOMAKER Tide Alice (~12/28)",
+   "prize": "EPOMAKER Tide Alice 키보드 1대 · 1명",
+   "deadline": "2026-12-28",
+   "url": "https://www.youtube.com/watch?v=jatFNJOmZj4",
+   "keys": [
+    "yt:jatFNJOmZj4",
+    "title:뽀꾸PokooKey나눔이벤트EPOMAKERTideAlice"
+   ],
+   "announcedAt": "2026-12-29",
+   "note": "뽀꾸 PokooKey 신규 구독·좋아요 285→286 · 자유 댓글 @jangbagunirob 0초 전 확인 · 폼 없음 · 발표 12/29 커뮤니티 · 인스타 팔로우는 선택이라 생략",
+   "no": 1104,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "경남TV 미션! 홍보해봐서블 EP.11 산청 삼장가 사과 댓글 이벤트 (~12/20)",
+   "prize": "산청 삼장가 사과 1박스 · 18명",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=qEJdhsMpTY4",
+   "keys": [
+    "yt:qEJdhsMpTY4",
+    "title:경남TV미션홍보해봐서블EP11산청삼장가사과"
+   ],
+   "announcedAt": "2026-12-23",
+   "note": "경남TV 구독(기존·전체 알림)·좋아요 523→524 · 진주 거주 감상평 댓글 @jangbagunirob 0초 전 확인 · 폼 없음 · 발표 12/23 커뮤니티 · 구독 정보 공개 조건",
+   "no": 1105,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
   {
    "platform": "유튜브",
    "title": "영어는 세라쌤 EEA 낭독편 교재 댓글 이벤트 (~12/23)",
