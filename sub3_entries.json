@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-19T09:13:31+09:00",
+  "generatedAt": "2026-12-19T09:28:02+09:00",
   "today": "2026-12-19",
   "source": "서브폰 3 장부",
-  "count": 407,
+  "count": 410,
   "summary": {
-    "total": 407,
+    "total": 410,
     "won": 1,
     "lost": 23,
-    "wait": 383,
-    "withAnnounce": 198,
+    "wait": 386,
+    "withAnnounce": 200,
     "announcePassed": 64
   },
   "byKey": {
@@ -1612,6 +1612,46 @@
     "url:https://form.naver.com/response/7f6ZRebqA34": {
       "result": "대기",
       "announcedAt": "2026-12-23"
+    },
+    "url:youtube.com/watch?v=YhJFTOlAcTo": {
+      "result": "대기",
+      "announcedAt": "2026-12-21"
+    },
+    "yt:YhJFTOlAcTo": {
+      "result": "대기",
+      "announcedAt": "2026-12-21"
+    },
+    "url:https://event-giftbiz.kakao.com/apply/2026121010084689863": {
+      "result": "대기",
+      "announcedAt": "2026-12-21"
+    },
+    "title:하모진주진주시공식유튜브이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-21"
+    },
+    "gform:1FAIpQLSeVzWqwR_9O8xfRAh4SFOA7FMWEg2QGO7jH2JaQkglrbQtlsA": {
+      "result": "대기",
+      "announcedAt": "2026-12-24"
+    },
+    "url:https://docs.google.com/forms/d/e/1FAIpQLSeVzWqwR_9O8xfRAh4SFOA7FMWEg2QGO7jH2JaQkglrbQtlsA/viewform": {
+      "result": "대기",
+      "announcedAt": "2026-12-24"
+    },
+    "title:2026한국농어촌공사SNS만족도조사이벤트": {
+      "result": "대기",
+      "announcedAt": "2026-12-24"
+    },
+    "gform:1FAIpQLSfb6L46RLEPiC2uz_7Ztna0Bs-S5PGouR_qCChmIweQ5ateYA": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "url:https://docs.google.com/forms/d/e/1FAIpQLSfb6L46RLEPiC2uz_7Ztna0Bs-S5PGouR_qCChmIweQ5ateYA/viewform": {
+      "result": "대기",
+      "announcedAt": ""
+    },
+    "title:2026년안성을빛낸10대뉴스투표": {
+      "result": "대기",
+      "announcedAt": ""
     }
   },
   "entries": [
@@ -8500,6 +8540,61 @@
         "naverform:7f6ZRebqA34",
         "7f6ZRebqA34",
         "url:https://form.naver.com/response/7f6ZRebqA34"
+      ]
+    },
+    {
+      "no": 409,
+      "appliedAt": "2026-12-19",
+      "platform": "유튜브+카카오폼",
+      "title": "[하모진주_진주시공식유튜브] 👩🏻 : 내가 갖고 싶은건 #이벤트 #shorts",
+      "prize": "배달상품권 1만원권(100명), 하모 굿즈(50명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://www.youtube.com/watch?v=YhJFTOlAcTo",
+      "result": "대기",
+      "announcedAt": "2026-12-21",
+      "note": "진주시 공식 유튜브 '하모진주_진주시공식유튜브'(@thejinjucity) 구독 확인 → 영상 좋아요 → 설명란 참여방법대로 '2026년 가장 좋았던 진주시 SNS 콘텐츠와 그 이유' 댓글 게시(@공시혁-u8v, '56초 전' 확인; 진주남강유등축제 드론라이트쇼 영상과 하모 쇼츠를 콘텐츠로 언급) → 진주시 인스타그램 @jinjucity 팔로우(@matzipnote1, '팔로잉' 확인) → 설명란의 카카오톡 선물하기 for Biz 폼(event-giftbiz.kakao.com/apply/2026121010084689863)에 이름·전화번호, 구독 인증 2장(유튜브 '구독중' 화면·인스타 '팔로잉' 화면)과 댓글 캡처 1장을 업로드, 동의 체크 후 제출 완료(제출 후 신청 완료 화면으로 전환). 인증 캡처는 응모/captures/2026-12-19-hamo-yt-subscribed.png, 2026-12-19-hamo-ig-following.png, 2026-12-19-hamo-comment.png. 참여 기간 2026.12.14~12.20, 발표 12-21.",
+      "keys": [
+        "url:youtube.com/watch?v=YhJFTOlAcTo",
+        "yt:YhJFTOlAcTo",
+        "url:https://event-giftbiz.kakao.com/apply/2026121010084689863",
+        "title:하모진주진주시공식유튜브이벤트"
+      ]
+    },
+    {
+      "no": 410,
+      "appliedAt": "2026-12-19",
+      "platform": "구글폼",
+      "title": "2026 한국농어촌공사 SNS 만족도 조사 이벤트",
+      "prize": "투썸 스초생케이크/BBQ 황올반 양념반 세트/메가커피 달콤한 하루 세트 · 50명",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeVzWqwR_9O8xfRAh4SFOA7FMWEg2QGO7jH2JaQkglrbQtlsA/viewform",
+      "result": "대기",
+      "announcedAt": "2026-12-24",
+      "note": "로그인 벽 없이 열려 5페이지 설문(성별 남·연령 30대·직업 직장인·성함 하현우·연락처 010-2934-1122, 사전 인지 SNS '없음', 현재 팔로우 채널 '유튜브'(한국농어촌공사 @krcpolicy 채널 구독 상태 확인됨)·주 이용 SNS 유튜브·인스타그램, 만족도 문항 모두 보통(3), 선호 콘텐츠 숏폼·참여형 이벤트, 개선사항 없음) 입력 후 개인정보 수집 동의 체크·제출 완료(제출 후 Google Forms 응답 페이지로 이동). 참여 기간 12.1~12.20, 발표 12-24.",
+      "keys": [
+        "gform:1FAIpQLSeVzWqwR_9O8xfRAh4SFOA7FMWEg2QGO7jH2JaQkglrbQtlsA",
+        "url:https://docs.google.com/forms/d/e/1FAIpQLSeVzWqwR_9O8xfRAh4SFOA7FMWEg2QGO7jH2JaQkglrbQtlsA/viewform",
+        "title:2026한국농어촌공사SNS만족도조사이벤트"
+      ]
+    },
+    {
+      "no": 411,
+      "appliedAt": "2026-12-19",
+      "platform": "구글폼",
+      "title": "2026년 안성을 빛낸 10대 뉴스 투표",
+      "prize": "네이버페이 1만원권 (100명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfb6L46RLEPiC2uz_7Ztna0Bs-S5PGouR_qCChmIweQ5ateYA/viewform",
+      "result": "대기",
+      "announcedAt": "",
+      "note": "로그인 없이 열려 13개 후보 뉴스 중 3개(1번 안성테크노밸리 준공·산업진흥원 출범, 3번 교통 인프라 개선, 10번 칠곡호수공원 음악분수 개장·문화관광재단 출범) 선택, 성함 하현우·연락처 010-2934-1122·개인정보 동의 후 제출 완료(제출 후 Google Forms 응답 페이지로 이동). 거주지 제한 문항 없음(후보 목록의 region 표기 '경기 안성'과 달리 폼에는 응모 자격 제한 없음).",
+      "keys": [
+        "gform:1FAIpQLSfb6L46RLEPiC2uz_7Ztna0Bs-S5PGouR_qCChmIweQ5ateYA",
+        "url:https://docs.google.com/forms/d/e/1FAIpQLSfb6L46RLEPiC2uz_7Ztna0Bs-S5PGouR_qCChmIweQ5ateYA/viewform",
+        "title:2026년안성을빛낸10대뉴스투표"
       ]
     }
   ]
