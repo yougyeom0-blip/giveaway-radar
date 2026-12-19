@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T08:55:00+09:00",
+ "generatedAt": "2026-12-19T09:35:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 994,
+ "count": 996,
  "summary": {
-  "total": 994,
+  "total": 996,
   "won": 3,
   "lost": 39,
-  "wait": 952,
+  "wait": 954,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -3665,6 +3665,26 @@
   "url:forms.gle/j2DmZ4DbyRU2mAWz6": {
    "result": "대기",
    "announcedAt": "2027-01-06"
+  },
+  "gform:1FAIpQLSfD_vhAOyhOeTG6XLBX1EEtLXCABK9q1mGhHM_Wc5ywz63zHg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026신용보증재단중앙회SNS채널이용자만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:Dg6xvBuEoh_": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "url:instagram.com/p/Dg6xvBuEoh_": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "title:설비산타의선물을찾아라": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
   }
  },
  "entries": [
@@ -20904,6 +20924,41 @@
     "naverform:JjrD6W0OeUR",
     "title:로봇랜드3백만번째고객감사"
    ]
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026년 신용보증재단중앙회 SNS 채널 이용자 만족도 조사 (SNS 만족도조사 이벤트)",
+   "prize": "네이버페이 포인트 1만원 (500명)",
+   "deadline": "2026-12-22",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfD_vhAOyhOeTG6XLBX1EEtLXCABK9q1mGhHM_Wc5ywz63zHg/viewform",
+   "keys": [
+    "gform:1FAIpQLSfD_vhAOyhOeTG6XLBX1EEtLXCABK9q1mGhHM_Wc5ywz63zHg",
+    "title:2026신용보증재단중앙회SNS채널이용자만족도조사"
+   ],
+   "announcedAt": "",
+   "note": "신용보증재단중앙회 공식 인스타그램 @koreg_official 팔로우 · 유튜브 @koreg_tv 신규 구독(구독중) · 9페이지 설문(유튜브·인스타 이용, 만족도 평가) · 증빙 캡처 2장(이진호_유튜브_구독.png·이진호_인스타그램_팔로우.png) 첨부 · 이진호·***-****-**** → \"응답이 기록되었습니다\" · 발표 미공지",
+   "no": 1012,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[EVENT] 설비 산타의 선물을 찾아라! (대한민국 기계설비)",
+   "prize": "기본 미션 네이버페이 포인트 1만원 (15명) · 특별 미션 갤럭시 탭 A11+ (1명)·BHC 뿌링클 (5명)",
+   "deadline": "2026-12-27",
+   "url": "https://www.instagram.com/p/Dg6xvBuEoh_/",
+   "keys": [
+    "insta:Dg6xvBuEoh_",
+    "url:instagram.com/p/Dg6xvBuEoh_",
+    "title:설비산타의선물을찾아라"
+   ],
+   "announcedAt": "2026-12-31",
+   "note": "대한민국 기계설비(@k_seolbee) 신규 팔로우 · 기본 미션 완료: 연말 선물 바라는 댓글(세라믹 히터) 게시 → 새로고침 후 노출 확인(17초) · 특별 미션은 네이버 블로그 이웃 추가 필요해 미참여 · 발표 12/31",
+   "no": 1013,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
   }
  ]
 }
