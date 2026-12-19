@@ -10122,7 +10122,28 @@
         "yt:njydMz50Hh8",
         "url:https://www.youtube.com/watch?v=njydMz50Hh8"
       ]
+    },
+    {
+      "no": 494,
+      "appliedAt": "2026-12-19",
+      "platform": "네이버폼",
+      "title": "〈장애인과 일터〉 12월호 초성퀴즈 이벤트",
+      "prize": "음료 기프티콘 10명 추첨(정답자 대상)",
+      "deadline": "2026-12-21",
+      "deadlineTime": "23:59",
+      "url": "https://form.naver.com/response/5ICuoJLc9MS",
+      "announcedAt": "",
+      "status": "대기",
+      "note": "naver.me/xiLofP7Q → form.naver.com/response/5ICuoJLc9MS, 로그인 벽 없이 열림. 웹진 〈장애인과 일터〉 2026년 12월호(vol.380) '해외에선, 지금 — 의무고용 위에 쌓는 실질적 평등' 기사에서 정답 확인(㉦㉨㉨ ㉬㉢ = 실질적 평등). 1. 초성퀴즈 답변 '실질적 평등' · 2. 이름 · 3. 연락처는 확정 입력값, 4. 개인정보 수집·이용 동의 체크 후 제출 → '답변이 제출되었습니다.' 확인.",
+      "keys": [
+        "naverform:5ICuoJLc9MS",
+        "url:form.naver.com/response/5ICuoJLc9MS",
+        "url:https://form.naver.com/response/5ICuoJLc9MS",
+        "url:naver.me/xiLofP7Q",
+        "url:kead-webzine.or.kr/2026/vol380/pc/sub_03_04.html",
+        "title:〈장애인과 일터〉 12월호 초성퀴즈 이벤트"
+      ]
     }
   ],
-  "total": 492
+  "total": 493
 }
