@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1020,
+ "count": 1021,
  "summary": {
-  "total": 1020,
+  "total": 1021,
   "won": 3,
   "lost": 39,
-  "wait": 978,
+  "wait": 979,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -3957,6 +3957,14 @@
   "title:신지연SHINJIYEON두달만에+5kg첫독립준비": {
    "result": "대기",
    "announcedAt": "2026-12-24"
+  },
+  "insta:DhCbLRyjzd9": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:공기마트크리스마스퀴즈": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -21656,6 +21664,23 @@
    "announcedAt": "2026-12-24",
    "note": "신지연 SHIN JIYEON 구독(기존)·좋아요 438→439 · 크리스마스 메시지+인스타 ID(yougyeom0) 댓글 0초 전 노출 · @ureve.official 신규 팔로우 · 발표 12/24 인스타 DM",
    "no": 1037,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[공기마트] 크리스마스 퀴즈",
+   "prize": "투썸 화이트 스노우 생크림 케이크 1명·뚜레쥬르 2만원권 1명·메가커피 티라미수 5명",
+   "deadline": "2026-12-22",
+   "url": "https://www.instagram.com/p/DhCbLRyjzd9/",
+   "keys": [
+    "insta:DhCbLRyjzd9",
+    "title:공기마트크리스마스퀴즈"
+   ],
+   "announcedAt": "",
+   "note": "@airmart.home 신규 팔로우·좋아요 820→821 · 정답 3번(욕실용 환풍기) 댓글 \"정답 3번이요! 메리 크리스마스되세요\" 지금 노출 · 폼 없음 · 발표 미공지",
+   "no": 1038,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
