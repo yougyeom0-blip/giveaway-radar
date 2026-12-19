@@ -9251,7 +9251,44 @@
         "yt:zw94Y9KkHds",
         "url:https://www.youtube.com/watch?v=zw94Y9KkHds"
       ]
+    },
+    {
+      "no": 448,
+      "appliedAt": "2026-12-19",
+      "platform": "유튜브+구글폼",
+      "title": "하츠가 차린 선물 한 상 | 하츠 유튜브 구독 이벤트",
+      "prize": "하츠 포미바 스팀청소기, 하츠 빈앤홈 커피머신, 신세계상품권 5,000원권 · 100명",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScUm_kwkHW3Z_rcYqcsKgK-VmbmXfGAkn-e9MuCZb-0v06Q8Q/viewform",
+      "announcedAt": "",
+      "status": "대기",
+      "note": "후보의 accounts.google.com 로그인 경유 URL에서 구글폼 ID를 직접 열어 폼 확인(브라우저의 구글 세션으로 열림). 유튜브 '하츠'(@_haatz) 채널을 '공시혁' 계정으로 구독(구독중 확인) → 구독 화면 캡처(browser/haatz-subscribe-gongsihyeok-2026-12-19-114437.png) 첨부. 유튜브 핸들(@공시혁-u8v)·이름·연락처·이메일 입력, 개인정보 수집·이용 동의, 제3자 제공 동의, 제세공과금 안내 동의 후 제출 — '하츠 유튜브 구독 이벤트에 참여해주셔서 감사합니다. :)' 확인.",
+      "keys": [
+        "gform:1FAIpQLScUm_kwkHW3Z_rcYqcsKgK-VmbmXfGAkn-e9MuCZb-0v06Q8Q",
+        "url:https://docs.google.com/forms/d/e/1FAIpQLScUm_kwkHW3Z_rcYqcsKgK-VmbmXfGAkn-e9MuCZb-0v06Q8Q/viewform",
+        "url:youtube.com/@_haatz"
+      ]
+    },
+    {
+      "no": 449,
+      "appliedAt": "2026-12-19",
+      "platform": "네이버폼",
+      "title": "2차 국가어항 인식도 설문조사",
+      "prize": "모바일 커피쿠폰 (35명 추첨)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "18:00",
+      "url": "https://form.naver.com/response/4NCnNLpiDSS",
+      "announcedAt": "2026-12-21",
+      "status": "대기",
+      "note": "naver.me/FhuOGYYt → form.naver.com/response/4NCnNLpiDSS, 로그인 벽 없이 열려 2페이지 설문 제출. 성별 남성·연령 30대·성명·연락처 입력, 국가어항 인지 '전혀 모른다', 흥미성·안전성·친밀성 3점, 콘텐츠 접한 적 '없다', 접한 경로 '없음', 전반 만족도 '보통이다', 만족 콘텐츠 '기타'(접한 경험이 없습니다), 방문 '없다', 방문 계획 '잘 모르겠다', 희망 권역 남해권, 중요 요소 접근성·편의시설·경관, 자유의견 입력, 개인정보 동의 후 제출 — '답변이 제출되었습니다' 확인.",
+      "keys": [
+        "naverform:4NCnNLpiDSS",
+        "4NCnNLpiDSS",
+        "url:https://form.naver.com/response/4NCnNLpiDSS",
+        "url:naver.me/FhuOGYYt"
+      ]
     }
   ],
-  "total": 446
+  "total": 448
 }
