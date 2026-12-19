@@ -9478,7 +9478,79 @@
         "url:https://gov.catchsecu.com/project/cac9dba0bef86e9/form",
         "url:youth.yongin.go.kr/web/main/survey/24"
       ]
+    },
+    {
+      "no": 460,
+      "appliedAt": "2026-12-19",
+      "platform": "뉴스레터 구독+구글폼",
+      "title": "2026 월간 디딤돌 BEST 콘텐츠 투표 이벤트",
+      "prize": "투썸플레이스 케이크 (25명 추첨)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "23:59",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf4kFu5unafVri0J_FchI2hqWBAc5aDfrMdH9OA4WlMzCn7Ag/viewform",
+      "announcedAt": "2026-12-24",
+      "status": "대기",
+      "note": "보건복지부 국민참여이벤트 페이지의 '이벤트 참여하기'는 인스타그램 게시물로 연결됨. 12월호 뉴스레터(한국장애인개발원 koddi.or.kr/html/didimdol/2026-12.html) 본문에 있는 구글폼 링크(forms.gle/2TjmywMhnGzht4VF8)를 확인해 열었음. 응모 조건인 <월간 디딤돌> 구독을 위해 스티비 구독 페이지(page.stibee.com/subscriptions/478919)에서 구독 신청(닉네임 공시혁) → 확인 메일의 인증 링크 클릭으로 구독 완료(2026-12-19 12:17). 폼 응답: Q1 구독 여부 '예'·구독 이메일 입력, Q2 가장 기억에 남는 호 '12월호', Q3 '모두가 즐기는 스포츠 | 2026 유니버설디자인 공감주간' 선택, Q3-1 이유 101자(스마트 러닝 고글 등 유니버설디자인 사례), Q4 만족도 5, Q5 개선의견(복지·제도 정보 확대), Q6 닉네임 '공시혁', Q7 새해 다짐, Q8·Q9 확정값 입력, Q10 개인정보활용 동의 후 제출 — '응답이 기록되었습니다.' 확인.",
+      "keys": [
+        "gform:1FAIpQLSf4kFu5unafVri0J_FchI2hqWBAc5aDfrMdH9OA4WlMzCn7Ag",
+        "gshort:2TjmywMhnGzht4VF8",
+        "url:https://docs.google.com/forms/d/e/1FAIpQLSf4kFu5unafVri0J_FchI2hqWBAc5aDfrMdH9OA4WlMzCn7Ag/viewform",
+        "url:forms.gle/2TjmywMhnGzht4VF8",
+        "url:mohw.go.kr/gallery.es?act=view&bid=0015&list_no=380727&mid=a10314000000",
+        "url:koddi.or.kr/html/didimdol/2026-12.html"
+      ]
+    },
+    {
+      "no": 461,
+      "appliedAt": "2026-12-19",
+      "platform": "자체사이트",
+      "title": "강남라이프 12월호 가로세로 퀴즈",
+      "prize": "30,000원 상당 (20명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "23:59",
+      "url": "https://www.gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_06.html",
+      "announcedAt": "",
+      "status": "대기",
+      "note": "가로세로 퀴즈 정답 — 가로1 스마트쉼터(테헤란로 그린스마트쉼터, '강남 여기어때' sub01_07 기사에서 확인), 가로2 전통시장(영동전통시장), 세로3 글로벌빌리지센터(강남글로벌빌리지센터), 세로4 어깨동무장학회. 번호별 정답 입력칸에 단어를 넣어 퀴즈 22칸 채움 확인(교차 글자 일치: 터·장). 성함·휴대폰·주소 확정값 입력, 개인정보 수집·이용 동의 후 제출 — alert '이벤트 참여 완료되었습니다.' 확인.",
+      "keys": [
+        "url:gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_06.html",
+        "title:강남라이프 12월호 가로세로 퀴즈"
+      ]
+    },
+    {
+      "no": 462,
+      "appliedAt": "2026-12-19",
+      "platform": "자체사이트",
+      "title": "대구광역시 금주의 퀴즈 제383회",
+      "prize": "모바일 상품권 (금액·인원 시 누리집 미표기)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=383",
+      "announcedAt": "",
+      "status": "대기",
+      "note": "정답 '핫' — 문제의 힌트 링크인 대구광역시 뉴스룸 기사(2026-12-09, '2027 대구핫페스티벌' 퍼레이드 참가자 모집)에서 확인. 동의함·성명·성별 남·연령 30대·휴대폰 3칸·거주지역 '기타'(경상남도 진주시) 입력 후 응모하기 — alert '신청하신 내용이 등록되었습니다. 담당자 확인 후 접수하도록 하겠습니다.' 확인.",
+      "keys": [
+        "url:daegu.go.kr/front/quiz/responseQuiz.do?round=383",
+        "title:대구광역시 금주의 퀴즈 제383회"
+      ]
+    },
+    {
+      "no": 463,
+      "appliedAt": "2026-12-19",
+      "platform": "자체사이트(뉴스레터 구독)",
+      "title": "인문360 뉴스레터 구독하고 상품권 받자 이벤트",
+      "prize": "문화상품권 5천원권 (10명)",
+      "deadline": "2026-12-20",
+      "deadlineTime": "",
+      "url": "https://inmun360.culture.go.kr/content/636.do?cid=2398276&mode=view&page=&sf_cat1=CWS1320",
+      "announcedAt": "2026-12-25",
+      "status": "대기",
+      "note": "공지 하단의 뉴스레터 구독 폼에 이메일 입력 + '개인정보 수집 및 이용 확인' 체크 후 구독하기 — alert '신청이 완료 되었습니다.' 확인(구독 신청으로 응모 완료). 본문에 안내된 카카오톡 채널 구독(당첨 확률 상승)은 로그인이 필요해 하지 않음.",
+      "keys": [
+        "url:inmun360.culture.go.kr/content/636.do?cid=2398276&mode=view&page=&sf_cat1=CWS1320",
+        "title:인문360 뉴스레터 구독하고 상품권 받자 이벤트"
+      ]
     }
   ],
-  "total": 458
+  "total": 462
 }
