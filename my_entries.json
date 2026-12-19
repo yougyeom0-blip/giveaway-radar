@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T12:40:00+09:00",
+ "generatedAt": "2026-12-19T13:15:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1052,
+ "count": 1066,
  "summary": {
-  "total": 1052,
+  "total": 1066,
   "won": 4,
   "lost": 38,
-  "wait": 1010,
+  "wait": 1024,
   "withAnnounce": 389,
   "announcePassed": 119
  },
@@ -4069,9 +4069,364 @@
   "title:구독업다구독업up다": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "yt:0ADvWizIa3A": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:인스테이스서촌MSKSHOP팝업댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:AxC4Efivyhs": {
+   "result": "대기",
+   "announcedAt": "2026-12-26"
+  },
+  "title:역사보나쌤구독자퀴즈이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-26"
+  },
+  "yt:FoEmlvobQmo": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:포카루구독자1000명기념이벤트카드": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:5y8QP2F-Iuc": {
+   "result": "대기",
+   "announcedAt": "2026-12-20"
+  },
+  "title:키린이휘구독자이벤트프리플로우archonAK68": {
+   "result": "대기",
+   "announcedAt": "2026-12-20"
+  },
+  "yt:-7fIujg8tdc": {
+   "result": "대기",
+   "announcedAt": "2026-12-26"
+  },
+  "title:워터멜로로그크리스마스선물나눔이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-26"
+  },
+  "yt:jK-3JHWHpRQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-20"
+  },
+  "naverform:AZzFaGYJ8qc": {
+   "result": "대기",
+   "announcedAt": "2026-12-20"
+  },
+  "title:리음에스쁘아듀베이지세트구독자이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-20"
+  },
+  "yt:LdmFIUQnIl0": {
+   "result": "대기",
+   "announcedAt": "2026-12-20"
+  },
+  "title:오뽑얼인형뽑기ep25구독자500명달성": {
+   "result": "대기",
+   "announcedAt": "2026-12-20"
+  },
+  "yt:AMRIUiHPj1k": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "title:안소희솧튜브파리브이로그구독자댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "yt:njydMz50Hh8": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "title:CJ그룹퀴진케이K푸드댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "yt:5R-XM2jAKNc": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "title:래미엔젤허그캐시미어구독자댓글이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "yt:DDqXuUp-zJI": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "title:뽑기구니첫구독자이벤트제3화": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "yt:Qw-ofE1HK0c": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "title:디오디기발한아이템어워즈BEST8": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "yt:7PZ6L3X1myY": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "title:민베리하퍼스바자쿠션구독자이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-24"
+  },
+  "yt:bTqGXdMW-Vc": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:건프라연구소와이퍼구독자선물이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
   }
  },
  "entries": [
+  {
+   "platform": "유튜브",
+   "title": "\"와이퍼 돌리면 구독자 선물!!\" 일본 우핸들 생존기 댓글 이벤트 (건프라 연구소) (~12/21)",
+   "prize": "이치방쿠지 D상 양산 자쿠 마그넷(1명)·메가미디바이스 32 B1R-M 섀시 키트(1명) · 2명",
+   "deadline": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=bTqGXdMW-Vc",
+   "keys": [
+    "yt:bTqGXdMW-Vc",
+    "title:건프라연구소와이퍼구독자선물이벤트"
+   ],
+   "announcedAt": "2026-12-21",
+   "note": "건프라 연구소 신규 구독·좋아요 171→172 · 07:09 와이퍼 에피소드 감상 댓글 @jangbagunirob 0초 전 확인 · 폼 없음 · 발표 12/21 고정댓글·커뮤니티",
+   "no": 1083,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "겨울 쿠션 추천 하퍼스바자 더 블랙 래디언스 쿠션 구독자 이벤트 (민베리) (~12/22)",
+   "prize": "하퍼스바자 더 블랙 래디언스 쿠션 본품 · 10명",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=7PZ6L3X1myY",
+   "keys": [
+    "yt:7PZ6L3X1myY",
+    "title:민베리하퍼스바자쿠션구독자이벤트"
+   ],
+   "announcedAt": "2026-12-24",
+   "note": "민베리 신규 구독·좋아요 · 21호 아이보리 희망+기대평 댓글 @jangbagunirob 0초 전 확인 · 폼 없음 · 발표 12/24 대댓글",
+   "no": 1082,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "2026 디오디 기발한 아이템 어워즈 BEST 8 댓글 이벤트 (~12/22)",
+   "prize": "DOD 키노코 텀블러 · 3명",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=Qw-ofE1HK0c",
+   "keys": [
+    "yt:Qw-ofE1HK0c",
+    "title:디오디기발한아이템어워즈BEST8"
+   ],
+   "announcedAt": "2026-12-23",
+   "note": "디오디 코리아 신규 구독·좋아요 101→102 · 슈리켄 블라스터+이유 댓글 @jangbagunirob 0초 전 확인 · 폼 없음 · 발표 12/23 커뮤니티",
+   "no": 1081,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[인형뽑기] 제3화 구니의 뽑기 대잔치 구독자 이벤트 (뽑기구니) (~12/21)",
+   "prize": "인형·피규어 선물 세트(1~3번) · 3명",
+   "deadline": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=DDqXuUp-zJI",
+   "keys": [
+    "yt:DDqXuUp-zJI",
+    "title:뽑기구니첫구독자이벤트제3화"
+   ],
+   "announcedAt": "2026-12-22",
+   "note": "뽑기구니 신규 구독·좋아요 201→202 · 2번 세트 희망+응원 댓글 @jangbagunirob 0초 전 확인 · 폼 없음 · 발표 12/22 영상",
+   "no": 1080,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[Vlog🎅] 청담샵에서 메이크업 받고 틴트 라방/전색상 이벤트 (래미 Raemi) (~12/22)",
+   "prize": "엔젤 허그 캐시미어 전 색상 · 4명",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=5R-XM2jAKNc",
+   "keys": [
+    "yt:5R-XM2jAKNc",
+    "title:래미엔젤허그캐시미어구독자댓글이벤트"
+   ],
+   "announcedAt": "2026-12-24",
+   "note": "래미 신규 구독·좋아요 170→171 · 엔젤 허그 캐시미어 컬러 조합 질문 댓글 @jangbagunirob 1초 전 확인 · 폼 없음 · 발표 12/24",
+   "no": 1079,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[요즘 그거 어때? EP.5] 퀴진케이 K-푸드 댓글 이벤트 (CJ그룹) (~12/22)",
+   "prize": "빌롱 식사권 2인(1명)·뚜레쥬르 2만원권(3명)·메가커피(5명) · 총 9명",
+   "deadline": "2026-12-22",
+   "url": "https://www.youtube.com/watch?v=njydMz50Hh8",
+   "keys": [
+    "yt:njydMz50Hh8",
+    "title:CJ그룹퀴진케이K푸드댓글이벤트"
+   ],
+   "announcedAt": "2026-12-28",
+   "note": "CJ그룹 신규 구독·좋아요 390→391 · 세계에 알리고 싶은 나만의 K-푸드(닭갈비) 댓글 @jangbagunirob 0초 전 확인 · 폼 없음 · 발표 12/28 대댓글",
+   "no": 1078,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "안소희 (솧튜브) 혼자 떠난 파리 브이로그 구독자 댓글 이벤트 (~12/21)",
+   "prize": "파리 여행 중 고른 크리스마스 선물 · 5명",
+   "deadline": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=AMRIUiHPj1k",
+   "keys": [
+    "yt:AMRIUiHPj1k",
+    "title:안소희솧튜브파리브이로그구독자댓글이벤트"
+   ],
+   "announcedAt": "2026-12-23",
+   "note": "안소희 신규 구독·좋아요 1675→1676 · 타임코드 04:39·14:22 포함 감상 댓글 @jangbagunirob 1초 전 확인 · 폼 없음 · 발표 12/23",
+   "no": 1077,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "인형뽑기 ep.25 구독자 500명 달성 기념 구독자 이벤트 (오뽑얼) (~12/19)",
+   "prize": "뽑기 상품 1~3번 각 1개 · 3명",
+   "deadline": "2026-12-19",
+   "url": "https://www.youtube.com/watch?v=LdmFIUQnIl0",
+   "keys": [
+    "yt:LdmFIUQnIl0",
+    "title:오뽑얼인형뽑기ep25구독자500명달성"
+   ],
+   "announcedAt": "2026-12-20",
+   "note": "오뽑얼 신규 구독·좋아요 314→315 · \"2번\" 세트 희망+응원 댓글 게시 · 폼 없음 · 발표 12/20",
+   "no": 1076,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "리음x에스쁘아 에스쁘아 립들샷 & 글로우 크림 블러쉬 구독자 이벤트 (~12/19)",
+   "prize": "에스쁘아 듀 베이지 세트(립들샷 보니베이지+크림 블러쉬 누디핑크) · 3명",
+   "deadline": "2026-12-19",
+   "url": "https://form.naver.com/response/AZzFaGYJ8qc",
+   "keys": [
+    "yt:jK-3JHWHpRQ",
+    "naverform:AZzFaGYJ8qc",
+    "title:리음에스쁘아듀베이지세트구독자이벤트"
+   ],
+   "announcedAt": "2026-12-20",
+   "note": "리음 lieum 신규 구독·좋아요 · 듀베이지 룩 소감 댓글 게시 · 네이버폼 로그인 없이 열려 제출 완료(\"답변이 제출되었습니다\") · 발표 12/20",
+   "no": 1075,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "크리스마스를 핑계로 선물을 뿌려 봅니다..🎁 (워터멜로로그) (~12/19)",
+   "prize": "경품 공지 참고 · 3명",
+   "deadline": "2026-12-19",
+   "url": "https://www.youtube.com/watch?v=-7fIujg8tdc",
+   "keys": [
+    "yt:-7fIujg8tdc",
+    "title:워터멜로로그크리스마스선물나눔이벤트"
+   ],
+   "announcedAt": "2026-12-26",
+   "note": "워터멜로로그 신규 구독·좋아요 · 1주년 축하+다꾸 영상 소감 댓글 게시 · 폼 없음 · 발표 12/26 커뮤니티",
+   "no": 1074,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "🎁구독자이벤트) 키린이｜프리플로우 archon AK68 DualDial 타건 (~12/19)",
+   "prize": "프리플로우 archon AK68 DualDial 키보드 (인원 미명시)",
+   "deadline": "2026-12-19",
+   "url": "https://www.youtube.com/watch?v=5y8QP2F-Iuc",
+   "keys": [
+    "yt:5y8QP2F-Iuc",
+    "title:키린이휘구독자이벤트프리플로우archonAK68"
+   ],
+   "announcedAt": "2026-12-20",
+   "note": "키린이 휘 Cecilia 신규 구독·좋아요 477→478 · 말머리 [프리플로우]+퀴즈 정답 \"2번 핑크블라썸\" 댓글 @jangbagunirob 0초 전 확인 · 폼 없음 · 발표 12/20 영상",
+   "no": 1073,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "구독자 1,000명 기념 이벤트!! 카드를 드립니다!! (포카루) (~12/19)",
+   "prize": "포켓몬 퍼스트 파트너 프로모카드 세트 · 3명",
+   "deadline": "2026-12-19",
+   "url": "https://www.youtube.com/watch?v=FoEmlvobQmo",
+   "keys": [
+    "yt:FoEmlvobQmo",
+    "title:포카루구독자1000명기념이벤트카드"
+   ],
+   "announcedAt": "",
+   "note": "포카루 신규 구독·좋아요 262→263 · 이벤트 신청+A상 희망 댓글 게시 · 폼 없음 · 같은 채널 7JyoUvSzIIA는 댓글 사용 중지로 제외",
+   "no": 1072,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "역사 보나쌤 구독자 퀴즈 이벤트 (~12/19)",
+   "prize": "완도 특산품 재래김(즉석구이김/곱창재래김) · 3명",
+   "deadline": "2026-12-19",
+   "url": "https://www.youtube.com/watch?v=AxC4Efivyhs",
+   "keys": [
+    "yt:AxC4Efivyhs",
+    "title:역사보나쌤구독자퀴즈이벤트"
+   ],
+   "announcedAt": "2026-12-26",
+   "note": "역사 보나쌤 신규 구독·좋아요 150→151 · 장보고기념관 미디어아트 무역품 정답 \"향로\" 댓글 @jangbagunirob 0초 전 확인 · 폼 없음 · 발표 12/26 영상 공지",
+   "no": 1071,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "인스테이스 × 서촌 MSK SHOP 팝업 댓글 이벤트 (~12/19)",
+   "prize": "에스파이 공식 홈페이지 적립금 3만원 · 3명",
+   "deadline": "2026-12-19",
+   "url": "https://www.youtube.com/watch?v=0ADvWizIa3A",
+   "keys": [
+    "yt:0ADvWizIa3A",
+    "title:인스테이스서촌MSKSHOP팝업댓글이벤트"
+   ],
+   "announcedAt": "",
+   "note": "인스테이스 신규 구독·좋아요 135→136 · 팝업/26FW 제품 기대 댓글 게시 @jangbagunirob 0초 전 노출 확인 · 폼 없음 · 발표 미확인",
+   "no": 1070,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
   {
    "platform": "유튜브",
    "title": "구독업다? 구독업(up)다! (인구업다) (~12/20)",
