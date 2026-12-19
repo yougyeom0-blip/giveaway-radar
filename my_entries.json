@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T11:37:00+09:00",
+ "generatedAt": "2026-12-19T11:57:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1025,
+ "count": 1026,
  "summary": {
-  "total": 1025,
+  "total": 1026,
   "won": 3,
   "lost": 39,
-  "wait": 983,
+  "wait": 984,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -4009,6 +4009,14 @@
   "title:가성비뜰채의끝판왕캐치프로": {
    "result": "대기",
    "announcedAt": "2026-12-20"
+  },
+  "insta:Dg6zLwRpUrg": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:14F연말파티지원금": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
   }
  },
  "entries": [
@@ -21796,6 +21804,23 @@
    "announcedAt": "2026-12-20",
    "note": "낚시에 미치다 구독(기존)·좋아요 319→320 · 고정댓글 조건대로 희망 사이즈 550 포함 응원 댓글 0초 전 노출 확인 · 폼 없음 · 발표 12/20 고정댓글",
    "no": 1042,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[14F 일사에프] 연말 파티 지원금 받을 100명 구합니다",
+   "prize": "배달의민족 상품권 5만원권 10명 · 3만원권 20명 · 1만원권 70명 (100명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/Dg6zLwRpUrg/",
+   "keys": [
+    "insta:Dg6zLwRpUrg",
+    "title:14F연말파티지원금"
+   ],
+   "announcedAt": "2026-12-21",
+   "note": "@14f.view 신규 팔로우·좋아요 5021→5022 · 댓글 \"연말 파티 지원금 받고 싶어요! ...\" 게시 후 새로고침 7초 전 노출 확인(3540→3541) · 스토리 공유 선택은 미참여 · 폼 없음 · 발표 12/21 개별 DM",
+   "no": 1043,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
