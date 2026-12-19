@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T12:02:00+09:00",
+ "generatedAt": "2026-12-19T12:10:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1039,
+ "count": 1044,
  "summary": {
-  "total": 1039,
+  "total": 1044,
   "won": 3,
   "lost": 39,
-  "wait": 997,
+  "wait": 1002,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -4129,6 +4129,54 @@
   "title:제주인놀다연말문화행사3곳댓글": {
    "result": "대기",
    "announcedAt": "2026-12-24"
+  },
+  "insta:Dg60Ug1oH5o": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:열린관광4분기콘텐츠인스타그램채널만족도설문조사": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:gov.catchsecu.com/projects/fbbfc9d948ae97d/form": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:ChYsp8K78YU": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "gform:1FAIpQLSd5pa6fiaX2TzNLUjnZ5yNCE62OdyLXL8yKVBqMC1_nspCixA": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "url:forms.gle/ySQvm44doY6x4zCp6": {
+   "result": "대기",
+   "announcedAt": "2026-12-22"
+  },
+  "insta:Dg7FNY-D_8p": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:솜씨북스크리스마스빈칸챌린지": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:krbc100k.com": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLScHulurWwuxJIrojYKOBRmgEYDj5PL4wCaMZ2NSrCtGq7YU7Q": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:Dg6ytJQkkIN": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
+  },
+  "title:웅진스마트올캠페인영상1000만돌파퀴즈이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-28"
   }
  },
  "entries": [
@@ -22156,6 +22204,93 @@
    "announcedAt": "2026-12-24",
    "note": "@jejunolda 신규 팔로우·게시글 좋아요 879→880 · 요청대로 연말에 보고 싶은 문화행사 3가지(김만덕, 기록이 되다·이순려 개인전 홈잉·제주 파빌리온 하나의 오름들) 댓글 0초 전 노출 확인(884→885) · 폼 없음 · 발표 12/24",
    "no": 1056,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램+자체사이트",
+   "title": "2026 열린관광 4분기 콘텐츠 및 인스타그램 채널 만족도 설문조사",
+   "prize": "컴포즈커피 5,000원권 (60명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/Dg60Ug1oH5o/",
+   "keys": [
+    "insta:Dg60Ug1oH5o",
+    "title:열린관광4분기콘텐츠인스타그램채널만족도설문조사",
+    "url:gov.catchsecu.com/projects/fbbfc9d948ae97d/form"
+   ],
+   "announcedAt": "",
+   "note": "@tour4all_kto 신규 팔로우 · 프로필 링크(linktr.ee/KTO_tour4all) → catchsecu 설문 7페이지(30대·해당없음·거의없다·1주초과~1개월·만족도 4점 문항·의견·이진호·010-5855-5709·yougyeom0·팔로잉 캡처 tour4all_follow_small.jpg) → \"제출이 완료 되었습니다\" · 발표 미확인",
+   "no": 1057,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[제형언니] 속건조, 모공커버, 지속력 고민이라면? 하퍼스바자 쿠션 30분께 선물로 드려요! 구독자 이벤트🎁",
+   "prize": "하퍼스바자 더 블랙 래디언스 쿠션 15g (21호/23호 택1) (30명)",
+   "deadline": "2026-12-21",
+   "url": "https://www.youtube.com/watch?v=ChYsp8K78YU",
+   "keys": [
+    "yt:ChYsp8K78YU",
+    "gform:1FAIpQLSd5pa6fiaX2TzNLUjnZ5yNCE62OdyLXL8yKVBqMC1_nspCixA",
+    "url:forms.gle/ySQvm44doY6x4zCp6"
+   ],
+   "announcedAt": "2026-12-22",
+   "note": "제형언니 구독(기존)·좋아요 328→329 · 지속력 고민+21호 아이보리 희망 댓글 0초 전 · 구글폼(유튜브 @jangbagunirob·이진호·010-5855-5709·21호 아이보리·동의) → \"응답이 기록되었습니다\" · 발표 12/22 고정댓글·커뮤니티",
+   "no": 1058,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "솜씨북스 크리스마스 빈칸 챌린지 - 산타가 지운 글자를 찾아라 (~12/21)",
+   "prize": "메가커피 아이스 아메리카노 (50명)",
+   "deadline": "2026-12-21",
+   "url": "https://www.instagram.com/p/Dg7FNY-D_8p/",
+   "keys": [
+    "insta:Dg7FNY-D_8p",
+    "title:솜씨북스크리스마스빈칸챌린지"
+   ],
+   "announcedAt": "",
+   "note": "@somseebooks_official 신규 팔로우·좋아요 1279→1280 · 정답 \"솜씨북스\" 댓글 게시(목록 1280 반영) · 폼 없음 · 발표 미확인",
+   "no": 1059,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "자체사이트+구글폼",
+   "title": "한국마사회 경마방송 KRBC 구독자 10만 달성 기념 이벤트 (2027 마정비결)",
+   "prize": "총 90명 — 1등 특별 경품 등",
+   "deadline": "2026-12-20",
+   "url": "https://krbc100k.com/",
+   "keys": [
+    "url:krbc100k.com",
+    "gform:1FAIpQLScHulurWwuxJIrojYKOBRmgEYDj5PL4wCaMZ2NSrCtGq7YU7Q"
+   ],
+   "announcedAt": "",
+   "note": "마정비결 8문항 테스트(석세스백파·초대코드 9FHH84) · KRBC(@KRBC_KRA) 신규 구독(구독중 캡처 krbc_sub_small.jpg) · 구글폼(참여 전 구독 아니요·경로 기타·축하 한마디·2027 소원·이진호·01058555709·동의) → \"응답이 기록되었습니다\"",
+   "no": 1060,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "웅진스마트올 캠페인 영상 조회수 1000만 돌파 기념 퀴즈 이벤트",
+   "prize": "민쩌미·인싸가족·슈뻘맨 포토카드 3종 세트 30명 · 배달의민족 1만원권 10명 · 투썸 떠먹는 스초생 5명 (45명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/Dg6ytJQkkIN/",
+   "keys": [
+    "insta:Dg6ytJQkkIN",
+    "title:웅진스마트올캠페인영상1000만돌파퀴즈이벤트"
+   ],
+   "announcedAt": "2026-12-28",
+   "note": "@wjthinkbig_official 신규 팔로우·좋아요 1365→1366 · 정답 3번(다-나-가-라)+1000만 돌파 축하 댓글 게시(1330→1331) · 발표 12/28 개별 DM",
+   "no": 1061,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
