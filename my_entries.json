@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T10:45:00+09:00",
+ "generatedAt": "2026-12-19T10:06:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1005,
+ "count": 1007,
  "summary": {
-  "total": 1005,
+  "total": 1007,
   "won": 3,
   "lost": 39,
-  "wait": 963,
+  "wait": 965,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -3781,6 +3781,22 @@
   "title:민주화운동기념관SNS이용및만족도조사": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "nform:EBjpd7nubty": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:가족친화경영우수사례확산콘텐츠만족도설문조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "nform:FZMiiZpMAaY": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "title:인문네트워크사용자편의성만족도조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
   }
  },
  "entries": [
@@ -21211,6 +21227,40 @@
    "announcedAt": "",
    "note": "민주화운동기념관(@museum.of.korean.democracy) 신규 팔로우 · 구글폼 4페이지(성함 이진호·***-****-****·동의·SNS 이용·만족도 4점·콘텐츠 선호·30대·남성·경상권·방문 없음) → \"응답이 기록되었습니다\" · 게시글에 \"참여완료! 설문조사도 작성했습니다...\" 댓글 등록(지금, 693→694) · 발표 12/30 이후",
    "no": 1022,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "네이버폼",
+   "title": "2026년 가족친화경영 우수사례 확산 콘텐츠 만족도 설문조사 이벤트",
+   "prize": "CU 모바일 상품권 5,000원권 (100명)",
+   "deadline": "2026-12-20",
+   "url": "https://form.naver.com/response/EBjpd7nubty",
+   "keys": [
+    "nform:EBjpd7nubty",
+    "title:가족친화경영우수사례확산콘텐츠만족도설문조사"
+   ],
+   "announcedAt": "2026-12-21",
+   "note": "무로그인 열림 · 시크릿 키워드 \"가족친화\" 입력(우수사례 게시판 66~75번 키워드·집계 사이트 교차 확인) · 일반 국민·경로 SNS·콘텐츠 네컷만화 · 5문항 만족도(4·4·5·5·4점)·개선 의견 1건 · 이진호·01058555709·수집·제3자 제공 동의 → \"답변이 제출되었습니다\" · 발표 12/21 이후 소통게시판",
+   "no": 1023,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "네이버폼",
+   "title": "인문 네트워크 사용자 편의성 만족도 조사",
+   "prize": "커피 기프티콘 5,000원 상당 (25명)",
+   "deadline": "2026-12-20",
+   "url": "https://form.naver.com/response/FZMiiZpMAaY",
+   "keys": [
+    "nform:FZMiiZpMAaY",
+    "title:인문네트워크사용자편의성만족도조사"
+   ],
+   "announcedAt": "2026-12-30",
+   "note": "무로그인 열림 · 6페이지(30대·직장인·일반 이용자·경로 홈페이지·월 1~3회·강좌 정보 탐색·11문항 만족도·지속 이용 의향·제안 1건) · 이진호·01058555709·동의 → \"답변이 제출되었습니다\" · 발표 12/30 개인 안내",
+   "no": 1024,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
