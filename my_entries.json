@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T12:10:00+09:00",
+ "generatedAt": "2026-12-19T12:15:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1044,
+ "count": 1045,
  "summary": {
-  "total": 1044,
+  "total": 1045,
   "won": 3,
   "lost": 39,
-  "wait": 1002,
+  "wait": 1003,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -4177,6 +4177,14 @@
   "title:웅진스마트올캠페인영상1000만돌파퀴즈이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-28"
+  },
+  "insta:Dg859ojTQrQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "title:하나투어선글라스에비친밍글러맞히기EVENT": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
   }
  },
  "entries": [
@@ -22291,6 +22299,23 @@
    "announcedAt": "2026-12-28",
    "note": "@wjthinkbig_official 신규 팔로우·좋아요 1365→1366 · 정답 3번(다-나-가-라)+1000만 돌파 축하 댓글 게시(1330→1331) · 발표 12/28 개별 DM",
    "no": 1061,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "하나투어 선글라스에 비친 밍글러 맞히기 EVENT (~12/20)",
+   "prize": "배달의민족 모바일상품권 1만원 (10명) · CU 모바일상품권 3천원 (50명) (60명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/Dg859ojTQrQ/",
+   "keys": [
+    "insta:Dg859ojTQrQ",
+    "title:하나투어선글라스에비친밍글러맞히기EVENT"
+   ],
+   "announcedAt": "2026-12-23",
+   "note": "@hanatour_official 팔로우(기존)·좋아요 1100→1101 · @juho_jang91 멘션+정답 \"8명\"+함께 떠나고 싶은 한마디 댓글 게시(1339→1340) · 발표 12/23 개별 DM",
+   "no": 1062,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
