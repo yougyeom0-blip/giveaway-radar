@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-19T09:49:28+09:00",
+ "generatedAt": "2026-12-19T10:00:49+09:00",
  "today": "2026-12-19",
  "source": "서브폰 2 장부 944",
- "count": 1096,
+ "count": 1099,
  "summary": {
-  "total": 1096,
+  "total": 1099,
   "won": 1,
   "lost": 23,
-  "wait": 1072,
-  "withAnnounce": 668,
+  "wait": 1075,
+  "withAnnounce": 669,
   "announcePassed": 0
  },
  "byKey": {
@@ -2376,7 +2376,17 @@
   "title:킨텍스 기대평 댓글 이벤트": 1095,
   "url:docs.google.com/forms/d/e/1FAIpQLSdM3jhYLTScfKSD-nUk3mQjBz--N1UVDeGAMQ_0ESgA8B_c3A/viewform": 1096,
   "gform:1FAIpQLSdM3jhYLTScfKSD-nUk3mQjBz--N1UVDeGAMQ_0ESgA8B_c3A": 1096,
-  "title:2026 인천항만공사 SNS 만족도 조사": 1096
+  "title:2026 인천항만공사 SNS 만족도 조사": 1096,
+  "url:docs.google.com/forms/d/e/1FAIpQLSex_h6fNLzxv4ZfnWXiv0Qr0eePZKA3y1cXkwRFf87que0tlg/viewform": 1097,
+  "gform:1FAIpQLSex_h6fNLzxv4ZfnWXiv0Qr0eePZKA3y1cXkwRFf87que0tlg": 1097,
+  "title:민주화운동기념관 SNS 이용 및 만족도 조사 이벤트": 1097,
+  "url:www.instagram.com/p/Dg69oFRPXDU": 1098,
+  "insta:Dg69oFRPXDU": 1098,
+  "naverform:5Hz0mOuPEx2": 1098,
+  "title:농정원 EPIS LAB 2026 인스타그램 채널 만족도 조사 이벤트": 1098,
+  "url:docs.google.com/forms/d/e/1FAIpQLSeVzWqwR_9O8xfRAh4SFOA7FMWEg2QGO7jH2JaQkglrbQtlsA/viewform": 1099,
+  "gform:1FAIpQLSeVzWqwR_9O8xfRAh4SFOA7FMWEg2QGO7jH2JaQkglrbQtlsA": 1099,
+  "title:2026 한국농어촌공사 SNS 만족도 조사 이벤트": 1099
  },
  "entries": [
   {
@@ -21049,6 +21059,61 @@
     "url:docs.google.com/forms/d/e/1FAIpQLSdM3jhYLTScfKSD-nUk3mQjBz--N1UVDeGAMQ_0ESgA8B_c3A/viewform",
     "gform:1FAIpQLSdM3jhYLTScfKSD-nUk3mQjBz--N1UVDeGAMQ_0ESgA8B_c3A",
     "title:2026 인천항만공사 SNS 만족도 조사"
+   ]
+  },
+  {
+   "no": 1097,
+   "appliedAt": "2026-12-19",
+   "title": "민주화운동기념관 SNS 이용 및 만족도 조사 이벤트",
+   "prize": "네이버페이 포인트 5,000원 · 50명",
+   "deadline": "2026-12-30",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSex_h6fNLzxv4ZfnWXiv0Qr0eePZKA3y1cXkwRFf87que0tlg/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구글폼 5페이지(성함·연락처·동의→SNS 이용→만족도→선호 콘텐츠→기본정보) 브라우저(ggugjin01 로그인)로 제출 — '응답이 기록되었습니다' 확인. @museum.of.korean.democracy 팔로우(12/19)·게시물(Dg_RBCwmZrz) 좋아요·'참여완료! 설문 잘 마쳤습니다. 인물 중심의 짧은 카드뉴스도 더 자주 올라오면 좋겠어요.' 댓글 게시. 발표일 공지 없음.",
+   "keys": [
+    "url:docs.google.com/forms/d/e/1FAIpQLSex_h6fNLzxv4ZfnWXiv0Qr0eePZKA3y1cXkwRFf87que0tlg/viewform",
+    "gform:1FAIpQLSex_h6fNLzxv4ZfnWXiv0Qr0eePZKA3y1cXkwRFf87que0tlg",
+    "title:민주화운동기념관 SNS 이용 및 만족도 조사 이벤트"
+   ]
+  },
+  {
+   "no": 1098,
+   "appliedAt": "2026-12-19",
+   "title": "농정원 EPIS LAB 2026 인스타그램 채널 만족도 조사 이벤트",
+   "prize": "네이버페이 1,000원권 · 파리바게뜨 위싱트리 케이크 · 305명",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램+네이버폼",
+   "url": "https://www.instagram.com/p/Dg69oFRPXDU/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "네이버폼 6페이지 11문항(5점 척도·주관식·휴대전화·동의) 제출 success:true 확인(참여 링크 naver.me/GbyhDRKl). @epis.lab 팔로우·게시물 좋아요·'설문 참여완료! ...' 댓글 게시. 발표일 공지 없음.",
+   "keys": [
+    "url:www.instagram.com/p/Dg69oFRPXDU",
+    "insta:Dg69oFRPXDU",
+    "naverform:5Hz0mOuPEx2",
+    "title:농정원 EPIS LAB 2026 인스타그램 채널 만족도 조사 이벤트"
+   ]
+  },
+  {
+   "no": 1099,
+   "appliedAt": "2026-12-19",
+   "title": "2026 한국농어촌공사 SNS 만족도 조사 이벤트",
+   "prize": "네이버페이 포인트 1만원(70명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSeVzWqwR_9O8xfRAh4SFOA7FMWEg2QGO7jH2JaQkglrbQtlsA/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-24",
+   "note": "구글폼 39문항 — ggugjin01 계정으로 응답 기록 확인('이미 응답했습니다·응답이 기록되었습니다' 화면, 응답 수정 링크로 기존 응답 확인). @krcpolicy 팔로우 상태 확인. 발표 12/24(폼 표기 2027.12.24는 오기).",
+   "keys": [
+    "url:docs.google.com/forms/d/e/1FAIpQLSeVzWqwR_9O8xfRAh4SFOA7FMWEg2QGO7jH2JaQkglrbQtlsA/viewform",
+    "gform:1FAIpQLSeVzWqwR_9O8xfRAh4SFOA7FMWEg2QGO7jH2JaQkglrbQtlsA",
+    "title:2026 한국농어촌공사 SNS 만족도 조사 이벤트"
    ]
   }
  ]
