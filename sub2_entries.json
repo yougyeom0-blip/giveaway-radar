@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-19T14:50:31+09:00",
+ "generatedAt": "2026-12-19T15:06:57+09:00",
  "today": "2026-12-19",
  "source": "서브폰 2 장부 944",
- "count": 1191,
+ "count": 1205,
  "summary": {
-  "total": 1191,
+  "total": 1205,
   "won": 1,
   "lost": 23,
-  "wait": 1167,
-  "withAnnounce": 713,
+  "wait": 1181,
+  "withAnnounce": 724,
   "announcePassed": 0
  },
  "byKey": {
@@ -2675,7 +2675,51 @@
   "title:겨레말큰사전 2026 겨레말 소식통 굿즈 이벤트": 1190,
   "url:linkseller.net/ecolove62": 1191,
   "gform:1FAIpQLSe3Fgs2if48_7-s_5-eyyC0pBAfEWrOfhwn06wM7THNB0HytA": 1191,
-  "title:2026 하반기 친환경농업 인식 및 홍보사업 만족도 소비자 설문조사": 1191
+  "title:2026 하반기 친환경농업 인식 및 홍보사업 만족도 소비자 설문조사": 1191,
+  "url:youtube.com/watch?v=juWgYEt90z8": 1192,
+  "yt:juWgYEt90z8": 1192,
+  "title:배민외식업광장 배민쪽집게 Ep.6 주문취소 막는법 댓글 이벤트": 1192,
+  "url:youtube.com/watch?v=hcn8e0b-4yc": 1193,
+  "yt:hcn8e0b-4yc": 1193,
+  "title:유보라TV 멜라니 아마로 콘서트 댓글 이벤트": 1193,
+  "url:youtube.com/watch?v=mUTWGK_atxY": 1194,
+  "yt:mUTWGK_atxY": 1194,
+  "title:낭만육아 신다은 시즌2 제작발표회 구독자 이벤트": 1194,
+  "url:youtube.com/watch?v=7Yj6yMyp8vY": 1195,
+  "yt:7Yj6yMyp8vY": 1195,
+  "title:밴드잇는세상 첫 영상 구독자 이벤트 신청곡 댓글": 1195,
+  "url:youtube.com/watch?v=iY3DO7KoPbU": 1196,
+  "yt:iY3DO7KoPbU": 1196,
+  "title:옷장노트 드핏대란 구독자 댓글 이벤트": 1196,
+  "url:youtube.com/watch?v=-DocqE8YqxI": 1197,
+  "yt:-DocqE8YqxI": 1197,
+  "title:리리앤코 겨울 데이트 실내 코디 룩북 댓글 이벤트": 1197,
+  "url:youtube.com/watch?v=1-_yXnwfdDQ": 1198,
+  "yt:1-_yXnwfdDQ": 1198,
+  "title:오들리즈 X 건기남 올레유러핀 댓글 나눔 이벤트": 1198,
+  "url:youtube.com/watch?v=aAvArQurAXk": 1199,
+  "yt:aAvArQurAXk": 1199,
+  "title:도파민선 사주타래 무료 풀이 이벤트": 1199,
+  "url:youtube.com/watch?v=wWg11_yRB6U": 1200,
+  "yt:wWg11_yRB6U": 1200,
+  "title:카모스중고차 크리스마스 구독자 이벤트 현대 i30": 1200,
+  "url:youtube.com/watch?v=5V4CGTIDxYw": 1201,
+  "yt:5V4CGTIDxYw": 1201,
+  "yt:8bVAJAp4sa8": 1201,
+  "title:추성웅 어벤져스 둠스데이 코스비 플러시 인형 무료나눔": 1201,
+  "url:youtube.com/watch?v=3R-VLg4dpqI": 1202,
+  "yt:3R-VLg4dpqI": 1202,
+  "title:AND-TCG EP.43 이토준지 콜렉트카드 댓글 이벤트": 1202,
+  "url:youtube.com/watch?v=iFOCciC7fL0": 1203,
+  "yt:iFOCciC7fL0": 1203,
+  "title:오늘의 형태 마오노 G3+PD200X 구독자 이벤트": 1203,
+  "url:youtube.com/watch?v=1qZL2T3oRIU": 1204,
+  "yt:1qZL2T3oRIU": 1204,
+  "title:이마트24 붕어빵데렐라 EP.2 댓글 이벤트": 1204,
+  "url:gg.go.kr/myggd_hot/user/event26.do": 1205,
+  "url:gg.go.kr/myggd_hot/user/event26.do/": 1205,
+  "naverform:Ls7MXaHMEvA": 1205,
+  "title:경기도 뉴스레터 나의 경기도 핫 연말 숨은 글자 퀴즈": 1205
  },
  "entries": [
   {
@@ -23073,6 +23117,260 @@
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[배민외식업광장] 배민쪽집게 Ep.6 주문취소 막는법 댓글 이벤트",
+   "prize": "커피 상품권 1만원권 (10명)",
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=juWgYEt90z8",
+   "announcedAt": "",
+   "keys": [
+    "url:youtube.com/watch?v=juWgYEt90z8",
+    "yt:juWgYEt90z8",
+    "title:배민외식업광장 배민쪽집게 Ep.6 주문취소 막는법 댓글 이벤트"
+   ],
+   "note": "배민외식업광장 채널(기구독)·좋아요(875→876)·댓글(조리시간·가게배달 대응법 시청 소감) 게시(@gamethreesang 확인). 파트너 대상 설문은 생략. 당첨 대댓글 개별 공지.",
+   "no": 1192,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "유보라TV 멜라니 아마로 콘서트 댓글 이벤트",
+   "prize": "스타벅스 아이스 아메리카노 Tall 기프티콘 (10명)",
+   "deadline": "2026-12-28",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=hcn8e0b-4yc",
+   "announcedAt": "2026-12-29",
+   "keys": [
+    "url:youtube.com/watch?v=hcn8e0b-4yc",
+    "yt:hcn8e0b-4yc",
+    "title:유보라TV 멜라니 아마로 콘서트 댓글 이벤트"
+   ],
+   "note": "유보라TV 신규 구독·좋아요(189→190)·공연 감상평 댓글 게시(@gamethreesang 확인). 발표 12/29 댓글 답글 안내, 발표일 기준 구독 유지 조건.",
+   "no": 1193,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "낭만육아 신다은 시즌2 제작발표회 구독자 이벤트",
+   "prize": "스타벅스 아메리카노 기프티콘 (10명)",
+   "deadline": "2026-12-30",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=mUTWGK_atxY",
+   "announcedAt": "2026-12-31",
+   "keys": [
+    "url:youtube.com/watch?v=mUTWGK_atxY",
+    "yt:mUTWGK_atxY",
+    "title:낭만육아 신다은 시즌2 제작발표회 구독자 이벤트"
+   ],
+   "note": "낭만육아 신다은 신규 구독·알림 설정·시즌2 기대평 댓글 게시(@gamethreesang 확인). 발표 12/31 유튜브 커뮤니티.",
+   "no": 1194,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "밴드잇는세상 첫 영상 구독자 이벤트 (신청곡 댓글)",
+   "prize": "스타벅스 1만원 금액권 (1명) + 선정 신청곡 연주 영상",
+   "deadline": "2026-12-26",
+   "deadlineTime": "23:59",
+   "url": "https://www.youtube.com/watch?v=7Yj6yMyp8vY",
+   "announcedAt": "2026-12-27",
+   "keys": [
+    "url:youtube.com/watch?v=7Yj6yMyp8vY",
+    "yt:7Yj6yMyp8vY",
+    "title:밴드잇는세상 첫 영상 구독자 이벤트 신청곡 댓글"
+   ],
+   "note": "밴드잇는세상 신규 구독·알림 전체·좋아요(90→91)·댓글(신청곡 국카스텐 거울+사연) 게시(@gamethreesang 확인). 참여 조건 5가지 충족, 12/27 커뮤니티 발표·당일 구독 유지 필요.",
+   "no": 1195,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "옷장노트 드핏대란 구독자 댓글 이벤트",
+   "prize": "드로우핏 적립금 5만 원 (12명·총 60만원)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=iY3DO7KoPbU",
+   "announcedAt": "2026-12-23",
+   "keys": [
+    "url:youtube.com/watch?v=iY3DO7KoPbU",
+    "yt:iY3DO7KoPbU",
+    "title:옷장노트 드핏대란 구독자 댓글 이벤트"
+   ],
+   "note": "옷장노트 신규 구독·좋아요(182→183)·댓글(무스탕 원픽+다음 브랜드 요청) 게시(@gamethreesang 확인). 고정댓글 댓글 이벤트만 참여(구매 인증 이벤트 제외). 발표 12/23 저녁 8시 커뮤니티.",
+   "no": 1196,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "리리앤코 겨울 데이트 실내 코디 룩북 댓글 이벤트",
+   "prize": "배달의민족 상품권 2만원 (20명)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=-DocqE8YqxI",
+   "announcedAt": "2026-12-24",
+   "keys": [
+    "url:youtube.com/watch?v=-DocqE8YqxI",
+    "yt:-DocqE8YqxI",
+    "title:리리앤코 겨울 데이트 실내 코디 룩북 댓글 이벤트"
+   ],
+   "note": "리리앤코 채널(기구독)·좋아요(511→512)·댓글(코디 원픽 LOOK 3+개선점) 게시(@gamethreesang 확인). 발표 12/24 개별 대댓글(알림 설정 필요).",
+   "no": 1197,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "오들리즈 X 건기남 올레유러핀 댓글 나눔 이벤트",
+   "prize": "건기남 올레유러핀 1박스 (30명)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=1-_yXnwfdDQ",
+   "announcedAt": "2026-12-27",
+   "keys": [
+    "url:youtube.com/watch?v=1-_yXnwfdDQ",
+    "yt:1-_yXnwfdDQ",
+    "title:오들리즈 X 건기남 올레유러핀 댓글 나눔 이벤트"
+   ],
+   "note": "공동작업 채널(영양과학자 양과자·건기남TV) 신규 구독 2곳·좋아요(311→312)·댓글(\"혈압\" + 마그네슘 질문) 게시(@gamethreesang 확인). 발표 12/27 고정댓글·커뮤니티.",
+   "no": 1198,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "도파민선 사주타래 무료 풀이 이벤트",
+   "prize": "사주타래 무료 풀이 이용권 (5명)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=aAvArQurAXk",
+   "announcedAt": "2026-12-27",
+   "keys": [
+    "url:youtube.com/watch?v=aAvArQurAXk",
+    "yt:aAvArQurAXk",
+    "title:도파민선 사주타래 무료 풀이 이벤트"
+   ],
+   "note": "도파민선 채널 좋아요(28→29)·댓글(고민·응원+개선점) 게시(@gamethreesang 확인). 댓글 남기면 자동 참여, 발표 12/27 커뮤니티.",
+   "no": 1199,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "카모스중고차 크리스마스 구독자 이벤트 (현대 i30)",
+   "prize": "투썸플레이스 스트로베리 초콜릿 생크림 케이크 기프티콘 (5명)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=wWg11_yRB6U",
+   "announcedAt": "2026-12-24",
+   "keys": [
+    "url:youtube.com/watch?v=wWg11_yRB6U",
+    "yt:wWg11_yRB6U",
+    "title:카모스중고차 크리스마스 구독자 이벤트 현대 i30"
+   ],
+   "note": "카모스중고차 신규 구독·알림·좋아요(322→323)·댓글(차주 거주지역 부산 멘트+격려) 게시(@gamethreesang 확인). 발표 12/24 오후.",
+   "no": 1200,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "추성웅 어벤져스 둠스데이 코스비 플러시 인형 무료나눔",
+   "prize": "어벤져스 둠스데이 코스비 플러시 인형 (닥터둠/토르)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "17:00",
+   "url": "https://www.youtube.com/watch?v=5V4CGTIDxYw",
+   "announcedAt": "",
+   "keys": [
+    "url:youtube.com/watch?v=5V4CGTIDxYw",
+    "yt:5V4CGTIDxYw",
+    "yt:8bVAJAp4sa8",
+    "title:추성웅 어벤져스 둠스데이 코스비 플러시 인형 무료나눔"
+   ],
+   "note": "쇼츠 고정댓글 안내대로 본편(8bVAJAp4sa8)에 구독(추성웅 신규)·좋아요(117→118)·댓글 \"닥터둠 가질래요! ...\" 게시(@gamethreesang 확인). 마감 12/23 17:00, 발표 12/23~27 대댓글.",
+   "no": 1201,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "AND-TCG EP.43 이토준지 콜렉트카드 댓글 이벤트",
+   "prize": "이토준지 콜렉트카드 (SR/UR/HR/프로모카드)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "23:59",
+   "url": "https://www.youtube.com/watch?v=3R-VLg4dpqI",
+   "announcedAt": "",
+   "keys": [
+    "url:youtube.com/watch?v=3R-VLg4dpqI",
+    "yt:3R-VLg4dpqI",
+    "title:AND-TCG EP.43 이토준지 콜렉트카드 댓글 이벤트"
+   ],
+   "note": "AND-TCG 신규 구독·좋아요(63→64)·댓글(\"SR 소이치의 즐거운 일기\" 신청) 게시(@gamethreesang 확인). 박스 나눔은 멤버십 구독자 자동응모라 제외. 결과 다음 영상 발표.",
+   "no": 1202,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "오늘의 형태 마오노 G3+PD200X 구독자 이벤트",
+   "prize": "마오노 G3 블랙 + PD200X 화이트 세트 (1명)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=iFOCciC7fL0",
+   "announcedAt": "2026-12-24",
+   "keys": [
+    "url:youtube.com/watch?v=iFOCciC7fL0",
+    "yt:iFOCciC7fL0",
+    "title:오늘의 형태 마오노 G3+PD200X 구독자 이벤트"
+   ],
+   "note": "오늘의 형태 신규 구독·좋아요(238→239)·댓글(\"[G3]\" 머리말+제품 소감) 게시(@gamethreesang 확인). 발표 12/24 커뮤니티 공지.",
+   "no": 1203,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "이마트24 붕어빵데렐라 EP.2 댓글 이벤트",
+   "prize": "이마트24 모바일상품권 3천원권 (5명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=1qZL2T3oRIU",
+   "announcedAt": "2026-12-29",
+   "keys": [
+    "url:youtube.com/watch?v=1qZL2T3oRIU",
+    "yt:1qZL2T3oRIU",
+    "title:이마트24 붕어빵데렐라 EP.2 댓글 이벤트"
+   ],
+   "note": "이마트24 채널(기구독)·좋아요(265→266)·댓글 정답(호떡붕어빵+군고구마라떼) 게시(@gamethreesang 확인). 발표 12/29.",
+   "no": 1204,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "네이버폼",
+   "title": "경기도 뉴스레터 나의 경기도 핫 연말 숨은 글자 퀴즈 4주차",
+   "prize": "네이버페이 5천원 (매주 50명·총 200명)",
+   "deadline": "2026-12-21",
+   "deadlineTime": "23:30",
+   "url": "https://www.gg.go.kr/myggd_hot/user/event26.do",
+   "announcedAt": "2026-12-30",
+   "keys": [
+    "url:gg.go.kr/myggd_hot/user/event26.do",
+    "url:gg.go.kr/myggd_hot/user/event26.do/",
+    "naverform:Ls7MXaHMEvA",
+    "title:경기도 뉴스레터 나의 경기도 핫 연말 숨은 글자 퀴즈"
+   ],
+   "note": "웹진 132호 [테이블토픽]·[스프]·[메인디쉬]의 반짝이는 글자 철·도·망 확인 → 정답 \"철도망\". 스티비 뉴스레터 신규 구독 완료(닉네임 게임세상) · 네이버폼 Ls7MXaHMEvA 제출 success(정답·이메일·연락처·동의 2건). 발표 12/30 경기도청 이벤트 소식.",
+   "no": 1205,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
   }
  ]
 }
