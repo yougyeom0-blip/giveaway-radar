@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T12:09:14+09:00",
+ "generatedAt": "2026-12-19T12:14:25+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
@@ -7,8 +7,8 @@
  "count": 1046,
  "summary": {
   "total": 1046,
-  "won": 3,
-  "lost": 39,
+  "won": 4,
+  "lost": 38,
   "wait": 1004,
   "withAnnounce": 389,
   "announcePassed": 119
@@ -3239,11 +3239,11 @@
    "announcedAt": "2026-12-17"
   },
   "url:dinnerqueen.net/taste/1695526": {
-   "result": "미당첨",
+   "result": "당첨",
    "announcedAt": "2026-12-18"
   },
   "title:모노밀올리브오일대마종자유": {
-   "result": "미당첨",
+   "result": "당첨",
    "announcedAt": "2026-12-18"
   },
   "url:dinnerqueen.net/taste/1695523": {
@@ -16303,9 +16303,9 @@
    "deadline": "2026-12-17",
    "deadlineTime": "",
    "url": "https://dinnerqueen.net/taste/1695526",
-   "result": "미당첨",
+   "result": "당첨",
    "announcedAt": "2026-12-18",
-   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/18 · 신청 3/200 · 12/18 디너의여왕 캠페인 상세 \"아쉽게 선정되지 못했어요\" — 미선정(290/200)",
+   "note": "배송형 릴스 체험단 · 인스타 @[계정 비공개]로 신청 · 수령인 응모자/진주 주소 · 발표 12/18 · 신청 3/200 · 12/18 14:35 디너의여왕 선정 알림(메시지) 확인 — 12/19 12:20 /mypage/apply \"선정된 캠페인 1\"·캠페인 상세 \"선정을 축하드려요!\" · 상품 2~3일 내 발송(송장 문자 안내) · 리뷰 12/19~27.01.02 릴스 30~50초 · 썸네일 문구·나레이션/자막 필수·사진 슬라이드 불가 · 해시태그 #협찬 #비타민마을 #vitaminvillage #모노밀2in1 #올리브오일 (+캡션 #협찬 #모노밀2in1 #올리브오일 #올리브유 #대마종자유) · @vitaminvillage_official 태그/공동작업자 초대 · 캡션 필수 문구 포함 · 1/2까지 릴스 업로드 후 리뷰 URL 등록",
    "keys": [
     "url:dinnerqueen.net/taste/1695526",
     "title:모노밀올리브오일대마종자유"
