@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T11:46:00+09:00",
+ "generatedAt": "2026-12-19T11:55:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1036,
+ "count": 1038,
  "summary": {
-  "total": 1036,
+  "total": 1038,
   "won": 3,
   "lost": 39,
-  "wait": 994,
+  "wait": 996,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -4105,6 +4105,22 @@
   "title:고객이선택하는올해의SNS철도크루콘텐츠": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "insta:DgzQOVUiGYH": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026얼박사MIX&MAX하이라이트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:C6fdzHUFnVo": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:장윤슬겨울느낌청순촉촉메이크업grwm": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
   }
  },
  "entries": [
@@ -22081,6 +22097,40 @@
    "announcedAt": "",
    "note": "@korail_daegu_ 신규 팔로우·게시글 좋아요 1721→1722 · 요청 형식대로 1) 원픽 ⑭ 코레일+ 숨은 서비스 편 2) 바라는 콘텐츠 답한 댓글 0초 전 노출 확인(2466→2467) · 폼 없음",
    "no": 1053,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "2026 얼박사 MIX&MAX 하이라이트 (박카스 얼박사)",
+   "prize": "얼박사 또는 얼박사 제로 1박스(24개입) (100명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/DgzQOVUiGYH/",
+   "keys": [
+    "insta:DgzQOVUiGYH",
+    "title:2026얼박사MIX&MAX하이라이트"
+   ],
+   "announcedAt": "",
+   "note": "얼박사(박카스) 인스타그램 신규 팔로우·게시글 좋아요 3409→3410 · 2027년 얼박사와 함께하고 싶은 순간 댓글 0초 전 노출 확인(2057→2058) · 폼 없음",
+   "no": 1054,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "(댓글이벤트🎁) 겨울느낌 청순 촉촉 메이크업 grwm | 차곡차곡 쌓아올리는 부드러운 핑크 안색 (장윤슬)",
+   "prize": "뷰티시스 앰플 4종 트라이얼 키트 (10명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=C6fdzHUFnVo",
+   "keys": [
+    "yt:C6fdzHUFnVo",
+    "title:장윤슬겨울느낌청순촉촉메이크업grwm"
+   ],
+   "announcedAt": "2026-12-21",
+   "note": "장윤슬 Jang Yoonseul 신규 구독·좋아요 83→84 · 뷰티시스 앰플이 필요한 사연 댓글 @jangbagunirob 0초 전 노출 확인 · 폼 없음 · 발표 12/21 유튜브 커뮤니티",
+   "no": 1055,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
