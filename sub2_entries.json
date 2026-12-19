@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-19T14:20:00+09:00",
+ "generatedAt": "2026-12-19T12:40:00+09:00",
  "today": "2026-12-19",
  "source": "서브폰 2 장부 944",
- "count": 1165,
+ "count": 1170,
  "summary": {
-  "total": 1165,
+  "total": 1170,
   "won": 1,
   "lost": 23,
-  "wait": 1141,
-  "withAnnounce": 691,
+  "wait": 1146,
+  "withAnnounce": 696,
   "announcePassed": 0
  },
  "byKey": {
@@ -2591,7 +2591,22 @@
   "title:하이뮨 액티브 연말연초 다이어트 루틴 댓글": 1164,
   "url:www.instagram.com/p/DgHZl64j30o": 1165,
   "insta:DgHZl64j30o": 1165,
-  "title:수원이 나에게 2026년이란 댓글 이벤트": 1165
+  "title:수원이 나에게 2026년이란 댓글 이벤트": 1165,
+  "url:www.instagram.com/p/Dg9mYsHvShH": 1166,
+  "insta:Dg9mYsHvShH": 1166,
+  "title:2027 새해 작심 다짐 댓글": 1166,
+  "url:www.instagram.com/p/Dg_6MTOAWno": 1167,
+  "insta:Dg_6MTOAWno": 1167,
+  "title:3만 팔로우 기원 응원 댓글": 1167,
+  "url:www.instagram.com/p/DhElTs8nc6a": 1168,
+  "insta:DhElTs8nc6a": 1168,
+  "title:[비비고] 눈 만두 스노우볼 메이커 댓글": 1168,
+  "url:www.instagram.com/p/DhEk5gPmR3Q": 1169,
+  "insta:DhEk5gPmR3Q": 1169,
+  "title:[써모스] 듀라코어 논스틱 프라이팬 댓글": 1169,
+  "url:www.instagram.com/p/DhAOzrZhyXT": 1170,
+  "insta:DhAOzrZhyXT": 1170,
+  "title:겨울 디저트 취향 댓글 (라바짜)": 1170
  },
  "entries": [
   {
@@ -22512,6 +22527,96 @@
    ],
    "note": "기존 응모 확인: @bigcutyj 댓글(\"나에게 2026년이란 '체력 회복'…\") 이미 게시(2주 전)·팔로우·좋아요 상태 → 추가 제출 없음. 발표 12/22.",
    "no": 1165,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "2027 새해 작심 다짐 댓글",
+   "prize": "다산패스 2개월 구독권 (14명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.instagram.com/p/Dg9mYsHvShH/",
+   "announcedAt": "2026-12-24",
+   "keys": [
+    "url:www.instagram.com/p/Dg9mYsHvShH",
+    "insta:Dg9mYsHvShH",
+    "title:2027 새해 작심 다짐 댓글"
+   ],
+   "note": "@dasanedu.official 팔로우·좋아요·댓글 \"2027년엔 매주 두 번 저녁 30분 걷기, 그리고 미뤄둔 자격증 한 개 꼭 따는 게 목표예요. 올해는 작심삼일 안 되게 공부한 날을 수첩에 체크하려고 합니다!\" 게시(bigcutyj 확인). 발표 12/24 개별 DM.",
+   "no": 1166,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "3만 팔로우 기원 응원 댓글",
+   "prize": "투썸플레이스 아메리카노 R (50명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.instagram.com/p/Dg_6MTOAWno/",
+   "announcedAt": "2026-12-30",
+   "keys": [
+    "url:www.instagram.com/p/Dg_6MTOAWno",
+    "insta:Dg_6MTOAWno",
+    "title:3만 팔로우 기원 응원 댓글"
+   ],
+   "note": "@ggac_official 팔로우·좋아요·댓글 \"3만 팔로워 진짜 코앞이네요ㅋㅋ 꺅콩이랑 친구 맺고 갑니다! 내년에도 좋은 공연·전시 소식 많이 들려주세요 응원할게요 🙌\" 게시(bigcutyj 확인). 발표 12/30.",
+   "no": 1167,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[비비고] 눈 만두 스노우볼 메이커 댓글",
+   "prize": "비비고 눈 만두 스노우볼 메이커 2EA & 왕교자 1.05kg (25명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.instagram.com/p/DhElTs8nc6a/",
+   "announcedAt": "2026-12-24",
+   "keys": [
+    "url:www.instagram.com/p/DhElTs8nc6a",
+    "insta:DhElTs8nc6a",
+    "title:[비비고] 눈 만두 스노우볼 메이커 댓글"
+   ],
+   "note": "@bibigo.kr 팔로우·좋아요·댓글 \"겨울에 태어나진 않았지만 눈 만두 스노우볼 메이커는 진짜 궁금해요ㅋㅋ 주먹밥이랑 아이스크림까지 만두 모양으로 찍혀 나오면 주말마다 집에서 해보고 싶습니다\" 게시(bigcutyj 확인). 발표 12/24 개별 DM.",
+   "no": 1168,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[써모스] 듀라코어 논스틱 프라이팬 댓글",
+   "prize": "듀라코어 논스틱 프라이팬 24cm (5명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.instagram.com/p/DhEk5gPmR3Q/",
+   "announcedAt": "2026-12-28",
+   "keys": [
+    "url:www.instagram.com/p/DhEk5gPmR3Q",
+    "insta:DhEk5gPmR3Q",
+    "title:[써모스] 듀라코어 논스틱 프라이팬 댓글"
+   ],
+   "note": "@thermoskorea 팔로우·좋아요·댓글 \"계란말이요! 기름만 살짝 둘러도 계란이 미끄러지듯 말린다니 아침마다 부담 없겠어요. 주말엔 지단 올린 김치볶음밥에도 도전해보고 싶습니다\" 게시(bigcutyj 확인). 발표 12/28 본 게시물 댓글·개별 DM.",
+   "no": 1169,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "겨울 디저트 취향 댓글 (라바짜)",
+   "prize": "네이버페이 포인트 2만원권 (10명)",
+   "deadline": "2026-12-22",
+   "url": "https://www.instagram.com/p/DhAOzrZhyXT/",
+   "announcedAt": "2026-12-24",
+   "keys": [
+    "url:www.instagram.com/p/DhAOzrZhyXT",
+    "insta:DhAOzrZhyXT",
+    "title:겨울 디저트 취향 댓글 (라바짜)"
+   ],
+   "note": "@lavazzakr 팔로우·좋아요·댓글 \"따끈한 군고구마랑 라바짜 아메리카노 조합이요! 달콤한 속살이랑 쌉싸름한 커피가 의외로 잘 어울리더라고요🍠☕ 크리스마스 날에도 해먹으려고요\" 게시(bigcutyj 확인). 발표 12/24 개별 DM.",
+   "no": 1170,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
