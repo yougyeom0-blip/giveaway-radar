@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T11:16:00+09:00",
+ "generatedAt": "2026-12-19T11:19:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1022,
+ "count": 1023,
  "summary": {
-  "total": 1022,
+  "total": 1023,
   "won": 3,
   "lost": 39,
-  "wait": 980,
+  "wait": 981,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -3981,6 +3981,18 @@
   "title:별바다부산산타우체국": {
    "result": "대기",
    "announcedAt": "2027-01-06"
+  },
+  "insta:DgeAaodnAka": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "url:kindohwish.co.kr": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "title:킨도꿈꾸는소원트리": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
   }
  },
  "entries": [
@@ -21716,6 +21728,24 @@
    "announcedAt": "2027-01-06",
    "note": "@starrynightbusan 신규 팔로우·좋아요 349→350 · 댓글 \"새해에는 부산 밤바다를 바라보며 소중한 사람들과 따뜻한 시간을 보내고 싶어요 🌊\" 노출 확인 · 구글폼(yougyeom0·댓글 캡처 byeolbada_comment_proof.jpg·팔로우 캡처 byeolbada_follow_proof.jpg 업로드·이진호·***-****-****·경상남도 진주시 상대로143번길 6 대명원룸 301호·52779·동의) → \"응답이 기록되었습니다\" · 발표 2027-01-06",
    "no": 1039,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램+자체사이트",
+   "title": "[킨도] 꿈꾸는 소원트리 — 가족 모두 건강하게",
+   "prize": "시그니엘 서울 더라운지 LOUNGE CLASSIC 2인 이용권 1명 · 메가커피 아이스아메리카노 기프티콘 300명 (331명)",
+   "deadline": "2026-12-27",
+   "url": "https://www.instagram.com/p/DgeAaodnAka/",
+   "keys": [
+    "insta:DgeAaodnAka",
+    "url:kindohwish.co.kr",
+    "title:킨도꿈꾸는소원트리"
+   ],
+   "announcedAt": "2026-12-29",
+   "note": "@kindoh_official_kr 신규 팔로우·좋아요 1075→1076 · kindohwish.co.kr에서 소원 등록(이진호·***-****-****·타이틀 \"가족 모두 건강하게\"·소원 89자) → \"가족 모두 건강하게\" 오너먼트 생성·목록 노출 확인 · 공유 이벤트(인스타 피드 게시·태그)는 미참여 · 발표 2026-12-29",
+   "no": 1040,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
