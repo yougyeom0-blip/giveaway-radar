@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-19T09:38:47+09:00",
+ "generatedAt": "2026-12-19T09:49:28+09:00",
  "today": "2026-12-19",
  "source": "서브폰 2 장부 944",
  "count": 1093,
  "summary": {
-  "total": 1093,
+  "total": 1096,
   "won": 1,
   "lost": 23,
-  "wait": 1069,
-  "withAnnounce": 666,
+  "wait": 1072,
+  "withAnnounce": 668,
   "announcePassed": 0
  },
  "byKey": {
@@ -2369,7 +2369,14 @@
   "url:www.instagram.com/p/Dg9GoMaj-E2": 1092,
   "title:BFC 크리스마스 어드벤트 캘린더 창립기념일 퀴즈": 1092,
   "url:www.instagram.com/p/DgnISQVkzOf": 1093,
-  "title:아이엠에그 소비기한 퀴즈 연말 이벤트": 1093
+  "title:아이엠에그 소비기한 퀴즈 연말 이벤트": 1093,
+  "url:www.instagram.com/p/Dg63xOcmE5u": 1094,
+  "title:세계 기선전 개막 기념 퀴즈": 1094,
+  "url:www.instagram.com/p/DgwCPbVvY9-": 1095,
+  "title:킨텍스 기대평 댓글 이벤트": 1095,
+  "url:docs.google.com/forms/d/e/1FAIpQLSdM3jhYLTScfKSD-nUk3mQjBz--N1UVDeGAMQ_0ESgA8B_c3A/viewform": 1096,
+  "gform:1FAIpQLSdM3jhYLTScfKSD-nUk3mQjBz--N1UVDeGAMQ_0ESgA8B_c3A": 1096,
+  "title:2026 인천항만공사 SNS 만족도 조사": 1096
  },
  "entries": [
   {
@@ -20864,7 +20871,7 @@
    "url": "https://form.naver.com/response/4CHXW3cnCju",
    "result": "대기",
    "announcedAt": "",
-   "note": "8페이지 21문항 응답 → success:true 확인. SNS 아이디 '인스타그램, bigcutyj' 입력·성함·연락처 제출. (북구 공식 SNS 팔로우는 확인 안 함)",
+   "note": "8페이지 21문항 응답 → success:true 확인. SNS 아이디 '인스타그램, bigcutyj' 입력·성함·연락처 제출. @gjbukgu 팔로우 완료(12/19).",
    "keys": [
     "url:form.naver.com/response/4CHXW3cnCju",
     "naverform:4CHXW3cnCju",
@@ -20990,6 +20997,58 @@
    "keys": [
     "url:www.instagram.com/p/DgnISQVkzOf",
     "title:아이엠에그 소비기한 퀴즈 연말 이벤트"
+   ]
+  },
+  {
+   "no": 1094,
+   "appliedAt": "2026-12-19",
+   "title": "세계 기선전 개막 기념 퀴즈",
+   "prize": "신세계상품권 5만원권(4명)·네이버페이 2만원권(10명)·스타벅스 1만원권(20명)",
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/Dg63xOcmE5u/",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "@tvbaduk 팔로우·좋아요·정답 '② 15명' 댓글 게시(@bigcutyj). 발표일 공지 없음.",
+   "keys": [
+    "url:www.instagram.com/p/Dg63xOcmE5u",
+    "title:세계 기선전 개막 기념 퀴즈"
+   ]
+  },
+  {
+   "no": 1095,
+   "appliedAt": "2026-12-19",
+   "title": "킨텍스 기대평 댓글 이벤트",
+   "prize": "BEATEMPO KOREA 2026 일반 관람권 1매 (30명)",
+   "deadline": "2026-12-19",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DgwCPbVvY9-/",
+   "result": "대기",
+   "announcedAt": "2026-12-23",
+   "note": "@kintex_korea 팔로우·좋아요·기대평 댓글(F45 PEAK 500) 게시. 발표 12/23 개별 DM·고정댓글. 'DM 허용' 설정은 확인 못 함.",
+   "keys": [
+    "url:www.instagram.com/p/DgwCPbVvY9-",
+    "title:킨텍스 기대평 댓글 이벤트"
+   ]
+  },
+  {
+   "no": 1096,
+   "appliedAt": "2026-12-19",
+   "title": "2026 인천항만공사 SNS 만족도 조사",
+   "prize": "투썸 커피 & 디저트 세트 (100명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdM3jhYLTScfKSD-nUk3mQjBz--N1UVDeGAMQ_0ESgA8B_c3A/viewform",
+   "result": "대기",
+   "announcedAt": "2026-12-30",
+   "note": "4페이지 18문항 응답 제출('응모가 완료됐어요!' 확인) + @incheon_port_authority 팔로우·이벤트 게시물에 '참여 완료' 댓글 게시.",
+   "keys": [
+    "url:docs.google.com/forms/d/e/1FAIpQLSdM3jhYLTScfKSD-nUk3mQjBz--N1UVDeGAMQ_0ESgA8B_c3A/viewform",
+    "gform:1FAIpQLSdM3jhYLTScfKSD-nUk3mQjBz--N1UVDeGAMQ_0ESgA8B_c3A",
+    "title:2026 인천항만공사 SNS 만족도 조사"
    ]
   }
  ]
