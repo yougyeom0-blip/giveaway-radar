@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-19T10:00:49+09:00",
+ "generatedAt": "2026-12-19T10:50:00+09:00",
  "today": "2026-12-19",
  "source": "서브폰 2 장부 944",
- "count": 1099,
+ "count": 1108,
  "summary": {
-  "total": 1099,
+  "total": 1108,
   "won": 1,
   "lost": 23,
-  "wait": 1075,
-  "withAnnounce": 669,
+  "wait": 1084,
+  "withAnnounce": 673,
   "announcePassed": 0
  },
  "byKey": {
@@ -2386,7 +2386,41 @@
   "title:농정원 EPIS LAB 2026 인스타그램 채널 만족도 조사 이벤트": 1098,
   "url:docs.google.com/forms/d/e/1FAIpQLSeVzWqwR_9O8xfRAh4SFOA7FMWEg2QGO7jH2JaQkglrbQtlsA/viewform": 1099,
   "gform:1FAIpQLSeVzWqwR_9O8xfRAh4SFOA7FMWEg2QGO7jH2JaQkglrbQtlsA": 1099,
-  "title:2026 한국농어촌공사 SNS 만족도 조사 이벤트": 1099
+  "title:2026 한국농어촌공사 SNS 만족도 조사 이벤트": 1099,
+  "url:youtube.com/watch?v=-Mex6uG4flw": 1100,
+  "yt:-Mex6uG4flw": 1100,
+  "gform:1FAIpQLSdxEVxds-vitZgI7cNjeOOds_cLOZC3s1y7A7TGK9NoRtT0og": 1100,
+  "url:docs.google.com/forms/d/e/1FAIpQLSdxEVxds-vitZgI7cNjeOOds_cLOZC3s1y7A7TGK9NoRtT0og/viewform": 1100,
+  "title:우린 2026우린박스 댓글 이벤트(EVENT 2)": 1100,
+  "url:youtube.com/watch?v=8MYc39LkDME": 1101,
+  "yt:8MYc39LkDME": 1101,
+  "gform:1FAIpQLScpod5el-6y3MwWWRFL0DHdGyZ6b-l2t3Nw3vC-68h75-mP3Q": 1101,
+  "url:docs.google.com/forms/d/e/1FAIpQLScpod5el-6y3MwWWRFL0DHdGyZ6b-l2t3Nw3vC-68h75-mP3Q/viewform": 1101,
+  "title:인마이블루 구독자 이벤트": 1101,
+  "url:www.instagram.com/p/DhB4djUIBhu": 1102,
+  "insta:DhB4djUIBhu": 1102,
+  "naverform:EBjpd7nubty": 1102,
+  "title:가족친화 우수사례 설문하고 CU 상품권 받자 이벤트": 1102,
+  "url:www.instagram.com/p/DgomumbuOLp": 1103,
+  "insta:DgomumbuOLp": 1103,
+  "gform:1FAIpQLSdw1MO8UU1xZbDE5AbsFvyz7ybyQtkCpvOvVpexszvQLqPmBQ": 1103,
+  "url:docs.google.com/forms/d/e/1FAIpQLSdw1MO8UU1xZbDE5AbsFvyz7ybyQtkCpvOvVpexszvQLqPmBQ/viewform": 1103,
+  "title:서울청년센터 광진 2027년 수요조사 원하는 걸 말해봐!": 1103,
+  "url:form.naver.com/response/4IyIhfQp9cF": 1104,
+  "naverform:4IyIhfQp9cF": 1104,
+  "title:2026 비짓전남광주 SNS 만족도 조사": 1104,
+  "url:form.naver.com/response/8MZlEGd4mAN": 1105,
+  "naverform:8MZlEGd4mAN": 1105,
+  "title:한국마사회 12월 건전ON 영상 댓글 이벤트": 1105,
+  "url:www.instagram.com/p/Dg6VMqUFBYh": 1106,
+  "insta:Dg6VMqUFBYh": 1106,
+  "title:바디럽 크리스마스 댓글이벤트 (~12/20)": 1106,
+  "url:www.instagram.com/p/DhFqLvWn72h": 1107,
+  "insta:DhFqLvWn72h": 1107,
+  "title:[한국수자원공사] 집중력 되찾는 방법 댓글": 1107,
+  "url:www.instagram.com/p/Dg6erBihHHh": 1108,
+  "insta:Dg6erBihHHh": 1108,
+  "title:봉스글램핑 팔로우 + 댓글 커피쿠폰 이벤트 (~12/20)": 1108
  },
  "entries": [
   {
@@ -21115,6 +21149,175 @@
     "gform:1FAIpQLSeVzWqwR_9O8xfRAh4SFOA7FMWEg2QGO7jH2JaQkglrbQtlsA",
     "title:2026 한국농어촌공사 SNS 만족도 조사 이벤트"
    ]
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "우린 2026우린박스 댓글 이벤트(EVENT 2)",
+   "prize": "셀리맥스 레티날샷 부스터 크림 15ml · 모토몬트 애프터눈 페이셜 미스트 100ml · 100명",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=-Mex6uG4flw",
+   "announcedAt": "2026-12-23",
+   "keys": [
+    "url:youtube.com/watch?v=-Mex6uG4flw",
+    "yt:-Mex6uG4flw",
+    "gform:1FAIpQLSdxEVxds-vitZgI7cNjeOOds_cLOZC3s1y7A7TGK9NoRtT0og",
+    "url:docs.google.com/forms/d/e/1FAIpQLSdxEVxds-vitZgI7cNjeOOds_cLOZC3s1y7A7TGK9NoRtT0og/viewform",
+    "title:우린 2026우린박스 댓글 이벤트(EVENT 2)"
+   ],
+   "note": "유튜브 영상(-Mex6uG4flw)에 댓글 게시(@gamethreesang 1초 전 확인) · 구글폼 3페이지(이메일 포함 체크→동의·성함·@gamethreesang·010-7660-9715·우편번호 50949·주소·셀리맥스 선택·자유 의견) 브라우저 제출, \"응답이 기록되었습니다\" 확인. 구독·좋아요 상태 확인. 발표 12/23 개별 문자.",
+   "no": 1100,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "인마이블루 구독자 이벤트",
+   "prize": "ip-che 다이어리+키링 / 소장책+소품 구성 택1 (인원 미기재)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=8MYc39LkDME",
+   "announcedAt": "",
+   "keys": [
+    "url:youtube.com/watch?v=8MYc39LkDME",
+    "yt:8MYc39LkDME",
+    "gform:1FAIpQLScpod5el-6y3MwWWRFL0DHdGyZ6b-l2t3Nw3vC-68h75-mP3Q",
+    "url:docs.google.com/forms/d/e/1FAIpQLScpod5el-6y3MwWWRFL0DHdGyZ6b-l2t3Nw3vC-68h75-mP3Q/viewform",
+    "title:인마이블루 구독자 이벤트"
+   ],
+   "note": "유튜브 영상(8MYc39LkDME) 댓글 게시(@gamethreesang 0초 전 확인) · 구글폼(성함·주소·연락처·구성 택1=선택1) 스크립트 제출 성공(74k 확인 화면). 채널 구독 상태 확인. 발표일 공지 없음.",
+   "no": 1101,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "가족친화 우수사례 설문하고 CU 상품권 받자 이벤트",
+   "prize": "CU 모바일 상품권 5,000원권 · 100명",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/DhB4djUIBhu",
+   "announcedAt": "2026-12-21",
+   "keys": [
+    "url:www.instagram.com/p/DhB4djUIBhu",
+    "insta:DhB4djUIBhu",
+    "naverform:EBjpd7nubty",
+    "title:가족친화 우수사례 설문하고 CU 상품권 받자 이벤트"
+   ],
+   "note": "인스타 캡션 안내대로 ffsb.kr 인증기업 우수사례 게시판 글 하단의 시크릿 키워드 \"가족친화\" 확인 → 네이버폼 4페이지 15문항 제출 success:true(성명 장주호, 소속 근로자, 키워드 가족친화, 콘텐츠 네컷만화, 5점 척도). 발표 12/21 이후 누리집 소통게시판.",
+   "no": 1102,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램+구글폼",
+   "title": "서울청년센터 광진 2027년 수요조사 원하는 걸 말해봐!",
+   "prize": "GS25 모바일 상품권 3,000원권 · 300명",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/DgomumbuOLp/",
+   "announcedAt": "",
+   "keys": [
+    "url:www.instagram.com/p/DgomumbuOLp",
+    "insta:DgomumbuOLp",
+    "gform:1FAIpQLSdw1MO8UU1xZbDE5AbsFvyz7ybyQtkCpvOvVpexszvQLqPmBQ",
+    "url:docs.google.com/forms/d/e/1FAIpQLSdw1MO8UU1xZbDE5AbsFvyz7ybyQtkCpvOvVpexszvQLqPmBQ/viewform",
+    "title:서울청년센터 광진 2027년 수요조사 원하는 걸 말해봐!"
+   ],
+   "note": "인스타 게시물은 프로필 링크/QR 설문만(팔로우·댓글 조건 없음). 구글폼 75bbdcc863 브라우저(ggugjin01)로 A~J 전체 응답 제출, \"응답이 기록되었습니다\" 확인(남성·1991년생·활동/거주 서울시 아닌 다른 지역·연락처 01076609715·개인정보 동의). ⚠ 초반 스크립트 POST 2건이 A섹션 응답만으로 기록됨(중복 응답 가능성·연락처 없음). 발표일 공지 없음.",
+   "no": 1103,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "2026 비짓전남광주 SNS 만족도 조사",
+   "prize": "신세계 상품권 5만원 5명, 배민 3만원 8명, 메가커피 아메리카노 120명",
+   "deadline": "2026-12-31",
+   "deadlineTime": "10:00",
+   "url": "https://form.naver.com/response/4IyIhfQp9cF",
+   "announcedAt": "",
+   "keys": [
+    "url:form.naver.com/response/4IyIhfQp9cF",
+    "naverform:4IyIhfQp9cF",
+    "title:2026 비짓전남광주 SNS 만족도 조사"
+   ],
+   "note": "인스타그램 @gwangju_city 팔로우 완료(12/31까지 유지) · 네이버폼 1페이지 22문항 제출 success:true — 팔로우 계정 @bigcutyj 입력. 발표일 공지 없음.",
+   "no": 1104,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브+네이버폼",
+   "title": "한국마사회 12월 건전ON 영상 댓글 이벤트",
+   "prize": "배민 5만원(8명) · BBQ 황금올리브치킨+콜라(32명) · 스타벅스 아메리카노(64명)",
+   "deadline": "2026-12-20",
+   "url": "https://form.naver.com/response/8MZlEGd4mAN",
+   "announcedAt": "",
+   "keys": [
+    "url:form.naver.com/response/8MZlEGd4mAN",
+    "naverform:8MZlEGd4mAN",
+    "title:한국마사회 12월 건전ON 영상 댓글 이벤트"
+   ],
+   "note": "유튜브 \"한국마사회 유캔센터\" 공모전 영상 [1번] 경마장 법도(2NJ3XNLea40)·[5번] 불법도박 CUT(B2iZ9QFZHPc)에 감상 댓글 게시(@gamethreesang 확인) · 네이버폼 제출 success:true(작성 영상 2편 선택, 유튜브 닉네임 @gamethreesang, 참여 경로 한국마사회 홈페이지). 발표 12월 말 개별 연락.",
+   "no": 1105,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "바디럽 크리스마스 댓글이벤트 (~12/20)",
+   "prize": "퍼퓸 비밀필터 · 컬러샤워기 · 칫솔살균기 중 3명",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/Dg6VMqUFBYh/",
+   "announcedAt": "2026-12-22",
+   "keys": [
+    "url:www.instagram.com/p/Dg6VMqUFBYh",
+    "insta:Dg6VMqUFBYh",
+    "title:바디럽 크리스마스 댓글이벤트 (~12/20)"
+   ],
+   "note": "@official.bodyluv 팔로우·댓글 \"1번 퍼퓸 비밀필터 유칼립투스 향이 제일 궁금해요...\" 게시(bigcutyj 확인). 발표 12/22 개별 DM.",
+   "no": 1106,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[한국수자원공사] 집중력 되찾는 방법 댓글",
+   "prize": "탐앤탐스 캐모마일 T 모바일쿠폰",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/DhFqLvWn72h/",
+   "announcedAt": "2026-12-21",
+   "keys": [
+    "url:www.instagram.com/p/DhFqLvWn72h",
+    "insta:DhFqLvWn72h",
+    "title:[한국수자원공사] 집중력 되찾는 방법 댓글"
+   ],
+   "note": "@kwater__official 팔로우·\"집중 안 될 때는 휴대폰을 책상 서랍에 넣고...\" 댓글 게시(bigcutyj 확인). 발표 12/21 이후 고정 댓글·개별 DM.",
+   "no": 1107,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "봉스글램핑 팔로우 + 댓글 커피쿠폰 이벤트 (~12/20)",
+   "prize": "투썸 커피 쿠폰",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/Dg6erBihHHh/",
+   "announcedAt": "",
+   "keys": [
+    "url:www.instagram.com/p/Dg6erBihHHh",
+    "insta:Dg6erBihHHh",
+    "title:봉스글램핑 팔로우 + 댓글 커피쿠폰 이벤트 (~12/20)"
+   ],
+   "note": "@bongs_glamping 팔로우·\"참여 완료! ...\" 댓글 게시(bigcutyj 확인). 발표일 공지 없음.",
+   "no": 1108,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
   }
  ]
 }
