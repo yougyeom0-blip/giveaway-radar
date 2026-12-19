@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-19T10:15:00+09:00",
+ "generatedAt": "2026-12-19T23:30:00+09:00",
  "today": "2026-12-19",
- "source": "서브폰 1 장부 821",
- "count": 821,
+ "source": "서브폰 1 장부 834",
+ "count": 834,
  "summary": {
-  "total": 821,
+  "total": 834,
   "won": 2,
   "lost": 12,
-  "wait": 807
+  "wait": 820
  },
  "byKey": {
   "url:rtech.or.kr/": 344,
@@ -1386,7 +1386,46 @@
   "title:전력을다해맞혀라전력퀴즈2차": 820,
   "gform:1FAIpQLSfC9he2WWVhJF0i5G0vRAZeonpffsDof3uYbQP3vRYZvBKAMQ": 821,
   "url:docs.google.com/forms/d/e/1FAIpQLSfC9he2WWVhJF0i5G0vRAZeonpffsDof3uYbQP3vRYZvBKAMQ": 821,
-  "title:전남문화재단2026년SNS구독설문조사이벤트": 821
+  "title:전남문화재단2026년SNS구독설문조사이벤트": 821,
+  "naverform:CsI6qJfDSvF": 822,
+  "url:form.naver.com/response/CsI6qJfDSvF": 822,
+  "title:2026한국원자력환경공단SNS이용자만족도조사": 822,
+  "naverform:9rCyujBrB6X": 823,
+  "url:form.naver.com/response/9rCyujBrB6X": 823,
+  "title:내일상을지키는부적뽑기이벤트": 823,
+  "insta:DhCs0w8DHJ0": 823,
+  "naverform:5Hz0mOuPEx2": 824,
+  "url:form.naver.com/response/5Hz0mOuPEx2": 824,
+  "title:2026농정원인스타그램만족도조사": 824,
+  "insta:Dg69oFRPXDU": 824,
+  "insta:DhFDzpSDAqS": 825,
+  "title:스타벅스RTD2026신제품후기댓글이벤트": 825,
+  "naverform:2qAFTy4CL17": 826,
+  "url:form.naver.com/response/2qAFTy4CL17": 826,
+  "title:한국전력기술SNS만족도조사이벤트": 826,
+  "gform:1FAIpQLSdcfxuKmJ8itJIks83kDi3vq2dhWIYpN0KLhF9QLabuEo3EAg": 827,
+  "url:docs.google.com/forms/d/e/1FAIpQLSdcfxuKmJ8itJIks83kDi3vq2dhWIYpN0KLhF9QLabuEo3EAg": 827,
+  "title:국가무형유산공개행사설문조사이벤트": 827,
+  "insta:DhFbs8vkVkB": 827,
+  "gform:1FAIpQLSe3Fgs2if48_7-s_5-eyyC0pBAfEWrOfhwn06wM7THNB0HytA": 828,
+  "url:docs.google.com/forms/d/e/1FAIpQLSe3Fgs2if48_7-s_5-eyyC0pBAfEWrOfhwn06wM7THNB0HytA": 828,
+  "title:2026하반기친환경농산물자조금인식및홍보사업만족도소비자설문": 828,
+  "naverform:36tkHi1lqM1": 829,
+  "url:form.naver.com/response/36tkHi1lqM1": 829,
+  "title:양산도시철도개통일D-DAY를맞혀라": 829,
+  "insta:DhFHhHlRyYO": 829,
+  "insta:DhE-4C9Su90": 830,
+  "title:이마트인스타그램유튜브100만달성기념댓글": 830,
+  "insta:DhCKaf4MFs_": 831,
+  "title:새해소원댓글로메가커피2만원타자이벤트": 831,
+  "insta:DhCX4TczBMt": 832,
+  "title:하나투어밍글링투어첫마디댓글이벤트": 832,
+  "naverform:7yLBsNdQuGi": 833,
+  "url:form.naver.com/response/7yLBsNdQuGi": 833,
+  "title:대전중구청인스타그램팔로우하고네이버페이받자": 833,
+  "insta:Dg9VDAmhFQp": 833,
+  "insta:DhCKXqtSjOc": 834,
+  "title:크리넥스더체험댓글": 834
  },
  "entries": [
   {
@@ -15040,6 +15079,240 @@
    "note": "인스타 @jncf5800 기존 팔로우·유튜브 전남문화TV(@jncf5800) 신규 구독·블로그(jncf_) 이웃추가 → 구독 인증샷 3장 업로드 + 구글폼(선호 채널 인스타그램·유튜브·소식 만족도 최고·바라는 소식·동의·이메일·성명·연락처) 제출 완료(\"응답이 기록되었습니다\" 확인)",
    "announcedAt": "",
    "no": 821,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "네이버폼",
+   "title": "2026년 한국원자력환경공단 SNS 이용자 만족도조사",
+   "prize": "1만원 상당 모바일 기프티콘 (40명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/CsI6qJfDSvF",
+   "keys": [
+    "naverform:CsI6qJfDSvF",
+    "url:form.naver.com/response/CsI6qJfDSvF",
+    "title:2026한국원자력환경공단SNS이용자만족도조사"
+   ],
+   "note": "네이버폼 3p(구독 채널 유튜브·인스타·만족도 5점·자유의견) + 유튜브 YesKORAD 신규 구독(허니팁)·인스타 @yeskorad 기존 팔로우 인증샷 2장 업로드 제출 완료",
+   "announcedAt": "",
+   "no": 822,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "내 일상을 지키는 부적 뽑기 EVENT",
+   "prize": "메가MGC커피 모바일 쿠폰 (170명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/9rCyujBrB6X",
+   "keys": [
+    "naverform:9rCyujBrB6X",
+    "url:form.naver.com/response/9rCyujBrB6X",
+    "title:내일상을지키는부적뽑기이벤트",
+    "insta:DhCs0w8DHJ0"
+   ],
+   "note": "인스타 @kcgp1336 신규 팔로우·릴스 좋아요 + 릴스 정지 화면에서 부적 확인(\"유혹 차단 부적\") + 네이버폼(이름·연락처·부적 이름·동의) 제출 완료 · 게시물 공유는 웹에서 링크 복사만 수행",
+   "announcedAt": "2026-12-29",
+   "no": 823,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "2026 농정원 인스타그램 만족도 조사",
+   "prize": "네이버페이 1,000원권 (300명) / 파리바게뜨 위싱트리 케이크 (5명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/5Hz0mOuPEx2",
+   "keys": [
+    "naverform:5Hz0mOuPEx2",
+    "url:form.naver.com/response/5Hz0mOuPEx2",
+    "title:2026농정원인스타그램만족도조사",
+    "insta:Dg69oFRPXDU"
+   ],
+   "note": "인스타 @epis.lab 신규 팔로우·게시물 좋아요 + 네이버폼 6p(매일 이용·릴스/팔로우 계정 경로·만족도 최고·바라는 점·연락처·동의) 제출 완료",
+   "announcedAt": "",
+   "no": 824,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "인스타그램",
+   "title": "스타벅스RTD 2026 신제품 후기 댓글 이벤트",
+   "prize": "스타벅스RTD 데일리백 (400명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DhFDzpSDAqS/",
+   "keys": [
+    "insta:DhFDzpSDAqS",
+    "title:스타벅스RTD2026신제품후기댓글이벤트"
+   ],
+   "note": "@jamesgyeom 댓글 작성(자몽허니블랙티 로우 칼로리 후기, 팔로우 유지) · 발표 12-23 DM",
+   "announcedAt": "2026-12-23",
+   "no": 825,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "네이버폼",
+   "title": "한국전력기술 SNS 만족도 조사 EVENT",
+   "prize": "올리브영 상품권 1만원권 (30명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/2qAFTy4CL17",
+   "keys": [
+    "naverform:2qAFTy4CL17",
+    "url:form.naver.com/response/2qAFTy4CL17",
+    "title:한국전력기술SNS만족도조사이벤트"
+   ],
+   "note": "네이버폼 20문항(만족도 최고 등급·자유의견·성명·연락처·동의) 제출 완료",
+   "announcedAt": "2027-01-05",
+   "no": 826,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "인스타그램+구글폼",
+   "title": "국가무형유산 공개행사 설문조사 이벤트",
+   "prize": "네이버페이 포인트 2만원권 (400명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdcfxuKmJ8itJIks83kDi3vq2dhWIYpN0KLhF9QLabuEo3EAg/viewform",
+   "keys": [
+    "gform:1FAIpQLSdcfxuKmJ8itJIks83kDi3vq2dhWIYpN0KLhF9QLabuEo3EAg",
+    "url:docs.google.com/forms/d/e/1FAIpQLSdcfxuKmJ8itJIks83kDi3vq2dhWIYpN0KLhF9QLabuEo3EAg",
+    "title:국가무형유산공개행사설문조사이벤트",
+    "insta:DhFbs8vkVkB"
+   ],
+   "note": "인스타 @k.heritage.craft 게시물 좋아요·댓글 + 구글폼 4p 설문·인적사항(인스타 jamesgyeom·이름·연락처·동의 2건) 제출 완료",
+   "announcedAt": "2027-01-15",
+   "no": 827,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026 하반기 친환경농산물자조금 인식 및 홍보사업 만족도 소비자 설문",
+   "prize": "유기농 쌀 1kg+찰보리 500g (230명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSe3Fgs2if48_7-s_5-eyyC0pBAfEWrOfhwn06wM7THNB0HytA/viewform",
+   "keys": [
+    "gform:1FAIpQLSe3Fgs2if48_7-s_5-eyyC0pBAfEWrOfhwn06wM7THNB0HytA",
+    "url:docs.google.com/forms/d/e/1FAIpQLSe3Fgs2if48_7-s_5-eyyC0pBAfEWrOfhwn06wM7THNB0HytA",
+    "title:2026하반기친환경농산물자조금인식및홍보사업만족도소비자설문"
+   ],
+   "note": "구글폼 6파트(성함·연락처·배송지·인구통계·소비행태·인식조사) 제출 완료(\"응답이 기록되었습니다\")",
+   "announcedAt": "",
+   "no": 828,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "양산시 양산도시철도 개통일 맞히기",
+   "prize": "10,000원 상당 모바일 기프티콘 (편의점 상품권) (200명)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/36tkHi1lqM1",
+   "keys": [
+    "naverform:36tkHi1lqM1",
+    "url:form.naver.com/response/36tkHi1lqM1",
+    "title:양산도시철도개통일D-DAY를맞혀라",
+    "insta:DhFHhHlRyYO"
+   ],
+   "note": "인스타 @yangsancity 신규 팔로우·좋아요 + 팔로잉 화면 캡처 첨부 + 네이버폼(이름·연락처·개통일 2026년 12월 31일·동의) 제출 완료",
+   "announcedAt": "2026-12-28",
+   "no": 829,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "인스타그램",
+   "title": "이마트 인스타그램 & 유튜브 100만 달성 기념 댓글",
+   "prize": "이마티콘 1만원권 (100명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DhE-4C9Su90/",
+   "keys": [
+    "insta:DhE-4C9Su90",
+    "title:이마트인스타그램유튜브100만달성기념댓글"
+   ],
+   "note": "@jamesgyeom 댓글 작성(100만 축하·보고 싶은 콘텐츠, 팔로우 유지)",
+   "announcedAt": "2027-01-07",
+   "no": 830,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "인스타그램",
+   "title": "구미문화재단 새해 소원 댓글로 메가커피 2만원 타자 이벤트",
+   "prize": "메가MGC커피 모바일 금액권 2만원 (30명) / 할리스 아메리카노 (80명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DhCKaf4MFs_/",
+   "keys": [
+    "insta:DhCKaf4MFs_",
+    "title:새해소원댓글로메가커피2만원타자이벤트"
+   ],
+   "note": "인스타 @mygucf 신규 팔로우·댓글(새해 소원 + @mychoinki_88 태그)",
+   "announcedAt": "2026-12-29",
+   "no": 831,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "인스타그램",
+   "title": "하나투어 밍글링 투어 첫마디 댓글 이벤트",
+   "prize": "메가MGC커피 아메리카노 (100명)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DhCX4TczBMt/",
+   "keys": [
+    "insta:DhCX4TczBMt",
+    "title:하나투어밍글링투어첫마디댓글이벤트"
+   ],
+   "note": "인스타 @hanatour_official 신규 팔로우·댓글(첫마디) 작성",
+   "announcedAt": "2026-12-28",
+   "no": 832,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "인스타그램+네이버폼",
+   "title": "대전광역시 중구 인스타그램 팔로우하고 네이버페이 받자",
+   "prize": "네이버페이 5,000원권 (200명) / 3,000원권 (100명)",
+   "deadline": "2026-12-30",
+   "deadlineTime": "",
+   "url": "https://form.naver.com/response/7yLBsNdQuGi",
+   "keys": [
+    "naverform:7yLBsNdQuGi",
+    "url:form.naver.com/response/7yLBsNdQuGi",
+    "title:대전중구청인스타그램팔로우하고네이버페이받자",
+    "insta:Dg9VDAmhFQp"
+   ],
+   "note": "인스타 @dj_junggu_official 신규 팔로우 + 팔로잉 화면 캡처 첨부 + 네이버폼(성함·연락처·동의) 제출 완료",
+   "announcedAt": "2026-12-31",
+   "no": 833,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "인스타그램",
+   "title": "크리넥스 더 마스터 키친타월 댓글 이벤트",
+   "prize": "크리넥스 더 마스터 키친타월 (100명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://www.instagram.com/p/DhCKXqtSjOc/",
+   "keys": [
+    "insta:DhCKXqtSjOc",
+    "title:크리넥스더체험댓글"
+   ],
+   "note": "@jamesgyeom 댓글 작성(기대평 + @mychoinki_88 태그, @kleenex_kr 팔로우 유지)",
+   "announcedAt": "2027-01-08",
+   "no": 834,
    "appliedAt": "2026-12-19",
    "result": "대기"
   }
