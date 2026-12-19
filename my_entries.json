@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T10:50:00+09:00",
+ "generatedAt": "2026-12-19T10:55:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1014,
+ "count": 1015,
  "summary": {
-  "total": 1014,
+  "total": 1015,
   "won": 3,
   "lost": 39,
-  "wait": 972,
+  "wait": 973,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -3869,6 +3869,26 @@
   "title:더술닷컴채널이용자만족도조사": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "yt:YhJFTOlAcTo": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "url:youtube.com/watch?v=YhJFTOlAcTo": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "insta:jinjucity": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "url:event-giftbiz.kakao.com/apply/2026121010084689863": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:진주시2026라스트팡SNS이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
   }
  },
  "entries": [
@@ -21456,6 +21476,26 @@
    "announcedAt": "",
    "note": "더술닷컴 이벤트 공지 → 펑션폼 → 구글폼 8페이지(만 19세 이상·30대·경로 SNS·이용 경험 없음·판단 어려움·콘텐츠 선호 2·희망 주제 3·자유 의견 1·경품 응모 동의·이진호·01058555709) → \"응답이 제출되었습니다\" (한국농수산식품유통공사·협동조합가치공유연구소) · 발표 추후 안내",
    "no": 1031,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+인스타그램+카카오폼",
+   "title": "진주시 2026 라스트팡 SNS 이벤트",
+   "prize": "배달상품권 1만원권 (100명)·하모 굿즈 (50명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=YhJFTOlAcTo",
+   "keys": [
+    "yt:YhJFTOlAcTo",
+    "url:youtube.com/watch?v=YhJFTOlAcTo",
+    "insta:jinjucity",
+    "url:event-giftbiz.kakao.com/apply/2026121010084689863",
+    "title:진주시2026라스트팡SNS이벤트"
+   ],
+   "announcedAt": "2026-12-21",
+   "note": "하모진주 신규 구독(전체 알림)·좋아요 · 인스타 @jinjucity 신규 팔로우 · 영상에 2026 최애 콘텐츠(월아산 숲속의 진주 캠핑) 댓글 @jangbagunirob 0초 전 · 카카오톡 폼(이진호·01058555709·구독 인증 2장(유튜브 채널 구독중·인스타 팔로잉)·댓글 캡처·전체 동의) → \"이벤트 신청 완료\" · 발표 12/21",
+   "no": 1032,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
