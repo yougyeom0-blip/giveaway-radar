@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T10:55:00+09:00",
+ "generatedAt": "2026-12-19T11:55:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1015,
+ "count": 1018,
  "summary": {
-  "total": 1015,
+  "total": 1018,
   "won": 3,
   "lost": 39,
-  "wait": 973,
+  "wait": 976,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -3889,6 +3889,46 @@
   "title:진주시2026라스트팡SNS이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-21"
+  },
+  "naverform:JwRc40jOXhC": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "url:form.naver.com/response/JwRc40jOXhC": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "title:새만금개발공사2026년홈페이지만족도조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-23"
+  },
+  "yt:-Mex6uG4flw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:youtube.com/watch?v=-Mex6uG4flw": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "1faipqlsdxevxds-vitzgi7cnjeoods_clozc3s1y7a7tgk9nortt0og": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:2026우린박스구독자댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DhFbs8vkVkB": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "1faipqlsdcfxukmj8itjiks83kdi3vq2dhwiypn0klhf9qlabueo3eag": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "title:국가무형유산공개행사설문조사이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
   }
  },
  "entries": [
@@ -21496,6 +21536,61 @@
    "announcedAt": "2026-12-21",
    "note": "하모진주 신규 구독(전체 알림)·좋아요 · 인스타 @jinjucity 신규 팔로우 · 영상에 2026 최애 콘텐츠(월아산 숲속의 진주 캠핑) 댓글 @jangbagunirob 0초 전 · 카카오톡 폼(이진호·01058555709·구독 인증 2장(유튜브 채널 구독중·인스타 팔로잉)·댓글 캡처·전체 동의) → \"이벤트 신청 완료\" · 발표 12/21",
    "no": 1032,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "네이버폼",
+   "title": "[새만금개발공사] 2026년 홈페이지 만족도 조사",
+   "prize": "모바일 상품권 (총 60명)",
+   "deadline": "2026-12-20",
+   "url": "https://form.naver.com/response/JwRc40jOXhC",
+   "keys": [
+    "naverform:JwRc40jOXhC",
+    "url:form.naver.com/response/JwRc40jOXhC",
+    "title:새만금개발공사2026년홈페이지만족도조사"
+   ],
+   "announcedAt": "2026-12-23",
+   "note": "무로그인 네이버폼 열림 · 5페이지(누구나·처음·스마트폰·설문 참여 경로 / 만족도 5문항·신뢰도 6문항 / 개선 의견·강화 희망 정보 2·필요 기능·의견 / 30대·남성·그 외 지역 일반 국민·부산울산경남권·개인정보 동의 / 이름·010-5855-5709) → \"제출되었습니다\" · 발표 12/23",
+   "no": 1033,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "2026 우린박스 구독자 댓글 이벤트",
+   "prize": "셀리맥스 레티날샷 부스터 크림·모토몬트 페이셜 미스트 (100명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=-Mex6uG4flw",
+   "keys": [
+    "yt:-Mex6uG4flw",
+    "url:youtube.com/watch?v=-Mex6uG4flw",
+    "1faipqlsdxevxds-vitzgi7cnjeoods_clozc3s1y7a7tgk9nortt0og",
+    "title:2026우린박스구독자댓글이벤트"
+   ],
+   "announcedAt": "",
+   "note": "우린 구독(기존)·좋아요 · 댓글(우린박스 기대·기초템 취향) 0초 전 노출 · 구글폼(이진호·@jangbagunirob·010-5855-5709·52779·경상남도 진주시 상대로143번길 6 대명원룸 301호·셀리맥스 크림 선택·의견) → \"응답이 기록되었습니다\"",
+   "no": 1034,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램+구글폼",
+   "title": "국가무형유산 공개행사 설문조사 이벤트",
+   "prize": "네이버페이 포인트 2만원권 (400명)",
+   "deadline": "2026-12-24",
+   "url": "https://www.instagram.com/p/DhFbs8vkVkB/",
+   "keys": [
+    "insta:DhFbs8vkVkB",
+    "1faipqlsdcfxukmj8itjiks83kdi3vq2dhwiypn0klhf9qlabueo3eag",
+    "title:국가무형유산공개행사설문조사이벤트"
+   ],
+   "announcedAt": "2026-12-29",
+   "note": "@k.heritage.craft 신규 팔로우 · 구글폼 4페이지(처음 알게 됨·관람 경험 없음 / 의향 그렇다·제작과정 시연·전통문화 체험 선택·바라는 점·K.CRAFT 인스타 경로 / 남·30대·회사원·경상남도·yougyeom0·이진호·01058555709·동의 2) → 제출 완료(당첨 발표 1/15 표기) · 게시글 댓글 \"참여 완료!...\" 등록 2550→2551 · 게시글 안내상 발표 12/29",
+   "no": 1035,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
