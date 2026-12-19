@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T12:14:25+09:00",
+ "generatedAt": "2026-12-19T12:40:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1046,
+ "count": 1052,
  "summary": {
-  "total": 1046,
+  "total": 1052,
   "won": 4,
   "lost": 38,
-  "wait": 1004,
+  "wait": 1010,
   "withAnnounce": 389,
   "announcePassed": 119
  },
@@ -3997,9 +3997,189 @@
   "title:로봇랜드3백만번째고객감사": {
    "result": "대기",
    "announcedAt": "2026-12-04"
+  },
+  "yt:aJLCz-u2WgA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSfuyOg00CZNIGqHgvmZ2XbyszQHqCOIGIkVX_ziiQ_re9iDpQ": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gshort:9CXxVniaRN1mdLui6": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:관계근력책나눔이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:DhFDzpSDAqS": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:스타벅스RTD2026신제품후기댓글": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:blueskymamo": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "yt:R9SfgKPV_-Y": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "gform:1FAIpQLScyRGXUCt52psnwMzByi3J9jF6D5JLCXqztzk4iP3pteA4JNw": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "gshort:PpWs1UhycKjiQoBu8": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "title:보다BODAX수도권대기환경청영상시청퀴즈": {
+   "result": "대기",
+   "announcedAt": "2026-12-29"
+  },
+  "insta:Dg6VhBdT5Xm": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:GS25홈파티PICK히든이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "yt:UgkxnzZZ28E9pL5H8zZoiEvA3rP8I48GRkEf": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "gform:1FAIpQLSe-0JipdjwQ3mCkqQrlXw6nmJbiQDs3swWJLX0eFa1mzy4IoA": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "title:논산시의회SNS이벤트논산시의회에한마디": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "yt:KdPBSLQJfBA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:구독업다구독업up다": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
+  {
+   "platform": "유튜브",
+   "title": "구독업다? 구독업(up)다! (인구업다) (~12/20)",
+   "prize": "모바일 상품권 1만원 · 10명",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=KdPBSLQJfBA",
+   "keys": [
+    "yt:KdPBSLQJfBA",
+    "title:구독업다구독업up다"
+   ],
+   "announcedAt": "",
+   "note": "인구업다 구독(기존)·좋아요 259→260 · 응원 댓글 게시 @jangbagunirob 0초 전 확인 · 폼 없음",
+   "no": 1069,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "논산시의회 SNS 이벤트 논산시의회에 한마디 (2026년 12월) (~12/24)",
+   "prize": "올리브영 모바일쿠폰 5,000원권 · 60명",
+   "deadline": "2026-12-24",
+   "url": "https://forms.gle/1teAzBftACrYb59D8",
+   "keys": [
+    "yt:UgkxnzZZ28E9pL5H8zZoiEvA3rP8I48GRkEf",
+    "gform:1FAIpQLSe-0JipdjwQ3mCkqQrlXw6nmJbiQDs3swWJLX0eFa1mzy4IoA",
+    "title:논산시의회SNS이벤트논산시의회에한마디"
+   ],
+   "announcedAt": "2026-12-31",
+   "note": "논산시의회 유튜브 게시물 좋아요(기존)·댓글 @jangbagunirob 0초 전 게시(캡처) · 구글폼(참여채널 유튜브·이진호·01058555709·동의·댓글 캡처) → 제출 완료 · 채널별 20명",
+   "no": 1068,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "GS25 11시장 크리스마스 홈파티 PICK 히든이벤트 (~12/20)",
+   "prize": "GS25 모바일상품권 5천원권 · 50명",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/Dg6VhBdT5Xm/",
+   "keys": [
+    "insta:Dg6VhBdT5Xm",
+    "title:GS25홈파티PICK히든이벤트"
+   ],
+   "announcedAt": "",
+   "note": "@gs25_official 팔로우(기존) · \"부채살 스테이크\" 댓글에 @jubi0514 멘션(자동완성 선택) 게시 · 게시물 공유 DM → jubi0514 전송 완료 · 폼 없음",
+   "no": 1067,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램+유튜브+구글폼",
+   "title": "보다 BODA X 수도권대기환경청 영상 시청 퀴즈 이벤트 (~12/24)",
+   "prize": "통새우 와퍼세트 · 20명",
+   "deadline": "2026-12-24",
+   "url": "https://forms.gle/PpWs1UhycKjiQoBu8",
+   "keys": [
+    "insta:blueskymamo",
+    "yt:R9SfgKPV_-Y",
+    "gform:1FAIpQLScyRGXUCt52psnwMzByi3J9jF6D5JLCXqztzk4iP3pteA4JNw",
+    "gshort:PpWs1UhycKjiQoBu8",
+    "title:보다BODAX수도권대기환경청영상시청퀴즈"
+   ],
+   "announcedAt": "2026-12-29",
+   "note": "@blueskymamo 수도권대기환경청 신규 팔로우(캡처) · 보다 BODA 영상 구독(기존)·좋아요 5270→(캡처) · 퀴즈 \"계절관리제 시행 전 35일 → 7차 기간 OO일\" 22일 선택 · 구글폼(인증샷 2장·IG yougyeom0·***-****-****·동의) 제출 완료",
+   "no": 1066,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[스타벅스RTD] 2026 신제품 후기 댓글 이벤트 (~12/20)",
+   "prize": "스타벅스RTD 데일리백 1개 · 400명",
+   "deadline": "2026-12-20",
+   "url": "https://www.instagram.com/p/DhFDzpSDAqS/",
+   "keys": [
+    "insta:DhFDzpSDAqS",
+    "title:스타벅스RTD2026신제품후기댓글"
+   ],
+   "announcedAt": "",
+   "note": "@starbucksrtd 신규 팔로우 · 자몽허니블랙티 로우 칼로리 후기 댓글 게시 · 폼 없음",
+   "no": 1065,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "📚《관계 근력》 책 나눔 이벤트 (하루 뚜끼) (~12/19)",
+   "prize": "《관계 근력》 책 · 10명",
+   "deadline": "2026-12-19",
+   "url": "https://forms.gle/9CXxVniaRN1mdLui6",
+   "keys": [
+    "yt:aJLCz-u2WgA",
+    "gform:1FAIpQLSfuyOg00CZNIGqHgvmZ2XbyszQHqCOIGIkVX_ziiQ_re9iDpQ",
+    "gshort:9CXxVniaRN1mdLui6",
+    "title:관계근력책나눔이벤트"
+   ],
+   "announcedAt": "",
+   "note": "하루 뚜끼 DDUKKI 구독(기존)·좋아요 199→200 · 고정댓글 조건대로 ① 매일 연락 없어도 믿어지는 사이 댓글 @jangbagunirob 0초 전 · 구글폼(유튜브 @jangbagunirob·구독 네·이진호·***-****-****·52779 주소·동의) → \"응답이 기록되었습니다\" · 발표 미확인",
+   "no": 1064,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
   {
    "platform": "인스타그램",
    "title": "브레인스쿨 씨키의 크리스마스 다른 그림 찾기 (~12/21)",
