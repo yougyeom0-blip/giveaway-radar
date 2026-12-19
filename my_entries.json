@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T09:45:00+09:00",
+ "generatedAt": "2026-12-19T09:55:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 998,
+ "count": 999,
  "summary": {
-  "total": 998,
+  "total": 999,
   "won": 3,
   "lost": 39,
-  "wait": 956,
+  "wait": 957,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -3709,6 +3709,18 @@
   "title:2026국립항공박물관SNS채널만족도조사": {
    "result": "대기",
    "announcedAt": "2026-12-23"
+  },
+  "yt:UgkxxG1YDk8M1kF4dSe9S2SH-Yrbe_D6d7TV": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "gform:1FAIpQLSfJlg7sSRpGx6uRUPg9w6NKXBgpDeujWHG7MrYUxdRCRv6Zdw": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
+  },
+  "title:2026스포츠토토BEST콘텐츠어워즈": {
+   "result": "대기",
+   "announcedAt": "2026-12-31"
   }
  },
  "entries": [
@@ -21016,6 +21028,24 @@
    "announcedAt": "2026-12-23",
    "note": "국립항공박물관(@aviationmuseum.korea) 신규 팔로우 · 보다폼 6페이지(성별·연령·거주지역·직업·이용채널·만족도·의견) · 인스타 아이디 yougyeom0·팔로우 캡처(이진호_인스타그램_팔로우_항공박물관.png)·동의 → \"제출되었습니다\" · 게시물에 \"참여완료했습니다! ...\" 댓글 게시 확인(지금) · 발표 12/23",
    "no": 1015,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[EVENT] 2026 스포츠토토 BEST 콘텐츠 어워즈 (스포츠토토 연말 결산! 산타 뽈리가 쏜다)",
+   "prize": "배달의민족 모바일 상품권 3만원권 (50명)",
+   "deadline": "2026-12-25",
+   "url": "https://www.youtube.com/post/UgkxxG1YDk8M1kF4dSe9S2SH-Yrbe_D6d7TV",
+   "keys": [
+    "yt:UgkxxG1YDk8M1kF4dSe9S2SH-Yrbe_D6d7TV",
+    "gform:1FAIpQLSfJlg7sSRpGx6uRUPg9w6NKXBgpDeujWHG7MrYUxdRCRv6Zdw",
+    "title:2026스포츠토토BEST콘텐츠어워즈"
+   ],
+   "announcedAt": "2026-12-31",
+   "note": "스포츠토토 공식 유튜브(@toto.proto.sportstoto) 신규 구독 · [토토 시네마] EP.02 뽈리의 스포츠토토 판매점 대탐험(zNW9dkjtm2A) 감상평 댓글 @jangbagunirob 0초 전 · 구글폼: @jangbagunirob·yougyeom0·***-****-****·구독 캡처(이진호_스포츠토토_구독.png)·댓글 캡처(이진호_스포츠토토_댓글.png) 업로드·동의 → \"응답이 기록되었습니다\" · 발표 12/31 SMS(인스타 채널은 미참여)",
+   "no": 1016,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
