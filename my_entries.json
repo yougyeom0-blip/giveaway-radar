@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T10:05:00+09:00",
+ "generatedAt": "2026-12-19T10:15:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1001,
+ "count": 1003,
  "summary": {
-  "total": 1001,
+  "total": 1003,
   "won": 3,
   "lost": 39,
-  "wait": 959,
+  "wait": 961,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -3737,6 +3737,26 @@
   "title:편의점알바의저녁먹방이벤트포함": {
    "result": "대기",
    "announcedAt": ""
+  },
+  "yt:kMmCfjOWJUY": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:제주1박2일브이로그핑크삼각대구독자이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "yt:mqsvr0jCR-g": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "gform:1FAIpQLSevzoqAqr-kFDz1B1vm7Sc5Y40eElcn4G0PSOUyG3IK-3HuAA": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:고소영연말선물편종합선물세트구독자이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
   }
  },
  "entries": [
@@ -21096,6 +21116,41 @@
    "announcedAt": "",
    "note": "쭈밍 신규 구독 · 좋아요 184→185 · 편의점 꿀조합 댓글(매운 참치마요 삼각김밥+컵우동 국물) @jangbagunirob 0초 전 · 폼 없음 · 12/20 추첨(고정댓글 안내)",
    "no": 1018,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "올해만 제주 몇번째..? 제주 1박2일 브이로그 (핑크 맥세이프 셀카봉 삼각대 구독자 이벤트)",
+   "prize": "맥세이프 셀카봉 삼각대 베이비 핑크 (3명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=kMmCfjOWJUY",
+   "keys": [
+    "yt:kMmCfjOWJUY",
+    "title:제주1박2일브이로그핑크삼각대구독자이벤트"
+   ],
+   "announcedAt": "2026-12-21",
+   "note": "톰팡이 신규 구독(맞춤설정 알림) · 좋아요 344→345 · 기대평+필요한 이유 댓글(베이비 핑크·혼자 여행 전신샷) @jangbagunirob 1초 전 · 폼 없음 · 발표 12/21 커뮤니티",
+   "no": 1019,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "[고소영] 연말선물 편 고소영 종합선물세트 구독자 이벤트",
+   "prize": "고소영 종합선물세트 (5명)",
+   "deadline": "2026-12-20",
+   "url": "https://www.youtube.com/watch?v=mqsvr0jCR-g",
+   "keys": [
+    "yt:mqsvr0jCR-g",
+    "gform:1FAIpQLSevzoqAqr-kFDz1B1vm7Sc5Y40eElcn4G0PSOUyG3IK-3HuAA",
+    "title:고소영연말선물편종합선물세트구독자이벤트"
+   ],
+   "announcedAt": "2026-12-21",
+   "note": "고소영 신규 구독(맞춤설정 알림) · 좋아요 없음 · 실용템 소감 댓글 @jangbagunirob 1초 전 · 구글폼: 닉네임 세상의 모든 실화·@jangbagunirob·이진호·***-****-****·주소·구독 캡처(이진호_고소영_구독.png) → \"응답이 기록되었습니다\" · 발표 12/21 커뮤니티",
+   "no": 1020,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
