@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T11:19:00+09:00",
+ "generatedAt": "2026-12-19T11:37:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1023,
+ "count": 1025,
  "summary": {
-  "total": 1023,
+  "total": 1025,
   "won": 3,
   "lost": 39,
-  "wait": 981,
+  "wait": 983,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -3993,6 +3993,22 @@
   "title:킨도꿈꾸는소원트리": {
    "result": "대기",
    "announcedAt": "2026-12-29"
+  },
+  "yt:26cMXwF7pzk": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:지몽드부부베트남골프여행피닉스CC": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "yt:XjtKaFhGanU": {
+   "result": "대기",
+   "announcedAt": "2026-12-20"
+  },
+  "title:가성비뜰채의끝판왕캐치프로": {
+   "result": "대기",
+   "announcedAt": "2026-12-20"
   }
  },
  "entries": [
@@ -21746,6 +21762,40 @@
    "announcedAt": "2026-12-29",
    "note": "@kindoh_official_kr 신규 팔로우·좋아요 1075→1076 · kindohwish.co.kr에서 소원 등록(이진호·***-****-****·타이틀 \"가족 모두 건강하게\"·소원 89자) → \"가족 모두 건강하게\" 오너먼트 생성·목록 노출 확인 · 공유 이벤트(인스타 피드 게시·태그)는 미참여 · 발표 2026-12-29",
    "no": 1040,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "[지몽드부부] 베트남 골프여행｜한국인은 왜 하노이의 산속에 골프장을 만들었을까? 직접 경험한 피닉스CC (+구독자 이벤트)",
+   "prize": "데이비드 2세대 우디치퍼 1명 · 데이비드 고반발 골프공 P1 20구 3명 (총 4명)",
+   "deadline": "2026-12-19",
+   "url": "https://www.youtube.com/watch?v=26cMXwF7pzk",
+   "keys": [
+    "yt:26cMXwF7pzk",
+    "title:지몽드부부베트남골프여행피닉스CC"
+   ],
+   "announcedAt": "2026-12-21",
+   "note": "지몽드부부 구독(기존)·좋아요 612→613 · \"우디치퍼가 필요한 이유\" 댓글 0초 전 노출 확인 · 폼 없음 · 발표 12/21 본 영상 댓글",
+   "no": 1041,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브",
+   "title": "이 가격에 이 무게가 가능하다고? 가성비 뜰채의 끝판왕! [시청자 이벤트]",
+   "prize": "크레이지앵글러스 캐치프로 뜰채 1인 1대 (3명)",
+   "deadline": "2026-12-19",
+   "url": "https://www.youtube.com/watch?v=XjtKaFhGanU",
+   "keys": [
+    "yt:XjtKaFhGanU",
+    "title:가성비뜰채의끝판왕캐치프로"
+   ],
+   "announcedAt": "2026-12-20",
+   "note": "낚시에 미치다 구독(기존)·좋아요 319→320 · 고정댓글 조건대로 희망 사이즈 550 포함 응원 댓글 0초 전 노출 확인 · 폼 없음 · 발표 12/20 고정댓글",
+   "no": 1042,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
