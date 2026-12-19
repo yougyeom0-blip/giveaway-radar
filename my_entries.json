@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T10:15:00+09:00",
+ "generatedAt": "2026-12-19T10:30:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1003,
+ "count": 1004,
  "summary": {
-  "total": 1003,
+  "total": 1004,
   "won": 3,
   "lost": 39,
-  "wait": 961,
+  "wait": 962,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -3755,6 +3755,18 @@
    "announcedAt": "2026-12-21"
   },
   "title:고소영연말선물편종합선물세트구독자이벤트": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "yt:Sl2gUrQaTY0": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "gform:1FAIpQLScmcqIxgCa3HzdAhqGQoJ-7Lep1pfgUY7aClspI4g0zAi4ZZQ": {
+   "result": "대기",
+   "announcedAt": "2026-12-21"
+  },
+  "title:몽슈X두근두근타운구독자이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-21"
   }
@@ -21151,6 +21163,24 @@
    "announcedAt": "2026-12-21",
    "note": "고소영 신규 구독(맞춤설정 알림) · 좋아요 없음 · 실용템 소감 댓글 @jangbagunirob 1초 전 · 구글폼: 닉네임 세상의 모든 실화·@jangbagunirob·이진호·***-****-****·주소·구독 캡처(이진호_고소영_구독.png) → \"응답이 기록되었습니다\" · 발표 12/21 커뮤니티",
    "no": 1020,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "유튜브+구글폼",
+   "title": "몽슈 X 두근두근타운 구독자 이벤트 (겨울 업데이트 총정리 + 굿즈 이벤트)",
+   "prize": "두근두근타운 실물 굿즈 (7명: 양산+인형 3종 세트 1명 · 블랑코 인형+고양이 가챠 2명 · 애니 2명 · 바냐 2명)",
+   "deadline": "2026-12-19",
+   "url": "https://www.youtube.com/watch?v=Sl2gUrQaTY0",
+   "keys": [
+    "yt:Sl2gUrQaTY0",
+    "gform:1FAIpQLScmcqIxgCa3HzdAhqGQoJ-7Lep1pfgUY7aClspI4g0zAi4ZZQ",
+    "title:몽슈X두근두근타운구독자이벤트"
+   ],
+   "announcedAt": "2026-12-21",
+   "note": "몽슈 신규 구독(맞춤설정 알림) · 좋아요 281→282 · 두근두근타운 새 시즌 기대평 댓글 @jangbagunirob 0초 전 · 구글폼(핸들 @jangbagunirob·이진호·***-****-****·주소·yougyeom0@gmail.com·블랑코 인형+고양이 가챠 선택·미션 체크·동의) → \"응답이 기록되었습니다\" · 발표 12/21 커뮤니티+개별 메일",
+   "no": 1021,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
