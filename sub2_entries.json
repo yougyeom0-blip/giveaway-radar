@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-19T08:38:29+09:00",
+ "generatedAt": "2026-12-19T09:07:09+09:00",
  "today": "2026-12-19",
  "source": "서브폰 2 장부 944",
- "count": 1079,
+ "count": 1083,
  "summary": {
-  "total": 1079,
+  "total": 1083,
   "won": 1,
   "lost": 23,
-  "wait": 1055,
-  "withAnnounce": 657,
+  "wait": 1059,
+  "withAnnounce": 660,
   "announcePassed": 0
  },
  "byKey": {
@@ -2332,7 +2332,19 @@
   "url:form.naver.com/response/5ICuoJLc9MS": 1041,
   "url:naver.me/xiLofP7Q": 1041,
   "naverform:5ICuoJLc9MS": 1041,
-  "title:〈장애인과 일터〉 12월호 초성퀴즈 이벤트": 1041
+  "title:〈장애인과 일터〉 12월호 초성퀴즈 이벤트": 1041,
+  "url:form.naver.com/response/IZ8cP0959uD": 1080,
+  "naverform:IZ8cP0959uD": 1080,
+  "title:국가유산돌봄 SNS 만족도 조사 이벤트": 1080,
+  "url:docs.google.com/forms/d/e/1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw/viewform": 1081,
+  "gform:1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw": 1081,
+  "title:한수정 사보 2026년 가을·겨울호 만족도 조사 이벤트": 1081,
+  "url:youtube.com/post/UgkxjoPn8HW3Am8pGoxr1iPCcYZGgit8VuL7": 1082,
+  "gform:1FAIpQLSfZVCAHtryHFDgpOGm1pAlaDXdMN5LVH0ZTsc4O640Oz-otLw": 1082,
+  "url:docs.google.com/forms/d/e/1FAIpQLSfZVCAHtryHFDgpOGm1pAlaDXdMN5LVH0ZTsc4O640Oz-otLw/viewform": 1082,
+  "title:화성시 유튜브 채널 만족도조사하고 커피 받자 이벤트": 1082,
+  "url:instagram.com/p/DhCbLRyjzd9": 1083,
+  "title:[공기마트] 크리스마스 퀴즈": 1083
  },
  "entries": [
   {
@@ -20707,6 +20719,78 @@
    "result": "대기",
    "announcedAt": "",
    "note": "10대 뉴스 3개 선택(예당호 출렁다리 1,000만 돌파·예산장터 삼국축제 대상·추사기념관 개관)+이벤트 참여 채널 인스타그램·아이디·연락처·동의 제출 → success 확인. 발표일 미기재."
+  },
+  {
+   "no": 1080,
+   "appliedAt": "2026-12-19",
+   "title": "국가유산돌봄 SNS 만족도 조사 이벤트",
+   "prize": "교촌치킨 반마리[간장+레드] (15명)",
+   "deadline": "2026-12-22",
+   "deadlineTime": "",
+   "platform": "네이버폼(비로그인)",
+   "url": "https://form.naver.com/response/IZ8cP0959uD",
+   "result": "대기",
+   "announcedAt": "2026-12-25",
+   "note": "네이버폼 2페이지 설문(만족도·개선점·인스타 아이디·이름·연락처·동의) 브라우저 제출 → '답변이 제출되었습니다' 확인. 발표 12/25. 인스타 @chdolbom 팔로우·게시물 좋아요 조건은 프로필 페이지 미로드로 미이행.",
+   "keys": [
+    "url:form.naver.com/response/IZ8cP0959uD",
+    "naverform:IZ8cP0959uD",
+    "title:국가유산돌봄 SNS 만족도 조사 이벤트"
+   ]
+  },
+  {
+   "no": 1081,
+   "appliedAt": "2026-12-19",
+   "title": "한수정 사보 2026년 가을·겨울호 만족도 조사 이벤트",
+   "prize": "투썸플레이스 아메리카노 기프티콘 (20명)",
+   "deadline": "2027-01-08",
+   "deadlineTime": "",
+   "platform": "구글폼",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw/viewform",
+   "result": "대기",
+   "announcedAt": "",
+   "note": "구글폼(제출 시 로그인 필요 — 브라우저 ggugjin01 세션) 5페이지 별점·객관식·주관식 30문항 제출 → 응답 기록 확인. 발표일 미기재.",
+   "keys": [
+    "url:docs.google.com/forms/d/e/1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw/viewform",
+    "gform:1FAIpQLSd3rbBoEpR9TrSgZz-jen6KpsFy11g1o3d9N9kP2i7AgmaAhw",
+    "title:한수정 사보 2026년 가을·겨울호 만족도 조사 이벤트"
+   ]
+  },
+  {
+   "no": 1082,
+   "appliedAt": "2026-12-19",
+   "title": "화성시 유튜브 채널 만족도조사하고 커피 받자 이벤트",
+   "prize": "투썸플레이스 기프티콘 (50명)",
+   "deadline": "2026-12-23",
+   "deadlineTime": "",
+   "platform": "유튜브",
+   "url": "https://www.youtube.com/post/UgkxjoPn8HW3Am8pGoxr1iPCcYZGgit8VuL7",
+   "result": "대기",
+   "announcedAt": "2026-12-25",
+   "note": "게시물 링크 구글폼 3페이지 설문(브라우저 제출 확인) + 게시물 좋아요(104→105) + 댓글 게시 확인. 설문 폼 forms.gle/97qz8w3H4MkKfDMm7. 발표 12/25.",
+   "keys": [
+    "url:youtube.com/post/UgkxjoPn8HW3Am8pGoxr1iPCcYZGgit8VuL7",
+    "gform:1FAIpQLSfZVCAHtryHFDgpOGm1pAlaDXdMN5LVH0ZTsc4O640Oz-otLw",
+    "url:docs.google.com/forms/d/e/1FAIpQLSfZVCAHtryHFDgpOGm1pAlaDXdMN5LVH0ZTsc4O640Oz-otLw/viewform",
+    "title:화성시 유튜브 채널 만족도조사하고 커피 받자 이벤트"
+   ]
+  },
+  {
+   "no": 1083,
+   "appliedAt": "2026-12-19",
+   "title": "[공기마트] 크리스마스 퀴즈",
+   "prize": "투썸 화이트 스노우 생크림 케이크 · 뚜레쥬르 모바일 금액권 2만원 · 메가커피 티라미수 케이크 (7명)",
+   "deadline": "2026-12-20",
+   "deadlineTime": "",
+   "platform": "인스타그램",
+   "url": "https://www.instagram.com/p/DhCbLRyjzd9/",
+   "result": "대기",
+   "announcedAt": "2026-12-22",
+   "note": "인스타 퀴즈 이벤트 — 팔로우 유지 확인, 좋아요(760→761), 정답 댓글 '3번이요! 욕실용 환풍기는 홈파티 주방 자리엔 안 어울리네요 🎄' 게시 확인(0초 전). 마감·발표는 events 기준 12/20·12/22.",
+   "keys": [
+    "url:instagram.com/p/DhCbLRyjzd9",
+    "title:[공기마트] 크리스마스 퀴즈"
+   ]
   }
  ]
 }
