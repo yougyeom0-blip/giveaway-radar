@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-19T08:52:59+09:00",
+  "generatedAt": "2026-12-19T09:13:31+09:00",
   "today": "2026-12-19",
   "source": "서브폰 3 장부",
-  "count": 406,
+  "count": 407,
   "summary": {
-    "total": 406,
+    "total": 407,
     "won": 1,
     "lost": 23,
-    "wait": 382,
-    "withAnnounce": 197,
+    "wait": 383,
+    "withAnnounce": 198,
     "announcePassed": 64
   },
   "byKey": {
@@ -1600,6 +1600,18 @@
     "title:워터멜로로그크리스마스를핑계로선물을뿌려봅니다": {
       "result": "대기",
       "announcedAt": "2026-12-20"
+    },
+    "naverform:7f6ZRebqA34": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "7f6ZRebqA34": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
+    },
+    "url:https://form.naver.com/response/7f6ZRebqA34": {
+      "result": "대기",
+      "announcedAt": "2026-12-23"
     }
   },
   "entries": [
@@ -8470,6 +8482,24 @@
         "url:youtube.com/watch?v=-7fIujg8tdc",
         "yt:-7fIujg8tdc",
         "title:워터멜로로그크리스마스를핑계로선물을뿌려봅니다"
+      ]
+    },
+    {
+      "no": 408,
+      "appliedAt": "2026-12-19",
+      "platform": "네이버폼",
+      "title": "생생부천과 함께하는 시민참여 '부천페이' 퀴즈 이벤트",
+      "prize": "모바일 커피 쿠폰(아메리카노 1잔) · 100명",
+      "deadline": "2026-12-20",
+      "deadlineTime": "23:00",
+      "url": "https://form.naver.com/response/7f6ZRebqA34",
+      "result": "대기",
+      "announcedAt": "2026-12-23",
+      "note": "로그인 벽 없이 열림(4페이지 설문). Q1 '부천페이 결제 캐시백 시행일' → '2027년 1월 6일'; Q2 '좋은 점(2개)' → '쓴 만큼 혜택'·'실시간 캐시백 지급'(부천시 누리집 공지·생생부천 기사로 정답 확인); Q3 '도움이 된다', Q4 '월 1회'; Q5 자유기재 '부천페이 인센티브 캐시백 전환 안내'; Q6~Q8 각 '그렇다'; 휴대전화번호 입력·개인정보 수집/제3자 제공 동의 후 제출 — '답변이 제출되었습니다' 확인. (공고상 이벤트 기간 2026.12.9.~12.20. 23:00, 발표 12.23.)",
+      "keys": [
+        "naverform:7f6ZRebqA34",
+        "7f6ZRebqA34",
+        "url:https://form.naver.com/response/7f6ZRebqA34"
       ]
     }
   ]
