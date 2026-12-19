@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T10:25:00+09:00",
+ "generatedAt": "2026-12-19T10:50:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1011,
+ "count": 1014,
  "summary": {
-  "total": 1011,
+  "total": 1014,
   "won": 3,
   "lost": 39,
-  "wait": 969,
+  "wait": 972,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -3841,6 +3841,34 @@
   "gform:1FAIpQLSfnfUgJ9v_wNiQ2UhuheaMSVOMvZmlsTQ3Y-kL3RaT8B4pxfA": {
    "result": "대기",
    "announcedAt": "2026-12-21"
+  },
+  "insta:Dg9kNhEE8IF": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:아임보틀당신의취향을선물합니다텀블러댓글이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "insta:Dg3vS6Aywd8": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:미피크리스마스리스나눔이벤트": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSfS-5HoZ1e7IwYzDIHXnVUz_8XmH5_TPGEI_pfabdebPp3nNA": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "url:forms.gle/pcnhPEvCL5RNvHuJ7": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:더술닷컴채널이용자만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -21376,6 +21404,58 @@
    "announcedAt": "2026-12-21",
    "note": "조아 JOA 신규 구독·좋아요 187 · 구글폼(유튜브 닉네임 세상의 모든 실화·이진호·010-5855-5709·주소 52779) → \"응답이 기록되었습니다\" · 영상 댓글 @jangbagunirob 0초 전 · 발표 12/21 커뮤니티 (마감 12/20 23:59)",
    "no": 1028,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "아임보틀 당신의 취향을 선물합니다 텀블러 댓글 이벤트",
+   "prize": "아임보틀 텀블러 (5명)",
+   "deadline": "2026-12-30",
+   "url": "https://www.instagram.com/p/Dg9kNhEE8IF/",
+   "keys": [
+    "insta:Dg9kNhEE8IF",
+    "title:아임보틀당신의취향을선물합니다텀블러댓글이벤트"
+   ],
+   "announcedAt": "",
+   "note": "i.m_bottle 신규 팔로우·좋아요 · 텀블러 컬러(700ml 블랙) 댓글 @jangbagunirob 0초 전 · 폼 없음 · 발표 미공지",
+   "no": 1029,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램",
+   "title": "[이미피] 크리스마스 리스 나눔 이벤트",
+   "prize": "크리스마스 리스 (50명)",
+   "deadline": "2026-12-19",
+   "url": "https://www.instagram.com/miffy_u_love/reel/Dg3vS6Aywd8/",
+   "keys": [
+    "insta:Dg3vS6Aywd8",
+    "title:미피크리스마스리스나눔이벤트"
+   ],
+   "announcedAt": "",
+   "note": "miffy_u_love 신규 팔로우·좋아요 71→72 · 리스 기대 댓글 0초 전 · 폼 없음 · 유튜브 ZXH58Ty-RZ8 설명에서 인스타 이벤트 확인 → 해당 릴스에서 참여 · 팔로우 50명 이상 시 추첨",
+   "no": 1030,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "구글폼",
+   "title": "2026 더술닷컴 채널 이용자 만족도 조사",
+   "prize": "네이버페이 5,000원권 (120명)",
+   "deadline": "2026-12-21",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfS-5HoZ1e7IwYzDIHXnVUz_8XmH5_TPGEI_pfabdebPp3nNA/viewform",
+   "keys": [
+    "gform:1FAIpQLSfS-5HoZ1e7IwYzDIHXnVUz_8XmH5_TPGEI_pfabdebPp3nNA",
+    "url:forms.gle/pcnhPEvCL5RNvHuJ7",
+    "title:더술닷컴채널이용자만족도조사"
+   ],
+   "announcedAt": "",
+   "note": "더술닷컴 이벤트 공지 → 펑션폼 → 구글폼 8페이지(만 19세 이상·30대·경로 SNS·이용 경험 없음·판단 어려움·콘텐츠 선호 2·희망 주제 3·자유 의견 1·경품 응모 동의·이진호·01058555709) → \"응답이 제출되었습니다\" (한국농수산식품유통공사·협동조합가치공유연구소) · 발표 추후 안내",
+   "no": 1031,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
