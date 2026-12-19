@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-19T15:06:57+09:00",
+ "generatedAt": "2026-12-19T21:35:15+09:00",
  "today": "2026-12-19",
  "source": "서브폰 2 장부 944",
- "count": 1205,
+ "count": 1219,
  "summary": {
-  "total": 1205,
+  "total": 1219,
   "won": 1,
   "lost": 23,
-  "wait": 1181,
-  "withAnnounce": 724,
+  "wait": 1195,
+  "withAnnounce": 737,
   "announcePassed": 0
  },
  "byKey": {
@@ -2719,7 +2719,49 @@
   "url:gg.go.kr/myggd_hot/user/event26.do": 1205,
   "url:gg.go.kr/myggd_hot/user/event26.do/": 1205,
   "naverform:Ls7MXaHMEvA": 1205,
-  "title:경기도 뉴스레터 나의 경기도 핫 연말 숨은 글자 퀴즈": 1205
+  "title:경기도 뉴스레터 나의 경기도 핫 연말 숨은 글자 퀴즈": 1205,
+  "url:youtube.com/watch?v=UgtKB331TXM": 1206,
+  "yt:UgtKB331TXM": 1206,
+  "title:꽃윤희 구독자 4만명 달성 감사 이벤트": 1206,
+  "url:youtube.com/watch?v=7iDgff6uyAo": 1207,
+  "yt:7iDgff6uyAo": 1207,
+  "title:엄마공부TV 대치동을 이기는 엄마표 영어 3쇄 출간 기념 책 무료강연 이벤트": 1207,
+  "url:youtube.com/watch?v=WNWHrJOzvYg": 1208,
+  "yt:WNWHrJOzvYg": 1208,
+  "title:필즈 스웨그키 EAVE65 HE 구독자 댓글 이벤트": 1208,
+  "url:youtube.com/watch?v=1GUpUpyIm-Q": 1209,
+  "yt:1GUpUpyIm-Q": 1209,
+  "title:츄츄서방님과 춤을 춰요 XODIAC 나눔 구독자 이벤트": 1209,
+  "url:youtube.com/watch?v=hLf2YxLFJ5s": 1210,
+  "yt:hLf2YxLFJ5s": 1210,
+  "title:몽글몽글토끼 시즈니 브이로그 구독자 댓글 이벤트 쿠지스테이션": 1210,
+  "url:youtube.com/watch?v=DnRGAQ8N1b4": 1211,
+  "yt:DnRGAQ8N1b4": 1211,
+  "title:하츠 하츠가이드 복합환풍기 댓글 퀴즈": 1211,
+  "url:youtube.com/watch?v=QNT5adYpiLs": 1212,
+  "yt:QNT5adYpiLs": 1212,
+  "title:유정군의게임이야기 슬라임 세균전 구독자 이벤트": 1212,
+  "url:youtube.com/watch?v=r44nwfu18Nc": 1213,
+  "yt:r44nwfu18Nc": 1213,
+  "title:이순채 Q가 없는 QnA 그리고 구독자 이벤트": 1213,
+  "url:youtube.com/watch?v=IfaZHMLKI5Q": 1214,
+  "yt:IfaZHMLKI5Q": 1214,
+  "title:남도형의 블루클럽 포켓몬태그스타 3탄 댓글 추첨 이벤트": 1214,
+  "url:youtube.com/watch?v=6AJwZ4HpZGc": 1215,
+  "yt:6AJwZ4HpZGc": 1215,
+  "title:교보증권 머니텐 재무제표 핵심 투자수업 도서 증정 이벤트": 1215,
+  "url:youtube.com/watch?v=FT0D-_7UeeI": 1216,
+  "yt:FT0D-_7UeeI": 1216,
+  "title:대한민국역사박물관 어서와 박물관은 처음이지 댓글 이벤트": 1216,
+  "url:youtube.com/watch?v=77ctT7ilILA": 1217,
+  "yt:77ctT7ilILA": 1217,
+  "title:영림 3연동 중문 크리스마스 댓글 이벤트": 1217,
+  "url:youtube.com/watch?v=vxmjSGQRQmg": 1218,
+  "yt:vxmjSGQRQmg": 1218,
+  "title:아쿠아 스플래시 댓글 작성하고 아이스크림 받자 이벤트": 1218,
+  "url:youtube.com/watch?v=_XHOlzfp_4Y": 1219,
+  "yt:_XHOlzfp_4Y": 1219,
+  "title:NH농협상호금융 NH지갑참견 줄이고 싶은 지출 댓글 이벤트": 1219
  },
  "entries": [
   {
@@ -23369,6 +23411,258 @@
    ],
    "note": "웹진 132호 [테이블토픽]·[스프]·[메인디쉬]의 반짝이는 글자 철·도·망 확인 → 정답 \"철도망\". 스티비 뉴스레터 신규 구독 완료(닉네임 게임세상) · 네이버폼 Ls7MXaHMEvA 제출 success(정답·이메일·연락처·동의 2건). 발표 12/30 경기도청 이벤트 소식.",
    "no": 1205,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[꽃윤희] 구독자 4만 명 달성 감사 이벤트 (진승 볼링공 나눔)",
+   "prize": "엑시트 더 블랙(1명)·믹스 하드볼(1명)·투볼백(2명)·볼타올(3명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=UgtKB331TXM",
+   "announcedAt": "2026-12-25",
+   "keys": [
+    "url:youtube.com/watch?v=UgtKB331TXM",
+    "yt:UgtKB331TXM",
+    "title:꽃윤희 구독자 4만명 달성 감사 이벤트"
+   ],
+   "note": "꽃윤희 채널(기구독)·좋아요(518→519)·진승 볼링공 좋아하는 이유 댓글 게시(@gamethreesang 확인). 발표 12/25 유튜브 게시글.",
+   "no": 1206,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "엄마공부TV 대치동을 이기는 엄마표 영어 3쇄 출간 기념 책·무료강연 이벤트",
+   "prize": "저자 친필 사인 책 + 연령별 로드맵·수능영어 강연 (10명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=7iDgff6uyAo",
+   "announcedAt": "2026-12-25",
+   "keys": [
+    "url:youtube.com/watch?v=7iDgff6uyAo",
+    "yt:7iDgff6uyAo",
+    "title:엄마공부TV 대치동을 이기는 엄마표 영어 3쇄 출간 기념 책 무료강연 이벤트"
+   ],
+   "note": "엄마공부TV 채널(기구독)·좋아요(30→31)·초등 2학년 조카 영어 진행 상황 댓글 게시(@gamethreesang 확인). 발표 12/25.",
+   "no": 1207,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "필즈 스웨그키 EAVE65 HE 구독자 댓글 이벤트",
+   "prize": "스웨그키 EAVE65 HE 자석축 키보드 (2명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "23:59",
+   "url": "https://www.youtube.com/watch?v=WNWHrJOzvYg",
+   "announcedAt": "2026-12-25",
+   "keys": [
+    "url:youtube.com/watch?v=WNWHrJOzvYg",
+    "yt:WNWHrJOzvYg",
+    "title:필즈 스웨그키 EAVE65 HE 구독자 댓글 이벤트"
+   ],
+   "note": "필즈 채널(기구독)·좋아요(552→553)·타건감 소감 댓글 게시(@gamethreesang 확인). 발표 12/25 유튜브 커뮤니티.",
+   "no": 1208,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "츄츄서방님 소디엑(XODIAC) 4번째 싱글 앨범 《Alibi》 나눔 구독자 이벤트",
+   "prize": "소디엑 싱글 앨범 Alibi (10명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=1GUpUpyIm-Q",
+   "announcedAt": "2026-12-24",
+   "keys": [
+    "url:youtube.com/watch?v=1GUpUpyIm-Q",
+    "yt:1GUpUpyIm-Q",
+    "title:츄츄서방님과 춤을 춰요 XODIAC 나눔 구독자 이벤트"
+   ],
+   "note": "츄츄서방님 채널(기구독)·좋아요(193→194)·응원 댓글 게시(@gamethreesang 확인). 구독·좋아요 조건 권장 사항이라 함께 완료. 발표 12/24.",
+   "no": 1209,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "몽글몽글토끼 시즈니 브이로그 #70 구독자 댓글 이벤트 (쿠지스테이션)",
+   "prize": "NCT WISH [Wishnini] 26 HOUSE 미니 미니니 룸 인형 (1명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "23:59",
+   "url": "https://www.youtube.com/watch?v=hLf2YxLFJ5s",
+   "announcedAt": "2026-12-25",
+   "keys": [
+    "url:youtube.com/watch?v=hLf2YxLFJ5s",
+    "yt:hLf2YxLFJ5s",
+    "title:몽글몽글토끼 시즈니 브이로그 구독자 댓글 이벤트 쿠지스테이션"
+   ],
+   "note": "몽글몽글토끼 채널(기구독)·좋아요(141→142)·\"쿠지스테이션\" 포함 댓글 게시(@gamethreesang 확인). 앱 설치·행운방 이벤트는 제외하고 댓글 이벤트만 참여. 발표 12/25 오전 10시 커뮤니티.",
+   "no": 1210,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[하츠] 하츠가이드 EP.6 복합환풍기 댓글 퀴즈",
+   "prize": "네이버페이 포인트 5천원권 (10명)",
+   "deadline": "2026-12-24",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=DnRGAQ8N1b4",
+   "announcedAt": "2026-12-29",
+   "keys": [
+    "url:youtube.com/watch?v=DnRGAQ8N1b4",
+    "yt:DnRGAQ8N1b4",
+    "title:하츠 하츠가이드 복합환풍기 댓글 퀴즈"
+   ],
+   "note": "정답 \"티오람 미니플러스\"·좋아요(651→652)·댓글 게시(@gamethreesang 확인). 발표 12/29 대댓글.",
+   "no": 1211,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[유정군의게임이야기] 슬라임 세균전 구독자 이벤트",
+   "prize": "슬라임 세균전 게임 (20명)",
+   "deadline": "2026-12-25",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=QNT5adYpiLs",
+   "announcedAt": "",
+   "keys": [
+    "url:youtube.com/watch?v=QNT5adYpiLs",
+    "yt:QNT5adYpiLs",
+    "title:유정군의게임이야기 슬라임 세균전 구독자 이벤트"
+   ],
+   "note": "유정군의게임이야기 채널(기구독)·좋아요(51→52)·즐기고 싶은 이유 댓글 게시(@gamethreesang 확인). 발표일 미기재(영상 내 안내 없음).",
+   "no": 1212,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[이순채] Q가 없는 QnA 그리고 구독자 이벤트",
+   "prize": "이삭토스트 1만 원 금액권 (총 100명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "23:59",
+   "url": "https://www.youtube.com/watch?v=r44nwfu18Nc",
+   "announcedAt": "2026-12-28",
+   "keys": [
+    "url:youtube.com/watch?v=r44nwfu18Nc",
+    "yt:r44nwfu18Nc",
+    "title:이순채 Q가 없는 QnA 그리고 구독자 이벤트"
+   ],
+   "note": "이순채 채널(기구독)·좋아요(54,463→54,464)·자유 댓글 게시(@gamethreesang 확인). 발표 12/28 유튜브 커뮤니티(발표·발송 시점까지 구독 유지 조건).",
+   "no": 1213,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[남도형의 블루클럽] 포켓몬태그스타 3탄 댓글 추첨 이벤트",
+   "prize": "남도형·김경욱 친필 싸인 포켓몬태그스타 박스 (10명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=IfaZHMLKI5Q",
+   "announcedAt": "2026-12-28",
+   "keys": [
+    "url:youtube.com/watch?v=IfaZHMLKI5Q",
+    "yt:IfaZHMLKI5Q",
+    "title:남도형의 블루클럽 포켓몬태그스타 3탄 댓글 추첨 이벤트"
+   ],
+   "note": "남도형의 블루클럽 채널(기구독)·좋아요(362→363)·응원 댓글 게시(@gamethreesang 확인). 발표 12/28 댓글 답글 개별 공지.",
+   "no": 1214,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[교보증권 머니텐] 차영주 소장 증시톡터뷰 2부 도서 증정 이벤트",
+   "prize": "차영주 소장 『재무제표 핵심 투자수업』 도서 (5명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=6AJwZ4HpZGc",
+   "announcedAt": "2026-12-28",
+   "keys": [
+    "url:youtube.com/watch?v=6AJwZ4HpZGc",
+    "yt:6AJwZ4HpZGc",
+    "title:교보증권 머니텐 재무제표 핵심 투자수업 도서 증정 이벤트"
+   ],
+   "note": "머니텐 채널(기구독)·좋아요(226→227)·응원 댓글 게시(@gamethreesang 확인). 발표 12/28 유튜브 커뮤니티.",
+   "no": 1215,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[대한민국역사박물관] 어서와 박물관은 처음이지? EP.1 댓글 이벤트",
+   "prize": "편의점 5천원 상품권 (10명)",
+   "deadline": "2026-12-27",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=FT0D-_7UeeI",
+   "announcedAt": "2026-12-28",
+   "keys": [
+    "url:youtube.com/watch?v=FT0D-_7UeeI",
+    "yt:FT0D-_7UeeI",
+    "title:대한민국역사박물관 어서와 박물관은 처음이지 댓글 이벤트"
+   ],
+   "note": "대한민국역사박물관 채널(기구독)·좋아요(836→837)·시청 소감 댓글 게시(@gamethreesang 확인). 발표 12/28.",
+   "no": 1216,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[영림] 2027 3연동 중문 트렌드 크리스마스 댓글 이벤트",
+   "prize": "배스킨라빈스 버라이어티팩(6팩) (8명)",
+   "deadline": "2026-12-28",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=77ctT7ilILA",
+   "announcedAt": "2026-12-29",
+   "keys": [
+    "url:youtube.com/watch?v=77ctT7ilILA",
+    "yt:77ctT7ilILA",
+    "title:영림 3연동 중문 크리스마스 댓글 이벤트"
+   ],
+   "note": "영림 채널(기구독)·좋아요(685→686)·프리연동형 선택 댓글 게시(@gamethreesang 확인). 발표 12/29 유튜브 커뮤니티.",
+   "no": 1217,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[페인트잇수다] 2027 팬톤 올해의 컬러 '아쿠아 스플래시' 댓글 이벤트",
+   "prize": "배스킨라빈스 파인트 아이스크림 (10명)",
+   "deadline": "2026-12-29",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=vxmjSGQRQmg",
+   "announcedAt": "2026-12-31",
+   "keys": [
+    "url:youtube.com/watch?v=vxmjSGQRQmg",
+    "yt:vxmjSGQRQmg",
+    "title:아쿠아 스플래시 댓글 작성하고 아이스크림 받자 이벤트"
+   ],
+   "note": "페인트잇수다 채널(기구독)·좋아요(532→533)·'아쿠아 스플래시' 소재 댓글 게시(@gamethreesang 확인). 발표 12/31 댓글.",
+   "no": 1218,
+   "appliedAt": "2026-12-19",
+   "result": "대기"
+  },
+  {
+   "platform": "유튜브",
+   "title": "[NH농협상호금융] NH지갑참견 EP.03 줄이고 싶은 지출 댓글 이벤트",
+   "prize": "투썸플레이스 아메리카노 R (100명)",
+   "deadline": "2026-12-31",
+   "deadlineTime": "",
+   "url": "https://www.youtube.com/watch?v=_XHOlzfp_4Y",
+   "announcedAt": "2027-01-04",
+   "keys": [
+    "url:youtube.com/watch?v=_XHOlzfp_4Y",
+    "yt:_XHOlzfp_4Y",
+    "title:NH농협상호금융 NH지갑참견 줄이고 싶은 지출 댓글 이벤트"
+   ],
+   "note": "NH농협상호금융 채널(기구독)·좋아요(929→930)·줄이고 싶은 지출 항목(편의점 커피값) 댓글 게시(@gamethreesang 확인). 발표 2027-01-04 유튜브 커뮤니티.",
+   "no": 1219,
    "appliedAt": "2026-12-19",
    "result": "대기"
   }
