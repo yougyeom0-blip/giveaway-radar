@@ -4,12 +4,12 @@
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1018,
+ "count": 1019,
  "summary": {
-  "total": 1018,
+  "total": 1019,
   "won": 3,
   "lost": 39,
-  "wait": 976,
+  "wait": 977,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -3929,6 +3929,18 @@
   "title:국가무형유산공개행사설문조사이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-29"
+  },
+  "insta:Dg6MwbZTAOi": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "1faipqlsdm3jhyltscfksd-nuk3mqjbz--n1uvdegamq_0esga8b_c3a": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
+  },
+  "title:2026인천항만공사SNS만족도조사": {
+   "result": "대기",
+   "announcedAt": "2026-12-30"
   }
  },
  "entries": [
@@ -21591,6 +21603,24 @@
    "announcedAt": "2026-12-29",
    "note": "@k.heritage.craft 신규 팔로우 · 구글폼 4페이지(처음 알게 됨·관람 경험 없음 / 의향 그렇다·제작과정 시연·전통문화 체험 선택·바라는 점·K.CRAFT 인스타 경로 / 남·30대·회사원·경상남도·yougyeom0·이진호·01058555709·동의 2) → 제출 완료(당첨 발표 1/15 표기) · 게시글 댓글 \"참여 완료!...\" 등록 2550→2551 · 게시글 안내상 발표 12/29",
    "no": 1035,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램+구글폼",
+   "title": "2026 인천항만공사 SNS 만족도 조사",
+   "prize": "투썸 커피 & 디저트 세트 (100명)",
+   "deadline": "2026-12-27",
+   "url": "https://www.instagram.com/p/Dg6MwbZTAOi/",
+   "keys": [
+    "insta:Dg6MwbZTAOi",
+    "1faipqlsdm3jhyltscfksd-nuk3mqjbz--n1uvdegamq_0esga8b_c3a",
+    "title:2026인천항만공사SNS만족도조사"
+   ],
+   "announcedAt": "2026-12-30",
+   "note": "@incheon_port_authority 신규 팔로우 · 게시글 좋아요 1473 · 구글폼 4페이지(30대·그 외 지역·인스타그램 / 인스타그램·소식 받기·이벤트 참여 / IPA Tips·IPA 썰풀이·의견·만족도 5 / 크루즈·카페리 여행·인천 섬·바다 여행·의견 / 개인정보 동의·이진호·01058555709·인스타그램 / yougyeom0) → \"응모가 완료됐어요\" · 게시글 댓글 \"참여 완료! 올 한 해 인천항 소식 잘 봤습니다\" 2초 노출 · 발표 12/30 개별 문자",
+   "no": 1036,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
