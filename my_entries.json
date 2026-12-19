@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-19T10:30:00+09:00",
+ "generatedAt": "2026-12-19T10:45:00+09:00",
  "today": "2026-12-19",
  "source": "경품응모_장부.csv",
  "private": false,
  "note": "공개용 파일입니다. 이름·전화번호·이메일·주민번호 등 개인정보는 싣지 않습니다.",
- "count": 1004,
+ "count": 1005,
  "summary": {
-  "total": 1004,
+  "total": 1005,
   "won": 3,
   "lost": 39,
-  "wait": 962,
+  "wait": 963,
   "withAnnounce": 351,
   "announcePassed": 119
  },
@@ -3769,6 +3769,18 @@
   "title:몽슈X두근두근타운구독자이벤트": {
    "result": "대기",
    "announcedAt": "2026-12-21"
+  },
+  "insta:Dg_RBCwmZrz": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "gform:1FAIpQLSex_h6fNLzxv4ZfnWXiv0Qr0eePZKA3y1cXkwRFf87que0tlg": {
+   "result": "대기",
+   "announcedAt": ""
+  },
+  "title:민주화운동기념관SNS이용및만족도조사": {
+   "result": "대기",
+   "announcedAt": ""
   }
  },
  "entries": [
@@ -21181,6 +21193,24 @@
    "announcedAt": "2026-12-21",
    "note": "몽슈 신규 구독(맞춤설정 알림) · 좋아요 281→282 · 두근두근타운 새 시즌 기대평 댓글 @jangbagunirob 0초 전 · 구글폼(핸들 @jangbagunirob·이진호·***-****-****·주소·yougyeom0@gmail.com·블랑코 인형+고양이 가챠 선택·미션 체크·동의) → \"응답이 기록되었습니다\" · 발표 12/21 커뮤니티+개별 메일",
    "no": 1021,
+   "appliedAt": "2026-12-19",
+   "result": "대기",
+   "deadlineTime": ""
+  },
+  {
+   "platform": "인스타그램+구글폼",
+   "title": "💌 여러분의 목소리로 만들어가는 민주화운동기념관 SNS! (SNS 이용 및 만족도 조사 이벤트)",
+   "prize": "네이버페이 포인트 5,000원 (50명)",
+   "deadline": "2026-12-30",
+   "url": "https://www.instagram.com/p/Dg_RBCwmZrz/",
+   "keys": [
+    "insta:Dg_RBCwmZrz",
+    "gform:1FAIpQLSex_h6fNLzxv4ZfnWXiv0Qr0eePZKA3y1cXkwRFf87que0tlg",
+    "title:민주화운동기념관SNS이용및만족도조사"
+   ],
+   "announcedAt": "",
+   "note": "민주화운동기념관(@museum.of.korean.democracy) 신규 팔로우 · 구글폼 4페이지(성함 이진호·***-****-****·동의·SNS 이용·만족도 4점·콘텐츠 선호·30대·남성·경상권·방문 없음) → \"응답이 기록되었습니다\" · 게시글에 \"참여완료! 설문조사도 작성했습니다...\" 댓글 등록(지금, 693→694) · 발표 12/30 이후",
+   "no": 1022,
    "appliedAt": "2026-12-19",
    "result": "대기",
    "deadlineTime": ""
